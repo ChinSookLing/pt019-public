@@ -1,0 +1,6 @@
+id	previous	new	evidence
+S030	T pending Q195	T	Q195 section 1; original S3 replay
+S031	T pending Q195	T	Q195 section 2; h=e+1 and q_accept=161
+S032	T pending D43	T	D43 43 site set, 42 triggers; Q197 section 3; 473 ordinal OPEN
+S033	T raw pending	T	Q199 S1 65+4 set match and replay
+S034	T raw pending	T	Q195 section 2 and Q194 S3 replay; Q197 24T+25 cold / 3 hot

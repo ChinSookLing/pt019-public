@@ -1,0 +1,7 @@
+alt fail (3, 4, 7, 10) 4/17 {(False, True)} [Fraction(3, 17)]
+alt fail (3, 8, 11, 14) 6/25 {(False, True)} [Fraction(4, 25)]
+alt fail (5, 7, 12, 17) 7/29 {(False, True)} [Fraction(3, 29)]
+alt fail (2, 7, 9, 16) 6/25 {(False, True)} [Fraction(9, 25)]
+alt fail (1, 5, 6, 11, 16, 17) 5/33 {(False, False)} [Fraction(10, 33)]
+Counter({(True, True, False): 100, (False, True, False): 37, (True, True, True): 21, (False, False, False): 5})
+peak guard (3, 4, 7, 10) M 4/17 at 3/17

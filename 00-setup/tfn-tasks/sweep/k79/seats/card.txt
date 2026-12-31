@@ -1,0 +1,98 @@
+审稿卡 RV-KEY79-WG（非作者审稿）｜ A03 Hesper ｜ 2026-12-29 13:58 +08
+你们刚把 KEY-74..78 补审结清（97/97，A00-R 采纳 Kimi 更正的三组集合）。本卡是 A03 自做的小工具 WG（顶行约化），作者 = Hesper，故需非作者席。Lean 4.16.0 core，rc=0 两遍输出一致，公理仅 [propext, Quot.sound]，无 sorry。
+请简洁，每条一行，给 TEST / GAP / COUNTEREXAMPLE：
+1. fold_shift：q=M+j 时 aM 与 aj 余数互为相反数，故 fold 相等。
+2. grid_point：(w−u)q ≥ D ⇒ 存在 a 使 uq ≤ aD ≤ wq（a=⌈uq/D⌉）。
+3. wg：组合式是否正确，假设 safe 是否恰好编码“区间内每个格点对 V′ 安全”。
+4. 纸面部分（未进 Lean）：Lemma S（N−1 人门槛 1/(N−1) 的安全时刻展开为半径 δ=1/(N(N−1)R) 的 1/N 安全区间）与推论“最小反例 M < N(N−1)R/2”。
+5. 限度声明是否准确：只管顶行、不可迭代、加法版 H 不成立。
+最后一行写总计。
+
+# KEY-79 A03 attempt (Hesper, 2026-12-29 13:40 +08) — TEST, paper only
+
+Setup: V = V' ∪ {M}, |V| = N−1, M > R = max V'. L(V') = longest closed interval of t in (0,1) with N·||v t|| ≥ 1 for all v in V' (threshold 1/N, only N−2 runners).
+
+Lemma S (slack): if V' has a safe time t at threshold 1/(N−1) (induction on N), then [t−δ, t+δ] is safe at threshold 1/N for δ = 1/(N(N−1)R). So L(V') ≥ 2/(N(N−1)R).
+
+Theorem WG (wide-gap top-row reduction): if M + j ≥ 1/L(V') for some j in V', then V is safe.
+Proof: q = M + j; the safe interval of length ≥ 1/q contains some a/q; at t = a/q, M ≡ −j (mod q) so ||M t|| = ||j t|| ≥ 1/N; all of V' safe by choice. ∎
+Corollary: a minimal counterexample has M + j < 1/L(V') for all j in V', hence M < N(N−1)R/2. (Multiplicative, classical type; likely equivalent to known 'one fast runner' facts.)
+
+Data (wide.py, rows ≤ 14, all primitive V'): min L·(R+1) = 0.375 (N=4), 0.25 (5), 0.15 (6), 0.1224 (7); worst V' = (1,3,4,...) types. So empirically M < ~N·R.
+
+Limit: the bound is multiplicative and applies to the top row only; it does not iterate to the second row (removing the top row does not keep minimality structure), so it does NOT force a poly(N)-height low table. The additive version H (M ≤ second + c(N)) would need L(V') ≥ 1/(R + c) — false by the data (c_N < 1). H as written in the KEY-79 card is therefore as hard as the core gap. Status: WG TEST (paper, elementary); H OPEN; KEY-79 height descent: no opening for poly height in round 1.
+
+## Round 2 (13:50) — push WG to the second row: no opening
+- WG with w2 as pivot: L(V\{w2}) contains the top row M, whose safe set has components of length ~1/(N·M); needs w2 + j ≥ ~N·M, impossible since w2 < M.
+- Two-row deletion: V'' = V\{M,w2} (N−3 runners) has threshold-1/(N−2) slack, but one t = a/q must make both M and w2 mimic rows of V'': q | (M ∓ j1) and q | (w2 ∓ j2) with q ≥ 1/L(V''). Needs a large common divisor; not available in general (only structured tables).
+- Conclusion: height descent stops at the top row (multiplicative). KEY-79 additive H: STOP per 2-round rule. WG kept as TEST tool (could go to seats/A00-R).
+
+
+===== WG.lean =====
+/-! PT-019 KEY-79 A03 · WG (top-row reduction) arithmetic core. Lean 4.16.0, core only. -/
+namespace PT019WG
+
+/-- fold numerator: distance of r/q to the nearest integer, times q -/
+def fold (q r : Nat) : Nat := min (r % q) (q - r % q)
+
+/-- residues of a*M and a*j are negatives mod q = M + j -/
+theorem neg_res (a M j : Nat) :
+    (a * M % (M + j) + a * j % (M + j)) % (M + j) = 0 := by
+  rw [← Nat.add_mod, ← Nat.mul_add, Nat.mul_mod_left]
+
+/-- equal folds: row M at a/(M+j) behaves exactly as row j -/
+theorem fold_shift (a M j : Nat) (hq : 0 < M + j) :
+    fold (M + j) (a * M) = fold (M + j) (a * j) := by
+  unfold fold
+  have h := neg_res a M j
+  have h1 := Nat.mod_lt (a * M) hq
+  have h2 := Nat.mod_lt (a * j) hq
+  generalize a * M % (M + j) = r at *
+  generalize a * j % (M + j) = s at *
+  have hrs : r + s = 0 ∨ r + s = M + j := by
+    rcases Nat.lt_or_ge (r + s) (M + j) with hl | hl
+    · left; rw [Nat.mod_eq_of_lt hl] at h; exact h
+    · right
+      have : r + s - (M + j) < M + j := by omega
+      have e : (r + s) % (M + j) = r + s - (M + j) := by
+        rw [Nat.mod_eq_sub_mod hl, Nat.mod_eq_of_lt this]
+      omega
+  rcases hrs with h0 | h0 <;> omega
+
+/-- a grid point in a wide integer-scaled interval:
+    if (w - u) * q ≥ D and u ≤ w then some a has u*q ≤ a*D ≤ w*q -/
+theorem grid_point (u w q D : Nat) (hD : 0 < D) (hw : D ≤ (w - u) * q) (huw : u ≤ w) :
+    ∃ a, u * q ≤ a * D ∧ a * D ≤ w * q := by
+  refine ⟨(u * q + D - 1) / D, ?_, ?_⟩
+  · have := Nat.div_add_mod (u * q + D - 1) D
+    have hm := Nat.mod_lt (u * q + D - 1) hD
+    have e : (u * q + D - 1) / D * D = D * ((u * q + D - 1) / D) := Nat.mul_comm _ _
+    omega
+  · have := Nat.div_mul_le_self (u * q + D - 1) D
+    have hw' : w * q = u * q + (w - u) * q := by
+      rw [← Nat.add_mul, Nat.add_sub_cancel' huw]
+    omega
+
+/-- WG combined (integer form): if every row v of V' is safe on the whole grid
+    interval [u/D, w/D] (hypothesis `safe`), the interval is wide enough for
+    q = M + j, and j ∈ V', then some a/q makes all of V' ∪ {M} safe. -/
+theorem wg (N M j u w D : Nat) (V : List Nat) (hj : j ∈ V) (hq : 0 < M + j) (hD : 0 < D)
+    (huw : u ≤ w) (hw : D ≤ (w - u) * (M + j))
+    (safe : ∀ a, u * (M + j) ≤ a * D → a * D ≤ w * (M + j) →
+              ∀ v ∈ V, M + j ≤ N * fold (M + j) (a * v)) :
+    ∃ a, (∀ v ∈ V, M + j ≤ N * fold (M + j) (a * v)) ∧ M + j ≤ N * fold (M + j) (a * M) := by
+  obtain ⟨a, h1, h2⟩ := grid_point u w (M + j) D hD hw huw
+  refine ⟨a, safe a h1 h2, ?_⟩
+  rw [fold_shift a M j hq]
+  exact safe a h1 h2 j hj
+
+end PT019WG
+
+
+===== wide.out =====
+4 min L*(R+1)= 0.375 (1, 2) 1/8
+5 min L*(R+1)= 0.25 (1, 3, 4) 1/20
+6 min L*(R+1)= 0.15 (1, 3, 4, 5) 1/40
+7 min L*(R+1)= 0.12244897959183673 (1, 3, 4, 5, 7) 3/196
+
+终端公式（TF）OPEN · 关网（WEB OFF）· 不上墙、不改台账

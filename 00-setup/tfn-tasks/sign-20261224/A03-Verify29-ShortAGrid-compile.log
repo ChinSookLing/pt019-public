@@ -1,0 +1,130 @@
+Lean (version 4.16.0, aarch64-unknown-linux-gnu, commit 128a1e6b0a82, Release)
+Fresh Lean build and logs in /tmp/tmp.fdrIO0hPAO
+TFN_Spec_v02 ok
+GridAux ok
+Run2 ok
+ShortTrig ok
+ShortAvg ok
+ShortCoef ok
+ShortForb ok
+ShortRatio ok
+ShortTwo ok
+ShortRank ok
+ShortDUp ok
+ShortFib ok
+ShortZ ok
+ShortCert ok
+ShortA ok
+ShortGrid ok
+Verify29 ok
+PT019Spec.R8Short.thmH2 (I : PT019Spec.Input) (hN : 21 ≤ I.N)
+  (h : ∀ (i : PT019Spec.R8GridAux.Idx I), PT019Spec.R8Two.noTwo I i) : ∃ a D', PT019Spec.Accept I a D'
+'PT019Spec.R8Short.thmH2' depends on axioms: [propext, Classical.choice, Quot.sound]
+PT019Spec.R8Short.D_le_cert (I : PT019Spec.Input) {l : ℕ} (c : ParCert I l) : Dtot I ≤ ↑(Aterm c.J.card l)
+'PT019Spec.R8Short.D_le_cert' depends on axioms: [propext, Classical.choice, Quot.sound]
+PT019Spec.R8Short.DUp_of_cert (I : PT019Spec.Input) {l : ℕ} (c : ParCert I l) (hr : c.J.card = oddRank I) (h1 : 1 ≤ l)
+  (h2 : l ≤ oddRank I) : DUp I
+'PT019Spec.R8Short.DUp_of_cert' depends on axioms: [propext, Classical.choice, Quot.sound]
+PT019Spec.R8Short.DUp_rank0 (I : PT019Spec.Input) (h0 : oddRank I = 0) : DUp I
+'PT019Spec.R8Short.DUp_rank0' depends on axioms: [propext, Classical.choice, Quot.sound]
+PT019Spec.R8Short.thmA_rank0 (I : PT019Spec.Input) (h0 : oddRank I = 0) (hA : 20 * ↑I.v.length ≤ ↑I.N ^ 2) :
+  ∃ a D', PT019Spec.Accept I a D'
+'PT019Spec.R8Short.thmA_rank0' depends on axioms: [propext, Classical.choice, Quot.sound]
+PT019Spec.R8Short.thmA_cert (I : PT019Spec.Input) (hZ : ZLow I) {l : ℕ} (c : ParCert I l) (hr : c.J.card = oddRank I)
+  (h1 : 1 ≤ l) (h2 : l ≤ oddRank I)
+  (hA : 20 * (↑I.v.length + 2 ^ (oddRank I + 1) / (↑(oddRank I) + 2) * ↑(Aodd (oddRank I))) ≤ ↑I.N ^ 2) :
+  ∃ a D', PT019Spec.Accept I a D'
+'PT019Spec.R8Short.thmA_cert' depends on axioms: [propext, Classical.choice, Quot.sound]
+PT019Spec.R8Short.twoBasis_card {n : ℕ} {H : Submodule ℚ (Fin n → ℚ)} {J : Finset (Fin n)} {X : Fin n → Fin n → ℤ}
+  (t : TwoBasis H J X) : J.card = Module.finrank ℚ ↥H
+'PT019Spec.R8Short.twoBasis_card' depends on axioms: [propext, Classical.choice, Quot.sound]
+PT019Spec.R8Short.par_int {n : ℕ} {H : Submodule ℚ (Fin n → ℚ)} {J : Finset (Fin n)} {X : Fin n → Fin n → ℤ}
+  (t : TwoBasis H J X) (ε : Fin n → ℤ) (hε : InZ H ε) : 2 ∣ ∑ k : Fin n, ε k - ∑ j ∈ parL J X, ε j
+'PT019Spec.R8Short.par_int' depends on axioms: [propext, Classical.choice, Quot.sound]
+PT019Spec.R8Short.certExists (I : PT019Spec.Input) : CertExists I
+'PT019Spec.R8Short.certExists' depends on axioms: [propext, Classical.choice, Quot.sound]
+PT019Spec.R8Short.dUp (I : PT019Spec.Input) : DUp I
+'PT019Spec.R8Short.dUp' depends on axioms: [propext, Classical.choice, Quot.sound]
+PT019Spec.R8Short.thmA_Z (I : PT019Spec.Input) (hZ : ZLow I)
+  (hA : 20 * (↑I.v.length + 2 ^ (oddRank I + 1) / (↑(oddRank I) + 2) * ↑(Aodd (oddRank I))) ≤ ↑I.N ^ 2) :
+  ∃ a D', PT019Spec.Accept I a D'
+'PT019Spec.R8Short.thmA_Z' depends on axioms: [propext, Classical.choice, Quot.sound]
+PT019Spec.R8Short.grid_gen (I : PT019Spec.Input) (Q : ℕ) (y : Fin I.v.length → ℕ → ℝ) (C A : ℝ)
+  (h0 : ∀ (i : Fin I.v.length) (j : ℕ), 0 ≤ y i j) (hC : ∀ (i : Fin I.v.length) (j : ℕ), y i j ≤ C) (hA : 0 ≤ A)
+  (hbad : ∀ (i : Fin I.v.length) (j : ℕ), Bad I Q (I.v.get i) j → y i j ≤ A)
+  (hlt :
+    A *
+        (C * ∑ i : Fin I.v.length, ∑ j ∈ Finset.range Q, ∏ k ∈ Finset.univ.erase i, y k j -
+          (↑I.v.length - 1) * ∑ j ∈ Finset.range Q, ∏ i : Fin I.v.length, y i j) <
+      C * ∑ j ∈ Finset.range Q, ∏ i : Fin I.v.length, y i j) :
+  ∃ j < Q, GridSafe I Q j
+'PT019Spec.R8Short.grid_gen' depends on axioms: [propext, Classical.choice, Quot.sound]
+PT019Spec.R8Short.gridA_accept (I : PT019Spec.Input) (Q h : ℕ) (hQ : 0 < Q) (hA : CritA I Q h) :
+  ∃ a, PT019Spec.Accept I a Q
+'PT019Spec.R8Short.gridA_accept' depends on axioms: [propext, Classical.choice, Quot.sound]
+PT019Spec.R8Short.gridA_rel (I : PT019Spec.Input) (Q : ℕ) (hQ : 0 < Q)
+  (h : lam I Q * (2 * S1 I Q - (↑I.v.length - 1) * S0 I Q) < S0 I Q) : ∃ a, PT019Spec.Accept I a Q
+'PT019Spec.R8Short.gridA_rel' depends on axioms: [propext, Classical.choice, Quot.sound]
+PT019Spec.R8Short.gridA_rat (I : PT019Spec.Input) (Q : ℕ) (hQ : 0 < Q)
+  (hT : 0 ≤ 2 * S1 I Q - (↑I.v.length - 1) * S0 I Q)
+  (h : 10 * ↑(layer I Q) ^ 2 * (2 * S1 I Q - (↑I.v.length - 1) * S0 I Q) < ↑Q ^ 2 * S0 I Q) :
+  ∃ a, PT019Spec.Accept I a Q
+'PT019Spec.R8Short.gridA_rat' depends on axioms: [propext, Classical.choice, Quot.sound]
+PT019Spec.R8Short.critA_blind (I : PT019Spec.Input) (Q h : ℕ) (hQ : 0 < Q) (hh : h ≠ 0) (i : Fin I.v.length)
+  (hd : ↑Q ∣ I.v.get i) : ¬CritA I Q h
+'PT019Spec.R8Short.critA_blind' depends on axioms: [propext, Classical.choice, Quot.sound]
+PT019Spec.R8Short.critA_level0 (I : PT019Spec.Input) (Q h : ℕ) (h1 : 2 ≤ Q) (h2 : Q ≤ I.N) (hh : h ≠ 0)
+  (hd : ∀ (i : Fin I.v.length), ¬↑Q ∣ I.v.get i) : CritA I Q h
+'PT019Spec.R8Short.critA_level0' depends on axioms: [propext, Classical.choice, Quot.sound]
+PT019Spec.R8Short.G0_accept (I : PT019Spec.Input) (Q : ℕ) (hQ : 2 ≤ Q) (h : ∀ x ∈ I.v, ¬↑Q ∣ x ∧ layer I Q < x.gcd ↑Q) :
+  PT019Spec.Accept I 1 Q
+'PT019Spec.R8Short.G0_accept' depends on axioms: [propext, Classical.choice, Quot.sound]
+PT019Spec.R8Short.G1 (I : PT019Spec.Input) (Q : ℕ) (h1 : I.N < Q) (h2 : Q ≤ 2 * I.N) (hd : ∀ x ∈ I.v, ¬↑Q ∣ x) :
+  (∃ k < Q, k.Coprime Q ∧ GridSafe I Q k) ↔ ∃ c, c.Coprime Q ∧ ∀ x ∈ I.v, x.gcd ↑Q = 1 → ¬↑Q ∣ x - ↑c ∧ ¬↑Q ∣ x + ↑c
+'PT019Spec.R8Short.G1' depends on axioms: [propext, Classical.choice, Quot.sound]
+PT019Spec.R8Short.G1_accept (I : PT019Spec.Input) (Q : ℕ) (h1 : I.N < Q) (h2 : Q ≤ 2 * I.N) (hd : ∀ x ∈ I.v, ¬↑Q ∣ x)
+  (c : ℕ) (hc : c.Coprime Q) (hmiss : ∀ x ∈ I.v, x.gcd ↑Q = 1 → ¬↑Q ∣ x - ↑c ∧ ¬↑Q ∣ x + ↑c) :
+  ∃ a, PT019Spec.Accept I a Q
+'PT019Spec.R8Short.G1_accept' depends on axioms: [propext, Classical.choice, Quot.sound]
+PT019Spec.R8Short.moment.{u_1} {α : Type u_1} [DecidableEq α] (a : α → ℚ) (G : Finset α) (x : ℚ) (b : List ℚ) :
+  b.length = G.card → Dsum G a (Fb b) x = (-1) ^ G.card * ↑G.card.factorial * ∏ i ∈ G, a i
+'PT019Spec.R8Short.moment' depends on axioms: [propext, Classical.choice, Quot.sound]
+PT019Spec.R8Short.fibre {n : ℕ} (U : Fin n → Fin n → ℚ) (M : Finset (Fin n)) (k0 : Fin n) (hk : k0 ∉ M) (γ : Fin n → ℚ)
+  (hγ : zcoef U M γ ≠ 0) :
+  (act U (insert k0 M) \ act U M).card + 1 ≤ (Finset.filter (fun β => cut k0 β = γ) (NZ U (insert k0 M))).card
+'PT019Spec.R8Short.fibre' depends on axioms: [propext, Classical.choice, Quot.sound]
+PT019Spec.R8Short.zcount {n : ℕ} (U : Fin n → Fin n → ℚ) (K : Finset (Fin n))
+  (hdiag : ∀ k ∈ K, ∀ l ∈ K, U k l = if k = l then 1 else 0) (M : Finset (Fin n)) :
+  M ⊆ K → ∃ e, (act U M).card = M.card + e ∧ 2 ^ M.card * (e + 2) ≤ 2 * (NZ U M).card
+'PT019Spec.R8Short.zcount' depends on axioms: [propext, Classical.choice, Quot.sound]
+PT019Spec.R8Short.zenergy {n : ℕ} (U : Fin n → Fin n → ℚ) (M : Finset (Fin n)) :
+  ↑(NZ U M).card ≤
+    ∑ A ∈ (act U M).powerset,
+      ∑ B ∈ (act U M).powerset, if zkey U M B = zkey U M A then (-1) ^ A.card * (-1) ^ B.card else 0
+'PT019Spec.R8Short.zenergy' depends on axioms: [propext, Classical.choice, Quot.sound]
+PT019Spec.R8Short.pairs_fs {n : ℕ} (φ : (Fin n → ℤ) → ℝ) :
+  ∑ A ∈ Finset.univ.powerset, ∑ B ∈ Finset.univ.powerset, (-1) ^ A.card * (-1) ^ B.card * φ (idiff A B) =
+    2 ^ n * ∑ ε ∈ Pat Finset.univ, wt ε * φ ε
+'PT019Spec.R8Short.pairs_fs' depends on axioms: [propext, Classical.choice, Quot.sound]
+PT019Spec.R8Short.red_exists {n : ℕ} (H : Submodule ℚ (Fin n → ℚ)) : ∃ J w, RedB H J w
+'PT019Spec.R8Short.red_exists' depends on axioms: [propext, Classical.choice, Quot.sound]
+PT019Spec.R8Short.zH_lower {n : ℕ} (H : Submodule ℚ (Fin n → ℚ))
+  (hne : ∀ (i : Fin n), (fun k => if k = i then 1 else 0) ∉ H) :
+  (↑(Module.finrank ℚ ↥H) + 2) / 2 ^ (Module.finrank ℚ ↥H + 1) ≤ ∑ ε ∈ Pat Finset.univ, wt ε * chi H ε
+'PT019Spec.R8Short.zH_lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+PT019Spec.R8Short.zLow (I : PT019Spec.Input) : ZLow I
+'PT019Spec.R8Short.zLow' depends on axioms: [propext, Classical.choice, Quot.sound]
+PT019Spec.R8Short.thmA (I : PT019Spec.Input)
+  (hA : 20 * (↑I.v.length + 2 ^ (oddRank I + 1) / (↑(oddRank I) + 2) * ↑(Aodd (oddRank I))) ≤ ↑I.N ^ 2) :
+  ∃ a D', PT019Spec.Accept I a D'
+'PT019Spec.R8Short.thmA' depends on axioms: [propext, Classical.choice, Quot.sound]
+axiom check Verify29 29
+ShortAGrid ok
+'PT019Spec.R8Short.a00_lam_strict' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PT019Spec.R8Short.a00_grid_budget' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PT019Spec.R8Short.thmAGrid' depends on axioms: [propext, Classical.choice, Quot.sound]
+axiom check ShortAGrid 3
+
+real	15m2.791s
+user	1m39.623s
+sys	0m12.601s

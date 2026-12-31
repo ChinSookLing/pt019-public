@@ -1,0 +1,5 @@
+'Boxing.lower_threshold' does not depend on any axioms
+'Boxing.pull' depends on axioms: [propext, Quot.sound]
+'Boxing.lift_three' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Boxing.three_forbidden' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Boxing.even_forbidden' depends on axioms: [propext, Classical.choice, Quot.sound]

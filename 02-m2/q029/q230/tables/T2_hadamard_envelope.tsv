@@ -1,0 +1,9 @@
+run	slot	k m	gso_calls	s_max	ceil(j log2 m) j=1..k	env_j at s_max (2js+ceil(j log2 m))	max bitlen d_j measured	violations (per-call s)	min slack (per-call)	measured<=envelope
+CL7v6+FP1:replay45	R2	k=3 m=4	391	14	2,4,6	30,60,90	27,28,29	0	1	TEST
+CL7v6+FP1:replay45	R2	k=4 m=5	421	12	3,5,7,10	27,53,79,106	23,27,29,29	0	2	TEST
+CL6v10:chain6	B5	k=2 m=3	106	13	2,4	28,56	26,27	0	1	TEST
+CL6v10:chain6	B5	k=3 m=4	264	12	2,4,6	26,52,78	23,26,28	0	1	TEST
+CL6v10:chain6	R2	k=3 m=4	254	12	2,4,6	26,52,78	23,26,28	0	1	TEST
+CL6v10:chain6s	B7	k=2 m=3	140	13	2,4	28,56	26,28	0	1	TEST
+CL6v10:chain6s	B7	k=3 m=4	230	12	2,4,6	26,52,78	23,26,28	0	1	TEST
+CL6v10:chain6s	R2	k=3 m=4	254	12	2,4,6	26,52,78	23,26,28	0	1	TEST

@@ -1,0 +1,2 @@
+example N=8 V=[9, 18, 27, 36, 5, 7, 8] sub=(1,2,3,4,5) s=1/6 -> k=3 t=19/54  margins [18, 90, 162, 90, 50, 146, 26]
+random G2 lifts: tried 450, lift failures 0, subproblem premise absent 0, max k used 5 (<= d-1)

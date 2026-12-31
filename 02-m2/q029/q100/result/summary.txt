@@ -1,0 +1,76 @@
+PT019-Q100 poly45 v2 stress summary (TEST only; nothing here is PROOF). python 3.14.4
+tasks 136, rows 56526, failing rows 0
+E0 rows=16 noexc=16 ref_ok=16 iter<=bound=16/16 max_bits=8193 max_iters/bound=0.0213 max_secs=0.003
+ER rows=49998 noexc=49998 ref_ok=49998 iter<=bound=49998/49998 max_bits=1048832 max_iters/bound=0.0327 max_secs=51.042
+EF rows=95 noexc=95 ref_ok=95 iter<=bound=95/95 max_bits=1041363 max_iters/bound=0.0600 max_secs=8.433
+RR rows=6251 noexc=6251 ref_ok=6251 iter<=bound=6251/6251 max_bits=1048576 max_iters/bound=0.0321 max_secs=55.446
+RF rows=19 noexc=19 ref_ok=19 iter<=bound=19/19 max_bits=1041362 max_iters/bound=0.0600 max_secs=8.662
+SV rows=6 noexc=6 ref_ok=6 iter<=bound=6/6 max_bits=69426 max_iters/bound=0.1800 max_secs=8572.487
+CR rows=60 noexc=60 ref_ok=60 iter<=bound=0/0 max_bits=34708 max_iters/bound=- max_secs=3.452
+CS rows=81 noexc=81 ref_ok=81 iter<=bound=81/81 max_bits=721 max_iters/bound=0.0594 max_secs=0.000
+frozen v1 crash records (CR: first n with RecursionError for (F_n, F_(n-1)); stack-frame dependent):
+  CR:50000:0:egcd  py=3.14.4;lim=50000;pad=0;entry=egcd;frozen_first_RecursionError_n=49995;frozen_ok_n=49994;v2_on_n*=returned
+  CR:50000:0:rule  py=3.14.4;lim=50000;pad=0;entry=rule;frozen_first_RecursionError_n=49995;frozen_ok_n=49994;v2_on_n*=returned
+  CR:50000:1:egcd  py=3.14.4;lim=50000;pad=1;entry=egcd;frozen_first_RecursionError_n=49994;frozen_ok_n=49993;v2_on_n*=returned
+  CR:50000:1:rule  py=3.14.4;lim=50000;pad=1;entry=rule;frozen_first_RecursionError_n=49994;frozen_ok_n=49993;v2_on_n*=returned
+  CR:50000:37:egcd  py=3.14.4;lim=50000;pad=37;entry=egcd;frozen_first_RecursionError_n=49958;frozen_ok_n=49957;v2_on_n*=returned
+  CR:50000:37:rule  py=3.14.4;lim=50000;pad=37;entry=rule;frozen_first_RecursionError_n=49958;frozen_ok_n=49957;v2_on_n*=returned
+  CR:50000:100:egcd  py=3.14.4;lim=50000;pad=100;entry=egcd;frozen_first_RecursionError_n=49895;frozen_ok_n=49894;v2_on_n*=returned
+  CR:50000:100:rule  py=3.14.4;lim=50000;pad=100;entry=rule;frozen_first_RecursionError_n=49895;frozen_ok_n=49894;v2_on_n*=returned
+  CR:50000:500:egcd  py=3.14.4;lim=50000;pad=500;entry=egcd;frozen_first_RecursionError_n=49495;frozen_ok_n=49494;v2_on_n*=returned
+  CR:50000:500:rule  py=3.14.4;lim=50000;pad=500;entry=rule;frozen_first_RecursionError_n=49495;frozen_ok_n=49494;v2_on_n*=returned
+  CR:20000:0:egcd  py=3.14.4;lim=20000;pad=0;entry=egcd;frozen_first_RecursionError_n=19995;frozen_ok_n=19994;v2_on_n*=returned
+  CR:20000:0:rule  py=3.14.4;lim=20000;pad=0;entry=rule;frozen_first_RecursionError_n=19995;frozen_ok_n=19994;v2_on_n*=returned
+  CR:20000:1:egcd  py=3.14.4;lim=20000;pad=1;entry=egcd;frozen_first_RecursionError_n=19994;frozen_ok_n=19993;v2_on_n*=returned
+  CR:20000:1:rule  py=3.14.4;lim=20000;pad=1;entry=rule;frozen_first_RecursionError_n=19994;frozen_ok_n=19993;v2_on_n*=returned
+  CR:20000:37:egcd  py=3.14.4;lim=20000;pad=37;entry=egcd;frozen_first_RecursionError_n=19958;frozen_ok_n=19957;v2_on_n*=returned
+  CR:20000:37:rule  py=3.14.4;lim=20000;pad=37;entry=rule;frozen_first_RecursionError_n=19958;frozen_ok_n=19957;v2_on_n*=returned
+  CR:20000:100:egcd  py=3.14.4;lim=20000;pad=100;entry=egcd;frozen_first_RecursionError_n=19895;frozen_ok_n=19894;v2_on_n*=returned
+  CR:20000:100:rule  py=3.14.4;lim=20000;pad=100;entry=rule;frozen_first_RecursionError_n=19895;frozen_ok_n=19894;v2_on_n*=returned
+  CR:20000:500:egcd  py=3.14.4;lim=20000;pad=500;entry=egcd;frozen_first_RecursionError_n=19495;frozen_ok_n=19494;v2_on_n*=returned
+  CR:20000:500:rule  py=3.14.4;lim=20000;pad=500;entry=rule;frozen_first_RecursionError_n=19495;frozen_ok_n=19494;v2_on_n*=returned
+  CR:5000:0:egcd  py=3.14.4;lim=5000;pad=0;entry=egcd;frozen_first_RecursionError_n=4995;frozen_ok_n=4994;v2_on_n*=returned
+  CR:5000:0:rule  py=3.14.4;lim=5000;pad=0;entry=rule;frozen_first_RecursionError_n=4995;frozen_ok_n=4994;v2_on_n*=returned
+  CR:5000:1:egcd  py=3.14.4;lim=5000;pad=1;entry=egcd;frozen_first_RecursionError_n=4994;frozen_ok_n=4993;v2_on_n*=returned
+  CR:5000:1:rule  py=3.14.4;lim=5000;pad=1;entry=rule;frozen_first_RecursionError_n=4994;frozen_ok_n=4993;v2_on_n*=returned
+  CR:5000:37:egcd  py=3.14.4;lim=5000;pad=37;entry=egcd;frozen_first_RecursionError_n=4958;frozen_ok_n=4957;v2_on_n*=returned
+  CR:5000:37:rule  py=3.14.4;lim=5000;pad=37;entry=rule;frozen_first_RecursionError_n=4958;frozen_ok_n=4957;v2_on_n*=returned
+  CR:5000:100:egcd  py=3.14.4;lim=5000;pad=100;entry=egcd;frozen_first_RecursionError_n=4895;frozen_ok_n=4894;v2_on_n*=returned
+  CR:5000:100:rule  py=3.14.4;lim=5000;pad=100;entry=rule;frozen_first_RecursionError_n=4895;frozen_ok_n=4894;v2_on_n*=returned
+  CR:5000:500:egcd  py=3.14.4;lim=5000;pad=500;entry=egcd;frozen_first_RecursionError_n=4495;frozen_ok_n=4494;v2_on_n*=returned
+  CR:5000:500:rule  py=3.14.4;lim=5000;pad=500;entry=rule;frozen_first_RecursionError_n=4495;frozen_ok_n=4494;v2_on_n*=returned
+  CR:2000:0:egcd  py=3.14.4;lim=2000;pad=0;entry=egcd;frozen_first_RecursionError_n=1995;frozen_ok_n=1994;v2_on_n*=returned
+  CR:2000:0:rule  py=3.14.4;lim=2000;pad=0;entry=rule;frozen_first_RecursionError_n=1995;frozen_ok_n=1994;v2_on_n*=returned
+  CR:2000:1:egcd  py=3.14.4;lim=2000;pad=1;entry=egcd;frozen_first_RecursionError_n=1994;frozen_ok_n=1993;v2_on_n*=returned
+  CR:2000:1:rule  py=3.14.4;lim=2000;pad=1;entry=rule;frozen_first_RecursionError_n=1994;frozen_ok_n=1993;v2_on_n*=returned
+  CR:2000:37:egcd  py=3.14.4;lim=2000;pad=37;entry=egcd;frozen_first_RecursionError_n=1958;frozen_ok_n=1957;v2_on_n*=returned
+  CR:2000:37:rule  py=3.14.4;lim=2000;pad=37;entry=rule;frozen_first_RecursionError_n=1958;frozen_ok_n=1957;v2_on_n*=returned
+  CR:2000:100:egcd  py=3.14.4;lim=2000;pad=100;entry=egcd;frozen_first_RecursionError_n=1895;frozen_ok_n=1894;v2_on_n*=returned
+  CR:2000:100:rule  py=3.14.4;lim=2000;pad=100;entry=rule;frozen_first_RecursionError_n=1895;frozen_ok_n=1894;v2_on_n*=returned
+  CR:2000:500:egcd  py=3.14.4;lim=2000;pad=500;entry=egcd;frozen_first_RecursionError_n=1495;frozen_ok_n=1494;v2_on_n*=returned
+  CR:2000:500:rule  py=3.14.4;lim=2000;pad=500;entry=rule;frozen_first_RecursionError_n=1495;frozen_ok_n=1494;v2_on_n*=returned
+  CR:1500:0:egcd  py=3.14.4;lim=1500;pad=0;entry=egcd;frozen_first_RecursionError_n=1495;frozen_ok_n=1494;v2_on_n*=returned
+  CR:1500:0:rule  py=3.14.4;lim=1500;pad=0;entry=rule;frozen_first_RecursionError_n=1495;frozen_ok_n=1494;v2_on_n*=returned
+  CR:1500:1:egcd  py=3.14.4;lim=1500;pad=1;entry=egcd;frozen_first_RecursionError_n=1494;frozen_ok_n=1493;v2_on_n*=returned
+  CR:1500:1:rule  py=3.14.4;lim=1500;pad=1;entry=rule;frozen_first_RecursionError_n=1494;frozen_ok_n=1493;v2_on_n*=returned
+  CR:1500:37:egcd  py=3.14.4;lim=1500;pad=37;entry=egcd;frozen_first_RecursionError_n=1458;frozen_ok_n=1457;v2_on_n*=returned
+  CR:1500:37:rule  py=3.14.4;lim=1500;pad=37;entry=rule;frozen_first_RecursionError_n=1458;frozen_ok_n=1457;v2_on_n*=returned
+  CR:1500:100:egcd  py=3.14.4;lim=1500;pad=100;entry=egcd;frozen_first_RecursionError_n=1395;frozen_ok_n=1394;v2_on_n*=returned
+  CR:1500:100:rule  py=3.14.4;lim=1500;pad=100;entry=rule;frozen_first_RecursionError_n=1395;frozen_ok_n=1394;v2_on_n*=returned
+  CR:1500:500:egcd  py=3.14.4;lim=1500;pad=500;entry=egcd;frozen_first_RecursionError_n=995;frozen_ok_n=994;v2_on_n*=returned
+  CR:1500:500:rule  py=3.14.4;lim=1500;pad=500;entry=rule;frozen_first_RecursionError_n=995;frozen_ok_n=994;v2_on_n*=returned
+  CR:1000:0:egcd  py=3.14.4;lim=1000;pad=0;entry=egcd;frozen_first_RecursionError_n=995;frozen_ok_n=994;v2_on_n*=returned
+  CR:1000:0:rule  py=3.14.4;lim=1000;pad=0;entry=rule;frozen_first_RecursionError_n=995;frozen_ok_n=994;v2_on_n*=returned
+  CR:1000:1:egcd  py=3.14.4;lim=1000;pad=1;entry=egcd;frozen_first_RecursionError_n=994;frozen_ok_n=993;v2_on_n*=returned
+  CR:1000:1:rule  py=3.14.4;lim=1000;pad=1;entry=rule;frozen_first_RecursionError_n=994;frozen_ok_n=993;v2_on_n*=returned
+  CR:1000:37:egcd  py=3.14.4;lim=1000;pad=37;entry=egcd;frozen_first_RecursionError_n=958;frozen_ok_n=957;v2_on_n*=returned
+  CR:1000:37:rule  py=3.14.4;lim=1000;pad=37;entry=rule;frozen_first_RecursionError_n=958;frozen_ok_n=957;v2_on_n*=returned
+  CR:1000:100:egcd  py=3.14.4;lim=1000;pad=100;entry=egcd;frozen_first_RecursionError_n=895;frozen_ok_n=894;v2_on_n*=returned
+  CR:1000:100:rule  py=3.14.4;lim=1000;pad=100;entry=rule;frozen_first_RecursionError_n=895;frozen_ok_n=894;v2_on_n*=returned
+  CR:1000:500:egcd  py=3.14.4;lim=1000;pad=500;entry=egcd;frozen_first_RecursionError_n=495;frozen_ok_n=494;v2_on_n*=returned
+  CR:1000:500:rule  py=3.14.4;lim=1000;pad=500;entry=rule;frozen_first_RecursionError_n=495;frozen_ok_n=494;v2_on_n*=returned
+CS default-limit scan: frozen raises at 42 of 81 n values; first n=999; v2 returned on all, ref_ok 81/81
+VERDICT ALL-PASS (TEST)
+plan 136 tasks; finished 136
+gate: q093 eq rc=0 sha=995cd08d5a48cee1438e2241a6f1e75bfa4a00a1eb514325502d17b3afbc0f9c q093 long rc=0 sha=c0be56f6dbffaffc4d629c304d6f32033ba0b4fbf31556133f00ef3f4a1a0ba3 (Opus long.out c0be56f6...) long: byte-identical to Opus long.out E0 rc=0 #end E0:edge rows=16 fail=0 CS rc=0 #end CS:pilot rows=21 fail=0 
+label TEST; nothing here is PROOF

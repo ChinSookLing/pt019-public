@@ -1,0 +1,14 @@
+TEST references SHA256 4/4
+TEST witness61.py syntax only, generated speed lists = 0
+TEST offsets [(1, 3), (-1, 2), (-3, -2), (4, 8)] span 11 < q
+TEST bounds valid on 0 < 1/N <= 1/13 by coefficient monotonicity
+TEST adjacent bad upper coefficient 127/128 < 1
+TEST b margin at adverse bound 29/4992 > 0
+TEST child lower coefficient 439/384 > 13/12
+TEST centered lower coefficient 157/128 > 13/11
+TEST h lower bound 1/6 > 1/12
+TEST (A), budget, (B) both sides and r=s, L=2
+TEST common divisor determinant and difference perturbation
+TEST digit shifts and both endpoint signs
+TEST three-center sum, common numerator, error cancellation, common lambda
+TEST exact identities only. No new samples, child windows or h trials.

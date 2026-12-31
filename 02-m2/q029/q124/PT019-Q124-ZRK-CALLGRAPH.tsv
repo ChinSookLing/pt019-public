@@ -1,0 +1,234 @@
+# lane	function	def_line	static(read/load/no)	class	natural_calls	directed_calls	per-run natural calls	static callees
+cl6	f5:f5int.F3	29	read	natural	863	899	nat6_chain49=25 nat6_chain49s=26 nat6_edge=0 nat6_zr7=812	f5:f5int.S3,f5:f5int.alpha_step,f5:f5int.dist,f5:f5int.ok,f5:f5int.v5
+cl6	f5:f5int.F5int	82	read	natural	2182	2158	nat6_chain49=106 nat6_chain49s=120 nat6_edge=313 nat6_zr7=1643	f5:f5int.F3,f5:f5int.S3,f5:f5int.U3,f5:f5int.alpha_step
+cl6	f5:f5int.Nof	46	read	natural	1891	1226	nat6_chain49=95 nat6_chain49s=114 nat6_edge=630 nat6_zr7=1052	
+cl6	f5:f5int.S3	19	read	natural	295	1268	nat6_chain49=18 nat6_chain49s=19 nat6_edge=0 nat6_zr7=258	f5:f5int.dist
+cl6	f5:f5int.U3	51	read	natural	641	417	nat6_chain49=33 nat6_chain49s=40 nat6_edge=210 nat6_zr7=358	f5:f5int.Nof,f5:f5int.deg,f5:f5int.dist,f5:f5int.in_arc,f5:f5int.ok,f5:f5int.v5
+cl6	f5:f5int.alpha_step	24	read	natural	312	2405	nat6_chain49=13 nat6_chain49s=14 nat6_edge=0 nat6_zr7=285	f5:f5int.ok
+cl6	f5:f5int.deg	47	read	natural	625	421	nat6_chain49=31 nat6_chain49s=37 nat6_edge=210 nat6_zr7=347	f5:f5int.Nof
+cl6	f5:f5int.dist	13	read	natural	11634	20367	nat6_chain49=501 nat6_chain49s=596 nat6_edge=2697 nat6_zr7=7840	
+cl6	f5:f5int.in_arc	48	read	natural	194	164	nat6_chain49=17 nat6_chain49s=21 nat6_edge=0 nat6_zr7=156	
+cl6	f5:f5int.line	100	no	static-unreachable	0	0	nat6_chain49=0 nat6_chain49s=0 nat6_edge=0 nat6_zr7=0	f5:f5int.F5int
+cl6	f5:f5int.ok	18	read	natural	3516	6210	nat6_chain49=146 nat6_chain49s=174 nat6_edge=759 nat6_zr7=2437	f5:f5int.dist
+cl6	f5:f5int.tally	105	no	static-unreachable	0	0	nat6_chain49=0 nat6_chain49s=0 nat6_edge=0 nat6_zr7=0	f5:f5int.F5int
+cl6	f5:f5int.v5	14	read	natural	858	2813	nat6_chain49=37 nat6_chain49s=44 nat6_edge=210 nat6_zr7=567	
+cl6	q052:b14_rank2_boundary_v12.analyze_omega_2d	329	no	static-unreachable	0	0	nat6_chain49=0 nat6_chain49s=0 nat6_edge=0 nat6_zr7=0	q052:b14_rank2_boundary_v12.analyze_omega_2d.dfs,q052:b14_rank2_boundary_v12.b3_0d_congruence_check,q052:b14_rank2_boundary_v12.b3_1d_shear_segment,q052:b14_rank2_boundary_v12.clip_poly_halfplane,q052:b14_rank2_boundary_v12.exact_lp_max_eta,q052:b14_rank2_boundary_v12.poly_dim,q052:b14_rank2_boundary_v12.poly_endpoints_1d
+cl6	q052:b14_rank2_boundary_v12.analyze_omega_2d.dfs	337	no	static-unreachable	0	0	nat6_chain49=0 nat6_chain49s=0 nat6_edge=0 nat6_zr7=0	q052:b14_rank2_boundary_v12.clip_poly_halfplane
+cl6	q052:b14_rank2_boundary_v12.apply_shear_matrix	132	no	static-unreachable	0	0	nat6_chain49=0 nat6_chain49s=0 nat6_edge=0 nat6_zr7=0	
+cl6	q052:b14_rank2_boundary_v12.b3_0d_bezout_readout	313	no	static-unreachable	0	0	nat6_chain49=0 nat6_chain49s=0 nat6_edge=0 nat6_zr7=0	q052:b14_rank2_boundary_v12.xgcd
+cl6	q052:b14_rank2_boundary_v12.b3_0d_congruence_check	292	no	static-unreachable	0	0	nat6_chain49=0 nat6_chain49s=0 nat6_edge=0 nat6_zr7=0	
+cl6	q052:b14_rank2_boundary_v12.b3_1d_g2_classes	186	no	static-unreachable	0	0	nat6_chain49=0 nat6_chain49s=0 nat6_edge=0 nat6_zr7=0	
+cl6	q052:b14_rank2_boundary_v12.b3_1d_readout	217	no	static-unreachable	0	0	nat6_chain49=0 nat6_chain49s=0 nat6_edge=0 nat6_zr7=0	
+cl6	q052:b14_rank2_boundary_v12.b3_1d_shear_segment	139	no	static-unreachable	0	0	nat6_chain49=0 nat6_chain49s=0 nat6_edge=0 nat6_zr7=0	q052:b14_rank2_boundary_v12.apply_shear_matrix,q052:b14_rank2_boundary_v12.xgcd
+cl6	q052:b14_rank2_boundary_v12.clip_poly_halfplane	35	no	static-unreachable	0	0	nat6_chain49=0 nat6_chain49s=0 nat6_edge=0 nat6_zr7=0	
+cl6	q052:b14_rank2_boundary_v12.exact_lp_max_eta	96	no	static-unreachable	0	0	nat6_chain49=0 nat6_chain49s=0 nat6_edge=0 nat6_zr7=0	
+cl6	q052:b14_rank2_boundary_v12.fold	25	no	static-unreachable	0	0	nat6_chain49=0 nat6_chain49s=0 nat6_edge=0 nat6_zr7=0	
+cl6	q052:b14_rank2_boundary_v12.ok_int	30	no	static-unreachable	0	0	nat6_chain49=0 nat6_chain49s=0 nat6_edge=0 nat6_zr7=0	q052:b14_rank2_boundary_v12.fold
+cl6	q052:b14_rank2_boundary_v12.poly_dim	76	no	static-unreachable	0	0	nat6_chain49=0 nat6_chain49s=0 nat6_edge=0 nat6_zr7=0	
+cl6	q052:b14_rank2_boundary_v12.poly_endpoints_1d	91	no	static-unreachable	0	0	nat6_chain49=0 nat6_chain49s=0 nat6_edge=0 nat6_zr7=0	
+cl6	q052:b14_rank2_boundary_v12.selftest	390	no	static-unreachable	0	0	nat6_chain49=0 nat6_chain49s=0 nat6_edge=0 nat6_zr7=0	q052:b14_rank2_boundary_v12.analyze_omega_2d,q052:b14_rank2_boundary_v12.b3_0d_bezout_readout,q052:b14_rank2_boundary_v12.b3_0d_congruence_check,q052:b14_rank2_boundary_v12.b3_1d_g2_classes,q052:b14_rank2_boundary_v12.b3_1d_readout,q052:b14_rank2_boundary_v12.b3_1d_shear_segment,q052:b14_rank2_boundary_v12.ok_int
+cl6	q052:b14_rank2_boundary_v12.xgcd	17	no	static-unreachable	0	0	nat6_chain49=0 nat6_chain49s=0 nat6_edge=0 nat6_zr7=0	
+cl6	q052:chain6.A_sorted	315	no	static-unreachable	0	0	nat6_chain49=0 nat6_chain49s=0 nat6_edge=0 nat6_zr7=0	
+cl6	q052:chain6.certify2	77	no	static-unreachable	0	0	nat6_chain49=0 nat6_chain49s=0 nat6_edge=0 nat6_zr7=0	q052:chain6.f5_time,q052:chain6.nrm,q052:m2_first.lr2sq_time,q052:m2_first.ok_closed,q052:m2_first.witness,q052:umn.construct
+cl6	q052:chain6.chain	196	no	static-unreachable	0	0	nat6_chain49=0 nat6_chain49s=0 nat6_edge=0 nat6_zr7=0	q052:chain6.certify2,q052:chain6.k_C2,q052:chain6.reduced_relations,q052:chain6.solve,q052:chain6.umn_r,q052:chain6.zr_readout,q052:m2_first.int_kernel,q052:m2_first.ok_closed,q052:m2_first.rank_exact
+cl6	q052:chain6.dot	32	read	natural	30119	0	nat6_chain49=922 nat6_chain49s=928 nat6_edge=0 nat6_zr7=28269	
+cl6	q052:chain6.e0	280	no	static-unreachable	0	0	nat6_chain49=0 nat6_chain49s=0 nat6_edge=0 nat6_zr7=0	q052:chain6.e0_lift,q052:m2_first.entry,q052:m2_first.lifts
+cl6	q052:chain6.e0_lift	59	no	static-unreachable	0	0	nat6_chain49=0 nat6_chain49s=0 nat6_edge=0 nat6_zr7=0	q052:chain6.dot,q052:chain6.folded_relation
+cl6	q052:chain6.edge	292	no	static-unreachable	0	0	nat6_chain49=0 nat6_chain49s=0 nat6_edge=0 nat6_zr7=0	q052:chain6.A_sorted,q052:chain6.certify2,q052:m2_first.rank_exact
+cl6	q052:chain6.ext_unit	150	no	static-unreachable	0	0	nat6_chain49=0 nat6_chain49s=0 nat6_edge=0 nat6_zr7=0	q052:chain6.dot
+cl6	q052:chain6.f5_time	73	no	static-unreachable	0	0	nat6_chain49=0 nat6_chain49s=0 nat6_edge=0 nat6_zr7=0	q052:umn.lrc_time
+cl6	q052:chain6.folded_relation	52	no	static-unreachable	0	0	nat6_chain49=0 nat6_chain49s=0 nat6_edge=0 nat6_zr7=0	q052:chain6.dot,q052:tfn_sr.fold
+cl6	q052:chain6.handle	226	no	static-unreachable	0	0	nat6_chain49=0 nat6_chain49s=0 nat6_edge=0 nat6_zr7=0	q052:chain6.certify2,q052:chain6.chain,q052:chain6.solve,q052:m2_first.basis_rows,q052:m2_first.int_kernel,q052:m2_first.ok_closed
+cl6	q052:chain6.k_C2	121	no	static-unreachable	0	0	nat6_chain49=0 nat6_chain49s=0 nat6_edge=0 nat6_zr7=0	
+cl6	q052:chain6.nrm	29	no	static-unreachable	0	0	nat6_chain49=0 nat6_chain49s=0 nat6_edge=0 nat6_zr7=0	
+cl6	q052:chain6.reduced_relations	135	no	static-unreachable	0	0	nat6_chain49=0 nat6_chain49s=0 nat6_edge=0 nat6_zr7=0	q052:chain6.dot,q052:m2_first.int_kernel
+cl6	q052:chain6.sample	248	no	static-unreachable	0	0	nat6_chain49=0 nat6_chain49s=0 nat6_edge=0 nat6_zr7=0	q052:chain6.dot,q052:chain6.e0_lift,q052:chain6.handle,q052:m2_first.d_all_fail,q052:m2_first.entry,q052:m2_first.lifts,q052:m2_first.rank_exact
+cl6	q052:chain6.solve	34	no	static-unreachable	0	0	nat6_chain49=0 nat6_chain49s=0 nat6_edge=0 nat6_zr7=0	q052:chain6.dot
+cl6	q052:chain6.umn_r	91	no	static-unreachable	0	0	nat6_chain49=0 nat6_chain49s=0 nat6_edge=0 nat6_zr7=0	q052:chain6.dot,q052:chain6.f5_time,q052:chain6.nrm,q052:chain6.umn_r.coords,q052:m2_first.int_kernel,q052:m2_first.rank_exact
+cl6	q052:chain6.umn_r.coords	95	no	static-unreachable	0	0	nat6_chain49=0 nat6_chain49s=0 nat6_edge=0 nat6_zr7=0	
+cl6	q052:chain6.zr_readout	162	no	static-unreachable	0	0	nat6_chain49=0 nat6_chain49s=0 nat6_edge=0 nat6_zr7=0	q052:chain6.dot,q052:chain6.ext_unit,q052:m2_first.rank_exact
+cl6	q052:chain6.zr_stress	318	no	static-unreachable	0	0	nat6_chain49=0 nat6_chain49s=0 nat6_edge=0 nat6_zr7=0	q052:chain6.dot,q052:chain6.f5_time,q052:chain6.reduced_relations,q052:chain6.umn_r,q052:chain6.zr_readout,q052:m2_first.ok_closed,q052:m2_first.rank_exact,q052:umn.construct
+cl6	q052:m2_first.basis_rows	118	read	natural	96	0	nat6_chain49=48 nat6_chain49s=48 nat6_edge=0 nat6_zr7=0	q052:m2_first.rank_exact
+cl6	q052:m2_first.classify	221	no	static-unreachable	0	0	nat6_chain49=0 nat6_chain49s=0 nat6_edge=0 nat6_zr7=0	q052:m2_first.d_all_fail,q052:m2_first.entry,q052:m2_first.lifts,q052:m2_first.rank_exact
+cl6	q052:m2_first.d_all_fail	72	read	natural	2012	0	nat6_chain49=1006 nat6_chain49s=1006 nat6_edge=0 nat6_zr7=0	q052:m2_first.mu
+cl6	q052:m2_first.entry	47	read	natural	4470	0	nat6_chain49=2235 nat6_chain49s=2235 nat6_edge=0 nat6_zr7=0	q052:tfn_sr.fold,q052:tfn_sr.has_relation
+cl6	q052:m2_first.int_kernel	127	read	natural	4060	0	nat6_chain49=233 nat6_chain49s=264 nat6_edge=0 nat6_zr7=3563	
+cl6	q052:m2_first.lifts	102	read	natural	3044	0	nat6_chain49=1522 nat6_chain49s=1522 nat6_edge=0 nat6_zr7=0	
+cl6	q052:m2_first.lr2sq_time	176	read	natural	213	0	nat6_chain49=16 nat6_chain49s=28 nat6_edge=169 nat6_zr7=0	q052:m2_first.sgn
+cl6	q052:m2_first.minors_gcd	163	no	static-unreachable	0	0	nat6_chain49=0 nat6_chain49s=0 nat6_edge=0 nat6_zr7=0	
+cl6	q052:m2_first.mu	59	read	natural	20120	0	nat6_chain49=10060 nat6_chain49s=10060 nat6_edge=0 nat6_zr7=0	
+cl6	q052:m2_first.ok_closed	197	read	natural	1138	0	nat6_chain49=168 nat6_chain49s=168 nat6_edge=313 nat6_zr7=489	
+cl6	q052:m2_first.piece	261	no	static-unreachable	0	0	nat6_chain49=0 nat6_chain49s=0 nat6_edge=0 nat6_zr7=0	q052:b14_rank2_boundary_v12.analyze_omega_2d,q052:m2_first.basis_rows,q052:m2_first.classify,q052:m2_first.int_kernel,q052:m2_first.lr2sq_time,q052:m2_first.minors_gcd,q052:m2_first.ok_closed,q052:m2_first.strict_cnt,q052:m2_first.witness
+cl6	q052:m2_first.rank_exact	82	read	natural	23783	0	nat6_chain49=4005 nat6_chain49s=4016 nat6_edge=20 nat6_zr7=15742	
+cl6	q052:m2_first.scan	235	no	static-unreachable	0	0	nat6_chain49=0 nat6_chain49s=0 nat6_edge=0 nat6_zr7=0	q052:m2_first.classify
+cl6	q052:m2_first.sgn	172	read	natural	426	0	nat6_chain49=32 nat6_chain49s=56 nat6_edge=338 nat6_zr7=0	
+cl6	q052:m2_first.strict_cnt	201	no	static-unreachable	0	0	nat6_chain49=0 nat6_chain49s=0 nat6_edge=0 nat6_zr7=0	
+cl6	q052:m2_first.witness	205	no	static-unreachable	0	0	nat6_chain49=0 nat6_chain49s=0 nat6_edge=0 nat6_zr7=0	q052:m2_first.ok_closed
+cl6	q052:tfn_sr.B	69	no	static-unreachable	0	0	nat6_chain49=0 nat6_chain49s=0 nat6_edge=0 nat6_zr7=0	
+cl6	q052:tfn_sr.fold	83	read	natural	37112	0	nat6_chain49=18556 nat6_chain49s=18556 nat6_edge=0 nat6_zr7=0	
+cl6	q052:tfn_sr.has_relation	89	read	natural	34068	0	nat6_chain49=17034 nat6_chain49s=17034 nat6_edge=0 nat6_zr7=0	q052:tfn_sr.has_relation.sums
+cl6	q052:tfn_sr.has_relation.sums	96	read	natural	67784	0	nat6_chain49=33892 nat6_chain49s=33892 nat6_edge=0 nat6_zr7=0	
+cl6	q052:tfn_sr.ilp_readout	121	no	static-unreachable	0	0	nat6_chain49=0 nat6_chain49s=0 nat6_edge=0 nat6_zr7=0	
+cl6	q052:tfn_sr.k_crude	52	no	static-unreachable	0	0	nat6_chain49=0 nat6_chain49s=0 nat6_edge=0 nat6_zr7=0	
+cl6	q052:tfn_sr.k_sharp	60	load	natural	4	0	nat6_chain49=1 nat6_chain49s=1 nat6_edge=1 nat6_zr7=1	q052:tfn_sr.r_bound
+cl6	q052:tfn_sr.load_solver	138	no	static-unreachable	0	0	nat6_chain49=0 nat6_chain49s=0 nat6_edge=0 nat6_zr7=0	
+cl6	q052:tfn_sr.main	179	no	static-unreachable	0	0	nat6_chain49=0 nat6_chain49s=0 nat6_edge=0 nat6_zr7=0	q052:tfn_sr.fold,q052:tfn_sr.has_relation,q052:tfn_sr.ilp_readout,q052:tfn_sr.k_crude,q052:tfn_sr.k_sharp,q052:tfn_sr.load_solver,q052:tfn_sr.node_bound,q052:tfn_sr.pair_report,q052:tfn_sr.r_bound,q052:tfn_sr.strict_witness
+cl6	q052:tfn_sr.node_bound	76	no	static-unreachable	0	0	nat6_chain49=0 nat6_chain49s=0 nat6_edge=0 nat6_zr7=0	q052:tfn_sr.B
+cl6	q052:tfn_sr.pair_report	154	no	static-unreachable	0	0	nat6_chain49=0 nat6_chain49s=0 nat6_edge=0 nat6_zr7=0	q052:tfn_sr.fold,q052:tfn_sr.has_relation,q052:tfn_sr.ilp_readout,q052:tfn_sr.strict_witness
+cl6	q052:tfn_sr.r_bound	47	load	natural	8	0	nat6_chain49=2 nat6_chain49s=2 nat6_edge=2 nat6_zr7=2	q052:tfn_sr.s_bound
+cl6	q052:tfn_sr.s_bound	42	load	natural	8	0	nat6_chain49=2 nat6_chain49s=2 nat6_edge=2 nat6_zr7=2	q052:tfn_sr.sin_up
+cl6	q052:tfn_sr.sin_up	37	load	natural	8	0	nat6_chain49=2 nat6_chain49s=2 nat6_edge=2 nat6_zr7=2	
+cl6	q052:tfn_sr.strict_witness	114	no	static-unreachable	0	0	nat6_chain49=0 nat6_chain49s=0 nat6_edge=0 nat6_zr7=0	
+cl6	q052:umn.construct	10	read	natural	1188	0	nat6_chain49=71 nat6_chain49s=84 nat6_edge=313 nat6_zr7=720	q052:umn.det
+cl6	q052:umn.det	9	read	natural	10692	0	nat6_chain49=639 nat6_chain49s=756 nat6_edge=2817 nat6_zr7=6480	
+cl6	q052:umn.lrc_time	28	no	static-unreachable	0	0	nat6_chain49=0 nat6_chain49s=0 nat6_edge=0 nat6_zr7=0	
+cl6	q052:umn.run	36	no	static-unreachable	0	0	nat6_chain49=0 nat6_chain49s=0 nat6_edge=0 nat6_zr7=0	q052:umn.construct,q052:umn.det,q052:umn.lrc_time
+cl6	q052:zrd4.chain_noscan	136	no	static-unreachable	0	0	nat6_chain49=0 nat6_chain49s=0 nat6_edge=0 nat6_zr7=0	q052:chain6.certify2,q052:chain6.solve,q052:chain6.umn_r,q052:chain6.zr_readout,q052:m2_first.int_kernel,q052:m2_first.ok_closed,q052:m2_first.rank_exact,q052:zrd4.failure_ok,q052:zrd4.relation_basis
+cl6	q052:zrd4.failure_ok	83	read	natural	662	0	nat6_chain49=22 nat6_chain49s=0 nat6_edge=0 nat6_zr7=640	q052:zrd4.n2
+cl6	q052:zrd4.gram_dets	35	read	natural	424	0	nat6_chain49=12 nat6_chain49s=12 nat6_edge=0 nat6_zr7=400	q052:zrd4.gso
+cl6	q052:zrd4.gso	25	read	natural	8862	0	nat6_chain49=254 nat6_chain49s=254 nat6_edge=0 nat6_zr7=8354	q052:chain6.dot
+cl6	q052:zrd4.is_lll	55	read	natural	424	0	nat6_chain49=12 nat6_chain49s=12 nat6_edge=0 nat6_zr7=400	q052:zrd4.gso
+cl6	q052:zrd4.lagrange	61	read	natural	447	0	nat6_chain49=23 nat6_chain49s=24 nat6_edge=0 nat6_zr7=400	q052:chain6.dot,q052:zrd4.n2
+cl6	q052:zrd4.lll	41	read	natural	424	0	nat6_chain49=12 nat6_chain49s=12 nat6_edge=0 nat6_zr7=400	q052:zrd4.gram_dets,q052:zrd4.gso
+cl6	q052:zrd4.mode_chain	161	no	static-unreachable	0	0	nat6_chain49=0 nat6_chain49s=0 nat6_edge=0 nat6_zr7=0	q052:chain6.dot,q052:chain6.handle,q052:m2_first.d_all_fail,q052:m2_first.entry,q052:m2_first.lifts,q052:m2_first.rank_exact,q052:zrd4.chain_noscan
+cl6	q052:zrd4.mode_const	184	no	static-unreachable	0	0	nat6_chain49=0 nat6_chain49s=0 nat6_edge=0 nat6_zr7=0	
+cl6	q052:zrd4.mode_lll	89	no	static-unreachable	0	0	nat6_chain49=0 nat6_chain49s=0 nat6_edge=0 nat6_zr7=0	q052:m2_first.int_kernel,q052:zrd4.gram_dets,q052:zrd4.is_lll,q052:zrd4.lll,q052:zrd4.n2
+cl6	q052:zrd4.mode_stress	112	no	static-unreachable	0	0	nat6_chain49=0 nat6_chain49s=0 nat6_edge=0 nat6_zr7=0	q052:chain6.dot,q052:chain6.umn_r,q052:chain6.zr_readout,q052:m2_first.ok_closed,q052:m2_first.rank_exact,q052:zrd4.failure_ok,q052:zrd4.relation_basis
+cl6	q052:zrd4.n2	22	read	natural	5872	0	nat6_chain49=301 nat6_chain49s=270 nat6_edge=0 nat6_zr7=5301	
+cl6	q052:zrd4.relation_basis	72	read	natural	871	0	nat6_chain49=35 nat6_chain49s=36 nat6_edge=0 nat6_zr7=800	q052:chain6.dot,q052:m2_first.int_kernel,q052:m2_first.rank_exact,q052:zrd4.is_lll,q052:zrd4.lagrange,q052:zrd4.lll
+cl7	f5:f5int.F3	29	read	directed-only	0	899	nat7_chain45=0 nat7_edge=0 nat7_stress=0	f5:f5int.S3,f5:f5int.alpha_step,f5:f5int.dist,f5:f5int.ok,f5:f5int.v5
+cl7	f5:f5int.F5int	82	read	directed-only	0	2158	nat7_chain45=0 nat7_edge=0 nat7_stress=0	f5:f5int.F3,f5:f5int.S3,f5:f5int.U3,f5:f5int.alpha_step
+cl7	f5:f5int.Nof	46	read	directed-only	0	1226	nat7_chain45=0 nat7_edge=0 nat7_stress=0	
+cl7	f5:f5int.S3	19	read	directed-only	0	1268	nat7_chain45=0 nat7_edge=0 nat7_stress=0	f5:f5int.dist
+cl7	f5:f5int.U3	51	read	directed-only	0	417	nat7_chain45=0 nat7_edge=0 nat7_stress=0	f5:f5int.Nof,f5:f5int.deg,f5:f5int.dist,f5:f5int.in_arc,f5:f5int.ok,f5:f5int.v5
+cl7	f5:f5int.alpha_step	24	read	directed-only	0	2405	nat7_chain45=0 nat7_edge=0 nat7_stress=0	f5:f5int.ok
+cl7	f5:f5int.deg	47	read	directed-only	0	421	nat7_chain45=0 nat7_edge=0 nat7_stress=0	f5:f5int.Nof
+cl7	f5:f5int.dist	13	read	directed-only	0	20367	nat7_chain45=0 nat7_edge=0 nat7_stress=0	
+cl7	f5:f5int.in_arc	48	read	directed-only	0	164	nat7_chain45=0 nat7_edge=0 nat7_stress=0	
+cl7	f5:f5int.line	100	no	static-unreachable	0	0	nat7_chain45=0 nat7_edge=0 nat7_stress=0	f5:f5int.F5int
+cl7	f5:f5int.ok	18	read	directed-only	0	6210	nat7_chain45=0 nat7_edge=0 nat7_stress=0	f5:f5int.dist
+cl7	f5:f5int.tally	105	no	static-unreachable	0	0	nat7_chain45=0 nat7_edge=0 nat7_stress=0	f5:f5int.F5int
+cl7	f5:f5int.v5	14	read	directed-only	0	2813	nat7_chain45=0 nat7_edge=0 nat7_stress=0	
+cl7	q058:b14_rank2_boundary_v12.analyze_omega_2d	329	no	static-unreachable	0	0	nat7_chain45=0 nat7_edge=0 nat7_stress=0	q058:b14_rank2_boundary_v12.analyze_omega_2d.dfs,q058:b14_rank2_boundary_v12.b3_0d_congruence_check,q058:b14_rank2_boundary_v12.b3_1d_shear_segment,q058:b14_rank2_boundary_v12.clip_poly_halfplane,q058:b14_rank2_boundary_v12.exact_lp_max_eta,q058:b14_rank2_boundary_v12.poly_dim,q058:b14_rank2_boundary_v12.poly_endpoints_1d
+cl7	q058:b14_rank2_boundary_v12.analyze_omega_2d.dfs	337	no	static-unreachable	0	0	nat7_chain45=0 nat7_edge=0 nat7_stress=0	q058:b14_rank2_boundary_v12.clip_poly_halfplane
+cl7	q058:b14_rank2_boundary_v12.apply_shear_matrix	132	no	static-unreachable	0	0	nat7_chain45=0 nat7_edge=0 nat7_stress=0	
+cl7	q058:b14_rank2_boundary_v12.b3_0d_bezout_readout	313	no	static-unreachable	0	0	nat7_chain45=0 nat7_edge=0 nat7_stress=0	q058:b14_rank2_boundary_v12.xgcd
+cl7	q058:b14_rank2_boundary_v12.b3_0d_congruence_check	292	no	static-unreachable	0	0	nat7_chain45=0 nat7_edge=0 nat7_stress=0	
+cl7	q058:b14_rank2_boundary_v12.b3_1d_g2_classes	186	no	static-unreachable	0	0	nat7_chain45=0 nat7_edge=0 nat7_stress=0	
+cl7	q058:b14_rank2_boundary_v12.b3_1d_readout	217	no	static-unreachable	0	0	nat7_chain45=0 nat7_edge=0 nat7_stress=0	
+cl7	q058:b14_rank2_boundary_v12.b3_1d_shear_segment	139	no	static-unreachable	0	0	nat7_chain45=0 nat7_edge=0 nat7_stress=0	q058:b14_rank2_boundary_v12.apply_shear_matrix,q058:b14_rank2_boundary_v12.xgcd
+cl7	q058:b14_rank2_boundary_v12.clip_poly_halfplane	35	no	static-unreachable	0	0	nat7_chain45=0 nat7_edge=0 nat7_stress=0	
+cl7	q058:b14_rank2_boundary_v12.exact_lp_max_eta	96	no	static-unreachable	0	0	nat7_chain45=0 nat7_edge=0 nat7_stress=0	
+cl7	q058:b14_rank2_boundary_v12.fold	25	no	static-unreachable	0	0	nat7_chain45=0 nat7_edge=0 nat7_stress=0	
+cl7	q058:b14_rank2_boundary_v12.ok_int	30	no	static-unreachable	0	0	nat7_chain45=0 nat7_edge=0 nat7_stress=0	q058:b14_rank2_boundary_v12.fold
+cl7	q058:b14_rank2_boundary_v12.poly_dim	76	no	static-unreachable	0	0	nat7_chain45=0 nat7_edge=0 nat7_stress=0	
+cl7	q058:b14_rank2_boundary_v12.poly_endpoints_1d	91	no	static-unreachable	0	0	nat7_chain45=0 nat7_edge=0 nat7_stress=0	
+cl7	q058:b14_rank2_boundary_v12.selftest	390	no	static-unreachable	0	0	nat7_chain45=0 nat7_edge=0 nat7_stress=0	q058:b14_rank2_boundary_v12.analyze_omega_2d,q058:b14_rank2_boundary_v12.b3_0d_bezout_readout,q058:b14_rank2_boundary_v12.b3_0d_congruence_check,q058:b14_rank2_boundary_v12.b3_1d_g2_classes,q058:b14_rank2_boundary_v12.b3_1d_readout,q058:b14_rank2_boundary_v12.b3_1d_shear_segment,q058:b14_rank2_boundary_v12.ok_int
+cl7	q058:b14_rank2_boundary_v12.xgcd	17	no	static-unreachable	0	0	nat7_chain45=0 nat7_edge=0 nat7_stress=0	
+cl7	q058:chain6.A_sorted	315	no	static-unreachable	0	0	nat7_chain45=0 nat7_edge=0 nat7_stress=0	
+cl7	q058:chain6.certify2	77	no	static-unreachable	0	0	nat7_chain45=0 nat7_edge=0 nat7_stress=0	q058:chain6.f5_time,q058:chain6.nrm,q058:m2_first.lr2sq_time,q058:m2_first.ok_closed,q058:m2_first.witness,q058:umn.construct
+cl7	q058:chain6.chain	196	no	static-unreachable	0	0	nat7_chain45=0 nat7_edge=0 nat7_stress=0	q058:chain6.certify2,q058:chain6.k_C2,q058:chain6.reduced_relations,q058:chain6.solve,q058:chain6.umn_r,q058:chain6.zr_readout,q058:m2_first.int_kernel,q058:m2_first.ok_closed,q058:m2_first.rank_exact
+cl7	q058:chain6.dot	32	read	natural	178346	1705512	nat7_chain45=19835 nat7_edge=0 nat7_stress=158511	
+cl7	q058:chain6.e0	280	no	static-unreachable	0	0	nat7_chain45=0 nat7_edge=0 nat7_stress=0	q058:chain6.e0_lift,q058:m2_first.entry,q058:m2_first.lifts
+cl7	q058:chain6.e0_lift	59	no	static-unreachable	0	0	nat7_chain45=0 nat7_edge=0 nat7_stress=0	q058:chain6.dot,q058:chain6.folded_relation
+cl7	q058:chain6.edge	292	no	static-unreachable	0	0	nat7_chain45=0 nat7_edge=0 nat7_stress=0	q058:chain6.A_sorted,q058:chain6.certify2,q058:m2_first.rank_exact
+cl7	q058:chain6.ext_unit	150	read	natural	312	1375	nat7_chain45=2 nat7_edge=0 nat7_stress=310	q058:chain6.dot
+cl7	q058:chain6.f5_time	73	no	static-unreachable	0	0	nat7_chain45=0 nat7_edge=0 nat7_stress=0	q058:umn.lrc_time
+cl7	q058:chain6.folded_relation	52	no	static-unreachable	0	0	nat7_chain45=0 nat7_edge=0 nat7_stress=0	q058:chain6.dot,q058:tfn_sr.fold
+cl7	q058:chain6.handle	226	no	static-unreachable	0	0	nat7_chain45=0 nat7_edge=0 nat7_stress=0	q058:chain6.certify2,q058:chain6.chain,q058:chain6.solve,q058:m2_first.basis_rows,q058:m2_first.int_kernel,q058:m2_first.ok_closed
+cl7	q058:chain6.k_C2	121	no	static-unreachable	0	0	nat7_chain45=0 nat7_edge=0 nat7_stress=0	
+cl7	q058:chain6.nrm	29	no	static-unreachable	0	0	nat7_chain45=0 nat7_edge=0 nat7_stress=0	
+cl7	q058:chain6.reduced_relations	135	no	static-unreachable	0	0	nat7_chain45=0 nat7_edge=0 nat7_stress=0	q058:chain6.dot,q058:m2_first.int_kernel
+cl7	q058:chain6.sample	248	no	static-unreachable	0	0	nat7_chain45=0 nat7_edge=0 nat7_stress=0	q058:chain6.dot,q058:chain6.e0_lift,q058:chain6.handle,q058:m2_first.d_all_fail,q058:m2_first.entry,q058:m2_first.lifts,q058:m2_first.rank_exact
+cl7	q058:chain6.solve	34	read	natural	70	0	nat7_chain45=70 nat7_edge=0 nat7_stress=0	q058:chain6.dot
+cl7	q058:chain6.umn_r	91	no	static-unreachable	0	0	nat7_chain45=0 nat7_edge=0 nat7_stress=0	q058:chain6.dot,q058:chain6.f5_time,q058:chain6.nrm,q058:chain6.umn_r.coords,q058:m2_first.int_kernel,q058:m2_first.rank_exact
+cl7	q058:chain6.umn_r.coords	95	no	static-unreachable	0	0	nat7_chain45=0 nat7_edge=0 nat7_stress=0	
+cl7	q058:chain6.zr_readout	162	read	natural	948	2159	nat7_chain45=48 nat7_edge=0 nat7_stress=900	q058:chain6.dot,q058:chain6.ext_unit,q058:m2_first.rank_exact
+cl7	q058:chain6.zr_stress	318	no	static-unreachable	0	0	nat7_chain45=0 nat7_edge=0 nat7_stress=0	q058:chain6.dot,q058:chain6.f5_time,q058:chain6.reduced_relations,q058:chain6.umn_r,q058:chain6.zr_readout,q058:m2_first.ok_closed,q058:m2_first.rank_exact,q058:umn.construct
+cl7	q058:chain7.chain	92	no	static-unreachable	0	0	nat7_chain45=0 nat7_edge=0 nat7_stress=0	q058:chain7.k_C2,q058:chain7.short_rel,q058:chain7.solve,q058:chain7.umn_r,q058:g7.int_kernel
+cl7	q058:chain7.k_C2	67	no	static-unreachable	0	0	nat7_chain45=0 nat7_edge=0 nat7_stress=0	
+cl7	q058:chain7.rank_rows	33	no	static-unreachable	0	0	nat7_chain45=0 nat7_edge=0 nat7_stress=0	q058:g7.rank
+cl7	q058:chain7.sample	113	no	static-unreachable	0	0	nat7_chain45=0 nat7_edge=0 nat7_stress=0	q058:chain7.chain,q058:chain7.solve,q058:d4.ok,q058:g7.basis_rows,q058:g7.d_fails_all,q058:g7.entry,q058:g7.int_kernel,q058:g7.lifts,q058:g7.rank
+cl7	q058:chain7.short_rel	73	no	static-unreachable	0	0	nat7_chain45=0 nat7_edge=0 nat7_stress=0	q058:g7.int_kernel
+cl7	q058:chain7.solve	17	no	static-unreachable	0	0	nat7_chain45=0 nat7_edge=0 nat7_stress=0	
+cl7	q058:chain7.umn_r	35	no	static-unreachable	0	0	nat7_chain45=0 nat7_edge=0 nat7_stress=0	q058:chain7.rank_rows,q058:chain7.umn_r.coords,q058:d4.nrm,q058:g7.int_kernel,q058:umn.lrc_time
+cl7	q058:chain7.umn_r.coords	40	no	static-unreachable	0	0	nat7_chain45=0 nat7_edge=0 nat7_stress=0	
+cl7	q058:d4.lr2sq	28	no	static-unreachable	0	0	nat7_chain45=0 nat7_edge=0 nat7_stress=0	q058:d4.sgn
+cl7	q058:d4.main	36	no	static-unreachable	0	0	nat7_chain45=0 nat7_edge=0 nat7_stress=0	q058:d4.lr2sq,q058:d4.nrm,q058:d4.ok,q058:d4.witness,q058:umn.construct,q058:umn.lrc_time
+cl7	q058:d4.nrm	13	no	static-unreachable	0	0	nat7_chain45=0 nat7_edge=0 nat7_stress=0	
+cl7	q058:d4.ok	15	no	static-unreachable	0	0	nat7_chain45=0 nat7_edge=0 nat7_stress=0	
+cl7	q058:d4.sgn	27	no	static-unreachable	0	0	nat7_chain45=0 nat7_edge=0 nat7_stress=0	
+cl7	q058:d4.witness	16	no	static-unreachable	0	0	nat7_chain45=0 nat7_edge=0 nat7_stress=0	q058:d4.ok
+cl7	q058:g1.U_of	61	no	static-unreachable	0	0	nat7_chain45=0 nat7_edge=0 nat7_stress=0	
+cl7	q058:g1.inv_closed	65	no	static-unreachable	0	0	nat7_chain45=0 nat7_edge=0 nat7_stress=0	
+cl7	q058:g1.matmul	71	no	static-unreachable	0	0	nat7_chain45=0 nat7_edge=0 nat7_stress=0	
+cl7	q058:g1.mode_const	90	no	static-unreachable	0	0	nat7_chain45=0 nat7_edge=0 nat7_stress=0	q058:g1.U_of
+cl7	q058:g1.mode_inv	73	no	static-unreachable	0	0	nat7_chain45=0 nat7_edge=0 nat7_stress=0	q058:g1.U_of,q058:g1.inv_closed,q058:g1.matmul
+cl7	q058:g1.mode_lll	34	no	static-unreachable	0	0	nat7_chain45=0 nat7_edge=0 nat7_stress=0	q058:g1.relation_basis5,q058:zrd4.n2
+cl7	q058:g1.mode_stress	103	no	static-unreachable	0	0	nat7_chain45=0 nat7_edge=0 nat7_stress=0	q058:chain6.dot,q058:chain6.zr_readout,q058:chain7.umn_r,q058:d4.nrm,q058:d4.ok,q058:g1.relation_basis5,q058:m2_first.rank_exact,q058:zrd4.n2
+cl7	q058:g1.relation_basis5	26	read	natural	308	2919	nat7_chain45=8 nat7_edge=0 nat7_stress=300	q058:chain6.dot,q058:m2_first.int_kernel,q058:m2_first.rank_exact,q058:zrd4.gram_dets,q058:zrd4.is_lll,q058:zrd4.lll,q058:zrd4.n2
+cl7	q058:g7.V_perp	187	no	static-unreachable	0	0	nat7_chain45=0 nat7_edge=0 nat7_stress=0	
+cl7	q058:g7.basis_rows	77	read	natural	24	0	nat7_chain45=24 nat7_edge=0 nat7_stress=0	q058:g7.rank
+cl7	q058:g7.d_fails_all	40	read	natural	133	0	nat7_chain45=133 nat7_edge=0 nat7_stress=0	
+cl7	q058:g7.det	126	read	static-reachable-not-run	0	0	nat7_chain45=0 nat7_edge=0 nat7_stress=0	
+cl7	q058:g7.dispatch	169	no	static-unreachable	0	0	nat7_chain45=0 nat7_edge=0 nat7_stress=0	q058:g7.basis_rows,q058:g7.hnf2,q058:g7.int_kernel,q058:g7.key_L,q058:g7.key_Lambda,q058:g7.lifts,q058:g7.rank
+cl7	q058:g7.entry	33	read	natural	2157	0	nat7_chain45=2157 nat7_edge=0 nat7_stress=0	q058:tfn_sr.fold,q058:tfn_sr.has_relation
+cl7	q058:g7.hnf2	107	read	static-reachable-not-run	0	0	nat7_chain45=0 nat7_edge=0 nat7_stress=0	
+cl7	q058:g7.hodge_ok	160	no	static-unreachable	0	0	nat7_chain45=0 nat7_edge=0 nat7_stress=0	q058:g7.perm_sign
+cl7	q058:g7.in_V	29	read	natural	43982	0	nat7_chain45=43982 nat7_edge=0 nat7_stress=0	
+cl7	q058:g7.int_kernel	83	read	natural	24	2159	nat7_chain45=24 nat7_edge=0 nat7_stress=0	
+cl7	q058:g7.key_L	141	read	static-reachable-not-run	0	0	nat7_chain45=0 nat7_edge=0 nat7_stress=0	q058:g7.det,q058:g7.signnorm
+cl7	q058:g7.key_Lambda	147	no	static-unreachable	0	0	nat7_chain45=0 nat7_edge=0 nat7_stress=0	q058:g7.signnorm
+cl7	q058:g7.lifts	53	read	natural	1181	0	nat7_chain45=1181 nat7_edge=0 nat7_stress=0	q058:g7.in_V
+cl7	q058:g7.perm_sign	153	no	static-unreachable	0	0	nat7_chain45=0 nat7_edge=0 nat7_stress=0	
+cl7	q058:g7.rank	65	read	natural	2119	0	nat7_chain45=2119 nat7_edge=0 nat7_stress=0	
+cl7	q058:g7.sample	199	no	static-unreachable	0	0	nat7_chain45=0 nat7_edge=0 nat7_stress=0	q058:g7.basis_rows,q058:g7.d_fails_all,q058:g7.dispatch,q058:g7.entry,q058:g7.hnf2,q058:g7.hodge_ok,q058:g7.int_kernel,q058:g7.key_L,q058:g7.lifts,q058:g7.rank
+cl7	q058:g7.signnorm	137	read	static-reachable-not-run	0	0	nat7_chain45=0 nat7_edge=0 nat7_stress=0	
+cl7	q058:m2_first.basis_rows	118	no	static-unreachable	0	0	nat7_chain45=0 nat7_edge=0 nat7_stress=0	q058:m2_first.rank_exact
+cl7	q058:m2_first.classify	221	no	static-unreachable	0	0	nat7_chain45=0 nat7_edge=0 nat7_stress=0	q058:m2_first.d_all_fail,q058:m2_first.entry,q058:m2_first.lifts,q058:m2_first.rank_exact
+cl7	q058:m2_first.d_all_fail	72	no	static-unreachable	0	0	nat7_chain45=0 nat7_edge=0 nat7_stress=0	q058:m2_first.mu
+cl7	q058:m2_first.entry	47	no	static-unreachable	0	0	nat7_chain45=0 nat7_edge=0 nat7_stress=0	q058:tfn_sr.fold,q058:tfn_sr.has_relation
+cl7	q058:m2_first.int_kernel	127	read	natural	1942	15113	nat7_chain45=142 nat7_edge=0 nat7_stress=1800	
+cl7	q058:m2_first.lifts	102	no	static-unreachable	0	0	nat7_chain45=0 nat7_edge=0 nat7_stress=0	
+cl7	q058:m2_first.lr2sq_time	176	no	static-unreachable	0	0	nat7_chain45=0 nat7_edge=0 nat7_stress=0	q058:m2_first.sgn
+cl7	q058:m2_first.minors_gcd	163	no	static-unreachable	0	0	nat7_chain45=0 nat7_edge=0 nat7_stress=0	
+cl7	q058:m2_first.mu	59	no	static-unreachable	0	0	nat7_chain45=0 nat7_edge=0 nat7_stress=0	
+cl7	q058:m2_first.ok_closed	197	no	static-unreachable	0	0	nat7_chain45=0 nat7_edge=0 nat7_stress=0	
+cl7	q058:m2_first.piece	261	no	static-unreachable	0	0	nat7_chain45=0 nat7_edge=0 nat7_stress=0	q058:b14_rank2_boundary_v12.analyze_omega_2d,q058:m2_first.basis_rows,q058:m2_first.classify,q058:m2_first.int_kernel,q058:m2_first.lr2sq_time,q058:m2_first.minors_gcd,q058:m2_first.ok_closed,q058:m2_first.strict_cnt,q058:m2_first.witness
+cl7	q058:m2_first.rank_exact	82	read	natural	15318	15113	nat7_chain45=766 nat7_edge=27 nat7_stress=14525	
+cl7	q058:m2_first.scan	235	no	static-unreachable	0	0	nat7_chain45=0 nat7_edge=0 nat7_stress=0	q058:m2_first.classify
+cl7	q058:m2_first.sgn	172	no	static-unreachable	0	0	nat7_chain45=0 nat7_edge=0 nat7_stress=0	
+cl7	q058:m2_first.strict_cnt	201	no	static-unreachable	0	0	nat7_chain45=0 nat7_edge=0 nat7_stress=0	
+cl7	q058:m2_first.witness	205	no	static-unreachable	0	0	nat7_chain45=0 nat7_edge=0 nat7_stress=0	q058:m2_first.ok_closed
+cl7	q058:tfn_sr.B	69	no	static-unreachable	0	0	nat7_chain45=0 nat7_edge=0 nat7_stress=0	
+cl7	q058:tfn_sr.fold	83	read	natural	24536	0	nat7_chain45=24536 nat7_edge=0 nat7_stress=0	
+cl7	q058:tfn_sr.has_relation	89	read	natural	24536	0	nat7_chain45=24536 nat7_edge=0 nat7_stress=0	q058:tfn_sr.has_relation.sums
+cl7	q058:tfn_sr.has_relation.sums	96	read	natural	49000	0	nat7_chain45=49000 nat7_edge=0 nat7_stress=0	
+cl7	q058:tfn_sr.ilp_readout	121	no	static-unreachable	0	0	nat7_chain45=0 nat7_edge=0 nat7_stress=0	
+cl7	q058:tfn_sr.k_crude	52	no	static-unreachable	0	0	nat7_chain45=0 nat7_edge=0 nat7_stress=0	
+cl7	q058:tfn_sr.k_sharp	60	load	natural	6	2	nat7_chain45=2 nat7_edge=2 nat7_stress=2	q058:tfn_sr.r_bound
+cl7	q058:tfn_sr.load_solver	138	no	static-unreachable	0	0	nat7_chain45=0 nat7_edge=0 nat7_stress=0	
+cl7	q058:tfn_sr.main	179	no	static-unreachable	0	0	nat7_chain45=0 nat7_edge=0 nat7_stress=0	q058:tfn_sr.fold,q058:tfn_sr.has_relation,q058:tfn_sr.ilp_readout,q058:tfn_sr.k_crude,q058:tfn_sr.k_sharp,q058:tfn_sr.load_solver,q058:tfn_sr.node_bound,q058:tfn_sr.pair_report,q058:tfn_sr.r_bound,q058:tfn_sr.strict_witness
+cl7	q058:tfn_sr.node_bound	76	no	static-unreachable	0	0	nat7_chain45=0 nat7_edge=0 nat7_stress=0	q058:tfn_sr.B
+cl7	q058:tfn_sr.pair_report	154	no	static-unreachable	0	0	nat7_chain45=0 nat7_edge=0 nat7_stress=0	q058:tfn_sr.fold,q058:tfn_sr.has_relation,q058:tfn_sr.ilp_readout,q058:tfn_sr.strict_witness
+cl7	q058:tfn_sr.r_bound	47	load	natural	12	4	nat7_chain45=4 nat7_edge=4 nat7_stress=4	q058:tfn_sr.s_bound
+cl7	q058:tfn_sr.s_bound	42	load	natural	12	4	nat7_chain45=4 nat7_edge=4 nat7_stress=4	q058:tfn_sr.sin_up
+cl7	q058:tfn_sr.sin_up	37	load	natural	12	4	nat7_chain45=4 nat7_edge=4 nat7_stress=4	
+cl7	q058:tfn_sr.strict_witness	114	no	static-unreachable	0	0	nat7_chain45=0 nat7_edge=0 nat7_stress=0	
+cl7	q058:umn.construct	10	read	natural	3195	0	nat7_chain45=22 nat7_edge=3173 nat7_stress=0	q058:umn.det
+cl7	q058:umn.det	9	read	natural	35145	0	nat7_chain45=242 nat7_edge=34903 nat7_stress=0	
+cl7	q058:umn.lrc_time	28	read	static-reachable-not-run	0	0	nat7_chain45=0 nat7_edge=0 nat7_stress=0	
+cl7	q058:umn.run	36	no	static-unreachable	0	0	nat7_chain45=0 nat7_edge=0 nat7_stress=0	q058:umn.construct,q058:umn.det,q058:umn.lrc_time
+cl7	q058:zrd4.chain_noscan	136	no	static-unreachable	0	0	nat7_chain45=0 nat7_edge=0 nat7_stress=0	q058:chain6.certify2,q058:chain6.solve,q058:chain6.umn_r,q058:chain6.zr_readout,q058:m2_first.int_kernel,q058:m2_first.ok_closed,q058:m2_first.rank_exact,q058:zrd4.failure_ok,q058:zrd4.relation_basis
+cl7	q058:zrd4.failure_ok	83	no	static-unreachable	0	0	nat7_chain45=0 nat7_edge=0 nat7_stress=0	q058:zrd4.n2
+cl7	q058:zrd4.gram_dets	35	read	natural	932	8710	nat7_chain45=32 nat7_edge=0 nat7_stress=900	q058:zrd4.gso
+cl7	q058:zrd4.gso	25	read	natural	26072	313740	nat7_chain45=812 nat7_edge=0 nat7_stress=25260	q058:chain6.dot
+cl7	q058:zrd4.is_lll	55	read	natural	624	5791	nat7_chain45=24 nat7_edge=0 nat7_stress=600	q058:zrd4.gso
+cl7	q058:zrd4.lagrange	61	read	natural	324	7161	nat7_chain45=24 nat7_edge=0 nat7_stress=300	q058:chain6.dot,q058:zrd4.n2
+cl7	q058:zrd4.lll	41	read	natural	624	5791	nat7_chain45=24 nat7_edge=0 nat7_stress=600	q058:zrd4.gram_dets,q058:zrd4.gso
+cl7	q058:zrd4.mode_chain	161	no	static-unreachable	0	0	nat7_chain45=0 nat7_edge=0 nat7_stress=0	q058:chain6.dot,q058:chain6.handle,q058:m2_first.d_all_fail,q058:m2_first.entry,q058:m2_first.lifts,q058:m2_first.rank_exact,q058:zrd4.chain_noscan
+cl7	q058:zrd4.mode_const	184	no	static-unreachable	0	0	nat7_chain45=0 nat7_edge=0 nat7_stress=0	
+cl7	q058:zrd4.mode_lll	89	no	static-unreachable	0	0	nat7_chain45=0 nat7_edge=0 nat7_stress=0	q058:m2_first.int_kernel,q058:zrd4.gram_dets,q058:zrd4.is_lll,q058:zrd4.lll,q058:zrd4.n2
+cl7	q058:zrd4.mode_stress	112	no	static-unreachable	0	0	nat7_chain45=0 nat7_edge=0 nat7_stress=0	q058:chain6.dot,q058:chain6.umn_r,q058:chain6.zr_readout,q058:m2_first.ok_closed,q058:m2_first.rank_exact,q058:zrd4.failure_ok,q058:zrd4.relation_basis
+cl7	q058:zrd4.n2	22	read	natural	4772	365931	nat7_chain45=309 nat7_edge=0 nat7_stress=4463	
+cl7	q058:zrd4.relation_basis	72	read	natural	640	5717	nat7_chain45=40 nat7_edge=0 nat7_stress=600	q058:chain6.dot,q058:m2_first.int_kernel,q058:m2_first.rank_exact,q058:zrd4.is_lll,q058:zrd4.lagrange,q058:zrd4.lll

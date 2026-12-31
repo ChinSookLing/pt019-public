@@ -1,0 +1,2 @@
+a1 {'count': 1837620, 'leftovers': 0, 'leftover_bad': [], 'max_least_den': 27, 'arg': '((15, 45, 60, 75), Fraction(1, 27))'}
+elapsed 5.8 s

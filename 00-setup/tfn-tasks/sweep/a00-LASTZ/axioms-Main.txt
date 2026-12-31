@@ -1,0 +1,3 @@
+'Rise.interval_win' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rise.prime_win' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rise.prime_zero' depends on axioms: [propext, Classical.choice, Quot.sound]

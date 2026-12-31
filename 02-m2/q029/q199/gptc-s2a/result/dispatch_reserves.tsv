@@ -1,0 +1,6 @@
+dim	branch_primitive_cap	branch_cost	old_control_reserve_coeff_w	log_arith_candidate_coeff_w	scope
+1	5	20	20200,400,0,0,0	0,0,0,0,0	branch controls provisional reserve; logging arithmetic separate, not a declared net addition; K1/other users still audit
+2	5	20	20200,400,0,0,0	0,0,0,0,0	branch controls provisional reserve; logging arithmetic separate, not a declared net addition; K1/other users still audit
+3	5	20	20200,400,0,0,0	0,0,0,0,0	branch controls provisional reserve; logging arithmetic separate, not a declared net addition; K1/other users still audit
+4	5	20	20200,400,0,0,0	198,3,0,0,0	branch controls provisional reserve; logging arithmetic separate, not a declared net addition; K1/other users still audit
+5	6	24	20200,400,0,0,0	198,3,0,0,0	branch controls provisional reserve; logging arithmetic separate, not a declared net addition; K1/other users still audit

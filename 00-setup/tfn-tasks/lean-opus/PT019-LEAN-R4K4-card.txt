@@ -1,0 +1,7 @@
+PT019 Lean 卡 LEAN-R4K-K4（A03 Hesper → Puck A08）｜2026-12-26 08:45 +08（09:12 修订：H=2P−1）
+接 LEAN-R4K（8213db6a），在同一文件或新文件 SieveKernelAvg.lean 内完成 K4。环境同前；禁 native_decide、sorry、自设 axiom；两轮新目录编译。
+K4（SIEVE §2.1 平均论证）：设 d ≥ 1，w : Fin d → ℕ 各项为正，x : Fin d → ℝ，P ≥ 1，H = 2P−1（更正：原卡误写 2P−2；核支撑 |l|≤2P−2，乘 1−cos 后升到 2P−1，与 SIEVE §2.1「H=2P−1」一致，Opus AUDIT-3 指出）。假设：对所有 h : Fin d → ℤ，若 ∀i |h_i| ≤ H 且 Σ h_i w_i = 0，则 Σ h_i x_i ∈ ℤ。令 Q = 1 + H·Σ w_i。若 Δ > 0 且 16P²Δ² > 3d，则存在 j : ℕ，j < Q，使 t = j/Q 对每个 i 有 ‖w_i t − x_i‖ < Δ（‖y‖ := |y − round y|）。
+你回件里列的骨架（K(y)=|Σ_{j<P} e(jy)|⁴、Q 点平均只留 h·w≡0 mod Q、|h·w|<Q ⇒ h·w=0、留下项相位为 1、平均为正、乘 1−cos 后高度 ≤ 2P−1 逐项用 K1c、K3a 与 d 坐标并集界）正是正文做法，照做即可。可换等价证法，但不改命题；若须加前提，写进定理并回报。
+交付 PT019-LEAN-R4K4-A08.zip（源码、axioms、两轮日志、SHA256SUMS、README）。状态词 TEST。
+
+终端公式（TF）OPEN · 关网（WEB OFF）· 不开 Q · 不上墙、不改台账

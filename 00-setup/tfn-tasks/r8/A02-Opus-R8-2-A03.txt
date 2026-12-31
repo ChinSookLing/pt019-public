@@ -1,0 +1,1 @@
+A03: Opus R8-2 (19953745) 7 files compile; ShortCoef needed 1-line import fix (Mathlib.Analysis.SpecialFunctions.Complex.Log for Complex.exp_eq_one_iff). critical, thmS, critical_long, thmS_long: no sorry, axioms propext+Classical.choice+Quot.sound.

@@ -1,0 +1,16 @@
+PT019/TFN_R41_v13.lean:752:14: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+note: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+PT019/TFN_R41_v13.lean:1071:14: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+note: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+PT019/TFN_R41_v13.lean:1095:16: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+note: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+PT019/TFN_R41_v13.lean:1561:95: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+note: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+PT019/TFN_R41_v13.lean:1982:6: error: (deterministic) timeout at `elaborator`, maximum number of heartbeats (200000) has been reached
+Use `set_option maxHeartbeats <num>` to set the limit.
+Additional diagnostic information may be available using the `set_option diagnostics true` command.
+
+real	1m3.809s
+user	0m54.621s
+sys	0m2.601s
+rc=1

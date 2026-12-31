@@ -1,0 +1,2 @@
+b {'pairs_tested': 100000, 'count_fires': 58818, 'composite_p_fires': 29837, 'hit_kinds': {'grid': 36772, 'shift': 22046}, 'failures': [], 'nfail': 0}
+elapsed 14.4 s

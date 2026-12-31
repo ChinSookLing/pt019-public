@@ -1,0 +1,38 @@
+./HANDOFF.md: OK
+./LARGE.md: OK
+./OUTER-RULING.md: OK
+./OUTER.md: OK
+./README.md: OK
+./TFN_R46_v18a.lean: OK
+./check.out: OK
+./check.py: OK
+./outer46.py: OK
+./ref/PT019-R46-A00-FINAL-RULING.zip: OK
+./ref/PT019-R47-A03-NOTE.zip: OK
+./replay.sh: OK
+./transfer.py: OK
+./LEAN-REVIEW.md: OK
+./NEXT-R47.md: OK
+./OUTER.md: OK
+./README.md: OK
+./RULING.md: OK
+./TFN_R46_v18a.lean: OK
+./audit.out: OK
+./audit.py: OK
+./outer46.py: OK
+./ref/PT019-R46-merged.zip: OK
+./replay.sh: OK
+./README.md: OK
+./g47.out: OK
+./g47.py: OK
+./seats/A04-Kimi-OUTER.md: OK
+./seats/A10-Qwen-OUTER.md: OK
+N=4..7 inputs with 2max<=3q: 124 all-fail: 0
+exception offsets OK; j=10 h=2 verified
+OUTER exhaustive q=3..10 4457 [('consecutive', 8), ('double-gap', 1699), ('free', 52), ('right', 208), ('small', 2490)]
+number of tight pairs child,parent [((0, 0), 4448), ((0, 1), 9)]
+large input boundary perturbations 8914 reflected 9
+V (100, 200, 301) delete 100 reflected True s,t 1/129 9/1204
+V (99, 400, 500, 601) delete 500 reflected False s,t 9/2404 11/2500
+unbounded-scale family samples verified; (1,2,7) outside compression, parent 1/4 OK
+OUTER review + conditional transfer TEST OK (no Lean build)

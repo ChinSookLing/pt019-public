@@ -1,0 +1,42 @@
+{
+"calls": {
+"q058:m2_first.rank_exact": {
+"calls": 27,
+"file": "/workspace/work/pt019/q029/q099/frozen/q058/m2_first.py",
+"line": 82
+},
+"q058:tfn_sr.k_sharp": {
+"calls": 2,
+"file": "/workspace/work/pt019/q029/q099/frozen/q058/src/tfn_sr.py",
+"line": 60
+},
+"q058:tfn_sr.r_bound": {
+"calls": 4,
+"file": "/workspace/work/pt019/q029/q099/frozen/q058/src/tfn_sr.py",
+"line": 47
+},
+"q058:tfn_sr.s_bound": {
+"calls": 4,
+"file": "/workspace/work/pt019/q029/q099/frozen/q058/src/tfn_sr.py",
+"line": 42
+},
+"q058:tfn_sr.sin_up": {
+"calls": 4,
+"file": "/workspace/work/pt019/q029/q099/frozen/q058/src/tfn_sr.py",
+"line": 37
+},
+"q058:umn.construct": {
+"calls": 3173,
+"file": "/workspace/work/pt019/q029/q099/frozen/q058/umn.py",
+"line": 10
+},
+"q058:umn.det": {
+"calls": 34903,
+"file": "/workspace/work/pt019/q029/q099/frozen/q058/umn.py",
+"line": 9
+}
+},
+"cov": {},
+"chk": {},
+"max": {}
+}

@@ -1,0 +1,39 @@
+./FINAL.md: OK
+./PT019_R66_time.py: OK
+./expected/lift.out: OK
+./expected/original-full.out: OK
+./expected/verify.out: OK
+./inputs/PT019-R66-A00-E.zip: OK
+./inputs/PT019-R66-SEATS.zip: OK
+./liftcheck.py: OK
+./replay-final.sh: OK
+./verify.py: OK
+PT019-R66-A00-E.zip b55b2c7542064a039aea3be59f0df234a7d862fb8f06eeec0fb7486f7deb63ec
+PT019-R66-SEATS.zip f9db355c60451e47b8c9eed75a21a37f01ec4540e1f5af8a8f23efb86336b800
+seat entries 4/4, submitted manifest 24/24, MD and Python match
+prime product with 280 45979800732903474856455534593249120150842815038898396191816057757360219400210245450063080 > 38^56 29368476000433667329385096232137992306009795901993359549679301207984589323706825091055616
+17/152 - 80/717 29/108984
+Q1 reversed quantifier fails on three shifts 1/12 1/12 0
+Q1 actual selector 253/837
+auxiliary k=7, collision at 1, minimum 1/8 nine-descent-7 grid-8-131
+D3 148/837 148 296 393 245 97 199 347 102 min slack 36
+D3 92/837 148 296 393 245 97 199 347 102 min slack 36
+D3 298/2511 298 596 894 1192 1021 723 425 964 min slack 171
+D3 3/8 3 1 2 3 4 3 2 1 min slack 1
+D3 1/9 1 2 3 4 4 3 2 1 min slack 0
+trace nine-grid-31 depart-60-00000002
+N 9 codes 2186 Q 7560 D 369 min on these readouts 133/1107
+N 10 codes 6560 Q 75600 D 241 min on these readouts 73/723
+A00 correction and interval checks PASS
+prefixes and tuples 30775265710 489485813003
+rows 256373 p 198924 3p 57105 9p 326 ends 252
+parents 256121 assignments represented 560136627
+9p weak numerator multipliers 1 2 4 5 7 8 on every strict survivor
+exceptions [(31, 47), (37, 26), (43, 19)] minimum Dp 369
+A00 lift and weak-solution check PASS
+R66 A00 FINAL AUDIT PASS (prime-layer completeness not replayed)
+
+real	0m14.387s
+user	0m8.625s
+sys	0m0.115s
+rc=0

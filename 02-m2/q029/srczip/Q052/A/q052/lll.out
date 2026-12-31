@@ -1,0 +1,1 @@
+LLL seed=1: 2000 primitive x in Z^4 (|x| up to 1e9): exact LLL reduced (size, Lovasz 3/4) all; det^2 = |x|^2 all; min D >= |b1|/2 all; swaps max 20, max swaps/log_{4/3}(Phi0) = 0.203; kappa check 25|lam^T M|^2 >= |b1|^2|lam|^2 on 100000 lam: min observed ratio 0.5139 (frozen 1/5 = 0.2)

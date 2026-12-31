@@ -1,0 +1,108 @@
+PT019-Q082 · Hesper 辅助脚本合集（TEST 工具，非冻结件）· 分隔规则同 LOGS
+
+===== BEGIN domcount.py | sha256 95f5aba59938b06fba5684808f3b17782cd8127a1cf949f34e8c9752dc411172 =====
+"""PT019-Q082 Hesper domain census (independent of the harnesses): sizes of the HKZC / AFF1 / AFF2 domains of Q080-A00 §1."""
+import itertools, math
+from collections import Counter
+for m in (2,3,4):
+    print('HKZC m=%d primitive c in [-5,5]^%d: %d' % (m, m, sum(1 for c in itertools.product(range(-5,6),repeat=m) if math.gcd(*c)==1)))
+def nsq(maxsq):
+    r=math.isqrt(maxsq); C=Counter()
+    for v in itertools.product(range(-r,r+1),repeat=5): C[sum(x*x for x in v)]+=1
+    return C
+C=nsq(37)
+cum=lambda cap: sum(n for s,n in C.items() if 0<s<=cap)
+print('AFF1 z in Z^5, 0<|z|^2<=14: %d' % cum(14))
+zs=Counter()
+for z in itertools.product(range(-2,3),repeat=5):
+    Z=sum(x*x for x in z)
+    if 3<=Z<=5: zs[(Z, max(map(abs,z)))]+=1
+caps={(3,1):37,(4,1):10,(4,2):10,(5,1):19,(5,2):37}
+tot=0
+for k in sorted(zs):
+    p=zs[k]*cum(caps[k]); tot+=p
+    print('AFF2 bucket Z=%d |z|inf=%d: %d z x %d z2 (0<|z2|^2<=%d) = %d pairs' % (k[0],k[1],zs[k],cum(caps[k]),caps[k],p))
+print('AFF2 total z %d, pairs %d' % (sum(zs.values()), tot))
+===== END domcount.py =====
+
+===== BEGIN witness_trace.py | sha256 1b740d794a7e0843924515e65a6cca4e8f38006aea831c3a88f3d54e60063060 =====
+"""PT019-Q082 Hesper witness replay (TEST). Counter independent of the harness copies: sys.settrace counts 'line' events
+on frozen lattice.py L25 (`d, rem = divmod(a, b)`, the only statement of the egcd loop body that runs once per iteration),
+executing the FROZEN egcd itself (no copy). Checks: (1) the extremal witnesses of Q076 reach 10/13/18, 15, 30 and the
+kernel-basis entries 3 and 28; (2) on the full HKZC and AFF1 domains the trace count's maxima equal 10/13/18 and 15;
+(3) AFF2 on a seeded random sample + all witnesses; (4) side note: z2 = 0 (excluded by the 0 < |z2|^2 domain).
+usage: python3 -I witness_trace.py A49DIR"""
+import sys, os, hashlib, itertools, math, random
+A49 = sys.argv[1]
+PIN = {'lattice.py': 'da729a7152396157af07de01d620de55874c4d7908eb2939b2c4f328d45288bb'}
+for f, h in PIN.items(): assert hashlib.sha256(open(os.path.join(A49, f), 'rb').read()).hexdigest() == h, f
+sys.path.insert(0, A49)
+import lattice as Lt
+LFILE = Lt.__file__; LINE = 25
+src = open(LFILE).read().split('\n'); assert src[LINE-1].strip() == 'd, rem = divmod(a, b)', src[LINE-1]
+N = [0]
+def tr(frame, ev, arg):
+    if frame.f_code.co_filename != LFILE: return None
+    def loc(f, e, a):
+        if e == 'line' and f.f_lineno == LINE: N[0] += 1
+        return loc
+    return loc if frame.f_code.co_name == 'egcd' else None
+def run(fn, *a):
+    N[0] = 0; sys.settrace(tr)
+    try: out = fn(*a)
+    finally: sys.settrace(None)
+    return N[0], out
+def hk(c):
+    m = len(c); s1, (g, w) = run(Lt.bezout, list(c)); assert g == 1
+    s2, _ = run(Lt.kernel, [w], m); return s1, s2, w
+def vecs(maxsq):
+    r = math.isqrt(maxsq)
+    for v in itertools.product(range(-r, r+1), repeat=5):
+        s = sum(x*x for x in v)
+        if 0 < s <= maxsq: yield v
+def entry(base): return max((abs(x) for v in base for x in v), default=0)
+print('# PT019-Q082 witness_trace TEST | lattice.py da729a71...88bb | counter: settrace line events at L25 | python %s' % sys.version.split()[0])
+# (1) witnesses
+for c, want in (((-5, -2), (3, 7, 10)), ((-5, -2, -5), (6, 7, 13)), ((-5, -2, -2, -2), (7, 11, 18))):
+    s1, s2, w = hk(c); print('W HKZC c=%s: bezout %d + kernel %d = %d (w=%s) expected %s -> %s' % (c, s1, s2, s1+s2, w, want, 'OK' if (s1, s2, s1+s2) == want else 'DIFF'))
+s, (_, b) = run(Lt.affine_integer, [[-1, -2, -2, -2, -1]], [0]); print('W AFF1 z=(-1,-2,-2,-2,-1): %d expected 15 -> %s' % (s, 'OK' if s == 15 else 'DIFF'))
+s, (_, b) = run(Lt.affine_integer, [[-3, -2, -1, 0, 0]], [0]); e = entry(b); print('W AFF1 z=(-3,-2,-1,0,0): max kernel-basis entry %d expected 3 -> %s' % (e, 'OK' if e == 3 else 'DIFF'))
+z, z2 = (-1, -1, -1, -1, 1), (0, -3, 2, -2, -1)
+s, _ = run(Lt.affine_integer, [list(z), list(z2)], [0, 0]); print('W AFF2 (z,z2)=(%s,%s): %d expected 30 -> %s' % (z, z2, s, 'OK' if s == 30 else 'DIFF'))
+z, z2 = (-1, 0, -1, 0, -1), (-2, 0, 5, 2, -2)
+s, (_, b) = run(Lt.affine_integer, [list(z), list(z2)], [0, 0]); e = entry(b); print('W AFF2 (z,z2)=(%s,%s): max kernel-basis entry %d expected 28 -> %s (egcd %d; |z2|^2=%d, cap %d)' % (z, z2, e, 'OK' if e == 28 else 'DIFF', s, sum(x*x for x in z2), 37))
+# (2) full HKZC and AFF1 with the trace counter
+for m in (2, 3, 4):
+    best, n = -1, 0
+    for c in itertools.product(range(-5, 6), repeat=m):
+        if math.gcd(*c) != 1: continue
+        s1, s2, _ = hk(c); best = max(best, s1+s2); n += 1
+    print('F HKZC m=%d: %d primitive c, trace max %d' % (m, n, best))
+best, bmax, n = -1, 0, 0
+for z in vecs(14):
+    s, (_, b) = run(Lt.affine_integer, [list(z)], [0]); best = max(best, s); bmax = max(bmax, entry(b)); n += 1
+print('F AFF1: %d z, trace max %d, max kernel-basis entry %d' % (n, best, bmax))
+# (3) AFF2 seeded sample
+caps = {(3, True): 37, (4, True): 10, (4, False): 10, (5, True): 19, (5, False): 37}
+V37 = list(vecs(37)); ZS = [z for z in vecs(5) if sum(x*x for x in z) >= 3]
+rng = random.Random(82); best, bmax, n = -1, 0, 0
+while n < 40000:
+    z = rng.choice(ZS); Z = sum(x*x for x in z); cap = caps[(Z, max(map(abs, z)) == 1)]
+    z2 = rng.choice(V37)
+    if sum(x*x for x in z2) > cap: continue
+    s, (_, b) = run(Lt.affine_integer, [list(z), list(z2)], [0, 0]); best = max(best, s); bmax = max(bmax, entry(b)); n += 1
+print('S AFF2 seed 82: %d random in-domain pairs, trace max %d (<= 30: %s), max kernel-basis entry %d (<= 28: %s)' % (n, best, best <= 30, bmax, bmax <= 28))
+# (4) side note z2 = 0
+best = max(run(Lt.affine_integer, [list(z), [0]*5], [0, 0])[0] for z in ZS)
+print('X z2 = 0 (outside the 0 < |z2|^2 domain, allowed by selector L130 assert): %d z, trace max %d' % (len(ZS), best))
+print('RESULT TEST')
+===== END witness_trace.py =====
+
+===== BEGIN q071/poly45.py（Q071 记录桩，非冻结 poly45；harness 的 sys.path 先 HERE 后 a49，故 import poly45 取此桩；hkzc/aff1/aff2 不调用 poly45）| sha256 9d3a35bc38a876704b662488e34d3d58ad8f45bee21f557d3186f87e110cc2f6 =====
+"""TEST stub for the frozen poly45.rule (NOT the frozen module; not available to this seat).
+Records the plane-low / plane-middle arguments and returns None (selector then raises ArithmeticError, caught by the harness)."""
+CALLS = []
+def rule(p, q, a, b):
+    CALLS.append((tuple(p), tuple(q), a, b))
+    return None
+===== END q071/poly45.py =====

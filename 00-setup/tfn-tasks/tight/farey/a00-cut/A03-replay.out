@@ -1,0 +1,45 @@
+PT019-FAREY-A00-CUT.md: OK
+check.py: OK
+test.out: OK
+replay.sh: OK
+lean/Cut.lean: OK
+lean/axioms.txt: OK
+sources/PT019-A00-VERDICT-20261224.md: OK
+sources/PT019-FAREY-A00-LOCK.md: OK
+sources/PT019-WHY-A00-FAREY.md: OK
+Shift occupancy bounds: 966680
+Order tuples (1..14, k<=5): 11627 above bound with cheap subset: 10051
+Rational inequalities for (N,k): 56124
+One extra at least N*W. 2r<N and 2r>=N: 540 522 total 1062
+Mixed 100 k 20 b 79 all unit labels 78 max shift index 4
+Mixed 105 k 21 b 83 all unit labels 82 max shift index 4
+Mixed 160 k 32 b 127 all unit labels 126 max shift index 4
+Mixed 255 k 51 b 203 all unit labels 168 max shift index 4
+Mixed 512 k 102 b 409 all unit labels 408 max shift index 4
+Mixed 1000 k 200 b 799 all unit labels 736 max shift index 4
+Reversed 100 b 97 certified labels 48 of 96 row checks 4752
+Reversed 101 b 98 certified labels 21 of 42 row checks 2100
+Reversed 108 b 105 certified labels 24 of 48 row checks 2568
+Reversed 128 b 125 certified labels 50 of 100 row checks 6350
+Reversed 159 b 156 certified labels 24 of 48 row checks 3792
+Reversed 200 b 197 certified labels 98 of 196 row checks 19502
+Reversed 255 b 252 certified labels 36 of 72 row checks 9144
+Reversed 512 b 509 certified labels 254 of 508 row checks 129794
+Reversed 1000 b 997 certified labels 498 of 996 row checks 497502
+Cut obstruction counts N=100..500 OK
+Inductive cut sign check on standard lists: 359 cuts and 17232 centers
+CUT EXACT CHECKS OK
+Lean (version 4.16.0, aarch64-unknown-linux-gnu, commit 128a1e6b0a82, Release)
+'PT019.Cut.gridCost' depends on axioms: [propext, Quot.sound]
+'PT019.Cut.gcdStep' depends on axioms: [propext, Quot.sound]
+'PT019.Cut.pick' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PT019.Cut.twoSlots' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PT019.Cut.gapSafe' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PT019.Cut.oneExtra' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PT019.Cut.smallCost' depends on axioms: [propext, Quot.sound]
+'PT019.Cut.periodicCost' depends on axioms: [propext, Quot.sound]
+'PT019.Cut.cutGap' depends on axioms: [propext, Quot.sound]
+'PT019.Cut.momentGap' depends on axioms: [propext, Quot.sound]
+'PT019.Cut.gaps' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PT019.Cut.covered' depends on axioms: [propext, Quot.sound]
+CUT REPLAY OK

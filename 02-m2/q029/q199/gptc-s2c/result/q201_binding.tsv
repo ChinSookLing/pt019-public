@@ -1,0 +1,6 @@
+source	ruling	disposition
+Q201 2 / Q204 E1	7a+7 stored, TR implementation-specific	no local blanket TR; generic arithmetic widths used; 277-bit old-path example reproduced
+Q201 4 / E2	319 binding/count PROOF; k parameter	not in current 96; no table-k substitution
+Q201 5 / E3	410 dim5 standalone beta105	8434470884 vs 17952440920484; 20A(3) controls separate; do not add here
+Q201 6 / E4	407 sorting comparison GAP	295240 enumeration retained; sort constant OPEN
+Q201 6 / E5	290/436 angle order GAP	not reviewed; wait T6; local successful UMN replay not proof

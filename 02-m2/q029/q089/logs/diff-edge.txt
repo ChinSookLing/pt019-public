@@ -1,0 +1,2 @@
+1a2
+> Q089 A49: sub-threshold calls 144 (distinct u 144), A49 branches {'finite': 18, 'middle-babai': 45, 'rank1': 81}, A49 fail/raise 0; CHECK6 pass 313 fail 0

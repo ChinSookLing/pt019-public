@@ -1,0 +1,12 @@
+member	sha256	line	code
+inputs/src/cl6/chain6_v7.py	2a784d77a7cf390da4b2301120e4a5dd609e16beca05f5b81f6119aaac418828	525	        three = Bl[:R12DROP]; assert len(three) == 3 and M.rank_exact(three) == 3          # Q137: delete Bl[3] only
+inputs/src/cl6/chain6_v7.py	2a784d77a7cf390da4b2301120e4a5dd609e16beca05f5b81f6119aaac418828	526	        Kk = M.int_kernel(three, n); A = [[Kk[q][i] for q in range(2)] for i in range(n)]; x = solve(A, u)
+inputs/src/cl6/chain6_v7.py	2a784d77a7cf390da4b2301120e4a5dd609e16beca05f5b81f6119aaac418828	528	        how, a_, D_, L = certify2(u, A, x)
+inputs/src/cl6/chain6_v7.py	2a784d77a7cf390da4b2301120e4a5dd609e16beca05f5b81f6119aaac418828	529	        assert M.ok_closed(u, a_, D_)
+inputs/src/cl6/chain6_v7.py	2a784d77a7cf390da4b2301120e4a5dd609e16beca05f5b81f6119aaac418828	540	    Kk = M.int_kernel(Bl, n); A = [[Kk[q][i] for q in range(r)] for i in range(n)]; x = solve(A, u)
+inputs/src/cl7/dispatch7.py	8b43b6158c88bd0d599988394f62202f3aea2920b162acceb5be9c4be0b166d4	40	        r = 6 - d; Bl = g7.basis_rows(list(lv)); K = g7.int_kernel(Bl, 6)
+inputs/src/cl7/g2cl7.py	9c0c4d1b6487846772f5df5936d14fdffd059c5df365e1183c36f42b7a0f58fe	137	            Bl = g7.basis_rows(list(lv)); K = g7.int_kernel(Bl, 6)
+inputs/src/frozen_q058/g7.py	da32a0a335ac85c0a1edcb359d5aa8f790ea88025c9e4086da124216fd2730fa	172	    B = basis_rows(list(lv)); ker = int_kernel(B, 6); assert len(ker) == 2
+inputs/src/cl7/threefcl7.py	9f7f23c557045704824a3fce0c9b2bdc2d87d685a8f770f0dc6aa36a9dca5802	38	    ker = g7.int_kernel(four, 6); Hb = g7.hnf2(ker); A = [(Hb[0][l], Hb[1][l]) for l in range(6)]
+inputs/src/frozen_q058/m2_first.py	ef21a943889ebc74adc10bd2d175a31667ec7f69771dba95a7ac0a7beaccde39	127	def int_kernel(rows, m):
+inputs/src/frozen_q058/g7.py	da32a0a335ac85c0a1edcb359d5aa8f790ea88025c9e4086da124216fd2730fa	83	def int_kernel(rows, m):

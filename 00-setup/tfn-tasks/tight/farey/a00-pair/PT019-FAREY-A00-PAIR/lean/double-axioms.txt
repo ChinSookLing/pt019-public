@@ -1,0 +1,4 @@
+'PT019.Double.read' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PT019.Double.single' depends on axioms: [propext, Quot.sound]
+'PT019.Double.doubleHit' depends on axioms: [propext, Quot.sound]
+'PT019.Double.escape' depends on axioms: [propext, Classical.choice, Quot.sound]

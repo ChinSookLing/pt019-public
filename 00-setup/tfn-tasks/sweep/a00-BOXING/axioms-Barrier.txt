@@ -1,0 +1,6 @@
+'Boxing.crossing' depends on axioms: [propext, Quot.sound]
+'Boxing.geometry' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Boxing.forward' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Boxing.same_sign' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Boxing.proportional' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Boxing.lock' depends on axioms: [propext, Classical.choice, Quot.sound]

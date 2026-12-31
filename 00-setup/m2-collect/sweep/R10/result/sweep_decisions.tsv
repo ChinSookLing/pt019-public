@@ -1,0 +1,10 @@
+id	code	basis	remaining_scope
+S043	X	Q208; actual 3.13.5 five comparisons >3	3.12.16 historical four; site407 bound not closed
+S044	X	Q212 and local frozen r3/r2 at 2^53	local family not universal threshold
+S045	X	Q210/Q212; historical order difference; new no-tie witness	original T3c local triple ties, no historical hex record; no natural reachability
+S046	T	Q212 P5-b; S041 original bytes/closed checks	P5 global proof and cost open
+S047	T	Q210 rebuild/local tests; Q211 report/Q212 candidate	original Q211 loader and full output tables pending; production frozen v4
+S048	K	Q216 uniform finite bound signed; Q212 local lower bound	practical Lmax/resource/full chain still OPEN
+S049	T	Q213 42 original receipts x2; 6 frozen g7 lift/HNF; Q216	finite test and limited-domain signed exclusion; no 42-job full rerun
+S050	T	Q214 original receipts; 6 adapter tests; Q217 algorithm signed	CL7 integration, explicit K and status refinement
+S051	K	Q207 Emax exact; Q208/Q212	CPython3.12.16 listsort source binding and runtime GAP

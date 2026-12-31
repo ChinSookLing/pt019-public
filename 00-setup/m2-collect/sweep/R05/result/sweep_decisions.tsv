@@ -1,0 +1,10 @@
+id	code	verification_scope	remaining
+S014	T	Retain existing TEST provisionally; R01 v10 U2 receipt only	Q182-A00 P5 adoption and Q172 implementation original
+S015	T	Retain existing TEST provisionally; R01 v9 table hash only	Actual v9 replacement replay/cmp rows, version pins
+S016	T	R01 verified v10 receipt rechecked; Q183-A00 section 4 cross-pin	No expansion of baseline
+S017	T	T3 original full SHA and fresh T3 recalc 26/26	Full chain and total-cost conditions remain
+S018	T	Retain existing TEST provisionally; v2 register only	Q179 definition, domain, lower-bound witness and original proof/test evidence
+S019	K	Original OPEN/GAP retained; v2 register only	Q179 SRM case C definitions and missing argument or counterexample
+S020	K	Original OPEN/GAP retained; v2 register only	S-family definition, natural reachability/unreachability evidence
+S021	T	Q183 original acceptance; Q177 report arithmetic independently reconstructed	Full Q177 exact raw TSV unavailable; residual conditions remain
+S022	T	Retain existing TEST provisionally; v2 register only	Q180 DeepSeek original zero-difference comparison evidence

@@ -1,0 +1,7 @@
+'A00K37.leastPositive' depends on axioms: [propext, Quot.sound]
+'A00K37.earliest' depends on axioms: [propext, Classical.choice, Quot.sound]
+'A00K37.trimmed' depends on axioms: [propext, Classical.choice, Quot.sound]
+'A00K37.count' depends on axioms: [propext, Classical.choice, Quot.sound]
+'A00K37.bill' depends on axioms: [propext]
+'A00K37.necessary' depends on axioms: [propext, Classical.choice, Quot.sound]
+'A00K37.exit' depends on axioms: [propext, Classical.choice, Quot.sound]

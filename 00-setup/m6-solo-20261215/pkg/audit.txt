@@ -1,0 +1,4 @@
+small {'witness': 1715} [8, 2]
+mixed {'no': 188, 'witness': 412} [13, 2]
+(1, 2, 3, 4, 5) 1 6 5/6 {'nodes': 8, 'splits': 7, 'maxwidth': 2}
+(1, 2, 3, 4, 5) 167 1000 None {'nodes': 12, 'splits': 12, 'maxwidth': 2}

@@ -1,0 +1,37 @@
+PT019-K1-A00-DECISION.md: OK
+TightCharge.log: OK
+TightOwner.log: OK
+bridge-axioms.txt: OK
+build.sh: OK
+check.py: OK
+expected.txt: OK
+lean/Block.lean: OK
+lean/Core.lean: OK
+lean/Endpoint.lean: OK
+lean/K1Bridge.lean: OK
+lean/Shift.lean: OK
+lean/TFN_Spec_v02.lean: OK
+lean/TightCharge.lean: OK
+lean/TightOwner.lean: OK
+replay.sh: OK
+Lean (version 4.16.0, aarch64-unknown-linux-gnu, commit 128a1e6b0a82, Release)
+Building TFN_Spec_v02
+Building Endpoint
+Building Shift
+Building Block
+Building Core
+Building TightOwner
+Building TightCharge
+Building K1Bridge
+'PT019Spec.K1.strictToAccept' depends on axioms: [propext]
+'PT019Spec.K1.shiftRow' depends on axioms: [propext, Quot.sound]
+'PT019Spec.K1.signed' depends on axioms: [propext, Quot.sound]
+'PT019Spec.K1.shiftAll' depends on axioms: [propext, Quot.sound]
+'PT019Spec.K1.missing' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PT019Spec.K1.strict_of_base' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PT019Spec.K1.feasible_of_base' depends on axioms: [propext, Classical.choice, Quot.sound]
+K1 bridge + TightOwner/Charge PASS. K1Base remains a premise.
+
+real	0m8.510s
+user	0m7.124s
+sys	0m0.601s

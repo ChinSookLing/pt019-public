@@ -1,0 +1,256 @@
+1c1,14
+< """PT019-Q092 (Hesper, A03) chain6_v3.py = Q089 chain6_v2.py (743007ec...) with the F5-centre stand-in replaced:
+---
+> """PT019-Q095 (Hesper, A03) chain6_v4.py = Q092 chain6_v3.py (d22cbc00...) with two changes (Q094-A00 sec 2, sec 3):
+>  (1) explicit F5-INT adapter f5_adapt: abs -> dedupe -> the frozen implementation's canonical order (sorted ascending, as
+>      f5int.F5int L83 builds A); before the call assert the theorem domain (all entries int and nonzero, 1 <= #distinct
+>      |v| <= 4); the adapted tuple (not the five rows) is what CL.f5_centre receives; the output time is still re-checked
+>      on the ORIGINAL five rows (5*min >= d on |v|) and the open-box assertion is unchanged.
+>  (2) k_C2, k_star, k_C2_rec and the old C1-hit guard (h1 > k -> SystemExit) are removed from the main path. On every
+>      input that actually runs ZR and fails, fail_check records (a) relation validity of the basis used, (b) whether that
+>      basis meets the signed reduced-basis conditions (rank 4: LLL (S)+(Lv) delta=3/4, Q052 sec 1; rank 3: Lagrange),
+>      (c) the rank-drop conditions after C3, (d) the exact bound rank 4 |b1|_inf < 130L, rank 3 |b1|_inf <= 30L (plus the
+>      l2 forms 4 rho^2 |b1|_2^2 <= 75, rho^2 |b1|_2^2 <= 1). A bound failure stops that input (ZRBOUND, no fallback).
+>      Diagnostic only (TEST): a sandbox re-implementation of the Q052 sec 2 reduction (NOT the frozen zrd4.py, Q052 ZIP
+>      missing) re-runs ZR; samples where it closes are listed separately. The current basis is the pairwise-reduced one.
+> --- Q092 docstring follows ---
+> PT019-Q092 (Hesper, A03) chain6_v3.py = Q089 chain6_v2.py (743007ec...) with the F5-centre stand-in replaced:
+48c61,63
+< KC2 = []                      # Q092: (r, rho denominator, k returned, IDEA bound k*)
+---
+> FCHK = []                     # Q095: one dict per ZR run that failed (chain and zr_stress)
+> NOZR = []                     # Q095: descents taken with ZR switched off (sample-signed): NOT ZR failures
+> ADAPT = dict(calls=0, deduped=0, signflip=0, idem=0)
+53a69,71
+> class ZRBound(Exception):
+>     pass
+> 
+116,122c134
+<     v = list(v); k = len(set(abs(x) for x in v))
+<     why = None
+<     if not all(type(x) is int for x in v): why = 'non-int entry'
+<     elif any(x == 0 for x in v): why = 'zero entry'
+<     elif not 1 <= k <= 4: why = '#distinct |v| = %d' % k
+<     if why:
+<         F5OOD.append((site, tuple(v), why)); raise F5Fail('F5-INT out of domain at %s: v=%s (%s)' % (site, v, why))
+---
+>     v = list(v)
+124c136,140
+<         br, d, a, strict, qs = CL.f5_centre(v)            # wrapper: 5*min>=d on |v| (cl7load _cert)
+---
+>         cv = f5_adapt(v)                                  # Q095: explicit adapter; domain asserted before the call
+>     except AssertionError as e:
+>         F5OOD.append((site, tuple(v), str(e))); raise F5Fail('F5-INT out of domain at %s: v=%s (%s)' % (site, v, e))
+>     try:
+>         br, d, a, strict, qs = CL.f5_centre(list(cv))     # wrapper: 5*min>=d on the adapted values (cl7load _cert)
+129c145
+<     F5TAB.append((site, tuple(v), br, d, a, strict))
+---
+>     F5TAB.append((site, tuple(v), br, d, a, strict, cv))
+131a148,160
+> def f5_adapt(v):
+>     """Q095 (Q094-A00 sec 2): the mathematical input of F5(int) is the set of <= 4 distinct nonzero |v|. Abs, dedupe,
+>     canonical order of the frozen implementation (sorted ascending: f5int.F5int L83 'A = sorted(set(abs(x) for x in c))').
+>     Domain asserted here, before any call: every entry int, none zero, 1 <= #distinct <= 4."""
+>     assert all(type(x) is int for x in v), 'non-int entry'
+>     assert all(x != 0 for x in v), 'zero entry'
+>     cv = tuple(sorted(set(abs(x) for x in v)))
+>     assert 1 <= len(cv) <= 4, '#distinct |v| = %d' % len(cv)
+>     assert all(c > 0 for c in cv) and list(cv) == sorted(set(abs(x) for x in cv))   # idempotent under F5int's own step 1
+>     ADAPT['calls'] += 1; ADAPT['deduped'] += (len(cv) < len(v)); ADAPT['signflip'] += any(x < 0 for x in v)
+>     ADAPT['idem'] += 1
+>     return cv
+> 
+181,204d209
+< def k_C2(r, rho):
+<     """B1-15 C2 with rho = p/q: smallest certified k with q^(2k) > r(2k+1)(q^2-4p^2)^k.  Float only PROPOSES k; the
+<     certificate is exact: (1+a)^k >= sum_{j<=J} C(k,j) a^j with a = 4p^2/(q^2-4p^2), compared in Fractions."""
+<     p, q = rho.numerator, rho.denominator; a = F(4 * p * p, q * q - 4 * p * p)
+<     k = 1
+<     while not (k * math.log1p(float(a)) > math.log(r * (2 * k + 1)) + 1e-9): k = max(k + 1, int(k * 1.2))
+<     while True:
+<         s = F(0); term = F(1)
+<         for j in range(0, 80):
+<             if j: term = term * (k - j + 1) / j * a
+<             s += term
+<             if s > r * (2 * k + 1): return k
+<         k = int(k * 1.1) + 1
+< 
+< def k_star(r, rho):
+<     """Q092 IDEA bound for the C2 order (not signed): b = 4 rho^2 <= ln(1+a) (a = 4p^2/(q^2-4p^2)); with ln y <= y/e,
+<     k b > ln(3 r k) holds once k b >= ln(3r/b) / (1 - 1/e); 1/(1-1/e) < 1.6. So the C2 inequality holds at
+<     k* = floor(1.6 ln(3r/b) / b) + 1 (assumes 2k+1 <= 3k, i.e. k >= 1)."""
+<     b = 4 * rho * rho
+<     return int(F(16, 10) * F(math.log(3 * r / float(b))) / b) + 1
+< 
+< def k_C2_rec(r, rho):
+<     k = k_C2(r, rho); KC2.append((r, rho.denominator, k, k_star(r, rho))); return k
+< 
+265a271,369
+> # ---------------- Q095: ZR failure check (Q054-A00 sec 1-2; Q052 sec 1, 2, 4) ----------------
+> def gso(Bs):
+>     """exact Gram-Schmidt: mu[q][j], D2[q] = |b_q*|^2"""
+>     bs = []; mu = [[F(0)] * len(Bs) for _ in Bs]; D2 = []
+>     for q, b in enumerate(Bs):
+>         v = [F(c) for c in b]
+>         for j in range(q):
+>             mu[q][j] = F(dot(b, bs[j])) / D2[j] if D2[j] else F(0); v = [p - mu[q][j] * s_ for p, s_ in zip(v, bs[j])]
+>         bs.append(v); D2.append(sum(c * c for c in v))
+>     return mu, D2
+> 
+> def signed_conditions(Bs):
+>     """rank 4 (3 vectors): (S) |mu_qj| <= 1/2 and (Lv) D_k^2 >= (3/4 - mu_{k,k-1}^2) D_{k-1}^2 (Q052 sec 1).
+>     rank 3 (2 vectors): Lagrange-reduced: |mu_21| <= 1/2 and |b1|_2 <= |b2|_2."""
+>     mu, D2 = gso(Bs); m = len(Bs)
+>     S = all(abs(mu[q][j]) <= F(1, 2) for q in range(m) for j in range(q))
+>     if m == 3:
+>         Lv = all(D2[k] >= (F(3, 4) - mu[k][k - 1] ** 2) * D2[k - 1] for k in range(1, m)); return S, Lv
+>     n2 = lambda b: sum(c * c for c in b)
+>     return S, n2(Bs[0]) <= n2(Bs[1])
+> 
+> def lll34(x):
+>     """TEST re-implementation of the Q052 sec 2 reduction text (int_kernel saturated basis, exact delta = 3/4 LLL, q =
+>     floor(mu + 1/2)); for rank 3 (2 vectors) the same loop with delta = 1 is the Lagrange reduction. NOT the frozen zrd4.py."""
+>     Bs = [list(e) for e in M.int_kernel([list(x)], len(x))]; k = 1; swaps = 0
+>     delta = F(1) if len(Bs) == 2 else F(3, 4)          # rank 3 (2 vectors): Lagrange (delta = 1); rank 4: LLL delta = 3/4
+>     while k < len(Bs):
+>         for j in range(k - 1, -1, -1):
+>             mu, D2 = gso(Bs); q = floor(mu[k][j] + F(1, 2))
+>             if q: Bs[k] = [p - q * s_ for p, s_ in zip(Bs[k], Bs[j])]
+>         mu, D2 = gso(Bs)
+>         if D2[k] >= (delta - mu[k][k - 1] ** 2) * D2[k - 1]: k += 1
+>         else: Bs[k], Bs[k - 1] = Bs[k - 1], Bs[k]; k = max(k - 1, 1); swaps += 1
+>     return Bs, swaps
+> 
+> def rel_valid(Bs, x):
+>     """rows integer, nonzero, in x^perp, rank r-1, det(B B^T) = |x|_2^2 (basis of the saturated lattice), b1 primitive"""
+>     r = len(x)
+>     if not all(any(b) and dot(b, x) == 0 for b in Bs) or M.rank_exact(Bs) != r - 1: return False
+>     _, D2 = gso(Bs); det = F(1)
+>     for d in D2: det *= d
+>     return det == sum(c * c for c in x) and gcd(*Bs[0]) == 1
+> 
+> def bound_ok(r, L, b1):
+>     h = max(map(abs, b1)); n2 = sum(c * c for c in b1)
+>     if r == 4: return h < 130 * L, n2 <= 16875 * L * L, '|b1|_inf<130L'
+>     return h <= 30 * L, n2 <= 900 * L * L, '|b1|_inf<=30L'
+> 
+> def fail_check(where, u, x, r, th0, rho, L, Mrel):
+>     assert rho == F(1, 30 * L)
+>     b1 = Mrel[0]; bi, b2, txt = bound_ok(r, L, b1); S, Lv = signed_conditions(Mrel)
+>     rec = dict(where=where, u=u, x=tuple(x), r=r, L=L, h=max(map(abs, b1)), n2=sum(c * c for c in b1),
+>                rel=int(rel_valid(Mrel, x)), S=int(S), Lv=int(Lv), basis_signed=int(S and Lv), bound=int(bi), l2=int(b2),
+>                bound_txt=txt, drop=None)
+>     Bs, sw = lll34(x); S2, Lv2 = signed_conditions(Bs)
+>     t2, dist2 = zr_readout(x, th0, rho, Bs)
+>     sb, sl2, _ = bound_ok(r, L, Bs[0])
+>     rec.update(s_ok=int(S2 and Lv2 and rel_valid(Bs, x)), s_swaps=sw, s_close=int(t2 is not None), s_h=max(map(abs, Bs[0])),
+>                s_bound=int(sb), s_l2=int(sl2), same_b1=int(Bs[0] == b1 or [-c for c in Bs[0]] == b1),
+>                same_basis=int(Bs == Mrel))
+>     if t2 is not None:
+>         uu = [abs(z) for z in u]
+>         rec['s_cert'] = int(t2.numerator > 0 and M.ok_closed(uu, t2.numerator, t2.denominator))
+>     FCHK.append(rec)
+>     return rec
+> 
+> def fchk_summary(tag):
+>     for where in ('chain', 'stress'):
+>         for r in (4, 3):
+>             R = [f for f in FCHK if f['where'] == where and f['r'] == r]
+>             if not R: continue
+>             sm = lambda k: sum(1 for f in R if f[k])
+>             wr = max(f['h'] / ((130 if r == 4 else 30) * f['L']) for f in R)
+>             print('Q095 FAILCHK %s %s rank %d: ZR failures %d; relation valid %d; used basis meets signed cond %d (S %d, %s %d); '
+>                   'rank-drop ok %s; |b1|_inf bound %d; l2 bound %d; worst h/bound %.4f | sandbox signed-type basis: valid+cond %d, '
+>                   'same b1 %d, same basis %d, ZR closes %d, bound %d'
+>                   % (tag, where, r, len(R), sm('rel'), sm('basis_signed'), sm('S'), 'Lv' if r == 4 else 'Lagr', sm('Lv'),
+>                      ('%d/%d' % (sum(1 for f in R if f['drop']), sum(1 for f in R if f['drop'] is not None))) if where == 'chain' else 'n/a',
+>                      sm('bound'), sm('l2'), wr, sm('s_ok'), sm('same_b1'), sm('same_basis'), sm('s_close'), sm('s_bound')))
+>     for f in FCHK:
+>         if f['s_close']:
+>             print('Q095 DIAG ZR-closes-under-sandbox-basis %s rank %d u=%s x=%s (used-basis |b1|_inf=%d, sandbox |b1|_inf=%d, cert %s)'
+>                   % (f['where'], f['r'], ','.join(map(str, f['u'])), ','.join(map(str, f['x'])), f['h'], f['s_h'], f.get('s_cert')))
+>     if NOZR:
+>         print('Q095 NOZR %s: descents with ZR off %d (rank4 %d, rank3 %d); |b1|_inf within 130L/30L %d; ZR would close (diagnostic, '
+>               'path unchanged): used basis %d, sandbox signed-type basis %d -- not ZR failures, diagnostic only'
+>               % (tag, len(NOZR), sum(1 for z in NOZR if z['r'] == 4), sum(1 for z in NOZR if z['r'] == 3), sum(1 for z in NOZR if z['bound']),
+>                  sum(z['zr_close'] for z in NOZR), sum(z['s_close'] for z in NOZR)))
+>         for z in NOZR:
+>             if z['zr_close'] or z['s_close']:
+>                 print('Q095 DIAG ZR-off descent where ZR would close: rank %d u=%s (used basis %d, sandbox basis %d)'
+>                       % (z['r'], ','.join(map(str, z['u'])), z['zr_close'], z['s_close']))
+>     tsv = os.environ.get('Q095_FTSV')
+>     if tsv:
+>         keys = ['where', 'r', 'L', 'h', 'n2', 'rel', 'S', 'Lv', 'bound', 'l2', 'drop', 's_ok', 's_swaps', 's_close', 's_h', 's_bound', 'same_b1', 'same_basis']
+>         with open(tsv, 'w') as fh:
+>             for f in FCHK:
+>                 fh.write('\t'.join([','.join(map(str, f['u'])), ','.join(map(str, f['x']))] + [str(f[k]) for k in keys]) + '\n')
+> 
+269c373
+<         th0, rho, L, tau = umn_r(A); k = k_C2_rec(r, rho); Mrel = reduced_relations(x)
+---
+>         th0, rho, L, tau = umn_r(A); Mrel = reduced_relations(x)
+279,281c383,397
+<         log.append('rank %d: UMN-r rho=1/%d (tau=%d) k(C2)=%d; ZR failed (dist %.3g); shortest reduced relation |b1|_inf=%d, rho|b1|_1=%.3g'
+<                    % (r, rho.denominator, tau, k, float(dist), h1, float(rho * sum(map(abs, b1)))))
+<         if h1 > k: raise SystemExit('C1 hit branch: no relation of height <= k found by reduction (not reached in this TEST)')
+---
+>         if USE_ZR:
+>             fc = fail_check('chain', tuple(u), x, r, th0, rho, L, Mrel)
+>             log.append('rank %d: UMN-r rho=1/%d (tau=%d); ZR failed (dist %.3g); shortest reduced relation |b1|_inf=%d, rho|b1|_1=%.3g; '
+>                        'FAILCHK rel=%d basis(signed cond)=%d bound(%s)=%d'
+>                        % (r, rho.denominator, tau, float(dist), h1, float(rho * sum(map(abs, b1))), fc['rel'], fc['basis_signed'],
+>                           fc['bound_txt'], fc['bound']))
+>             if not fc['bound']:
+>                 raise ZRBound('rank %d ZR failure with |b1|_inf=%d outside %s' % (r, h1, fc['bound_txt']))
+>         else:
+>             tz, _ = zr_readout(x, th0, rho, Mrel); Bs, _ = lll34(x); ts, _ = zr_readout(x, th0, rho, Bs)   # diagnostic only
+>             NOZR.append(dict(u=tuple(u), r=r, L=L, h=h1, bound=(h1 < 130 * L if r == 4 else h1 <= 30 * L),
+>                              zr_close=int(tz is not None), s_close=int(ts is not None)))
+>             log.append('rank %d: UMN-r rho=1/%d (tau=%d); ZR not run (sample-signed); shortest reduced relation |b1|_inf=%d, rho|b1|_1=%.3g'
+>                        % (r, rho.denominator, tau, h1, float(rho * sum(map(abs, b1)))))
+>         x_old, A_old = list(x), [list(rw) for rw in A]
+290a407,409
+>         drop = (g == 1 and all(any(rw) for rw in A) and M.rank_exact(A) == r and [dot(rw, x) for rw in A] == list(u)
+>                 and gcd(*c) == 1 and dot(c, x_old) == 0)
+>         if USE_ZR: FCHK[-1]['drop'] = int(drop)
+346a466,467
+>             except ZRBound as e:
+>                 log, how = ['ZRBOUND %s' % e], 'ZRBOUND'
+354c475
+<     a49_summary()
+---
+>     a49_summary(); fchk_summary('seed=%d' % seed)
+370c491
+<     for s_, v, b, d, a, st in F5TAB:
+---
+>     for s_, v, b, d, a, st, cv in F5TAB:
+380,384c501,503
+<     if KC2:
+<         over = sum(1 for t in KC2 if t[2] > t[3])
+<         print('Q092 kC2: calls %d, k range %d..%d, k*/k range %.3f..%.3f, k > k* (IDEA bound violated) %d'
+<               % (len(KC2), min(t[2] for t in KC2), max(t[2] for t in KC2), min(t[3] / t[2] for t in KC2),
+<                  max(t[3] / t[2] for t in KC2), over))
+---
+>     print('Q095 F5-adapter: calls %d, dedupe removed rows %d, sign normalised %d, idempotent %d; passed lengths %s'
+>           % (ADAPT['calls'], ADAPT['deduped'], ADAPT['signflip'], ADAPT['idem'],
+>              dict(sorted(collections_count(len(t[6]) for t in F5TAB).items()))))
+388,392c507,512
+<             for s_, v, b, d, a, st in F5TAB: f.write('%s\t%s\t%d\t%d\t%s\t%s\n' % (s_, ','.join(map(str, v)), a, d, b, 'strict' if st else 'closed'))
+<     tsv = os.environ.get('Q092_KTSV')
+<     if tsv:
+<         with open(tsv, 'w') as f:
+<             for t in KC2: f.write('%d\t%d\t%d\t%d\n' % t)
+---
+>             for s_, v, b, d, a, st, cv in F5TAB: f.write('%s\t%s\t%d\t%d\t%s\t%s\t%s\n' % (s_, ','.join(map(str, v)), a, d, b, 'strict' if st else 'closed', ','.join(map(str, cv))))
+> 
+> def collections_count(it):
+>     c = {}
+>     for k in it: c[k] = c.get(k, 0) + 1
+>     return c
+467a588
+>                 if r >= 3: fail_check('stress', tuple(u), x, r, th0, rho, L, Mrel)
+472c593
+<     f5_summary()
+---
+>     f5_summary(); fchk_summary('zr seed=%d' % seed)

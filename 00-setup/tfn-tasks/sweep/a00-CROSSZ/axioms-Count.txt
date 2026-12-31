@@ -1,0 +1,6 @@
+'Direct.mem_rows' depends on axioms: [propext, Quot.sound]
+'Direct.nd_rows' depends on axioms: [propext, Quot.sound]
+'Direct.len_rows' depends on axioms: [propext, Quot.sound]
+'Direct.tickets' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Direct.in_window' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Direct.same_windows' depends on axioms: [propext, Quot.sound]

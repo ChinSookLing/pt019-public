@@ -1,0 +1,15 @@
+joint obstruction 10 5/12 ('unit', 12, 5) explicit 5/12 min 1/6
+joint obstruction 11 1/12 ('unit', 12, 1) explicit 1/12 min 1/6
+boundary 80 low odds 0 direct 41/84 reader 1/84 ('unit', 84, 1)
+boundary 80 low odds 8 direct 41/84 reader 37/84 ('unit', 84, 25)
+boundary 80 low odds 16 direct 41/84 reader 25/84 ('unit', 84, 37)
+boundary 100 low odds 0 direct 51/104 reader 1/104 ('unit', 104, 1)
+boundary 100 low odds 10 direct 51/104 reader 61/104 ('unit', 104, 29)
+boundary 100 low odds 20 direct 51/104 reader 33/104 ('unit', 104, 41)
+boundary 320 low odds 0 direct 161/324 reader 1/324 ('unit', 324, 1)
+boundary 320 low odds 32 direct 161/324 reader 253/324 ('unit', 324, 73)
+boundary 320 low odds 64 direct 161/324 reader 47/324 ('unit', 324, 131)
+boundary 1280 low odds 0 direct 641/1284 reader 1/1284 ('unit', 1284, 1)
+boundary 1280 low odds 128 direct 641/1284 reader 877/1284 ('unit', 1284, 265)
+boundary 1280 low odds 256 direct 641/1284 reader 551/1284 ('unit', 1284, 515)
+witness TEST OK

@@ -1,0 +1,296 @@
+key	sha256_12	line_range	cited_count	first_line_text
+f5int	8ac56bce72e1	40	1	u = D5[0] // 5; n = 5 ** (1 + v5(u)); theta = Fr(1, n)
+f5int	8ac56bce72e1	53	0	u = v0 // 5; n = 5 ** (1 + v5(u)); W = sorted(W)
+f5int	8ac56bce72e1	83	0	A = sorted(set(abs(x) for x in c)); assert all(A) and 1 <= len(A) <= 4
+chain6_v8	c54ee37608a7	89	3	'umn.py': 'e1e0daeb2468f9c9a7883f45d655673ffde4a130138e48f330ef895d7c9e03c0',
+chain6_v8	c54ee37608a7	141-145	4	def check6(u, a, D):
+chain6_v8	c54ee37608a7	162-163	3	def nrm(x):
+chain6_v8	c54ee37608a7	209-221	1	v = list(v)
+chain6_v8	c54ee37608a7	215	1	br, d, a, strict, qs = CL.f5_centre(list(cv))     # wrapper: 5*min>=d on the adapted values (cl7load _cert)
+chain6_v8	c54ee37608a7	218	4	good = 0 < a < d and all(5 * min(a * abs(x) % d, d - a * abs(x) % d) >= d for x in v)
+chain6_v8	c54ee37608a7	221	2	return F(a, d)
+chain6_v8	c54ee37608a7	223-234	2	def f5_adapt(v):
+chain6_v8	c54ee37608a7	236-242	2	def certify2(u, A, x):
+chain6_v8	c54ee37608a7	236-253	2	def certify2(u, A, x):
+chain6_v8	c54ee37608a7	237-251	1	A = [tuple(r) for r in A]
+chain6_v8	c54ee37608a7	238	3	w, v = umn.construct(A); assert len(set(map(abs, v))) <= 4
+chain6_v8	c54ee37608a7	239	6	t = f5_time(v, 'certify2'); th = (t * w[0], t * w[1])
+chain6_v8	c54ee37608a7	239-241	3	t = f5_time(v, 'certify2'); th = (t * w[0], t * w[1])
+chain6_v8	c54ee37608a7	240	10	L = max(abs(a) + abs(b) for a, b in A); rho = F(1, 30 * L)
+chain6_v8	c54ee37608a7	241	6	assert all(rho * (abs(a) + abs(b)) <= nrm(a * th[0] + b * th[1]) - F(1, 6) for a, b in A)
+chain6_v8	c54ee37608a7	242	9	if abs(x[0]) + abs(x[1]) > 15 * L:
+chain6_v8	c54ee37608a7	242-249	1	if abs(x[0]) + abs(x[1]) > 15 * L:
+chain6_v8	c54ee37608a7	243	1	tt = M.lr2sq_time(th, rho, x[0], x[1]); a_, D_ = tt.numerator, tt.denominator; how = 'LR2-SQ'
+chain6_v8	c54ee37608a7	246	2	r = CL.a49_select(tuple(u))                    # wrapper: return type pinned + 6*min>=D on |u|
+chain6_v8	c54ee37608a7	250	1	A49TAB.append((tuple(u), a_, D_, r.branch))
+chain6_v8	c54ee37608a7	251	12	assert M.ok_closed(u, a_, D_) and check6(u, a_, D_)
+chain6_v8	c54ee37608a7	255-283	1	def umn_r(A):
+chain6_v8	c54ee37608a7	257	2	i, j = next((i, j) for i, j in itertools.combinations(range(n), 2) if rk([A[i], A[j]]) == 2)
+chain6_v8	c54ee37608a7	257-269	1	i, j = next((i, j) for i, j in itertools.combinations(range(n), 2) if rk([A[i], A[j]]) == 2)
+chain6_v8	c54ee37608a7	258	2	inP = [k for k in range(n) if rk([A[i], A[j], A[k]]) == 2]
+chain6_v8	c54ee37608a7	259-262	4	def coords(l):
+chain6_v8	c54ee37608a7	262	6	if D: return (F(l[c1] * A[j][c2] - l[c2] * A[j][c1], D), F(A[i][c1] * l[c2] - A[i][c2] * l[c1], D))
+chain6_v8	c54ee37608a7	266-267	3	reps.append((math.atan2(float(s * b), float(s * a)), k, s, (s * a, s * b)))
+chain6_v8	c54ee37608a7	269	2	if not lines or lines[-1][3][0] * ab[1] - lines[-1][3][1] * ab[0] != 0: lines.append((ang, k, s, ab))
+chain6_v8	c54ee37608a7	271	4	m = [s1 * A[k1][c] + s2 * A[k2][c] for c in range(r)]
+chain6_v8	c54ee37608a7	272	2	assert all(rk([m, A[k]]) == 2 for k in range(n))
+chain6_v8	c54ee37608a7	273	8	E = M.int_kernel([m], r)
+chain6_v8	c54ee37608a7	275-276	4	for tau in range(0, 5 * (r - 2) + 1):
+chain6_v8	c54ee37608a7	277	4	if all(dot(A[k], w) != 0 for k in range(n)): break
+chain6_v8	c54ee37608a7	285-298	8	def reduced_relations(x):
+chain6_v8	c54ee37608a7	286	2	E = [list(e) for e in M.int_kernel([list(x)], len(x))]
+chain6_v8	c54ee37608a7	309-310	0	P = reduced_relations(x)                               # diagnostic comparison only (Q095 basis)
+chain6_v8	c54ee37608a7	491	1	log.append('rank %d: ZR readout fired (dist %.3g < rho=1/%d), t=%d/%d' % (r, float(dist), rho.denominator, t.n
+chain6_v8	c54ee37608a7	494-510	1	if USE_ZR:
+chain6_v8	c54ee37608a7	515	2	B = M.int_kernel([c], r); Bm = [[B[q][i] for q in range(r - 1)] for i in range(r)]
+chain6_v8	c54ee37608a7	529-552	4	def handle(u, cl):
+chain6_v8	c54ee37608a7	538	13	Kk = M.int_kernel(three, n); A = [[Kk[q][i] for q in range(2)] for i in range(n)]; x = solve(A, u)
+chain6_v8	c54ee37608a7	541	4	assert M.ok_closed(u, a_, D_)
+chain6_v8	c54ee37608a7	542-549	1	R12REC.append((tuple(u), [tuple(b) for b in Bl], R12DROP, tuple(Bl[R12DROP]), M.rank_exact(A), how, a_, D_))
+chain6_v8	c54ee37608a7	551-552	1	Bl = M.basis_rows(lv); r = n - d
+chain6_v8	c54ee37608a7	552	33	Kk = M.int_kernel(Bl, n); A = [[Kk[q][i] for q in range(r)] for i in range(n)]; x = solve(A, u)
+chain6_v8	c54ee37608a7	554	4	assert M.ok_closed(u, a_, D_) and check6(u, a_, D_)
+chain6_v10	33ab17e79e66	169	0	USE_ZR = True
+chain6_v10	33ab17e79e66	275	0	t = f5_time(v, 'certify2'); th = (t * w[0], t * w[1])
+chain6_v10	33ab17e79e66	287	0	assert M.ok_closed(u, a_, D_) and check6(u, a_, D_)
+chain6_v10	33ab17e79e66	317	0	t = f5_time(v, 'umn_r%d' % r); th = [t * c for c in w]
+chain6_v10	33ab17e79e66	346-348	0	if os.environ.get('PT019_DIAG_PW') == '1':              # Q178 (D1): diagnostic only, off the priced path by d
+chain6_v10	33ab17e79e66	524	0	t, dist = zr_readout(x, th0, rho, Mrel) if USE_ZR else (None, F(-1))
+chain6_v10	33ab17e79e66	546-548	0	ok146, _r146 = Z.failure_ok(r, rho, b1)                    # Q161: frozen zrd4.chain_noscan L146 guard
+chain6_v10	33ab17e79e66	571-589	0	if d == 4:
+chain6_v10	33ab17e79e66	590-593	0	Bl = M.basis_rows(lv); r = n - d
+m2_first	ef21a943889e	47-78	1	def entry(u):
+m2_first	ef21a943889e	56	5	BOXK = list(itertools.product(range(-K, K + 1), repeat=n - 1))
+m2_first	ef21a943889e	56-78	2	BOXK = list(itertools.product(range(-K, K + 1), repeat=n - 1))
+m2_first	ef21a943889e	62	1	tot = Fr(0)
+m2_first	ef21a943889e	67	4	p *= C[s]
+m2_first	ef21a943889e	68	1	tot += p
+m2_first	ef21a943889e	77	1	out.append(((i + 1, j + 1), d, m - THR))
+m2_first	ef21a943889e	78	1	return all(x[2] <= 0 for x in out), out
+m2_first	ef21a943889e	82-96	6	def rank_exact(vecs):
+m2_first	ef21a943889e	102-115	15	def lifts(u):
+m2_first	ef21a943889e	127-160	4	def int_kernel(rows, m):
+m2_first	ef21a943889e	135-155	2	while True:
+m2_first	ef21a943889e	147-151	2	for M_ in (A, U):
+m2_first	ef21a943889e	157-159	4	for z in ker:
+m2_first	ef21a943889e	176-194	9	def lr2sq_time(theta, rho, s, p):
+m2_first	ef21a943889e	197-198	5	def ok_closed(u, a, d):
+umn	e1e0daeb2468	10-27	2	def construct(S):
+umn	e1e0daeb2468	12-14	3	for l in S:
+umn	e1e0daeb2468	14	9	reps.append((math.atan2(a[1], a[0]), a))
+umn	e1e0daeb2468	18	2	if not lines or det(lines[-1], a) != 0:
+umn	e1e0daeb2468	20	1	assert len(lines) >= 2
+umn	e1e0daeb2468	22	1	m = (a[0] + b[0], a[1] + b[1])
+umn	e1e0daeb2468	23	2	assert all(det(m, l) != 0 for l in S), 'consecutive-lines lemma violated'
+umn	e1e0daeb2468	24	3	g = math.gcd(abs(m[0]), abs(m[1])); w = (-m[1] // g, m[0] // g)
+umn	e1e0daeb2468	25	2	v = [l[0] * w[0] + l[1] * w[1] for l in S]
+zrd4	175ab6d45257	25-81	1	def gso(B):
+zrd4	175ab6d45257	72	0	def relation_basis(x):
+zrd4	175ab6d45257	74	8	E = M.int_kernel([list(x)], len(x))
+zrd4	175ab6d45257	83	0	def failure_ok(r, rho, b1):
+zrd4	175ab6d45257	146	0	b1 = R[0]; ok, ratio = failure_ok(r, rho, b1); assert ok
+g7	da32a0a335ac	19-51	1	N, n = 7, 6
+g7	da32a0a335ac	24-26	5	CI = {s: (-1) ** (s % 2) * comb(2 * K, K + s) for s in range(-K, K + 1)}   # c_s * 4^K (integers)
+g7	da32a0a335ac	40-51	2	def d_fails_all(u):
+g7	da32a0a335ac	48	5	for s in y: p *= CI[s]
+g7	da32a0a335ac	49	1	mu += p
+g7	da32a0a335ac	50	1	if mu > THR: return False
+g7	da32a0a335ac	53-63	15	def lifts(u):
+g7	da32a0a335ac	79	3	for v in sorted(vecs, key=lambda h: (max(map(abs, h)), h)):
+g7	da32a0a335ac	83-105	1	def int_kernel(rows, m):
+g7	da32a0a335ac	126-145	4	def det(M):
+g7	da32a0a335ac	126-151	2	def det(M):
+g7	da32a0a335ac	169-185	5	def dispatch(u):
+g7	da32a0a335ac	172	4	B = basis_rows(list(lv)); ker = int_kernel(B, 6); assert len(ker) == 2
+g7	da32a0a335ac	172-173	13	B = basis_rows(list(lv)); ker = int_kernel(B, 6); assert len(ker) == 2
+g7	da32a0a335ac	173	1	Hb = hnf2(ker); A = [(Hb[0][l], Hb[1][l]) for l in range(6)]
+g7	da32a0a335ac	174-176	2	g = 0
+g7	da32a0a335ac	177-182	4	for i, j in itertools.combinations(range(6), 2):
+g7	da32a0a335ac	184	1	lam = next(m for m in range(1, 24) if rank([h for h in lv if max(map(abs, h)) <= m] or [[0] * 6]) == 4)
+bc160	7dec989d7bd3	68	6	def PHI(beta): return 2 * G(2 * beta + 1) + 6 * M(2 * beta + 1, 2 * beta + 1) + 2 * (2 * beta + 2)
+bc160	7dec989d7bd3	192-211	1	def comp_centre(N, r, La, chain):
+bc160	7dec989d7bd3	207-219	4	theta = r * PHI(Lth + 1)
+bc160	7dec989d7bd3	222-239	1	def comp_a49_plane(LV):
+bc160	7dec989d7bd3	258-289	1	def layer(N, r, La, Lx, Lu):
+bc160	7dec989d7bd3	275-284	4	def chain(N, R):
+selector	43310791ed25	29-35	20	def safe(speeds,t):
+selector	43310791ed25	39-41	4	def finite_table():
+selector	43310791ed25	41	2	return data['times'],{int(v):int(s,16) for v,s in data['masks'].items()}
+selector	43310791ed25	45-52	1	times,masks=finite_table()
+selector	43310791ed25	46-48	3	bits=masks[U[0]]
+selector	43310791ed25	48	3	bits &= masks[v]
+selector	43310791ed25	49-52	3	if not bits:
+selector	43310791ed25	51	1	i=(bits & -bits).bit_length()-1
+selector	43310791ed25	52	6	return F(*times[i])
+selector	43310791ed25	106	3	def plane_time(U,p,q):
+selector	43310791ed25	106-109	1	def plane_time(U,p,q):
+selector	43310791ed25	107	2	a,b=coordinates([p,q],U)
+selector	43310791ed25	107-108	2	a,b=coordinates([p,q],U)
+selector	43310791ed25	108	6	assert a.denominator==b.denominator==1 and gcd(int(a),int(b))==1
+selector	43310791ed25	108-109	2	assert a.denominator==b.denominator==1 and gcd(int(a),int(b))==1
+selector	43310791ed25	184-192	3	if len(speeds)!=5 or any(type(v) is not int or v==0 for v in speeds):
+selector	43310791ed25	184-193	24	if len(speeds)!=5 or any(type(v) is not int or v==0 for v in speeds):
+selector	43310791ed25	186	5	common=gcd(*speeds)
+selector	43310791ed25	187	1	values={abs(v)//common for v in speeds}
+selector	43310791ed25	193	6	result=(Selection(short_input(U),'finite',None) if dot(U,U)<TAIL else geometric(U))
+selector	43310791ed25	194	11	t=result.time/common
+g2cl7	9c0c4d1b6487	30-31	1	def nrm(x):
+g2cl7	9c0c4d1b6487	31	4	x = x - floor(x); return min(x, 1 - x)
+g2cl7	9c0c4d1b6487	33-48	4	def w6(vals):
+g2cl7	9c0c4d1b6487	36-43	15	S = sorted(set(abs(v) for v in vals)); assert S and S[0] > 0 and len(S) <= 5
+g2cl7	9c0c4d1b6487	45	10	assert all(6 * min(a * s % D, D - a * s % D) >= D for s in S2)
+g2cl7	9c0c4d1b6487	46	12	t = F(a, D * g)
+g2cl7	9c0c4d1b6487	47	4	assert all(nrm(t * v) >= F(1, 6) for v in vals)
+g2cl7	9c0c4d1b6487	50-74	6	def umn_r7(A):
+g2cl7	9c0c4d1b6487	60	1	a, b = coords(A[k]); s = 1 if (b > 0 or (b == 0 and a > 0)) else -1
+g2cl7	9c0c4d1b6487	61	8	reps.append((math.atan2(float(s * b), float(s * a)), k, s, (s * a, s * b)))
+g2cl7	9c0c4d1b6487	61-62	1	reps.append((math.atan2(float(s * b), float(s * a)), k, s, (s * a, s * b)))
+g2cl7	9c0c4d1b6487	68	4	E = M.int_kernel([m], r)
+g2cl7	9c0c4d1b6487	69-71	1	for tau in range(0, ROWS * (r - 2) + 1):                         # Lemma W(7)
+g2cl7	9c0c4d1b6487	75-77	11	t = w6(v); th = [t * c for c in w]
+g2cl7	9c0c4d1b6487	81	5	return G1.relation_basis5(x)[0] if len(x) == 5 else Z.relation_basis(x)
+g2cl7	9c0c4d1b6487	85-88	1	if r == 5: v = rho * rho * q / 64
+g2cl7	9c0c4d1b6487	91	1	return d4.ok(u, a, D) and all(7 * min(a * v % D, D - a * v % D) > D for v in u)
+g2cl7	9c0c4d1b6487	93-120	2	def chain_zr(u, A, x, log):
+g2cl7	9c0c4d1b6487	95	2	DOM.check_Ax(u, A, x, r, 'chain_zr', True)          # Q130: entry domain check
+g2cl7	9c0c4d1b6487	96-117	1	while r >= 3:
+g2cl7	9c0c4d1b6487	97	2	th0, rho, L = umn_r7(A); R = rel_basis(x)
+g2cl7	9c0c4d1b6487	98	7	t, dist = C6.zr_readout(x, th0, rho, R)
+g2cl7	9c0c4d1b6487	99-115	9	if t is not None:
+g2cl7	9c0c4d1b6487	101	1	assert accept_strict(u, a_, D_)
+g2cl7	9c0c4d1b6487	104	1	return a_, D_, 'ZR%d' % r
+g2cl7	9c0c4d1b6487	110	4	B = M.int_kernel([b1], r); Bm = [[B[q][i] for q in range(r - 1)] for i in range(r)]
+g2cl7	9c0c4d1b6487	117-118	2	how, a_, D_, L = threef.certify(u, [tuple(rw) for rw in A], tuple(x))
+g2cl7	9c0c4d1b6487	118	17	assert d4.ok(u, a_, D_)
+g2cl7	9c0c4d1b6487	119	2	log.append('rank 2: %s %d/%d (|x|_1=%d, 21L=%d)' % (how, a_, D_, abs(x[0]) + abs(x[1]), 21 * L))
+g2cl7	9c0c4d1b6487	124	12	for target in (3, 2, 1):
+g2cl7	9c0c4d1b6487	137	2	Bl = g7.basis_rows(list(lv)); K = g7.int_kernel(Bl, 6)
+d4cl7	91d2f18acf1f	22	4	x = x - floor(x); return min(x, 1 - x)
+d4cl7	91d2f18acf1f	23	3	def ok(u, a, D): return 0 < a < D and all(7 * min(a * v % D, D - a * v % D) >= D for v in u)
+d4cl7	91d2f18acf1f	26-32	10	def witness(u, A, x):
+d4cl7	91d2f18acf1f	26-33	1	def witness(u, A, x):
+d4cl7	91d2f18acf1f	28	2	r = P7.r7_read(A, x, u)               # raises P7.R7DomainError outside the signed domain (logged apart from N
+d4cl7	91d2f18acf1f	32	21	assert ok(u, a, D)                    # 7.14 closed integer acceptance, recomputed independently
+d4cl7	91d2f18acf1f	34-41	9	def witness_scan_reference(u):           # Q126: the old pair loop, comparison runs only (never called by the 
+d4cl7	91d2f18acf1f	41	3	def sgn(x): return (x > 0) - (x < 0)
+d4cl7	91d2f18acf1f	43	12	L1 = abs(s) + abs(p); f0 = p * theta[0] - s * theta[1]; k = ceil(f0 - rho * L1); assert k <= f0 + rho * L1
+d4cl7	91d2f18acf1f	44	8	tau = (k - f0) / L1; th = (theta[0] + tau * sgn(p), theta[1] - tau * sgn(s))
+d4cl7	91d2f18acf1f	45	1	if s != 0:
+d4cl7	91d2f18acf1f	46	11	S = abs(s); m = 0 if S == 1 else ((-k) * pow(p % S, -1, S)) % S; t = (th[0] + m) / s
+d4cl7	91d2f18acf1f	48	2	t = th[1] / p
+d4cl7	91d2f18acf1f	49	2	return t - floor(t)
+cl7bind	d0d86517118f	58-59	1	def nrm(x):
+cl7bind	d0d86517118f	59	5	x = x - math.floor(x); return min(x, 1 - x)
+cl7bind	d0d86517118f	61-93	1	def a49_w6(S2, site):
+cl7bind	d0d86517118f	62-65	2	S2 = list(S2)
+cl7bind	d0d86517118f	63	3	if not (len(S2) == 5 and all(type(s) is int for s in S2) and S2[0] > 0 and all(S2[k] < S2[k + 1] for k in rang
+cl7bind	d0d86517118f	63-65	12	if not (len(S2) == 5 and all(type(s) is int for s in S2) and S2[0] > 0 and all(S2[k] < S2[k + 1] for k in rang
+cl7bind	d0d86517118f	64	2	and math.gcd(*S2) == 1):
+cl7bind	d0d86517118f	66	2	s = CL.a49_select(tuple(S2))
+cl7bind	d0d86517118f	67	6	CNT[site + '.calls'] += 1; CNT[site + '.branch.' + s.branch] += 1; CNT['branch.' + s.branch] += 1
+cl7bind	d0d86517118f	67-69	1	CNT[site + '.calls'] += 1; CNT[site + '.branch.' + s.branch] += 1; CNT['branch.' + s.branch] += 1
+cl7bind	d0d86517118f	67-93	1	CNT[site + '.calls'] += 1; CNT[site + '.branch.' + s.branch] += 1; CNT['branch.' + s.branch] += 1
+cl7bind	d0d86517118f	68	3	MAXIN[site] = max(MAXIN[site], S2[-1])
+cl7bind	d0d86517118f	72-93	1	def w6_time(vals, site):
+cl7bind	d0d86517118f	73-88	15	vals = list(vals)
+cl7bind	d0d86517118f	74	1	if any(v == 0 for v in vals):
+cl7bind	d0d86517118f	76	1	S = sorted(set(abs(v) for v in vals))
+cl7bind	d0d86517118f	79	2	CNT[site + '.distinct.%d' % len(S)] += 1
+cl7bind	d0d86517118f	81	1	for s in S: g = math.gcd(g, s)
+cl7bind	d0d86517118f	82	1	S2 = [s // g for s in S]; c = 1
+cl7bind	d0d86517118f	87	2	if len(S) < 5 or S2 != [s // g for s in S]: CNT[site + '.padded'] += 1
+cl7bind	d0d86517118f	88	1	if g > 1: CNT[site + '.gcd>1'] += 1
+cl7bind	d0d86517118f	89	2	s = a49_w6(S2, site); a, D = s.time.numerator, s.time.denominator
+cl7bind	d0d86517118f	90	18	assert all(6 * min(a * x % D, D - a * x % D) >= D for x in S2)             # closed certificate on S2
+cl7bind	d0d86517118f	91	14	t = F(a, D * g)
+cl7bind	d0d86517118f	92	8	assert all(nrm(t * v) >= F(1, 6) for v in vals)                             # closed 1/6 on the original value
+threefcl7	9f7f23c55704	19-20	3	sys.path.insert(1, '/workspace/work/pt019/q029/q099/frozen/q058')   # Q111: frozen Q058 modules (read-only)
+threefcl7	9f7f23c55704	24	6	K1NORM = 4 * g7.H ** 2 + g7.HI ** 2 + g7.HN ** 2          # Q130: 4*4^2 + 23^2 + 19^2 = 954 (Q046-A00 sec. 1)
+threefcl7	9f7f23c55704	25	1	assert K1NORM == 954
+threefcl7	9f7f23c55704	28-46	7	def reduce12(u, lv, drop=None):
+threefcl7	9f7f23c55704	32	1	for v in u: g = gcd(g, v)
+threefcl7	9f7f23c55704	32-33	2	for v in u: g = gcd(g, v)
+threefcl7	9f7f23c55704	33	5	assert sum((v // g) ** 2 for v in u) <= K1NORM ** 5, ('K1(7) violated', u)   # K1: ||u/g||_2 <= 954^(5/2), exa
+threefcl7	9f7f23c55704	34	2	B = g7.basis_rows(list(lv)); assert len(B) == 5
+threefcl7	9f7f23c55704	37	2	assert g7.rank(four) == 4
+threefcl7	9f7f23c55704	38	17	ker = g7.int_kernel(four, 6); Hb = g7.hnf2(ker); A = [(Hb[0][l], Hb[1][l]) for l in range(6)]
+threefcl7	9f7f23c55704	39-44	4	for i, j in itertools.combinations(range(6), 2):
+threefcl7	9f7f23c55704	40	3	D = A[i][0] * A[j][1] - A[i][1] * A[j][0]
+threefcl7	9f7f23c55704	42	8	s = F(u[i] * A[j][1] - u[j] * A[i][1], D); p = F(A[i][0] * u[j] - A[j][0] * u[i], D); break
+threefcl7	9f7f23c55704	44	4	assert [a * x[0] + b * x[1] for a, b in A] == u
+threefcl7	9f7f23c55704	45	2	DOM.check_Ax(u, A, x, 2, 'reduce12.out', True)
+threefcl7	9f7f23c55704	48-57	1	def certify(u, A, x):
+threefcl7	9f7f23c55704	48-58	2	def certify(u, A, x):
+threefcl7	9f7f23c55704	49	3	DOM.check_Ax(u, A, x, 2, 'certify', False)          # Q130: entry domain check (gcd(u) not required here, see 
+threefcl7	9f7f23c55704	49-57	5	DOM.check_Ax(u, A, x, 2, 'certify', False)          # Q130: entry domain check (gcd(u) not required here, see 
+threefcl7	9f7f23c55704	50	8	w, v = umn.construct(A); t = CLB.w6_time(v, 'certify'); th = (t * w[0], t * w[1])   # Q111: W6 adapter + real 
+threefcl7	9f7f23c55704	50-52	11	w, v = umn.construct(A); t = CLB.w6_time(v, 'certify'); th = (t * w[0], t * w[1])   # Q111: W6 adapter + real 
+threefcl7	9f7f23c55704	51	7	L = max(abs(a) + abs(b) for a, b in A); rho = F(1, 42 * L)
+threefcl7	9f7f23c55704	51-56	1	L = max(abs(a) + abs(b) for a, b in A); rho = F(1, 42 * L)
+threefcl7	9f7f23c55704	52	11	assert all(rho * (abs(a) + abs(b)) <= d4.nrm(a * th[0] + b * th[1]) - F(1, 7) for a, b in A)
+threefcl7	9f7f23c55704	53	6	if abs(x[0]) + abs(x[1]) > 21 * L:
+threefcl7	9f7f23c55704	53-56	2	if abs(x[0]) + abs(x[1]) > 21 * L:
+threefcl7	9f7f23c55704	53-57	1	if abs(x[0]) + abs(x[1]) > 21 * L:
+threefcl7	9f7f23c55704	54	1	tt = d4.lr2sq(th, rho, x[0], x[1]); a_, D_ = tt.numerator, tt.denominator; how = 'LR2-SQ'
+threefcl7	9f7f23c55704	56	1	a_, D_ = d4.witness(u, A, x); how = 'table'   # Q126: R7 (no scan, no C45)
+threefcl7	9f7f23c55704	57	27	assert d4.ok(u, a_, D_)
+dispatch7	8b43b6158c88	25-26	1	def dimL(u):
+dispatch7	8b43b6158c88	25-48	5	def dimL(u):
+dispatch7	8b43b6158c88	26	5	lv = g7.lifts(u); return lv, (g7.rank(list(lv)) if lv else 0)
+dispatch7	8b43b6158c88	28	4	def minsafe(u, a, D): return min(min(a * v % D, D - a * v % D) for v in u)
+dispatch7	8b43b6158c88	30-57	1	def dispatch7(u, log=None):
+dispatch7	8b43b6158c88	32	4	DOM.check_u(u, 'dispatch7')
+dispatch7	8b43b6158c88	32-55	9	DOM.check_u(u, 'dispatch7')
+dispatch7	8b43b6158c88	34	3	if not g7.entry(u): raise DomainError7('dispatch7: E7 false (u not in the CL7 residual domain)')
+dispatch7	8b43b6158c88	35	3	if not g7.d_fails_all(u): raise DomainError7('dispatch7: some (d) holds (u not in the CL7 residual domain)')
+dispatch7	8b43b6158c88	36	4	lv, d = dimL(u)
+dispatch7	8b43b6158c88	39	2	if d in (1, 2, 3):
+dispatch7	8b43b6158c88	39-42	1	if d in (1, 2, 3):
+dispatch7	8b43b6158c88	40	48	r = 6 - d; Bl = g7.basis_rows(list(lv)); K = g7.int_kernel(Bl, 6)
+dispatch7	8b43b6158c88	41	3	A = [[K[q][i] for q in range(r)] for i in range(6)]; x = C6.solve(A, u)
+dispatch7	8b43b6158c88	42	4	a_, D_, how = G.chain_zr(u, A, x, log)
+dispatch7	8b43b6158c88	43-50	4	elif d == 4:
+dispatch7	8b43b6158c88	46	5	how, a_, D_, L = T.certify(u, A, x)
+dispatch7	8b43b6158c88	47	1	log.append('dim 4: G(7) HNF A=%s x=%s -> rank 2: %s %d/%d (|x|_1=%d, 21L=%d)' % (A, x, how, a_, D_, abs(x[0]) 
+dispatch7	8b43b6158c88	49	3	A, x, key = T.reduce12(u, lv)
+dispatch7	8b43b6158c88	50	3	how, a_, D_, L = T.certify(u, A, x)
+dispatch7	8b43b6158c88	55	26	assert D4.ok(u, a_, D_), ('7.14 closed acceptance failed', u, a_, D_)
+dispatch7	8b43b6158c88	55-57	1	assert D4.ok(u, a_, D_), ('7.14 closed acceptance failed', u, a_, D_)
+dispatch7	8b43b6158c88	56	13	m = minsafe(u, a_, D_)
+dispatch7	8b43b6158c88	56-57	1	m = minsafe(u, a_, D_)
+dispatch7	8b43b6158c88	57	1	return dict(dim=d, route=ROUTE[d], how=how, a=a_, D=D_, eq=(7 * m == D_), log=log)
+dom7	b61348c49d1e	14	3	def _c(site): CNT[site] = CNT.get(site, 0) + 1
+dom7	b61348c49d1e	18-28	2	def rank(M):
+dom7	b61348c49d1e	19	3	M = [[F(x) for x in r] for r in M]; r = 0
+dom7	b61348c49d1e	21	3	p = next((i for i in range(r, len(M)) if M[i][c] != 0), None)
+dom7	b61348c49d1e	22	1	if p is None: continue
+dom7	b61348c49d1e	25	4	if i != r and M[i][c] != 0:
+dom7	b61348c49d1e	26	9	f = M[i][c] / M[r][c]; M[i] = [a - f * b for a, b in zip(M[i], M[r])]
+dom7	b61348c49d1e	38	2	for v in u: g = gcd(g, v)
+dom7	b61348c49d1e	42	3	check_u(u, site, need_gcd)
+dom7	b61348c49d1e	48	1	for z in x: g = gcd(g, z)
+dom7	b61348c49d1e	50	1	if [sum(a * z for a, z in zip(row, x)) for row in A] != list(u): raise DomainError7('%s: u != A x' % site)
+dom7	b61348c49d1e	51	7	if rank(A) != r: raise DomainError7('%s: rank A != %d' % (site, r))
+plane7	6f9d792d68e6	5	1	Signed (limited domain) by PT019-Q123-A00 sec. 1: R7-EX PROOF; R7-COST PROOF with the comparison count 31*N6 +
+plane7	6f9d792d68e6	41	4	d, rem = divmod(a, b); a, b, p, q, r, s = b, rem, r, s, p - d * r, q - d * s
+plane7	6f9d792d68e6	49-57	1	out = []; f = [A * x + B * y + C for x, y in poly]
+plane7	6f9d792d68e6	60	3	if not ded or ded[-1] != P:
+plane7	6f9d792d68e6	62	9	while len(ded) > 1 and ded[0] == ded[-1]:
+plane7	6f9d792d68e6	69	4	if len(A) != 6 or any(len(r) != 2 or not all(isinstance(v, int) for v in r) for r in A):
+plane7	6f9d792d68e6	109-115	1	def family_prep(A):
+plane7	6f9d792d68e6	111-115	2	key = tuple(tuple(r) for r in A)
+plane7	6f9d792d68e6	118-133	1	def read_prepared(table, x):
+plane7	6f9d792d68e6	136-151	1	def r7_read(A, x, u=None):
+plane7	6f9d792d68e6	139	4	if len(x) != 2 or not all(isinstance(v, int) for v in x) or gcd(x[0], x[1]) != 1:
+plane7	6f9d792d68e6	144	1	if u is not None and list(u) != uu:
+plane7	6f9d792d68e6	146	2	t = read_prepared(table, x)
+plane7	6f9d792d68e6	150	17	assert 0 < a < D and all(7 * min(a * v % D, D - a * v % D) >= D for v in uu), 'R7-EX violated'   # never fires
+lr7ip	752caa21e9bc	159	1	assert all(x == 0 for x in R) and Rj % N == 0
+lr7ip	752caa21e9bc	193	0	return (j0, v0) if all(lo <= x <= hi for x in v0) else None
+lr7ip	752caa21e9bc	196	1	inP = lambda c: all(lov[i] <= sum(rows[i][l] * c[l] for l in range(d)) <= hiv[i] for i in range(6))
+lr7ip	752caa21e9bc	203	0	elif not (lov[i] <= 0 <= hiv[i]): return None
+lr7ip	752caa21e9bc	207	0	assert all(lo <= x <= hi for x in z)
+lr7ip	752caa21e9bc	325	2	assert all(lo <= x <= hi for x in z) and all((j * w[i] - z[i]) % N == 0 for i in range(6))
+lr7ip	752caa21e9bc	330	17	assert accept(us, a, D, n), 'certificate rejected'
+lr7bind	6b91107afb27	26	2	assert 0 < a < D and all(7 * min(a * v % D, D - a * v % D) >= D for v in uu)
+lr7bind6	cbc9312b40e7	37	13	assert 0 < a < D and all(7 * min(a * v % D, D - a * v % D) >= D for v in uu)

@@ -1,0 +1,7 @@
+== T4 Q=2^55 x=XS[2] Q210-tag=v2 config=Q210 threef.umn=umn_v2 (cross-check) budget=120s
+rank-3 centre (unsorted rows): umn_r7 (v4) ok, ZR failed, frozen r=3 failure bound held True (ratio 1.62e-18)
+log: rank 3: ZR failed, C3 along b1 (|b1|_inf=2, bound ratio 0.000) ; rank 2: LR2-SQ 221360928884514613543/442721857769029238792 (|x|_1=442721857769029238792, 21L=2269814212194730068)
+rank-2 tail: A=[(2, -1), (1, 0), (0, 1), (2, 0), (72057594037927937, -36028797018963968), (72057594037927939, -36028797018963969)] x=(184467440737095516163, 258254417031933722629) | |x|_1=442721857769029238792 21L=2269814212194730068 -> route LR2-SQ | frozen umn.construct: ok (same as v2: True) | umn_v2.construct: ok w=(-1, 1)
+chain_zr certified: route LR2-SQ, a/D sha cc59a871baccbec7, accept (7 min >= D) True
+Q210 same job: chain_zr certified: route LR2-SQ, a/D sha cc59a871baccbec7, accept (7 min >= D) True
+T4 PASS

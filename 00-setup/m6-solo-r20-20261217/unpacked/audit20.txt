@@ -1,0 +1,7 @@
+unit controls 10000 empty 1949 refines 60 maxblocks 4
+through N 2 total 60 results {('free', 'yes'): 30, ('fixed', 'empty'): 29, ('fixed', 'yes'): 1}
+through N 3 total 230 results {('free', 'yes'): 85, ('fixed', 'empty'): 101, ('fixed', 'yes'): 14, ('free', 'empty'): 30}
+through N 4 total 370 results {('free', 'yes'): 126, ('fixed', 'empty'): 161, ('fixed', 'yes'): 24, ('free', 'empty'): 59}
+through N 5 total 410 results {('free', 'yes'): 138, ('fixed', 'empty'): 178, ('fixed', 'yes'): 27, ('free', 'empty'): 67}
+through N 6 total 416 results {('free', 'yes'): 141, ('fixed', 'empty'): 180, ('fixed', 'yes'): 28, ('free', 'empty'): 67}
+empty proof nodes {'void': 67, 'split': 290, 'line': 102, 'line_sieve': 46, 'gcd': 8}

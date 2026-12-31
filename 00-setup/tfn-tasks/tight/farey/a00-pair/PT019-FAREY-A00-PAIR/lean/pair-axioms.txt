@@ -1,0 +1,5 @@
+'PT019.Pair.gapIff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PT019.Pair.equalityBarrier' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PT019.Pair.boxGap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PT019.Pair.reuse' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PT019.Pair.sameRow' depends on axioms: [propext, Classical.choice, Quot.sound]

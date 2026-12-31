@@ -1,0 +1,9 @@
+Python 3.13.5
+command: python3 -I -S -B recalc.py
+input SHA: 97; reference SHA: 15; A49 five ZIP members identical
+CP04 2077 primitive cost rows, 37 polynomial sums + 111 evaluations exact
+Q160 integer rational-log checks 7; Phi expansion 50; old coefficients 10/10 exact
+Q162/Q160 alpha recurrence comparisons 18
+composition polynomials 103; outer primitive rows 180; layer rows 9
+W6 wrapper replays 36; domain rejects 4; branches {'REJECT': 4, 'finite': 8, 'middle-babai': 4, 'rank1': 4, 'rank2': 6, 'rank3': 6, 'rank3-Z14': 4, 'rank4': 4}
+All checks PASS. Wrapper definitions extracted; loader/full chain not run. TEST/candidate. WEB OFF.

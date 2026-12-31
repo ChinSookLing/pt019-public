@@ -1,0 +1,3 @@
+'Last.six_all' depends on axioms: [propext]
+'Last.six_lengths' depends on axioms: [propext]
+'Last.six_exit' depends on axioms: [propext, Quot.sound]

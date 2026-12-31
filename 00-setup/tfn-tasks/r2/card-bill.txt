@@ -1,0 +1,8 @@
+PT019-T6-L1-Bill｜T6 工程：pt019-lean 仓库骨架与 CI｜A03 Hesper → Bill（Grok Build）｜2026-12-23
+依据：冻结题目 v1.0-r1（tag tfn-spec-v1.0-r1，zip b4b48667）；TFN_Spec_v02.lean、A00_Offer.lean、TFN_Final.lean、TFN_T6_Frame.lean（Q284，A03 编译通过）；A00 Q288 包 30bd59d1 的 Case.lean（三条内核定理 badHalf／witness／repaired，A03 编译通过）。Lean 4.16.0 core，不导入 Mathlib。
+任务：在私库 ChinSookLing/pt019-archive 开分支 lean-skeleton，提 PR（不合并）：
+1. lakefile + lean-toolchain（v4.16.0）；目录 Spec/（冻结件，只读，SHA 写进 README）、Frame/（T6）、Program/（P_F01 以及将来的 P_F02）、T4/、Cases/（Case.lean）。
+2. GitHub Actions：push 时 lake build，并输出每个定理的 #print axioms；冻结件 SHA 不符即失败。
+3. 不改任何冻结件内容；只建结构与脚本。
+交回：PR 链接＋build 日志＋axioms 输出。
+终端公式（TF）OPEN · 关网（WEB OFF）· 不开 Q · 不上墙、不改台账

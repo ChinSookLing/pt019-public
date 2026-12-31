@@ -1,0 +1,8 @@
+== T4 Q=2^60 x=XS[0] Q210-tag=umn config=cl7chain_v5-test budget=900s
+rank-3 centre (unsorted rows): umn_r7 (v4) ok, ZR failed, frozen r=3 failure bound held True (ratio 5.06e-20)
+log: rank 3: ZR failed, C3 along b1 (|b1|_inf=2, bound ratio 0.000) ; rank 2: table 5764607523034234893/12105675798371893276 (|x|_1=14, 21L=24211351596743786496)
+rank-2 tail: A=[(1, 0), (-2, 1), (0, 1), (1, 1), (1152921504606846974, 1), (1152921504606846975, 1)] x=(3, 11) | |x|_1=14 21L=24211351596743786496 -> route table | frozen umn.construct: AssertionError | umn_v2.construct: ok w=(-1, 1152921504606846976)
+table route work: plane7 family table after row 4 (1152921504606846974, 1) (prefix 6 polygons) has exactly 1372525600722436878 polygons (log2 60.25)
+chain_zr certified: route table, a/D sha 37fbf696a58feb5f, accept (7 min >= D) True
+Q210 same job: chain_zr not completed: AssertionError consecutive-lines lemma violated
+T4 PASS

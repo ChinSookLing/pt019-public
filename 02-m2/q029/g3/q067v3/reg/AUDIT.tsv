@@ -1,0 +1,90 @@
+pkg	module	line	kind	what	scope	business	source
+a49	selector	2	import	from dataclasses import dataclass	top	Y	from dataclasses import dataclass
+a49	selector	3	import	from fractions import Fraction	top	Y	from fractions import Fraction as F
+a49	selector	4	import	from functools import lru_cache	top	Y	from functools import lru_cache
+a49	selector	5	import	from itertools import product	top	Y	from itertools import product
+a49	selector	6	import	from math import gcd	top	Y	from math import gcd
+a49	selector	7	import	from pathlib import Path	top	Y	from pathlib import Path
+a49	selector	8	import	import argparse	top	Y	import argparse
+a49	selector	9	import	import json	top	Y	import json
+a49	selector	11	import	from lattice import affine_integer, bezout, combo, coordinates, dot, dual, gso, hkz, identity, image_basis, kernel, lift_projection, lll, nearest, project, sub	top	Y	from lattice import (affine_integer, bezout, combo, coordinates, dot, dual,
+a49	selector	14	import	from poly45 import rule	top	Y	from poly45 import rule
+a49	selector	40	name	Path	def:finite_table	Y	data=json.loads(Path(__file__).with_name('finite.json').read_text(encoding='utf-8'))
+a49	selector	40	name	__file__	def:finite_table	Y	data=json.loads(Path(__file__).with_name('finite.json').read_text(encoding='utf-8'))
+a49	selector	40	use	json.loads	def:finite_table	Y	data=json.loads(Path(__file__).with_name('finite.json').read_text(encoding='utf-8'))
+a49	selector	201	use	argparse.ArgumentParser	cli-def:main	N	parser=argparse.ArgumentParser(description=__doc__)
+a49	selector	208	use	json.dumps	cli-def:main	N	print(json.dumps({'time':str(r.time),'numerator':r.time.numerator,'denominator':r.time.denominator,
+a49	selector	0	cli-only-def	main	top	N	referenced only under __main__
+a49	lattice	2	import	from fractions import Fraction	top	Y	from fractions import Fraction as F
+a49	lattice	3	import	from math import gcd, isqrt, lcm	top	Y	from math import gcd, isqrt, lcm
+a49	poly45	3	import	from fractions import Fraction	top	Y	from fractions import Fraction as F
+a49	poly45	4	import	from math import gcd, floor, ceil	top	Y	from math import gcd, floor, ceil
+c45	t7	3	import	from dataclasses import dataclass	top	Y	from dataclasses import dataclass
+c45	t7	4	import	from fractions import Fraction	top	Y	from fractions import Fraction
+c45	t7	5	import	from functools import lru_cache	top	Y	from functools import lru_cache
+c45	t7	6	import	from math import gcd	top	Y	from math import gcd
+c45	t7	8	import	from q41_layers import centre_layer, layered, to_rank3	top	Y	from q41_layers import centre_layer, layered, to_rank3
+c45	t7	105	import	import argparse	main-block	N	import argparse
+c45	t7	107	use	argparse.ArgumentParser	main-block	N	parser = argparse.ArgumentParser(description=__doc__)
+c45	q41_layers	12	import	import q4	top	Y	import q4, rank3, selector, selector7
+c45	q41_layers	12	import	import rank3	top	Y	import q4, rank3, selector, selector7
+c45	q41_layers	12	import	import selector	top	Y	import q4, rank3, selector, selector7
+c45	q41_layers	12	import	import selector7	top	Y	import q4, rank3, selector, selector7
+c45	q41_layers	13	import	from fractions import Fraction	top	Y	from fractions import Fraction as F
+c45	q41_layers	14	import	from math import gcd, floor, ceil	top	Y	from math import gcd, floor, ceil
+c45	q41_layers	47	import	from itertools import product	def:layered	Y	from itertools import product
+c45	q4	4	import	from fractions import Fraction	top	Y	from fractions import Fraction as F
+c45	q4	5	import	from math import floor, ceil, gcd, isqrt	top	Y	from math import floor, ceil, gcd, isqrt
+c45	rank3	5	import	from fractions import Fraction	top	Y	from fractions import Fraction as F
+c45	rank3	6	import	from itertools import combinations, product	top	Y	from itertools import combinations, product
+c45	rank3	7	import	from math import floor, ceil	top	Y	from math import floor, ceil
+c45	rank3	8	import	import q4	top	Y	import q4
+c45	selector	2	import	from dataclasses import dataclass	top	Y	from dataclasses import dataclass
+c45	selector	3	import	from fractions import Fraction	top	Y	from fractions import Fraction as F
+c45	selector	4	import	from itertools import product	top	Y	from itertools import product
+c45	selector	5	import	from math import ceil, floor, gcd	top	Y	from math import ceil, floor, gcd
+c45	selector	6	import	from pathlib import Path	top	Y	from pathlib import Path
+c45	selector	8	import	import q4	top	Y	import q4
+c45	selector	9	import	import rank3	top	Y	import rank3
+c45	selector	10	import	import sub	top	Y	import sub
+c45	selector	40	name	Path	def:small_table	Y	for line in Path(__file__).with_name("c36_scan.out").read_text().splitlines():
+c45	selector	40	name	__file__	def:small_table	Y	for line in Path(__file__).with_name("c36_scan.out").read_text().splitlines():
+c45	selector	189	import	import sys	main-block	N	import sys
+c45	selector	190	use	sys.stdin	main-block	N	for line in sys.stdin:
+c45	selector7	3	import	from dataclasses import dataclass	top	Y	from dataclasses import dataclass
+c45	selector7	4	import	from fractions import Fraction	top	Y	from fractions import Fraction as F
+c45	selector7	5	import	from itertools import combinations	top	Y	from itertools import combinations
+c45	selector7	6	import	from math import floor, gcd, isqrt, lcm	top	Y	from math import floor, gcd, isqrt, lcm
+c45	selector7	8	import	import q4	top	Y	import q4
+c45	selector7	9	import	import rank3	top	Y	import rank3
+c45	selector7	10	import	import selector	top	Y	import selector
+c45	sub	2	import	from fractions import Fraction	top	Y	from fractions import Fraction as F
+c45	sub	3	import	from itertools import combinations, product	top	Y	from itertools import combinations, product
+c45	sub	4	import	from math import gcd, floor, ceil	top	Y	from math import gcd, floor, ceil
+c45	sub	5	import	import pairs	top	Y	import q4, pairs, rank3 as R
+c45	sub	5	import	import q4	top	Y	import q4, pairs, rank3 as R
+c45	sub	5	import	import rank3 as R	top	Y	import q4, pairs, rank3 as R
+c45	pairs	3	import	import random	top	Y	import random, sys
+c45	pairs	3	import	import sys	top	Y	import random, sys
+c45	pairs	4	import	from fractions import Fraction	top	Y	from fractions import Fraction as F
+c45	pairs	5	import	from math import gcd	top	Y	from math import gcd
+c45	pairs	6	import	import q4	top	Y	import rank3 as R, q4
+c45	pairs	6	import	import rank3 as R	top	Y	import rank3 as R, q4
+c45	pairs	48	import	from itertools import product	def:fourth	Y	from itertools import product
+c45	pairs	54	use	random.seed	main-block	N	random.seed(int(sys.argv[1])); want=int(sys.argv[2]); found=0; tried=0; same_total=0; agree=0
+c45	pairs	54	use	sys.argv	main-block	N	random.seed(int(sys.argv[1])); want=int(sys.argv[2]); found=0; tried=0; same_total=0; agree=0
+c45	pairs	56	use	random.randint	main-block	N	v=[random.randint(-9,9) for _ in range(5)]
+f5int	f5int	11	import	import itertools	top	Y	import sys, math, random, itertools
+f5int	f5int	11	import	import math	top	Y	import sys, math, random, itertools
+f5int	f5int	11	import	import random	top	Y	import sys, math, random, itertools
+f5int	f5int	11	import	import sys	top	Y	import sys, math, random, itertools
+f5int	f5int	12	import	from fractions import Fraction	top	Y	from fractions import Fraction as Fr
+f5int	f5int	104	use	sys.argv	main-block	N	mode = sys.argv[1]; cnt = {}
+f5int	f5int	108	use	sys.argv	main-block	N	B = int(sys.argv[2]); clo = []
+f5int	f5int	115	use	sys.argv	main-block	N	B = int(sys.argv[2])
+f5int	f5int	120	use	random.Random	main-block	N	C, S, MB = map(int, sys.argv[2:5]); r = random.Random(S)
+f5int	f5int	120	use	sys.argv	main-block	N	C, S, MB = map(int, sys.argv[2:5]); r = random.Random(S)
+f5int	f5int	127	name	open	main-block	N	for l in open(sys.argv[2]):
+f5int	f5int	127	use	sys.argv	main-block	N	for l in open(sys.argv[2]):
+f5int	f5int	130	use	sys.argv	main-block	N	print(line([int(x) for x in sys.argv[2].split(',')]))
+a49	lattice	158	attr	__floor__	def:shortest_coeff	Y	spread = isqrt((radius_sq*center.denominator**2).__floor__())

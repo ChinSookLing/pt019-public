@@ -1,0 +1,32 @@
+{
+ "kind": "bad",
+ "argv": [
+  "bad",
+  "bad"
+ ],
+ "wall_s": 0.3,
+ "result": {
+  "cases": 19
+ },
+ "status": {
+  "DomainError7": 18,
+  "EXC:AssertionError AssertionError('Q130: R12 is a fixed single deletion (last row); the drop argument is retired')": 1
+ },
+ "closed": 0,
+ "eq": 0,
+ "by_dim_how": {},
+ "reduce12_per_input": {},
+ "calls": {
+  "certify.calls": 5,
+  "chain_zr.calls": 2,
+  "reduce12.calls": 2
+ },
+ "exc": {},
+ "dom_checks": {
+  "certify": 5,
+  "chain_zr": 2,
+  "dispatch7": 10,
+  "reduce12": 1
+ },
+ "R12CALLS_drop": {}
+}

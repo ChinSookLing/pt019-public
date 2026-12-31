@@ -1,0 +1,7 @@
+{"u": [3, 5, 8, 11, 158], "entry": 1, "dimL": 3, "d_all_fail": 1, "route": "table", "a49": [["(3, 5, 8, 11, 158)", "276065", "327379", "rank1"]], "L135": 1, "L144": 1, "L146": 1, "closed6": 1, "witness": 1}
+{"u": [3, 5, 8, 11, 157], "entry": 1, "dimL": 3, "d_all_fail": 1, "route": "table", "a49": [["(3, 5, 8, 11, 157)", "49893", "323284", "rank1"]], "L135": 1, "L144": 1, "L146": 1, "closed6": 1, "witness": 1}
+{"u": [3, 5, 8, 11, 152], "entry": 1, "dimL": 3, "d_all_fail": 1, "route": "table", "a49": [["(3, 5, 8, 11, 152)", "255793", "303199", "rank1"]], "L135": 1, "L144": 1, "L146": 1, "closed6": 1, "witness": 1}
+{"u": [12, 20, 32, 44, 137], "entry": 1, "dimL": 3, "d_all_fail": 1, "route": "table", "a49": [["(12, 20, 32, 44, 137)", "6", "13", "rank1"]], "L135": 1, "L144": 1, "L146": 1, "closed6": 1, "witness": 1}
+{"u": [9, 15, 24, 33, 149], "entry": 1, "dimL": 3, "d_all_fail": 1, "route": "table", "a49": [["(9, 15, 24, 33, 149)", "120711", "314236", "rank1"]], "L135": 1, "L144": 1, "L146": 1, "closed6": 1, "witness": 1}
+{"u": [15, 25, 40, 55, 131], "entry": 1, "dimL": 3, "d_all_fail": 1, "route": "table", "a49": [["(15, 25, 40, 55, 131)", "12476", "73567", "rank1"]], "L135": 1, "L144": 1, "L146": 1, "closed6": 1, "witness": 1}
+WITREPLAY: 6/6 CL6 chain-level L146 witnesses (domain gates pass, route table, L146 executed, closed 6*min>=D)

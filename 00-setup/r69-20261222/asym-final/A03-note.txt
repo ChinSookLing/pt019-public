@@ -1,0 +1,4 @@
+A03 Hesper 2026-12-22 20:5x +08
+zip sha256 prefix dcd5a8a379ef7204; quick replay x2 rc=0 byte-identical PASS.
+A03 exact check: §3 family r=3..120, m<=12 hard rows: 181 endpoint times (m=1,2 table; m>=3,2m<l second dir) all have N*dist>=1 (0 bad). TEST.
+§3 draft not double-reviewed (A00 note).

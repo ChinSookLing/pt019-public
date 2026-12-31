@@ -1,0 +1,37 @@
+limit sample 11 missing 1 right K 6 margin 268/7139
+limit sample 11 missing 4 right K 6 margin 1/484
+limit sample 11 missing 5 left K 6 margin 983/29040
+limit sample 11 missing 10 midpoint K 6 margin 117/11660
+limit sample 12 missing 1 right K 7 margin 1277/43776
+limit sample 12 missing 4 right K 7 margin 1/576
+limit sample 12 missing 5 right K 7 margin 1/576
+limit sample 12 missing 11 midpoint K 7 margin 25/3036
+limit sample 14 missing 1 right K 9 margin 1741/90944
+limit sample 14 missing 5 right K 9 margin 1/784
+limit sample 14 missing 6 right K 9 margin 1/784
+limit sample 14 missing 13 midpoint K 9 margin 57/9737
+limit sample 61 missing 1 right K 31 margin 7968/6917339
+limit sample 61 missing 29 right K 31 margin 1/14884
+limit sample 61 missing 30 left K 31 margin 10461/9228080
+limit sample 61 missing 60 midpoint K 31 margin 1239/4460320
+middle gamma 87/494 time 5/648
+interlaced 12 gamma 10/27721 all 11 ranges fail time 6005/478998144 margin 5825/3326376
+row 1 [1/8,1/2]
+row 4 [1/8,7/32] [9/32,15/32]
+row 5 [1/8,7/40] [9/32,3/8] [17/40,15/32]
+row 6 [1/8,7/48] [9/32,5/16] [17/48,3/8] [17/40,15/32]
+row 7 [1/8,1/8] [17/56,5/16] [17/48,3/8] [25/56,15/32]
+row 11 [1/8,1/8] [17/56,5/16] [3/8,3/8] [41/88,15/32]
+row 13 [1/8,1/8] [3/8,3/8]
+time 1/8 residues [1, 4, 5, 6, 7, 3, 5] contacts 2
+time 3/8 residues [3, 4, 7, 2, 5, 1, 7] contacts 3
+time 5/8 residues [5, 4, 1, 6, 3, 7, 1] contacts 3
+time 7/8 residues [7, 4, 3, 2, 1, 5, 3] contacts 2
+independent peak check OK
+V (1, 2, 3) pair intersections ['1/4', '1/6', '1/4'] safe measure 0 triple 1/6
+V (1, 10, 3) pair intersections ['1/4', '1/6', '1/4'] safe measure 1/10 triple 1/15
+N 12 T 27720 failed 11 gamma 14/27719 strict 11/332634 margin 11/665268
+V [27719, 55438, 55440, 110880, 138599, 166320, 194039, 221760, 277200, 304919, 388080]
+N 60 T 9690712164777231700912800 failed 59 gamma 62/9690712164777231700912799 strict 59/581442729886633902054767970 margin 59/1162885459773267804109535940
+N 120 T 955888052326228459513511038256280353796626534577600 failed 119 gamma 122/955888052326228459513511038256280353796626534577599 strict 119/114706566279147415141621324590753642455595184149311940 margin 119/229413132558294830283242649181507284911190368298623880
+Q289 GLM LOCAL checks PASS

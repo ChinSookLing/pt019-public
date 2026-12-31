@@ -1,0 +1,7 @@
+PT019-Q288 A00 反例 A03 核对（2026-12-23 11:35 +08）｜TEST
+zip 30bd59d1… SHA256SUMS 全过。
+冻结 F-v0.1（5c248cb6）独立重跑 V=(7560, 87665761, 88774560, 89349120, 89671680, 89701920, 89782560, 89812800)，N=9：
+  attempt = None；前缀分支 A,A,A,C-check,D,C-check,D,MISS（第 9 层 MISS）；F 返回 (1,2)，accept=False。
+  1/17640：accept=True，Fraction 精确核对 8 行 min 距离 ≥ 1/9。
+结论：F-v0.1 COUNTEREXAMPLE 成立；D 引理（Q288 本版）被推翻；TF 存在性在此列成立。F-v0.2 候选待审（T5.7），未冻结。
+影响：T3a P_F01、T4 三席 PASS 均针对 v0.1 程序；验收门论证可沿用，须对 v0.2 程序重做。

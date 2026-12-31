@@ -1,0 +1,20 @@
+R52-E.md: OK
+README.md: OK
+ref/NEXT-R52.md: OK
+ref/PT019-M6-R29-DEFS-v1.md: OK
+ref/R49-RULING.md: OK
+ref/R51-E-REVISED.md: OK
+ref/RULING.md: OK
+ref/v19a-extract.txt: OK
+replay.sh: OK
+verify52.out: OK
+verify52.py: OK
+source digests: 6
+cleared polynomial identities and floor slacks: 12
+theta sign triples: 8 | balanced rectangle sign patterns: 8 | reflected three-edge path patterns: 64
+formal cyclic block identities: 110 | both endpoints and lift terms retained
+phase inequalities: 98 | prime/quarter distances: 272
+formal two-level orders: 560 | half-circle and common-cut checks: 304
+two color-count identities and general collision slack: OK
+TEST only | no speed lists, no population search, no Lean build
+R52-E TEST PASS x2

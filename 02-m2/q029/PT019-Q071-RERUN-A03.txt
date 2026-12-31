@@ -1,0 +1,5 @@
+PT019 Hesper independent rerun of Opus Q071-A02-v2 harness (2026-12-09 00:51 +08), python3 -I, frozen a49 selector.py 43310791… lattice.py da729a71…
+hkzc/aff1/aff2 outputs byte-IDENTICAL to Opus zip e48c94d1… members.
+010b017f7ac7788b6918f3b27f05a9b686b429b80bc39df2b948c973c6de582c  aff1.out
+c742dd5d5401b9ad48e92eb66c7d6de58481d7555b36a5850d37205371c461a1  aff2.out
+100c8aed859a044ba0c25e8f901d925653f8a3ee2a02d1cc9e5b7d2979e89f3f  hkzc.out

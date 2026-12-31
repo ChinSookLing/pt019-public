@@ -1,0 +1,27 @@
+bridge23.py: OK
+check23.py: OK
+gate22.py: OK
+lift22.py: OK
+more23.py: OK
+test23.py: OK
+cases23.json: OK
+check.txt: OK
+more.txt: OK
+results.txt: OK
+Arithmetic23.lean: OK
+replay.sh: OK
+PT019-M6-A00-SOLO-R23.md: OK
+bridge23.py: OK
+check23.py: OK
+gate22.py: OK
+lift22.py: OK
+more23.py: OK
+test23.py: OK
+cases23.json: OK
+check.txt: OK
+more.txt: OK
+results.txt: OK
+Arithmetic23.lean: OK
+replay.sh: OK
+PT019-M6-A00-SOLO-R23.md: OK
+PASS

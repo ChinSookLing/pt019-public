@@ -1,0 +1,6 @@
+id	old_state	recommendation	evidence_scope	remaining
+S035	COUNTEREXAMPLE	X	Q201 confirmed receipt; new frozen local rank witness	Original Q200 matrix archival only; no natural route claim
+S036	TEST end	T	S2A original 29/29 and 17/17 replay; Hesper nonauthor mechanical check	No additional nonauthor logical audit claimed
+S037	TEST end	T	268 index set matches Q194; S2A raw, S3 receipt Q209	S2B/C/D raw archives and Q209 original pending
+S038	OPEN/GAP	K	Q208 conditional arithmetic via S3; local sorting observation	E(n) original and actual listsort model binding
+S039	OPEN/GAP	K	Q193; S3 Q208/Q209 output certificate and event ledger arithmetic	Internal ZR widths and runtime/container costs

@@ -1,0 +1,9 @@
+location	phase	object	count	width	cost_or_parameter	status
+selector:39-41; loader:363	once	UTF8 read + JSON tokenization	450183	8-bit bytes	450183*C_parse_byte + C_alloc_fixed	parameter: actual parser/allocation not pinned
+selector:41	once	hex digits, naive shift+OR	355470	9790	6960813540	candidate abstract bit model, no CPython claim
+selector:41	once	mask keys int parsing	146	8	146*3*(9*9+9)	candidate decimal digit Horner (<=3 digits)
+selector:39-41	once	time pairs, two <=3 digit integers each	19578	10	7752888	candidate decimal digit Horner
+selector:41	once	mask table payload upper bound	146	9789	1429194 bits (excludes object overhead)	TEST fixed readout
+loader:94-110,113-331,363	once	A49 SHA, zip-member verify, AST and capability gate	raw members 467194 bytes, zip 48881 bytes	fixed source	C_A49_load_pins(raw_bytes,zip_bytes,AST); other packages excluded	parameter; actual crypto/ZIP/AST implementation not in supplied source
+selector:46-48	per finite	5 mask reads + 1 time record	6	9789	C_lookup_fixed(146,9789)	parameter for actual dict/list/cache, comparison envelope already charged
+selector:48,51	per finite	4 AND + 1 neg + 1 AND + bit_length	7	9789	68530	candidate fixed linear bit operations

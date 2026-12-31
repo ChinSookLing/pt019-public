@@ -1,0 +1,6 @@
+'PT019.Examples.alternate' does not depend on any axioms
+'PT019.Examples.ap5' does not depend on any axioms
+'PT019.Examples.ap6' does not depend on any axioms
+'PT019.Examples.odd' does not depend on any axioms
+'PT019.Examples.boundary' does not depend on any axioms
+'PT019.Examples.above' does not depend on any axioms

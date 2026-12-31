@@ -1,0 +1,6 @@
+# SPLIT23 — PT-019 work split from KEY-23 (Tuzi 2026-12-27 22:23 "go go go")
+Assignments: A00 Astra = math core (⑤⑦⑧⑨ + KEY-26); Hesper = Lean compile service, replay×2, hv, archive, Figure A, TF-N scaffold KEY-27–30; Puck & Bill = non-author Lean rebuilds / finite certificates; Fable ⑦; Sol ⑧ + C-LIFT; Neon ⑤ general-N branches; Opus refuter; GLM/Kimi/DeepSeek dual review. Rule: each delivery names hypothesis removed; no per-N drilling from 8; round 32 milestone only.
+Cards: PT019-SPLIT23-{Fable,Sol,Opus,Bill,Neon}-card.txt; to-astra.txt (Tuzi relays).
+Sent: Puck email Gmail 1a2b7efc76fa9753 (Fable/Sol/Opus/Bill cards + KEY-14 zip sha 61f8bcd3…945e), order after KEY-17 three-seat run + KEY-14/15/16 emails. Neon direct (Gemini 'PT-019 TF-N', turn 11) 22:3x.
+Neon reply (SPLIT23-Neon-reply.md): B0(N)–B6(N) general-N decidable branches (IDEA), failure inequalities per branch, N=8 residual (11,26,60,126,160,253,307) escapes all branches, passes 1/19; 7 examples N=7/8. A03 exact D3: all 12 claimed times PASS, margins match (d3check_neon.out). Branch soundness in general not yet checked (TEST pending).
+A03 window dichotomy (window_check.py): t=a/q, gcd(a,q)=1, N<q≤2N kills table iff no row divisible by q and |{±w⁻¹}|<φ(q); 176,602 checks 0 mismatch (IDEA).

@@ -1,0 +1,4 @@
+item1 pairs 21886 fail 0
+item2 pair (1, 4) (2, 7) x [Fraction(1, 2), Fraction(5, 7)]
+item2 pair (2, 5) (3, 7) x [Fraction(1, 2), Fraction(9, 14)]
+item2 7r+4h with |4h-7r|<8 in V []  7r+5h with |5h-7r|<10 in V []

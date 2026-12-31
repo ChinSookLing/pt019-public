@@ -1,0 +1,4 @@
+N in 2..20000 with no prime p, 3N<2p<=4N: [2, 5]
+label check: 164564 (N,p,d) labels, veto⊆claim & no reuse failures: 0
+random tables (max<p): 2978, no label time works: 0
+1..N blocked N=2..40: True

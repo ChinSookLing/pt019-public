@@ -1,0 +1,57 @@
+PT019-WINDOWS-A00.md: OK
+lean/Cross.lean: OK
+lean/TFN_Spec_v02.lean: OK
+lean/Terminal.lean: OK
+audit.py: OK
+guards.py: OK
+two.py: OK
+expected.txt: OK
+build.sh: OK
+replay.sh: OK
+axioms.txt: OK
+survivors sha256 50b9be31c2bc31235f59b2df1fcf9c942aa179265707589cab011d094b542ccc
+two replacements: {'slots': 16095, 'b': 227, 'max_n': 63, 'v': 14847, 'w': 111878, 'final': 1225, 'survive': 99}
+N, missing pair, fast pair, strict witness or tight
+7 3 4 8 10 3 11
+7 3 5 8 10 5 12
+7 2 5 9 15 5 12
+7 2 6 9 24 2 13
+7 3 5 10 11 5 12
+8 3 5 10 11 5 13
+8 2 3 11 13 tight
+8 2 7 11 28 2 15
+9 3 7 13 14 7 16
+10 4 7 15 21 5 17
+12 4 10 30 42 7 23
+13 6 10 19 40 7 23
+14 6 11 17 44 9 25
+14 6 11 23 44 9 25
+14 6 11 44 46 3 17
+14 6 13 63 156 2 27
+pairs 16 strict 15
+two OK
+old univariate, union of obstacles {'one': 8908, 'tight': 3, 'peak': 738, 'first_bound': 735, 'attained_formula': 247}
+A1 peak 1/5 count 76 length 2474551583454281/26714657285316000
+A1 first (22, 45) triples 618 lower 11216473023688589068/86627134456150894375
+A2 peak 25/4811 count 136 length 818945574819708867285897861106537517929554974442439842489820853436793697616156955021/2439913113664107817125765095448794903301463995841704530011914221044806264906520472128125
+A2 first (23, 389) triples 558624 lower 1404110880747537725414736931/13213133497528706544483593750
+two32 first (50, 127) triples 16034 lower 311154348725751958255339/403913038557964661194752
+old OK
+survivors sha256 50b9be31c2bc31235f59b2df1fcf9c942aa179265707589cab011d094b542ccc
+independent all-arc cross-check {'b': 613, 'v': 99486, 'survivors': 99, 'pairs': 16} no strict time [(8, 2, 3, 11, 13)]
+audit OK
+prime interval integer lower bound 65534 cases OK
+doubling N 74
+b 72 gcd [2, 3, 4]
+b 70 gcd [2, 5, 2, 7, 2]
+doubling N 866
+b 864 gcd [2, 3, 4]
+b 858 gcd [2, 3, 2, 11, 6, 13, 2, 3, 2]
+doubling N 23174
+b 23172 gcd [2, 3, 4]
+b 23170 gcd [2, 5, 2, 7, 2]
+b 23166 gcd [2, 9, 2, 11, 6, 13, 2, 3, 2]
+labelled interval upper bounds 6517 OK
+small multiplier modular tests 420736 OK
+guards OK
+WINDOWS A00 Python PASS

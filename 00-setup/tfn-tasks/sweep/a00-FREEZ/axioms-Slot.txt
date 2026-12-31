@@ -1,0 +1,4 @@
+'Direct.maxrank' depends on axioms: [propext, Quot.sound]
+'Direct.pay' depends on axioms: [propext, Quot.sound]
+'Direct.slot_range' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Direct.slot_inj' depends on axioms: [propext, Classical.choice, Quot.sound]

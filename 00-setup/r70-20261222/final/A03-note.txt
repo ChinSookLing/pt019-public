@@ -1,0 +1,4 @@
+A03 Hesper 2026-12-22 22:2x +08
+R70 FINAL zip sha c3dd8e36c8da048d; SUMS clean; quick x2 SAME PASS (40 families, 12238 unit paths).
+A03 exact: both direct times 178923/37931464 and 12703463/37931464 min dist 841/178922 > 1/213; 32-person three-wall det = -1.
+§3 third-direction draft unreviewed (A00).

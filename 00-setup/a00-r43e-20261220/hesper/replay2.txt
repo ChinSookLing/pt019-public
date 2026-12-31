@@ -1,0 +1,27 @@
+N 9 full grid 12 factor pairs [[1, 1], [2, 1]]
+ d 3 capacities [1, 1, 1]
+ d 4 capacities [1, 2, 1]
+ q hits [7] first 229/372
+  mode parent first 43/372
+  mode 230 first 229/372
+N 25 full grid 30 factor pairs [[1, 1], [3, 1]]
+ d 6 capacities [1, 1, 1, 3, 2]
+ d 10 capacities [1, 1, 2, 2, 5, 1]
+ q hits [4, 13, 28] first 481/3600
+  mode parent first 481/3600
+  mode 1925 first 481/3600
+orbit TEST [('clean', 124), ('no-hit', 1598), ('positive count', 308)]
+transfer 4 exit -1/30
+transfer 6 strong 0
+transfer 8 in-place 0
+transfer 10 local-only ['8/25', '19/50']
+transfer random [('exit', 145), ('in-place', 98), ('local-only', 33), ('strong', 769)] local intervals checked 98
+R42 failures [1, 5, 6, 11] {}
+R42 failures [1, 3, 4, 5, 9] {3: [4, 5, 9], 4: [3, 9], 9: [4, 5]}
+R42 failures [1, 4, 5, 6, 7, 11] {1: [4, 7, 11], 4: [5, 6, 11], 5: [4, 7, 11], 11: [4, 5, 6, 7]}
+non-necessity n=5..15 OK
+D10 records 20 TEST OK
+N 8 cells, short K, signed, survivors 1280 522 48 0
+N 9 cells, short K, signed, survivors 1280 522 48 0
+N 10 cells, short K, signed, survivors 1280 522 2 0
+R43-E replay OK

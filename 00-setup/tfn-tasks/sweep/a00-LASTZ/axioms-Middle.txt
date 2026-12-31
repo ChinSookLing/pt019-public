@@ -1,0 +1,3 @@
+'Rise.mid_res' depends on axioms: [propext, Quot.sound]
+'Rise.middle' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rise.forty_six' depends on axioms: [propext, Classical.choice, Quot.sound]

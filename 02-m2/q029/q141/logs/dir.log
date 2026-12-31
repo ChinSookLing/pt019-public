@@ -1,0 +1,1 @@
+dir141 seed=141 calls={'zero': 413, 'signed': 400, 'tierH': 1350, 'tierH31': 1350, 'tierH-beyond': 600, 'tierH31-beyond': 600, 'tier1': 600, 'adv': 783961, 'adv-best': 9} wall=300s VIOLATIONS 0

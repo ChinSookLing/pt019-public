@@ -1,0 +1,10 @@
+== U A00 local example, Q=2^12 config=frozen build=1
+module tmp/pt019a/02-m2/q029/q132/cl7chain_v4/dispatch7.py 8b43b6158c88bd0d599988394f62202f3aea2920b162acceb5be9c4be0b166d4
+module tmp/pt019a/02-m2/q029/q132/cl7chain_v4/plane7.py 6f9d792d68e634c9c48a4bc64dbd31316f45a1d3fef5342e4cbe4b6011034c1c
+module workspace/work/pt019/q029/q099/frozen/q058/g7.py da32a0a335ac85c0a1edcb359d5aa8f790ea88025c9e4086da124216fd2730fa
+module tmp/pt019a/02-m2/q029/q132/cl7chain_v4/g2cl7.py 9c0c4d1b6487846772f5df5936d14fdffd059c5df365e1183c36f42b7a0f58fe
+u = [1, 2, 3, 4, 4096, 4097]
+dom7.check_u ok | E7=True all15(d)fail=True | lifts=2274 dimL=4 lifts-sha=d975d005bf214cd3
+dispatch7: ok dim 4 route g7.dispatch+certify how LR2-SQ a/D sha 1ca92ec974704084 | log: dim 4: G(7) HNF A=[(1, 0), (2, 0), (3, 0), (4, 0), (0, 1), (1, 1)] x=(1, 4096) -> rank 2: LR2-SQ 20341/24582 (|x|_1=4097, 21L=84)
+tail A=((1, 0), (2, 0), (3, 0), (4, 0), (0, 1), (1, 1)) x=(1, 4096) | Ax=u True | L=4 |x|_1=4097 21L=84 table threshold met False | A == A* False | family_prep calls 0, table polygons 0
+local (not dispatch) plane7.family_prep(A*) polygons: 9362

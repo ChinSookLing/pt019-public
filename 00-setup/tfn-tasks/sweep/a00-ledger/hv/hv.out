@@ -1,0 +1,7 @@
+N=25 e=84 narrow [28, 42] wide [42]
+N=24 e=96 q=32 m*a= 1
+48 elig 23 q 50 j 3 rows 47 strict True den digits 40
+96 elig 47 q 98 j 3 rows 95 strict True den digits 83
+192 elig 94 q 194 j 3 rows 191 strict True den digits 169
+768 elig 381 q 770 j 3 rows 767 strict True den digits 667
+J0 example [2, 4, 6, 8, 10, 14, 18, 32, 36] checks [False, True] M at 1/2N 1/10

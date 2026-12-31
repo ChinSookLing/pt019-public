@@ -1,0 +1,37 @@
+name: A03 KEY-15 frozen replay x2 (non-author run)
+on:
+  push:
+    branches: [ci-key15]
+  workflow_dispatch:
+jobs:
+  key15-replay:
+    runs-on: ubuntu-latest
+    timeout-minutes: 150
+    steps:
+      - uses: actions/checkout@v4
+      - run: |
+          free -m; nproc; python3 --version
+          sha256sum pkg/PT019-KEY-15-A00.zip
+          curl -sSfL https://raw.githubusercontent.com/leanprover/elan/master/elan-init.sh -o /tmp/elan-init.sh
+          sh /tmp/elan-init.sh -y --default-toolchain leanprover/lean4:v4.16.0
+          export PATH="$HOME/.elan/bin:$PATH"
+          elan toolchain install leanprover/lean4:v4.16.0
+          export LEAN="$(elan which --toolchain leanprover/lean4:v4.16.0 lean 2>/dev/null || elan which lean)"
+          for run in 1 2; do
+            rm -rf w$run && mkdir w$run && cd w$run && unzip -q ../pkg/PT019-KEY-15-A00.zip && cd PT019-KEY-15-A00
+            echo "=== RUN $run frozen replay.sh ==="
+            start=$(date +%s)
+            sh replay.sh > ../../replay-run$run.log 2>&1 || { cat ../../replay-run$run.log; exit 1; }
+            echo "ELAPSED $(( $(date +%s) - start )) s" >> ../../replay-run$run.log
+            cat ../../replay-run$run.log
+            python3 -B audit15.py > ../../audit15-run$run.txt
+            cmp ../../audit15-run$run.txt audit15.txt && echo "audit15 run$run identical"
+            cd ../..
+          done
+          diff <(grep -v ELAPSED replay-run1.log) <(grep -v ELAPSED replay-run2.log) && echo "RUN LOGS IDENTICAL apart from ELAPSED"
+          echo "=== per-module time / peak RSS ==="
+          mkdir m && cd m && unzip -q ../pkg/PT019-KEY-15-A00.zip && cd PT019-KEY-15-A00/lean
+          for mo in $(cat modules.txt); do
+            /usr/bin/time -f "MODULE $mo %e s %M kB" env LEAN_PATH=. $LEAN -o $mo.olean $mo.lean > $mo.out 2> $mo.time || { cat $mo.out $mo.time; exit 1; }
+            cmp $mo.out axioms-$mo.txt && tail -1 $mo.time
+          done

@@ -1,0 +1,452 @@
+{
+ "sha": {
+  "selector": "43310791ed25a12304fa9135481105dcfad1b810e4a62df74a607db32b5d27ad",
+  "lattice": "da729a7152396157af07de01d620de55874c4d7908eb2939b2c4f328d45288bb",
+  "poly45": "a9ce1a4c46adc9ac8a968fee28c8d4385eb313295dcc01eb093284d12a53e44e"
+ },
+ "functions": {
+  "selector.Selection": {
+   "module": "selector",
+   "name": "Selection",
+   "line": 22,
+   "kind": "ClassDef"
+  },
+  "selector.safe": {
+   "module": "selector",
+   "name": "safe",
+   "line": 29,
+   "kind": "FunctionDef"
+  },
+  "selector.finite_table": {
+   "module": "selector",
+   "name": "finite_table",
+   "line": 39,
+   "kind": "FunctionDef"
+  },
+  "selector.short_input": {
+   "module": "selector",
+   "name": "short_input",
+   "line": 44,
+   "kind": "FunctionDef"
+  },
+  "selector.centred": {
+   "module": "selector",
+   "name": "centred",
+   "line": 55,
+   "kind": "FunctionDef"
+  },
+  "selector.time_at": {
+   "module": "selector",
+   "name": "time_at",
+   "line": 63,
+   "kind": "FunctionDef"
+  },
+  "selector.first_center": {
+   "module": "selector",
+   "name": "first_center",
+   "line": 71,
+   "kind": "FunctionDef"
+  },
+  "selector.centre_grid": {
+   "module": "selector",
+   "name": "centre_grid",
+   "line": 85,
+   "kind": "FunctionDef"
+  },
+  "selector.plane_time": {
+   "module": "selector",
+   "name": "plane_time",
+   "line": 106,
+   "kind": "FunctionDef"
+  },
+  "selector.reduced_plane": {
+   "module": "selector",
+   "name": "reduced_plane",
+   "line": 115,
+   "kind": "FunctionDef"
+  },
+  "selector.low_relation": {
+   "module": "selector",
+   "name": "low_relation",
+   "line": 122,
+   "kind": "FunctionDef"
+  },
+  "selector.geometric": {
+   "module": "selector",
+   "name": "geometric",
+   "line": 153,
+   "kind": "FunctionDef"
+  },
+  "selector.select": {
+   "module": "selector",
+   "name": "select",
+   "line": 182,
+   "kind": "FunctionDef"
+  },
+  "selector.main": {
+   "module": "selector",
+   "name": "main",
+   "line": 200,
+   "kind": "FunctionDef"
+  },
+  "lattice.dot": {
+   "module": "lattice",
+   "name": "dot",
+   "line": 6,
+   "kind": "FunctionDef"
+  },
+  "lattice.sub": {
+   "module": "lattice",
+   "name": "sub",
+   "line": 10,
+   "kind": "FunctionDef"
+  },
+  "lattice.combo": {
+   "module": "lattice",
+   "name": "combo",
+   "line": 14,
+   "kind": "FunctionDef"
+  },
+  "lattice.identity": {
+   "module": "lattice",
+   "name": "identity",
+   "line": 18,
+   "kind": "FunctionDef"
+  },
+  "lattice.egcd": {
+   "module": "lattice",
+   "name": "egcd",
+   "line": 22,
+   "kind": "FunctionDef"
+  },
+  "lattice.bezout": {
+   "module": "lattice",
+   "name": "bezout",
+   "line": 32,
+   "kind": "FunctionDef"
+  },
+  "lattice.affine_integer": {
+   "module": "lattice",
+   "name": "affine_integer",
+   "line": 41,
+   "kind": "FunctionDef"
+  },
+  "lattice.kernel": {
+   "module": "lattice",
+   "name": "kernel",
+   "line": 72,
+   "kind": "FunctionDef"
+  },
+  "lattice.gso": {
+   "module": "lattice",
+   "name": "gso",
+   "line": 76,
+   "kind": "FunctionDef"
+  },
+  "lattice.project": {
+   "module": "lattice",
+   "name": "project",
+   "line": 89,
+   "kind": "FunctionDef"
+  },
+  "lattice.image_basis": {
+   "module": "lattice",
+   "name": "image_basis",
+   "line": 95,
+   "kind": "FunctionDef"
+  },
+  "lattice.lll": {
+   "module": "lattice",
+   "name": "lll",
+   "line": 118,
+   "kind": "FunctionDef"
+  },
+  "lattice.shortest_coeff": {
+   "module": "lattice",
+   "name": "shortest_coeff",
+   "line": 140,
+   "kind": "FunctionDef"
+  },
+  "lattice.shortest_coeff.visit": {
+   "module": "lattice",
+   "name": "shortest_coeff.visit",
+   "line": 147,
+   "kind": "FunctionDef"
+  },
+  "lattice.hkz": {
+   "module": "lattice",
+   "name": "hkz",
+   "line": 169,
+   "kind": "FunctionDef"
+  },
+  "lattice.coordinates": {
+   "module": "lattice",
+   "name": "coordinates",
+   "line": 191,
+   "kind": "FunctionDef"
+  },
+  "lattice.dual": {
+   "module": "lattice",
+   "name": "dual",
+   "line": 195,
+   "kind": "FunctionDef"
+  },
+  "lattice.nearest": {
+   "module": "lattice",
+   "name": "nearest",
+   "line": 208,
+   "kind": "FunctionDef"
+  },
+  "lattice.lift_projection": {
+   "module": "lattice",
+   "name": "lift_projection",
+   "line": 216,
+   "kind": "FunctionDef"
+  },
+  "poly45.egcd": {
+   "module": "poly45",
+   "name": "egcd",
+   "line": 6,
+   "kind": "FunctionDef"
+  },
+  "poly45.clip": {
+   "module": "poly45",
+   "name": "clip",
+   "line": 10,
+   "kind": "FunctionDef"
+  },
+  "poly45.polygons": {
+   "module": "poly45",
+   "name": "polygons",
+   "line": 27,
+   "kind": "FunctionDef"
+  },
+  "poly45.rule": {
+   "module": "poly45",
+   "name": "rule",
+   "line": 42,
+   "kind": "FunctionDef"
+  },
+  "poly45.area2": {
+   "module": "poly45",
+   "name": "area2",
+   "line": 57,
+   "kind": "FunctionDef"
+  }
+ },
+ "edges": {
+  "selector.Selection": [],
+  "selector.safe": [],
+  "selector.finite_table": [],
+  "selector.short_input": [
+   "selector.finite_table"
+  ],
+  "selector.centred": [
+   "lattice.affine_integer",
+   "lattice.dot",
+   "lattice.sub"
+  ],
+  "selector.time_at": [
+   "lattice.dot",
+   "lattice.gso",
+   "lattice.lift_projection",
+   "lattice.nearest",
+   "lattice.project",
+   "lattice.sub"
+  ],
+  "selector.first_center": [
+   "lattice.dot",
+   "selector.centred"
+  ],
+  "selector.centre_grid": [
+   "lattice.combo",
+   "lattice.dot"
+  ],
+  "selector.plane_time": [
+   "lattice.coordinates",
+   "poly45.rule"
+  ],
+  "selector.reduced_plane": [
+   "lattice.dot",
+   "lattice.lll"
+  ],
+  "selector.low_relation": [
+   "lattice.dot",
+   "lattice.dual",
+   "lattice.hkz",
+   "lattice.image_basis",
+   "lattice.kernel",
+   "lattice.lll",
+   "lattice.sub",
+   "selector.Selection",
+   "selector.centre_grid",
+   "selector.first_center",
+   "selector.plane_time",
+   "selector.reduced_plane",
+   "selector.time_at"
+  ],
+  "selector.geometric": [
+   "lattice.affine_integer",
+   "lattice.bezout",
+   "lattice.dot",
+   "lattice.dual",
+   "lattice.gso",
+   "lattice.hkz",
+   "lattice.image_basis",
+   "lattice.kernel",
+   "lattice.lift_projection",
+   "lattice.lll",
+   "lattice.sub",
+   "selector.Selection",
+   "selector.centred",
+   "selector.low_relation",
+   "selector.plane_time",
+   "selector.reduced_plane",
+   "selector.time_at"
+  ],
+  "selector.select": [
+   "lattice.dot",
+   "selector.Selection",
+   "selector.geometric",
+   "selector.safe",
+   "selector.short_input"
+  ],
+  "selector.main": [
+   "selector.select"
+  ],
+  "selector.<module>": [],
+  "lattice.dot": [],
+  "lattice.sub": [],
+  "lattice.combo": [
+   "lattice.dot"
+  ],
+  "lattice.identity": [],
+  "lattice.egcd": [],
+  "lattice.bezout": [
+   "lattice.egcd"
+  ],
+  "lattice.affine_integer": [
+   "lattice.bezout",
+   "lattice.combo",
+   "lattice.dot",
+   "lattice.egcd",
+   "lattice.identity",
+   "lattice.sub"
+  ],
+  "lattice.kernel": [
+   "lattice.affine_integer"
+  ],
+  "lattice.gso": [
+   "lattice.dot",
+   "lattice.sub"
+  ],
+  "lattice.project": [
+   "lattice.dot",
+   "lattice.sub"
+  ],
+  "lattice.image_basis": [
+   "lattice.gso",
+   "lattice.project",
+   "lattice.sub"
+  ],
+  "lattice.lll": [
+   "lattice.gso",
+   "lattice.sub"
+  ],
+  "lattice.shortest_coeff": [
+   "lattice.gso",
+   "lattice.shortest_coeff.visit"
+  ],
+  "lattice.shortest_coeff.visit": [
+   "lattice.shortest_coeff.visit"
+  ],
+  "lattice.hkz": [
+   "lattice.bezout",
+   "lattice.combo",
+   "lattice.dot",
+   "lattice.hkz",
+   "lattice.identity",
+   "lattice.kernel",
+   "lattice.lll",
+   "lattice.project",
+   "lattice.shortest_coeff",
+   "lattice.sub"
+  ],
+  "lattice.coordinates": [
+   "lattice.dot",
+   "lattice.dual"
+  ],
+  "lattice.dual": [
+   "lattice.combo",
+   "lattice.dot",
+   "lattice.identity",
+   "lattice.sub"
+  ],
+  "lattice.nearest": [
+   "lattice.dot",
+   "lattice.gso",
+   "lattice.sub"
+  ],
+  "lattice.lift_projection": [
+   "lattice.dot",
+   "lattice.sub"
+  ],
+  "lattice.<module>": [],
+  "poly45.egcd": [],
+  "poly45.clip": [],
+  "poly45.polygons": [
+   "poly45.clip"
+  ],
+  "poly45.rule": [
+   "poly45.area2",
+   "poly45.egcd",
+   "poly45.polygons"
+  ],
+  "poly45.area2": [],
+  "poly45.<module>": []
+ },
+ "reach_read": [
+  "lattice.affine_integer",
+  "lattice.bezout",
+  "lattice.combo",
+  "lattice.coordinates",
+  "lattice.dot",
+  "lattice.dual",
+  "lattice.egcd",
+  "lattice.gso",
+  "lattice.hkz",
+  "lattice.identity",
+  "lattice.image_basis",
+  "lattice.kernel",
+  "lattice.lift_projection",
+  "lattice.lll",
+  "lattice.nearest",
+  "lattice.project",
+  "lattice.shortest_coeff",
+  "lattice.shortest_coeff.visit",
+  "lattice.sub",
+  "poly45.area2",
+  "poly45.clip",
+  "poly45.egcd",
+  "poly45.polygons",
+  "poly45.rule",
+  "selector.Selection",
+  "selector.centre_grid",
+  "selector.centred",
+  "selector.finite_table",
+  "selector.first_center",
+  "selector.geometric",
+  "selector.low_relation",
+  "selector.plane_time",
+  "selector.reduced_plane",
+  "selector.safe",
+  "selector.select",
+  "selector.short_input",
+  "selector.time_at"
+ ],
+ "reach_load": [
+  "lattice.<module>",
+  "poly45.<module>",
+  "selector.<module>"
+ ]
+}

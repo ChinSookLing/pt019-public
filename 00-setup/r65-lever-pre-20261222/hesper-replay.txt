@@ -1,0 +1,15 @@
+PT019-A00-LEVER-PRE.md: OK
+PT019-R65-ADD-FABLE.zip: OK
+audit.py: OK
+audit.out: OK
+verify.py: OK
+certificates.csv: OK
+intervals.py: OK
+nontrivial_q5to15.txt: OK
+replay.sh: OK
+fable-replay.out: OK
+37/37 cell, convex combination and D3 certificates PASS
+F1=37 F2=37 L=37 fullJ=37 gridGap=32 gridMass=31 gridNear=32 pairJ=35 singleJ=19 tight=28 uniform=24 unique=35 worst=37
+family=3 grid=32 off-nearest=1 third-row=1
+D3 exact certificates 37 PASS
+A00 PASS

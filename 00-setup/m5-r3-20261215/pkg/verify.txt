@@ -1,0 +1,8 @@
+grid 20580
+random 10000
+coset trees 300
+power 64 witness bits (66, 67)
+power 512 witness bits (514, 515)
+power 2048 witness bits (2050, 2051)
+earlier example (36, 245, 35, 5, 0, 17, 7, 8, [(0, 17, [(2, 216, 230), (2, 216, 182), (2, 144, 216), (2, 144, 134)])])
+forest MISS, known witness (46657, 46662, 699876, 700056, 701136, 707616) 1 93312

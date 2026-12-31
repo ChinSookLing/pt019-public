@@ -1,0 +1,83 @@
+SHA ok  da69f1048267c0ef /workspace/work/pt019/q109/run/ext/c45/reader/t7.py
+SHA ok  733b8e0f610e89d6 /workspace/work/pt019/q109/run/ext/c45/reader/q41_layers.py
+SHA ok  e67b0aa45dd82150 /workspace/work/pt019/q109/run/ext/c45/reader/q4.py
+SHA ok  f5667b0677f44103 /workspace/work/pt019/q109/run/ext/c45/reader/rank3.py
+SHA ok  98b3f0ff273dfc2f /workspace/work/pt019/q109/run/ext/c45/reader/selector.py
+SHA ok  34586891d2dbc6bf /workspace/work/pt019/q109/run/ext/c45/reader/selector7.py
+SHA ok  4e59fbf8a5b23fc5 /workspace/work/pt019/q109/run/ext/c45/reader/sub.py
+SHA ok  671d332661497030 /workspace/work/pt019/q109/run/ext/c45/reader/pairs.py
+SHA ok  175ab6d452579225 /workspace/work/pt019/q029/q099/frozen/q052/zrd4.py
+SHA ok  da32a0a335ac85c0 /workspace/work/pt019/q029/q099/frozen/q058/g7.py
+SHA ok  ef21a943889ebc74 /workspace/work/pt019/q029/q099/frozen/q052/m2_first.py
+SHA ok  548ef3334b0fe64b /workspace/work/pt019/q029/q099/frozen/q058/src/tfn_sr.py
+SHA ok  522794c91adcc124 /workspace/work/pt019/q109/chain6_v6.py
+SHA ok  e3bded5fc0953095 /workspace/work/pt019/q111/cl7chain/threefcl7.py
+SHA ok  7272416bc0803fca /workspace/work/pt019/q109/run/cl7/cl7load.py
+ok  t7.py:L22 'def phase_mask'
+ok  t7.py:L27 'def grid_time'
+ok  t7.py:L29 'for speed in v'
+ok  t7.py:L37 'def certified_anchors'
+ok  t7.py:L73 'def read'
+ok  t7.py:L80 'EQUAL_SPACING'
+ok  t7.py:L83 'certified_anchors(v)'
+ok  t7.py:L89 'to_rank3(v)'
+ok  t7.py:L95 'layered('
+ok  t7.py:L98 'layered('
+ok  q41_layers.py:L24 'def to_rank3'
+ok  q41_layers.py:L27 'range(4)'
+ok  q41_layers.py:L30 'safe_center'
+ok  q41_layers.py:L39 'def layered'
+ok  q41_layers.py:L51 'product(*ranges)'
+ok  q41_layers.py:L63 'for c in cs'
+ok  q41_layers.py:L88 'def centre_layer'
+ok  q4.py:L8 'def complete_basis'
+ok  q4.py:L11 'while'
+ok  q4.py:L40 'def lll_pairs'
+ok  q4.py:L43 'while'
+ok  q4.py:L32 'def gso'
+ok  selector7.py:L45 'def primitive_direction'
+ok  selector7.py:L48 'combinations'
+ok  selector7.py:L63 'def small_runner_time'
+ok  selector7.py:L66 'count == 6'
+ok  selector7.py:L67 'selector.select'
+ok  selector7.py:L69 'range(speed)'
+ok  selector7.py:L77 'def safe_center'
+ok  selector7.py:L90 'BOUNDS[r]'
+ok  selector7.py:L92 'len(reduced) <= r + 1'
+ok  selector7.py:L23 'def determinant_bounds'
+ok  selector7.py:L128 'BOUNDS[r + 1]'
+ok  selector.py:L99 'def nearby_lattice_preimage'
+ok  selector.py:L122 'def extend_relations'
+ok  selector.py:L130 'for a, star'
+ok  rank3.py:L39 'def solve'
+ok  rank3.py:L10 'def relation_basis'
+ok  rank3.py:L13 'while'
+ok  rank3.py:L29 'def lll'
+ok  rank3.py:L31 'while'
+ok  sub.py:L54 'def col_hnf'
+ok  sub.py:L64 'while True'
+ok  q052/zrd4.py:L136 'def chain_noscan'
+ok  q052/zrd4.py:L146 'failure_ok'
+ok  q052/zrd4.py:L152 'int_kernel([b1], r)'
+ok  q052/m2_first.py:L47 'def entry'
+ok  q052/m2_first.py:L59 'def mu'
+ok  q052/m2_first.py:L56 'BOXK'
+ok  q052/m2_first.py:L72 'def d_all_fail'
+ok  q052/m2_first.py:L99 'BOXH'
+ok  q052/m2_first.py:L102 'def lifts'
+ok  q058/src/tfn_sr.py:L89 'def has_relation'
+ok  q058/g7.py:L25 'THR'
+ok  q058/g7.py:L26 'BOX ='
+ok  q058/g7.py:L33 'def entry'
+ok  q058/g7.py:L40 'def d_fails_all'
+ok  q058/g7.py:L53 'def lifts'
+ok  q058/g7.py:L87 'while True'
+ok  chain6_v6.py:L507 'def handle'
+ok  chain6_v6.py:L513 'K1BOUND'
+ok  chain6_v6.py:L516 'for drop in range(4)'
+ok  threefcl7.py:L18 'def reduce12'
+ok  threefcl7.py:L42 'def check'
+ok  threefcl7.py:L48 'for drop in range(5)'
+ok  cl7load.py:L82 'DENY_BUILTINS'
+ok  cl7load.py:L379 'def c45_read'
+refs 67, SHA files 15, failures 0

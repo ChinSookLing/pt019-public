@@ -1,0 +1,28 @@
+item	value
+A total	268
+previous audited	95
+S2C threefcl7	55
+S2C d4cl7	41
+S2C audited	96
+cumulative audited	191
+remaining g2cl7	77
+draft site exact match	96
+slot budgets	22
+LR2 width rows	75
+R7 closure groups	30
+draft correction rows	76
+certify direct endpoint replays	60
+reduce12 local replays	3
+floor/ceil tests	50
+LR2 local tests	24
+full dispatch replays	0
+aggregate event count checks	768
+strict interval LR2 helper tests	20
+outside strict guard s=0 helper tests	4
+one-time abstract arithmetic cost	165
+input verification entries	297
+CALL_EDGE_CONDITIONAL	8
+LITERAL_MODEL_RESIDUAL	1
+OLD_SLOT_CONDITIONAL	69
+ONE_TIME_ARITHMETIC	7
+RESERVE_CONDITIONAL	11

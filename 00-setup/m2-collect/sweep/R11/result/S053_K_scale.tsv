@@ -1,0 +1,2 @@
+K_reported	E_reported	K_bitlen	E_bitlen	K_scale_check	scope
+2434888712519188380	37432823210500972277	62	66	2^61.05 < K < 2^61.1	reported Q226 values; original generator not received

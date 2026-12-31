@@ -1,0 +1,2 @@
+site	source	dispatch_cap_d1_to_d5	actual_k	general_k	alpha	mu1	X	sw	GSO	arithmetic_scope	runtime
+319	g2cl7.py:81 -> g1.py:26-32	1/0/0/0/0	bitlen(max abs(x_i)); see actual_prefix	k<=B+73 (B integer speed bitlen); k<=b+74 in legacy log model	sum abs(x_i)<=5(2^k-1)	2 alpha 3^bitlen(alpha)	5 mu1^2	ceil(6 bitlen(X)*4819/2000)	8sw+15, <=166 F ops/call	Q201 source/count PROOF; same sw old count 8sw+16 covers; width/alpha and other LLL operations remain conditional; no change to total	ext_unit not in 319; IE/LLL continuous temps/G6/object costs OPEN

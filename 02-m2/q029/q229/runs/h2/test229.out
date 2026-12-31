@@ -1,0 +1,35 @@
+config cl7chain_v6-lr7 + FP1 | python 3.12.16 | isolated=1 optimize=0 asserts=True
+  d4cl7.py     943f1f9743b009bf65a9b3fd3fc221c3ee71d6e26a0b7e28fcb426433384c258
+  lr7bind6.py  cbc9312b40e7f5f0c351f2218b9549136baa7e24414aad1359e637ba86a7f713
+  lr7ip.py     752caa21e9bc224bef297fd949b1fa54a8453311f333f1d4d461c3ec1b9ba873
+  plane7.py    6f9d792d68e634c9c48a4bc64dbd31316f45a1d3fef5342e4cbe4b6011034c1c
+  fp224.py     21d7fe9a89112a5de352e65364e34118f124282cc867abe86b4214486bd7f69a
+== M MISS input A=[(1, 0), (0, 1), (1, 1), (2, 1), (5, 1), (6, 1)] x=(1, 2) u=[1, 2, 3, 4, 7, 8]
+FP1 gate: passed False, residues examined k=5 (u_5=7, 7 mod 7 = 0) -> PASS
+live lr7_read -> (11, 14) | lr7ip status OK | FP1 counter delta {'calls': 1, 'gate_cmp': 5, 'gate_k5': 1, 'gate_mod': 5, 'miss': 1, 'miss_gate': 1}
+certificate 11/14: PASS
+closed acceptance a=11 D=14: r_i=[11, 8, 5, 2, 7, 4] min(r_i,D-r_i)=[3, 6, 5, 2, 7, 4] 7*min=14 >= D=14 (equality) -> PASS
+d4cl7.witness -> (11, 14) PASS
+== S stub status matrix (test218 ILL list) on the live candidate, MISS input
+status MAYBE    adapter: RuntimeError("LR7: unexpected solver status 'MAYBE'") stub calls 1 | witness RuntimeError("LR7: unexpected solver status 'MAYBE'") stub calls 1 -> PASS
+status missing  adapter: RuntimeError('LR7: unexpected solver status None') stub calls 1 | witness RuntimeError('LR7: unexpected solver status None') stub calls 1 -> PASS
+non-dict        adapter: RuntimeError('LR7: unexpected solver status None') stub calls 1 | witness RuntimeError('LR7: unexpected solver status None') stub calls 1 -> PASS
+NONE            adapter: returned None stub calls 1 | witness R7NoClosedTime stub calls 1 -> PASS
+status FORGED   adapter: RuntimeError("LR7: unexpected solver status 'FORGED'") stub calls 1 | witness RuntimeError("LR7: unexpected solver status 'FORGED'") stub calls 1 -> PASS
+real solve restored: lr7_read -> (11, 14) status OK closed True | witness (11, 14) -> PASS
+== H original HIT input A=[(1, 0), (0, 1), (1, 1), (2, 1), (30, 1), (31, 1)] x=(1, 2) u=[1, 2, 3, 4, 32, 33]
+FP1 gate: passed True k=6
+stub lr7ip.solve calls 0 | lr7_read -> (1, 7) witness -> (1, 7) closed True -> PASS
+_CACHE 0
+== SUMMARY 11/11 PASS
+  M gate MISS at 5th speed     PASS
+  M real cert 11/14            PASS
+  M closed acceptance          PASS
+  M witness                    PASS
+  S status MAYBE               PASS
+  S status missing             PASS
+  S non-dict                   PASS
+  S NONE                       PASS
+  S status FORGED              PASS
+  S restored closed cert       PASS
+  H stub 0 calls               PASS

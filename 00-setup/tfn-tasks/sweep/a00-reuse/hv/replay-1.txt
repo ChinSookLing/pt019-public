@@ -1,0 +1,5 @@
+PT019-SWEEP-REUSE-A00.md: OK
+check.py: OK
+replay.sh: OK
+test.out: OK
+SWEEP-REUSE TEST OK x2

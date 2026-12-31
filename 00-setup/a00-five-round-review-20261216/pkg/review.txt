@@ -1,0 +1,14 @@
+same 485 {'ratio': 465, 'unit': 10, 'other': 10}
+new 100 {'ratio': 95, 'other': 3, 'unit': 2}
+exception to ratio 7 (400, 1324, 1392, 1916, 2422, 2455) D 11 residues (4, 4, 6, 2, 2, 2)
+exception to ratio 8 (318, 470, 659, 697, 1569, 1692, 2281) D 8 residues (6, 6, 3, 1, 1, 4, 1)
+times 83 {'ratio': 81, 'other': 1, 'unit': 1}
+delete 9 [((Fraction(11, 25), Fraction(9, 20)), (Fraction(13, 30), Fraction(11, 24)))] delete 5 [((Fraction(1, 5), Fraction(1, 5)), (Fraction(1, 6), Fraction(11, 54))), ((Fraction(2, 5), Fraction(19, 45)), (Fraction(7, 18), Fraction(23, 54)))]
+finite 4 24 1747
+finite 5 24 10061
+finite 6 22 25851
+finite 7 20 38549
+finite 8 20 77400
+finite 9 18 43749
+total primitive 197357
+random draws 42000 (not necessarily distinct or primitive)

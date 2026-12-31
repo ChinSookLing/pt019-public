@@ -1,0 +1,14 @@
+CROSSZ 7 max 14 branches [] step plus2 tried 20 time 15/56 slack 0
+prime-only 46 max 46 branches ['prime'] step shift tried 45 time 2071/2116 slack 0
+packed 44 max 94 branches ['difference'] step plus2 tried 25 time 89/3872 slack 0
+packed 46 max 98 branches ['prime', 'difference'] step plus2 tried 47 time 93/4232 slack 0
+packed 90 max 192 branches ['difference'] step plus2 tried 73 time 181/16200 slack 0
+packed 306 max 658 branches ['prime', 'difference'] step plus2 tried 307 time 613/187272 slack 0
+packed 1008 max 2238 branches ['prime', 'difference'] step plus2 tried 1009 time 2017/2032128 slack 0
+46-miss 46 max 94 branches [] step middle tried 270 time 5/48 slack 44
+folded 46 max 233982569864652152543902 branches ['prime', 'difference'] step plus2 tried 47 time 93/4232 slack 0
+Guardrail: misses samples and mediants. Independent witness 1/2 + 1/(N L) PASS.
+Seeded rows of inputs 363
+Directed residue tests 579374
+Triple-step interval tests N=60..20000 PASS
+PASS. These computations are separate from the Lean proof.

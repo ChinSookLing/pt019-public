@@ -1,0 +1,10 @@
+PT019-T5-R6-A01｜FailureSound（T3、T5 取时部分）
+
+来源：A00 BRIDGE zip 8a47a133（A03 全新解压重编 rc=0，44 条具名结果公理仅 propext、Quot.sound）；R3 原包 96adfe25。Handoff.lean 的 close：InBudget ∧ OutputBox ∧ FailureSound ∧ CoreGoal ⇒ TFN_Final_named（已编译）。四句本身 OPEN。
+
+任务：若 P 返回 (0,0)，则不存在任何盒解。证明每次丢弃节点都有理由。
+优先核 §5.3：中心取整失手后，所有旧整点都还在保留子节点的并集里，含上下界取等和负数除法。
+（Qwen 同题独立审算中；Kimi 已审 §5 (a)–(e) PASS，并写 CompleteRun 接口骨架。）
+交付：证明骨架＋漏点反例（若有）。状态词只用 TEST / GAP / COUNTEREXAMPLE / IDEA。
+
+终端公式（TF）OPEN · 关网（WEB OFF）· 不上墙、不改台账

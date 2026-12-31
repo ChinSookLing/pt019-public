@@ -1,0 +1,4 @@
+scope	old_text	actual_table	effect
+G1 CL6	C6-5/6/7	C6-1/2/3	row reference only; r4 still GAP
+G1 CL7	C7-14/15/17	C7-13/14/16	row reference only; r4/r5 still GAP
+G4 D1	4 rows	C6-4/8/12 (3 rows)	no Q246 replay; GAP remains

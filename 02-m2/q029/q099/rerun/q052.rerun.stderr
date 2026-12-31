@@ -1,0 +1,6 @@
+Traceback (most recent call last):
+  File "/workspace/work/pt019/q029/q099/rerun/q052/zrd4.py", line 200, in <module>
+    {'lll': lambda: mode_lll(int(a[1]), int(a[2])), 'stress': lambda: mode_stress(int(a[1]), int(a[2])),
+  File "/workspace/work/pt019/q029/q099/rerun/q052/zrd4.py", line 185, in mode_const
+    import numpy as np
+ModuleNotFoundError: No module named 'numpy'

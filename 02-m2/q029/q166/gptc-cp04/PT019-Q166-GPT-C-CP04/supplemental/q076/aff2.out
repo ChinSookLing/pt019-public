@@ -1,0 +1,1 @@
+AFF2: domain z with 3 <= |z|^2 <= 5 (282 vectors) x z2 with 0 < |z2|^2 <= cap(Z) (7664684 pairs): max egcd iterations of affine_integer([z, z2]) = 30 at (z, z2) = ((-1, -1, -1, -1, 1), (0, -3, 2, -2, -1)); max kernel-basis entry = 28 at (z, z2) = ((-1, 0, -1, 0, -1), (-2, 0, 5, 2, -2))

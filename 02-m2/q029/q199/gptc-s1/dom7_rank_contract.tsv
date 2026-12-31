@@ -1,0 +1,10 @@
+dim	rank_call	r	a	x_offset_from_w	beta	old_slots	new_uniform_slots	fraction_object_results_cap	new_per_pivot_arithmetic_cost	old_uniform_arithmetic_cost	slack_numeric	index_and_increment_cost	status
+1	1	5	17	73	17749	365	360	305	2519566053476680	65321057533995000	62801491480518320	140	conditional; old rankcost dominates arithmetic; allocation slots/runtime distinct; control reserve reconcile
+1	2	2	1391	1392	22261	86	84	62	2046086694003000	30363592738181520	28317506044178520	56	conditional; old rankcost dominates arithmetic; allocation slots/runtime distinct; control reserve reconcile
+2	1	4	77	233	19797	252	248	204	2810376552391600	62578938082903200	59768561530511600	112	conditional; old rankcost dominates arithmetic; allocation slots/runtime distinct; control reserve reconcile
+2	2	2	1123	1124	17973	86	84	62	1076874452841368	15980771556430736	14903897103589368	56	conditional; old rankcost dominates arithmetic; allocation slots/runtime distinct; control reserve reconcile
+3	1	3	289	581	18517	159	156	123	1738553843331440	32310523903331880	30571970060000440	84	conditional; old rankcost dominates arithmetic; allocation slots/runtime distinct; control reserve reconcile
+3	2	2	1062	1063	16997	86	84	62	910802361357880	13516301573974800	12605499212616920	56	conditional; old rankcost dominates arithmetic; allocation slots/runtime distinct; control reserve reconcile
+4	1	2	20	21	325	86	84	62	6422701512	95528857104	89106155592	56	conditional; old rankcost dominates arithmetic; allocation slots/runtime distinct; control reserve reconcile
+5	1	2	20	21	325	86	84	62	6422701512	95528857104	89106155592	56	conditional; old rankcost dominates arithmetic; allocation slots/runtime distinct; control reserve reconcile
+5	2	2	20	21	325	86	84	62	6422701512	95528857104	89106155592	56	conditional; old rankcost dominates arithmetic; allocation slots/runtime distinct; control reserve reconcile

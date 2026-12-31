@@ -1,0 +1,8 @@
+N 5 steps 5 X1 s<2min 5 | tail steps 1 s<=min(A,B) 1 | (W') non-origin viol []
+   X2 entry edges into q<=N/2 failing: []
+N 9 steps 14 X1 s<2min 14 | tail steps 8 s<=min(A,B) 8 | (W') non-origin viol []
+   X2 entry edges into q<=N/2 failing: []
+N 15 steps 36 X1 s<2min 36 | tail steps 27 s<=min(A,B) 27 | (W') non-origin viol []
+   X2 entry edges into q<=N/2 failing: []
+N 21 steps 70 X1 s<2min 70 | tail steps 58 s<=min(A,B) 58 | (W') non-origin viol []
+   X2 entry edges into q<=N/2 failing: []

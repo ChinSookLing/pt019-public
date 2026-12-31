@@ -1,0 +1,4 @@
+'A00K26.telescope' depends on axioms: [propext, Quot.sound]
+'A00K26.closed_sum' depends on axioms: [propext, Quot.sound]
+'A00K26.edge_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'A00K26.unique_last' depends on axioms: [propext, Quot.sound]

@@ -1,0 +1,13 @@
+§2 S mod 11 [1, 2, 3, 4, 5, 6, 7, 8, 9, 10] rows 12
+§2 t 122850001/162162000 True 14742001/162162000 True True
+§2 x0 child True
+§2 segment sample safe count 0
+§3.3 x child 1/14 [2, 26]
+ B 29 end -1 [2]
+ B 29 end 1 [26]
+  #child pts 10 all fail 2 x'=15/28 1/14
+ B 55 end -1 []
+ B 55 end 1 [26]
+  #child pts 10 all fail 0 x'=15/28 1/14
+N=6 child True orig 1/7 [[7], []]
+§4.3 43/405 True 1/10

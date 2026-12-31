@@ -1,0 +1,2 @@
+3a4
+> Q095 F5-adapter: calls 313, dedupe removed rows 313, sign normalised 199, idempotent 313; passed lengths {4: 313}

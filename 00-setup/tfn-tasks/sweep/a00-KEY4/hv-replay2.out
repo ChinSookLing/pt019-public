@@ -1,0 +1,25 @@
+PASS KEY-4 exact arithmetic
+Lean (version 4.16.0, aarch64-unknown-linux-gnu, commit 128a1e6b0a82, Release)
+PASS Chain
+PASS Z
+PASS Force
+PASS Relation
+PASS Restore
+PASS Peak
+PASS Grow
+PASS Unit
+PASS Count
+PASS Door
+PASS Budget
+PASS Join
+PASS Reduce
+PASS Fusion
+PASS C20
+PASS Books
+PASS Ternary
+PASS Corridor
+PASS Repair
+PASS Samples
+PASS Sides
+PASS KEY-4 offline replay
+EXIT 0

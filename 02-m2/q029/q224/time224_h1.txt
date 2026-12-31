@@ -1,0 +1,83 @@
+job       | Q224 FP1 wall_s / user_s / RSS | Q221 v6 h1 wall / user / RSS   | Q221 v6 h2 wall / user     | load before/after (Q224)
+edge      |   143.212 /  143.311 /   23576 |   265.670 /  265.313 /   23680 |   262.656 /  262.770   | 0.15 0.05 0.01 / 0.93 0.42 0.16
+replay45  |    21.697 /   21.846 /   23468 |    23.741 /   23.504 /   23168 |    23.546 /   23.705   | 0.93 0.42 0.16 / 0.95 0.46 0.18
+xs0_55    |     0.198 /    0.341 /   22436 |     0.215 /    0.374 /   22400 |     0.203 /    0.369   | 0.95 0.46 0.18 / 0.95 0.46 0.18
+xs0_60    |     0.143 /    0.284 /   22436 |     0.150 /    0.317 /   22404 |     0.150 /    0.304   | 0.95 0.46 0.18 / 0.95 0.46 0.18
+xs0_100   |     0.198 /    0.351 /   22436 |     0.204 /    0.372 /   22404 |     0.205 /    0.367   | 0.95 0.46 0.18 / 0.95 0.46 0.18
+rc q_edge rc=0 wall=145s load=0.93 0.42 0.16
+rc q_replay45 rc=0 wall=22s load=0.95 0.46 0.18
+rc q_xs0_55 rc=0 wall=0s load=0.95 0.46 0.18
+rc q_xs0_60 rc=0 wall=0s load=0.95 0.46 0.18
+rc q_xs0_100 rc=0 wall=1s load=0.95 0.46 0.18
+rc a01 rc=0 wall=0s load=0.95 0.46 0.18
+rc a02 rc=0 wall=0s load=0.95 0.46 0.18
+rc a03 rc=0 wall=1s load=0.95 0.47 0.18
+rc a04 rc=0 wall=0s load=0.95 0.47 0.18
+rc a05 rc=0 wall=0s load=0.95 0.47 0.18
+rc a06 rc=0 wall=2s load=0.95 0.47 0.18
+rc a07 rc=0 wall=1s load=0.95 0.47 0.18
+rc a08 rc=0 wall=2s load=0.96 0.48 0.19
+rc a09 rc=0 wall=0s load=0.96 0.48 0.19
+rc a10 rc=0 wall=1s load=0.96 0.48 0.19
+rc a11 rc=0 wall=0s load=0.96 0.48 0.19
+rc a12 rc=0 wall=1s load=0.96 0.48 0.19
+rc a13 rc=0 wall=0s load=0.96 0.48 0.19
+rc a14 rc=0 wall=0s load=0.96 0.48 0.19
+rc a15 rc=0 wall=16s load=0.97 0.50 0.20
+rc a16 rc=0 wall=18s load=0.98 0.54 0.22
+rc a17 rc=0 wall=23s load=0.98 0.57 0.24
+rc a18 rc=0 wall=39s load=1.07 0.64 0.28
+rc a19 rc=0 wall=20s load=1.18 0.70 0.30
+rc a20 rc=0 wall=21s load=1.13 0.72 0.32
+rc a21 rc=0 wall=39s load=1.12 0.77 0.36
+rc a22 rc=0 wall=24s load=1.08 0.79 0.37
+rc a23 rc=0 wall=54s load=1.03 0.83 0.41
+rc t01 rc=0 wall=0s load=1.03 0.83 0.41
+rc t02 rc=0 wall=1s load=1.03 0.83 0.41
+rc t03 rc=0 wall=0s load=1.03 0.83 0.41
+rc t04 rc=0 wall=0s load=1.03 0.83 0.41
+rc t05 rc=0 wall=0s load=1.03 0.83 0.41
+rc t06 rc=0 wall=1s load=1.03 0.83 0.41
+rc t07 rc=0 wall=0s load=1.03 0.83 0.41
+rc t08 rc=0 wall=0s load=1.03 0.83 0.41
+rc t09 rc=0 wall=1s load=1.03 0.83 0.41
+rc t10 rc=0 wall=0s load=1.03 0.83 0.41
+rc t11 rc=0 wall=0s load=1.03 0.83 0.41
+rc t12 rc=0 wall=0s load=1.03 0.83 0.41
+rc t13 rc=0 wall=1s load=1.03 0.83 0.41
+rc t14 rc=0 wall=0s load=1.03 0.83 0.41
+rc t15 rc=0 wall=0s load=1.03 0.83 0.41
+rc t16 rc=0 wall=1s load=1.03 0.83 0.41
+rc t17 rc=0 wall=0s load=1.03 0.83 0.41
+rc t18 rc=0 wall=0s load=1.03 0.83 0.41
+rc t19 rc=0 wall=1s load=1.03 0.83 0.41
+rc t20 rc=0 wall=0s load=1.03 0.83 0.41
+rc t21 rc=0 wall=0s load=1.03 0.83 0.41
+rc t22 rc=0 wall=1s load=1.03 0.83 0.41
+rc t23 rc=0 wall=0s load=1.03 0.83 0.41
+rc t24 rc=0 wall=1s load=1.03 0.83 0.41
+rc t25 rc=0 wall=0s load=1.03 0.83 0.41
+rc t26 rc=0 wall=0s load=1.03 0.83 0.41
+rc t27 rc=0 wall=1s load=1.02 0.83 0.42
+rc t28 rc=0 wall=0s load=1.02 0.83 0.42
+rc r_replay45 rc=0 wall=22s load=1.02 0.85 0.43
+rc r_replay46 rc=0 wall=22s load=1.01 0.86 0.45
+rc r_edge rc=0 wall=145s load=1.00 0.92 0.53
+rc r_w6 rc=0 wall=10s load=1.15 0.95 0.55
+rc r_stress rc=0 wall=81s load=1.03 0.97 0.59
+rc r_dir4 rc=0 wall=73s load=1.01 0.98 0.62
+rc r_dir5 rc=0 wall=88s load=1.41 1.13 0.72
+rc m_v6_w6_1 rc=0 wall=2s load=1.41 1.13 0.72
+rc m_v6_w6_2 rc=0 wall=2s load=1.41 1.13 0.72
+rc m_v6_stress_1 rc=0 wall=8s load=1.35 1.12 0.72
+rc m_v6_edge_1 rc=0 wall=34s load=1.19 1.11 0.73
+rc m_v6_stress_2 rc=0 wall=8s load=1.18 1.11 0.73
+rc m_v6_edge_2 rc=0 wall=24s load=1.12 1.10 0.74
+rc m_v6_stress_3 rc=0 wall=9s load=1.10 1.09 0.74
+rc m_v6_edge_3 rc=0 wall=26s load=1.06 1.08 0.75
+rc r_chain46 rc=0 wall=465s load=1.00 1.02 0.87
+rc r_chain45 rc=0 wall=286s load=1.00 1.00 0.92
+rc m_v6_chain_1 rc=0 wall=35s load=1.00 1.00 0.92
+rc m_v6_chain_2 rc=0 wall=41s load=1.00 1.00 0.93
+rc m_v6_chain_3 rc=0 wall=29s load=1.00 1.00 0.93
+rc DONE

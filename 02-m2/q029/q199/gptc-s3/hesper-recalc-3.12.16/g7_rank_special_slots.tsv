@@ -1,0 +1,4 @@
+site	source	shape	count_cap	stored	division_result	multiply_result	uniform_beta_operand	generic_Phi_internal_cap	slots	arithmetic_candidate	control	status
+407/L80	g7.py:77-81	<=6x6; rank<=5; lift norm2<=954 (per completed basis_rows call)	295240	45	40	65	65	131	498	1365578423383680	index/runtime separate; no discount yet	Q208 width/count PROOF; arithmetic TEST; old greedy slot replacement candidate only
+410	threefcl7.py:37 -> g7.py:65-75	4x6; update before <=3 pivots	1	35	30	50	50	101	220	945442084	<=20 A(3)=80 separately, reservation OPEN	Q208 operand PROOF; Phi_V2 fee TEST; dim5 only independent slot
+full lift rank / lam	dispatch7.py:26 / g7.dispatch	large rows; six columns	as old	OPEN	OPEN	OPEN	21845	43691	old CP02	retain old	separate	Q208 L80/410 special bounds do not automatically transfer

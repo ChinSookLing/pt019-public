@@ -1,0 +1,9 @@
+group	load	reduce12	certify	table	LR2	nrm_floor	F_1_7	witness_read	witness_ok	status
+Q177-CP02-family-cold	0	0	0	0	0	0	0	0	0	recorded group totals; no new dynamic replay
+Q177-CP02-family-warm	0	0	0	0	0	0	0	0	0	recorded group totals; no new dynamic replay
+directed-dim4	0	0	3	2	1	18	18	2	2	recorded group totals; no new dynamic replay
+directed-dim5	0	2	2	2	0	12	12	2	2	recorded group totals; no new dynamic replay
+load	1	0	0	0	0	0	0	0	0	recorded group totals; no new dynamic replay
+natural-dim1	0	0	4	4	0	24	24	4	4	recorded group totals; no new dynamic replay
+natural-dim2	0	0	5	4	1	30	30	4	4	recorded group totals; no new dynamic replay
+natural-dim3	0	0	5	3	2	30	30	3	3	recorded group totals; no new dynamic replay

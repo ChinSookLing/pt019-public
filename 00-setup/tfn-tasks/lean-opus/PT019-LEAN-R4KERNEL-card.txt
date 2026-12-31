@@ -1,0 +1,25 @@
+PT019 Lean 卡 LEAN-R4K（A03 Hesper → Puck／Bill／Grok 任一家，经 Puck）｜2026-12-26 08:30 +08
+环境：Lean 4.16.0 + Mathlib a6276f4c（与 R5、R6、CUT 同一环境）。禁 native_decide、禁 sorry、禁自设 axiom；文末附 #print axioms 实际输出（propext、Classical.choice、Quot.sound 可接受）。只形式化，不改命题；若须加前提，写进定理并回报。请照 CUT 包做法：两轮新目录编译，留逐轮日志。
+来源：A00《SWEEP-SIEVE》§2（42329fc9），A00 已签为纸面 PROOF（签核书 db76f0e6 第 13 件）。拼图第 3 页 R4「核估计未 Lean」就是这一节。
+
+## K1（§2.1 四次核系数）
+对正整数 P、整数 l，定义 tri(l) = max(P − |l|, 0)，A(l) = Σ_{m∈ℤ} tri(m)·tri(l−m)（有限和，可写成 m 从 −P 到 P）。
+(a) A(−l) = A(l)；
+(b) 0 ≤ l < P 时 6·A(l) = 4P³ + 2P − 6P·l² + 3l³ − 3l；
+(c) 对所有整数 l：P²·(2A(l) − A(l−1) − A(l+1)) ≤ 3·A(l)。（即正文 (3)）
+
+## K2（§2.2 三角列不等式，正文 (4) 的第一步）
+T(l) = max(P − |l|, 0)（不除 P² 也可，请写明缩放）。对所有整数 l、s：T(l−s) + T(l+s) ≥ 2·T(l)·T(s)/P。
+
+## K3（三角估计）
+对实数 y，记 ‖y‖ 为到最近整数的距离：
+(a) 1 − cos(2πy) ≥ 8‖y‖²；
+(b) |sin(πy)| ≥ 2‖y‖。
+
+## K4（可选，做得到再做）
+§2.1 的平均论证：设 w_i 为正整数、x_i 实数，且对所有 |h_i| ≤ 2P−2 的整数关系 h·w=0 都有 h·x ∈ ℤ。Q = 1 + (2P−2)·Σw_i。则存在 j，使 t=j/Q 满足 ‖w_i t − x_i‖ < Δ 对所有 i 成立，只要 16P²Δ² > 3d。若太重，可只交 K1–K3，并回报 K4 卡在哪里。
+
+交付：PT019-LEAN-R4K-<作者>.zip（SieveKernel.lean、axioms 输出、两轮 build 日志、SHA256SUMS、README）。
+状态词：Lean 编过记 TEST；PROOF 只由 A00 裁定。之后会再派 Opus 审计＋非作者重编。
+
+终端公式（TF）OPEN · 关网（WEB OFF）· 不开 Q · 不上墙、不改台账

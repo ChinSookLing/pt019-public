@@ -1,0 +1,13 @@
+{
+ "label": "c6_zr8",
+ "which": "cl6",
+ "args": [
+  "zr",
+  "8",
+  "3000"
+ ],
+ "pins": {
+  "chain6_v6.py": "522794c91adcc124000bf704a5c71c872bbae99c9a6915b040bd538e1555aa0e",
+  "m2_first.py": "ef21a943889ebc74adc10bd2d175a31667ec7f69771dba95a7ac0a7beaccde39"
+ }
+}

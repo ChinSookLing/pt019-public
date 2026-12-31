@@ -1,0 +1,6 @@
+'Direct.residue_ok' depends on axioms: [propext, Quot.sound]
+'Direct.lower_run' depends on axioms: [propext, Quot.sound]
+'Direct.jump_multiple' depends on axioms: [propext, Quot.sound]
+'Direct.endpoint_family' depends on axioms: [propext, Quot.sound]
+'Direct.exit_return' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Direct.outlier' depends on axioms: [propext, Quot.sound]

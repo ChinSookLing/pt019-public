@@ -1,0 +1,3 @@
+'Switch.separated' depends on axioms: [propext, Quot.sound]
+'Switch.minor_size' depends on axioms: [propext, Quot.sound]
+'Switch.once' depends on axioms: [propext, Quot.sound]

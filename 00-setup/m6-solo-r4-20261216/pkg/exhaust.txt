@@ -1,0 +1,9 @@
+all 3 54740 narrow 1088
+all 4 916895 narrow 374
+all 5 42504 narrow 68
+all 6 134596 narrow 77
+all 7 346104 narrow 119
+all 8 735471 narrow 119
+all 9 1307504 narrow 96
+all 10 1961256 narrow 144
+all 11 2496144 narrow 104

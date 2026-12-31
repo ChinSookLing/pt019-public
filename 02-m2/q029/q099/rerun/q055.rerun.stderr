@@ -1,0 +1,6 @@
+Traceback (most recent call last):
+  File "/workspace/work/pt019/q029/q099/rerun/q055/g1.py", line 132, in <module>
+    {'lll': mode_lll, 'inv': mode_inv, 'const': mode_const, 'stress': mode_stress}[a[0]](int(a[1]), int(a[2]))
+  File "/workspace/work/pt019/q029/q099/rerun/q055/g1.py", line 91, in mode_const
+    import numpy as np
+ModuleNotFoundError: No module named 'numpy'

@@ -1,0 +1,60 @@
+./AUDIT.md: OK
+./PLAN.md: OK
+./R65-E.md: OK
+./README.md: OK
+./REVIEW.md: OK
+./check_variant.py: OK
+./coverage.py: OK
+./expected/card50.csv: OK
+./expected/coverage.csv: OK
+./expected/coverage.out: OK
+./expected/lower.out: OK
+./expected/peaks.csv: OK
+./expected/reduce.out: OK
+./expected/selector.out: OK
+./expected/sieve_a.out: OK
+./expected/sieve_b.out: OK
+./expected/states.sha256: OK
+./expected/variant.out: OK
+./expected/verify_coverage.out: OK
+./expected/verify_lock.out: OK
+./lock.py: OK
+./lock.txt: OK
+./lower.cpp: OK
+./reduce.py: OK
+./ref/LEVER-PRE.md: OK
+./ref/PT019-R65-ADD-FABLE.md: OK
+./ref/geometry.py: OK
+./ref/nontrivial_q5to15.txt: OK
+./replay.sh: OK
+./seeds.txt: OK
+./selector.py: OK
+./sieve_a.cpp: OK
+./sieve_b.cpp: OK
+./templates.txt: OK
+./test_selector.py: OK
+./verify_coverage.py: OK
+./verify_lock.py: OK
+PASS lower.out
+PASS sieve_a.out
+PASS sieve_b.out
+PASS states.sha256
+PASS reduce.out
+totals 47302 38469 34704 3765 templates 165
+PASS verify_lock.out
+AP six-row witnesses 31, width 1/84
+T 165 AP 28 at 2/4/8 leaves 12075 3196 256 unchanged AP 34
+depth 1/2/3 170 21 2 PASS
+PASS peaks.csv
+PASS card50.csv
+PASS coverage.csv
+PASS coverage.out
+PASS verify_coverage.out
+templates < = > 1/7 27 136 2
+AP 23 card 50 old 37 new 13
+coverage intervals 72 D3 50 PASS
+PASS variant.out
+PASS selector.out
+D3 PASS
+R65 FULL PASS
+rc=0

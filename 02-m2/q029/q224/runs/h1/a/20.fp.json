@@ -1,0 +1,12 @@
+{
+ "acc_calls": 2,
+ "acc_cmp": 28,
+ "acc_mod": 24,
+ "acc_mul": 36,
+ "acc_sub": 12,
+ "calls": 2,
+ "gate_cmp": 12,
+ "gate_k6": 2,
+ "gate_mod": 12,
+ "hit": 2
+}

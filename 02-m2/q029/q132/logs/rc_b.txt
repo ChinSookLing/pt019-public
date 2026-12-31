@@ -1,0 +1,3 @@
+dir4 rc=0 wall=99s
+dir5 rc=0 wall=93s
+dir4b, dir5b not run (wall cap; stopped by Hesper at start)

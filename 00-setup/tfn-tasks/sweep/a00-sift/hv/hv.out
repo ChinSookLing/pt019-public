@@ -1,0 +1,4 @@
+time matches True
+special strict True
+low rows with residue |r|<=3000 failing: 0
+N32 peak 1/32

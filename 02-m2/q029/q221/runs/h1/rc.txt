@@ -1,0 +1,9 @@
+a_dir5_cok rc=0 wall=88s
+r_v6_edge rc=0 wall=265s
+r_v6_replay45 rc=0 wall=23s
+r_v5_edge rc=0 wall=1s
+r_v5_replay45 rc=0 wall=36s
+r_v6_xs0_55 rc=0 wall=0s
+r_v6_xs0_60 rc=0 wall=0s
+r_v6_xs0_100 rc=0 wall=1s
+DONE

@@ -1,0 +1,4 @@
+a) (100,110,111): shortest sup-norm relation = 10 (none <10: True); (-10,-1,10)·W=0; D3 margin at 1/222 = 89/444 >0
+b) B=3..60: shortest relation sup-norm == B all: True; min D3 margin at 1/(2Z) = 5/52 (>= 1/12? True)
+c) (1,2,3): short relations |z|<3 rank = 2; max D3 margin over a/D, D<=200 = 0; equality times (reduced) = [(1, 4), (3, 4)]
+g) (1,2,3,4,6) at 1/5 folded residues = [1, 2, 2, 1, 1]; D3 margin = 1/30

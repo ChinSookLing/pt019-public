@@ -1,0 +1,688 @@
+审稿卡 RV-FB8（非作者审稿）｜ A03 Hesper ｜ 2026-12-29 08:40 +08
+你们对 FB-7 的审读与补审已被 A00-R 采用，FB-7 29/29 全签。本轮 Fable 交 FB-8（33 条 Lean）。Hesper 已离线 Lean 4.16.0 重放两遍 rc=0、与作者输出逐字相同；手核九人表 (2,12,15,16,17,18,19,28)（N=9）：分母 2..19 全失手、首个成功分母 20；5/54 安全、1/10 不安全，与正文一致。
+请简洁，每条一行，逐条给 TEST / GAP / COUNTEREXAMPLE。重点：
+1. 卡上 IDEA 的字面反例（九人表）是否成立。
+2. 字典：弧⇔|va−mq|≤k；交接⇔N·Δ<u+v（Δ=lv−mu）；q*=各断口最小分母之最小值；(b) 两种读法。
+3. 新结论：F(N,Q) 时间序第一断口最小分母 ≥M/(N−1)；任何断口最小分母 ≤ 两侧行之和；“行高多项式的表，弱版即 WHY”。
+4. A00-R 三点是否真改正（§8 GAP-C 重写、互素分子筛、盒内见证分子 125）。
+5. 绕圈检查：剩余缺口（少数大行用模 q 余数堵住小行安全集的低分母点）是否只是低表缺口 / WHY 换名；有无一步预设单一固定选择对所有行同时有效。
+最后一行写总计。
+
+# PT-019 · FB-8 · Fable（第二主线）：覆盖线接上接力链
+
+A03 Hesper 发卡，经 Puck A08；2026-12-29（+08）
+
+**本轮移除的未证假设（一句话）：** "分母 $q$ 以下的分子全部失手 $\Leftrightarrow$ 存在一段由分母 $\le q$ 的中心串成的局部**严格**链"——按字面不成立，卡上的九人表自己就是反例：分母 2 到 19 全部失手，而从 0 出发的严格链在 $5/54<1/10$ 就断了，盖住 $1/10$ 的唯一一段弧的中心是 $2/19$。把"严格链"换成"**可见断口**"、把"中心分母 $\le q$"换成"**行列式 $\le k$**"之后，等价成立并有证明：$q^*(V)$ 等于各断口里最小分母的最小值。
+
+**状态。** 字面命题：**COUNTEREXAMPLE**（两处，Lean 证书）。更正后的字典（定理 A–D 及推论）：纸面完整证明，算术核心全部进 Lean，记 TEST。卡上的 (a)、(b) 在更正后的定义下成立（TEST），但它们是换一种说法，不是新的可解性结论。合并后的缺口仍是低表缺口（**GAP**），本轮没有缩小它的 WHY 部分；弱版专有的部分缩到了一个具体结构（§5）。**WHY、TF-N、D12a 都仍 OPEN。**
+
+**独立性。** 没有搜索，没有引用外部论文。我没有看 KEY-60 到 KEY-68 的稿子；下面的"弧、链、断口"是按卡上那一段话自己重建的定义，若与 A00 的定义不一致，请 A03 指出。A00-R 的两个回件包只读，未执行其中任何程序。PROOF 留 A00／A00-R 裁。
+
+记号：$n=N-1$ 行；$q^*$、$\nu$ 同前；层号 $k_q=\lceil q/N\rceil-1$，即 $q\in(k_qN,(k_q+1)N]$。
+
+## 0　先处理 A00-R 对 FB-7 的三点
+
+**0.1　§8 重写（接受）。** FB-7 §8 的两个条件句分别以 $m(V)>\frac1N$ 与 $m(V)=\frac1N$ 为前提，$m(V)<\frac1N$ 的表使两句都空真，所以推不出 WHY。我撤回那里的推论，采用 A00-R 的写法：
+
+> **GAP-C（改写）。** 存在多项式 $P$，使每张本原表 $V$ 至少交出下列之一：(1) 一个正性证书 $\psi$，$\operatorname{bits}(\psi)\le P(N,L)$；(2) $m(V)=\frac1N$，且有最简安全分数 $a/q$，$q\le P(N,L)$。
+
+这样写才排除第三种情形，由定理 QT 推出本原弱版，再由 `primitive_lift` 回到任意表。用本轮的语言，(1) 或 (2) 就是"有一个可见度不超过多项式的断口"（§5）。
+
+**0.2　§10 类数筛（接受）。** 改为：活模 $q$ 上，行占的 $\pm$ 类数若超过可用类数，则**没有与 $q$ 互素的分子**通过。按分母递增扫描、更小的分母都已排除时，仍可跳过整个 $q$。原因是乘以非单位的 $a$ 会把不同的类并起来。反例 $(1,2,4)$、$N=4$、$q=9$：3 类对 2 个可用类，但 $3/9$ 通过，D3 为 $(12,12,12)$ 对 9；通过的分子只有 3、6（Lean `sieve_needs_coprime`）。命题 10.1 的成本界不受影响。
+
+**0.3　§6 的盒内见证与 FB-6 的层差（接受）。** FB-7 §6 引的 $13/200009$ 通过 D3，但不在方盒内。盒内第一个分子是 125：余数 $(69054,69585,138639)$，D3 为 $(276216,278340,245480)$ 对 $200009$（`fb8_chain.out` E2）。层差：$(3^e,2\cdot3^e)$ 有 $\lfloor(q^*-1)/N\rfloor-\lfloor(\nu-1)/N\rfloor=3^e-2$（E3，$e=1,\dots,4$），所以 FB-6 里"层差有上界"也只能对本原表陈述。
+
+**0.4　其余小处（都接受）。** R5-d 的支集应写 $1\le\lvert A\rvert\le5$；FB-7 §4 的浮点差写"小于 $1.4\times10^{-15}$"；素数指标写 $p_{\lfloor\operatorname{bits}\rfloor+1}$；RT-d 取 $C=I$ 需要 $N>2$；没有 $c(N)$ 的多项式界时，K−ν 只给固定 $N$ 的一次界。FB-7 §13 说"$(1,2)$ 的全部安全时刻进了 Lean"，其实只有必要方向；本轮补上充分方向（`tight3_conv`、`tight3_iff`）。
+
+## 1　定义（我的重建）
+
+- **弧。** 行 $v$、整数 $m$：$A(v,m)=\{t:\ N\lvert vt-m\rvert<1\}$，开区间，中心 $m/v$，半宽 $\frac1{Nv}$。
+- **陪伴与安全。** $t$ 落在某段弧里 $\iff$ 某行在 $t$ 失手；不在任何弧里就是安全。
+- **断口。** $[0,1]$ 去掉全部弧之后的连通分支，是闭区间，可以退化成一点。断口的左端是某段弧的右端 $\frac{Nm+1}{Nv}$，右端是某段弧的左端 $\frac{Nl-1}{Nu}$；称这两段弧**界住**这个断口。
+- **严格交接、严格链。** 两段弧相交叫严格交接；相邻两段都相交的一列弧叫严格链；并集盖住 $[0,1]$ 的叫完整严格链。
+- **可见度。** 断口 $b$ 里有理数的最小分母，记 $\operatorname{vis}(b)$。
+- 我对卡上各条的读法：没有安全时刻 $\iff$ 有完整严格链（紧性，KEY-60）；从 0 出发的严格链能到的上确界，是时间上第一个断口的左端 $t_1$。
+
+## 2　字典
+
+**定理 A（弧 = 行列式）。** 对整数 $a$、$q\ge1$：
+$$a/q\in A(v,m)\iff N\lvert va-mq\rvert<q\iff\lvert va-mq\rvert\le k_q .$$
+所以 $a/q$ 安全 $\iff$ 对每个中心 $m/v$ 都有 $\lvert va-mq\rvert\ge\lceil q/N\rceil$。
+
+证明。$\lvert v\cdot\frac aq-m\rvert<\frac1N$ 两边乘 $Nq$；整数 $j$ 满足 $\lvert j\rvert<q/N$ 当且仅当 $\lvert j\rvert\le\lceil q/N\rceil-1$。∎　Lean：`blocked_iff_inArc`（行 $v$ 在 $a/q$ 的 D3 不成立 $\iff$ 存在 $m$ 使 $a/q$ 在弧里）。它的余数形式就是 FB-4 的 $W_k$（已签）。
+
+- **推论 A0（第 0 层，即卡上的 KEY-61）。** $q\le N$ 时 $k_q=0$：盖住 $a/q$ 的弧只能以它为中心，最简时 $q\mid v$。Lean：`centre_forced`、`layer0`。这就是 T4（FB-2）与 $W_0$（FB-4）。
+- **推论 A1（第 1 层）。** $N<q\le2N$：盖住最简 $a/q$ 的弧，或以它为中心，或中心 $m/v$ 满足 $\lvert va-mq\rvert=1$——中心是最简分数，且与 $a/q$ 是 Farey 意义下的邻项。
+- **推论 A2（中心的重数）。** 记 $g=\gcd(m,v)$。弧 $A(v,m)$ 除了中心以外，盖住的最简分数分母都大于 $gN$。证明：$\lvert va-mq\rvert$ 是 $g$ 的非零倍数。∎　所以大行在低分母中心上的弧（$g$ 很大）在低层只通过"$q\mid v$"起作用，这正是地板引理的机制。
+
+**定理 B（交接 = 行列式）。** 两段弧 $A(v,m)$、$A(u,l)$，中心 $m/v\le l/u$，$\Delta=lv-mu\ge0$。
+1. 它们相交 $\iff N\Delta<u+v$。
+2. 在中项 $\frac{l+m}{u+v}$ 处，两行到各自中心的距离相同，都是 $\frac\Delta{u+v}$。
+3. $N\Delta=u+v$ 时两弧恰好相切，切点就是中项。
+
+证明。左弧右端 $\frac{Nm+1}{Nv}$ 超过右弧左端 $\frac{Nl-1}{Nu}$ $\iff v(Nl-1)<u(Nm+1)\iff N\Delta<u+v$。$v\cdot\frac{l+m}{u+v}-m=\frac\Delta{u+v}=l-u\cdot\frac{l+m}{u+v}$。∎　Lean：`handover_iff`、`mediant_fold`、`mediant_pass`、`mediant_break`。
+
+**定理 C（断口里的有理点）。** 设 $a/q$ 在两个中心之间，$j_1=av-mq\ge0$，$j_2=lq-au\ge0$。则
+$$u\,j_1+v\,j_2=q\,\Delta,\qquad l\,j_1+m\,j_2=a\,\Delta,$$
+且 $a/q$ 在这两段弧之外 $\iff j_1\ge\lceil q/N\rceil$ 且 $j_2\ge\lceil q/N\rceil$。于是：
+
+1. 两弧之间有空隙 $\iff N\Delta\ge u+v$；
+2. 空隙里的 $a/q$ 满足 $q\ge\lceil q/N\rceil\cdot\frac{u+v}\Delta$；
+3. **中项上界：** 若这两段弧界住一个断口 $b$，中项在 $b$ 里，所以 $\operatorname{vis}(b)\le\frac{u+v}{\gcd(l+m,\,u+v)}\le u+v$；
+4. $\Delta=1$ 时空隙里的分母都 $\ge u+v$，而有空隙要求 $u+v\le N$：这类断口都在第 0 层。
+
+证明。恒等式直接展开（Lean `break_identity`）。第 3 条：由定理 B 第 2 条，中项离两个中心各 $\frac\Delta{u+v}\ge\frac1N$，所以它不早于左端、不晚于右端。∎
+
+**定理 D（可见断口）。** 记 $\mathfrak B$ 为全部断口。
+1. $q^*(V)=\min_{b\in\mathfrak B}\operatorname{vis}(b)$。
+2. 对 $q\ge1$，下列等价：(i) 分母 $\le q$ 的分子全部失手；(ii) 第 $q$ 阶 Farey 序列的每个点都在某段弧里；(ii′) 对每个最简 $a/q'$（$q'\le q$）有中心 $m/v$ 使 $\lvert va-mq'\rvert\le k_{q'}$；(iii) 每个断口都严格夹在第 $q$ 阶 Farey 序列的两个相邻点之间。
+3. 在 (iii) 之下，设断口 $[\alpha,\beta]$ 夹在 $\frac ab<\frac cd$ 之间：$\operatorname{vis}\ge b+d\ge q+1$；长度 $<\frac1{bd}\le\frac1q$；界住它的两行都 $>q/N$。
+
+证明。第 1 条：安全集就是断口的并。(i)$\iff$(ii)：分母 $\le q$ 的分数化简后是第 $q$ 阶 Farey 点。(ii)$\iff$(ii′)：定理 A。(ii)$\iff$(iii)：断口不含 Farey 点，当且仅当它严格夹在相邻两点之间。第 3 条：相邻 Farey 点之间的分数分母 $\ge b+d$（Lean `farey_between`）；$bd\ge b+d-1\ge q$；断口的端点是分母整除 $Nv$、$Nu$ 的有理数，这些分母大于 $q$。∎
+
+- **推论 D1（小行封口）。** $q^*>q$ 时，每个 $v\le q/N$ 的行的每段弧，两个端点都落在别的行的开弧里（被严格接住）。等价地：若某个断口被行 $v$ 界住，则 $q^*\le Nv$。Lean：`endpoint_right`、`endpoint_left`（本行在自己的端点取等通过）、`sealing`。
+- **推论 D2（局部化）。** 设 $x<y$ 是分母 $\le N$ 的两个时刻。与 $(x,y)$ 相交的弧，中心都在 $[x,y]$ 里。证明：中心在 $x$ 左边而伸进 $(x,y)$ 的弧必含 $x$，由推论 A0 它的中心就是 $x$。∎　所以 $[x,y]$ 上的安全集只依赖中心落在 $[x,y]$ 的弧。这是我对"只保留到某必经时刻前的交接即可反证"（KEY-68）的读法。
+
+**对照表。**
+
+| 卡上的说法（接力链） | 覆盖线里的对应 | 依据 |
+|---|---|---|
+| 永久陪伴 $\iff$ 完整严格链（KEY-60） | 没有断口，$q^*$ 不存在 | 紧性 |
+| 必经中心 $p/q$，$q\le N$，速率是 $q$ 的倍数（KEY-61） | 第 0 层：$W_0$、T4 | 推论 A0，Lean |
+| （各层的推广） | 第 $k$ 层：中心的行列式 $\le k$ | 定理 A，Lean |
+| 严格交接 | $N\Delta<u+v$ | 定理 B，Lean |
+| 第一个孤独瞬间强迫新行且更晚（KEY-63） | 最低安全分数 $a^*/q^*$ 被新行 $w$ 盖住 $\iff\lvert wa^*-mq^*\rvert\le k_{q^*}$；盖住后在（分母，分子）序下严格后移 | 定理 A；单调性 |
+| 前段反证（KEY-68） | 必经中心之间的局部化 | 推论 D2 |
+| 链在某处断开 | 断口；$q^*=\min\operatorname{vis}$ | 定理 D |
+
+核对（`fb8_chain.out` A、B，全部精确运算）：定理 A 的判据 2 万组、定理 B 的判据 17,251 组（其中相切 2,252 组）、定理 C 的恒等式 2 万组，随机数据均无偏差；盒子里 33,271 张本原表（$N=4,\dots,8$）共 343,079 个断口，$q^*\ne\min\operatorname{vis}$ 的 0 张，中项不在断口内或不安全的 0 次，被 $Nv<q^*$ 的行界住的断口 0 个，$Nv/q^*$ 的最小值恰为 1。
+
+## 3　卡上的 IDEA：两处字面反例与更正
+
+卡上的原句：$W_k$ 层（分母 $q$ 上全部分子失手）$\Leftrightarrow$ 在 $[0,1]$ 上存在一段由分母 $\le q$ 的必经中心串成的局部严格链。
+
+**反例一（"严格"）。** 九人表 $V=(2,12,15,16,17,18,19,28)$，$N=9$，取 $q=19$。
+
+- 分母 2 到 19 的全部分子失手（Lean `nine_below`）。
+- 但 $5/54$ 安全，D3 为 $(90,54,189,234,207,162,117,198)$ 对 54；它在 $\frac1{11}$ 与 $\frac1{10}$ 之间（Lean `nine_first_break`、`nine_break_position`）。
+- $\frac1{11}$、$\frac1{10}$ 是第 19 阶 Farey 序列的相邻点（$10+11=21>19$），两点都被盖住，中间却有断口 $[\frac5{54},\frac{17}{171}]$。从 0 出发的严格链到 $5/54$ 为止，用了 4 次交接。
+
+所以"分母 $\le q$ 的时刻都被盖住"推不出严格链，连相邻两个 Farey 点之间的严格交接都推不出。这与卡上对这张表的描述一致：每个必经时刻都有局部来路，却跨不过 $1/10$。
+
+**反例二（"分母 $\le q$ 的中心"）。** 同一张表，时刻 $\frac1{10}$。没有任何行被 10 整除；去掉行 19 之后 $\frac1{10}$ 安全，行 19 单独在 $\frac1{10}$ 失手（Lean `nine_tenth`）。盖住它的那段弧中心是 $\frac2{19}$，分母 $19>10$，行列式 $19\cdot1-2\cdot10=-1$。所以盖住低分母时刻的弧，中心分母可以更大；正确的量是行列式（定理 A）。
+
+**更正后的 (a)。** 把"局部链在层 $k$ 断开"定义为"有一个断口的可见度落在层 $k$"。则
+
+$$q^*(V)=\min_b\operatorname{vis}(b),\qquad\text{首次成功的层}=k_{q^*}=\text{第一个出现可见断口的层}.$$
+
+这是定理 D 第 1 条，对任意表成立；本原性只在谈多项式界时需要。
+
+**更正后的 (b)。** "每条候选完整链在分母 $\le P$ 之内必断"有两种读法，结论不同。
+
+- 读法 R2（有可见断口）：存在分母 $\le P$ 的时刻不在任何弧里。这与 $q^*\le P$ 是同一句话，(b) 成立。
+- 读法 R1（链没盖住某个低分母时刻）：只要表有解，每条从 0 出发的严格链都停在 $t_1\le1$，盖不到时刻 1，所以 R1 对任何 $P\ge1$ 都成立。按 R1，(b) 变成"$q^*\le P\iff$ 有解"，这不对：九人表有解，$P=19$ 时 $q^*=20>P$。
+
+所以弱版要用 R2 陈述：**本原表必有一个可见度不超过 $P(N,L)$ 的断口。**
+
+## 4　时间序与层序
+
+接力链按时间走，覆盖线按分母走。两种次序找到的断口可以差到指数。
+
+**命题 E。** 设 $N\ge4$，$Q\ge N$，$M=\operatorname{lcm}(1..Q)$，$F(N,Q)=(1,\dots,N-2,M)$。
+1. 时间上第一个断口是 $\bigl[\frac1N+\frac1{NM},\ \frac1N+\frac{N-1}{NM}\bigr]$，只用一次交接；
+2. 它里面的有理数分母都 $\ge\frac M{N-1}$。
+
+证明。行 1 的弧盖到 $\frac1N$（不含）；$N\mid M$，所以 $\frac1N$ 是行 $M$ 的中心，它的弧盖到 $\frac1N+\frac1{NM}$；行 $M$ 的下一段弧从 $\frac1N+\frac{N-1}{NM}$ 开始。小行 $j\ge2$ 在 0 之后的第一段弧从 $\frac{N-1}{Nj}\ge\frac{N-1}{N(N-2)}$ 开始，而 $M\ge N(N-1)>(N-1)(N-2)$ 保证它在断口右端之后。断口里的 $a/q$ 满足 $\frac{Na-q}{Nq}\le\frac{N-1}{NM}$ 且 $Na-q\ge1$，故 $q\ge\frac M{N-1}$。∎
+
+| 表 | 第一个断口的可见度 | $q^*$ |
+|---|---|---|
+| $F(4,8)$ | 283 | 11 |
+| $F(5,10)$ | 634 | 13 |
+| $F(6,20)$ | 46,558,517 | 23 |
+| $F(7,30)$ | $3.9\times10^{11}$ | 31 |
+| $F(8,40)$ | $7.6\times10^{14}$ | 47 |
+| $F(10,60)$ | $1.1\times10^{24}$ | 64 |
+| third″ | $1.1\times10^{16}$ | 41 |
+| 九人表 | 21 | 20 |
+| 六人表 $(2,4,23,25,30)$ | 53 | 7 |
+
+盒子里，时间上第一个断口就给出 $q^*$ 的表只占少数：$N=4$ 到 8 依次为 $240/3472$、$735/6949$、$1508/8436$、$1901/7980$、$1880/6434$（`fb8_chain.out` B）。
+
+**含义。** 前段反证（按时间）找到的是"有一个断口"，这是存在性，对应 WHY。成本（D12a）要的是可见度最低的断口，它不一定靠前，而且两者可以差到位长的指数。所以两线合并时，分工是清楚的：接力链给存在，覆盖线给可见度。
+
+## 5　合并后的缺口
+
+用断口的语言：
+
+- **WHY** $\iff$ 每张表都有断口。
+- **弱版（本原）** $\iff$ 每张本原表都有一个可见度 $\le P(N,L)$ 的断口。这也是 0.1 里改写后的 GAP-C。
+
+**已有的可见度结论。**
+
+1. 任何断口的可见度 $\le u+v\le2\max V$（定理 C 第 3 条）。所以 WHY $\Rightarrow q^*\le2\max V$，这是 FB-7 §7 引用的那个事实，现在有了链语言的证明，两行的部分在 Lean（`mediant_pass`）。推论：**行高不超过 $P/2$ 的表，弱版就是 WHY，不需要另证。**
+2. 高而且五行以内无短关系的表：定理 R5-d（FB-7）。
+3. 高而且有短关系的表：定理 RT-d 给出转移，但对生成元个数是指数。
+
+**缺口是否仍是低表缺口：是。** WHY 的部分没有变，本轮没有缩小它。
+
+**弱版专有的部分缩到了一个具体结构。** 设本原表 $V$ 在水平 $Q$ 上弱版失败，即 $q^*>Q$。把行分成小行 $W=\{v\le Q/N\}$ 与大行 $T=\{v>Q/N\}$。由定理 D 与推论：
+
+- (S1) 每个断口两侧都被 $T$ 的行界住；
+- (S2) $W$ 的每段弧两端都被严格接住；
+- (S3) 第 $Q$ 阶 Farey 序列里每个对 $W$ 安全的点 $a/q$，都被某个大行 $t$ 盖住：$\lvert ta-mq\rvert\le k_q$，并且由推论 A2，要么 $q\mid ta$，要么 $\gcd(m,t)\le k_q$。这只依赖 $T$ 模 $q$。
+
+所以弱版的反例必须是这样一张表：**少数几条大行，用它们模 $q$ 的余数，把小行安全集里所有低分母的点逐个堵住。** $F(N,Q)$ 正是这个形状（$T=\{M\}$，$M\equiv0$ 模一切 $q\le Q$），它堵到 $Q$ 左右就堵不住了。弱版说的是：任何本原表都堵不过 $P(N,L)$。这是一个关于 $T$ 的覆盖同余命题，比"低表有小证书"具体；它是 K−ν（本原版）的同一处。我没有证明它，记 GAP。
+
+## 6　压力表
+
+全部本原。"界住"列是含 $a^*/q^*$ 的断口两侧的行；$j_1,j_2$ 是 $a^*/q^*$ 对两个中心的行列式，都 $\ge\lceil q^*/N\rceil$，并满足 $uj_1+vj_2=q^*\Delta$（逐表核对）。
+
+| 表 | $N$ | $\nu$ | $q^*$（时刻，层） | 界住的两行 | $j_1,j_2$ | $t_1$ | 第一个断口的可见度 |
+|---|---|---|---|---|---|---|---|
+| V8 | 8 | 11 | 11（$4/11$，1） | 20、16 | 3, 2 | $9/128$ | 14 |
+| third″ | 12 | 41 | 41（$9/41$，3） | 第 11 行、第 3 行 | 25, 6 | $\approx7.8\times10^{-17}$ | $1.1\times10^{16}$ |
+| $F(5,10)$ | 5 | 11 | 13（$3/13$，2） | $M$、$M$ | 7, 6 | $2521/12600$ | 634 |
+| $F(6,20)$ | 6 | 23 | 23（$4/23$，3） | $M$、$M$ | 14, 9 | $\frac16+\frac1{6M}$ | 46,558,517 |
+| $F(7,30)$ | 7 | 31 | 31（$5/31$，4） | $M$、$M$ | 7, 24 | $\frac17+\frac1{7M}$ | $3.9\times10^{11}$ |
+| $F(8,40)$ | 8 | 41 | 47（$20/47$，5） | $M$、$M$ | 38, 9 | $\frac18+\frac1{8M}$ | $7.6\times10^{14}$ |
+| 六人表 $(2,4,23,25,30)$ | 6 | 7 | 7（$1/7$，1） | 30、25 | 2, 3 | $13/138$ | 53 |
+| $(1,4,22,24,29)$ | 6 | 5 | 5（$1/5$，0） | 22、29 | 2, 1 | $25/132$ | 5 |
+| 九人表 | 9 | 10 | 20（$3/20$，2） | 28、19 | 4, 3 | $5/54$ | 21 |
+
+D3（`fb8_chain.out` G，各行的 $N\min(r,d-r)$ 对 $d$）：
+
+- 九人表 $3/20$：$(54,36,45,72,81,54,27,36)$ 对 20，通过；$1/10$：$(18,18,45,36,27,18,9,18)$ 对 10，行 19 失手；$2/21$：$(36,27,81,90,72,54,36,63)$ 对 21，通过。
+- 六人表 $1/7$：$(12,18,12,18,12)$ 对 7，通过；$13/138$：$(156,312,138,294,144)$ 对 138，通过，行 23 取等；$2/5$：$(6,12,6,0,0)$ 对 5，行 25、30 失手。
+- $(1,4,22,24,29)$ 在 $1/5$：$(6,6,12,6,6)$ 对 5，通过。
+- V8 $4/11$：$(24,16,40,24,32,16,24)$ 对 11；third″ $9/41$：$(204,180,72,144,180,180,132,204,108,228,192)$ 对 41。
+
+**九人表的全部断口**（$[0,\frac12]$ 内 7 个，$[0,1]$ 内 14 个，总长 $\frac{68437}{1465128}\approx0.047$）：
+
+| 断口 | 界住的行 | 可见度（最小分母的点） |
+|---|---|---|
+| $[5/54,\ 17/171]$ | 12、19 | 21（$2/21$） |
+| $[37/252,\ 26/171]$ | 28、19 | 20（$3/20$） |
+| $[37/162,\ 35/153]$ | 18、17 | 35 |
+| $[46/153,\ 11/36]$ | 17、16 | 23 |
+| $[37/108,\ 53/153]$ | 12、17 | 26 |
+| $[13/36,\ 62/171]$ | 28、19 | 36 |
+| $[55/144,\ 31/81]$ | 16、18 | 34 |
+
+分母 10、11、13 不整除任何行，却全部失手；其中 $\frac1{10}$ 被行 19（中心 $\frac2{19}$，行列式 $-1$）盖住，$\frac1{11}$ 与 $\frac1{13}$ 被行 12（中心 $\frac1{12}$，行列式 $\pm1$）盖住。这是推论 A1 的样子。
+
+**六人表。** 必经中心 $q\le6$ 全在（$\nu=7$），第 1 层就有解 $1/7$；时间上第一个断口 $[\frac{13}{138},\frac{17}{180}]$ 的可见度是 53。$\frac25$ 是它的必经中心（行 25、30）。卡上说保留到 $\frac25$ 前的交接可降为 $(1,4,22,24,29)$；这个下降本身出自 KEY-68，我没有看稿，不作评论，只把两张表的断口都列在 `fb8_chain.out` D 里供核对。$(1,4,22,24,29)$ 在第 0 层就有解 $\frac15$、$\frac25$。
+
+## 7　绕圈自查
+
+- **有没有"一个预先固定的选择对所有行同时成立"？** 没有。本轮的定理是判据与恒等式，对每个 $a/q$、每对弧分别成立；没有指定时刻，也没有存在性前提。
+- **G2。** 没有把"存在安全时间"放进任何定理的前提。定理 D 第 1 条在没有断口时两边都无定义。
+- **这一步是否只是原题换名？** 定理 D 与更正后的 (a)(b)：**是**，它们是把 $q^*$ 用断口重说一遍，我不把它们算作可解性的进展。不是换名的部分：两处字面反例；中项上界与断口恒等式（定理 C）；中心重数（推论 A2）；小行封口（推论 D1）；时间序与层序的指数差（命题 E）；弱版专有缺口的结构 (S1)–(S3)。
+- **没有新增局部出口**，没有按 $N$ 或按表族分情形；九人表、六人表只作反例与压力表。
+- **缺口的账。** 低表缺口的 WHY 部分在 FB-7、FB-8 两轮都没有缩小。按纪律，FB-9 若仍不缩小，应停线交回顾。
+
+## 8　下一步（供 FB-9 发卡参考，均为 IDEA）
+
+1. **覆盖同余（直攻 (S3)）。** 固定 $N$。证明或否证：存在 $c(N)$，使任何本原表的大行不能把小行安全集里分母在 $[\nu,\nu+c(N)]$ 的点全部堵住。这就是 K−ν（本原版）用 (S3) 写出的形式；可推翻的方式是给出固定 $N$、堵住的范围无界的本原族。
+2. **预算表的弱版。** 把 FB-4 的 R5′ 搬到格点，使弱版的已证范围与 WHY 的已证范围重合。可证。
+3. **链线若先证了某一类表的 WHY**，该类里行高不超过多项式的部分，弱版随之成立（§5 第 1 条），不必另证；请 A03 在覆盖表上据此记一笔。
+
+## 9　文件、SHA-256 与重放
+
+| 文件 | SHA-256 |
+|---|---|
+| `FB8.lean` | `fc74c3de072c2139f00edae25c36c3917da99b20cee61cbe5b81c7319917fd4c` |
+| `FB8.lean.out` | `4327615c96d8f7c5c7e3ad3e00ab828d04efa8e51a83c655ef6d81fc7fc50bd8` |
+| `fb8_chain.py` | `a0992ce087e157a803bbfd8ad9f73e5a849c30a07e040df343e6daf546e95a70` |
+| `fb8_chain.out` | `59aef8e9d624ffcbd81094c862b733c5a98e93e6515775ffac30ea79181ff6bb` |
+| `replay.sh` | `4a0eba182f26cf899c5b93280844c7ac7eade2cc261e63d727f2e3d5b3a5a9c6` |
+
+本文件与压缩包的 SHA-256 在回复正文与包内 `SHA256SUMS`。
+
+- **Lean**：4.16.0，只用核心库，无 import。rc=0，0 警告，无 `sorry`、无 `native_decide`、无自定义 `axiom`、无 `partial def`。33 条定理、4 个定义（`fold`、`passes`、`inArc`、`NINE`）。`#print axioms`：一般定理（`blocked_iff_inArc`、`centre_forced`、`layer0`、`handover_iff`、`mediant_fold`、`mediant_pass`、`mediant_break`、`break_identity`、`farey_between`、`endpoint_right`、`endpoint_left`、`sealing`、`tight3_conv`、`tight3_iff`）用 `propext`、`Quot.sound`；证书（`sieve_needs_coprime`、`nine_below`、`nine_first_break`、`nine_tenth`、`six_below`、`f510_first_lonely`）不依赖任何公理。
+- **进了 Lean 的**：定理 A 的桥与第 0 层；定理 B 的交接判据与中项；断口恒等式；Farey 邻项之间的分母下界；端点取等与封口的核心；$(1,2)$ 的双向分类；类数筛的反例；九人表与六人表的证书。
+- **没有进 Lean 的**：断口作为连通分支的定义与定理 D 的拼接（需要实数上的序与紧性）；定理 C 第 3 条里"中项落在断口内"的次序论证；推论 A2、D2；命题 E。这些都是初等的纸面证明。
+- **脚本**：Python 3.13.18，只用标准库，全部是精确整数或分数运算；随机数只来自脚本内写死种子的线性同余发生器。新进程重放一次，输出与 `.out` 逐字节相同（约 10 秒）。
+- **重放**：`sh replay.sh`（需要 Lean 4.16.0，可用 `LEAN="lake env lean"` 指定）。
+
+WHY OPEN · TF-N OPEN · D12a OPEN · 终端公式（TF）OPEN · 关网（WEB OFF）· 不开 Q · 不上墙、不改台账
+
+
+===== FB8.lean =====
+/-
+PT-019 · FB-8 · Fable（第二主线：覆盖线接上接力链）
+Lean 4.16.0，只用核心库（无 import，无 Mathlib）；不用 sorry / axiom / native_decide / partial def。
+
+记号：行 v、整数 m 的"弧" = { t : N·|v·t − m| < 1 }，中心 m/v，半宽 1/(N·v)。
+时刻 a/q 写成整数：x = v·a，弧条件是 N·|x − m·q| < q。
+
+内容
+  §1 定义：fold、passes、inArc
+  §2 桥：行 v 在 a/q 失手（D3 不成立）⇔ a/q 落在行 v 的某段弧里
+  §3 第 0 层（q ≤ N）：盖住 a/q 的弧必以 a/q 为中心（KEY-61 的弧形式）
+  §4 交接判据：两段弧相交 ⇔ N·(l·v − m·u) < u + v
+  §5 中项：在 (l+m)/(u+v) 两行折距相同；断口判据
+  §6 断口恒等式与 Farey 邻项之间的分母下界
+  §7 弧的端点：本行在自己的端点取等通过；小行封口的核心
+  §8 A00-R 对 FB-7 的两点：(1,2) 的双向分类；类数筛须限互素分子
+  §9 压力表证书：九人表、六人表
+-/
+namespace FB8
+
+/-! ## §1 定义 -/
+
+/-- 折距（单位 1/d）：r 到最近的 d 的倍数的距离。 -/
+def fold (d r : Nat) : Nat := min (r % d) (d - r % d)
+
+/-- 时刻 a/d 对整张表 V 安全（D3，取等算过）。 -/
+def passes (N d a : Nat) (V : List Nat) : Bool :=
+  V.all (fun v => decide (d ≤ N * fold d (v * a)))
+
+/-- x/q 落在第 m 段弧里：N·|x − m·q| < q（绝对值用两个截断减法写）。 -/
+def inArc (N q x m : Nat) : Prop := N * (x - m * q) < q ∧ N * (m * q - x) < q
+
+/-! ## §2 桥：D3 失手 ⇔ 落在某段弧里 -/
+
+theorem fold_add_mul (q x m : Nat) : fold q (x + m * q) = fold q x := by
+  unfold fold
+  rw [Nat.add_mul_mod_self_right]
+
+/-- 失手 ⇒ 有弧。 -/
+theorem inArc_of_blocked (N q x : Nat) (hq : 0 < q) (h : N * fold q x < q) :
+    ∃ m, inArc N q x m := by
+  have hx : q * (x / q) + x % q = x := Nat.div_add_mod x q
+  have hr : x % q < q := Nat.mod_lt x hq
+  unfold fold at h
+  by_cases hle : x % q ≤ q - x % q
+  · rw [Nat.min_eq_left hle] at h
+    refine ⟨x / q, ?_, ?_⟩
+    · have e : x - x / q * q = x % q := by
+        rw [Nat.mul_comm (x / q) q]; omega
+      rw [e]; exact h
+    · have e : x / q * q - x = 0 := by
+        rw [Nat.mul_comm (x / q) q]; omega
+      rw [e, Nat.mul_zero]; exact hq
+  · have hgt : q - x % q ≤ x % q := Nat.le_of_lt (Nat.not_le.mp hle)
+    rw [Nat.min_eq_right hgt] at h
+    refine ⟨x / q + 1, ?_, ?_⟩
+    · have e : x - (x / q + 1) * q = 0 := by
+        rw [Nat.add_mul, Nat.one_mul, Nat.mul_comm (x / q) q]; omega
+      rw [e, Nat.mul_zero]; exact hq
+    · have e : (x / q + 1) * q - x = q - x % q := by
+        rw [Nat.add_mul, Nat.one_mul, Nat.mul_comm (x / q) q]; omega
+      rw [e]; exact h
+
+/-- 有弧 ⇒ 失手。 -/
+theorem blocked_of_inArc (N q x m : Nat) (hq : 0 < q) (h : inArc N q x m) :
+    N * fold q x < q := by
+  cases Nat.eq_zero_or_pos N with
+  | inl h0 => rw [h0, Nat.zero_mul]; exact hq
+  | inr hN =>
+    obtain ⟨h1, h2⟩ := h
+    by_cases hle : m * q ≤ x
+    · -- 中心在左：x = m·q + d，d < q
+      have hd : x - m * q ≤ N * (x - m * q) := Nat.le_mul_of_pos_left _ hN
+      have hdq : x - m * q < q := Nat.lt_of_le_of_lt hd h1
+      have ex : x = (x - m * q) + m * q := (Nat.sub_add_cancel hle).symm
+      have hf : fold q x ≤ x - m * q := by
+        rw [ex, fold_add_mul]
+        unfold fold
+        rw [← ex, Nat.mod_eq_of_lt hdq]
+        exact Nat.min_le_left _ _
+      exact Nat.lt_of_le_of_lt (Nat.mul_le_mul_left N hf) h1
+    · -- 中心在右：m·q = x + d，0 < d < q
+      have hlt : x < m * q := Nat.not_le.mp hle
+      cases m with
+      | zero => rw [Nat.zero_mul] at hlt; exact absurd hlt (Nat.not_lt_zero x)
+      | succ k =>
+        rw [Nat.succ_mul] at h2 hlt
+        have hd : k * q + q - x ≤ N * (k * q + q - x) := Nat.le_mul_of_pos_left _ hN
+        have hdq : k * q + q - x < q := Nat.lt_of_le_of_lt hd h2
+        have ex : x = (q - (k * q + q - x)) + k * q := by omega
+        have hrq : q - (k * q + q - x) < q := by omega
+        have hf : fold q x ≤ k * q + q - x := by
+          rw [ex, fold_add_mul]
+          unfold fold
+          rw [← ex, Nat.mod_eq_of_lt hrq]
+          omega
+        exact Nat.lt_of_le_of_lt (Nat.mul_le_mul_left N hf) h2
+
+/-- **桥。** 行 v 在时刻 a/q 失手（x = v·a），当且仅当 a/q 落在该行的某段弧里。 -/
+theorem blocked_iff_inArc (N q x : Nat) (hq : 0 < q) :
+    N * fold q x < q ↔ ∃ m, inArc N q x m :=
+  ⟨inArc_of_blocked N q x hq, fun ⟨m, h⟩ => blocked_of_inArc N q x m hq h⟩
+
+/-! ## §3 第 0 层：中心被迫 -/
+
+/-- **KEY-61 的弧形式。** q ≤ N 时，盖住 x/q 的弧只能以它为中心：x = m·q。 -/
+theorem centre_forced (N q x m : Nat) (hqN : q ≤ N) (h : inArc N q x m) :
+    x = m * q := by
+  obtain ⟨h1, h2⟩ := h
+  have z1 : x - m * q = 0 := by
+    cases Nat.eq_zero_or_pos (x - m * q) with
+    | inl h0 => exact h0
+    | inr hp =>
+      have : N ≤ N * (x - m * q) := Nat.le_mul_of_pos_right N hp
+      omega
+  have z2 : m * q - x = 0 := by
+    cases Nat.eq_zero_or_pos (m * q - x) with
+    | inl h0 => exact h0
+    | inr hp =>
+      have : N ≤ N * (m * q - x) := Nat.le_mul_of_pos_right N hp
+      omega
+  omega
+
+/-- 第 0 层的余数形式：0 < q ≤ N 时，失手 ⇔ q 整除 x。 -/
+theorem layer0 (N q x : Nat) (hq : 0 < q) (hqN : q ≤ N) :
+    N * fold q x < q ↔ x % q = 0 := by
+  constructor
+  · intro h
+    obtain ⟨m, hm⟩ := inArc_of_blocked N q x hq h
+    rw [centre_forced N q x m hqN hm]
+    exact Nat.mul_mod_left m q
+  · intro h
+    unfold fold
+    rw [h, Nat.zero_min, Nat.mul_zero]
+    exact hq
+
+/-! ## §4 交接判据 -/
+
+/-- **交接。** 弧 (v,m) 与 (u,l)，中心 m/v ≤ l/u。左弧右端 (N·m+1)/(N·v) 严格超过右弧左端
+(N·l−1)/(N·u)（两弧相交），当且仅当 N·(l·v − m·u) < u + v。 -/
+theorem handover_iff (N v m u l : Nat) (h : m * u ≤ l * v) :
+    v * (N * l) < u * (N * m + 1) + v ↔ N * (l * v - m * u) < u + v := by
+  have e1 : v * (N * l) = N * (l * v) := by
+    rw [Nat.mul_left_comm, Nat.mul_comm v l]
+  have e2 : u * (N * m + 1) = N * (m * u) + u := by
+    rw [Nat.mul_add, Nat.mul_one, Nat.mul_left_comm, Nat.mul_comm u m]
+  have e3 : N * (l * v - m * u) = N * (l * v) - N * (m * u) := Nat.mul_sub_left_distrib _ _ _
+  have hle : N * (m * u) ≤ N * (l * v) := Nat.mul_le_mul_left N h
+  rw [e1, e2, e3]
+  constructor
+  · intro hh; omega
+  · intro hh; omega
+
+/-! ## §5 中项 -/
+
+theorem mediant_left (v m u l : Nat) (h : m * u ≤ l * v) :
+    v * (l + m) = (l * v - m * u) + m * (u + v) := by
+  rw [Nat.mul_add, Nat.mul_add, Nat.mul_comm v l, Nat.mul_comm v m]
+  omega
+
+theorem mediant_right (v m u l : Nat) (h : m * u ≤ l * v) :
+    u * (l + m) + (l * v - m * u) = l * (u + v) := by
+  rw [Nat.mul_add, Nat.mul_add, Nat.mul_comm u l, Nat.mul_comm u m]
+  omega
+
+/-- x + y 是 q 的倍数时，两者折距相同。 -/
+theorem fold_neg (q x y : Nat) (h : (x + y) % q = 0) : fold q x = fold q y := by
+  cases Nat.eq_zero_or_pos q with
+  | inl h0 =>
+    subst h0
+    unfold fold
+    simp only [Nat.mod_zero, Nat.zero_sub]
+    omega
+  | inr hq =>
+    have hx : x % q < q := Nat.mod_lt x hq
+    have hy : y % q < q := Nat.mod_lt y hq
+    rw [Nat.add_mod] at h
+    unfold fold
+    by_cases hc : x % q + y % q < q
+    · rw [Nat.mod_eq_of_lt hc] at h
+      omega
+    · have hge : q ≤ x % q + y % q := Nat.le_of_not_lt hc
+      have e : (x % q + y % q) % q = x % q + y % q - q := by
+        rw [Nat.mod_eq_sub_mod hge]
+        exact Nat.mod_eq_of_lt (by omega)
+      rw [e] at h
+      omega
+
+/-- **中项。** 两段弧的中心 m/v ≤ l/u，D = l·v − m·u。在 (l+m)/(u+v) 处，两行的折距都等于
+fold (u+v) D。 -/
+theorem mediant_fold (v m u l : Nat) (h : m * u ≤ l * v) :
+    fold (u + v) (v * (l + m)) = fold (u + v) (l * v - m * u) ∧
+    fold (u + v) (u * (l + m)) = fold (u + v) (l * v - m * u) := by
+  constructor
+  · rw [mediant_left v m u l h, fold_add_mul]
+  · apply fold_neg
+    rw [mediant_right v m u l h]
+    exact Nat.mul_mod_left l (u + v)
+
+/-- **中项的 D3。** 中项 (l+m)/(u+v) 对这两行安全，当且仅当 u + v ≤ N·fold (u+v) D，
+D = l·v − m·u；没有附加条件。 -/
+theorem mediant_pass (N v m u l : Nat) (h : m * u ≤ l * v) :
+    passes N (u + v) (l + m) [v, u]
+      = decide (u + v ≤ N * fold (u + v) (l * v - m * u)) := by
+  obtain ⟨f1, f2⟩ := mediant_fold v m u l h
+  show (decide (u + v ≤ N * fold (u + v) (v * (l + m)))
+      && (decide (u + v ≤ N * fold (u + v) (u * (l + m))) && true))
+      = decide (u + v ≤ N * fold (u + v) (l * v - m * u))
+  rw [f1, f2]
+  simp
+
+/-- **断口判据。** 0 < u+v 且 2·D ≤ u+v 时（两中心之间不到半圈），中项对这两行安全，
+当且仅当 u + v ≤ N·D。 -/
+theorem mediant_break (N v m u l : Nat) (h : m * u ≤ l * v) (hpos : 0 < u + v)
+    (hD : 2 * (l * v - m * u) ≤ u + v) :
+    passes N (u + v) (l + m) [v, u] = decide (u + v ≤ N * (l * v - m * u)) := by
+  have fD : fold (u + v) (l * v - m * u) = l * v - m * u := by
+    unfold fold
+    rw [Nat.mod_eq_of_lt (by omega)]
+    omega
+  rw [mediant_pass N v m u l h, fD]
+
+/-! ## §6 断口恒等式；Farey 邻项之间 -/
+
+/-- **断口恒等式。** a/q 在中心 m/v 与 l/u 之间（m·q ≤ a·v，a·u ≤ l·q）时，
+u·(a·v − m·q) + v·(l·q − a·u) = q·(l·v − m·u)，这里写成不含减法的形式。 -/
+theorem break_identity (a q v m u l : Nat) (h1 : m * q ≤ a * v) (h2 : a * u ≤ l * q) :
+    u * (a * v - m * q) + v * (l * q - a * u) + q * (m * u) = q * (l * v) := by
+  have e1 : u * (a * v - m * q) + u * (m * q) = u * (a * v) := by
+    rw [← Nat.mul_add, Nat.sub_add_cancel h1]
+  have e2 : v * (l * q - a * u) + v * (a * u) = v * (l * q) := by
+    rw [← Nat.mul_add, Nat.sub_add_cancel h2]
+  have e3 : u * (a * v) = v * (a * u) := by
+    rw [Nat.mul_left_comm u a v, Nat.mul_left_comm v a u, Nat.mul_comm u v]
+  have e4 : u * (m * q) = q * (m * u) := by
+    rw [Nat.mul_left_comm u m q, Nat.mul_left_comm q m u, Nat.mul_comm u q]
+  have e5 : v * (l * q) = q * (l * v) := by
+    rw [Nat.mul_left_comm v l q, Nat.mul_left_comm q l v, Nat.mul_comm v q]
+  omega
+
+/-- **Farey 邻项之间。** a/b < c/d 且 b·c = a·d + 1，则严格夹在中间的 p/q 满足 q ≥ b + d。 -/
+theorem farey_between (a b c d p q : Nat) (hu : b * c = a * d + 1)
+    (h1 : a * q < p * b) (h2 : p * d < c * q) : b + d ≤ q := by
+  have hx : d * (p * b - a * q) + d * (a * q) = d * (p * b) := by
+    rw [← Nat.mul_add, Nat.sub_add_cancel (Nat.le_of_lt h1)]
+  have hy : b * (c * q - p * d) + b * (p * d) = b * (c * q) := by
+    rw [← Nat.mul_add, Nat.sub_add_cancel (Nat.le_of_lt h2)]
+  have e1 : b * (p * d) = d * (p * b) := by
+    rw [Nat.mul_left_comm b p d, Nat.mul_left_comm d p b, Nat.mul_comm b d]
+  have e2 : b * (c * q) = d * (a * q) + q := by
+    rw [← Nat.mul_assoc, hu, Nat.add_mul, Nat.one_mul, Nat.mul_comm a d, Nat.mul_assoc]
+  have px : 0 < p * b - a * q := Nat.sub_pos_of_lt h1
+  have py : 0 < c * q - p * d := Nat.sub_pos_of_lt h2
+  have gx : d ≤ d * (p * b - a * q) := Nat.le_mul_of_pos_right d px
+  have gy : b ≤ b * (c * q - p * d) := Nat.le_mul_of_pos_right b py
+  omega
+
+/-! ## §7 弧的端点 -/
+
+/-- 行 v 在自己第 m 段弧的右端点 (N·m+1)/(N·v) 处折距恰为 v（取等）。 -/
+theorem endpoint_right (N v m : Nat) (hN : 2 ≤ N) (hv : 0 < v) :
+    fold (N * v) (v * (N * m + 1)) = v := by
+  have e : v * (N * m + 1) = v + m * (N * v) := by
+    rw [Nat.mul_add, Nat.mul_one, Nat.mul_left_comm v N m, Nat.mul_comm v m,
+      Nat.mul_left_comm N m v, Nat.add_comm]
+  have h2 : 2 * v ≤ N * v := Nat.mul_le_mul_right v hN
+  rw [e, fold_add_mul]
+  unfold fold
+  rw [Nat.mod_eq_of_lt (by omega)]
+  omega
+
+/-- 左端点 (N·m−1)/(N·v)（m ≥ 1）同理。 -/
+theorem endpoint_left (N v m : Nat) (hN : 2 ≤ N) (hv : 0 < v) (hm : 0 < m) :
+    fold (N * v) (v * (N * m - 1)) = v := by
+  have h2 : 2 * v ≤ N * v := Nat.mul_le_mul_right v hN
+  have hNm : 1 ≤ N * m := Nat.mul_pos (by omega) hm
+  have e : v * (N * m - 1) + v = m * (N * v) := by
+    have : v * (N * m - 1) + v = v * (N * m - 1 + 1) := by rw [Nat.mul_add, Nat.mul_one]
+    rw [this, Nat.sub_add_cancel hNm, Nat.mul_left_comm v N m, Nat.mul_comm v m,
+      Nat.mul_left_comm N m v]
+  have hfv : fold (N * v) v = v := by
+    unfold fold
+    rw [Nat.mod_eq_of_lt (by omega)]
+    omega
+  rw [fold_neg (N * v) (v * (N * m - 1)) v (by rw [e]; exact Nat.mul_mod_left m (N * v))]
+  exact hfv
+
+/-- 行 v 在自己的右端点取等通过。 -/
+theorem endpoint_pass (N v m : Nat) (hN : 2 ≤ N) (hv : 0 < v) :
+    passes N (N * v) (N * m + 1) [v] = true := by
+  show (decide (N * v ≤ N * fold (N * v) (v * (N * m + 1))) && true) = true
+  rw [endpoint_right N v m hN hv]
+  simp
+
+/-- **封口的核心。** 整张表在行 v 的右端点失手，则失手的是别的行：
+该端点落在另一行的开弧内，所以这段弧被严格接住。 -/
+theorem sealing (N v m : Nat) (W : List Nat) (hN : 2 ≤ N) (hv : 0 < v)
+    (h : passes N (N * v) (N * m + 1) (v :: W) = false) :
+    passes N (N * v) (N * m + 1) W = false := by
+  have h' : (decide (N * v ≤ N * fold (N * v) (v * (N * m + 1)))
+      && passes N (N * v) (N * m + 1) W) = false := h
+  rw [endpoint_right N v m hN hv] at h'
+  simpa using h'
+
+/-! ## §8 A00-R 对 FB-7 的两点 -/
+
+/-- (1,2)，N = 3：a/q 安全 ⇒ 3·(a mod q) = q 或 2q（与 FB7.tight3 相同）。 -/
+theorem tight3 (q a : Nat) (hq : 0 < q) (h : passes 3 q a [1, 2] = true) :
+    3 * (a % q) = q ∨ 3 * (a % q) = 2 * q := by
+  have hr : a % q < q := Nat.mod_lt a hq
+  have h' : (decide (q ≤ 3 * fold q (1 * a))
+      && (decide (q ≤ 3 * fold q (2 * a)) && true)) = true := h
+  simp only [Bool.and_true, Bool.and_eq_true, decide_eq_true_eq] at h'
+  obtain ⟨h1, h2⟩ := h'
+  have e1 : fold q (1 * a) = min (a % q) (q - a % q) := by
+    unfold fold; rw [Nat.one_mul]
+  have e2 : (2 * a) % q = (a % q + a % q) % q := by
+    rw [Nat.two_mul, Nat.add_mod]
+  rw [e1] at h1
+  unfold fold at h2
+  rw [e2] at h2
+  by_cases hc : a % q + a % q < q
+  · rw [Nat.mod_eq_of_lt hc] at h2
+    omega
+  · have hge : q ≤ a % q + a % q := Nat.le_of_not_lt hc
+    have e3 : (a % q + a % q) % q = a % q + a % q - q := by
+      rw [Nat.mod_eq_sub_mod hge]
+      exact Nat.mod_eq_of_lt (by omega)
+    rw [e3] at h2
+    omega
+
+/-- 反方向：3·(a mod q) = q 或 2q ⇒ a/q 对 (1,2) 安全。 -/
+theorem tight3_conv (q a : Nat) (hq : 0 < q)
+    (h : 3 * (a % q) = q ∨ 3 * (a % q) = 2 * q) : passes 3 q a [1, 2] = true := by
+  have hr : a % q < q := Nat.mod_lt a hq
+  have f1 : q ≤ 3 * fold q (1 * a) := by
+    unfold fold; rw [Nat.one_mul]; omega
+  have e2 : (2 * a) % q = (a % q + a % q) % q := by
+    rw [Nat.two_mul, Nat.add_mod]
+  have f2 : q ≤ 3 * fold q (2 * a) := by
+    unfold fold
+    rw [e2]
+    by_cases hc : a % q + a % q < q
+    · rw [Nat.mod_eq_of_lt hc]
+      omega
+    · have hge : q ≤ a % q + a % q := Nat.le_of_not_lt hc
+      have e3 : (a % q + a % q) % q = a % q + a % q - q := by
+        rw [Nat.mod_eq_sub_mod hge]
+        exact Nat.mod_eq_of_lt (by omega)
+      rw [e3]
+      omega
+  show (decide (q ≤ 3 * fold q (1 * a))
+      && (decide (q ≤ 3 * fold q (2 * a)) && true)) = true
+  rw [decide_eq_true f1, decide_eq_true f2]
+  rfl
+
+/-- (1,2)，N = 3 的双向分类：a/q 安全 ⇔ 3·(a mod q) = q 或 2q。（FB-7 只有"仅当"。） -/
+theorem tight3_iff (q a : Nat) (hq : 0 < q) :
+    passes 3 q a [1, 2] = true ↔ (3 * (a % q) = q ∨ 3 * (a % q) = 2 * q) :=
+  ⟨tight3 q a hq, tight3_conv q a hq⟩
+
+/-- 类数筛的反例（A00-R）：(1,2,4)，N = 4，q = 9。行占 3 个 ± 类，可用只有 2 个，
+但 3/9 通过；通过的分子都不与 9 互素。 -/
+theorem sieve_needs_coprime :
+    passes 4 9 3 [1, 2, 4] = true ∧ passes 4 3 1 [1, 2, 4] = true ∧
+    (List.range 9).all (fun a => !(passes 4 9 a [1, 2, 4]) || a % 3 == 0) = true := by
+  decide
+
+/-! ## §9 压力表 -/
+
+/-- 九人表（N = 9）。 -/
+def NINE : List Nat := [2, 12, 15, 16, 17, 18, 19, 28]
+
+/-- 分母 2..19 的全部分子失手。 -/
+theorem nine_below :
+    (List.range 20).all (fun q => (List.range q).all (fun a => !(passes 9 q a NINE))) = true := by
+  decide
+
+/-- 首次成功：3/20。 -/
+theorem nine_first : passes 9 20 3 NINE = true := by decide
+
+/-- 时间上第一个断口 [5/54, 17/171]：两端与其中分母最小的 2/21 都安全。 -/
+theorem nine_first_break :
+    passes 9 54 5 NINE = true ∧ passes 9 171 17 NINE = true ∧ passes 9 21 2 NINE = true := by
+  decide
+
+/-- 所以：第 19 阶 Farey 点全部被盖住（nine_below），而从 0 出发的严格链在 5/54 < 1/10 处已断。
+5/54 < 1/11 不成立、5/54 在 1/11 与 1/10 之间：54 < 55，50 < 54。 -/
+theorem nine_break_position : 1 * 54 < 5 * 11 ∧ 5 * 10 < 1 * 54 := by decide
+
+/-- 时刻 1/10 只被行 19 盖住（去掉 19 就安全），而没有任何行被 10 整除：
+盖住它的弧中心是 2/19，分母 19 > 10。 -/
+theorem nine_tenth :
+    passes 9 10 1 [2, 12, 15, 16, 17, 18, 28] = true ∧ passes 9 10 1 [19] = false ∧
+    NINE.all (fun v => v % 10 != 0) = true := by
+  decide
+
+/-- 六人表 (2,4,23,25,30)（N = 6）：分母 2..6 全失手，1/7 通过；
+时间上第一个断口从 13/138 开始，其中分母最小的是 5/53。 -/
+theorem six_below :
+    (List.range 7).all
+      (fun q => (List.range q).all (fun a => !(passes 6 q a [2, 4, 23, 25, 30]))) = true := by
+  decide
+theorem six_first : passes 6 7 1 [2, 4, 23, 25, 30] = true := by decide
+theorem six_first_break :
+    passes 6 138 13 [2, 4, 23, 25, 30] = true ∧ passes 6 53 5 [2, 4, 23, 25, 30] = true := by
+  decide
+
+/-- 表 (1,4,22,24,29)（N = 6）：5 不整除任何行，1/5 通过。 -/
+theorem six_reduced_first : passes 6 5 1 [1, 4, 22, 24, 29] = true := by decide
+
+/-- F(5,10) = (1,2,3,2520)（N = 5）：时间上第一个孤独时刻是 1/5 + 1/(5·2520) = 2521/12600。 -/
+theorem f510_first_lonely : passes 5 12600 2521 [1, 2, 3, 2520] = true := by decide
+
+end FB8
+
+#print axioms FB8.blocked_iff_inArc
+#print axioms FB8.centre_forced
+#print axioms FB8.layer0
+#print axioms FB8.handover_iff
+#print axioms FB8.mediant_fold
+#print axioms FB8.mediant_pass
+#print axioms FB8.mediant_break
+#print axioms FB8.break_identity
+#print axioms FB8.farey_between
+#print axioms FB8.endpoint_right
+#print axioms FB8.endpoint_left
+#print axioms FB8.sealing
+#print axioms FB8.tight3_conv
+#print axioms FB8.tight3_iff
+#print axioms FB8.sieve_needs_coprime
+#print axioms FB8.nine_below
+#print axioms FB8.nine_first_break
+#print axioms FB8.nine_tenth
+#print axioms FB8.six_below
+#print axioms FB8.f510_first_lonely
+
+终端公式（TF）OPEN · 关网（WEB OFF）· 不上墙、不改台账

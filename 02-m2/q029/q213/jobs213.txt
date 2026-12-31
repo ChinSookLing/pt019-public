@@ -1,0 +1,42 @@
+BND
+A 55 frozen
+A 60 frozen
+A 100 frozen
+A 55 v5
+A 60 v5
+A 100 v5
+U 8 frozen 1
+U 10 frozen 1
+U 12 frozen 1
+U 14 frozen 1
+U 16 frozen 1
+U 55 frozen 0
+U 60 frozen 0
+U 100 frozen 0
+U 55 v5 0
+U 60 v5 0
+U 100 v5 0
+S xs0 10 1 1
+S xs0 12 1 1
+S xs0 14 1 1
+S xs0 16 1 1
+S xs0 18 1 1
+S xs0 20 1 1
+S chain 10 1 8
+S chain 14 1 8
+S chain 18 1 8
+S low 10 1 8
+S low 12 1 8
+S low 14 1 8
+S low 16 1 8
+S low 18 1 8
+S low 20 1 4
+W 16 v5 1 20 3000
+W 20 v5 1 20 3000
+W 24 v5 1 20 3000
+W 30 v5 1 20 3000
+W 40 v5 1 20 3000
+W 55 v5 2 20 3000
+W 55 frozen 2 20 3000
+W 60 v5 1 20 3000
+W 100 v5 1 20 3000

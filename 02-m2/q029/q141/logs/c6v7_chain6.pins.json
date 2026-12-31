@@ -1,0 +1,13 @@
+{
+ "label": "c6v7_chain6",
+ "which": "cl6v7",
+ "args": [
+  "sample",
+  "49",
+  "12"
+ ],
+ "pins": {
+  "chain6_v7.py": "2a784d77a7cf390da4b2301120e4a5dd609e16beca05f5b81f6119aaac418828",
+  "m2_first.py": "ef21a943889ebc74adc10bd2d175a31667ec7f69771dba95a7ac0a7beaccde39"
+ }
+}

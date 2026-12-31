@@ -1,0 +1,13 @@
+(8, 23, 34, 98) 11/170 {'conflicts': 6, 'max_lines': 4, 'cells': 12, 'bands': 7}
+(6, 24, 28, 106, 193) 31/636 {'conflicts': 6, 'max_lines': 4, 'cells': 9, 'bands': 4}
+(4, 19, 44, 53, 71, 106) 8/133 {'conflicts': 8, 'max_lines': 2, 'cells': 11, 'bands': 4}
+(7, 36, 61, 89, 105, 143, 165) 11/280 {'conflicts': 15, 'max_lines': 8, 'cells': 27, 'bands': 15}
+(1, 4157, 4190, 4195, 4200, 17640000) 18055801/123480000 {'conflicts': 11, 'max_lines': 18, 'cells': 18, 'bands': 15}
+(12782735067, 52956711763, 74098394437, 96015415931, 118158868381, 129859329600) 15/518688761059 {'conflicts': 10, 'max_lines': 4, 'cells': 11, 'bands': 6}
+R21 K^2 bits 25 {'conflicts': 11, 'max_lines': 18, 'cells': 18, 'bands': 15}
+R21 K^2 bits 91 {'conflicts': 11, 'max_lines': 18, 'cells': 18, 'bands': 15}
+R21 K^2 bits 1035 {'conflicts': 11, 'max_lines': 18, 'cells': 16, 'bands': 14}
+R21 K^2 bits 8203 {'conflicts': 11, 'max_lines': 18, 'cells': 16, 'bands': 14}
+two scales 128 max speed bits 131 max lines 106
+full anchor OPEN 21197027/148378958
+phase rescue 222568459/445136874 (2, 1, 4963406) {'D': 100088732855163097445805297661816320, 'M': 20165332607319066271388094720, 'singles': 22963773041030380122779399901, 'cost': 19647730815562726178507347689, 'groups': [(4963406, 4963406, '0'), (63590982, 63590982, '0'), (1, 777889, '1/2'), (56640633, 57858815, '1/2')], 'splits': 95, 'q': 5041333151829766567847023681}

@@ -1,0 +1,7 @@
+PT019-SWEEP-A-OPUS.md: OK
+a2_cex.py: OK
+a2_more.py: OK
+out/a2_cex.out: OK
+out/a2_more.out: OK
+replay.sh: OK
+SWEEP-A OPUS replay 2/2 OK

@@ -1,0 +1,9 @@
+PT019-DOUBLE-A02.md: OK
+axioms.txt: OK
+build.sh: OK
+double_test.py: OK
+lean/Double.lean: OK
+lean/Double2.lean: OK
+out/double_test.out: OK
+replay.sh: OK
+DOUBLE A02 replay 2/2 OK (Python only; Lean: sh build.sh)

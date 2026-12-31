@@ -1,0 +1,1 @@
+Q288 A00 zip 30bd59d1 A03 replay x2 PASS identical (delta fuel 2367988 steps 743); Case.lean kernel theorems badHalf/witness/repaired compile on Lean 4.16.0, axioms propext Quot.sound; #eval runs not done (long) -> XJ.

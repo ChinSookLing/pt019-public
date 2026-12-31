@@ -1,0 +1,21 @@
+./PT019-R68-A00-PLAN.md: OK
+./audit.py: OK
+./collision.py: OK
+./dependencies.txt: OK
+./expected/audit.txt: OK
+./expected/collision.txt: OK
+./expected/larger.txt: OK
+./expected/named.txt: OK
+./expected/probe.txt: OK
+./larger.py: OK
+./named.py: OK
+./probe.py: OK
+./replay.sh: OK
+./sample621.txt: OK
+PASS audit
+PASS collision
+PASS probe
+PASS named
+PASS larger
+R68 PLAN OK
+rc=0

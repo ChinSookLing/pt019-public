@@ -1,0 +1,29 @@
+{
+  "cells_reviewed_this_round": 3,
+  "prior": [
+    [
+      "S001",
+      "K"
+    ],
+    [
+      "S002",
+      "T"
+    ],
+    [
+      "S003",
+      "T"
+    ]
+  ],
+  "outer_manifests": 7,
+  "manifest_entries": 230,
+  "source_pins": 11,
+  "q141_deltas": [
+    0,
+    30,
+    -9
+  ],
+  "q162_q166_comparisons": 18,
+  "v1_original_outputs_matched": 6,
+  "v1_bounds_rows": 1245,
+  "python": "3.13.5"
+}

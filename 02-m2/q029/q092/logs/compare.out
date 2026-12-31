@@ -1,0 +1,18 @@
+RUN chain6:certify2 {'n': 71, 'sameT': 20}
+RUN chain6:umn_r3 {'n': 23, 'sameT': 5}
+RUN chain6:umn_r4 {'n': 12, 'sameT': 10}
+RUN chain6b:certify2 {'n': 69, 'sameT': 15}
+RUN chain6b:umn_r3 {'n': 19, 'sameT': 5}
+RUN chain6b:umn_r4 {'n': 12, 'sameT': 6}
+RUN chain6s:certify2 {'n': 84, 'sameT': 25}
+RUN chain6s:umn_r3 {'n': 24, 'sameT': 5}
+RUN chain6s:umn_r4 {'n': 12, 'sameT': 10}
+RUN edge:certify2 {'n': 313, 'sameT': 103}
+RUN zr7:umn_r3 {'n': 489, 'sameT': 141}
+RUN zr7:umn_r4 {'n': 434, 'sameT': 115}
+RUN zr7:zr_stress2 {'n': 720, 'sameT': 208}
+RUN zr8:umn_r3 {'n': 3737, 'sameT': 1083}
+RUN zr8:umn_r4 {'n': 3312, 'sameT': 877}
+RUN zr8:zr_stress2 {'n': 5005, 'sameT': 1358}
+ALL {'rows': 14336, 'new_ok': 14336, 'old_ok': 14336, 'sameD': 4023, 'sameT': 3986, 'new_le_old': 4023, 'distinct': 3664} max old D 20 max F5-INT d 1045
+KC2 calls 102; k range 11866..4055271; k* range 13374..5361794; k <= k* in 102/102; distinct (r, rho) 24

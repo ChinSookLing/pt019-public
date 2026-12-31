@@ -1,0 +1,3 @@
+Q109 A49 BIND poly45 v2 a9ce1a4c46adc9ac8a968fee28c8d4385eb313295dcc01eb093284d12a53e44e from /tmp/t6/v10u_1/ext/a49v2/poly45.py (zip a67b381d087f3cf3ea6fbede520390f6fdd0c45fff6e956de06cd4507ab7bff6)
+Q161 L146 GUARD failure_ok asserted before local C3: rank4 0 rank3 0 passes (a violation raises)
+T6 UMN_V2 BIND 60cd0040e8d1a97d8aa75a18e0341fa818f6c3f9b90189d20591649c5abc7824 calls=5005 target=chain6_v10.py

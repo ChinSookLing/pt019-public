@@ -1,0 +1,3 @@
+id	recommendation	source	finding	remaining
+S087	K	Q253 original card; frozen v2; R01-R16 original decisions and amendments	88-cell audit complete with final recommendations; 15/16 Q253 entries mapped; item 16 Q024 outside frozen v2	A00 final adjudication pending; no additional math obligation for sweep itself; no color changes or additional cell
+S088	T	Q254 card and A00 summary; Q254 R2 original; Q255 original card and A00 relay; MC1-MC4	Conditional bit-cost TEST; phase acceptance as signed by A00; coverage/termination PROOF cited only for frozen residual domain; runner receipts and certificates verified	Complete worst-case bit cost OPEN; K1-K4 and T8 KEEP; FSR source/R1 full index independent check GAP; no new full dispatch or 3.12.16 replay

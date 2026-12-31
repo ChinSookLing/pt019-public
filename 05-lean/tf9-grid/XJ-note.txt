@@ -1,0 +1,8 @@
+XJ (小吉, GPT cloud 9 cores) independent rerun of PT019-N9-GRID-XJ.zip (582c4529).
+run1 (interrupted) result discarded.
+run2 foreground, completed (XJ reports 6m44s, rc=0; XJ wrote "21:10 MYT", received 2026-12-22 22:17 +08):
+  564e7483d71adf2c68ba91791ed8ad5eb8c651e027a082ac208214b16d5242aa  result.txt
+  = sha256 of A03 expected.txt (A03 recomputed, identical)
+  MATCH expected.txt; PASS 45/45
+grid9.cpp sha line not relayed (A03 copy 41f3ff09...); pack SUMS 4/4 matched per XJ.
+Status: TEST (two independent machines agree). Computation evidence, NOT Lean. N=9 Lean theorem OPEN.

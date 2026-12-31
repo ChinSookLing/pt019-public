@@ -1,0 +1,2 @@
+RATIO |x|_1/15L top5 ['0.848']
+SUMMARY seed=6 tries=30000 lmax=4 qmin=6 stat={'maxpos': 156, 'sign': 29838, 'thr': 1} wall=2s

@@ -1,0 +1,7 @@
+id	location	before	after	disposition
+D1	g2cl7.nrm:31, original Q194 shared helper	one generic helper owner	two callers: 6 per high W6 + 6 per post-centre safety; separate Q173 slots	8 frozen groups reconciled; 372=186+186
+D2	cl7bind:87, station 80	diagnostic residual	repeat // exactly five only if initial distinct m=5; already 10 raw division slot	no extra arithmetic increment; log counter remains
+D3	cl7bind:68, station 56	unary negative syntax	constant -1 in local bytecode; MAXIN comparison is a separate historical site	do not charge dynamic negation; no runtime closure
+D4	cl7bind:64, station 42	one gcd(*S2) site	one external call, <=5 abstract binary folds (<=4 nontrivial)	no multiplication by 5 of the outer site count
+D5	W6 scale and product widths	legacy t+2w+10/12 for generic Fraction slots	g|v gives reduced product bitlen<=t0+w; generic operand beta=t0+w+1	not a CPython-specific TR assertion; keep legacy coefficients
+D6	Q204 E3 / Q199-S1 station 410	17952440920484	8434470884	dim5 only; old rough comparison retained; control 80 separate; candidate not yet applied

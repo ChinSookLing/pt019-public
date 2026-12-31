@@ -1,0 +1,5 @@
+'A00MCLift.separated' depends on axioms: [propext, Quot.sound]
+'A00MCLift.no_pair' depends on axioms: [propext, Quot.sound]
+'A00MCLift.strip' depends on axioms: [propext, Classical.choice, Quot.sound]
+'A00MCLift.survivor' depends on axioms: [propext, Classical.choice, Quot.sound]
+'A00MCLift.descend' does not depend on any axioms

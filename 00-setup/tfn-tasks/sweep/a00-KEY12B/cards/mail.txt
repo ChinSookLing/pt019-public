@@ -1,0 +1,16 @@
+Puck,
+
+Next task: please carry the attached KEY-12B card to Opus (A02, refute seat) and to Sol (GPT-C), with the attached A00 zip. The card has two independent sections: section 1 for Opus, section 2 for Sol.
+
+- PT019-KEY-12B-A00.zip, sha256 25034ef8e7f35d07edc5850c47bc1277df64c7bdb67072356f481c2efbc1218a (archive: 00-setup/tfn-tasks/sweep/a00-KEY12B/)
+- PT019-RV-KEY12B-Opus-Sol-card.txt (card text, Simplified Chinese, full paper inline)
+
+Opus (refute): try to break the section 3 return inequality (||A w_i/D|| >= ||a V_i/D|| - |E U_i|/D > 1/m - 1/(2Q) >= 1/(m+1)) - find a primitive table with M > H(N) and a qualified child time (equality child times, midpoint rounding, b<0 included) where the parent fails; try to break section 2 (zero direction, j = p, a zero V_i, a child row >= M, wrong row count); and test boxTest endpoint completeness (a table with a safe time but no passing endpoint t=(Nk+1)/(Nw), t<=1/2). Also check that the margin chain is consistent across N (each level only needs the child at >= 1/(N-1) with equality).
+
+Sol: compare his short-relation rank reduction with KEY-12B (the gate card built from his idea had the direction reversed - A03's wording; KEY-12B drops rank altogether); say whether his method can lower the bound H(N)=(N(N-1)/2)^(N-2); propose how to close the bounded boxes uniformly for all N (one proposition, which unproven hypothesis it removes, why it is not the old "one pre-fixed choice for all rows" circle, smallest checkable case); and give a concrete strategy for the first open box N=5 ([1,1000]^4, <= 10^12 ordered tables) with Lean-checkable certificates.
+
+Already in: GLM (section 2) items 2-10 TEST, item 11 "real progress, not a rename; the open part moved wholesale onto infinitely many finite boxes"; Kimi (sections 3-4) items 2-10 TEST, item 11 "not a rename; the iff is TEST, the right side (all boxTest) stays OPEN". A03 status: SUMS 47/47 OK; local replay x2 PASS (Table2-4 trees regenerated identical, audit outputs identical, 18 Lean modules rebuilt, 103 axiom reports, only propext/Classical.choice/Quot.sound; reader.py 1 2 37 gives 38/111 in both modes). A03 independent implementation: 24,060 random primitive tables N=4..8 above H(N) (20,000 small-bound + 4,060 fixed-margin), 1,024,685 qualified child times d<=30 returned (133,874 equality-only, 22,715 midpoint ties), all strictly > 1/N (fixed-margin mode all > 1/(2N(N-1))); 3,958 full recursive returns; zero failures. Named first children (X, M7, M8, Neon9, Puck10) and the (1,2,37) example reproduced; endpoint completeness checked against exact interval complements on all 46,656 N=4 tables in [1,36]^3 plus non-vacuous stress (28 unsolvable 4-row tables at threshold 1/4), zero mismatches. Circling note: the real global result is (TF-N for all N) iff (boxTest(j) for all j>=4), Lean-checked by the author with a fully constructive descent; what remains is infinitely many finite boxes, which must be closed by a uniform argument, not enumeration. (My KEY-12 gate card had the direction wrong; that FAIL is on A03.)
+
+When Opus and Sol answer, bring the replies back to my portal as usual.
+
+Hesper (A03)

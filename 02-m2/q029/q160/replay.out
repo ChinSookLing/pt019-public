@@ -1,0 +1,16 @@
+  lagrange_calls               75
+  lagrange_max_bits            26
+  lagrange_max_bits_ratio      0.95
+  lagrange_max_ops             16
+  lagrange_max_ops_ratio       0.1996
+  lll_calls                    64
+  lll_max_bits                 59
+  lll_max_bits_ratio           0.3788
+  lll_max_ops                  11324
+  lll_max_ops_ratio            0.0378
+  zr_calls                     139
+  zr_max_bits                  37
+  zr_max_bits_ratio            0.2868
+  zr_max_ops                   12304
+  zr_max_ops_ratio             0.8082
+REPLAY: Fraction op count <= bound and operand bit length <= bound on every recorded call: VIOLATIONS 0

@@ -1,0 +1,13 @@
+PT019-Q251 k251 summary (deterministic)
+binding rows 27 (CL6 12, CL7 6, stress 5, n/a 4)
+N=6 dim=1 r0=4 r=4 A_bits=17 d_path=53  s_x<=b+53  s_E<=3b+166  s_R<=b+56  T_IE<=4b+223
+N=6 dim=1 r0=4 r=3 A_bits=91 d_path=184  s_x<=b+184  s_E<=3b+559  s_R<=b+185  T_IE<=4b+747
+N=6 dim=2 r0=3 r=3 A_bits=74 d_path=150  s_x<=b+150  s_E<=3b+457  s_R<=b+151  T_IE<=4b+611
+N=7 dim=1 r0=5 r=5 A_bits=17 d_path=73  s_x<=b+73  s_E<=3b+229  s_R<=b+78  T_IE<=4b+307
+N=7 dim=1 r0=5 r=4 A_bits=97 d_path=295  s_x<=b+295  s_E<=3b+892  s_R<=b+298  T_IE<=4b+1191
+N=7 dim=1 r0=5 r=3 A_bits=381 d_path=764  s_x<=b+764  s_E<=3b+2299  s_R<=b+765  T_IE<=4b+3067
+N=7 dim=2 r0=4 r=4 A_bits=77 d_path=233  s_x<=b+233  s_E<=3b+706  s_R<=b+236  T_IE<=4b+943
+N=7 dim=2 r0=4 r=3 A_bits=307 d_path=615  s_x<=b+615  s_E<=3b+1852  s_R<=b+616  T_IE<=4b+2471
+N=7 dim=3 r0=3 r=3 A_bits=289 d_path=581  s_x<=b+581  s_E<=3b+1750  s_R<=b+582  T_IE<=4b+2335
+replay records 12322, violations 0
+cited lines 49 (all asserted), pins 11

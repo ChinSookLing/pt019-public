@@ -1,0 +1,2 @@
+STRESS seed=2 rank 4: 3000 (family, x), ZR fired 1039, failed 1961; on failure frozen inequality held in all; worst ratio to the bound 0.0124 (4 rho^2 |b1|^2 / 75)
+STRESS seed=2 rank 3: 3000 (family, x), ZR fired 1903, failed 1097; on failure frozen inequality held in all; worst ratio to the bound 0.1665 (rho^2 |b1|^2 / 1)

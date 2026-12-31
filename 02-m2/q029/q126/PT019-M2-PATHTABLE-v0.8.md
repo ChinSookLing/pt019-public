@@ -1,0 +1,219 @@
+# PT019-M2-PATHTABLE v0.8 · M2 无扫描全链路径表（CL6／CL7）＋ R7 接入与 C45 拆点（7.12／7.13／c10）
+
+2026-12-09（+08）｜A03 Hesper（代主席）→ A00｜随卡 `PT019-Q126-A03.md`
+依据：Q116-A00 第 4 项（C45 → A49 → ZR／kernel；先查清实际可达，再逐项签界）。上一版 = `q122/PT019-M2-PATHTABLE-v0.6.md`（v0.6）。
+上一版 = `q124/PT019-M2-PATHTABLE-v0.7.md`（v0.7，SHA-256 0bd2ee2b…3555）。本版只改 N=7 的 7.12、7.13、7.13d 三行、N=7 计数行、§0、§5 第 1–2 项与 §6；其余各行与 v0.7 逐字相同（生成器 `q126/mk_v08.py`，diff `q126/pathtable_v07_v08.diff`）。依据：Q123-A00 §1（R7-EX／R7-COST 限域 PROOF；R7 接入验收后批准拆 L25）与 §3（新版路径图确认无其他 C45 读时调用后 7.13 移出现行路径、c10 不再阻塞）。只在沙盒运行，关网；未动 K11、未动办公室 PC；冻结件只读未改。v0.7 行的说明（ZR／kernel 部分）保持原文：本版只改 ZR／kernel 相关的 10 行（6.0c、6.4–6.7、7.0c、7.7–7.10）并加 §4.4–4.6（ZR／kernel 调用图、签界、运行）；其余各行与 v0.6 逐字相同。只在沙盒读代码、跑插桩，关网；未动 K11、未动办公室 PC；冻结件只读未改（`q124/linecheck124.py`：12 个文件 SHA 相符、72 处 file:line 引用含所引记号、3 处 AST 相等，rc 0）。状态词：PROOF（引主席卡）／TEST／OPEN／GAP／COUNTEREXAMPLE。本件 Hesper 自推的界一律记 TEST，不记 PROOF。
+
+## 0 · 结论
+
+- 共 **41 行**（N=6 13 行、N=7 22 行、共用 6 行），行数不变。
+- **v0.8 按行状态：PROOF 9、TEST 20、OPEN 9、GAP 3、COUNTEREXAMPLE 0**（v0.7：9／18／10／4；7.12 OPEN → TEST、7.13 GAP → TEST，均待 A00 接入验收；7.13d 仍 OPEN，c10 运行路径阻塞标为「待验收后解除」）。
+- v0.7 原结论（以下保留原文）：按行状态（取该行最弱一项）：**PROOF 9、TEST 18、OPEN 10、GAP 4、COUNTEREXAMPLE 0**（v0.6：9／11／17／4；OPEN → TEST 7 行：6.4、6.5、6.6、6.7、7.7、7.8、7.9）。6.0c、7.0c 仍 OPEN（多行 int_kernel 位长增长；7.0c 另缺 `dispatch7`）。
+- **ZR／kernel 真实调用图**（`PT019-Q124-ZRK-CALLGRAPH.tsv`）：CL6 范围 7 个模块（冻结 q052 的 m2_first、zrd4、chain6、umn、src/tfn_sr、src/b14 ＋ f5int）97 个定义：静态可达 39（读时 35、加载期 5、重叠 1），**自然链全部 39 个都到达**，其余 58 个静态不可达、全程 0 次。CL7 范围 11 个模块（冻结 q058 再加 g7、g1、chain7、d4）136 个定义：静态可达 46；自然到达 30；f5int 11 个只由定向输入到达（CL7 链不调 F5-INT，0 次）；5 个静态可达但未运行（`g7.det／hnf2／key_L／signnorm` 属 dim L=5 的 `reduce12` 路径，见 7.3；`umn.lrc_time` 属 d4cl7 L40 替身）；90 个静态不可达、0 次。
+- **签界（TEST，§4.5）**：int_kernel 每行 T ≤ max(1, 2·bitlen(m₁))（K1）；Lagrange T ≤ 2·log₃ S₀ + 2（LG1）；ZR 陪集恰 2^(r−1)、候选 ≤ r²+1（Z1）；v5 轮数 = v₅(x) ≤ log₅ x、每次 F5int ≤1 次（V1）；C3 绑定逐行等价＋58/58 回归（C1）。自然与定向全部审计调用 **0 违例**。
+- **OPEN**：多行 int_kernel 的中间元位长增长（K3；单行观测输出位长 ≤ 输入＋1，多行定向观测最多＋82 位）；ZR 与 LLL 的 Fraction 位成本（同 A4 口径，另签）。
+- 自然 `rule` 覆盖 0 与长 plane-low 两个 **GAP 不变**。
+
+## 1 · 绑定版本
+
+同 v0.4 §1（`q115/linecheck115.py` 中的完整 SHA）。本件另核 C45 读取器 8 个模块（`/workspace/work/pt019/q109/run/ext/c45/reader/`，SHA 与 cl7load v3.1 清单一致）：t7 da69f104…、q41_layers 733b8e0f…、q4 e67b0aa4…、rank3 f5667b06…、selector 98b3f0ff…、selector7 34586891…、sub 4e59fbf8…、pairs 671d3326…。以下 C45 行号都指各模块自己的文件行号。
+
+## 2 · N=6（CL6）路径表
+
+入口：u → `m2_first.entry` → `d_all_fail` → `lifts` → `chain6_v6.handle` L507 → 按 dim L 分派。
+
+| ID | 分支（条件） | 入口 file:function:line | 枚举／循环对象 | 界的类型 | 状态（出处） | 剩余义务 |
+|---|---|---|---|---|---|---|
+| 6.0a | E₆ 判定 | `m2_first.entry` L47 → `tfn_sr.has_relation` L89 | **登记**：域 = 10 对 (i<j≤5) × 折叠行 ≤4 个，h ∈ [−4,4]^{≤4}，按 h₁=前 2 行、h₂=后 ≤2 行折半；计数 = 每对生成 ≤ 9²＋9² = 162 个余数和、≤ 81 次查表，共 ≤ 2,430 次；覆盖依据 = h ↦ (h₁,h₂) 是盒的双射，h·rows ≡ 0 (mod d) ⇔ s₁ ≡ −s₂，标志位 bit2 排除 h=0，故与盒内穷举等价（L96–110） | 冻结常数盒 | 定义 PROOF（Q051-A00 §1）；盒按 Q116-A00 §2 登记完 **TEST** | A00 验收登记 |
+| 6.0b | (d) 全失败 | `m2_first.d_all_fail` L72／`mu` L59 | **登记**：域 = 10 对 × Box(4)⁴（`BOXK` L56，`itertools.product`）；计数 = 10 × 6,561 = 65,610 次 4 项内积，命中项再乘 ≤4 个 Fraction 系数；覆盖依据 = 对盒穷举求和，就是 B1-7 v1.1 §4.2 的 μ_ij 定义本身，与 r₆^k 比较用精确 Fraction | 冻结常数盒 | 定义 PROOF（Q051-A00 §1）；登记 **TEST** | 同上 |
+| 6.0c | 提升 L(u)、基、饱和核 | `m2_first.lifts` L102、`basis_rows` L118、`int_kernel` L127（多行调用：`chain6_v6` L524 `int_kernel(Bl, n)`、L518 三行） | **登记**：提升域 = 4 对 (i,5) × (Box(4)⁴∖0)（`BOXH` L99）；计数 = 4 × 6,560 = 26,240 次同余检；`basis_rows` 对去重后 ≤ 26,240 个向量各做一次 ≤5 行精确秩；覆盖依据 = 对盒穷举（L1 定义）。**int_kernel L135 逐行界（TEST，§4.5 K1）**：第 r 行的 while 轮数 T_r ≤ max(1, 2·bitlen(m₁⁽ʳ⁾))，m₁⁽ʳ⁾ = 进入该行时（已被前面各行的列变换改写）的最小非零 \|A[r][c]\| | 盒冻结常数；第 1 行显式；第 r ≥ 2 行依赖改写后的行元位长 | 盒登记 TEST；逐行迭代界 TEST；**多行改写后的位长增长 OPEN**（§4.5 K3），故行仍 **OPEN** | 给多行 int_kernel 中间元（A·U）位长的显式界 |
+| 6.1 | dim L = 0 | `handle` L509（断言排除） | 无 | — | PROOF（Q051-A00 §1，E0(6)） | — |
+| 6.2 | dim L = 4：K1／R12 | `handle` L510–522；K1 断言 L513；现行实现 L516 跑四种删法 | 裁定后：**单删一次** | 冻结常数 | 数学 PROOF（Q051-A00 §1）；删法规则已裁定（Q116-A00 §2：规范顺序固定单删）；本版取「`basis_rows` 规范序（L118 排序键）删末行」，即 drop = 3，与 CL7 `threefcl7.reduce12` 缺省（删末行）同一口径；实现仍跑四删 **OPEN** | 链改为单删 drop=3 并回归 |
+| 6.3 | UMN-r 法向 τ | `umn_r` L236，τ 循环 L256 | τ ≤ 11 | 冻结常数式 | **PROOF**（Q051-A00 §1，引理 W） | — |
+| 6.4 | 中心 F5 → F5-INT | `f5_time` L187 → … → `f5int.F5int` L82（`v5` L14／while L16；调用点 F3 L40、U3 L53） | α 步 ≤5；`v5` 轮数 = v₅(x) | α PROOF；v5 显式 | α PROOF（Q075-A00 §1）；适配 TEST；**v5 TEST**（§4.5 V1：x ≥ 1，轮数 = v₅(x) ≤ log₅ x；每次 F5int ≤ 1 次 v5；自然 2,182 次 F5int、858 次 v5，定向 2,158／2,813，0 违例） | — |
+| 6.5 | 秩 4 ZR（dim L=1） | `relation_basis` L284 → 冻结 `zrd4.relation_basis` L72（`int_kernel([x])` L74、`lll` L77）；`zr_readout` L309（陪集循环 L316） | **陪集恰 2^(r−1) = 8**；每陪集候选 ≤ r²+1 = 17；单行核 ≤ 2·bitlen(min\|x_c\|) 轮；LLL 交换 ≤ log_{4/3} Φ₀ | 冻结常数（陪集、候选）；单行核与 LLL 对位长线性 | PROOF（Q054-A00 §1）；回归 TEST；**陪集数 TEST**（§4.5 Z1）；单行核 TEST（K1）；LLL 交换核对 0 违例 | Fraction 位成本另签（同 A4） |
+| 6.6 | 秩 3 ZR（dim L=2） | `zrd4.lagrange` L61（L64 `while True`）；`zr_readout` L309 | 陪集恰 4；候选 ≤ 10；**Lagrange 轮数 T ≤ 2·log₃ S₀ + 2**（S₀ = 两输入向量较短者的 ‖·‖²） | 冻结常数（陪集）；Lagrange 对位长线性 | ZR-D(3) PROOF（Q051-A00 §2）；**Lagrange 界 TEST**（§4.5 LG1）；陪集数 TEST（Z1） | Fraction 位成本另签 |
+| 6.7 | ZR 失败 → C3 降秩 | 规范绑定（Q116-A00 §2）：冻结 `zrd4.chain_noscan` C3 段 L146–155；测试链本地 C3 `chain6_v6` L489–499 | 降秩 ≤2；`int_kernel([b1], r)` 单行 | 冻结常数；单行核对位长线性 | 界 PROOF（Q054-A00 §1–2）；**绑定 TEST**（§4.5 C1：逐行等价＋回归——每次降秩处在同一帧上执行冻结 L149–155 原文，58/58 得到同一 A、x、r，L146 `failure_ok` 58/58 成立，b1 本原故本地 c = b1 58/58；`solve` AST 与冻结 `chain6.solve` 相同） | A00 认可「逐行等价＋回归」为绑定，或链改直调冻结段（§5 第 5 项） |
+| 6.8 | 秩 2，‖x‖₁ > 15L | `certify2` L223 → `lr2sq_time` L176 | 闭式 | egcd 位长 | **PROOF**（Q051-A00 §1） | — |
+| 6.9 | 秩 2 阈下（A49） | `certify2` L227 → `a49_select` L373 | 见 A1–A5 | 见 A1–A5 | **TEST**（Q110-A00 §1） | 随 A1–A5 |
+| 6.10 | 闭整数验收 | `check6` L128、`ok_closed` L197、`_cert` L334 | 5 行 | 冻结常数 | **PROOF**（Q051-A00 §1；Q106-A00 §1） | — |
+
+N=6：PROOF 4、TEST 7、OPEN 2、GAP 0。
+
+## 3 · N=7（CL7）路径表
+
+入口：u → `g7.entry` → `g7.d_fails_all` → `g7.lifts` → 分派。
+
+**缺的处理器（Q116-A00 §2 第 6 项，列 OPEN）**：CL7 没有从 u 出发的分派函数。须新写 `dispatch7(u)`：lv = `g7.lifts(u)`，d = `g7.rank(lv)`；d=0 → 断言失败（E0(7)）；d=1,2,3 → 现 `g2cl7.chain_zr`（今只由抽样器 `mode_chain` L118 调，L120 只抽 {3,2,1}）；**d=4** → `basis_rows`＋`int_kernel` 得 6×2 的 A，直入 `threefcl7.certify`；**d=5** → K1 范数断言＋`threefcl7.reduce12(u, lv)` 单删（drop=None 即删末行）→ `certify`，替换 `check` L48 的「五删取最佳」。
+
+| ID | 分支 | 入口 | 枚举／循环对象 | 界的类型 | 状态（出处） | 剩余义务 |
+|---|---|---|---|---|---|---|
+| 7.0a | E₇ 判定 | `g7.entry` L33 → `SR.has_relation` | **登记**：15 对 × 折叠行 ≤5 个，h₁ = 前 2 行、h₂ = 后 ≤3 行；计数 = 每对 ≤ 9²＋9³ = 810 个余数和、≤ 81 次查表，共 ≤ 13,365 次；覆盖依据同 6.0a | 冻结常数盒 | 定义 PROOF（Q048-A00 §3）；登记 **TEST** | A00 验收登记 |
+| 7.0b | (d) 全失败 | `g7.d_fails_all` L40 | **登记**：15 对 × Box(4)⁵（`BOX` L26）；计数 ≤ 15 × 59,049 = 885,735 次 5 项内积（首个通过对即返回 False）；覆盖依据 = 穷举求 μ_ij（整数放大 4^K，`THR` L25 同放大），精确整数比较 | 冻结常数盒 | 定义 PROOF（Q048-A00 §3）；登记 **TEST** | 同上 |
+| 7.0c | 提升、基、核、分派 | `g7.lifts` L53、`basis_rows` L77、`int_kernel` L83（L87 `while True`；多行调用 `g2cl7` L133 `g7.int_kernel(Bl, 6)`） | 提升 5 × 59,048 = 295,240 次同余检（`in_V` 断言）；`basis_rows` ≤ 295,240 次 ≤6 行精确秩；**核逐行界 T_r ≤ max(1, 2·bitlen(m₁⁽ʳ⁾))（TEST，§4.5 K1；g7 L87–101 与 m2_first L135–155 同一算法）** | 盒冻结常数；核第 r ≥ 2 行依赖改写后位长 | 盒登记 TEST；**分派缺件 OPEN**（缺 `dispatch7`，见上）；核逐行界 TEST；多行位长增长 **OPEN**（K3） | 写 `dispatch7`；多行核中间元位长界 |
+| 7.1 | dim L = 0 | 缺 `dispatch7` 的 d=0 断言 | — | — | 数学 PROOF（Q048-A00 §3）；处理器缺 **OPEN** | 加断言 |
+| 7.2 | dim L = 4 | 缺 `dispatch7` 的 d=4 支（今只有 edge 模式 L166 直调 `certify`） | 同 7.11／7.12 | — | 数学 PROOF（Q048-A00 §3、Q042-A00 §3）；edge 3,173 次 TEST（Q111）；从 u 起的处理器缺 **OPEN** | 写 d=4 支并回归 |
+| 7.3 | dim L = 5：K1／R12 | 缺 `dispatch7` 的 d=5 支；现 `threefcl7.check` L42 五删取最佳（L48），`reduce12` L18 | 裁定后单删一次 | 冻结常数 | 数学 PROOF（Q046-A00 §1–2）；删法已裁定（Q116-A00 §2），取删末行（`reduce12` 缺省）；无 K1 断言；Q111 绑定下未运行 **OPEN** | 写 d=5 支：K1 断言＋单删＋回归 |
+| 7.4 | W(7) τ | `umn_r7` L47 | τ ≤ 19 | 冻结常数式 | **PROOF**（Q062-A00 §1–2） | — |
+| 7.5 | W6 中心 | `umn_r7` L72 → `w6` L30 → `a49_w6` L61 | 见 A1–A5 | 见 A1–A5 | **TEST**（Q113-A00 §1） | 随 A1–A5 |
+| 7.6 | 秩二中心 | `certify` L32 → `w6_time` L72 | 同上 | 同上 | **TEST**（Q113-A00 §1） | 同上 |
+| 7.7 | 秩 5 ZR | `rel_basis` L77 → `g1.relation_basis5` L26（L28 单行核＋`lll`）；`chain6.zr_readout` L162（陪集循环 L169） | **陪集恰 16**；候选 ≤ 26；LLL 交换 | 陪集常数；交换位长 | PROOF（Q057-A00 §1、Q062-A00 §1–2）；**陪集数 TEST**（§4.5 Z1；g1 L31 断言秩 4） | Fraction 位成本另签 |
+| 7.8 | 秩 4 ZR | `zrd4.relation_basis` L72 | **陪集恰 8**；候选 ≤ 17 | 同上 | PROOF（Q062-A00 §1）；**陪集数 TEST**（Z1） | 同上 |
+| 7.9 | 秩 3 ZR | `zrd4.lagrange` L61（L64） | 陪集恰 4；**Lagrange T ≤ 2·log₃ S₀ + 2** | 对位长线性 | PROOF（Q062-A00 §1）；**Lagrange 界 TEST**（LG1）；陪集数 TEST（Z1） | 同 6.6 |
+| 7.10 | ZR 失败 → C3 | `fail_bound` L80；C3 L101–111（L106 `M.int_kernel([b1], r)` 单行） | 降秩 ≤3 | 冻结常数；单行核对位长线性 | 界 PROOF（Q062-A00 §1）；实现 **TEST**（Q111）；单行核界 TEST（K1） | — |
+| 7.11 | 秩 2，‖x‖₁ > 21L | `certify` L35–36 → `lr2sq` L27 | 闭式 | egcd 位长 | **PROOF**（Q042-A00 §3；Q062-A00 §1） | — |
+| 7.12 | 秩 2 阈下：R7 平面读出（替换配对分子枚举） | `cl7chain_v2/d4cl7.witness(u, A, x)` → `plane7.r7_read` → `family_prep`（族级，按 A 缓存）＋ `read_prepared`（每 x）；调用点 `threefcl7.certify` L40（`d4.witness(u, A, x)`）；旧扫描仅存为 `witness_scan_reference`（不被调用） | 族级：每候选 ≤ 2 次裁剪，N₆ ≤ 2S²＋4S＋4；每 x：比较 ≤ 31N₆＋33 | 族级按 S 显式界；固定 A 预处理后每 x 位成本对 x 位长多项式 | **R7-EX PROOF、R7-COST PROOF**（限域：N=7 秩二、阈值 1/7、固定秩二 A、六行非零、本原 x，Q123-A00 §1）；冻结域必返回依 TF-7／C45 安全存在性（Q075-A00）；接入回归 **TEST**（Q126：自然 1,871 次 R7 读出 = edge 1,852＋chain 45×8 的 19，None 0、域外 0、7·min ≥ D 1,871/1,871、比较数全部 ≤ 31N₆＋33（最大比 0.034）；chain 46×8 在 2,400 秒上限内未完成，族级预处理单族最长 695 秒、N₆ 最大 12,408）；接入验收待 A00，行记 **TEST** | A00 接入验收；联合输入 (A,x) 位长多项式不在签署域 |
+| 7.13 | C45 兜底调用点（已拆） | Q111 `d4cl7.witness` L25 → `c45_fallback` L95 → `c45_read` L379 → `t7.read` L73：**cl7chain_v2 中 L25 已删**；None → `R7NoClosedTime`、域外 → `R7DomainError`，硬失败并记录 | 见 7.13a–e | — | 拆点 **TEST**（Q126：静态——cl7chain_v2 与所载冻结模块中 `c45_fallback`／`c45_read` 无调用者，`CL.c45` 只在加载期断言；动态 sys.monitoring——chain 45×8、edge、stress、w6 四条完成命令中 `t7.read`、`c45_read`、`c45_fallback` 及全部 C45 代码对象读时调用 0（加载期 18 个代码对象））；数学依赖 Q075 存在性保留。A00 接入验收后本行及 7.13a–e 移出现行 M2 运行路径（Q123-A00 §3） | A00 接入验收 |
+| 7.13a | 等距与网格锚点 | `t7.read` L80（等距）、L83–87（`certified_anchors` L37 → `grid_time` L27 → `phase_mask` L22） | **界 B1–B2（TEST）**：锚点元组 ≤1 个，L83 循环至多 1 轮（首轮即 return 或 raise）；`grid_time` 对 6 个速度各调 `phase_mask` 一次，每次 k = 1…⌊q/2⌋，q ∈ {343,1183,1274,2197,4459}，故 ≤ 6 × 2,229 = 13,374 次相位检；观测 L29 ≤ 7 次表头 | 冻结常数 | 迭代界 TEST；网格覆盖（锚点公式正确）待预印本审 **OPEN**（v0.3 c2/c3） | 预印本审定 |
+| 7.13b | 化秩三（`to_rank3`） | `t7.read` L89 → `q41_layers.to_rank3` L24：`q4.complete_basis` L8（L11 while）、`q4.lll_pairs` L40（L43 while，δ=1）、`q4.gso` L32、`selector7.safe_center` L77、`selector.nearby_lattice_preimage` L99、`selector.extend_relations` L122、`rank3.solve` L39 | **界 B3–B7（TEST）**：L27 外循环 ≤4 轮；**c5 = 引理 C5-E：L11 迭代 ≤ 2·bitlen(v₁)**；L19–25 高斯–约当 6×12 定长；`nearby_lattice_preimage` ≤5 次取整＋4 角；`extend_relations` ≤3 次尺寸约化；`rank3.solve` ≤6 列消元。c6 = `lll_pairs` | c5 位长线性（TEST）；c6 位长显式（PROOF）；其余常数 | **TEST**（c6 PROOF，Q075-A00 §1）；`sub.col_hnf` L64、`rank3.relation_basis` L13、`rank3.lll` L31 **静态不可达**，移出本行（TEST，§3.2） | Fraction 位成本另签（§3.5） |
+| 7.13c | 小跑者与安全中心 | `selector7.safe_center` L77（r≥2：`primitive_direction` L45、`small_runner_time` L63） | **界 B8–B9（TEST）**：c7 = `primitive_direction` ≤ C(6,r) ≤ 20 个列组，每组一次 r×r 消元；c8 = `small_runner_time` 候选时刻 ≤ 2·Σ_{s∈reduced} s ≤ 2(r+1)·isqrt((6−r)²·BOUNDS[r])，r=2 时 ≤ 462、r=3 时 ≤ **4,168**（BOUNDS 由 `determinant_bounds` L23 算出 = (1,17,378,30184,4621925,2038268925)） | 冻结常数（由 L90、L92 两断言保证；断言不成立即抛错，不进循环） | 迭代界 TEST；断言恒成立（c7/c8 覆盖）待预印本审 **OPEN** | 预印本审定 c7/c8 覆盖 |
+| 7.13d | 秩三层与格线（`layered`） | `t7.read` L95／L98 → `q41_layers.layered` L39（L51 层 product、L63 格线、L65–66 30 条件）、`centre_layer` L88 | 层数 = Π_{i=1..3} \|ints_open(box_range(a_i))\| ≤ Π_i ⌈(5/7)‖a_i‖₁⌉；每层格线 ≤ (5/7)‖b₂*‖₁／\|b₂*\|² ＋ 1；每线 30 个条件定长 | 逐输入精确计数式；**无对输入大小的先验界** | 观测全部 ≤ 计数式（定向 7 次调用，层表头最多 8）TEST；c10 **OPEN**（‖a_i‖₁ 缺以 v 的位长表示的界；`to_rank3` 不像 `selector7.select` L128 那样断言行列式 ≤ BOUNDS）；**c10 对 M2 运行路径：待 A00 接入验收后不再阻塞**（Q123-A00 §3；Q126 新调用图读时 C45 调用 0），C45 自身的证明与成本缺口留本条 | 给 ‖a_i‖₁ 或行列式的证明界，或在 `to_rank3` 路径上补等价断言（C45 自身条目） |
+| 7.13e | C45 内守卫不可达支 | `selector7.small_runner_time` L66–67（count = 6 → C45 五速 `selector.select` → `select_large`、`selector.safe_center`、`sub.normals`／`feasible_point`／`det`／`solve`、`pairs.det`）；`layered` 的 closed 模式（`closed`、`ints_closed`） | 无 | — | **TEST**（守卫论证）：count = 6 需 \|reduced\| = 5，而 L92 断言 \|reduced\| ≤ r+1，`to_rank3` 只在 r ≤ 3 调 `safe_center`（L27／L30），故 ≤4；`t7.read` 两处调 `layered` 都用缺省 mode="strict"。本件全部运行中这 10 个函数调用 0 次 | — |
+| 7.14 | 闭整数验收 | `d4cl7.ok` L18、`accept_strict` L87、`_cert` L334 | 6 行 | 冻结常数 | **PROOF**（Q062-A00 §1；Q106-A00 §1） | — |
+
+N=7：PROOF 3、TEST 12、OPEN 7、GAP 0。
+
+### 3.1 C45 调用图摘要（全表 `PT019-Q119-C45-CALLGRAPH.tsv`）
+
+- **读时可达（26）**：t7.read、certified_anchors、grid_time、phase_mask、exact_result；q41_layers.to_rank3、layered、centre_layer、box_range、ints_open、strict、frac；q4.complete_basis、lll_pairs、gso、proj、dot；selector.nearby_lattice_preimage（含嵌套 error_squared）、extend_relations、combination；selector7.safe_center、primitive_direction、small_runner_time；rank3.solve、rank3.gso。
+- **只在加载时（7＋8 个模块体）**：selector.small_table、selector.safe（small_table 的断言用）、selector.Selection、selector7.determinant_bounds、next_bound、selector7.Selection、t7.Result。
+- **守卫不可达（10）**：见 7.13e。
+- **静态不可达（31）**：pairs.int_kernel（含 colop／swap）、prim、good、fourth；q4.read、window、dist；q41_layers.pairsum；rank3.relation_basis、lll、setup、layers、section、vertices、readout、znorm、cross；selector7.select；sub.col_hnf（含 colop／swap）、integer_lift、sub_lattice、check、mother_layers、minors_gcd、gram、q4inv、znorm。
+
+### 3.2 不可达的论证（TEST）
+
+`static119.py` 对 8 个模块做 AST 闭包：解析本地定义、`import m`、`from m import f`、模块级别名（`dot = q4.dot`）、嵌套定义，以及以值传递的函数（Name／Attribute 读取）；`if __name__ == "__main__"` 块不计入加载期。从 `t7.read` 出发的闭包有 39 个函数，从 8 个模块体出发的闭包有 12 个节点，两者之外的 32 个定义在 C45 包内没有调用者链可达；其中 `selector7.Selection` 只是类体在加载时执行（定义数据类），从未实例化，表中记为加载期，余 31 个记为静态不可达。动态调用不能绕开这一点：cl7load v3.1 的内置表与 AST 闸拒绝 `getattr`／`eval`／`exec`／`globals`／`vars`／`compile` 和非白名单的下划线属性（cl7load L14–15、L82），且包外调用者只有 `CL7.c45_read`（L379）一处入口。动态插桩与静态闭包一致：31 个函数在全部 6 组运行中调用 0 次。
+
+### 3.3 插桩运行（`logs/`）
+
+| 运行 | 仪器 | C45 `t7.read` 调用 | 路由 |
+|---|---|---|---|
+| 自然 chain 45×8、46×8 | sys.monitoring PY_START（C45 代码对象精确计数；setprofile 版因墙钟超限中止，见卡 §4） | 0（输出与 Q111 逐行相同） | — |
+| 自然 edge 3/20 | sys.setprofile | 0 | — |
+| 自然 stress 2/300 | sys.setprofile | 0 | — |
+| 强制 500（seed 7／452／20000，与 Q111 c45force 同集） | setprofile＋局部 LINE 计数 | 500 | 全部 `read at rank 0` |
+| 定向 166（`dirsearch119.py` 种子 119、90 秒，另加等距 1..6） | 同上 | 166 | equal-spacing 1、grid-1274 40、grid-2197 27、grid-4459 40、rank 1 22、rank 2 18、rank-3 18 |
+
+### 3.4 签界与核对（TEST，自代码推出）
+
+| # | 位置 | 迭代界 | 证明要点 | 观测最大（表头命中，while = 迭代＋1） |
+|---|---|---|---|---|
+| B1 | t7 L83 | ≤1 轮 | `certified_anchors` 每个分支至多返回 1 元组；循环体必 return／raise | 1 |
+| B2 | t7 L22–29 | ≤ 6 × 2,229 次 | k 跑 1…⌊q/2⌋，q 取 5 个冻结锚点之一；`lru_cache` 只会更少 | L29：7 |
+| B3 | q41 L27 | ≤4 轮 | `range(4)` | 4 |
+| B4 | **q4 L11（c5）** | **≤ 2·bitlen(v₁)** | v 正且互异，y 恒非负；每轮主元 m_k = 非零最小值，其他项取模后 < m_k，故 m_{k+1} < m_k；上一主元在下一轮被 m_{k+1} 取模，余 m_k − m_{k+1} > 0（否则二者相等），所以 m_{k+2} ≤ m_k − m_{k+1} < m_k／2。由 m₀ = v₁ < 2^b 得迭代数 ≤ 2b | 强制：9（bitlen ≤14，界的比值 ≤0.444）；定向：6（比值 ≤0.800）；0 违例 |
+| B5 | selector L105–118 | ≤5 次取整＋4 角 | `count = len(lifts) ≤ 5`；2×2 角 product | 4 |
+| B6 | selector L130 | ≤3 | relations ≤3 | 3 |
+| B7 | rank3 L44–48 | ≤6 列 × ≤6 行 | 定维消元 | 每次调用表头累计 L44：7、L48：42 |
+| B8 | selector7 L48（c7） | ≤ C(6,r) ≤ 20 | `combinations(range(6), r)` | 20 |
+| B9 | selector7 L68–70（c8） | ≤ 2(r+1)·isqrt((6−r)²·BOUNDS[r]) ≤ 4,168 | L92：\|reduced\| ≤ r+1；L90：max u ≤ isqrt(…)；每速度 s 跑 s 个 index × 2 个端点 | L69：8 |
+| c6 | q4 L43 | 位长显式 | **PROOF**（Q075-A00 §1） | 强制 84；定向 47 |
+| B10 | q41 L51（c10 层） | **OPEN** | 只有逐输入计数式 Π\|ints_open(box_range(a_i))\| | 8（≤ 计数式，全部 rank-3 读出成立） |
+| B11 | q41 L63（c10 格线） | **OPEN** | 计数式 (5/7)‖b₂*‖₁／\|b₂*\|² ＋ 1 | 2 |
+
+### 3.5 未签的部分
+
+- c10（B10、B11）：缺 ‖a_i‖₁ 对输入位长的界。
+- 全部 C45 读时代码用 Fraction 精确运算，定维，但**位成本**（分子分母的位长增长）本件未签；属位长多项式类，待与 A49 位成本一并签。
+- 7.13 调用点 GAP 不变；强制集只覆盖 rank-0 路由，rank 1–3、layered、网格、等距只由定向 166 组覆盖，无自然链样本。
+
+## 4 · 共用行（A49 内部与加载器；A3–A5 本版改写）
+
+| ID | 分支 | 入口 file:function:line | 枚举／循环对象 | 界的类型 | 状态（出处） | 剩余义务 |
+|---|---|---|---|---|---|---|
+| A1 | finite | `selector.select` L182（补位 L189 ≤4）→ `short_input` L44、`finite_table` L39 | 冻结表 finite.json | 冻结有限表 | **PROOF**（Q070-A00 §4；Q051-A00 §1） | — |
+| A2 | rank4／rank3-Z14／middle-babai | `geometric` L153（L160、L167、L175） | HKZ、LLL、SVP 节点、egcd | a3 位长显式；a4 位长显式；a5、a6 冻结常数 | **PROOF**（Q084-A00 §1 a3；Q070-A00 §1 a4–a6）；本件 rank4 518、rank3-Z14 10、middle-babai 47＋91 次全部闭证书通过（TEST 旁证） | — |
+| A3 | low_relation：rank3／rank2／rank1 | `low_relation` L122 → `centre_grid` L85（L88 分母循环、L92 product、L94 列循环；调用 L135、L144、L146） | **签三数（TEST，§4.2）**：每次调用格点数 ≤ Σ_{d∈ds} d^k，k = len(base)：L135 k=3、ds=(2,6,4,12,11,10,9,8,7,5,3) → **6,083**；L144 k=2、同 ds → **649**；L146 k=2、ds=13..24 → **4,250**；每格点内层 L94 ≤ 5 列；L89 跳过只会更少 | 冻结常数式 | **TEST**（代码推导＋观测：L135 233 次调用最多 6,083、L144 195 次最多 649，0 违例；L146 0 次执行）；低层 egcd／image_basis 次数 PROOF（Q084-A00 §1，每次 select ≤ 24λ+8L+200、≤ 1512λ+7956） | A00 验收三数；L146 可达见证（或不可达证明） |
+| A4 | plane-middle | `geometric` L177 `reduced_plane` L115（`lll` L124）→ L178 断言 D ≤ MIDDLE_BOUNDS[Z] → `plane_time` L106 → `poly45.rule` L42（`polygons` L27、`clip` L10、`egcd` L6／while L8） | 标签 c_i（引理 LB）、前缀候选 T、满标签 N₅、clip ≤ 2T；egcd；二维 LLL | 候选／多边形：只依赖 D 的常数（L178 断言）；egcd、LLL：对 L 线性；位成本未签 | 算术次数 **TEST**（§4.2：Q087-A02-v2-FIX1 §1–3 PROOF 候选＋Q091 PASS，Hesper 对 v2 代码逐行核、91 次 polygons 观测 0 违例）；位成本 **OPEN**；自然 rule 命中 0 **GAP**（Q113-A00 §3） | 位成本显式界；可达自然见证或不可达证明 |
+| A5 | plane-low | `low_relation` L143 `reduced_plane` → L150 → `plane_time` | 同 A4；D ≤ 470,084（Q075） | 同 A4（D 界是定理，代码不断言） | D 与包络 PROOF（Q075-A00 §2）；算术次数 **TEST**（同 A4，T ≤ 2,751,201,114）；位成本 **OPEN**；长 plane-low **GAP**（Q110-A00 §2、Q113-A00 §3；本件 70/70 长平面输入仍转 rank1） | 同 A4；长样本见证或不可达证明 |
+| L | 加载器 | cl7load v3.1 `CL7` L343、`_cert` L334 | 包 SHA、AST 闸 | 冻结常数 | 限域工程验收（Q084-A00 §2）；内省完备性 **GAP** | 另验内省路径 |
+
+共用：PROOF 2、TEST 1、OPEN 0、GAP 3。
+
+### 4.1 A49 调用图摘要（全表 `PT019-Q122-A49-CALLGRAPH.tsv`）
+
+- **自然链到达（29）**：selector.select、short_input、finite_table、safe、geometric、low_relation、first_center、centred、centre_grid、time_at、reduced_plane；lattice.dot、sub、combo、identity、egcd、bezout、affine_integer、kernel、gso、project、image_basis、lll、shortest_coeff（含嵌套 visit）、hkz、dual、nearest、lift_projection。
+- **只由长输入／定向输入到达（7）**：selector.plane_time；lattice.coordinates；poly45.rule、polygons、clip、egcd、area2。
+- **加载期**：3 个模块体；数据类 `Selection`（生成的 `__init__` 每次返回时调用）。
+- **静态不可达（1）**：selector.main（只在 `if __name__ == '__main__'`）。cl7load 的 AST 闸与内置表禁用动态绕路（同 v0.5 §3.2），包外入口只有 `CL7.a49_select`。
+- **行级未执行**：`low_relation` L146（`centre_grid([p,q],range(13,25))`），全部 1,585 个 A49 输入中 0 次。
+
+### 4.2 签界与核对（TEST）
+
+| # | 位置 | 界 | 证明要点 | 观测 |
+|---|---|---|---|---|
+| G1 | selector L135 | 格点 ≤ 6,083／次 | normals=[z,z2] 线性无关（z2 = lifts[0] − round(·)z，lifts[0] 在模 z 的像非零）；`affine_integer` 对每个非零权行删一列基（L68），故 `kernel` 给 5−2 = 3 行，`lll` 不改行数；L92 每个未跳过的 d 枚举 d³ 点；Σd³ = 8+216+64+1,728+1,331+1,000+729+512+343+125+27 = 6,083 | 233 次，最多 6,083 |
+| G2 | selector L144 | 格点 ≤ 649／次 | 基 [p,q] 两行；Σd² = 4+36+16+144+121+100+81+64+49+25+9 = 649 | 195 次，最多 649 |
+| G3 | selector L146 | 格点 ≤ 4,250／次 | 同上，Σ_{d=13}^{24} d² = 4,900 − 650 = 4,250 | **0 次执行** |
+| G4 | selector L94 | ≤ 5／格点 | cols = zip(*base)，5 个坐标 | 每次调用累计 ≤ 11,325 表头 |
+| P1 | poly45 L33–36 | 每坐标恰 c_i = |p_i|+|q_i| 个标签 | 引理 LB（Q087-A02-v2-FIX1 §1.1，PROOF 候选） | 91/91 次 polygons 独立重算 lo..hi 与 c_i 相等 |
+| P2 | poly45 L37 | T ≤ min(Σ_i Π_{j≤i} c_j, (2S³+6S²+12S)/3)；clip ≤ 2T；N₅ ≤ min(Πc_i, 2S²+4S+4) | 引理 ARR v2（同件 §1.3）；S ≤ √5((2D)^{1/4}+√(D+1/4))，对 `lll` δ=3/4 的二维约化基成立（‖p‖⁴ ≤ 2D、‖q‖² ≤ D/‖p‖² + ‖p‖²/4） | 91 次：T 最多 425、N₅ 最多 34，0 违例；S 不超过包络 |
+| P3 | 数值总界 | plane-middle 最坏 Z=7：T ≤ 3,634,866、clip ≤ 7,269,732；plane-low：T ≤ 2,751,201,114、clip ≤ 5,502,402,228、rule 扫描 ≤ 5,145,634 | 同件 §3.3 表；plane-middle 的 D 界由 L178 断言保证，plane-low 的 D 界引 Q075-A00 §2 | — |
+| P4 | poly45 L8（egcd） | 除法步 ≤ 2·bitlen(max(|a|,|b|)) + 3 | 余数与除数同号，|r_{k+2}| < |r_k|/2（同件 §4.3 口径） | 91 次：最多 9,996 步（界 13,884，比值 ≤ 0.72），0 违例 |
+| P5 | lattice L124（`reduced_plane` 的二维 `lll`） | 轮数 ≤ log_{4/3}(‖rows[0]‖²) + 1 ≤ (2B + log₂5)/log₂(4/3) + 1 | 整数行；每次交换后 ‖b₁‖² 乘以 < 3/4（Lovász 失败），‖b₁‖² ≥ 1；二维时每轮要么结束要么交换 | 二维 `lll` 1,039 次（自然重放 507＋长输入 532）：0 违例，比值 ≤ 0.149；最长输入（6,942 位）5,001 轮 |
+| — | 位成本 | **OPEN** | 顶点、X、t 的位长界已有（同件 §4.1–4.2：δ(X) ≤ 2(|a|+|b|)Λ³，log₂δ(X) ≤ log₂‖U‖₂ + 57），但 Fraction 每步约分（gcd）在 O(L) 位数上的总位操作数未给显式界；Q090-A00 §1 已撤「位成本对 log‖U‖ 线性」 | — |
+
+### 4.3 运行（`logs/`）
+
+| 运行 | 仪器 | A49 调用 | 分支 |
+|---|---|---|---|
+| CL6 sample 49×12、signed 49×12、edge 2/20（chain6_v6，A49 = poly45 v2） | sys.monitoring PY_START（A49 代码对象逐次精确计数） | 55＋56＋144 | rank2／rank3；finite／middle-babai／rank1 |
+| CL7 chain 45×8、edge 3/20、stress 2/300（Q111 cl7bind） | 同上 | 70＋3,173＋900 | finite／middle-babai／rank1／rank2／rank3 |
+| 自然输入重放（去重 670，含 Q109 run/out 四件） | COVERAGE LINE（局部）＋帧参数 | 670 | finite 489、middle-babai 47、rank1 85、rank2 22、rank3 27 |
+| 长输入（Q090 斐波那契 56、plane-low 35、pllong 70） | 同上 | 161 | plane-middle 56、plane-low 35、rank1 70 |
+| 定向随机 150 秒（种子 122） | 同上 | 754 | finite 108、middle-babai 91、rank1 5、rank2 16、rank3 6、rank3-Z14 10、rank4 518 |
+
+全部 1,585 次重放读出的闭整数证书 6·min ≥ D 成立。
+
+### 4.4 ZR／kernel 调用图摘要（全表 `PT019-Q124-ZRK-CALLGRAPH.tsv`）
+
+- **范围**：CL6 = 冻结 `q109/run/frozen/q052`（m2_first ef21a943…、zrd4 175ab6d4…、chain6 53a9bfe5…、umn e1e0daeb…、src/tfn_sr 548ef333…、src/b14 45e0ceb3…）＋ f5int 8ac56bce…；CL7 = 冻结 `q029/q099/frozen/q058`（同名四件 SHA 与 q052 相同，另 g7 da32a0a3…、g1 e6ade9a2…、chain7 2b0233ad…、d4 38de71e0…、src 同）＋ f5int。入口 = 测试链文件（`chain6_v6.py`；`g2cl7`／`threefcl7`／`d4cl7`／`cl7bind`）里引用到的全部范围内函数，加 cl7load L386 的 `F5int`。
+- **CL6 自然到达（39）**：m2_first.entry、d_all_fail、mu、lifts、basis_rows、int_kernel、rank_exact、lr2sq_time、ok_closed、sgn；zrd4.relation_basis、lll、lagrange、gso、gram_dets、is_lll、n2、failure_ok；chain6.dot；umn.construct、det；tfn_sr.fold、has_relation（含嵌套 sums）、k_sharp、r_bound、s_bound、sin_up；f5int.F5int、F3、S3、U3、v5、alpha_step、ok、dist、Nof、deg、in_arc。
+- **CL7 自然到达（30）**：g7.entry、d_fails_all、lifts、in_V、rank、basis_rows、int_kernel；g1.relation_basis5；m2_first.int_kernel、rank_exact；zrd4.relation_basis、lll、lagrange、gso、gram_dets、is_lll、n2；chain6.zr_readout、solve、ext_unit、dot；umn.construct、det；tfn_sr.fold、has_relation、sums、k_sharp、r_bound、s_bound、sin_up。
+- **静态不可达**：CL6 58、CL7 90（各模块的 mode_*／sample／main、`zrd4.chain_noscan` 本身、`m2_first.witness`、b14 全部、chain6 自带的 chain／certify2／umn_r 等），全部运行 0 次，与 AST 闭包一致；CL6 链用自己的 `zr_readout`／`solve`／`ext_unit`（AST 与冻结 chain6 同名函数相同）。
+- **行级**：`m2_first.int_kernel` L138（空行 break）自然 0 次，定向（相关行）到达；其余目标函数各行自然全到。
+
+### 4.5 签界与核对（TEST，自代码推出）
+
+| # | 位置 | 界 | 证明要点 | 观测（自然／定向） |
+|---|---|---|---|---|
+| K1 | m2_first L135（g7 L87 同） | 第 r 行 while 轮数 T ≤ max(1, 2·bitlen(m₁))，m₁ = 进入该行时 cols ≥ pc 的最小非零 \|A[r][c]\| | ① Python `//` 取下整：余数与除数同号且 \|余\| < \|主元\|；② 第 1 轮后该行各非零元与主元同号，此后各轮同号；③ 未完成则下一轮主元 m_{k+1} < m_k；④ 第 k+1 轮旧主元 m_k 被 m_{k+1} 取模：余非零时 m_{k+2} ≤ m_k − m_{k+1} 且 < m_{k+1}，余为零时 m_{k+1} ≤ m_k/2；两者都给 m_{k+2} < m_k/2（k ≥ 1）；⑤ m_T ≥ 1 ⇒ T ≤ 2·bitlen(m₁)；空行只在第 1 轮 break | 每行逐轮核 ③④⑤：单行 5,866／12,954、多行 160／4,318 次调用，0 违例；最多 T 19／299（斐波那契输入），比值 ≤ 0.75 |
+| K2 | 单行调用（zrd4 L74、g1 L28、C3 L152／g2cl7 L106、umn_r L254／g2cl7 L65） | T ≤ 2·bitlen(min 非零 \|x_c\|)；每轮 ≤ m−1 次整除、≤ (m−1)(m+1) 次乘减 | K1 取 r = 1（第 1 行未被改写） | 同上 |
+| K3 | 多行调用（chain6_v6 L518／L524、g2cl7 L133） | **OPEN** | 第 r ≥ 2 行的 m₁⁽ʳ⁾ 是改写后的元；缺 A·U 中间元位长的显式界。int_kernel 不是 Bareiss（无分数、无整除消去），是整数幺模列变换（逐行 Euclid） | 位长增长（输出 − 输入）：自然 ≤ 5 位；定向 m2_first ≤ 62、g7 ≤ 82 位（输入 ≤ 21 位）；单行自然／定向 ≤ 1 位 |
+| LG1 | zrd4 L64（`lagrange`） | T ≤ 2·log₃ S₀ + 2，S₀ = min(‖b₁‖², ‖b₂‖²) | 第 i ≥ 2 轮：b₂ = a（上一轮 b₁），b₁ = b 已对 a 尺寸约化，\|⟨a,b⟩\| ≤ ‖a‖²/2；c = a − q b。q = 0 ⇒ c = a 不换；\|q\| = 1 ⇒ ‖c‖² = ‖a‖² − 2\|⟨a,b⟩\| + ‖b‖² ≥ ‖b‖² 不换；\|q\| ≥ 2 ⇒ \|μ\| ≥ 3/2，‖a‖² − ‖c‖² ≥ 2‖b‖² > 2‖c‖²，故换时 ‖c‖² < ‖a‖²/3。于是 S_j < S_{j−2}/3（j ≥ 2），整数 S ≥ 1 | 逐轮核 3S_j < S_{j−2}：自然 771、定向 7,161 次，0 违例；最多 T 6／149，比值 ≤ 0.50／0.41 |
+| Z1 | chain6 L169（chain6_v6 L316 同，AST 相等） | 陪集恰 2^(r−1)（r = 3、4、5 → 4、8、16；zr_stress r = 2 → 2）；每陪集候选 \|cand\| ≤ 1 + 2·C(r,2) + r = r²+1 | `product` 对 len(Mrel) 个二元组，len(Mrel) = r−1 由 zrd4 L80／g1 L31 的秩断言保证（且 floor z ≠ floor z + 1，各组互异）；cand 来自 L180–186 三类 | 逐次核：自然 2,917、定向 2,159 次，陪集数全部相等；cand 最多 5／10／17／26，恰顶界 |
+| V1 | f5int L14–17（`v5`） | 轮数 = v₅(x) ≤ log₅ x；每次 F5int ≤ 1 次 v5 | 调用点 F3 L40、U3 L53 的 x = (5 的倍数)/5 ≥ 1（F5int L83 断言全非零）；x = 0 不可达；F5int 各分支至多经一次 F3 的 D5 = 1 支或一次 U3 | 自然 858、定向 2,813 次 0 违例；v₅ 最多 1／301 |
+| L1 | zrd4 L46（`lll`） | 交换 ≤ log_{4/3} Φ₀（引 Q054-A00 PROOF 的势函数）；while 轮数 ≤ 2·交换 + n − 1 | 每轮 k+1 或交换（k 至多减 1） | 自然 1,048、定向 5,791 次 0 违例 |
+| C1 | CL6 C3 绑定 | 本地 C3 L489–495 ≡ 冻结 L149–155（前提 L146 成立） | b1 = 冻结 `relation_basis` 的 R[0]，是饱和格基向量 ⇒ gcd = 1 ⇒ c = b1；L493–495 与 L152–154 同式（n = 5 = range(5)）；`solve` AST 相同；L498 与 L155 同断言；本地只多诊断。差别：本地不断言 L146（只记录），冻结断言 | 每次降秩在同一帧执行冻结段原文：58/58 同 A、x、r；L146 58/58；c = b1 58/58 |
+
+位成本：ZR 读出、LLL、Lagrange 都用 Fraction 精确运算，次数界如上，位操作总数未签（同 A4／A5 口径）。`ext_unit`（ZR 收尾的迭代 Euclid）不在本件目标内，未签。
+
+### 4.6 运行（`logs/`）
+
+| 运行 | 仪器 | 主要计数 |
+|---|---|---|
+| CL6 sample 49×12、signed 49×12、edge 2/20、zr 7/400 | sys.monitoring：范围内具名函数 PY_START 逐次计数；目标函数局部 LINE＋PY_RETURN | 输出与 Q122／Q109 逐行相同；int_kernel 4,060、lagrange 447、lll 424、v5 858、F5int 2,182、zr_readout 1,969、C3 降秩 58 |
+| CL7 chain 45×8、stress 2/300、edge 3/20 | 同上 | 输出与 Q122 逐行相同；m2_first.int_kernel 1,942、g7.int_kernel 24、lagrange 324、lll 624、chain6.zr_readout 948（r3 324、r4 316、r5 308） |
+| 定向 240 秒（种子 124，直调冻结 q058 函数与 f5int） | 同上 | 单行核（含斐波那契、混号、零元）、多行核（含相关行）、Lagrange（含斐波那契近平行对）、relation_basis r = 3／4／5、zr_readout r = 3／4／5、v5（5^k，k ≤ 300）、F5int 各分支（m0、m2、m3、U3-2+1／T0／T1／T2）|
+
+## 5 · 阻塞项（按 Q116-A00 §4 的推进顺序）
+
+1. **7.12**：R7 已接入 cl7chain_v2（Q126 回归 TEST），待 A00 接入验收。
+2. **C45**：L25 运行时兜底已在 cl7chain_v2 拆除，新调用图读时 C45 调用 0（TEST）；接入验收后 7.13 及子行移出现行路径，c10 不再阻塞运行路径。c10 层数与格线（7.13d）、7.13a／7.13c 覆盖、位成本作为 C45 自身缺口保留。
+3. **A49**：A3 三数已签 TEST（待 A00 验收；L146 无见证）；A4／A5 算术次数 TEST、位成本 OPEN；自然 rule 与长 plane-low 两个 GAP。下一步 ZR／kernel。
+4. **ZR／kernel**（本版）：Lagrange、陪集数、v5、单行核、C3 绑定已签 TEST（待 A00 验收）；多行 int_kernel 位长增长 OPEN（6.0c、7.0c）；Fraction 位成本未签。
+5. **实现改动（已裁定、待落实）**：CL6 改调冻结 C3（6.7；本版已给逐行等价＋回归，A00 可改认此为绑定）；CL6／CL7 单删（6.2、7.3）；写 `dispatch7`（7.0c–7.3）。
+6. A00 验收冻结常数盒登记（6.0a–c、7.0a–b）。
+
+## 6 · 状态计数
+
+| 段 | PROOF | TEST | OPEN | GAP | 合计 |
+|---|---|---|---|---|---|
+| N=6 | 4 | 7 | 2 | 0 | 13 |
+| N=7 | 3 | 12 | 7 | 0 | 22 |
+| 共用 | 2 | 1 | 0 | 3 | 6 |
+| **合计** | **9** | **20** | **9** | **3** | **41** |
+
+对 v0.7（PROOF 9、TEST 18、OPEN 10、GAP 4）：OPEN → TEST 1 行（7.12）、GAP → TEST 1 行（7.13），均待 A00 接入验收。v0.7 原注：对 v0.6（PROOF 9、TEST 11、OPEN 17、GAP 4）：OPEN → TEST 7 行（6.4、6.5、6.6、6.7、7.7、7.8、7.9）。6.0c、7.0c 仍 OPEN；A4、A5 仍按最弱项记 GAP。
+
+终端公式（TF）OPEN · 关网（WEB OFF）· 不上墙、不改台账

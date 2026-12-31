@@ -1,0 +1,5 @@
+'GridBridge.face_half' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GridBridge.attach' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GridBridge.family_third' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GridBridge.family_attach' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GridBridge.embedded' depends on axioms: [propext, Quot.sound]

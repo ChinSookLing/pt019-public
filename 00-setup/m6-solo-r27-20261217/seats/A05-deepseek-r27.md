@@ -1,0 +1,3 @@
+# A05 DeepSeek R27 (chat https://chat.deepseek.com/a/chat/s/e11160bb-b841-408f-8eb7-07dbe354f82c)
+Per-item: §1 OK; §2 OK; §3 core OK, wording GAP (lcm(h..mh) multiple gives N=12q+2, not all N=6j+2; the 6j+2 family holds since 6|x suffices); §4 OK, no missing pure-isolated family; §5 sufficient (closed safety) OK, cannot be strengthened to strict/positive-length in general (example N=3, V=(4,8), x=2: 5/12 safe but isolated); §5.1 prime family OK. Overall: no mathematical counterexample; one wording fix in §3.
+Full verbatim reply retained in browser result (get_browser_result) — see Hesper notes.

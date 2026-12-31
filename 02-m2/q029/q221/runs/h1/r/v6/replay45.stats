@@ -1,0 +1,51 @@
+{
+ "kind": "replay",
+ "argv": [
+  "replay",
+  "replay45",
+  "/tmp/pt019a/02-m2/q029/q126/logs/chain45.out",
+  "all"
+ ],
+ "wall_s": 23.7,
+ "result": {
+  "replayed": 24,
+  "identical_lines": 5
+ },
+ "status": {
+  "ok": 24
+ },
+ "closed": 24,
+ "eq": 19,
+ "by_dim_how": {
+  "3/table": 4,
+  "3/LR2-SQ": 3,
+  "3/ZR3": 1,
+  "2/table": 7,
+  "2/ZR3": 1,
+  "1/table": 8
+ },
+ "reduce12_per_input": {},
+ "calls": {
+  "certify.calls": 22,
+  "certify.eq": 19,
+  "certify.route.LR2-SQ": 3,
+  "certify.route.table": 19,
+  "chain_zr.calls": 24,
+  "r7.calls": 19,
+  "r7.closed": 19,
+  "r7.eq": 19,
+  "r7.ok": 19
+ },
+ "exc": {},
+ "dom_checks": {
+  "certify": 22,
+  "chain_zr": 24,
+  "dispatch7": 24
+ },
+ "R12CALLS_drop": {},
+ "plane7_sha": "6f9d792d68e634c9c48a4bc64dbd31316f45a1d3fef5342e4cbe4b6011034c1c",
+ "families": 0,
+ "prep_s_total": 0,
+ "prep_s_max": 0,
+ "r7_rows": 19
+}

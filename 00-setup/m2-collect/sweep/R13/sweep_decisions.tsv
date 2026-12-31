@@ -1,0 +1,8 @@
+id	code	evidence	limits
+S059	T	Q227 §4; Q228 §3; CP02 reindex	Q223 raw five missing
+S060	T	Q224 two archived runs, integer checks	historical timings, not full replay
+S061	T	Q227 §2; 1791+61	limited acceptance; finite test
+S062	T	Q229 11/11 local replay	adapter-only setup
+S063	T	Q230 10 tables exact; 2060 zero violations	global width binding GAP
+S064	T	Q234; k231/k233 exact; 63 coefficients	explicit full-chain costs OPEN
+S065	T	Q247 D1/D2 receipt sums; k233	Q236-S3 raw package not received

@@ -1,0 +1,32 @@
+TEST 1 PASS
+TEST 2 PASS
+Lean (version 4.16.0, aarch64-unknown-linux-gnu, commit 128a1e6b0a82, Release)
+TEST Lean Chain 11
+TEST Lean Z 16
+TEST Lean Rank 4
+TEST Lean Slot 4
+TEST Lean Tick 1
+TEST Lean Count 6
+TEST Lean Direct 7
+TEST Lean Profile 3
+TEST Lean Route 4
+TEST Lean High 5
+TEST Lean Extend 5
+TEST Lean Exit 6
+PASS: 27 inherited and 45 additional public theorems. The full Z statement remains open.
+TEST 1 PASS
+TEST 2 PASS
+Lean (version 4.16.0, aarch64-unknown-linux-gnu, commit 128a1e6b0a82, Release)
+TEST Lean Chain 11
+TEST Lean Z 16
+TEST Lean Rank 4
+TEST Lean Slot 4
+TEST Lean Tick 1
+TEST Lean Count 6
+TEST Lean Direct 7
+TEST Lean Profile 3
+TEST Lean Route 4
+TEST Lean High 5
+TEST Lean Extend 5
+TEST Lean Exit 6
+PASS: 27 inherited and 45 additional public theorems. The full Z statement remains open.

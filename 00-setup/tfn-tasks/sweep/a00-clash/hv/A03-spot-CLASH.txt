@@ -1,0 +1,10 @@
+sec5 wins [68, 80] strict [68, 80] 2x strict True
+sec5 wins [] strict [] 2x strict True
+ineq (7)(8) r 50..3000 bad [] 0
+F formula OK r 6..59
+lemma3.1 checked 53204 viol 0
+sec7 5 True 1
+sec7 6 True 1
+sec7 7 True 1
+sec7 8 True 1
+sec6 N=48 strict wins 10 has (r-1) True

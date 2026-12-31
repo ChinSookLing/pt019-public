@@ -1,0 +1,5 @@
+PT019-SWEEP-BOTH-A00.md: OK
+check.py: OK
+replay.sh: OK
+test.out: OK
+SWEEP-BOTH TEST OK x2

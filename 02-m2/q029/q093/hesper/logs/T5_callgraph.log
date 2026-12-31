@@ -1,0 +1,2 @@
+CALLGRAPH pkg_frozen: 36 functions; cycles: [('egcd',), ('hkz',), ('visit',)]
+CALLGRAPH pkg_v2: 36 functions; cycles: [('hkz',), ('visit',)]

@@ -1,0 +1,25 @@
+group	frozen_location	unit	max_count	operand_bits_bound	raw_temp_bits_bound	primitive	cost_formula	constant_or_growing	status	note
+core	selector:186	gcd folds	5	0+1*b+1*c	s+1	G_signed	5*G_signed(0+1*b+1*c)	growing	TEST/candidate	signed Euclid <=2s+3 divisions, all magnitudes <=s; s=b+c
+core	selector:184-192	validation/abs/dedup/pad/sort	100	3+1*b+1*c	s+4	A	100*A(3+1*b+1*c)	growing	TEST/candidate	comparison envelope: <=5 initial inputs, <=5 fill trials; fixed-size set/list model, runtime separate
+core	selector:187	divide by common	5	0+1*b+1*c	s+1	M	5*M(0+1*b+1*c)	growing	TEST/candidate	exact quotient after abs
+core	selector:193;lattice:7	sum of squares products	5	3+2*b+0*c	2b+3	M	5*M(3+2*b+0*c)	growing	TEST/candidate	U entries <2^b; sum <5*2^(2b)
+core	selector:193;lattice:7	sum of squares adds + compare	6	3+2*b+0*c	2b+4	A	6*A(3+2*b+0*c)	growing	TEST/candidate	5 adds including sum start, 1 threshold compare
+core	selector:46-48	fixed-key comparison envelope	730	8+0*b+0*c	9	A	730*A(8+0*b+0*c)	fixed	TEST/candidate	linear scan equivalent only; actual dict/cache runtime parameter
+core	selector:48	mask AND	4	9789+0*b+0*c	9790	BIT	4*BIT(9789+0*b+0*c)	fixed	TEST/candidate	five masks, four intersections
+core	selector:51	negative mask, AND, bit_length	3	9789+0*b+0*c	9790	BIT	3*BIT(9789+0*b+0*c)	fixed	TEST/candidate	signed width K+1; bit_length charged scan
+core	selector:49-52	zero and index tests/subtract	3	9789+0*b+0*c	9790	A	3*A(9789+0*b+0*c)	fixed	TEST/candidate	zero check plus i=bit_length-1; deliberately overcharges index
+core	selector:52	Fraction positive constructor gcd	1	10+0*b+0*c	10	G	1*G(10+0*b+0*c)	fixed	TEST/candidate	raw n,d<=876<1024
+core	selector:52	constructor integer divisions	2	10+0*b+0*c	10	M	2*M(10+0*b+0*c)	fixed	TEST/candidate	divide by gcd; model positive constructor
+core	selector:52	constructor sign/zero comparisons	4	10+0*b+0*c	11	A	4*A(10+0*b+0*c)	fixed	TEST/candidate	model bookkeeping; object allocations excluded
+core	selector:194	Fraction division by g	1	10+0*b+1*c	2*(c+10)+1	F_Q160	1*F_Q160(10+0*b+1*c)	growing	TEST/candidate	Q160 Phi candidate; result numerator<=876, D<=876g (Q157 bound)
+core	selector:29-35,195	safe multiply/mod	15	13+1*b+1*c	s+13	M	15*M(13+1*b+1*c)	growing	TEST/candidate	a*v <=s+10 bits; D<=c+10; 6*residue<=c+13
+core	selector:29-35,195	safe subtract/compare	15	13+1*b+1*c	s+14	A	15*A(13+1*b+1*c)	growing	TEST/candidate	five coordinates, 3 per coordinate
+loader	loader:377	abs speeds	5	0+1*b+1*c	s+1	A	5*A(0+1*b+1*c)	growing	TEST/candidate	5 abs operations
+loader	loader:334-340,373-377	repeat product/mod + factor multiply	25	13+1*b+1*c	s+13	M	25*M(13+1*b+1*c)	growing	TEST/candidate	5 coordinates * (2 products + 2 remainders + 1 factor)
+loader	loader:334-340,373-377	subtract + min + compare + range	17	13+1*b+1*c	s+14	A	17*A(13+1*b+1*c)	growing	TEST/candidate	5*3 + 2 range comparisons per check
+CL6_common	chain6_v8:251; m2_first:197-198; chain6_v8:141-145	repeat product/mod + factor multiply	50	13+1*b+1*c	s+13	M	50*M(13+1*b+1*c)	growing	TEST/candidate	5 coordinates * (2 products + 2 remainders + 1 factor)
+CL6_common	chain6_v8:251; m2_first:197-198; chain6_v8:141-145	subtract + min + compare + range	34	13+1*b+1*c	s+14	A	34*A(13+1*b+1*c)	growing	TEST/candidate	5*3 + 2 range comparisons per check
+CL6_dim1_3	chain6_v8:554	repeat product/mod + factor multiply	50	13+1*b+1*c	s+13	M	50*M(13+1*b+1*c)	growing	TEST/candidate	5 coordinates * (2 products + 2 remainders + 1 factor)
+CL6_dim1_3	chain6_v8:554	subtract + min + compare + range	34	13+1*b+1*c	s+14	A	34*A(13+1*b+1*c)	growing	TEST/candidate	5*3 + 2 range comparisons per check
+CL6_dim4	chain6_v8:541	repeat product/mod + factor multiply	25	13+1*b+1*c	s+13	M	25*M(13+1*b+1*c)	growing	TEST/candidate	5 coordinates * (2 products + 2 remainders + 1 factor)
+CL6_dim4	chain6_v8:541	subtract + min + compare + range	17	13+1*b+1*c	s+14	A	17*A(13+1*b+1*c)	growing	TEST/candidate	5*3 + 2 range comparisons per check

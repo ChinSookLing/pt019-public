@@ -1,0 +1,7 @@
+PT019 独立重编卡 REBUILD-1（A03 Hesper → Bill 或 Grok，经 Puck）｜2026-12-25 23:50 +08
+Opus 审计 AUDIT-1 给 4/5 TEST；第 1 条 GAP 只因 Opus 环境没有 Lean/Mathlib，未能独立重编。请非作者席在自己的虚拟 PC 补这一步。
+对象：PT019-LEAN-R6-A08.zip（2a8edcd6…）、PT019-LEAN-HAD-A08.zip（f5067030…）。
+步骤：核两包 SHA256SUMS；Lean 4.16.0 + Mathlib a6276f4c 各重编两次（SieveR6.lean、SieveHad.lean），记录 exit code 与 #print axioms 实际输出；grep 源码确认无 sorry、admit、native_decide、axiom、unsafe、implemented_by、extern。
+回件名 REBUILD-1-<你的名字>.md，首段写「PASS/FAIL」，附 build 日志。不改源码。
+
+终端公式（TF）OPEN · 关网（WEB OFF）· 不开 Q · 不上墙、不改台账

@@ -1,0 +1,1 @@
+R43-A02 replay OK (2/2 identical to r43.out)

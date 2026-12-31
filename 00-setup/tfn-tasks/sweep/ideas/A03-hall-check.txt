@@ -1,0 +1,15 @@
+k 3
+  j 0 left blockers [] right blockers [7] both []
+  j 1 left blockers [5, 13] right blockers [11] both []
+k 9
+  j 0 left blockers [11] right blockers [5, 13] both []
+  j 1 left blockers [7] right blockers [] both []
+k 15
+  j 0 left blockers [5, 13] right blockers [11] both []
+  j 1 left blockers [] right blockers [7] both []
+k 21
+  j 0 left blockers [7] right blockers [] both []
+  j 1 left blockers [11] right blockers [5, 13] both []
+[2, 4, 6, 7, 9, 10, 12, 24] |Λ0| 6 |Λ*| (every shifted end blocked, all q≤N/2) 2 [5, 19]
+[1, 2, 3, 4, 5, 6, 7, 8] |Λ0| 4 |Λ*| (every shifted end blocked, all q≤N/2) 0 []
+[1, 4, 5, 6, 7, 11, 13, 24] |Λ0| 4 |Λ*| (every shifted end blocked, all q≤N/2) 0 []

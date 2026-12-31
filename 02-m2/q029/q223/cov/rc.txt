@@ -1,0 +1,10 @@
+edge rc=0 wall=11s
+zr7 rc=0 wall=21s
+e0 rc=0 wall=32s
+zr8 rc=0 wall=183s
+chain6diag rc=0 wall=443s
+chain6noenv rc=0 wall=444s
+chain6 rc=0 wall=445s
+chain6s rc=0 wall=445s
+chain6b rc=0 wall=478s
+DONE

@@ -1,0 +1,167 @@
+SHA	chain6_v6	OK	/workspace/work/pt019/q109/run/chain6_v6.py
+SHA	m2_first	OK	/workspace/work/pt019/q109/run/frozen/q052/m2_first.py
+SHA	zrd4	OK	/workspace/work/pt019/q109/run/frozen/q052/zrd4.py
+SHA	chain6	OK	/workspace/work/pt019/q109/run/frozen/q052/chain6.py
+SHA	cl7load	OK	/workspace/work/pt019/q109/run/cl7/cl7load.py
+SHA	f5int	OK	/workspace/work/pt019/q109/run/ext/f5int/PT008-TFN-F5-INT-v1.0/F5INT/f5int.py
+SHA	selector	OK	/workspace/work/pt019/q109/run/ext/a49v2/selector.py
+SHA	poly45v2	OK	/workspace/work/pt019/q109/run/ext/a49v2/poly45.py
+SHA	g2cl7	OK	/tmp/pt019a/02-m2/q029/q111/cl7chain/g2cl7.py
+SHA	threefcl7	OK	/tmp/pt019a/02-m2/q029/q111/cl7chain/threefcl7.py
+SHA	d4cl7	OK	/tmp/pt019a/02-m2/q029/q111/cl7chain/d4cl7.py
+SHA	cl7bind	OK	/tmp/pt019a/02-m2/q029/q111/cl7chain/cl7bind.py
+SHA	g7	OK	/workspace/work/pt019/q029/q099/frozen/q058/g7.py
+SHA	g1	OK	/workspace/work/pt019/q029/q099/frozen/q058/g1.py
+SHA	zrd4_58	OK	/workspace/work/pt019/q029/q099/frozen/q058/zrd4.py
+SHA	chain6_58	OK	/workspace/work/pt019/q029/q099/frozen/q058/chain6.py
+SHA	t7	OK	/workspace/work/pt019/q109/run/ext/c45/reader/t7.py
+SHA	q41_layers	OK	/workspace/work/pt019/q109/run/ext/c45/reader/q41_layers.py
+SHA	q4	OK	/workspace/work/pt019/q109/run/ext/c45/reader/q4.py
+SHA	rank3	OK	/workspace/work/pt019/q109/run/ext/c45/reader/rank3.py
+SHA	selector7	OK	/workspace/work/pt019/q109/run/ext/c45/reader/selector7.py
+SHA	sub	OK	/workspace/work/pt019/q109/run/ext/c45/reader/sub.py
+LINE	chain6_v6:507	OK	'def handle(u, cl):'
+LINE	chain6_v6:509	OK	"if d == 0: raise AssertionError('E0(6) violated: %s' % u)"
+LINE	chain6_v6:513	OK	'assert sum(v * v for v in u) // (g * g) <= K1BOUND ** 4                   # K1(6): ||g||_2 <= 634^2'
+LINE	chain6_v6:516	OK	'for drop in range(4):'
+LINE	chain6_v6:457	OK	'def chain(u, A, x, log):'
+LINE	chain6_v6:462	OK	'def _chain(u, A, x, log):'
+LINE	chain6_v6:236	OK	'def umn_r(A):'
+LINE	chain6_v6:256	OK	'for tau in range(0, 5 * (r - 2) + 1):'
+LINE	chain6_v6:187	OK	'def f5_time(v, site):'
+LINE	chain6_v6:204	OK	'def f5_adapt(v):'
+LINE	chain6_v6:284	OK	'def relation_basis(x):'
+LINE	chain6_v6:289	OK	"R = [list(b) for b in Z.relation_basis(list(x))]; BASIS['r%d' % r] += 1"
+LINE	chain6_v6:309	OK	'def zr_readout(x, th0, rho, Mrel):'
+LINE	chain6_v6:316	OK	'for k in itertools.product(*[(floor(z), floor(z) + 1) for z in target]):'
+LINE	chain6_v6:391	OK	'def fail_check(where, u, x, r, th0, rho, L, Mrel):'
+LINE	chain6_v6:397	OK	'zok, zratio = Z.failure_ok(r, rho, b1)                   # Q101: frozen L83'
+LINE	chain6_v6:489	OK	'x_old, A_old = list(x), [list(rw) for rw in A]'
+LINE	chain6_v6:499	OK	'drop = (g == 1 and all(any(rw) for rw in A) and M.rank_exact(A) == r and [dot(rw, x) for rw in A] == list(u)'
+LINE	chain6_v6:217	OK	'def certify2(u, A, x):'
+LINE	chain6_v6:223	OK	'if abs(x[0]) + abs(x[1]) > 15 * L:'
+LINE	chain6_v6:227	OK	'r = CL.a49_select(tuple(u))                    # wrapper: return type pinned + 6*min>=D on |u|'
+LINE	chain6_v6:128	OK	'def check6(u, a, D):'
+LINE	chain6_v6:173	OK	'def e0_lift(u, i):'
+LINE	chain6_v6:166	OK	'def folded_relation(u, i):'
+LINE	chain6_v6:266	OK	'def reduced_relations(x):'
+LINE	m2_first:47	OK	'def entry(u):'
+LINE	m2_first:72	OK	'def d_all_fail(u):'
+LINE	m2_first:59	OK	'def mu(u, i, j):'
+LINE	m2_first:102	OK	'def lifts(u):'
+LINE	m2_first:118	OK	'def basis_rows(vecs):'
+LINE	m2_first:127	OK	'def int_kernel(rows, m):'
+LINE	m2_first:135	OK	'while True:'
+LINE	m2_first:176	OK	'def lr2sq_time(theta, rho, s, p):'
+LINE	m2_first:197	OK	'def ok_closed(u, a, d):'
+LINE	m2_first:205	OK	'def witness(u):'
+LINE	zrd4:41	OK	'def lll(B):'
+LINE	zrd4:46	OK	'while k < len(B):'
+LINE	zrd4:61	OK	'def lagrange(b1, b2):'
+LINE	zrd4:64	OK	'while True:'
+LINE	zrd4:72	OK	'def relation_basis(x):'
+LINE	zrd4:83	OK	'def failure_ok(r, rho, b1):'
+LINE	zrd4:136	OK	'def chain_noscan(u, A, x, log_):'
+LINE	chain6:162	OK	'def zr_readout(x, th0, rho, Mrel):'
+LINE	chain6:169	OK	'for k in itertools.product(*[(floor(z), floor(z) + 1) for z in target]):'
+LINE	cl7load:334	OK	'def _cert(u, t, N, strict_ok=True):'
+LINE	cl7load:373	OK	'def a49_select(self, u):'
+LINE	cl7load:379	OK	'def c45_read(self, u):'
+LINE	cl7load:385	OK	'def f5_centre(self, v):'
+LINE	f5int:82	OK	'def F5int(c):'
+LINE	f5int:14	OK	'def v5(x):'
+LINE	f5int:16	OK	'while x % 5 == 0: x //= 5; k += 1'
+LINE	f5int:24	OK	'def alpha_step(theta, all_speeds):'
+LINE	selector:182	OK	'def select(speeds):'
+LINE	selector:189	OK	'while len(values)<5:'
+LINE	selector:44	OK	'def short_input(U):'
+LINE	selector:39	OK	'def finite_table():'
+LINE	selector:153	OK	'def geometric(U):'
+LINE	selector:122	OK	'def low_relation(U,bez,relations,z,Z):'
+LINE	selector:85	OK	'def centre_grid(base,denominators,start=None):'
+LINE	selector:92	OK	'for co in product(range(d),repeat=len(base)):'
+LINE	selector:135	OK	'm,c=centre_grid(W,(2,6,4,12,11,10,9,8,7,5,3))'
+LINE	selector:144	OK	'm,c=centre_grid([p,q],(2,6,4,12,11,10,9,8,7,5,3))'
+LINE	selector:146	OK	'm,c=centre_grid([p,q],range(13,25))'
+LINE	selector:106	OK	'def plane_time(U,p,q):'
+LINE	selector:109	OK	'witness=rule(p,q,int(a),int(b))'
+LINE	selector:150	OK	"return Selection(plane_time(U,p,q),'plane-low',Z,D)"
+LINE	selector:179	OK	"return Selection(plane_time(U,p,q),'plane-middle',Z,D)"
+LINE	selector:175	OK	"return Selection(time_at(U,bez,c,gamma,[z]),'middle-babai',Z)"
+LINE	selector:160	OK	"return Selection(time_at(U,bez,HALF,dual(d)[::-1],[]),'rank4',Z)"
+LINE	selector:167	OK	"return Selection(time_at(U,bez,centred(HALF,[z]),dual(d)[::-1],[z]),'rank3-Z14',Z)"
+LINE	poly45v2:6	OK	'def egcd(a, b):'
+LINE	poly45v2:8	OK	'while b: d, rem = divmod(a, b); a, b, p, q, r, s = b, rem, r, s, p - d * r, q - d * s'
+LINE	poly45v2:27	OK	'def polygons(p, q):'
+LINE	poly45v2:42	OK	'def rule(p, q, a, b, polys=None):'
+LINE	g7:33	OK	'def entry(u):'
+LINE	g7:40	OK	'def d_fails_all(u):'
+LINE	g7:53	OK	'def lifts(u):'
+LINE	g7:77	OK	'def basis_rows(vecs):'
+LINE	g7:83	OK	'def int_kernel(rows, m):'
+LINE	g7:87	OK	'while True:'
+LINE	g7:26	OK	'BOX = [y for y in itertools.product(range(-H, H + 1), repeat=n - 1)]'
+LINE	g7:107	OK	'def hnf2(rows):'
+LINE	g2cl7:118	OK	'def mode_chain(seed, per):'
+LINE	g2cl7:120	OK	'for target in (3, 2, 1):'
+LINE	g2cl7:90	OK	'def chain_zr(u, A, x, log):'
+LINE	g2cl7:92	OK	'while r >= 3:'
+LINE	g2cl7:47	OK	'def umn_r7(A):'
+LINE	g2cl7:66	OK	'for tau in range(0, ROWS * (r - 2) + 1):                         # Lemma W(7)'
+LINE	g2cl7:30	OK	'def w6(vals):'
+LINE	g2cl7:37	OK	'while len(S2) < 5:'
+LINE	g2cl7:41	OK	"_s = CLB.a49_w6(S2, 'w6'); a, D = _s.time.numerator, _s.time.denominator   # Q111: real CL7.a49_select (A49-T0"
+LINE	g2cl7:77	OK	'def rel_basis(x):'
+LINE	g2cl7:94	OK	't, dist = C6.zr_readout(x, th0, rho, R)'
+LINE	g2cl7:80	OK	'def fail_bound(r, rho, b1):'
+LINE	g2cl7:106	OK	'B = M.int_kernel([b1], r); Bm = [[B[q][i] for q in range(r - 1)] for i in range(r)]'
+LINE	g2cl7:113	OK	'how, a_, D_, L = threef.certify(u, [tuple(rw) for rw in A], tuple(x))'
+LINE	g2cl7:87	OK	'def accept_strict(u, a, D):'
+LINE	g2cl7:166	OK	'def mode_edge(seed, fams):'
+LINE	threefcl7:31	OK	'def certify(u, A, x):'
+LINE	threefcl7:32	OK	"w, v = umn.construct(A); t = CLB.w6_time(v, 'certify'); th = (t * w[0], t * w[1])   # Q111: W6 adapter + real "
+LINE	threefcl7:35	OK	'if abs(x[0]) + abs(x[1]) > 21 * L:'
+LINE	threefcl7:36	OK	"tt = d4.lr2sq(th, rho, x[0], x[1]); a_, D_ = tt.numerator, tt.denominator; how = 'LR2-SQ'"
+LINE	threefcl7:38	OK	"a_, D_ = d4.witness(u); how = 'table'"
+LINE	threefcl7:42	OK	'def check(u, verbose=True):'
+LINE	threefcl7:46	OK	'if r == 5:'
+LINE	threefcl7:48	OK	'for drop in range(5):'
+LINE	threefcl7:18	OK	'def reduce12(u, lv, drop=None):'
+LINE	d4cl7:18	OK	'def ok(u, a, D): return 0 < a < D and all(7 * min(a * v % D, D - a * v % D) >= D for v in u)'
+LINE	d4cl7:19	OK	'def witness(u):'
+LINE	d4cl7:20	OK	'for i in range(6):'
+LINE	d4cl7:23	OK	'for a in range(1, D):'
+LINE	d4cl7:25	OK	'return CLB.c45_fallback(u)                       # Q111: real CL7.c45_read replaces the unbounded D-scan stand'
+LINE	d4cl7:27	OK	'def lr2sq(theta, rho, s, p):'
+LINE	cl7bind:61	OK	'def a49_w6(S2, site):'
+LINE	cl7bind:72	OK	'def w6_time(vals, site):'
+LINE	cl7bind:83	OK	'while len(S2) < 5:'
+LINE	cl7bind:95	OK	'def c45_fallback(u):'
+LINE	g1:26	OK	'def relation_basis5(x):'
+LINE	zrd4_58:41	OK	'def lll(B):'
+LINE	zrd4_58:61	OK	'def lagrange(b1, b2):'
+LINE	zrd4_58:64	OK	'while True:'
+LINE	zrd4_58:72	OK	'def relation_basis(x):'
+LINE	chain6_58:162	OK	'def zr_readout(x, th0, rho, Mrel):'
+LINE	chain6_58:169	OK	'for k in itertools.product(*[(floor(z), floor(z) + 1) for z in target]):'
+LINE	t7:73	OK	'def read(speeds):'
+LINE	t7:80	OK	'if v == EQUAL_SPACING:'
+LINE	t7:83	OK	'for q in certified_anchors(v):'
+LINE	t7:37	OK	'def certified_anchors(v):'
+LINE	t7:27	OK	'def grid_time(v, q):'
+LINE	t7:89	OK	'_, rank_data = to_rank3(v)'
+LINE	q41_layers:24	OK	'def to_rank3(speeds):'
+LINE	q41_layers:39	OK	'def layered(v, R, mode="strict", only_layer=None, after_center=False):'
+LINE	q41_layers:88	OK	'def centre_layer(R):'
+LINE	q4:8	OK	'def complete_basis(v):'
+LINE	q4:11	OK	'while sum(1 for t in y if t) > 1:'
+LINE	q4:40	OK	'def lll_pairs(P, U, delta):'
+LINE	q4:43	OK	'while k < len(P):'
+LINE	rank3:29	OK	'def lll(B,delta=F(99,100)):'
+LINE	rank3:31	OK	'while k<len(B):'
+LINE	rank3:13	OK	'while sum(1 for t in y if t)>1:'
+LINE	selector7:63	OK	'def small_runner_time(speeds):'
+LINE	selector7:77	OK	'def safe_center(rows, dropped):'
+LINE	sub:54	OK	'def col_hnf(M):'
+LINE	sub:64	OK	'while True:'
+TOTAL files=22 cites=144 mismatches=0

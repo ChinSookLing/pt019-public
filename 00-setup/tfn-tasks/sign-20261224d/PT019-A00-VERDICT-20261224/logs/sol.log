@@ -1,0 +1,10 @@
+PT019-FAREY-SOL.md: OK
+check.py: OK
+expected.txt: OK
+replay.sh: OK
+original 5-runner case: (Fraction(34, 175), (Fraction(0, 1), Fraction(1, 4))) [78, 35, 40, 45]
+unbounded family: 12 B 5354228880 certificate 5354228879/64250746560
+unbounded family: 14 B 80313433200 certificate 80313433199/1124388064800
+unbounded family: 20 B 16028794371189600 certificate 16028794371189599/320575887423792000
+boundary of S-L: both fail; 7/25 is safe [7, 6, 5, 9]
+DONE sol

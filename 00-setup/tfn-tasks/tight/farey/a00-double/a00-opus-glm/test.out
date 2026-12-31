@@ -1,0 +1,6 @@
+C m=4 thresholds 28/3 26 endpoints 19/80 21/80 59/80 61/80 3/10 2/5 1/2 1/2 1/5
+C m=8 standard, c=7 to w=6, k=2
+A 12 4 closed counts 3 2 double charge by row 2 2 lower bound 4
+A 24 8 closed counts 7 4 double charge by row 2 2 lower bound 10
+B circles 2 30 58 deleted 1
+GLM fixed arithmetic TEST

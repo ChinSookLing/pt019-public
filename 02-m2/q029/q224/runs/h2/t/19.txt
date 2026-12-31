@@ -1,0 +1,7 @@
+== T5 directed near-parallel rank-2 tail, Q=2^30 kind=r3 budget=300s
+input: rank 3, sorted u strictly increasing True, gcd(u)=1, u sha d1b12f6728ebbdac
+frozen cl7chain_v4 chain_zr: ok LR2-SQ f49e34568d65fe04
+log: rank 3: ZR failed, C3 along b1 (|b1|_inf=2, bound ratio 0.000) ; rank 2: LR2-SQ 6338252998571284988001585590125/6338253005083369957232016883732 (|x|_1=5497558138886, 21L=22548578304)
+rank-2 tail: |x|_1=5497558138886 > 21L=22548578304 | frozen umn.construct: ok (same as v2: True) | umn_v2: all l.w != 0 True, |v| distinct 5
+v5 chain_zr certified: route LR2-SQ, a/D sha f49e34568d65fe04, independent closed acceptance True
+T5 PASS

@@ -1,0 +1,1 @@
+EQ: 360801 pairs (all |a|,|b| <= 200 incl. zeros and both signs, + 200,000 random up to 1e150): frozen poly45.egcd, v2 poly45.egcd and lattice.egcd return identical triples; explicit cases egcd(0,0)=(0,1,0), (5,0)=(5,1,0), (-5,0)=(5,-1,0), (0,7)=(7,0,1), (0,-7)=(7,0,-1) and mixed signs agree

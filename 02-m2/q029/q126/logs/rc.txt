@@ -1,0 +1,6 @@
+chain45 rc=0 wall=2117s
+edge rc=0 wall=1s
+w6 rc=0 wall=11s
+chain46 rc=124 wall=2400s
+stress rc=0 wall=82s
+DONE

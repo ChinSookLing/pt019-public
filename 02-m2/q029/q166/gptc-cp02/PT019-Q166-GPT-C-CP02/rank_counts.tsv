@@ -1,0 +1,437 @@
+exit	callee	rank	max_count
+finite	closed_integer_check	5	6
+finite	finite_table cache hit	0	1
+finite	select	5	1
+finite	short_input	5	1
+rank4	SVP visit nodes	2	13
+rank4	SVP visit nodes	3	66
+rank4	SVP visit nodes	4	397
+rank4	affine_integer	2	1
+rank4	affine_integer	3	1
+rank4	affine_integer	4	1
+rank4	affine_integer	5	1
+rank4	alignment rows	2	1
+rank4	alignment rows	3	2
+rank4	alignment rows	4	3
+rank4	bezout	2	2
+rank4	bezout	3	2
+rank4	bezout	4	2
+rank4	bezout	5	2
+rank4	closed_integer_check	5	6
+rank4	completion/change basis	2	1
+rank4	completion/change basis	3	1
+rank4	completion/change basis	4	1
+rank4	dual	4	1
+rank4	egcd	2	5
+rank4	egcd	3	8
+rank4	egcd	4	11
+rank4	egcd	5	14
+rank4	geometric	5	1
+rank4	gso_fixed	1	1
+rank4	gso_fixed	2	1
+rank4	gso_fixed	3	1
+rank4	gso_fixed	4	2
+rank4	hkz	1	1
+rank4	hkz	2	1
+rank4	hkz	3	1
+rank4	hkz	4	1
+rank4	kernel	2	1
+rank4	kernel	3	1
+rank4	kernel	4	1
+rank4	kernel	5	1
+rank4	lift_projection	5	1
+rank4	lll	1	1
+rank4	lll	2	1
+rank4	lll	3	1
+rank4	lll	4	1
+rank4	nearest	4	1
+rank4	project	1	7
+rank4	select	5	1
+rank4	shortest_coeff	2	1
+rank4	shortest_coeff	3	1
+rank4	shortest_coeff	4	1
+rank4	time_at	4	1
+rank3-Z14	SVP visit nodes	2	26
+rank3-Z14	SVP visit nodes	3	132
+rank3-Z14	SVP visit nodes	4	397
+rank3-Z14	affine_integer	2	2
+rank3-Z14	affine_integer	3	2
+rank3-Z14	affine_integer	4	1
+rank3-Z14	affine_integer	5	2
+rank3-Z14	alignment rows	2	2
+rank3-Z14	alignment rows	3	4
+rank3-Z14	alignment rows	4	3
+rank3-Z14	bezout	2	4
+rank3-Z14	bezout	3	4
+rank3-Z14	bezout	4	2
+rank3-Z14	bezout	5	3
+rank3-Z14	centred	1	1
+rank3-Z14	closed_integer_check	5	6
+rank3-Z14	completion/change basis	2	2
+rank3-Z14	completion/change basis	3	2
+rank3-Z14	completion/change basis	4	1
+rank3-Z14	dual	3	1
+rank3-Z14	egcd	2	10
+rank3-Z14	egcd	3	16
+rank3-Z14	egcd	4	11
+rank3-Z14	egcd	5	23
+rank3-Z14	elimination pivot pairs	4	6
+rank3-Z14	geometric	5	1
+rank3-Z14	gso_fixed	1	1
+rank3-Z14	gso_fixed	2	3
+rank3-Z14	gso_fixed	3	3
+rank3-Z14	gso_fixed	4	1
+rank3-Z14	hkz	1	2
+rank3-Z14	hkz	2	2
+rank3-Z14	hkz	3	2
+rank3-Z14	hkz	4	1
+rank3-Z14	image_basis	4	1
+rank3-Z14	kernel	2	2
+rank3-Z14	kernel	3	2
+rank3-Z14	kernel	4	1
+rank3-Z14	kernel	5	1
+rank3-Z14	lift_projection	5	1
+rank3-Z14	lll	1	2
+rank3-Z14	lll	2	2
+rank3-Z14	lll	3	2
+rank3-Z14	lll	4	1
+rank3-Z14	nearest	3	1
+rank3-Z14	project	1	13
+rank3-Z14	project	2	1
+rank3-Z14	select	5	1
+rank3-Z14	shortest_coeff	2	2
+rank3-Z14	shortest_coeff	3	2
+rank3-Z14	shortest_coeff	4	1
+rank3-Z14	time_at	3	1
+middle-babai	SVP visit nodes	2	13
+middle-babai	SVP visit nodes	3	66
+middle-babai	SVP visit nodes	4	397
+middle-babai	affine_integer	2	1
+middle-babai	affine_integer	3	1
+middle-babai	affine_integer	4	1
+middle-babai	affine_integer	5	2
+middle-babai	alignment rows	2	1
+middle-babai	alignment rows	3	2
+middle-babai	alignment rows	4	3
+middle-babai	bezout	2	2
+middle-babai	bezout	3	2
+middle-babai	bezout	4	2
+middle-babai	bezout	5	3
+middle-babai	closed_integer_check	5	6
+middle-babai	completion/change basis	2	1
+middle-babai	completion/change basis	3	1
+middle-babai	completion/change basis	4	1
+middle-babai	dual	3	1
+middle-babai	egcd	2	5
+middle-babai	egcd	3	8
+middle-babai	egcd	4	11
+middle-babai	egcd	5	23
+middle-babai	elimination pivot pairs	4	6
+middle-babai	geometric	5	1
+middle-babai	gso_fixed	1	1
+middle-babai	gso_fixed	2	2
+middle-babai	gso_fixed	3	3
+middle-babai	gso_fixed	4	1
+middle-babai	hkz	1	1
+middle-babai	hkz	2	1
+middle-babai	hkz	3	1
+middle-babai	hkz	4	1
+middle-babai	image_basis	4	1
+middle-babai	kernel	2	1
+middle-babai	kernel	3	1
+middle-babai	kernel	4	1
+middle-babai	kernel	5	1
+middle-babai	lift_projection	5	1
+middle-babai	lll	1	1
+middle-babai	lll	2	1
+middle-babai	lll	3	2
+middle-babai	lll	4	1
+middle-babai	nearest	3	1
+middle-babai	project	1	10
+middle-babai	project	2	1
+middle-babai	select	5	1
+middle-babai	shortest_coeff	2	1
+middle-babai	shortest_coeff	3	1
+middle-babai	shortest_coeff	4	1
+middle-babai	time_at	3	1
+rank3	SVP visit nodes	2	26
+rank3	SVP visit nodes	3	132
+rank3	SVP visit nodes	4	397
+rank3	affine_integer	2	2
+rank3	affine_integer	3	2
+rank3	affine_integer	4	1
+rank3	affine_integer	5	2
+rank3	alignment rows	2	2
+rank3	alignment rows	3	4
+rank3	alignment rows	4	3
+rank3	bezout	2	4
+rank3	bezout	3	4
+rank3	bezout	4	2
+rank3	bezout	5	3
+rank3	centred	1	1
+rank3	closed_integer_check	5	6
+rank3	completion/change basis	2	2
+rank3	completion/change basis	3	2
+rank3	completion/change basis	4	1
+rank3	dual	3	1
+rank3	egcd	2	10
+rank3	egcd	3	16
+rank3	egcd	4	11
+rank3	egcd	5	23
+rank3	elimination pivot pairs	4	6
+rank3	first_center	5	1
+rank3	geometric	5	1
+rank3	gso_fixed	1	1
+rank3	gso_fixed	2	3
+rank3	gso_fixed	3	3
+rank3	gso_fixed	4	1
+rank3	hkz	1	2
+rank3	hkz	2	2
+rank3	hkz	3	2
+rank3	hkz	4	1
+rank3	image_basis	4	1
+rank3	kernel	2	2
+rank3	kernel	3	2
+rank3	kernel	4	1
+rank3	kernel	5	1
+rank3	lift_projection	5	1
+rank3	lll	1	2
+rank3	lll	2	2
+rank3	lll	3	2
+rank3	lll	4	1
+rank3	low_relation	4	1
+rank3	nearest	3	1
+rank3	project	1	13
+rank3	project	2	1
+rank3	select	5	1
+rank3	shortest_coeff	2	2
+rank3	shortest_coeff	3	2
+rank3	shortest_coeff	4	1
+rank3	time_at	3	1
+rank2	SVP visit nodes	2	39
+rank2	SVP visit nodes	3	132
+rank2	SVP visit nodes	4	397
+rank2	affine_integer	2	3
+rank2	affine_integer	3	2
+rank2	affine_integer	4	1
+rank2	affine_integer	5	3
+rank2	alignment rows	2	3
+rank2	alignment rows	3	4
+rank2	alignment rows	4	3
+rank2	bezout	2	6
+rank2	bezout	3	4
+rank2	bezout	4	3
+rank2	bezout	5	4
+rank2	centre_grid	3	1
+rank2	centred	1	1
+rank2	closed_integer_check	5	6
+rank2	completion/change basis	2	3
+rank2	completion/change basis	3	2
+rank2	completion/change basis	4	1
+rank2	dual	2	1
+rank2	egcd	2	15
+rank2	egcd	3	16
+rank2	egcd	4	18
+rank2	egcd	5	32
+rank2	elimination pivot pairs	4	12
+rank2	first_center	5	1
+rank2	geometric	5	1
+rank2	grid candidates	3	6083
+rank2	grid column visits	3	30415
+rank2	gso_fixed	1	1
+rank2	gso_fixed	2	5
+rank2	gso_fixed	3	3
+rank2	gso_fixed	4	1
+rank2	hkz	1	3
+rank2	hkz	2	3
+rank2	hkz	3	2
+rank2	hkz	4	1
+rank2	image_basis	4	2
+rank2	kernel	2	3
+rank2	kernel	3	2
+rank2	kernel	4	1
+rank2	kernel	5	2
+rank2	lift_projection	5	1
+rank2	lll	1	3
+rank2	lll	2	3
+rank2	lll	3	3
+rank2	lll	4	1
+rank2	low_relation	4	1
+rank2	nearest	2	1
+rank2	project	1	14
+rank2	project	2	4
+rank2	project	3	1
+rank2	select	5	1
+rank2	shortest_coeff	2	3
+rank2	shortest_coeff	3	2
+rank2	shortest_coeff	4	1
+rank2	time_at	2	1
+rank1	SVP visit nodes	2	39
+rank1	SVP visit nodes	3	132
+rank1	SVP visit nodes	4	397
+rank1	affine_integer	2	3
+rank1	affine_integer	3	2
+rank1	affine_integer	4	1
+rank1	affine_integer	5	4
+rank1	alignment rows	2	3
+rank1	alignment rows	3	4
+rank1	alignment rows	4	3
+rank1	bezout	2	6
+rank1	bezout	3	5
+rank1	bezout	4	4
+rank1	bezout	5	5
+rank1	centre_grid	2	2
+rank1	centre_grid	3	1
+rank1	centred	1	1
+rank1	closed_integer_check	5	6
+rank1	completion/change basis	2	3
+rank1	completion/change basis	3	2
+rank1	completion/change basis	4	1
+rank1	dual	1	1
+rank1	egcd	2	15
+rank1	egcd	3	21
+rank1	egcd	4	25
+rank1	egcd	5	41
+rank1	elimination pivot pairs	4	18
+rank1	first_center	5	1
+rank1	geometric	5	1
+rank1	grid candidates	2	4899
+rank1	grid candidates	3	6083
+rank1	grid column visits	2	24495
+rank1	grid column visits	3	30415
+rank1	gso_fixed	1	2
+rank1	gso_fixed	2	4
+rank1	gso_fixed	3	3
+rank1	gso_fixed	4	2
+rank1	hkz	1	3
+rank1	hkz	2	3
+rank1	hkz	3	2
+rank1	hkz	4	1
+rank1	image_basis	4	3
+rank1	kernel	2	3
+rank1	kernel	3	2
+rank1	kernel	4	1
+rank1	kernel	5	3
+rank1	lift_projection	5	1
+rank1	lll	1	3
+rank1	lll	2	4
+rank1	lll	3	3
+rank1	lll	4	1
+rank1	low_relation	4	1
+rank1	nearest	1	1
+rank1	project	1	14
+rank1	project	2	4
+rank1	project	3	4
+rank1	project	4	1
+rank1	reduced_plane	2	1
+rank1	select	5	1
+rank1	shortest_coeff	2	3
+rank1	shortest_coeff	3	2
+rank1	shortest_coeff	4	1
+rank1	time_at	1	1
+plane-middle-prefix	SVP visit nodes	2	13
+plane-middle-prefix	SVP visit nodes	3	66
+plane-middle-prefix	SVP visit nodes	4	397
+plane-middle-prefix	affine_integer	2	1
+plane-middle-prefix	affine_integer	3	1
+plane-middle-prefix	affine_integer	4	1
+plane-middle-prefix	affine_integer	5	2
+plane-middle-prefix	alignment rows	2	1
+plane-middle-prefix	alignment rows	3	2
+plane-middle-prefix	alignment rows	4	3
+plane-middle-prefix	bezout	2	2
+plane-middle-prefix	bezout	3	2
+plane-middle-prefix	bezout	4	2
+plane-middle-prefix	bezout	5	3
+plane-middle-prefix	completion/change basis	2	1
+plane-middle-prefix	completion/change basis	3	1
+plane-middle-prefix	completion/change basis	4	1
+plane-middle-prefix	dual	3	1
+plane-middle-prefix	egcd	2	5
+plane-middle-prefix	egcd	3	8
+plane-middle-prefix	egcd	4	11
+plane-middle-prefix	egcd	5	23
+plane-middle-prefix	elimination pivot pairs	4	6
+plane-middle-prefix	geometric	5	1
+plane-middle-prefix	gso_fixed	1	1
+plane-middle-prefix	gso_fixed	2	1
+plane-middle-prefix	gso_fixed	3	2
+plane-middle-prefix	gso_fixed	4	1
+plane-middle-prefix	hkz	1	1
+plane-middle-prefix	hkz	2	1
+plane-middle-prefix	hkz	3	1
+plane-middle-prefix	hkz	4	1
+plane-middle-prefix	image_basis	4	1
+plane-middle-prefix	kernel	2	1
+plane-middle-prefix	kernel	3	1
+plane-middle-prefix	kernel	4	1
+plane-middle-prefix	kernel	5	1
+plane-middle-prefix	lift_projection	5	1
+plane-middle-prefix	lll	1	1
+plane-middle-prefix	lll	2	2
+plane-middle-prefix	lll	3	2
+plane-middle-prefix	lll	4	1
+plane-middle-prefix	plane_time HANDOFF	2	1
+plane-middle-prefix	project	1	10
+plane-middle-prefix	reduced_plane	2	1
+plane-middle-prefix	select	5	1
+plane-middle-prefix	shortest_coeff	2	1
+plane-middle-prefix	shortest_coeff	3	1
+plane-middle-prefix	shortest_coeff	4	1
+plane-low-prefix	SVP visit nodes	2	39
+plane-low-prefix	SVP visit nodes	3	132
+plane-low-prefix	SVP visit nodes	4	397
+plane-low-prefix	affine_integer	2	3
+plane-low-prefix	affine_integer	3	2
+plane-low-prefix	affine_integer	4	1
+plane-low-prefix	affine_integer	5	4
+plane-low-prefix	alignment rows	2	3
+plane-low-prefix	alignment rows	3	4
+plane-low-prefix	alignment rows	4	3
+plane-low-prefix	bezout	2	6
+plane-low-prefix	bezout	3	5
+plane-low-prefix	bezout	4	4
+plane-low-prefix	bezout	5	5
+plane-low-prefix	centre_grid	2	2
+plane-low-prefix	centre_grid	3	1
+plane-low-prefix	centred	1	1
+plane-low-prefix	completion/change basis	2	3
+plane-low-prefix	completion/change basis	3	2
+plane-low-prefix	completion/change basis	4	1
+plane-low-prefix	egcd	2	15
+plane-low-prefix	egcd	3	21
+plane-low-prefix	egcd	4	25
+plane-low-prefix	egcd	5	41
+plane-low-prefix	elimination pivot pairs	4	12
+plane-low-prefix	first_center	5	1
+plane-low-prefix	geometric	5	1
+plane-low-prefix	grid candidates	2	4899
+plane-low-prefix	grid candidates	3	6083
+plane-low-prefix	grid column visits	2	24495
+plane-low-prefix	grid column visits	3	30415
+plane-low-prefix	gso_fixed	1	1
+plane-low-prefix	gso_fixed	2	4
+plane-low-prefix	gso_fixed	3	2
+plane-low-prefix	gso_fixed	4	1
+plane-low-prefix	hkz	1	3
+plane-low-prefix	hkz	2	3
+plane-low-prefix	hkz	3	2
+plane-low-prefix	hkz	4	1
+plane-low-prefix	image_basis	4	2
+plane-low-prefix	kernel	2	3
+plane-low-prefix	kernel	3	2
+plane-low-prefix	kernel	4	1
+plane-low-prefix	kernel	5	3
+plane-low-prefix	lll	1	3
+plane-low-prefix	lll	2	4
+plane-low-prefix	lll	3	3
+plane-low-prefix	lll	4	1
+plane-low-prefix	low_relation	4	1
+plane-low-prefix	plane_time HANDOFF	2	1
+plane-low-prefix	project	1	14
+plane-low-prefix	project	2	4
+plane-low-prefix	reduced_plane	2	1
+plane-low-prefix	select	5	1
+plane-low-prefix	shortest_coeff	2	3
+plane-low-prefix	shortest_coeff	3	2
+plane-low-prefix	shortest_coeff	4	1

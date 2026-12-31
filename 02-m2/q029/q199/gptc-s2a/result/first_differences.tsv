@@ -1,0 +1,11 @@
+ordinal	item	prior	recomputed	disposition
+182	Q194 S2 count scope	table-only label	dispatch L55 all successful exits	R7 / LR2 / ZR separately priced; non-table inherited width remains conditional
+183	Q194 S2 count scope	table-only label	dispatch L56 all successful exits	minsafe not equal to D4.ok; L57 separate multiplication and equality
+157	macro vs primitive	one membership expression	<=3 integer comparisons	old reserve allocation candidate, not net increment
+204	Qwen gcd price	G1=(2s+3)(s+1)^2	Q173 G0=(2s+1)(s+1)^2	keep model variants separate; difference in gcd_model_comparison.tsv
+219	list inequality	<=6r ambiguous macro count	<=6 element comparisons; 1 list comparison site	dot products/adds separate, no extra list numeric price
+220	sum macro count	<=6r additions	6 sum calls, <=6r additions incl initial zero	CP2 observed 228 sums; 642 products; do not infer C implementation count
+372	dedup n	old CP02 stage n=5..16	Q197 VC n=4..15	each of 12 old slots has 2 coordinate comparisons slack; no price reduction
+373	literal source op	AST unary -1	local compiled LOAD_CONST -1	no fresh numeric unary runtime; index/container model separate
+376	literal source op	AST unary -1	local compiled LOAD_CONST -1	same; syntactic pricing alternative explicitly separate
+171	diagnostic coordinate scope	may be confused with threshold k<=26	x_pre<=w+21; L<=2P for dim4/5	3A(w+21)+M(5,21) total log numeric expression per matching dim; residual

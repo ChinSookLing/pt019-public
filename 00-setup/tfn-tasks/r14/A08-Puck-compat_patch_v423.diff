@@ -1,0 +1,35 @@
+=== r14 diff
+diff -ruN r14/lean/ShortCoef.lean compat-v423/patched/r14/lean/ShortCoef.lean
+--- r14/lean/ShortCoef.lean	2026-12-23 23:36:30.000000000 +0800
++++ compat-v423/patched/r14/lean/ShortCoef.lean	2026-12-24 02:29:22.809850133 +0800
+@@ -12,6 +12,7 @@
+ import Mathlib.Analysis.SpecialFunctions.Complex.Log
+ import Mathlib.Analysis.SpecialFunctions.Trigonometric.Basic
+ import Mathlib.Algebra.GeomSum
++import Mathlib.Algebra.BigOperators.Field
+ import Mathlib.Algebra.BigOperators.Fin
+ import Mathlib.Data.Nat.Choose.Sum
+ import Mathlib.Tactic.LinearCombination
+diff -ruN r14/lean/ShortDUp.lean compat-v423/patched/r14/lean/ShortDUp.lean
+--- r14/lean/ShortDUp.lean	2026-12-23 23:36:30.000000000 +0800
++++ compat-v423/patched/r14/lean/ShortDUp.lean	2026-12-24 02:31:27.745415476 +0800
+@@ -10,6 +10,7 @@
+ -/
+ import Mathlib.LinearAlgebra.Dimension.Finrank
+ import Mathlib.LinearAlgebra.FiniteDimensional.Defs
++import Mathlib.LinearAlgebra.Dimension.Finite
+ import ShortRank
+ 
+ namespace PT019Spec.R8Short
+=== r13 diff
+diff -ruN r13/lean/ShortCoef.lean compat-v423/patched/r13/lean/ShortCoef.lean
+--- r13/lean/ShortCoef.lean	2026-12-23 23:22:18.000000000 +0800
++++ compat-v423/patched/r13/lean/ShortCoef.lean	2026-12-24 02:29:22.809850133 +0800
+@@ -12,6 +12,7 @@
+ import Mathlib.Analysis.SpecialFunctions.Complex.Log
+ import Mathlib.Analysis.SpecialFunctions.Trigonometric.Basic
+ import Mathlib.Algebra.GeomSum
++import Mathlib.Algebra.BigOperators.Field
+ import Mathlib.Algebra.BigOperators.Fin
+ import Mathlib.Data.Nat.Choose.Sum
+ import Mathlib.Tactic.LinearCombination

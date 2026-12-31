@@ -1,0 +1,5 @@
+'Boxing.no_repair' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Boxing.separate' depends on axioms: [propext, Quot.sound]
+'Boxing.replace_right' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Boxing.one_slot' depends on axioms: [propext, Quot.sound]
+'Boxing.greedy' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,5 @@
+c= 30 positive 0 isolated 40  min fold at 41/80 = 1/8
+c= 31 positive 32 isolated 14  min fold at 41/80 = 9/80
+x=4/11 retained min fold 2/11  2/11= 2/11
+c=30 at 4/11 blocked by 30: 1/11
+family_attach random 2000 fail 0

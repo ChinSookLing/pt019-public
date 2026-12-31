@@ -1,0 +1,7 @@
+item	finding	status
+Q211	74 normalized regression files; 11 old/v5 pairs x2; 28 T4/T5 pairs; 6 memory cap, no full-chain replay	TEST
+Q218	115-file normalized hash x2; comparator re-run x2; 1969 r7 rows per round; 45 unparseable comparator units not counted as independently checked certificates	TEST
+Q218	68 route receipt matches; 28 LR7 hits / 24 distinct, dim5 directed site counters not yet in this round	TEST
+Q219/Q217	Q217 archive SHA 7fc68817 matches Q219 supplied copy; Q220 cites 022009b8, exact other file not supplied	GAP
+S053	Q225-A02 k225.py/k225.out missing; Q226 not full K5 independent rerun; K2/E2/Z/Phi_C2 gaps	GAP
+S055	Q173 historical Ld exists; new model common/exclusive split and matched Ld coefficients / complete LR7 cost not closed	OPEN

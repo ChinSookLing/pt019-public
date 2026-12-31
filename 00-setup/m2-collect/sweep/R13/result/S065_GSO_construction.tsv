@@ -1,0 +1,9 @@
+slot	job	rank	calls	gso	pairs	D1	D2	scope
+B5	chain6	3	11	264	3	792	792	receipt recomputation
+B5	chain6	2	11	106	1	106	106	receipt recomputation
+B5	chain6b	3	7	194	3	582	582	receipt recomputation
+B5	chain6b	2	9	88	1	88	88	receipt recomputation
+B5	zr7	3	391	8917	3	26751	26751	receipt recomputation
+B5	zr7	2	249	2094	1	2094	2094	receipt recomputation
+B7	chain6s	3	12	230	3	690	690	receipt recomputation
+B7	chain6s	2	24	140	1	140	140	receipt recomputation

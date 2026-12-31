@@ -1,0 +1,46 @@
+PT019-R64-A00-E.zip: OK
+PT019-R64-A00-FINAL.md: OK
+PT019-R64-seats.zip: OK
+R64-replay-A00.txt: OK
+crosscheck64.out: OK
+crosscheck64.py: OK
+replay-final.sh: OK
+PT019-R64-A00-E.zip sha256 5b0b9998f0094ec9e27931f4e1f7b4c442e152fe66f6c159fcb18174afabcba3 manifest 25 / 25
+PT019-R64-seats.zip sha256 33d4150f8cdd8f77a29bbed95db3e306dcdb49a1cecf41010a106506d0c7265e manifest 3 / 3
+r 0 height 2 rho 3/8 floor(1000 R) 16331 coefficients 5
+r 1 height 4 rho 5/24 floor(1000 R) 14508 coefficients 9
+r 2 height 7 rho 1/8 floor(1000 R) 9103 coefficients 15
+r 3 height 12 rho 3/40 floor(1000 R) 7522 coefficients 25
+r 4 height 23 rho 1/24 floor(1000 R) 8408 coefficients 47
+r 5 height 54 rho 1/56 floor(1000 R) 7539 coefficients 109
+kernel inequalities checked 210
+bit  prefix  terms  certified-sign  new-prefix
+0 0 2 -1 1
+1 1 4 -1 3
+2 3 6 1 3
+3 3 16 -1 11
+4 11 28 -1 27
+5 27 60 -1 59
+6 59 122 1 59
+7 59 244 1 59
+8 59 482 -1 315
+9 315 966 1 315
+10 315 1932 1 315
+11 315 3864 -1 2363
+12 2363 7730 1 2363
+13 2363 15458 1 2363
+14 2363 30916 -1 18747
+15 18747 61830 1 18747
+16 18747 123660 1 18747
+t 18747/131072 D3 margins 18904 168880 318856 317600 167624 17648 390728
+old table 621 laps, successes, single points, equality-only rows 110666 16968 1514 15
+P64 misses 124 145 542 571 601
+base, step, miss (positive then including zero) [[307, 313, 1], [307, 314, 0]]
+control (1, 3, 4, 10) peak distance 2/7 first time 3/7
+control (3, 4, 15, 27) peak distance 11/31 first time 5/31
+Fable best distances by denominator 1 to 5 0 3/20 0 3/20 4/25
+Farey control N 7 failed original edges 2 failed prefixes 2 safe time 13/42
+Farey control N 13 failed original edges 2 failed prefixes 5 safe time 25/78
+Farey control N 19 failed original edges 2 failed prefixes 8 safe time 37/114
+PASS. Fixed data only. No claim of universal existence or Lean verification.
+PASS: two source replays, seven frozen outputs, and the A00 cross-check.

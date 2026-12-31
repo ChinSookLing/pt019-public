@@ -1,0 +1,1 @@
+A03 replay 2026-12-23 17:32: SUMS 22/22, 5 exact replays PASS, 11 Lean statements propext/Quot.sound only, no native_decide. Circling note: F0 is again a positive-measure weighting criterion; cannot reach isolated-point inputs (A00 itself shows (1..n-1) vs (1..n-2,n) same rank).

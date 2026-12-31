@@ -1,0 +1,1 @@
+HKZ seed=1: 2000 lattices (rank 2..4, entries up to 1e9): every level LLL(3/4) swaps <= log_{4/3}(Phi0 d_s(P)^(m-1)) (max ratio 0.131); enumeration nodes max by rank {1: 3, 2: 10, 3: 23, 4: 48} vs frozen bounds {2: 12, 3: 65, 4: 396}; shortest vector confirmed by an independent enumeration on the unreduced basis in 221 small cases; per-level rows in hkz_levels.tsv

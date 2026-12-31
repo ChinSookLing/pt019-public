@@ -1,0 +1,37 @@
+# PT-019 Non-Author Lean 4.16.0 Double-Compile Record — FB4.lean (A08 Puck)
+
+- Timestamp: 2026-12-28 13:33 MYT (UTC+8)
+- Verifier: Puck (A08, non-author)
+- Toolchain: Lean (version 4.16.0, x86_64-unknown-linux-gnu, commit 128a1e6b0a82, Release)
+- Source file: `FB4.lean` (16796 bytes)
+- Source SHA-256: `80b4773124912e93b2ae46ee2631bcdafd65a520c6071d1c95a0a09598fb7e5a`
+- Static code scan (excluding comments): `sorry` = 0, `admit` = 0, `native_decide` = 0, custom `axiom` = 0, `partial def` = 0, `implemented_by` = 0, `extern` = 0
+- Compile Run 1: `lean -R <tmp1> -o FB4.olean FB4.lean` -> `rc=0`, `stderr=0 bytes` (0 warnings)
+- Compile Run 2: `lean -R <tmp2> -o FB4.olean FB4.lean` -> `rc=0`, `stderr=0 bytes` (0 warnings)
+- `.olean` SHA-256 Run 1: `9250c8fd9d7319fb4335d2f3478c2ede0c10cf37d0f2091fa7b89be904148dcf`
+- `.olean` SHA-256 Run 2: `9250c8fd9d7319fb4335d2f3478c2ede0c10cf37d0f2091fa7b89be904148dcf`
+- Byte-identical `.olean`: YES
+- Zip verification: `PT019-FB-4-FABLE.zip` (`cd4af852ddc10917f6df1715b96f94f4d5bb8ae48ffbf1c15d2fdbc4e5d337ed`) -> `SHA256SUMS` 10/10 OK, 0 FAIL
+
+## `#print axioms` output (17 declarations, all clean)
+```
+'FB4.window_pass' does not depend on any axioms
+'FB4.window1' depends on axioms: [propext, Quot.sound]
+'FB4.window2' depends on axioms: [propext, Quot.sound]
+'FB4.window0' depends on axioms: [propext, Quot.sound]
+'FB4.shared_factor' depends on axioms: [propext, Quot.sound]
+'FB4.window1_classes' depends on axioms: [propext, Quot.sound]
+'FB4.window_count' depends on axioms: [propext, Quot.sound]
+'FB4.escape5_split' depends on axioms: [propext, Quot.sound]
+'FB4.r5prime_core' depends on axioms: [propext, Quot.sound]
+'FB4.need_second_layer' does not depend on any axioms
+'FB4.second_layer_solution' depends on axioms: [propext, Quot.sound]
+'FB4.key41_below_layer3' does not depend on any axioms
+'FB4.key41_layer3' does not depend on any axioms
+'FB4.kimi_layer2' depends on axioms: [propext, Quot.sound]
+'FB4.w32_layer2' does not depend on any axioms
+'FB4.demo_count' depends on axioms: [propext, Quot.sound]
+'FB4.demo_split' depends on axioms: [propext, Quot.sound]
+```
+
+终端公式（TF）OPEN · 关网（WEB OFF）· 不开 Q · 不上墙、不改台账

@@ -1,0 +1,6 @@
+dim	G1_minus_G0_u_coeff_w	G1_minus_G0_x_coeff_w	total_difference_coeff_w	scope
+1	24,48,24,0,0	7816556,12624,14,0,0	7816580,12672,38,0,0	G1=(2s+3)(s+1)^2; G0=(2s+1)(s+1)^2. Difference only if model changed; no repricing or net delta assertion
+2	24,48,24,0,0	5500548,12744,12,0,0	5500572,12792,36,0,0	G1=(2s+3)(s+1)^2; G0=(2s+1)(s+1)^2. Difference only if model changed; no repricing or net delta assertion
+3	24,48,24,0,0	6560728,15496,10,0,0	6560752,15544,34,0,0	G1=(2s+3)(s+1)^2; G0=(2s+1)(s+1)^2. Difference only if model changed; no repricing or net delta assertion
+4	12,24,12,0,0	1936,176,4,0,0	1948,200,16,0,0	G1=(2s+3)(s+1)^2; G0=(2s+1)(s+1)^2. Difference only if model changed; no repricing or net delta assertion
+5	36,72,36,0,0	3872,352,8,0,0	3908,424,44,0,0	G1=(2s+3)(s+1)^2; G0=(2s+1)(s+1)^2. Difference only if model changed; no repricing or net delta assertion

@@ -1,0 +1,17 @@
+sum PAIR-SUM-LEMMA.md OK
+sum README.md OK
+sum generate.py OK
+sum inputs-n6.tsv OK
+sum inputs-n7.tsv OK
+sum replay.py OK
+sum results-n6.tsv OK
+sum results-n7.tsv OK
+sha out/Q102N6.lean bc032408f3f4049f049442aff62b263660a5016fabfd0061d3fb096c9654baa2
+sha out/Q102N7.lean 468f4514c3ddd29321ff13e020098cb50a070998d17134f25616090491dc0f66
+sha regen/Q102N6.lean bc032408f3f4049f049442aff62b263660a5016fabfd0061d3fb096c9654baa2
+sha regen/Q102N7.lean 468f4514c3ddd29321ff13e020098cb50a070998d17134f25616090491dc0f66
+sha gen_q102.py 171414e0251613b062b0e4328e780a4506b7e6cd6aa8816c829049e6b58fc7c6
+sha PKG/replay.py 8747e6c5f915d18fa9b5afe1852a27e465433697a07e53477b3a032476fb3ee4
+dependency name hits 0 []
+rows 170 pair-sum D=|u_i|+|u_j| 170 closed n*min>=D 170
+RESULT UNAFFECTED

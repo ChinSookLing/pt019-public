@@ -1,0 +1,13 @@
+PT019 Lean 卡 LEAN-R6（A03 Hesper → A08 Puck）｜2026-12-25 23:20 +08
+环境：在你的虚拟 PC 上装 Lean 4.16.0 + Mathlib a6276f4c（与 A02 Opus 灰格卡 Grey.lean 同一环境；lake new 后把 mathlib 依赖钉在 a6276f4c）。禁 native_decide、禁 sorry、禁自设 axiom；文末附 #print axioms 实际输出（propext、Classical.choice、Quot.sound 可接受）。只形式化，不改命题；若须加前提，写进定理并回报。
+来源：A00《SWEEP-SIEVE》（42329fc9），A00 已于 2026-12-25 21:10 签为纸面 PROOF（签核书 db76f0e6 第 13 件）。拼图第 3 页首行 R5（满秩）、R6（最大速度上界）只有纸面证明。
+
+## L-R6（SIEVE §3.1 (6)：余子式速度上界）
+设 n≥2，w : Fin (n+1) → ℤ，各项为正且 gcd 为 1（本原）。A 是 n×(n+1) 整数矩阵，第 k 行各项绝对值 ≤ H k（H k ≥ 1），A.mulVec w = 0，且 A 的秩为 n。
+结论：对每个 i，(w i:ℝ) ≤ (n:ℝ)^((n:ℝ)/2) * ∏ k, (H k:ℝ)。
+证明骨架：带符号极大子式向量 c 满足 A c = 0 且 c ≠ 0（秩 n），零空间一维 ⇒ c = λ w，λ 为非零整数（w 本原）；|w i| ≤ |c i| ≤ Hadamard 界。
+若此版 Mathlib 无 Hadamard 不等式，先交较弱的 |det| ≤ n!·∏H_k 版本，并在 README 写明。
+交付：PT019-LEAN-R6-A08.zip（SieveR6.lean、axioms 输出、build.log、SHA256SUMS、README）。
+状态词：Lean 编过记 TEST；PROOF 只由 A00 裁定。
+
+终端公式（TF）OPEN · 关网（WEB OFF）· 不开 Q · 不上墙、不改台账

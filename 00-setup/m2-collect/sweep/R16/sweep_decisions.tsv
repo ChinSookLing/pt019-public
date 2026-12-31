@@ -1,0 +1,10 @@
+id	recommendation	source	finding	remaining
+S078	T	Q251 bind251/cite251/dpath251; CP02 original	27 rows; 49 source assertions; 11 pins; six generated files match	Conditional; three row-ref/count textual errata separately recorded; G4 remains
+S079	T	Q251; Q240 §4; CP02	Nine relation-kernel path layers; CL6 3b+559 CL7 3b+2299	Inherited CP02/C3 assumptions; b bitlen; not full transient bound or reprice
+S080	T	Q246 original two runs; Q251 xcheck/xmax	12322 observations 0 violations; local exact int_kernel 12322/12322	Historical reduced/temporary traces only; no CL7/D1/L351 replay
+S081	T	Q251 §2(2)/§4; Q215 original continuation	3.12.16 receipts twice, stderr36/36, shadow40, core4/4, five files match 3.13.5	Historical receipts not fresh 3.12.16 execution; 407 and 184-command replay not closed
+S082	K	Q251 G1	Rank4/5 intermediate width open; row-ref correction	No global integer basis and GSO Fraction envelope; earlier cards GAP
+S083	K	Q251 G2	Rank3 integer bound candidate only	Fraction ratio/gcd/reduction temporaries open
+S084	K	Q251 G3	lll34 output bound conditional	Exit invariant not asserted; finite samples not proof
+S085	T	Q252 A05 1-4; R15 Q248	Five delta polynomials, 114 B_d ledger rows, 20 tail rows and 6 ZR rows checked	Conditional pricing only; no proof; 48 Delta7 remain
+S086	K	Q252 A05 item5; Q248 angle widths/primitives	Six high-rank numerical substitutions match; no counterexample	2a+3 operand reserve/continuous widths not proven; Q234 binding OPEN

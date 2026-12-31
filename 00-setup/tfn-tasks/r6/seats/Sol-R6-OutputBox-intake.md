@@ -1,0 +1,1 @@
+Sol R6 OutputBox intake (2026-12-23 15:20 via Tuzi): verified XJ packs 124bd3bd (14/14) and 891e53ef (15/15), native 5/5 MATCH rc=0. Center exit pc=1128 TEST; zero-dim exit pc=180 GAP; general two-exit back-derivation OPEN. Target invariant: 0<=x_p<=|v_p|-1 and 0<=N|v_i|x_p-N|v_p|x_i+|v_i|-|v_p|<=(N-2)|v_p| for i!=p. No derivation yet.

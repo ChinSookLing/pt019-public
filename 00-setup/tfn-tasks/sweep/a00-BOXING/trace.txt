@@ -1,0 +1,21 @@
+guard 54 central positions 351 rows 52 read 53 witness 1/56 1/28 40/81 2/81
+boundaries 54 105 patterns 53 pack 27
+reuse 54 slots 26 first/last 28 53
+guard 55 central positions 366 rows 53 read 54 witness 1/57 2/57 163/330 4/165
+boundaries 55 105 patterns 53 pack 27
+reuse 55 slots 27 first/last 28 54
+descent 3 [8, 6, 6, 6, 4, 4, 4, 3, 3, 3, 2, 2, 2, 1, 1, 1, 0]
+descent 13 (28, 24, 0)
+K () tau 4 sets [(6,), (6, 7), (7,), (7, 8), (7, 9), (8,), (8, 9), (9,)]
+K (10,) tau 4 sets [(6,), (6, 7), (7,), (7, 8), (7, 9), (8,), (8, 9), (9,)]
+K (14,) tau 4 sets [(6,), (6, 7), (7,), (7, 8), (7, 9), (8,), (8, 9), (9,)]
+K (18,) tau 3 sets [(6,), (6, 7), (7,), (7, 8), (7, 9), (8,), (8, 9)]
+K (10, 14) tau 4 sets [(6,), (6, 7), (7,), (7, 8), (7, 9), (8,), (8, 9), (9,)]
+K (10, 18) tau 3 sets [(6,), (6, 7), (7,), (7, 8), (7, 9), (8,), (8, 9)]
+K (14, 18) tau 3 sets [(6,), (6, 7), (7,), (7, 8), (7, 9), (8,), (8, 9)]
+K (10, 14, 18) tau 3 sets [(6,), (6, 7), (7, 8), (7, 9), (8,), (8, 9)]
+exchange 9 time states 163 checks 128
+drop (11, 14) tau 4 actual slots [(1,), (1, 2), (1, 2, 3), (1, 2, 3, 4), (2,), (2, 4), (3,), (4,)]
+drop (11, 13, 14) tau 2 actual slots [(1,), (1, 2), (1, 2, 3), (1, 2, 3, 4), (2,), (2, 4)]
+mediant 54 same/one/two [47, 155, 19]
+mediant 55 same/one/two [76, 139, 11]

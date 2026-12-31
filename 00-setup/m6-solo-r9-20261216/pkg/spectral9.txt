@@ -1,0 +1,5 @@
+empty local single-guard cases checked rho>1/64 448
+least observed rho,B,w,s (Fraction(49251881396, 49744465867), (1, 4, 7), 9, Fraction(1, 3))
+locked family N, number of explicit j 10 2
+locked family N, number of explicit j 15 3
+locked family N, number of explicit j 20 4

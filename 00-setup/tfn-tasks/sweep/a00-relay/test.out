@@ -1,0 +1,19 @@
+N= 14 B= 13 trim= [52, 42, 32, 22, 14, 8, 6, 4, 2, 0] t= 1/14 min= 1/14
+  closed graph survivors= 58
+N= 14 B= 24 trim= [58, 42, 32, 22, 14, 8, 6, 4, 2, 0] t= 1/14 min= 1/14
+  closed graph survivors= 58
+N= 15 B= 170 trim= [194, 28, 8, 0] t= 1/45 min= 1/15
+N= 8 B= 2489 trim= [792, 74, 4, 0] t= 37/56 min= 1/7
+N=12, trim= [60, 40, 32, 30] rows= 11 turns centered on 12= [(5, 12, 7, 1, 1, 1), (7, 12, 5, 1, 1, 1)]
+cross-block 2,24,21,5: lcm*distance= 2/3 X12 contains 1/13; safe t=1/14
+N=12 second case, trim= [70, 42, 40] SCC= 40 rows with (3)= 11
+edge memory, states, survivors= [(1, 40, 40), (2, 50, 48), (3, 58, 48), (4, 64, 0)] length-16 paths=0; 2/13 min=2/13
+N=5, trim= [30, 8] t=5/12 min= 1/4
+survivors [(8, 40, 8), (35, 40, 10), (35, 45, 15), (40, 8, 8), (40, 35, 10), (40, 45, 15), (45, 35, 15), (45, 40, 15)]
+bad four edges 9/140 times 35= 9/4
+lengths 1 to 9, counts= [8, 9, 10, 9, 6, 3, 2, 1, 0]
+slip n= 2 N= 24 edges= 4 error=1/2 safe= 4/35 min= 2/35
+slip n= 5 N= 60 edges= 10 error=1/2 safe= 4/83 min= 2/83
+slip n= 32 N= 384 edges= 64 error=1/2 safe= 4/515 min= 2/515
+slip n= 200 N= 2400 edges= 400 error=1/2 safe= 4/3203 min= 2/3203
+OK

@@ -1,0 +1,8 @@
+A03 Hesper check of REFUTE-TSTAR-Opus (2026-12-26 14:55 +08)
+zip sha256 d2682294232252e2645f104f3a997351236d185a736578792d97d2be88974faa
+md  sha256 4d3bae958cc0d6e49ff16119727019032fb934f202bc2741e536dc8f006550f1
+SHA256SUMS 15/15 OK.
+audit_h.py identical to A00 pack H (7b9adaa2...); g2.py identical to A00 (54b9268e...).
+tstar.py on lists/ (4,223) replay x2: byte-identical to out/tstar.out (P_B fail 7, P_3 fail 1, T* 0).
+consist.sh not run here (no C compiler); instead A03 ran A00 Python gen.py at maxV<=60, m=3..6 and compared with lists/ filtered to maxV<=60: 433/382/36/118 lists, identical.
+Status: TEST (refute search, 0 T* counterexample in range). (RESCUE-S) recorded IDEA.

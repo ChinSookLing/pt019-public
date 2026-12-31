@@ -1,0 +1,38 @@
+== CL6 F5-INT B=36 seed=153 N=20000 maxbits=40 ==
+  cl6_F3-k1                                    5099
+  cl6_F3-k2                                    5601
+  cl6_F3-k3m0                                  4108
+  cl6_F3-k3m1                                  4655
+  cl6_F3-k3m2                                  3328
+  cl6_U3-2+1                                   20509
+  cl6_U3-T0                                    57
+  cl6_U3-T1                                    1685
+  cl6_U3-T2                                    4203
+  cl6_equality_5V_F3-k3m1                      220
+  cl6_equality_5V_U3-2+1                       919
+  cl6_equality_5V_U3-T1                        60
+  cl6_equality_5V_U3-T2                        180
+  cl6_equality_5V_m3-k3m1                      120
+  cl6_exhaustive_sets                          66711
+  cl6_m0                                       23929
+  cl6_m2                                       10521
+  cl6_m3-k3m0                                  794
+  cl6_m3-k3m1                                  1160
+  cl6_m3-k3m2                                  1062
+  cl6_maxD0_over_V_x1000_F3-k1                 2000
+  cl6_maxD0_over_V_x1000_F3-k2                 1999
+  cl6_maxD0_over_V_x1000_F3-k3m0               1666
+  cl6_maxD0_over_V_x1000_F3-k3m1               5000
+  cl6_maxD0_over_V_x1000_F3-k3m2               1989
+  cl6_maxD0_over_V_x1000_U3-2+1                5000
+  cl6_maxD0_over_V_x1000_U3-T0                 961
+  cl6_maxD0_over_V_x1000_U3-T1                 5000
+  cl6_maxD0_over_V_x1000_U3-T2                 5000
+  cl6_maxD0_over_V_x1000_m0                    1250
+  cl6_maxD0_over_V_x1000_m2                    1976
+  cl6_maxD0_over_V_x1000_m3-k3m0               1666
+  cl6_maxD0_over_V_x1000_m3-k3m1               5000
+  cl6_maxD0_over_V_x1000_m3-k3m2               1973
+  cl6_random                                   20000
+VIOLATIONS 0 (every asserted bound held on every record)
+rc=0

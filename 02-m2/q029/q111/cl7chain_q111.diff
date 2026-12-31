@@ -1,0 +1,95 @@
+--- frozen/q058/g2.py
++++ cl7chain/g2cl7.py
+@@ -1,4 +1,7 @@
+-"""PT019-Q058 (Opus, A02): G2 -- N = 7 ZR chain: rank 5 -> 4 -> 3 ZR levels joined to the signed rank-2 end (21L).  TEST harness.
++"""PT019-Q111 (Hesper) g2cl7.py = Q058 g2.py (9be409f3...) with the W6 centre on the REAL CL7.a49_select
++(cl7load v3.1, A49 package = Q109 poly45-v2 zip a67b381d..., poly45 a9ce1a4c...; see cl7bind.py); rank 2 via threefcl7 (W6 adapter
+++ CL7.a49_select) and d4cl7 (pair phase, then CL7.c45_read). TEST harness.  --- Q058 docstring follows ---
++PT019-Q058 (Opus, A02): G2 -- N = 7 ZR chain: rank 5 -> 4 -> 3 ZR levels joined to the signed rank-2 end (21L).  TEST harness.
+ Per level (rank r in {5,4,3}, six rows):
+   centre   UMN-r(7) with deterministic Lemma W(7): w(tau) = sum tau^q e_q, tau <= 6(r-2); closed 1/6 time for the <= 5 distinct
+            |l.w| through wrapper W6 (dedupe |v|, divide by gcd, pad with smallest missing positive integers to five values);
+@@ -12,7 +15,9 @@
+ from fractions import Fraction as F
+ from math import gcd, floor
+ sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+-import g7, umn, d4, threef
++sys.path.insert(1, '/workspace/work/pt019/q029/q099/frozen/q058')   # Q111: frozen Q058 modules (read-only)
++import g7, umn, cl7bind as CLB
++import d4cl7 as d4, threefcl7 as threef   # Q111: rebound copies
+ import chain6 as C6, zrd4 as Z, g1 as G1
+ M = Z.M
+ dot, n2 = Z.dot, Z.n2
+@@ -33,7 +38,7 @@
+         if c not in S2: S2.append(c)
+         c += 1
+     S2.sort()
+-    a, D = umn.lrc_time(S2, 6)                       # stand-in for A49-T01 on the five values S2
++    _s = CLB.a49_w6(S2, 'w6'); a, D = _s.time.numerator, _s.time.denominator   # Q111: real CL7.a49_select (A49-T01, poly45 v2)
+     assert all(6 * min(a * s % D, D - a * s % D) >= D for s in S2)
+     t = F(a, D * g)
+     assert all(nrm(t * v) >= F(1, 6) for v in vals)
+--- frozen/q058/threef.py
++++ cl7chain/threefcl7.py
+@@ -1,4 +1,7 @@
+-"""PT019-Q043 (Opus): 3f (N = 7, dim L = 5) membership and the rank-one -> rank-two reduction (Lemma R12).
++"""PT019-Q111 (Hesper) threefcl7.py = Q058 threef.py (71737f81...) with the rank-2 UMN centre on the REAL CL7.a49_select
++through the W6 adapter (cl7bind.w6_time: |v|, dedupe, /gcd, pad, sort; t = t'/g; out of domain -> A49Domain, fail closed);
++d4 -> d4cl7 (C45 fallback). TEST harness.  --- original docstring follows ---
++PT019-Q043 (Opus): 3f (N = 7, dim L = 5) membership and the rank-one -> rank-two reduction (Lemma R12).
+ For u with dim L(u) = 5: take 4 independent lifts (height-first) -> L' (dim 4, V-spanned, key in K_th(7)) -> saturated rank-2
+ Lambda' = L'^perp cap Z^6 containing u -> u = A' x'.  Then the signed rank-2 machinery applies: UMN centre (t from a closed
+ 1/6 time for the <= 5 distinct |l.w|; exhaustive search stands in for A49-T01), rho' = 1/(42 L'), LR2-SQ if |x'|_1 > 21 L',
+@@ -8,7 +11,9 @@
+ from fractions import Fraction as F
+ from math import gcd, floor
+ sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+-import g7, umn, d4
++sys.path.insert(1, '/workspace/work/pt019/q029/q099/frozen/q058')   # Q111: frozen Q058 modules (read-only)
++import g7, umn, cl7bind as CLB
++import d4cl7 as d4   # Q111: rebound copy
+ 
+ def reduce12(u, lv, drop=None):
+     B = g7.basis_rows(list(lv)); assert len(B) == 5
+@@ -24,7 +29,7 @@
+     return A, x, g7.key_L(four)
+ 
+ def certify(u, A, x):
+-    w, v = umn.construct(A); c, D = umn.lrc_time(v, 6); t = F(c, D); th = (t * w[0], t * w[1])
++    w, v = umn.construct(A); t = CLB.w6_time(v, 'certify'); th = (t * w[0], t * w[1])   # Q111: W6 adapter + real CL7.a49_select
+     L = max(abs(a) + abs(b) for a, b in A); rho = F(1, 42 * L)
+     assert all(rho * (abs(a) + abs(b)) <= d4.nrm(a * th[0] + b * th[1]) - F(1, 7) for a, b in A)
+     if abs(x[0]) + abs(x[1]) > 21 * L:
+--- frozen/q058/d4.py
++++ cl7chain/d4cl7.py
+@@ -1,4 +1,6 @@
+-"""4d on-demand finite certificate rule, TEST on keys from sample7.out (first K lines).
++"""PT019-Q111 (Hesper) d4cl7.py = Q058 d4.py (38de71e0...) with the witness D-scan (L22-26) replaced by the REAL
++CL7.c45_read (cl7bind.c45_fallback); the pair phase (L16-21) is kept unchanged. TEST harness.  --- original docstring follows ---
++4d on-demand finite certificate rule, TEST on keys from sample7.out (first K lines).
+ Per key: A (HNF rows), L = max |l_k|_1, UMN center theta = t*w (t: closed-1/6 time for the <= 5 distinct |v|, found by exhaustive
+ search as a stand-in for the signed six-runner selector A49-T01), rho = 1/(42 L), box condition checked exactly.
+ Finite domain F_A = { x primitive : 0 < (Ax)_1 < ... < (Ax)_6, |s| + |p| <= 21 L } enumerated completely; each member gets an
+@@ -9,7 +11,8 @@
+ from fractions import Fraction as F
+ from math import gcd, floor, ceil
+ sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+-import umn
++sys.path.insert(1, '/workspace/work/pt019/q029/q099/frozen/q058')   # Q111: frozen Q058 modules (read-only)
++import umn, cl7bind as CLB
+ def nrm(x):
+     x = x - floor(x); return min(x, 1 - x)
+ def ok(u, a, D): return 0 < a < D and all(7 * min(a * v % D, D - a * v % D) >= D for v in u)
+@@ -19,11 +22,7 @@
+             D = u[i] + u[j]
+             for a in range(1, D):
+                 if ok(u, a, D): return a, D
+-    D = 1
+-    while True:
+-        D += 1
+-        for a in range(1, D):
+-            if ok(u, a, D): return a, D
++    return CLB.c45_fallback(u)                       # Q111: real CL7.c45_read replaces the unbounded D-scan stand-in
+ def sgn(x): return (x > 0) - (x < 0)
+ def lr2sq(theta, rho, s, p):
+     L1 = abs(s) + abs(p); f0 = p * theta[0] - s * theta[1]; k = ceil(f0 - rho * L1); assert k <= f0 + rho * L1

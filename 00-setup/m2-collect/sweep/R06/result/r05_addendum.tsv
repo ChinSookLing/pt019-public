@@ -1,0 +1,9 @@
+id	previous_code	proposed_code	basis	remaining
+S007	X	X	Hesper confirms original old poly45 source not archived	permanent historical raw evidence GAP
+S008	T	T	Hesper confirms Q100 tasks.tar.gz not archived	permanent historical per-case evidence GAP
+S014	T	T	Q182 4 and Q172 original rebuilt twice; 8 local tests	no whole-chain claim
+S015	T	T	Q172 original v9 swap seven rc=0; 30 digest receipt	original Q170 and swapped output files not included; no fresh chain replay
+S018	T	P	Q179 2.6 three-round symbolic trace; frozen 2996/2996; original X0 20000	A00 review only for universal k=3-inclusive lower bound, not SRM upper
+S019	K	K	Q179 case C; K/M witnesses reproduced	SRM/TB upper invariant open
+S020	K	K	Q172 conditional S-UNR caps recomputed	SRM assumption and natural reachability open
+S022	T	T	Q180 A05/Hesper original; 111/111 evals 54/54 ceil and both UMN polynomials	DeepSeek 64% read; no 28/70 adopted

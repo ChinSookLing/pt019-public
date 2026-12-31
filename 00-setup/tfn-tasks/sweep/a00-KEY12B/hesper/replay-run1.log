@@ -1,0 +1,38 @@
+PASS manifest 47
+2 1 {'nodes': 1, 'free': 1}
+3 3 {'nodes': 1, 'pack': 1}
+4 36 {'nodes': 201, 'pack': 100, 'free': 1}
+PASS named inputs 29 two modes
+PASS base13 direct D3 only, 30038
+PASS ordered box 2 1 1
+PASS ordered box 3 3 9
+PASS ordered box 4 36 46656
+PASS equality, excess at 1/N, seven at 4/13
+PASS directions 301 negative b 54 eligible child returns 6311 ties 190
+PASS Lean Chain
+PASS Lean Z
+PASS Lean Capped11
+PASS Lean Tree11
+PASS Lean Table2
+PASS Lean Table3
+PASS Lean Table4
+PASS Lean Merge12
+PASS Lean DistanceB
+PASS Lean BoxesB
+PASS Lean SelectB
+PASS Lean ReturnB
+PASS Lean GateB
+PASS Lean InductB
+PASS Lean HeightB
+PASS Lean ReaderB
+PASS Lean FiniteB
+PASS Lean FinishB
+PASS axiom reports 103 of which GateB 62
+PASS KEY-12B reduction only. General existence OPEN.
+{'n': 3, 'W': (2, 1), 'g': 1, 'kind': 'leaf', 't': Fraction(1, 3), 'out': Fraction(1, 3)}
+{'n': 4, 'W': (1, 2, 37), 'M': 37, 'Q': 6, 'box': 36, 'x': 0, 'y': 1, 'U': [1, 2, 0], 'i': 2, 'j': 0, 'b': 1, 'P': 38, 'R': 1, 'V': [37, 74, -37], 'C': (2, 1), 'g': 1, 'kind': 'lift', 'child': Fraction(1, 3), 'c': 13, 't': Fraction(38, 111), 'out': Fraction(38, 111)}
+t 38/111 folds [38, 35, 37]
+{'n': 3, 'W': (2, 1), 'g': 1, 'kind': 'leaf', 't': Fraction(1, 3), 'out': Fraction(1, 3)}
+{'n': 4, 'W': (1, 2, 37), 'M': 37, 'Q': 12, 'box': 144, 'x': 0, 'y': 1, 'U': [1, 2, 0], 'i': 2, 'j': 0, 'b': 1, 'P': 38, 'R': 1, 'V': [37, 74, -37], 'C': (2, 1), 'g': 1, 'kind': 'lift', 'child': Fraction(1, 3), 'c': 13, 't': Fraction(38, 111), 'out': Fraction(38, 111)}
+t 38/111 folds [38, 35, 37]
+ELAPSED 18 s

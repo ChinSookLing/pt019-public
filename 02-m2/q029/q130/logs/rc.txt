@@ -1,0 +1,9 @@
+bad rc=0 wall=0s
+edge rc=0 wall=2s
+w6 rc=0 wall=10s
+stress rc=0 wall=83s
+replay45 rc=0 wall=182s
+dir5 rc=0 wall=90s
+dir4 rc=0 wall=76s
+dir0 rc=0 wall=12s
+DONE

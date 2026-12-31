@@ -1,0 +1,4 @@
+test	records	violations	evidence
+stderr	36	0	historical normalized SHA
+shadow	40	0	historical banners
+core	4	0	historical core hashes

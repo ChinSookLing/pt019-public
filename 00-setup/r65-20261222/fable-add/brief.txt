@@ -1,0 +1,6 @@
+Original archives A00 37/37 and Fable 18/18 PASS
+50 origin peaks, 116 interval certificates, 48 strict, 2 plateaux, 50 level-7 projections PASS
+9 x 64 compatible quarter-shift intervals, level 1/8, width 1/2000 PASS
+Primitive tuples 3157404993 35985527691 PASS
+B+ constants for m=4, alpha=1/8: heights 5 16 50, single 160 274 PASS
+R65 FABLE ADD BRIEF PASS

@@ -1,0 +1,1 @@
+A03 check REFUTE-CORE (15:45 +08): zip d4adeac8, md c3001ee1; SUMS OK; audit_h/g2 = A00; core.py on gen300/gen600/genRX (370 lists) replay x2 byte-identical; validate*.py need compiled corecand (no gcc here), not replayed. Result TEST: T* 0, P_3 fail 1 (R), P_B fail 0; RESCUE-S nothing to test.

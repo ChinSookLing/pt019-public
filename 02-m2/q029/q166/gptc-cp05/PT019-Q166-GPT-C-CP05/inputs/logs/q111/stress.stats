@@ -1,0 +1,33 @@
+{
+ "mode": "stress",
+ "seed": 2,
+ "n": 3000,
+ "wall_s": 87.0,
+ "python": "3.12.16",
+ "recursionlimit": 1000,
+ "bind": "Q111 CL7 BIND a49=v2 poly45 a9ce1a4c46adc9ac8a968fee28c8d4385eb313295dcc01eb093284d12a53e44e (zip a67b381d087f3cf3ea6fbede520390f6fdd0c45fff6e956de06cd4507ab7bff6) | c45 t7 da69f1048267c0ef599d2507e74465b9a84372d579a20ad78b9e2974dbc28f46 (zip 39e22f4e8f46d6a2186b6a61e9745329a42e88521cd8cbb783fc54d0dfa1bfdd) | cl7load 7272416bc0803fcafe5806f757817b9d84b4513d3858443b2739d9b4261ef4b0 | recursionlimit 1000",
+ "counters": {
+  "branch.finite": 8968,
+  "branch.middle-babai": 26,
+  "branch.rank1": 2,
+  "branch.rank2": 1,
+  "branch.rank3": 1,
+  "branch.rank3-Z14": 1,
+  "branch.rank4": 1,
+  "w6.branch.finite": 8968,
+  "w6.branch.middle-babai": 26,
+  "w6.branch.rank1": 2,
+  "w6.branch.rank2": 1,
+  "w6.branch.rank3": 1,
+  "w6.branch.rank3-Z14": 1,
+  "w6.branch.rank4": 1,
+  "w6.calls": 9000
+ },
+ "extra": {},
+ "max_input": {
+  "w6": 315
+ },
+ "pair_phase_hits": 0,
+ "chain_exceptions": 0,
+ "exc": []
+}

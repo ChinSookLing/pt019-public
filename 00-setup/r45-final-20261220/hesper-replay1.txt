@@ -1,0 +1,52 @@
+./LEAN-REVIEW.md: OK
+./NEON.md: OK
+./NEXT-R46.md: OK
+./README.md: OK
+./RULING.md: OK
+./audit.out: OK
+./audit.py: OK
+./near45.py: OK
+./ref/PT019-R45-merged.zip: OK
+./replay.sh: OK
+ref/PT019-R45-merged.zip: OK
+./README.md: OK
+./a00/PT019-M6-A00-R45-E.zip: OK
+./a01-neon/R45-neon.md: OK
+./a02/PT019-R45-A02.zip: OK
+./a02/hesper-lean-v17.log: OK
+./a03/hesper-neon45.out: OK
+./a03/hesper-neon45.py: OK
+./a03/p45.out: OK
+./a03/p45.py: OK
+./a03/replay1.txt: OK
+./a03/replay2.txt: OK
+./seats/A05-DeepSeek-R45-E.md: OK
+./seats/A10-Qwen-R45-E.md: OK
+PT019-R45-A02.md: OK
+TFN_R45_v17.lean: OK
+audit45.out: OK
+audit45.py: OK
+lib/reinsert.py: OK
+lib/swap42.py: OK
+r45.out: OK
+r45.py: OK
+ref/PT019-R45-OPEN.zip: OK
+ref/TFN_R44_v16.lean: OK
+replay.sh: OK
+A03 log only, rc=0, warnings 12 v16 prefix OK
+D10 pairs 29 rows checked 1743
+Neon I & II exact interval checks OK
+inputs subsets components sealed cut cut_only_multi actual_cut additional_near 2384 91072 73178 12905 1047 0 2384 641
+challenge (1, 4, 5, 6, 7, 11, 16) n [6, 6, 4, 4, 6, 4, 2] C_single [6, 6, 6, 5, 6, 4, 5] near_single [6, 4, 8, 8, 10, 6, 0] blocked [6, 4, 4, 4, 4, 2, 0]
+nonempty subsets 127 min C-n 0 tight 15
+d, max ell, excess 2 -1 4
+d, max ell, excess 4 -4 8
+d, max ell, excess 5 -5 13
+d, max ell, excess 6 -4 12
+d, max ell, excess 7 -3 10
+d, max ell, excess 11 -9 20
+d, max ell, excess 16 -10 26
+A00 independent checks OK
+proposal control (2, 11, 12, 19) C, near, >tau, >=-tau (4, 2, 0, 1)
+R46 draft control OK
+R45 A00 step 3 replay OK

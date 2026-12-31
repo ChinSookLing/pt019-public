@@ -1,0 +1,3 @@
+'Rise.perm_sep' depends on axioms: [propext, Quot.sound]
+'Rise.inverse' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rise.shift_mod' depends on axioms: [propext, Classical.choice, Quot.sound]

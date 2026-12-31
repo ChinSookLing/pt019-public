@@ -1,0 +1,19 @@
+metric	value
+coverage unique	858
+TEST_MATCH	156
+diagnostic excluded	227
+GAP old	475
+A	268
+B	69
+C	95
+D	43
+S3 remaining open	207
+D43 triggered	42
+D43 not triggered ordinal	473
+B65	65
+S2A	40
+remaining A before S2B	228
+A268 completed index	268
+Q197 cold control coefficient	24
+Q197 cold constant	25
+Q197 hot	3

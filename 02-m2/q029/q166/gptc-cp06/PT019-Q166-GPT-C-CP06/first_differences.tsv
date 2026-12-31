@@ -1,0 +1,7 @@
+reference	new_source	scope	previous	current	interpretation
+CP04 branch_polynomials.tsv	CP05 cp04_crosscheck.tsv	same scopes / exact coefficients	37	37	all exact sums and three evaluations match
+Q160 sec5.3	bc160.py:192-215,275-289; chain6_v8:246	first scope difference for CL6	A49 nonplane OPEN; rank2 6.9 outside	A49 only at rank2; Delta6 once	not per-layer cost; baseline unchanged
+Q160 sec1.4/5.3	bc160.py:275-284	top kernel accounting	text says included	script total starts entry_solve; mu used for LA	record scope difference; leave named term, no proof judgement
+Q160 comp_a49_plane	CP05 layer_substitutions.tsv	CL7 nonplane-only layer	old poly45 charged even for nonplane	subtract exact old poly then replace W6	mixed alternate retains old poly only on plane side
+Q160 bc.out	CP05 composition_polynomials.tsv	Q160 original exact integer ceiling coefficients	P6/P7 5 each	10/10	exact reproduce; no floating logs or display
+CP04 core+loader	CP05 w6_adapters.tsv	W6 two-stage normalize	input raw w	selector sees S2 width s<=w+2 or <=8 finite	real repeat normalization; add outer and original nrm once

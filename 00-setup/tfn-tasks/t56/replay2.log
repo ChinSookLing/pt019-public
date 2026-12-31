@@ -1,0 +1,14 @@
+SHA256SUMS 44 PASS
+Lean (version 4.16.0, aarch64-unknown-linux-gnu, commit 128a1e6b0a82, Release)
+gcd row checks 7560 joint checks 1080
+row test vs direct strict veto 194334
+N=9 scores [0, 0, 0, 0, 0, 0, -1, -4]
+N=17 moments, unnormalized [34, 60, 140, 511, 1435, 3059] second distribution over 64 {1: 1912, 3: 70, 5: 98, 7: 23, 13: 14, 15: 59}
+2..N-1,2N: N=9..61 checked
+N=74 max full score 0 p=9 votes [8, 1, 1, 2, 1, 0, 2, 1, 1] time 371/666
+N 74 p9 [8, 1, 1, 2, 1, 0, 2, 1, 1] unit read 371/666
+N 704 p9 [8, 1, 1, 2, 1, 0, 2, 1, 1] unit read 3521/6336
+N 1334 p9 [8, 1, 1, 2, 1, 0, 2, 1, 1] unit read 6671/12006
+N 1964 p9 [8, 1, 1, 2, 1, 0, 2, 1, 1] unit read 9821/17676
+PASS
+Lean 4.16.0 · 32 dependencies + 7 files · 33/33 checks PASS

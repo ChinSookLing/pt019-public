@@ -1,0 +1,9 @@
+run	d	lll calls	swaps max	swaps total	iters max	iters total	gso max/call	gso total	gso L111 init	gso L116 after update	gso L119 after swap	round() L114 total	gso != L111+L116+L119 (calls)	iters > 2 swaps + d - 1 (calls)	gso > (2 swaps + d) d + 1 = k225 bound (calls)	max (gso-1)/iter
+CL7v6+FP1:edge	1	15	0	0	0	0	1	15	15	0	0	0	0	0	0	0.000
+CL7v6+FP1:edge	2	107	1	14	2	121	4	209	107	88	14	121	0	0	0	1.500
+CL7v6+FP1:edge	3	174	3	53	6	432	7	588	174	361	53	637	0	0	0	1.666
+CL7v6+FP1:edge	4	404	5	208	11	1602	11	2163	404	1551	208	3206	0	0	0	2.000
+CL7v6+FP1:edge	5	948	6	747	16	5207	21	7522	948	5827	747	13135	0	0	0	2.500
+CL7v6+FP1:edge	6	2134	29	13716	58	35678	67	45684	2134	29834	13716	99120	0	0	0	2.400
+CL7v6+FP1:replay45	5	8	2	3	8	38	10	54	8	43	3	95	0	0	0	1.500
+CL7v6+FP1:replay45	6	28	25	283	52	648	66	899	28	588	283	1645	0	0	0	2.200

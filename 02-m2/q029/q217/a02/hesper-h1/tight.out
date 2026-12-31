@@ -1,0 +1,25 @@
+TIGHT a=2^10+.. #0 OK cert=b93f0931a5927954 m=0 nodes=[1, 0, 0, 0, 0, 0] maxbr=[0, 0, 0, 0, 0, 0] babai_hits=1 hull_steps=0 swaps=1 width=37
+TIGHT a=2^10+.. #1 OK cert=8146cea1d55a3656 m=0 nodes=[1, 0, 0, 0, 0, 0] maxbr=[0, 0, 0, 0, 0, 0] babai_hits=1 hull_steps=0 swaps=0 width=54
+TIGHT a=2^10+.. #2 OK cert=93c653b3e9dbfd0f m=0 nodes=[1, 1, 0, 0, 0, 0] maxbr=[2, 0, 0, 0, 0, 0] babai_hits=1 hull_steps=0 swaps=0 width=38
+TIGHT a=2^10+.. #3 OK cert=304945b8145c7a70 m=0 nodes=[1, 1, 1, 0, 0, 0] maxbr=[2, 2, 0, 0, 0, 0] babai_hits=1 hull_steps=0 swaps=0 width=54
+TIGHT a=2^10+.. #4 OK cert=27c311f318cc0766 m=0 nodes=[1, 0, 0, 0, 0, 0] maxbr=[0, 0, 0, 0, 0, 0] babai_hits=1 hull_steps=0 swaps=0 width=51
+TIGHT a=2^10+.. #5 OK cert=5d03b493833e770c m=0 nodes=[1, 0, 0, 0, 0, 0] maxbr=[0, 0, 0, 0, 0, 0] babai_hits=1 hull_steps=0 swaps=0 width=50
+TIGHT a=2^30+.. #0 OK cert=462a07d37a29c045 m=0 nodes=[1, 1, 1, 0, 0, 0] maxbr=[2, 3, 0, 0, 0, 0] babai_hits=1 hull_steps=0 swaps=1 width=131
+TIGHT a=2^30+.. #1 OK cert=8ed0abcf0be44223 m=0 nodes=[1, 0, 0, 0, 0, 0] maxbr=[0, 0, 0, 0, 0, 0] babai_hits=1 hull_steps=0 swaps=0 width=132
+TIGHT a=2^30+.. #2 OK cert=5c72cac714582a72 m=0 nodes=[1, 0, 0, 0, 0, 0] maxbr=[0, 0, 0, 0, 0, 0] babai_hits=1 hull_steps=0 swaps=0 width=132
+TIGHT a=2^30+.. #3 OK cert=2b97f4ef50135220 m=0 nodes=[1, 0, 0, 0, 0, 0] maxbr=[0, 0, 0, 0, 0, 0] babai_hits=1 hull_steps=0 swaps=0 width=131
+TIGHT a=2^30+.. #4 OK cert=95e417ea17452d87 m=0 nodes=[1, 0, 0, 0, 0, 0] maxbr=[0, 0, 0, 0, 0, 0] babai_hits=1 hull_steps=0 swaps=0 width=132
+TIGHT a=2^30+.. #5 OK cert=11c105b42834f00d m=0 nodes=[1, 0, 0, 0, 0, 0] maxbr=[0, 0, 0, 0, 0, 0] babai_hits=1 hull_steps=0 swaps=0 width=131
+TIGHT a=2^55+.. #0 OK cert=ec6cb7b4a3179376 m=0 nodes=[1, 0, 0, 0, 0, 0] maxbr=[0, 0, 0, 0, 0, 0] babai_hits=1 hull_steps=0 swaps=0 width=231
+TIGHT a=2^55+.. #1 OK cert=d9428594a826aec4 m=0 nodes=[1, 0, 0, 0, 0, 0] maxbr=[0, 0, 0, 0, 0, 0] babai_hits=1 hull_steps=0 swaps=0 width=230
+TIGHT a=2^55+.. #2 OK cert=66ffff0b8b4976b0 m=0 nodes=[1, 0, 0, 0, 0, 0] maxbr=[0, 0, 0, 0, 0, 0] babai_hits=1 hull_steps=0 swaps=0 width=127
+TIGHT a=2^55+.. #3 OK cert=c3945f4ff884531e m=0 nodes=[1, 0, 0, 0, 0, 0] maxbr=[0, 0, 0, 0, 0, 0] babai_hits=1 hull_steps=0 swaps=0 width=230
+TIGHT a=2^55+.. #4 OK cert=3f370d28be37a2e1 m=0 nodes=[1, 0, 0, 0, 0, 0] maxbr=[0, 0, 0, 0, 0, 0] babai_hits=1 hull_steps=0 swaps=0 width=229
+TIGHT a=2^55+.. #5 OK cert=e3c0c7c8b1a1ee0d m=0 nodes=[1, 0, 0, 0, 0, 0] maxbr=[0, 0, 0, 0, 0, 0] babai_hits=1 hull_steps=0 swaps=0 width=231
+TIGHT a=2^100+.. #0 OK cert=7e32c2d6243af1a0 m=0 nodes=[1, 0, 0, 0, 0, 0] maxbr=[0, 0, 0, 0, 0, 0] babai_hits=1 hull_steps=0 swaps=0 width=410
+TIGHT a=2^100+.. #1 OK cert=5dba3c5edea8fa63 m=0 nodes=[1, 0, 0, 0, 0, 0] maxbr=[0, 0, 0, 0, 0, 0] babai_hits=1 hull_steps=0 swaps=0 width=217
+TIGHT a=2^100+.. #2 OK cert=ff5ec8f6b8e39ce1 m=0 nodes=[1, 0, 0, 0, 0, 0] maxbr=[0, 0, 0, 0, 0, 0] babai_hits=1 hull_steps=0 swaps=0 width=410
+TIGHT a=2^100+.. #3 OK cert=311e5a3f708373ad m=0 nodes=[1, 0, 0, 0, 0, 0] maxbr=[0, 0, 0, 0, 0, 0] babai_hits=1 hull_steps=0 swaps=0 width=411
+TIGHT a=2^100+.. #4 OK cert=79fa25f3cbaf90d2 m=0 nodes=[1, 1, 0, 0, 0, 0] maxbr=[1, 0, 0, 0, 0, 0] babai_hits=1 hull_steps=0 swaps=0 width=413
+TIGHT a=2^100+.. #5 OK cert=effed229e46a8ba9 m=0 nodes=[1, 0, 0, 0, 0, 0] maxbr=[0, 0, 0, 0, 0, 0] babai_hits=1 hull_steps=0 swaps=0 width=213
+TIGHT: 24/24 certified (u_i = i a + eps_i, |eps_i| <= 3: perturbations of the extremal (1..6))

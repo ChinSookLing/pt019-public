@@ -1,0 +1,7 @@
+== T5 directed near-parallel rank-2 tail, Q=2^60 kind=r2 budget=300s
+input: rank 2, sorted u strictly increasing True, gcd(u)=1, u sha a8ac85e52f0fe7d1
+frozen cl7chain_v4 chain_zr: AssertionError consecutive-lines lemma violated
+log: rank 2: LR2-SQ 579283314447305990668632105257347055715785584523568221125/772377752596407987324232013084984213584149033800473513328 (|x|_1=484227031934...
+rank-2 tail: |x|_1=48422703193487573078 > 21L=24211351596743786538 | frozen umn.construct: AssertionError | umn_v2: all l.w != 0 True, |v| distinct 5
+v5 chain_zr certified: route LR2-SQ, a/D sha f26fdac2227683d5, independent closed acceptance True
+T5 PASS

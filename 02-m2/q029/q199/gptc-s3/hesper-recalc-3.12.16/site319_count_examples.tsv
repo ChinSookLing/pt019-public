@@ -1,0 +1,5 @@
+integer_speed_bits_B	k_cap_B_plus_73	alpha_bits	mu1_bits	logX_int_upper	swap_cap	GSO_cap	GSO_Fraction_ops_cap	scope
+32	105	108	280	562	8125	65015	10792490	conditional integer-B example, not measured runtime
+64	137	140	363	727	10511	84103	13961098	conditional integer-B example, not measured runtime
+128	201	204	528	1058	15296	122383	20315578	conditional integer-B example, not measured runtime
+1024	1097	1100	2844	5690	82261	658103	109245098	conditional integer-B example, not measured runtime

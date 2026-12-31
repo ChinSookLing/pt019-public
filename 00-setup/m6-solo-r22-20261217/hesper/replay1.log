@@ -1,0 +1,25 @@
+Python 3.12.16
+audit22.py: OK
+auditlift22.py: OK
+cases22.py: OK
+check22.py: OK
+gate21.py: OK
+gate22.py: OK
+lift22.py: OK
+audit22.txt: OK
+auditlift22.txt: OK
+cases22.txt: OK
+check22.txt: OK
+cases22.json: OK
+family22.json: OK
+Arithmetic22.lean: OK
+PT019-M6-A00-SOLO-R22.md: OK
+README.md: OK
+replay.sh: OK
+/tmp/tmp.0NwUNv6Eku
+audit22 identical
+cases22 identical
+auditlift22 identical
+check22 identical
+cases22.json identical
+family22.json identical

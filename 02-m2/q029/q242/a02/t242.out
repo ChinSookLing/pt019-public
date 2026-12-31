@@ -1,0 +1,5 @@
+O1(a) lll34 (verbatim L421-434, gso L401-409) on 3312 independent pairs in Z^3: Pell-bound violations 0, lambda-bound violations 0
+  max swaps 29 at |b1|^2 = 13558774610046711780701 (Pell bound 58)
+O1(b) trace swaps == lll34 swaps on 3312 pairs; chain inequality x_j >= 2x_{j+1} + x_{j+2} failures: 0
+O1(c) lll34(x) for all nonzero x in [-9,9]^3 (6858 calls): Pell-bound violations 0, max swaps 2
+O2 int_kernel (verbatim L127-162 + counters) on 7284 single rows (n = 3, 4): rounds > 2s_x+3: 0 ; max|U| > 2 alpha 3^l: 0 ; raw product > (alpha+1) 2 alpha 3^l: 0 ; max (rounds - 2 s_x) = 0

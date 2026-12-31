@@ -1,0 +1,52 @@
+chain rank 4: n=18 rel=18 S=18 Lv/Lagr=18 zr_close=0 fail_ok=18 bound=18 l2=18 drop=18 worst_h/bound=0.0692 worst_L83=0.0062 | used: same_basis=2 same_b1=16 | lll34: same_basis=18 same_b1=18
+chain rank 3: n=20 rel=20 S=20 Lv/Lagr=20 zr_close=0 fail_ok=20 bound=20 l2=20 drop=20 worst_h/bound=0.2303 worst_L83=0.0819 | used: same_basis=18 same_b1=18 | lll34: same_basis=18 same_b1=20
+stress rank 4: n=3311 rel=3311 S=3311 Lv/Lagr=3311 zr_close=0 fail_ok=3311 bound=3311 l2=3311 drop=n/a worst_h/bound=0.0516 worst_L83=0.0030 | used: same_basis=799 same_b1=2867 | lll34: same_basis=3311 same_b1=3311
+stress rank 3: n=2035 rel=2035 S=2035 Lv/Lagr=2035 zr_close=0 fail_ok=2035 bound=2035 l2=2035 drop=n/a worst_h/bound=0.3917 worst_L83=0.1944 | used: same_basis=1586 same_b1=1930 | lll34: same_basis=1743 same_b1=2033
+Q095 used-basis-not-signed points: 38
+  u=222,1769,3449,3671,3849 x=3449,1769,3849 r=3 | frozen: rel=1 S=1 Lv=1 zr_close=0 bound=1 same_b1_used=1
+  u=1159,3796,4293,5595,6257 x=3796,5595,6257 r=3 | frozen: rel=1 S=1 Lv=1 zr_close=0 bound=1 same_b1_used=1
+  u=2717,3590,3859,4757,5409 x=3590,3859,4757,5409 r=4 | frozen: rel=1 S=1 Lv=1 zr_close=0 bound=1 same_b1_used=1
+  u=2717,3590,3859,4757,5409 x=-718,4757,5409 r=3 | frozen: rel=1 S=1 Lv=1 zr_close=0 bound=1 same_b1_used=1
+  u=3953,4287,5291,5821,7710 x=4287,5291,5821,7710 r=4 | frozen: rel=1 S=1 Lv=1 zr_close=0 bound=1 same_b1_used=1
+  u=1572,2528,4437,5026,6965 x=1572,4437,5026,6965 r=4 | frozen: rel=1 S=1 Lv=1 zr_close=0 bound=1 same_b1_used=1
+  u=1572,2528,4437,5026,6965 x=4437,5026,1572 r=3 | frozen: rel=1 S=1 Lv=1 zr_close=0 bound=1 same_b1_used=1
+  u=1451,3239,4149,4690,4932 x=3239,4149,4690,4932 r=4 | frozen: rel=1 S=1 Lv=1 zr_close=0 bound=1 same_b1_used=1
+  u=1451,3239,4149,4690,4932 x=-6039,4690,3239 r=3 | frozen: rel=1 S=1 Lv=1 zr_close=0 bound=1 same_b1_used=0
+  u=1426,2061,2717,4778,5439 x=1426,2717,4778,5439 r=4 | frozen: rel=1 S=1 Lv=1 zr_close=0 bound=1 same_b1_used=1
+  u=1426,2061,2717,4778,5439 x=-4091,4778,5439 r=3 | frozen: rel=1 S=1 Lv=1 zr_close=0 bound=1 same_b1_used=1
+  u=2451,4244,4476,6576,8720 x=2451,4476,6576,8720 r=4 | frozen: rel=1 S=1 Lv=1 zr_close=0 bound=1 same_b1_used=1
+  u=2451,4244,4476,6576,8720 x=-7510,6576,2451 r=3 | frozen: rel=1 S=1 Lv=1 zr_close=0 bound=1 same_b1_used=1
+  u=1692,2783,4597,6664,7380 x=1692,4597,6664,7380 r=4 | frozen: rel=1 S=1 Lv=1 zr_close=0 bound=1 same_b1_used=1
+  u=1692,2783,4597,6664,7380 x=4597,-3332,-5844 r=3 | frozen: rel=1 S=1 Lv=1 zr_close=0 bound=1 same_b1_used=0
+  u=2223,2815,3723,4128,7851 x=2815,2223,4128,7851 r=4 | frozen: rel=1 S=1 Lv=1 zr_close=0 bound=1 same_b1_used=1
+  u=2223,2815,3723,4128,7851 x=2223,2815,7851 r=3 | frozen: rel=1 S=1 Lv=1 zr_close=0 bound=1 same_b1_used=1
+  u=532,3902,4434,5193,8263 x=3902,4434,5193,8263 r=4 | frozen: rel=1 S=1 Lv=1 zr_close=0 bound=1 same_b1_used=1
+  u=532,3902,4434,5193,8263 x=2084,5193,3902 r=3 | frozen: rel=1 S=1 Lv=1 zr_close=0 bound=1 same_b1_used=1
+  u=1038,3570,4241,4608,5884 x=3570,4241,4608,5884 r=4 | frozen: rel=1 S=1 Lv=1 zr_close=0 bound=1 same_b1_used=1
+  u=1592,2905,4497,5891,5974 x=2905,4497,5891,5974 r=4 | frozen: rel=1 S=1 Lv=1 zr_close=0 bound=1 same_b1_used=1
+  u=1592,2905,4497,5891,5974 x=4497,5891,5974 r=3 | frozen: rel=1 S=1 Lv=1 zr_close=0 bound=1 same_b1_used=1
+  u=1039,1194,1852,1991,2891 x=1281,1991,2891 r=3 | frozen: rel=1 S=1 Lv=1 zr_close=0 bound=1 same_b1_used=1
+  u=514,3131,3807,4916,5430 x=3807,4916,5430 r=3 | frozen: rel=1 S=1 Lv=1 zr_close=0 bound=1 same_b1_used=1
+  u=170,2834,3471,3741,4208 x=-1417,-2664,4208 r=3 | frozen: rel=1 S=1 Lv=1 zr_close=0 bound=1 same_b1_used=1
+  u=1333,5433,6863,9241,9338 x=5433,6863,9241,9338 r=4 | frozen: rel=1 S=1 Lv=1 zr_close=0 bound=1 same_b1_used=1
+  u=1333,5433,6863,9241,9338 x=6863,9241,1334 r=3 | frozen: rel=1 S=1 Lv=1 zr_close=0 bound=1 same_b1_used=1
+  u=1951,3254,6253,6509,7557 x=3254,6253,6509,7557 r=4 | frozen: rel=1 S=1 Lv=1 zr_close=0 bound=1 same_b1_used=1
+  u=1951,3254,6253,6509,7557 x=-13676,-7033,7557 r=3 | frozen: rel=1 S=1 Lv=1 zr_close=0 bound=1 same_b1_used=1
+  u=819,1735,2950,4810,5206 x=1735,2950,4810,5206 r=4 | frozen: rel=1 S=1 Lv=1 zr_close=0 bound=1 same_b1_used=1
+  u=819,1735,2950,4810,5206 x=2950,4810,-2603 r=3 | frozen: rel=1 S=1 Lv=1 zr_close=0 bound=1 same_b1_used=1
+  u=1863,5933,7796,7947,10087 x=5933,7796,7947,10087 r=4 | frozen: rel=1 S=1 Lv=1 zr_close=0 bound=1 same_b1_used=0
+  u=1863,5933,7796,7947,10087 x=7796,5933,10087 r=3 | frozen: rel=1 S=1 Lv=1 zr_close=0 bound=1 same_b1_used=1
+  u=1372,2480,2519,2595,3776 x=2480,2519,2595,3776 r=4 | frozen: rel=1 S=1 Lv=1 zr_close=0 bound=1 same_b1_used=0
+  u=1372,2480,2519,2595,3776 x=-3128,2595,3776 r=3 | frozen: rel=1 S=1 Lv=1 zr_close=0 bound=1 same_b1_used=1
+  u=2977,5592,7991,8468,11445 x=5592,7991,8468,11445 r=4 | frozen: rel=1 S=1 Lv=1 zr_close=0 bound=1 same_b1_used=1
+  u=1408,1767,3175,3364,4119 x=1767,3175,3364,4119 r=4 | frozen: rel=1 S=1 Lv=1 zr_close=0 bound=1 same_b1_used=1
+  u=1408,1767,3175,3364,4119 x=3175,3364,4119 r=3 | frozen: rel=1 S=1 Lv=1 zr_close=0 bound=1 same_b1_used=1
+--- Q095 points where the used pairwise basis failed the signed conditions (Q095 cols S=8, Lv=9):
+  chain6 u=1451,3239,4149,4690,4932 x=-6039,4690,3239 r=3 used(S=1,cond2=0) | frozen rel=1 S=1 cond2=1 ZRcloses=0 bound=1 same_b1_used=0
+  chain6 u=1692,2783,4597,6664,7380 x=4597,-3332,-5844 r=3 used(S=1,cond2=0) | frozen rel=1 S=1 cond2=1 ZRcloses=0 bound=1 same_b1_used=0
+  chain6 u=1592,2905,4497,5891,5974 x=2905,4497,5891,5974 r=4 used(S=0,cond2=1) | frozen rel=1 S=1 cond2=1 ZRcloses=0 bound=1 same_b1_used=1
+--- points where frozen b1 != used b1:
+  chain6 u=1451,3239,4149,4690,4932 x=-6039,4690,3239 r=3 |b1|inf frozen=77 used=89
+  chain6 u=1692,2783,4597,6664,7380 x=4597,-3332,-5844 r=3 |b1|inf frozen=62 used=68
+  chain6b u=1863,5933,7796,7947,10087 x=5933,7796,7947,10087 r=4 |b1|inf frozen=11 used=10
+  chain6b u=1372,2480,2519,2595,3776 x=2480,2519,2595,3776 r=4 |b1|inf frozen=10 used=13

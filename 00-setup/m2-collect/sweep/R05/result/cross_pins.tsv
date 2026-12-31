@@ -1,0 +1,7 @@
+source	sha256	comparison	status
+lattice.py	da729a7152396157af07de01d620de55874c4d7908eb2939b2c4f328d45288bb	R04 previously verified Q109 member vs Q100 v2 kit pin	MATCH (receipt cross-pin; not current kit source bytes)
+selector.py	43310791ed25a12304fa9135481105dcfad1b810e4a62df74a607db32b5d27ad	R04 previously verified Q109 member vs Q100 v2 kit pin	MATCH (receipt cross-pin; not current kit source bytes)
+poly45.py	a9ce1a4c46adc9ac8a968fee28c8d4385eb313295dcc01eb093284d12a53e44e	R04 previously verified Q109 member vs Q100 v2 kit pin	MATCH (receipt cross-pin; not current kit source bytes)
+Q183-A00	496a291203cf0bb32802ca47dbab3840534fcffdb52096a94e96539636beb2ba	R01 original Q178 input pin vs current supplement bytes	MATCH
+T6 v9_receipt_compare.tsv	7a61982d3249b3c32125cbb22f13bd4a97ece5a6248c5c19ff7d27dec2f2566a	R01 archival hash of table only	PENDING actual rows and Q182 adoption/replay originals
+Q173 T3 FINAL	9e716147c23ff6600aa1ebff55fc7916d4d12cbec3d343f44b84354e2b2ebb29	Q183-A00 exact stated SHA	MATCH

@@ -1,0 +1,44 @@
+ordinal	site_id	entry_class	original_triggers	scope
+44	CL7v4:cl7bind:65:8-65:40:1	directed	T01(1)	historical receipt; not new dynamic replay
+45	CL7v4:cl7bind:65:12-65:34:1	directed	T01(2)	historical receipt; not new dynamic replay
+46	CL7v4:cl7bind:65:58-65:133:1	directed	T01(1)	historical receipt; not new dynamic replay
+60	CL7v4:cl7bind:75:8-75:46:1	directed	T02(1)	historical receipt; not new dynamic replay
+61	CL7v4:cl7bind:75:12-75:40:1	directed	T02(2)	historical receipt; not new dynamic replay
+62	CL7v4:cl7bind:75:64-75:101:1	directed	T02(1)	historical receipt; not new dynamic replay
+66	CL7v4:cl7bind:78:8-78:45:1	directed	T03(1)	historical receipt; not new dynamic replay
+67	CL7v4:cl7bind:78:12-78:39:1	directed	T03(2)	historical receipt; not new dynamic replay
+68	CL7v4:cl7bind:78:63-78:117:1	directed	T03(1)	historical receipt; not new dynamic replay
+75	CL7v4:cl7bind:84:11-84:22:1	directed	T04(5)	historical receipt; not new dynamic replay
+76	CL7v4:cl7bind:85:8-85:14:1	directed	T04(5)	historical receipt; not new dynamic replay
+81	CL7v4:cl7bind:87:48-87:74:1	directed	T04(1)	historical receipt; not new dynamic replay
+82	CL7v4:cl7bind:87:52-87:68:1	directed	T04(2)	historical receipt; not new dynamic replay
+84	CL7v4:cl7bind:88:14-88:39:1	directed	T05(1)	historical receipt; not new dynamic replay
+85	CL7v4:cl7bind:88:18-88:33:1	directed	T05(2)	historical receipt; not new dynamic replay
+101	CL7v4:cl7bind:96:31-96:52:1	directed	T06(1)	historical receipt; not new dynamic replay
+102	CL7v4:cl7bind:96:54-96:86:1	directed	T06(1)	historical receipt; not new dynamic replay
+144	CL7v4:d4cl7:48:12-48:21:1	directed	T07(1)	historical receipt; not new dynamic replay
+156	CL7v4:dispatch7:38:26-38:64:1	injected	T08(1)	historical receipt; not new dynamic replay
+181	CL7v4:dispatch7:54:27-54:67:1	injected	T09(1)	historical receipt; not new dynamic replay
+196	CL7v4:dom7:32:75-32:123:1	real	T10(1)	historical receipt; not new dynamic replay
+198	CL7v4:dom7:33:57-33:95:1	real	T11(1)	historical receipt; not new dynamic replay
+200	CL7v4:dom7:34:53-34:122:1	real	T12(1)	historical receipt; not new dynamic replay
+203	CL7v4:dom7:35:70-35:125:1	real	T13(1)	historical receipt; not new dynamic replay
+206	CL7v4:dom7:39:38-39:78:1	real	T14(1)	historical receipt; not new dynamic replay
+211	CL7v4:dom7:44:27-44:76:1	directed	T15(1)	historical receipt; not new dynamic replay
+214	CL7v4:dom7:45:105-45:133:1	directed	T16(1)	historical receipt; not new dynamic replay
+215	CL7v4:dom7:46:58-46:84:1	directed	T17(1)	historical receipt; not new dynamic replay
+218	CL7v4:dom7:49:34-49:76:1	directed	T18(1)	historical receipt; not new dynamic replay
+222	CL7v4:dom7:50:88-50:109:1	directed	T19(1)	historical receipt; not new dynamic replay
+225	CL7v4:dom7:51:40-51:70:1	directed	T20(1)	historical receipt; not new dynamic replay
+369	CL7v4:g2cl7:206:89-206:98:1	main	T21(1)	historical receipt; not new dynamic replay
+370	CL7v4:g2cl7:206:100-206:109:1	main	T21(1)	historical receipt; not new dynamic replay
+466	CL7v4:threefcl7:78:7-78:22:1	main	T22(1) T23(1)	historical receipt; not new dynamic replay
+467	CL7v4:threefcl7:80:9-80:23:1	main	T23(1)	historical receipt; not new dynamic replay
+468	CL7v4:threefcl7:82:28-82:37:1	main	T23(1)	historical receipt; not new dynamic replay
+469	CL7v4:threefcl7:82:61-82:70:1	main	T23(1)	historical receipt; not new dynamic replay
+470	CL7v4:threefcl7:86:19-86:33:1	main	T23(2)	historical receipt; not new dynamic replay
+471	CL7v4:threefcl7:87:39-87:47:1	main	T23(2)	historical receipt; not new dynamic replay
+472	CL7v4:threefcl7:88:15-88:39:1	main	T23(2)	historical receipt; not new dynamic replay
+473	CL7v4:threefcl7:88:41-88:48:1	NOT_TRIGGERED		historical receipt; not new dynamic replay
+474	CL7v4:threefcl7:89:18-89:26:1	main	T23(2)	historical receipt; not new dynamic replay
+475	CL7v4:threefcl7:90:14-91:91:1	main	T23(1)	historical receipt; not new dynamic replay

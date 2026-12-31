@@ -1,0 +1,8 @@
+'Flip.both' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Flip.miss' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Flip.force' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Flip.flipAt' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Flip.uniform' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Flip.marker' depends on axioms: [propext, Quot.sound]
+'Flip.noTriple' depends on axioms: [propext, Quot.sound]
+'Flip.endRow' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,69 @@
+./FINAL.md: OK
+./PT019_R66_time.py: OK
+./expected/lift.out: OK
+./expected/original-full.out: OK
+./expected/verify.out: OK
+./inputs/PT019-R66-A00-E.zip: OK
+./inputs/PT019-R66-SEATS.zip: OK
+./liftcheck.py: OK
+./replay-final.sh: OK
+./verify.py: OK
+PT019-R66-A00-E.zip b55b2c7542064a039aea3be59f0df234a7d862fb8f06eeec0fb7486f7deb63ec
+PT019-R66-SEATS.zip f9db355c60451e47b8c9eed75a21a37f01ec4540e1f5af8a8f23efb86336b800
+seat entries 4/4, submitted manifest 24/24, MD and Python match
+prime product with 280 45979800732903474856455534593249120150842815038898396191816057757360219400210245450063080 > 38^56 29368476000433667329385096232137992306009795901993359549679301207984589323706825091055616
+17/152 - 80/717 29/108984
+Q1 reversed quantifier fails on three shifts 1/12 1/12 0
+Q1 actual selector 253/837
+auxiliary k=7, collision at 1, minimum 1/8 nine-descent-7 grid-8-131
+D3 148/837 148 296 393 245 97 199 347 102 min slack 36
+D3 92/837 148 296 393 245 97 199 347 102 min slack 36
+D3 298/2511 298 596 894 1192 1021 723 425 964 min slack 171
+D3 3/8 3 1 2 3 4 3 2 1 min slack 1
+D3 1/9 1 2 3 4 4 3 2 1 min slack 0
+trace nine-grid-31 depart-60-00000002
+N 9 codes 2186 Q 7560 D 369 min on these readouts 133/1107
+N 10 codes 6560 Q 75600 D 241 min on these readouts 73/723
+A00 correction and interval checks PASS
+prefixes and tuples 30775265710 489485813003
+rows 256373 p 198924 3p 57105 9p 326 ends 252
+parents 256121 assignments represented 560136627
+9p weak numerator multipliers 1 2 4 5 7 8 on every strict survivor
+exceptions [(31, 47), (37, 26), (43, 19)] minimum Dp 369
+A00 lift and weak-solution check PASS
+nine_a.cpp:110:18: warning: variable 'weak' set but not used [-Wunused-but-set-variable]
+  110 |             bool weak=false;
+      |                  ^
+nine_a.cpp:131:14: warning: unused parameter 'argc' [-Wunused-parameter]
+  131 | int main(int argc,char **argv) {
+      |              ^
+2 warnings generated.
+nine_b.cpp:187:18: warning: variable 'match' set but not used [-Wunused-but-set-variable]
+  187 |             bool match=false;
+      |                  ^
+nine_b.cpp:198:14: warning: unused parameter 'argc' [-Wunused-parameter]
+  198 | int main(int argc,char**argv){
+      |              ^
+2 warnings generated.
+grid8_a.cpp:27:14: warning: unused parameter 'argc' [-Wunused-parameter]
+   27 | int main(int argc,char**argv){
+      |              ^
+1 warning generated.
+grid8_b.cpp:85:9: warning: variable 'num' set but not used [-Wunused-but-set-variable]
+   85 |     int num=0;
+      |         ^
+grid8_b.cpp:81:14: warning: unused parameter 'argc' [-Wunused-parameter]
+   81 | int main(int argc,char**argv){
+      |              ^
+2 warnings generated.
+R66 integer checks PASS
+R66 A/B regeneration, 256373 rows identical PASS
+R65 FINAL GRID PASS (L0 and 8p, no classification replay)
+R65 A00 FINAL v2 GRID PASS
+R66 FULL PASS (includes R65 v2 grid dependency)
+R66 A00 FINAL FULL PASS (Q1-Q6)
+
+real	8m21.867s
+user	9m12.024s
+sys	0m2.171s
+rc=0

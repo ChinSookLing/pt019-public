@@ -1,0 +1,17 @@
+A (288, 298, 1224, 1435, 3568) anchor 973 small <= 12 1/10
+ step 0 5839/21408 bad [1224]
+ step 1 2005/7344 bad [3568]
+ step 2 5845/21408 bad []
+ first safe window index from anchor 974 D3 folded [7872, 7762, 4008, 4361, 3568]
+B (288, 397, 1015, 1743, 3370) anchor 919 small <= 12 None
+ step 0 1103/4044 bad [1015]
+ step 1 1663/6090 bad [1743]
+ step 2 2857/10458 bad []
+ first safe window index from anchor 920 D3 folded [3366, 4765, 2989, 1743, 3728]
+C (299, 408, 1092, 1710, 3887) anchor 1060 small <= 12 None
+ step 0 6361/23322 bad [1092]
+ step 1 1789/6552 bad [1710]
+ step 2 2803/10260 bad [3887]
+ step 3 6373/23322 bad []
+ first safe window index from anchor 1062 D3 folded [6877, 11442, 9360, 6456, 3887]
+PASS: 3 records, no universal claim

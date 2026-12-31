@@ -1,0 +1,7 @@
+affine endpoint counts 7000
+optimal partition comparisons 16287 in 160
+windows 1000 hit 131 including singleton failure 28
+point windows 2
+infinite family samples 33 max N 129 max splits 9172
+N=8 [8, 0, 1, 65537, 131072, 85, 4, 85]
+N=129 [129, 64, 62, 188463946802490757051981868713125719484971622562, 376927893604981514103963737088997056162450899073, 9172, 65, 9172]

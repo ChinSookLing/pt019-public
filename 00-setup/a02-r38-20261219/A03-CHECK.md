@@ -1,0 +1,3 @@
+# A03 check — A02 R38 21:18
+zip sha ac6a987d03e30ad5e43ce55833f229bec36ceba8b6f2f155c666c1e498d1dead; SUMS 14/14; phase3/phaser = A00 R37 patched (be50c0b4, 0b8b1a04); lib = R36 final. replay 2/2 identical to r38.out.
+Lean v10 original: rc=1, one error at line 860 (span_needed, inj branch): after `cases j`, omega treats z () and z PUnit.unit as different atoms. A03 one-line fix: insert `change z () = 0` before omega -> TFN_R38_v10a.lean (sha 7bcc4ec5...) rc=0, only the inherited linter warning (line 722 = v9 line 708), no sorry/axiom. All other R38 theorems (ker_div, kerBasis_dvd, kerBasis_modp_ne, kerBasis_modp_inj, kerBasis_row) compiled unchanged.

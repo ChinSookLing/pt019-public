@@ -1,0 +1,8 @@
+scope	counts	status
+box6	pairs=10; terminal/pair=162; prefix/pair=180; candidate=65610; sample_hits=12100; u=[1, 2, 3, 4, 5]	TEST; all frozen d pairs traced, candidate and hit counts/values equal independent enumeration
+fold6	u=[1, 9, 81, 729, 99271]; d=100000; {'prefix': 180, 'terminal': 162, 'cross': 81}	TEST; frozen fold+has_relation single max-width pair, no early hit; exact same counting units
+box7	pairs=15; terminal/pair=810; prefix/pair=909; candidate=885735; sample_hits=142665; u=[1, 2, 3, 4, 5, 6]	TEST; all frozen d pairs traced, candidate and hit counts/values equal independent enumeration
+fold7	u=[1, 9, 81, 729, 6561, 93439]; d=100000; {'prefix': 909, 'terminal': 810, 'cross': 81}	TEST; frozen fold+has_relation single max-width pair, no early hit; exact same counting units
+CL6	calls=111; zero_rows=19; negative_pivots=131; R=[0, 1, 2, 3, 4]; max={'passes': 25, 'divs': 43, 'U': 21, 'A': 19, 'q': 13, 'Uprod': 21, 'Aprod': 19}	TEST; frozen output exact match; all envelope assertions pass; direct, not full chain
+CL7	calls=139; zero_rows=29; negative_pivots=193; R=[0, 1, 2, 3, 4, 5]; max={'passes': 32, 'divs': 64, 'U': 26, 'A': 23, 'q': 12, 'Uprod': 26, 'Aprod': 23}	TEST; frozen output exact match; all envelope assertions pass; direct, not full chain
+variable single row	m=2..5; B=1,5,17,30,64; 120 calls	TEST; frozen output exact match; no full-chain replay

@@ -1,0 +1,6 @@
+input sha256 cad10f7bda3f7b9009771db6951759bfca40ab4fdf9c9af4087d3316a9ce9bbb manifest 52
+original 43 positions independently checked {False: 5, True: 38}
+all 13 listed position outcomes verified; 9 positive supplied witnesses checked
+fixed anchor 1 1/8 delta [Fraction(7, 40), Fraction(7, 40), Fraction(3, 10)] z 3/40 G intervals [(Fraction(73, 440), Fraction(23, 120)), (Fraction(97, 120), Fraction(367, 440))]
+fixed anchor 12 1/4 delta [Fraction(1, 20), Fraction(1, 20), Fraction(1, 20)] z 1/5 G intervals []
+fixed anchor 11 13/48 delta [Fraction(17, 240), Fraction(37, 240), Fraction(1, 20)] z 43/240 G intervals []

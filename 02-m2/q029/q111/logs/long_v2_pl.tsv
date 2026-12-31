@@ -1,0 +1,37 @@
+# Q111 CL7 BIND a49=v2 poly45 a9ce1a4c46adc9ac8a968fee28c8d4385eb313295dcc01eb093284d12a53e44e (zip a67b381d087f3cf3ea6fbede520390f6fdd0c45fff6e956de06cd4507ab7bff6) | c45 t7 da69f1048267c0ef599d2507e74465b9a84372d579a20ad78b9e2974dbc28f46 (zip 39e22f4e8f46d6a2186b6a61e9745329a42e88521cd8cbb783fc54d0dfa1bfdd) | cl7load 7272416bc0803fcafe5806f757817b9d84b4513d3858443b2739d9b4261ef4b0 | recursionlimit 1000 | python 3.12.16
+case	bits	E1	E1branch	E1cert	E1t	E1rule/egcd	E1s	E2	E2branch	E2cert	E2t	E2rule/egcd	E2s
+pl 1,29,40,80,120	7	OK	plane-low	1	1faedfcfdbcb113f	1/1	0.138	OK	plane-low	1	1faedfcfdbcb113f	1/1	0.134
+pl 1,35,48,96,144	8	OK	plane-low	1	a1acfb349857a9d7	1/1	0.134	OK	plane-low	1	a1acfb349857a9d7	1/1	0.133
+pl 3,7,40,80,120	7	OK	plane-low	1	9e6910192ec93fab	1/1	0.113	OK	plane-low	1	9e6910192ec93fab	1/1	0.113
+pl 3,33,40,80,120	7	OK	plane-low	1	482847fc9ef8afd9	1/1	0.135	OK	plane-low	1	482847fc9ef8afd9	1/1	0.133
+pl 5,28,44,88,132	8	OK	plane-low	1	ec8f9811f61a0cb4	1/1	0.134	OK	plane-low	1	ec8f9811f61a0cb4	1/1	0.133
+pl 5,32,40,80,120	7	OK	plane-low	1	12bc1c1966e4d18e	1/1	0.129	OK	plane-low	1	12bc1c1966e4d18e	1/1	0.178
+pl 9,19,40,80,120	7	OK	plane-low	1	db828d81ba5877f8	1/1	0.115	OK	plane-low	1	db828d81ba5877f8	1/1	0.114
+pl 9,39,40,80,120	7	OK	plane-low	1	b803ec30bb14ca3b	1/1	0.134	OK	plane-low	1	b803ec30bb14ca3b	1/1	0.133
+pl 11,25,48,96,144	8	OK	plane-low	1	bad9111abeba8b51	1/1	0.156	OK	plane-low	1	bad9111abeba8b51	1/1	0.132
+pl 11,39,40,80,120	7	OK	plane-low	1	9e6910192ec93fab	1/1	0.135	OK	plane-low	1	9e6910192ec93fab	1/1	0.143
+pl 11,40,48,88,128	8	OK	plane-low	1	07a331fda392c418	1/1	0.125	OK	plane-low	1	07a331fda392c418	1/1	0.125
+pl 12,23,44,88,132	8	OK	plane-low	1	8d6471f5d34897b9	1/1	0.115	OK	plane-low	1	8d6471f5d34897b9	1/1	0.115
+pl 13,20,44,88,132	8	OK	plane-low	1	1e5155ad57e4f39f	1/1	0.132	OK	plane-low	1	1e5155ad57e4f39f	1/1	0.133
+pl 13,37,40,80,120	7	OK	plane-low	1	1faedfcfdbcb113f	1/1	0.138	OK	plane-low	1	1faedfcfdbcb113f	1/1	0.137
+pl 14,45,72,81,90	7	OK	plane-low	1	ac2dd189a636a125	1/1	0.105	OK	plane-low	1	ac2dd189a636a125	1/1	0.116
+pl 15,18,44,88,132	8	OK	plane-low	1	7bbee814f7c37772	1/1	0.144	OK	plane-low	1	7bbee814f7c37772	1/1	0.130
+pl 15,32,40,80,120	7	OK	plane-low	1	726e8942697d58c6	1/1	0.145	OK	plane-low	1	726e8942697d58c6	1/1	0.117
+pl 18,28,49,98,147	8	OK	plane-low	1	5c3ab5682f55fb48	1/1	0.173	OK	plane-low	1	5c3ab5682f55fb48	1/1	0.156
+pl 20,25,46,71,117	7	OK	plane-low	1	caa976f0607fc342	1/1	0.107	OK	plane-low	1	caa976f0607fc342	1/1	0.107
+pl 21,29,40,80,120	7	OK	plane-low	1	e9002ce8110de498	1/1	0.135	OK	plane-low	1	e9002ce8110de498	1/1	0.135
+pl 24,33,44,77,110	7	OK	plane-low	1	c38f4682212c4ee8	1/1	0.108	OK	plane-low	1	c38f4682212c4ee8	1/1	0.109
+pl 25,36,45,70,115	7	OK	plane-low	1	4b779c04a00a4d59	1/1	0.113	OK	plane-low	1	4b779c04a00a4d59	1/1	0.116
+pl 28,41,49,69,110	7	OK	plane-low	1	b5a23b41a7ee6eb0	1/1	0.115	OK	plane-low	1	b5a23b41a7ee6eb0	1/1	0.114
+pl 28,41,49,98,147	8	OK	plane-low	1	d00119d03ac5cf7f	1/1	0.140	OK	plane-low	1	d00119d03ac5cf7f	1/1	0.140
+pl 28,43,49,77,105	7	OK	plane-low	1	a717d1660697e80a	1/1	0.127	OK	plane-low	1	a717d1660697e80a	1/1	0.126
+pl 28,45,72,81,90	7	OK	plane-low	1	89bfc60e8f990cde	1/1	0.105	OK	plane-low	1	89bfc60e8f990cde	1/1	0.104
+pl 29,36,49,78,107	7	OK	plane-low	1	8dc643c6457a1ed8	1/1	0.114	OK	plane-low	1	8dc643c6457a1ed8	1/1	0.115
+pl 31,39,40,80,120	7	OK	plane-low	1	9e6910192ec93fab	1/1	0.138	OK	plane-low	1	9e6910192ec93fab	1/1	0.138
+pl 32,37,40,77,114	7	OK	plane-low	1	54fb94f9de8184ec	1/1	0.112	OK	plane-low	1	54fb94f9de8184ec	1/1	0.112
+pl 32,39,40,80,120	7	OK	plane-low	1	682f25e36bd8cc13	1/1	0.119	OK	plane-low	1	682f25e36bd8cc13	1/1	0.119
+pl 32,41,42,83,124	7	OK	plane-low	1	13e9f1dde85659a4	1/1	0.113	OK	plane-low	1	13e9f1dde85659a4	1/1	0.112
+pl 33,44,50,77,110	7	OK	plane-low	1	c8d2cb6cac57a927	1/1	0.110	OK	plane-low	1	c8d2cb6cac57a927	1/1	0.109
+pl 36,37,45,82,119	7	OK	plane-low	1	b9de9aaa8ef3f8cf	1/1	0.112	OK	plane-low	1	b9de9aaa8ef3f8cf	1/1	0.113
+pl 36,49,56,84,112	7	OK	plane-low	1	b5c5062887e2c9f7	1/1	0.123	OK	plane-low	1	b5c5062887e2c9f7	1/1	0.124
+pl 37,47,48,96,144	8	OK	plane-low	1	bad9111abeba8b51	1/1	0.140	OK	plane-low	1	bad9111abeba8b51	1/1	0.140

@@ -1,0 +1,9 @@
+§6 N=4 word -> None
+ fold at 1/26 6/13
+§5 N 5 positions 6 max solution = denominators True (1) strict True last (1, 2)
+§5 N 7 positions 10 max solution = denominators True (1) strict True last (1, 2)
+§5 N 9 positions 15 max solution = denominators True (1) strict True last (1, 2)
+§5 N 12 positions 24 max solution = denominators True (1) strict True last (1, 2)
+§8 N 5 rows 4 min fold 1/4 >= 1/(N-1) 1/4
+§8 N 6 rows 5 min fold 1/5 >= 1/(N-1) 1/5
+§8 N 7 rows 6 min fold 1/6 >= 1/(N-1) 1/6

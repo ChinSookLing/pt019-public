@@ -1,0 +1,48 @@
+J exact 1 OK
+J exact 2 OK
+Lean (version 4.16.0, aarch64-unknown-linux-gnu, commit 128a1e6b0a82, Release)
+J Lean local 10 OK
+TAIL exact replay 1 OK
+TAIL exact replay 2 OK
+Lean (version 4.16.0, aarch64-unknown-linux-gnu, commit 128a1e6b0a82, Release)
+TAIL Lean 16 local declarations OK
+packet I exact replay 1 OK
+packet I exact replay 2 OK
+Lean (version 4.16.0, aarch64-unknown-linux-gnu, commit 128a1e6b0a82, Release)
+packet I Lean local 36 OK
+Exact fractions OK
+Lean (version 4.16.0, aarch64-unknown-linux-gnu, commit 128a1e6b0a82, Release)
+Lean local checks 3 + 4 OK
+SEP exact replay 1 OK
+SEP exact replay 2 OK
+Lean (version 4.16.0, aarch64-unknown-linux-gnu, commit 128a1e6b0a82, Release)
+SEP Lean 14 local declarations OK
+Hesper hv OK
+Hesper s51 OK
+Hesper b31 OK
+J replay OK
+== run 1 rc=0
+J exact 1 OK
+J exact 2 OK
+Lean (version 4.16.0, aarch64-unknown-linux-gnu, commit 128a1e6b0a82, Release)
+J Lean local 10 OK
+TAIL exact replay 1 OK
+TAIL exact replay 2 OK
+Lean (version 4.16.0, aarch64-unknown-linux-gnu, commit 128a1e6b0a82, Release)
+TAIL Lean 16 local declarations OK
+packet I exact replay 1 OK
+packet I exact replay 2 OK
+Lean (version 4.16.0, aarch64-unknown-linux-gnu, commit 128a1e6b0a82, Release)
+packet I Lean local 36 OK
+Exact fractions OK
+Lean (version 4.16.0, aarch64-unknown-linux-gnu, commit 128a1e6b0a82, Release)
+Lean local checks 3 + 4 OK
+SEP exact replay 1 OK
+SEP exact replay 2 OK
+Lean (version 4.16.0, aarch64-unknown-linux-gnu, commit 128a1e6b0a82, Release)
+SEP Lean 14 local declarations OK
+Hesper hv OK
+Hesper s51 OK
+Hesper b31 OK
+J replay OK
+== run 2 rc=0

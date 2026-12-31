@@ -1,0 +1,1 @@
+BYTES: v2 = frozen lines 1-5 + new egcd (4 lines, was 3) + frozen lines 9-57 unchanged; sources of clip, polygons, rule, area2 and the constants SIX, FIVE6 identical; new line map: egcd L6-9, clip L10-26, polygons L27-41, rule L42-56, area2 L57-58

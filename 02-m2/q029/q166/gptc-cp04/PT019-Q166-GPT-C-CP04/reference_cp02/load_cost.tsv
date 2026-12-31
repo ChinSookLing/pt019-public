@@ -1,0 +1,9 @@
+location	phase	object	count	width	cost_or_parameter	status
+selector:39-41;loader:363	once	UTF8 read + JSON tokenization	450183	8	450183*C_parse_byte+C_alloc_fixed	implementation parameter
+selector:41	once	hexadecimal Horner shifts+OR	710940	9790	6960813540	candidate abstract model
+selector:41	once	decimal keys (<=3 digits)	438	10	57816	candidate abstract model
+selector:39-41	once	decimal time pair digits (<=3 digits)	58734	10	7752888	candidate abstract model
+selector:41	once	mask payload	146	9789	1429194 bits	TEST; not object overhead
+loader:94-110,113-331,363	once	A49 package read/verify/AST	467194 member bytes; 48881 zip bytes	fixed	C_pinned_load(rawbytes,zbytes,AST)	implementation parameter; other packages excluded
+selector:45-52	per finite	cache + 5 mask reads + 1 time record	7	fixed	C_cache+C_5dict+C_list	actual implementation parameter; comparison envelope separate
+selector:48,51	per finite	4 AND+neg+AND+bit_length	7	9789	68530	candidate abstract model; in a49_cost.tsv, do not add twice

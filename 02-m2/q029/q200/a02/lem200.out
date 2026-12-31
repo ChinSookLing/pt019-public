@@ -1,0 +1,22 @@
+Lemma MR exact on all pivots of 667 matrices (r = 2..5, a = 1..32, generic / sparse / rank-deficient / extreme); dom7.rank agrees on all 2000
+r=2: S(r) = 2a+1, T(r) = 3a+1 attained by [div operands cross product non-pivot k=1]
+r=3: S(r) = 3a+3, T(r) = 5a+4 attained by [div operands cross product pivot t=1 k=2]
+r=4: S(r) = 5a+4, T(r) = 8a+8 attained by [sub non-pivot k=2]
+r=5: S(r) = 7a+7, T(r) = 13a+12 attained by [sub pivot t=2 k=3]
+r=2: 500 runs; max stored width / a (a>=8) = 2.125 (S(r) coefficient 2); max transient / a = 2.125 (T(r) coefficient 3)
+r=3: 500 runs; max stored width / a (a>=8) = 3.125 (S(r) coefficient 3); max transient / a = 4.083 (T(r) coefficient 5)
+r=4: 500 runs; max stored width / a (a>=8) = 5.000 (S(r) coefficient 5); max transient / a = 6.031 (T(r) coefficient 8)
+r=5: 500 runs; max stored width / a (a>=8) = 7.042 (S(r) coefficient 7); max transient / a = 8.917 (T(r) coefficient 13)
+CX r=5 a=8: stored width 53 > conjectured 46 (proved S(r) = 63, H(r) = 46); transient 61 (T(r) = 116); A = [[115, -161, 237, -97, 55], [-190, -116, -12, 189, -110], [-128, 99, -101, -115, 150], [222, 218, 165, 51, 134], [219, 87, 41, 67, 220], [158, -1, 61, 40, -252]]
+   widest entry: after pivot k=4, position 2 (pivot row t=3, original row 2), column 4: 4823307872878392/73761638956445 ; Delta_t=-3650692 Delta_(t-1)=-43930 Delta_k=-3358144273 det A[I_k, J_k(t<-c)]=-2642407452 ; (P) check True
+   width 53 > H(r) = 46: this entry is not a ratio of minors of order <= r of A
+CX r=4 a=8: stored width 39 > conjectured 37 (proved S(r) = 44, H(r) = 36); transient 48 (T(r) = 72); A = [[-137, -197, 169, -180], [-205, -6, -141, 113], [-127, 188, 180, 18], [-182, -81, -184, -119], [40, 249, 17, 98], [-87, -114, 136, 71]]
+   widest entry: after pivot k=3, position 1 (pivot row t=2, original row 1), column 3: 443020025231/2866403461 ; Delta_t=-39563 Delta_(t-1)=-137 Delta_k=-20922653 det A[I_k, J_k(t<-c)]=-11197837 ; (P) check True
+   width 39 > H(r) = 36: this entry is not a ratio of minors of order <= r of A
+CX r=5 a=32: stored width 222 > conjectured 166 (proved S(r) = 231, H(r) = 166); transient 284 (T(r) = 428); A = [[2229025668, -2498827494, -809800367, -2475655918, 3800836916], [1517431005, 1526090753, 3712021471, -1847577695, 3484875780], [-607115729, -3271786230, -411968218, -2934900115, -2688189807], [4165229005, 3089751558, -4230667486, 3137190710, -2984541590], [-3994949675, -3013034316, 1441205489, -845350325, -2477433956], [2808156334, -1730607650, 2163882591, -2765910089, 1019808955]]
+   widest entry: after pivot k=4, position 2 (pivot row t=3, original row 2), column 4: 6071932324401228726917632636936949723918663070391546425983030312500/309587345893581865244249856838245231361015224119377305609 ; Delta_t=33009450722073966150038760625 Delta_(t-1)=7193493775676499474 Delta_k=-86074265314691891184429947576921113857 det A[I_k, J_k(t<-c)]=-367890539925938668485344166344859041000 ; (P) check True
+   width 222 > H(r) = 166: this entry is not a ratio of minors of order <= r of A
+r=2 per pivot K: K=1 stored<=2a+1 transient<=2a+1; K=2 stored<=2a+1 transient<=3a+1
+r=3 per pivot K: K=1 stored<=2a+1 transient<=2a+1; K=2 stored<=3a+3 transient<=5a+3; K=3 stored<=3a+3 transient<=5a+4
+r=4 per pivot K: K=1 stored<=2a+1 transient<=2a+1; K=2 stored<=3a+3 transient<=5a+3; K=3 stored<=5a+4 transient<=8a+8; K=4 stored<=4a+4 transient<=8a+7
+r=5 per pivot K: K=1 stored<=2a+1 transient<=2a+1; K=2 stored<=3a+3 transient<=5a+3; K=3 stored<=5a+4 transient<=8a+8; K=4 stored<=7a+7 transient<=13a+12; K=5 stored<=5a+6 transient<=11a+11

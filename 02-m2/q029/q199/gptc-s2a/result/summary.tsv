@@ -1,0 +1,21 @@
+item	value
+A total	268
+S2A audited	40
+remaining A	228
+S1 manifest members	55
+extra members	5
+source and count bindings (all A)	268
+old domain polynomials	10
+disjoint domcost slices	15
+dedup slots	12
+closure cost rows	70
+local domain replays	48
+local domain gcd calls	312
+local domain sums	288
+local domain dot terms	1008
+full CL7 replay	0
+DIAGNOSTIC_RESIDUAL	8
+EDGE_CONDITIONAL	9
+LITERAL_MODEL_RESIDUAL	2
+OLD_SLOT_CONDITIONAL	16
+RESERVE_CONDITIONAL	5

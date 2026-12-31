@@ -1,0 +1,32 @@
+uniform endpoint and grid margins TEST
+unit circle-number gap 1 q=2,3 all pairs covered; witness 5307121/10810800 min 294683/2702700
+AB 1 modified False consecutive 1 R,H,Z,wins 5 3 1 [(1, 2)]
+AB 1 modified True consecutive 1 R,H,Z,wins 5 4 1 []
+outside witness 2653561/5405400 min 589679/5405400
+unit circle-number gap 3 q=2,3 all pairs covered; witness 15921361/32432400 min 884363/8108100
+AB 3 modified False consecutive 3 R,H,Z,wins 5 3 1 [(1, 2)]
+AB 3 modified True consecutive 3 R,H,Z,wins 5 4 1 []
+outside witness 7960681/16216200 min 1769039/16216200
+unit circle-number gap 11 q=2,3 all pairs covered; witness 58378321/118918800 min 3243083/29729700
+AB 11 modified False consecutive 11 R,H,Z,wins 5 3 1 [(1, 2)]
+AB 11 modified True consecutive 11 R,H,Z,wins 5 4 1 []
+outside witness 29189161/59459400 min 6486479/59459400
+frame r,s,t,b,bp,bq,guarantee 6 7 4 4 4 4 1
+frame r,s,t,b,bp,bq,guarantee 7 8 5 5 5 4 1
+frame r,s,t,b,bp,bq,guarantee 8 9 6 6 5 5 1
+frame r,s,t,b,bp,bq,guarantee 9 10 7 6 6 6 6
+frame r,s,t,b,bp,bq,guarantee 10 11 8 7 7 6 8
+frame r,s,t,b,bp,bq,guarantee 11 12 9 8 7 7 8
+frame r,s,t,b,bp,bq,guarantee 25 29 20 17 17 15 16
+frame r,s,t,b,bp,bq,guarantee 50 58 41 34 30 33 40
+frame r,s,t,b,bp,bq,guarantee 75 87 62 50 50 50 62
+frame 50, b=33, t=40, for s=52,59: 316 22
+square p,m,J,only win in J 2 4 3 0
+square p,m,J,only win in J 3 9 7 0
+square p,m,J,only win in J 5 25 21 0
+square p,m,J,only win in J 7 49 43 0
+levels p,alpha,m,winning heights,units each 2 3 8 [4] 4
+old B14, m=27, E covers every listed edge [14, 16, 17, 19, 20]
+levels p,alpha,m,winning heights,units each 3 3 27 [9, 18] 18
+levels p,alpha,m,winning heights,units each 3 4 81 [27, 54] 54
+levels p,alpha,m,winning heights,units each 5 3 125 [25, 50, 75, 100] 100

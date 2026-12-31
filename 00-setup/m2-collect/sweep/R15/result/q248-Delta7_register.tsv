@@ -1,0 +1,49 @@
+dim	item	source	remaining	status
+1	sort_real_minus_model	umn_v2:27; g2cl7_v4:68	ls312 E(6) model accounted in B_ls312; actual implementation/primitive binding and non-arithmetic sort overhead OPEN; for B_construction_only entire comparison price remains	OPEN
+1	G6_transient_R2	g2cl7_v4:86-87,103-104; G1/Z/C6	Q234/Q244 parameterized GSO, actual s_x/kernel output and continuous widths; inherited Q160 slots only	OPEN
+1	entry_and_domain	g7:53-80,169-184; dom7:30-51	actual entry/greedy/full rank and hash/selector binding; 407 actual sort; 410 control <=20A(3) in dim5	OPEN
+1	W6_selector	g2cl7_v4:39-54,81; threefcl7:50-52	nine-exit conditional envelope, real implementation/loader/geometry and actual height propagation	OPEN
+1	key_runtime	umn_v2:23-27; g2cl7_v4:60-70	Fraction allocation, tuple/list, append, iteration, cache, Python comparisons/constructor runtime; no second Phi for priced key arithmetic	OPEN
+1	diagnostics	swap218; g2cl7_v4:79,94,108-112,122,125; dispatch7:47,51	shadow float classification + old construct optional TEST config, fail ratio float and stats/log formatting; if enabled charge separately	OPEN
+1	LR2_width_and_model	d4cl7_v4:41-49; C01/C02/C04/C05	L_bridge retains unassigned reserves; adopted T width a,D<=b+4 conditional for LR2; wide alternative; C2 entire B/L/W6 reprice separate	OPEN
+1	LR7_FP1_other	q235 P05/P08/P11/P12/P13/P15,H01/H05/H08	endpoint residual not in B: solver root centre, status/control/objects/hash/diagnostic; H07 removed in legal domain per Q240; no new endpoint price here	OPEN
+1	success_domain_load	dispatch7 / cl7bind / loader	one-time loader, external driver, G2/G7 reachability, all success/cost chain and M2-ALL OPEN	OPEN
+1	ZR_early_width	g2cl7_v4:96-110	early certificate bound from Q199 S3 q0/k conditional; no rank2 C01/C02; failure-only mixed balances retained as reserves	OPEN
+2	sort_real_minus_model	umn_v2:27; g2cl7_v4:68	ls312 E(6) model accounted in B_ls312; actual implementation/primitive binding and non-arithmetic sort overhead OPEN; for B_construction_only entire comparison price remains	OPEN
+2	G6_transient_R2	g2cl7_v4:86-87,103-104; G1/Z/C6	Q234/Q244 parameterized GSO, actual s_x/kernel output and continuous widths; inherited Q160 slots only	OPEN
+2	entry_and_domain	g7:53-80,169-184; dom7:30-51	actual entry/greedy/full rank and hash/selector binding; 407 actual sort; 410 control <=20A(3) in dim5	OPEN
+2	W6_selector	g2cl7_v4:39-54,81; threefcl7:50-52	nine-exit conditional envelope, real implementation/loader/geometry and actual height propagation	OPEN
+2	key_runtime	umn_v2:23-27; g2cl7_v4:60-70	Fraction allocation, tuple/list, append, iteration, cache, Python comparisons/constructor runtime; no second Phi for priced key arithmetic	OPEN
+2	diagnostics	swap218; g2cl7_v4:79,94,108-112,122,125; dispatch7:47,51	shadow float classification + old construct optional TEST config, fail ratio float and stats/log formatting; if enabled charge separately	OPEN
+2	LR2_width_and_model	d4cl7_v4:41-49; C01/C02/C04/C05	L_bridge retains unassigned reserves; adopted T width a,D<=b+4 conditional for LR2; wide alternative; C2 entire B/L/W6 reprice separate	OPEN
+2	LR7_FP1_other	q235 P05/P08/P11/P12/P13/P15,H01/H05/H08	endpoint residual not in B: solver root centre, status/control/objects/hash/diagnostic; H07 removed in legal domain per Q240; no new endpoint price here	OPEN
+2	success_domain_load	dispatch7 / cl7bind / loader	one-time loader, external driver, G2/G7 reachability, all success/cost chain and M2-ALL OPEN	OPEN
+2	ZR_early_width	g2cl7_v4:96-110	early certificate bound from Q199 S3 q0/k conditional; no rank2 C01/C02; failure-only mixed balances retained as reserves	OPEN
+3	sort_real_minus_model	umn_v2:27; g2cl7_v4:68	ls312 E(6) model accounted in B_ls312; actual implementation/primitive binding and non-arithmetic sort overhead OPEN; for B_construction_only entire comparison price remains	OPEN
+3	G6_transient_R2	g2cl7_v4:86-87,103-104; G1/Z/C6	Q234/Q244 parameterized GSO, actual s_x/kernel output and continuous widths; inherited Q160 slots only	OPEN
+3	entry_and_domain	g7:53-80,169-184; dom7:30-51	actual entry/greedy/full rank and hash/selector binding; 407 actual sort; 410 control <=20A(3) in dim5	OPEN
+3	W6_selector	g2cl7_v4:39-54,81; threefcl7:50-52	nine-exit conditional envelope, real implementation/loader/geometry and actual height propagation	OPEN
+3	key_runtime	umn_v2:23-27; g2cl7_v4:60-70	Fraction allocation, tuple/list, append, iteration, cache, Python comparisons/constructor runtime; no second Phi for priced key arithmetic	OPEN
+3	diagnostics	swap218; g2cl7_v4:79,94,108-112,122,125; dispatch7:47,51	shadow float classification + old construct optional TEST config, fail ratio float and stats/log formatting; if enabled charge separately	OPEN
+3	LR2_width_and_model	d4cl7_v4:41-49; C01/C02/C04/C05	L_bridge retains unassigned reserves; adopted T width a,D<=b+4 conditional for LR2; wide alternative; C2 entire B/L/W6 reprice separate	OPEN
+3	LR7_FP1_other	q235 P05/P08/P11/P12/P13/P15,H01/H05/H08	endpoint residual not in B: solver root centre, status/control/objects/hash/diagnostic; H07 removed in legal domain per Q240; no new endpoint price here	OPEN
+3	success_domain_load	dispatch7 / cl7bind / loader	one-time loader, external driver, G2/G7 reachability, all success/cost chain and M2-ALL OPEN	OPEN
+3	ZR_early_width	g2cl7_v4:96-110	early certificate bound from Q199 S3 q0/k conditional; no rank2 C01/C02; failure-only mixed balances retained as reserves	OPEN
+4	sort_real_minus_model	umn_v2:27; g2cl7_v4:68	ls312 E(6) model accounted in B_ls312; actual implementation/primitive binding and non-arithmetic sort overhead OPEN; for B_construction_only entire comparison price remains	OPEN
+4	G6_transient_R2	g2cl7_v4:86-87,103-104; G1/Z/C6	Q234/Q244 parameterized GSO, actual s_x/kernel output and continuous widths; inherited Q160 slots only	OPEN
+4	entry_and_domain	g7:53-80,169-184; dom7:30-51	actual entry/greedy/full rank and hash/selector binding; 407 actual sort; 410 control <=20A(3) in dim5	OPEN
+4	W6_selector	g2cl7_v4:39-54,81; threefcl7:50-52	nine-exit conditional envelope, real implementation/loader/geometry and actual height propagation	OPEN
+4	key_runtime	umn_v2:23-27; g2cl7_v4:60-70	Fraction allocation, tuple/list, append, iteration, cache, Python comparisons/constructor runtime; no second Phi for priced key arithmetic	OPEN
+4	diagnostics	swap218; g2cl7_v4:79,94,108-112,122,125; dispatch7:47,51	shadow float classification + old construct optional TEST config, fail ratio float and stats/log formatting; if enabled charge separately	OPEN
+4	LR2_width_and_model	d4cl7_v4:41-49; C01/C02/C04/C05	L_bridge retains unassigned reserves; adopted T width a,D<=b+4 conditional for LR2; wide alternative; C2 entire B/L/W6 reprice separate	OPEN
+4	LR7_FP1_other	q235 P05/P08/P11/P12/P13/P15,H01/H05/H08	endpoint residual not in B: solver root centre, status/control/objects/hash/diagnostic; H07 removed in legal domain per Q240; no new endpoint price here	OPEN
+4	success_domain_load	dispatch7 / cl7bind / loader	one-time loader, external driver, G2/G7 reachability, all success/cost chain and M2-ALL OPEN	OPEN
+5	sort_real_minus_model	umn_v2:27; g2cl7_v4:68	ls312 E(6) model accounted in B_ls312; actual implementation/primitive binding and non-arithmetic sort overhead OPEN; for B_construction_only entire comparison price remains	OPEN
+5	G6_transient_R2	g2cl7_v4:86-87,103-104; G1/Z/C6	Q234/Q244 parameterized GSO, actual s_x/kernel output and continuous widths; inherited Q160 slots only	OPEN
+5	entry_and_domain	g7:53-80,169-184; dom7:30-51	actual entry/greedy/full rank and hash/selector binding; 407 actual sort; 410 control <=20A(3) in dim5	OPEN
+5	W6_selector	g2cl7_v4:39-54,81; threefcl7:50-52	nine-exit conditional envelope, real implementation/loader/geometry and actual height propagation	OPEN
+5	key_runtime	umn_v2:23-27; g2cl7_v4:60-70	Fraction allocation, tuple/list, append, iteration, cache, Python comparisons/constructor runtime; no second Phi for priced key arithmetic	OPEN
+5	diagnostics	swap218; g2cl7_v4:79,94,108-112,122,125; dispatch7:47,51	shadow float classification + old construct optional TEST config, fail ratio float and stats/log formatting; if enabled charge separately	OPEN
+5	LR2_width_and_model	d4cl7_v4:41-49; C01/C02/C04/C05	L_bridge retains unassigned reserves; adopted T width a,D<=b+4 conditional for LR2; wide alternative; C2 entire B/L/W6 reprice separate	OPEN
+5	LR7_FP1_other	q235 P05/P08/P11/P12/P13/P15,H01/H05/H08	endpoint residual not in B: solver root centre, status/control/objects/hash/diagnostic; H07 removed in legal domain per Q240; no new endpoint price here	OPEN
+5	success_domain_load	dispatch7 / cl7bind / loader	one-time loader, external driver, G2/G7 reachability, all success/cost chain and M2-ALL OPEN	OPEN

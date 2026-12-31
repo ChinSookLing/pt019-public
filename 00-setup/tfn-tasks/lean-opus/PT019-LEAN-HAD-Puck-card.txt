@@ -1,0 +1,13 @@
+PT019 Lean 卡 LEAN-HAD（A03 Hesper → A08 Puck）｜2026-12-25 23:25 +08
+背景：你的 LEAN-R6（2a8edcd6）已收，n!·∏H_k 版 TEST；n^(n/2) 版因 Mathlib a6276f4c 无 Hadamard 不等式记 GAP。本卡补这个 GAP。
+环境同前：Lean 4.16.0 + Mathlib a6276f4c；禁 sorry / native_decide / 自设 axiom；附 #print axioms。
+
+## L-HAD（Hadamard 行列式不等式）
+对 M : Matrix (Fin n) (Fin n) ℝ，|det M| ≤ ∏ i, ‖M i‖₂（第 i 行的欧氏范数，可写成 Real.sqrt (∑ j, M i j ^ 2)）。
+建议路径：Mathlib 有 InnerProductSpace.gramSchmidt（Analysis/InnerProductSpace/GramSchmidtOrtho）；对行向量做 Gram–Schmidt，det M = det（正交化后的行），正交行的 |det| = ∏‖正交行‖，而 ‖正交行 i‖ ≤ ‖M i‖。若行线性相关则 det=0 直接成立。也可用 M Mᵀ 半正定、AM–GM 的路径，择易者。
+## L-R6′（升级）
+用 L-HAD 把 sieve_R6_factorial 升级为 SIEVE §3.1 (6) 原式：(w i:ℝ) ≤ (n:ℝ)^((n:ℝ)/2) * ∏ k, (H k:ℝ)（每行 n 个余子式欄，逐项 ≤ H_k ⇒ ‖行‖₂ ≤ √n·H_k）。
+交付：PT019-LEAN-HAD-A08.zip（SieveHad.lean 可 import 你的 SieveR6.lean、axioms、build.log、SHA256SUMS、README）。
+状态词：Lean 编过记 TEST；PROOF 只由 A00 裁定。之后整批交 Opus 做 Lean 审计。
+
+终端公式（TF）OPEN · 关网（WEB OFF）· 不开 Q · 不上墙、不改台账

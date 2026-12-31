@@ -1,0 +1,136 @@
+exit	call_site	rank	local_iteration_symbol	unit	max_count	frozen_location	basis_or_gap
+rank4	lattice:170	4	I1	LLL iterations	I1	lattice:124	I=2*S+r-1; S<=log_(4/3)(integer-cleared Gram potential); height in CP03
+rank4	lattice:170	4	I1	size reductions	3*I1	lattice:125-129	nonzero subset
+rank4	lattice:170	4	I1	GSO calls	1+4*I1	lattice:122,129,135	initial plus <=r-1 reductions and <=1 swap per iteration
+rank4	lattice:170	3	I2	LLL iterations	I2	lattice:124	I=2*S+r-1; S<=log_(4/3)(integer-cleared Gram potential); height in CP03
+rank4	lattice:170	3	I2	size reductions	2*I2	lattice:125-129	nonzero subset
+rank4	lattice:170	3	I2	GSO calls	1+3*I2	lattice:122,129,135	initial plus <=r-1 reductions and <=1 swap per iteration
+rank4	lattice:170	2	I3	LLL iterations	I3	lattice:124	I=2*S+r-1; S<=log_(4/3)(integer-cleared Gram potential); height in CP03
+rank4	lattice:170	2	I3	size reductions	1*I3	lattice:125-129	nonzero subset
+rank4	lattice:170	2	I3	GSO calls	1+2*I3	lattice:122,129,135	initial plus <=r-1 reductions and <=1 swap per iteration
+rank3-Z14	lattice:170	4	I1	LLL iterations	I1	lattice:124	I=2*S+r-1; S<=log_(4/3)(integer-cleared Gram potential); height in CP03
+rank3-Z14	lattice:170	4	I1	size reductions	3*I1	lattice:125-129	nonzero subset
+rank3-Z14	lattice:170	4	I1	GSO calls	1+4*I1	lattice:122,129,135	initial plus <=r-1 reductions and <=1 swap per iteration
+rank3-Z14	lattice:170	3	I2	LLL iterations	I2	lattice:124	I=2*S+r-1; S<=log_(4/3)(integer-cleared Gram potential); height in CP03
+rank3-Z14	lattice:170	3	I2	size reductions	2*I2	lattice:125-129	nonzero subset
+rank3-Z14	lattice:170	3	I2	GSO calls	1+3*I2	lattice:122,129,135	initial plus <=r-1 reductions and <=1 swap per iteration
+rank3-Z14	lattice:170	2	I3	LLL iterations	I3	lattice:124	I=2*S+r-1; S<=log_(4/3)(integer-cleared Gram potential); height in CP03
+rank3-Z14	lattice:170	2	I3	size reductions	1*I3	lattice:125-129	nonzero subset
+rank3-Z14	lattice:170	2	I3	GSO calls	1+2*I3	lattice:122,129,135	initial plus <=r-1 reductions and <=1 swap per iteration
+rank3-Z14	lattice:170	3	I4	LLL iterations	I4	lattice:124	I=2*S+r-1; S<=log_(4/3)(integer-cleared Gram potential); height in CP03
+rank3-Z14	lattice:170	3	I4	size reductions	2*I4	lattice:125-129	nonzero subset
+rank3-Z14	lattice:170	3	I4	GSO calls	1+3*I4	lattice:122,129,135	initial plus <=r-1 reductions and <=1 swap per iteration
+rank3-Z14	lattice:170	2	I5	LLL iterations	I5	lattice:124	I=2*S+r-1; S<=log_(4/3)(integer-cleared Gram potential); height in CP03
+rank3-Z14	lattice:170	2	I5	size reductions	1*I5	lattice:125-129	nonzero subset
+rank3-Z14	lattice:170	2	I5	GSO calls	1+2*I5	lattice:122,129,135	initial plus <=r-1 reductions and <=1 swap per iteration
+middle-babai	lattice:170	4	I1	LLL iterations	I1	lattice:124	I=2*S+r-1; S<=log_(4/3)(integer-cleared Gram potential); height in CP03
+middle-babai	lattice:170	4	I1	size reductions	3*I1	lattice:125-129	nonzero subset
+middle-babai	lattice:170	4	I1	GSO calls	1+4*I1	lattice:122,129,135	initial plus <=r-1 reductions and <=1 swap per iteration
+middle-babai	lattice:170	3	I2	LLL iterations	I2	lattice:124	I=2*S+r-1; S<=log_(4/3)(integer-cleared Gram potential); height in CP03
+middle-babai	lattice:170	3	I2	size reductions	2*I2	lattice:125-129	nonzero subset
+middle-babai	lattice:170	3	I2	GSO calls	1+3*I2	lattice:122,129,135	initial plus <=r-1 reductions and <=1 swap per iteration
+middle-babai	lattice:170	2	I3	LLL iterations	I3	lattice:124	I=2*S+r-1; S<=log_(4/3)(integer-cleared Gram potential); height in CP03
+middle-babai	lattice:170	2	I3	size reductions	1*I3	lattice:125-129	nonzero subset
+middle-babai	lattice:170	2	I3	GSO calls	1+2*I3	lattice:122,129,135	initial plus <=r-1 reductions and <=1 swap per iteration
+middle-babai	selector:171	3	I4	LLL iterations	I4	lattice:124	I=2*S+r-1; S<=log_(4/3)(integer-cleared Gram potential); height in CP03
+middle-babai	selector:171	3	I4	size reductions	2*I4	lattice:125-129	nonzero subset
+middle-babai	selector:171	3	I4	GSO calls	1+3*I4	lattice:122,129,135	initial plus <=r-1 reductions and <=1 swap per iteration
+rank3	lattice:170	4	I1	LLL iterations	I1	lattice:124	I=2*S+r-1; S<=log_(4/3)(integer-cleared Gram potential); height in CP03
+rank3	lattice:170	4	I1	size reductions	3*I1	lattice:125-129	nonzero subset
+rank3	lattice:170	4	I1	GSO calls	1+4*I1	lattice:122,129,135	initial plus <=r-1 reductions and <=1 swap per iteration
+rank3	lattice:170	3	I2	LLL iterations	I2	lattice:124	I=2*S+r-1; S<=log_(4/3)(integer-cleared Gram potential); height in CP03
+rank3	lattice:170	3	I2	size reductions	2*I2	lattice:125-129	nonzero subset
+rank3	lattice:170	3	I2	GSO calls	1+3*I2	lattice:122,129,135	initial plus <=r-1 reductions and <=1 swap per iteration
+rank3	lattice:170	2	I3	LLL iterations	I3	lattice:124	I=2*S+r-1; S<=log_(4/3)(integer-cleared Gram potential); height in CP03
+rank3	lattice:170	2	I3	size reductions	1*I3	lattice:125-129	nonzero subset
+rank3	lattice:170	2	I3	GSO calls	1+2*I3	lattice:122,129,135	initial plus <=r-1 reductions and <=1 swap per iteration
+rank3	lattice:170	3	I4	LLL iterations	I4	lattice:124	I=2*S+r-1; S<=log_(4/3)(integer-cleared Gram potential); height in CP03
+rank3	lattice:170	3	I4	size reductions	2*I4	lattice:125-129	nonzero subset
+rank3	lattice:170	3	I4	GSO calls	1+3*I4	lattice:122,129,135	initial plus <=r-1 reductions and <=1 swap per iteration
+rank3	lattice:170	2	I5	LLL iterations	I5	lattice:124	I=2*S+r-1; S<=log_(4/3)(integer-cleared Gram potential); height in CP03
+rank3	lattice:170	2	I5	size reductions	1*I5	lattice:125-129	nonzero subset
+rank3	lattice:170	2	I5	GSO calls	1+2*I5	lattice:122,129,135	initial plus <=r-1 reductions and <=1 swap per iteration
+rank2	lattice:170	4	I1	LLL iterations	I1	lattice:124	I=2*S+r-1; S<=log_(4/3)(integer-cleared Gram potential); height in CP03
+rank2	lattice:170	4	I1	size reductions	3*I1	lattice:125-129	nonzero subset
+rank2	lattice:170	4	I1	GSO calls	1+4*I1	lattice:122,129,135	initial plus <=r-1 reductions and <=1 swap per iteration
+rank2	lattice:170	3	I2	LLL iterations	I2	lattice:124	I=2*S+r-1; S<=log_(4/3)(integer-cleared Gram potential); height in CP03
+rank2	lattice:170	3	I2	size reductions	2*I2	lattice:125-129	nonzero subset
+rank2	lattice:170	3	I2	GSO calls	1+3*I2	lattice:122,129,135	initial plus <=r-1 reductions and <=1 swap per iteration
+rank2	lattice:170	2	I3	LLL iterations	I3	lattice:124	I=2*S+r-1; S<=log_(4/3)(integer-cleared Gram potential); height in CP03
+rank2	lattice:170	2	I3	size reductions	1*I3	lattice:125-129	nonzero subset
+rank2	lattice:170	2	I3	GSO calls	1+2*I3	lattice:122,129,135	initial plus <=r-1 reductions and <=1 swap per iteration
+rank2	lattice:170	3	I4	LLL iterations	I4	lattice:124	I=2*S+r-1; S<=log_(4/3)(integer-cleared Gram potential); height in CP03
+rank2	lattice:170	3	I4	size reductions	2*I4	lattice:125-129	nonzero subset
+rank2	lattice:170	3	I4	GSO calls	1+3*I4	lattice:122,129,135	initial plus <=r-1 reductions and <=1 swap per iteration
+rank2	lattice:170	2	I5	LLL iterations	I5	lattice:124	I=2*S+r-1; S<=log_(4/3)(integer-cleared Gram potential); height in CP03
+rank2	lattice:170	2	I5	size reductions	1*I5	lattice:125-129	nonzero subset
+rank2	lattice:170	2	I5	GSO calls	1+2*I5	lattice:122,129,135	initial plus <=r-1 reductions and <=1 swap per iteration
+rank2	selector:134	3	I6	LLL iterations	I6	lattice:124	I=2*S+r-1; S<=log_(4/3)(integer-cleared Gram potential); height in CP03
+rank2	selector:134	3	I6	size reductions	2*I6	lattice:125-129	nonzero subset
+rank2	selector:134	3	I6	GSO calls	1+3*I6	lattice:122,129,135	initial plus <=r-1 reductions and <=1 swap per iteration
+rank2	lattice:170	2	I7	LLL iterations	I7	lattice:124	I=2*S+r-1; S<=log_(4/3)(integer-cleared Gram potential); height in CP03
+rank2	lattice:170	2	I7	size reductions	1*I7	lattice:125-129	nonzero subset
+rank2	lattice:170	2	I7	GSO calls	1+2*I7	lattice:122,129,135	initial plus <=r-1 reductions and <=1 swap per iteration
+rank1	lattice:170	4	I1	LLL iterations	I1	lattice:124	I=2*S+r-1; S<=log_(4/3)(integer-cleared Gram potential); height in CP03
+rank1	lattice:170	4	I1	size reductions	3*I1	lattice:125-129	nonzero subset
+rank1	lattice:170	4	I1	GSO calls	1+4*I1	lattice:122,129,135	initial plus <=r-1 reductions and <=1 swap per iteration
+rank1	lattice:170	3	I2	LLL iterations	I2	lattice:124	I=2*S+r-1; S<=log_(4/3)(integer-cleared Gram potential); height in CP03
+rank1	lattice:170	3	I2	size reductions	2*I2	lattice:125-129	nonzero subset
+rank1	lattice:170	3	I2	GSO calls	1+3*I2	lattice:122,129,135	initial plus <=r-1 reductions and <=1 swap per iteration
+rank1	lattice:170	2	I3	LLL iterations	I3	lattice:124	I=2*S+r-1; S<=log_(4/3)(integer-cleared Gram potential); height in CP03
+rank1	lattice:170	2	I3	size reductions	1*I3	lattice:125-129	nonzero subset
+rank1	lattice:170	2	I3	GSO calls	1+2*I3	lattice:122,129,135	initial plus <=r-1 reductions and <=1 swap per iteration
+rank1	lattice:170	3	I4	LLL iterations	I4	lattice:124	I=2*S+r-1; S<=log_(4/3)(integer-cleared Gram potential); height in CP03
+rank1	lattice:170	3	I4	size reductions	2*I4	lattice:125-129	nonzero subset
+rank1	lattice:170	3	I4	GSO calls	1+3*I4	lattice:122,129,135	initial plus <=r-1 reductions and <=1 swap per iteration
+rank1	lattice:170	2	I5	LLL iterations	I5	lattice:124	I=2*S+r-1; S<=log_(4/3)(integer-cleared Gram potential); height in CP03
+rank1	lattice:170	2	I5	size reductions	1*I5	lattice:125-129	nonzero subset
+rank1	lattice:170	2	I5	GSO calls	1+2*I5	lattice:122,129,135	initial plus <=r-1 reductions and <=1 swap per iteration
+rank1	selector:134	3	I6	LLL iterations	I6	lattice:124	I=2*S+r-1; S<=log_(4/3)(integer-cleared Gram potential); height in CP03
+rank1	selector:134	3	I6	size reductions	2*I6	lattice:125-129	nonzero subset
+rank1	selector:134	3	I6	GSO calls	1+3*I6	lattice:122,129,135	initial plus <=r-1 reductions and <=1 swap per iteration
+rank1	lattice:170	2	I7	LLL iterations	I7	lattice:124	I=2*S+r-1; S<=log_(4/3)(integer-cleared Gram potential); height in CP03
+rank1	lattice:170	2	I7	size reductions	1*I7	lattice:125-129	nonzero subset
+rank1	lattice:170	2	I7	GSO calls	1+2*I7	lattice:122,129,135	initial plus <=r-1 reductions and <=1 swap per iteration
+rank1	selector:116	2	I8	LLL iterations	I8	lattice:124	I=2*S+r-1; S<=log_(4/3)(integer-cleared Gram potential); height in CP03
+rank1	selector:116	2	I8	size reductions	1*I8	lattice:125-129	nonzero subset
+rank1	selector:116	2	I8	GSO calls	1+2*I8	lattice:122,129,135	initial plus <=r-1 reductions and <=1 swap per iteration
+plane-middle-prefix	lattice:170	4	I1	LLL iterations	I1	lattice:124	I=2*S+r-1; S<=log_(4/3)(integer-cleared Gram potential); height in CP03
+plane-middle-prefix	lattice:170	4	I1	size reductions	3*I1	lattice:125-129	nonzero subset
+plane-middle-prefix	lattice:170	4	I1	GSO calls	1+4*I1	lattice:122,129,135	initial plus <=r-1 reductions and <=1 swap per iteration
+plane-middle-prefix	lattice:170	3	I2	LLL iterations	I2	lattice:124	I=2*S+r-1; S<=log_(4/3)(integer-cleared Gram potential); height in CP03
+plane-middle-prefix	lattice:170	3	I2	size reductions	2*I2	lattice:125-129	nonzero subset
+plane-middle-prefix	lattice:170	3	I2	GSO calls	1+3*I2	lattice:122,129,135	initial plus <=r-1 reductions and <=1 swap per iteration
+plane-middle-prefix	lattice:170	2	I3	LLL iterations	I3	lattice:124	I=2*S+r-1; S<=log_(4/3)(integer-cleared Gram potential); height in CP03
+plane-middle-prefix	lattice:170	2	I3	size reductions	1*I3	lattice:125-129	nonzero subset
+plane-middle-prefix	lattice:170	2	I3	GSO calls	1+2*I3	lattice:122,129,135	initial plus <=r-1 reductions and <=1 swap per iteration
+plane-middle-prefix	selector:171	3	I4	LLL iterations	I4	lattice:124	I=2*S+r-1; S<=log_(4/3)(integer-cleared Gram potential); height in CP03
+plane-middle-prefix	selector:171	3	I4	size reductions	2*I4	lattice:125-129	nonzero subset
+plane-middle-prefix	selector:171	3	I4	GSO calls	1+3*I4	lattice:122,129,135	initial plus <=r-1 reductions and <=1 swap per iteration
+plane-middle-prefix	selector:116	2	I5	LLL iterations	I5	lattice:124	I=2*S+r-1; S<=log_(4/3)(integer-cleared Gram potential); height in CP03
+plane-middle-prefix	selector:116	2	I5	size reductions	1*I5	lattice:125-129	nonzero subset
+plane-middle-prefix	selector:116	2	I5	GSO calls	1+2*I5	lattice:122,129,135	initial plus <=r-1 reductions and <=1 swap per iteration
+plane-low-prefix	lattice:170	4	I1	LLL iterations	I1	lattice:124	I=2*S+r-1; S<=log_(4/3)(integer-cleared Gram potential); height in CP03
+plane-low-prefix	lattice:170	4	I1	size reductions	3*I1	lattice:125-129	nonzero subset
+plane-low-prefix	lattice:170	4	I1	GSO calls	1+4*I1	lattice:122,129,135	initial plus <=r-1 reductions and <=1 swap per iteration
+plane-low-prefix	lattice:170	3	I2	LLL iterations	I2	lattice:124	I=2*S+r-1; S<=log_(4/3)(integer-cleared Gram potential); height in CP03
+plane-low-prefix	lattice:170	3	I2	size reductions	2*I2	lattice:125-129	nonzero subset
+plane-low-prefix	lattice:170	3	I2	GSO calls	1+3*I2	lattice:122,129,135	initial plus <=r-1 reductions and <=1 swap per iteration
+plane-low-prefix	lattice:170	2	I3	LLL iterations	I3	lattice:124	I=2*S+r-1; S<=log_(4/3)(integer-cleared Gram potential); height in CP03
+plane-low-prefix	lattice:170	2	I3	size reductions	1*I3	lattice:125-129	nonzero subset
+plane-low-prefix	lattice:170	2	I3	GSO calls	1+2*I3	lattice:122,129,135	initial plus <=r-1 reductions and <=1 swap per iteration
+plane-low-prefix	lattice:170	3	I4	LLL iterations	I4	lattice:124	I=2*S+r-1; S<=log_(4/3)(integer-cleared Gram potential); height in CP03
+plane-low-prefix	lattice:170	3	I4	size reductions	2*I4	lattice:125-129	nonzero subset
+plane-low-prefix	lattice:170	3	I4	GSO calls	1+3*I4	lattice:122,129,135	initial plus <=r-1 reductions and <=1 swap per iteration
+plane-low-prefix	lattice:170	2	I5	LLL iterations	I5	lattice:124	I=2*S+r-1; S<=log_(4/3)(integer-cleared Gram potential); height in CP03
+plane-low-prefix	lattice:170	2	I5	size reductions	1*I5	lattice:125-129	nonzero subset
+plane-low-prefix	lattice:170	2	I5	GSO calls	1+2*I5	lattice:122,129,135	initial plus <=r-1 reductions and <=1 swap per iteration
+plane-low-prefix	selector:134	3	I6	LLL iterations	I6	lattice:124	I=2*S+r-1; S<=log_(4/3)(integer-cleared Gram potential); height in CP03
+plane-low-prefix	selector:134	3	I6	size reductions	2*I6	lattice:125-129	nonzero subset
+plane-low-prefix	selector:134	3	I6	GSO calls	1+3*I6	lattice:122,129,135	initial plus <=r-1 reductions and <=1 swap per iteration
+plane-low-prefix	lattice:170	2	I7	LLL iterations	I7	lattice:124	I=2*S+r-1; S<=log_(4/3)(integer-cleared Gram potential); height in CP03
+plane-low-prefix	lattice:170	2	I7	size reductions	1*I7	lattice:125-129	nonzero subset
+plane-low-prefix	lattice:170	2	I7	GSO calls	1+2*I7	lattice:122,129,135	initial plus <=r-1 reductions and <=1 swap per iteration
+plane-low-prefix	selector:116	2	I8	LLL iterations	I8	lattice:124	I=2*S+r-1; S<=log_(4/3)(integer-cleared Gram potential); height in CP03
+plane-low-prefix	selector:116	2	I8	size reductions	1*I8	lattice:125-129	nonzero subset
+plane-low-prefix	selector:116	2	I8	GSO calls	1+2*I8	lattice:122,129,135	initial plus <=r-1 reductions and <=1 swap per iteration

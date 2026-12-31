@@ -1,0 +1,2 @@
+RATIO |x|_1/15L top5 [0.1, 0.22, 0.25925925925925924, 0.3238095238095238]
+SUMMARY seed=2 tries=20000 big=15 stat={'sign': 17948, 'thr': 4} wall=1s

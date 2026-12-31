@@ -1,0 +1,13 @@
+/workspace/work/sweep/mc1/in/A00MCChains.lean:16:28: warning: unused variable `hd`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+/workspace/work/sweep/mc1/in/A00MCChains.lean:33:85: error: omega could not prove the goal:
+No usable constraints found. You may need to unfold definitions so `omega` can see linear arithmetic facts about `Nat` and `Int`, which may also involve multiplication, division, and modular remainder by constants.
+'A00MCChains.weaken' depends on axioms: [propext, Classical.choice, Quot.sound]
+'A00MCChains.phases' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+'A00MCChains.one_inner' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+'A00MCChains.both_safe' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+'A00MCChains.step' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+'A00MCChains.carry_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+'A00MCChains.carry' depends on axioms: [propext, Classical.choice, Quot.sound]
+'A00MCChains.start' depends on axioms: [propext, Classical.choice, Quot.sound]
+'A00MCChains.two_chains' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]

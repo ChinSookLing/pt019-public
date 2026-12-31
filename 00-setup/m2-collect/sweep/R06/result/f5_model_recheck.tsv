@@ -1,0 +1,43 @@
+v	row	operation	cost	status
+1	1	gcd, incl Nof/deg	361620	MATCH
+1	2	v5 mod + div, including final test	1323	MATCH
+1	3	pow(5,k) nonnegative	2646	MATCH
+1	4	pow(a,-1,m)	71920	MATCH
+1	5	remaining integer mul/div/mod	112896	MATCH
+1	6	remaining integer add/compare/sign	10752	MATCH
+1	7	Fraction operations incl dist and in_arc	23113728	MATCH
+2	1	gcd, incl Nof/deg	612500	MATCH
+2	2	v5 mod + div, including final test	3125	MATCH
+2	3	pow(5,k) nonnegative	5000	MATCH
+2	4	pow(a,-1,m)	110880	MATCH
+2	5	remaining integer mul/div/mod	160000	MATCH
+2	6	remaining integer add/compare/sign	12800	MATCH
+2	7	Fraction operations incl dist and in_arc	37806080	MATCH
+3	1	gcd, incl Nof/deg	958740	MATCH
+3	2	v5 mod + div, including final test	5887	MATCH
+3	3	pow(5,k) nonnegative	8410	MATCH
+3	4	pow(a,-1,m)	161616	MATCH
+3	5	remaining integer mul/div/mod	215296	MATCH
+3	6	remaining integer add/compare/sign	14848	MATCH
+3	7	Fraction operations incl dist and in_arc	57692160	MATCH
+4	1	gcd, incl Nof/deg	1415700	MATCH
+4	2	v5 mod + div, including final test	9801	MATCH
+4	3	pow(5,k) nonnegative	13068	MATCH
+4	4	pow(a,-1,m)	225664	MATCH
+4	5	remaining integer mul/div/mod	278784	MATCH
+4	6	remaining integer add/compare/sign	16896	MATCH
+4	7	Fraction operations incl dist and in_arc	83558400	MATCH
+32	1	gcd, incl Nof/deg	121524500	MATCH
+32	2	v5 mod + div, including final test	1366625	MATCH
+32	3	pow(5,k) nonnegative	1429700	MATCH
+32	4	pow(a,-1,m)	13659840	MATCH
+32	5	remaining integer mul/div/mod	5382400	MATCH
+32	6	remaining integer add/compare/sign	74240	MATCH
+32	7	Fraction operations incl dist and in_arc	6428672000	MATCH
+128	1	gcd, incl Nof/deg	5915838740	MATCH
+128	2	v5 mod + div, including final test	71919137	MATCH
+128	3	pow(5,k) nonnegative	72758660	MATCH
+128	4	pow(a,-1,m)	611303616	MATCH
+128	5	remaining integer mul/div/mod	71639296	MATCH
+128	6	remaining integer add/compare/sign	270848	MATCH
+128	7	Fraction operations incl dist and in_arc	305620828160	MATCH

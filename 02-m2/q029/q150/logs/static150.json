@@ -1,0 +1,134 @@
+{
+ "pins": {
+  "cl6:chain6_v7": "2a784d77a7cf390da4b2301120e4a5dd609e16beca05f5b81f6119aaac418828",
+  "cl7:run132": "74a80db2ac5bf84f3543b0711190ebf18f2d48520921f2236163786eaee4b9d4",
+  "cl7:cl7bind": "d0d86517118ffd5e22557ae248a949c8d522725f5de0c44d8c5f2fe727f5a822",
+  "cl7:d4cl7": "91d2f18acf1fb00a98635155b594c1a1ab9343d6cb65c18a15bef57e5ca07807",
+  "cl7:dispatch7": "8b43b6158c88bd0d599988394f62202f3aea2920b162acceb5be9c4be0b166d4",
+  "cl7:dom7": "b61348c49d1e221cbb6d320a4a94e8f0df30ee6ea150834a49941170492e1936",
+  "cl7:g2cl7": "9c0c4d1b6487846772f5df5936d14fdffd059c5df365e1183c36f42b7a0f58fe",
+  "cl7:plane7": "6f9d792d68e634c9c48a4bc64dbd31316f45a1d3fef5342e4cbe4b6011034c1c",
+  "cl7:threefcl7": "9f7f23c557045704824a3fce0c9b2bdc2d87d685a8f770f0dc6aa36a9dca5802",
+  "ld:cl7load": "7272416bc0803fcafe5806f757817b9d84b4513d3858443b2739d9b4261ef4b0",
+  "c45:pairs": "671d332661497030f8763228031a60d10f094924ecc3acee3e9d5b7c99122174",
+  "c45:q4": "e67b0aa45dd821503c2cc43fdc57feea1d7fb597784dd819272936f6c02db278",
+  "c45:q41_layers": "733b8e0f610e89d68df0113776cf08d6abbc1731907b28b56d5697c539bbdaef",
+  "c45:rank3": "f5667b0677f44103835ca7683a254bc7367949653a0e6bf3c0a7f8be63d40997",
+  "c45:selector": "98b3f0ff273dfc2f8f5ad879fb78d0b40f3d0c6be6e88647be0193bf113cfcfa",
+  "c45:selector7": "34586891d2dbc6bff341d7b780bde4b542ec9a5559d9be4930f49630cc101040",
+  "c45:sub": "4e59fbf8a5b23fc5a1e9a7bf740c6268aa669237ba2abd032f6c3841ed31b07c",
+  "c45:t7": "da69f1048267c0ef599d2507e74465b9a84372d579a20ad78b9e2974dbc28f46"
+ },
+ "frozen_trees_mentioning_c45": [],
+ "target": "c45:pairs.int_kernel",
+ "target_line": 18,
+ "direct_callers": [
+  "c45:sub.sub_lattice"
+ ],
+ "all_transitive_callers": [
+  "c45:sub.check",
+  "c45:sub.sub_lattice"
+ ],
+ "t7_read_closure_c45": [
+  "c45:pairs.det",
+  "c45:q4.complete_basis",
+  "c45:q4.dot",
+  "c45:q4.gso",
+  "c45:q4.lll_pairs",
+  "c45:q4.proj",
+  "c45:q41_layers.box_range",
+  "c45:q41_layers.centre_layer",
+  "c45:q41_layers.closed",
+  "c45:q41_layers.frac",
+  "c45:q41_layers.ints_closed",
+  "c45:q41_layers.ints_open",
+  "c45:q41_layers.layered",
+  "c45:q41_layers.strict",
+  "c45:q41_layers.to_rank3",
+  "c45:rank3.gso",
+  "c45:rank3.solve",
+  "c45:selector.Selection",
+  "c45:selector.combination",
+  "c45:selector.extend_relations",
+  "c45:selector.nearby_lattice_preimage",
+  "c45:selector.nearby_lattice_preimage.error_squared",
+  "c45:selector.safe",
+  "c45:selector.safe_center",
+  "c45:selector.select",
+  "c45:selector.select_large",
+  "c45:selector7.primitive_direction",
+  "c45:selector7.safe_center",
+  "c45:selector7.small_runner_time",
+  "c45:sub.det",
+  "c45:sub.feasible_point",
+  "c45:sub.normals",
+  "c45:sub.solve",
+  "c45:t7.Result",
+  "c45:t7.certified_anchors",
+  "c45:t7.exact_result",
+  "c45:t7.grid_time",
+  "c45:t7.phase_mask",
+  "c45:t7.read"
+ ],
+ "target_in_t7_read_closure": false,
+ "c45_module_body_closure": [
+  "c45:pairs.<module>",
+  "c45:q4.<module>",
+  "c45:q4.dot",
+  "c45:q41_layers.<module>",
+  "c45:rank3.<module>",
+  "c45:selector.<module>",
+  "c45:selector.COVER",
+  "c45:selector.safe",
+  "c45:selector.small_table",
+  "c45:selector7.<module>",
+  "c45:selector7.determinant_bounds",
+  "c45:selector7.next_bound",
+  "c45:sub.<module>",
+  "c45:t7.<module>"
+ ],
+ "target_in_load_closure": false,
+ "chains": {
+  "CL6": {
+   "entry": "cl6:chain6_v7.<module>",
+   "reach_total": 84,
+   "c45_load_bodies": [
+    "c45:pairs.<module>",
+    "c45:q4.<module>",
+    "c45:q41_layers.<module>",
+    "c45:rank3.<module>",
+    "c45:selector.<module>",
+    "c45:selector7.<module>",
+    "c45:sub.<module>",
+    "c45:t7.<module>"
+   ],
+   "c45_runtime_reachable": [],
+   "loader_methods_reached": [
+    "ld:cl7load.CL7.a49_select",
+    "ld:cl7load.CL7.f5_centre"
+   ],
+   "target_runtime_reachable": false,
+   "pairs_module_loaded": true
+  },
+  "CL7": {
+   "entry": "cl7:run132.<module>",
+   "reach_total": 107,
+   "c45_load_bodies": [
+    "c45:pairs.<module>",
+    "c45:q4.<module>",
+    "c45:q41_layers.<module>",
+    "c45:rank3.<module>",
+    "c45:selector.<module>",
+    "c45:selector7.<module>",
+    "c45:sub.<module>",
+    "c45:t7.<module>"
+   ],
+   "c45_runtime_reachable": [],
+   "loader_methods_reached": [
+    "ld:cl7load.CL7.a49_select"
+   ],
+   "target_runtime_reachable": false,
+   "pairs_module_loaded": true
+  }
+ }
+}

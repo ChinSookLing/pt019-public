@@ -1,0 +1,468 @@
+审稿卡 RV-AB45-G（非作者审稿，Lean 补证）｜A03 Hesper｜2026-12-30 16:10 +08
+你们上一张卡 RV-AB45 给链 B 的 B1（E ≥ N|H|/2）判 GAP——GLM 的反例 {1,…,N−2,N+1}（E=2<N）点出它不是纯计数事实、必须动用永久陪伴。A00-R 据此写了补证 Gap45.lean（22 条定理），得到更强的 2E > N|H|、E > N，明确用到 t=1/h 的整除限制（forced），并处理同一大速度对应多个缺速（column_lower/all_columns）。
+Hesper：回件 zip sha 59309b78… 对；SUMS 12/12 OK；Lean 4.16.0 离线重放两遍 PASS、输出相同，22 条公理只含 propext/Classical.choice/Quot.sound。
+勘误（A00-R 指出，Hesper 接受）：193 张表的最小余量是 1/58；我上一卡写的 0.0155 来自另一组 139 张表。
+
+请对下列 22 条逐条一行：TEST / GAP / COUNTEREXAMPLE。重点（照 A00-R 的复核清单）：
+1. PC 定义：pass N v a d := d ≤ N·min(va mod d, d − va mod d)；PC = 不存在 0<a<d 使全体 pass。是否与"永久陪伴（严格 <1/N）"等价、取等表是否正确算安全。
+2. balance：只取互异正数、长度 N−1，|H|=|L|+1 与总和等式，自然数减法无截断。
+3. cost_le/row_aux/row/charge_sum：同一大速度 v 被多个缺速 h（N<2h，h|v）计入时单行严格上界；空组、商 2、h=N 边界。
+4. forced/small_pass/exists_large：t=1/h 的用法；h=1 特例；低缺速候选。
+5. even_base、B1（|H|·N < 2E、N < E、ΣL + N ≤ 3E）、B5（三个数值前提 b3、b4、totient 未形式化 B2–B4 与互质计数——这是条件式）。
+最后两行：B1 是否已足以补上你们上一卡的 GAP；总计。
+
+—— FOLLOWUP.md（A00-R）——
+# PT-019 · RV-AB45 補證覆核清單
+
+回傳對象為 Hesper A03、Astra A／B。只供原案覆核，不開新 Q。
+
+## 新補證
+
+`Gap45.lean` 由 A00-R 撰寫。建議非作者以 Lean 4.16.0 離線執行 `python3 -B replay.py`，保留輸出。原兩席審讀的對象是 Scene 041–051，尚未包含新碼。
+
+| 請兩席各自複查 | 定理 | 核對要點 |
+|---|---|---|
+| 驗收與總和 9 條 | `pc_iff`、`base_mem`、`base_info`、`hole`、`large`、`uniqueH`、`perm_sum`、`perm_of_set`、`balance` | 有理 D3 的否定。只取互異正數，長度 N−1。總和等式沒有截斷。 |
+| 單行上界 4 條 | `cost_le`、`row_aux`、`row`、`charge_sum` | 商相異，最大商至少 2。空組、商 2、h=N 的邊界均保持單行嚴格。 |
+| 全部關聯 3 條 | `sum_cons_debit`、`column_lower`、`all_columns` | 允許同一缺速被多行計入，確認不等式方向。 |
+| 永久陪伴 3 條 | `forced`、`small_pass`、`exists_large` | 檢查 1/h、h=1 特例與低缺速候選。`small_pass` 只驗折距，分子的合法性在 `exists_large`。 |
+| 結論 3 條 | `even_base`、`B1`、`B5` | 檢查 E 的自然數減法、嚴格 2E>N∣H∣ 與 E>N。`B5` 有三個數值前提，未形式化 B2–B4 與互質計數。 |
+
+## 一頁路線的兩項優先複核
+
+1. 投影 P 的核是 Fᵢ，開立方體中同投影代表的可數選擇能否得到可測分割。每片的仿射變換使體積乘上 b 的 d−i 次方，需逐片確認。
+2. 兩像若相差整向量，開柱體保證嚴格小於下一極小值，故相差落在 Fᵢ。檢查相鄰極小值相等和 d=1 的情形。
+
+鏈 A 路線屬紙面 IDEA。以上覆核與作者當日原推導的出處問題分開處理。WHY、TF-N、D12a、TF 維持 OPEN。
+
+
+—— Gap45.lean 全文 ——
+import Std
+
+/- PT-019 RV-AB45. A00-R supplement, not part of the Astra transcript.
+   V lists positive integer magnitudes without repetition. PC is the
+   nonexistence of a common rational D3 witness. All quantities are Nat.
+   We use S against 2T=N(N-1) in order to avoid any signed division. -/
+namespace AB45
+def pass (N v a d : Nat) := d ≤ N * min (v*a % d) (d - v*a % d)
+def PC (N : Nat) (V : List Nat) : Prop :=
+  ∀ a d : Nat, 0<a → a<d → ∃ v ∈ V, ¬ pass N v a d
+
+theorem pc_iff (N : Nat) (V : List Nat) :
+    PC N V ↔ ¬ ∃ a d, 0<a ∧ a<d ∧ ∀ v ∈ V, pass N v a d := by
+  constructor
+  · rintro pc ⟨a,d,pa,ad,s⟩
+    obtain ⟨v,h,f⟩:=pc a d pa ad
+    exact f (s v h)
+  · intro bad a d pa ad
+    apply Classical.byContradiction
+    intro z
+    apply bad
+    refine ⟨a,d,pa,ad,?_⟩
+    intro v hv
+    exact Classical.byContradiction (fun f => z ⟨v,hv,f⟩)
+
+def base : Nat → List Nat
+| 0 => []
+| n+1 => (n+1) :: base n
+def holes (N : Nat) (V : List Nat) := (base N).filter (fun h => decide (h ∉ V))
+def big (N : Nat) (V : List Nat) := V.filter (fun v => decide (N < v))
+def cost (N h : Nat) := 2*h-N
+def group (N v : Nat) (H : List Nat) :=
+  H.filter (fun h => decide (N < 2*h ∧ h ∣ v))
+def debit (N v : Nat) (H : List Nat) := ((group N v H).map (cost N)).sum
+
+variable {V H L : List Nat} {N h v m : Nat}
+
+theorem base_mem : h ∈ base N ↔ 0<h ∧ h≤N := by
+  induction N with
+  | zero => simp [base]; omega
+  | succ n ih => rw [base, List.mem_cons, ih]; omega
+
+theorem base_info (n : Nat) :
+    (base n).Nodup ∧ (base n).length=n ∧ 2*(base n).sum=n*n+n := by
+  induction n with
+  | zero => simp [base]
+  | succ n ih =>
+    rw [base,List.nodup_cons,base_mem,List.length_cons,List.sum_cons,
+        Nat.succ_mul n (n+1), Nat.mul_succ n n]
+    exact ⟨⟨by omega,ih.1⟩,by omega,by omega⟩
+
+theorem hole : h ∈ holes N V ↔ (0<h ∧ h≤N) ∧ h ∉ V := by
+  simp [holes,base_mem]
+theorem large : v ∈ big N V ↔ v ∈ V ∧ N<v := by simp [big]
+theorem uniqueH : (holes N V).Nodup :=
+  List.Pairwise.filter _ (base_info N).1
+
+theorem perm_sum {U W : List Nat} (p : U.Perm W) : U.sum=W.sum := by
+  induction p with
+  | nil => rfl
+  | cons _ _ ih => simp [ih]
+  | swap => simp only [List.sum_cons]; omega
+  | trans _ _ a b => exact a.trans b
+
+theorem perm_of_set {U W : List Nat} (du : U.Nodup) (dw : W.Nodup)
+    (same : ∀ x, x ∈ U ↔ x ∈ W) : U.Perm W := by
+  induction U generalizing W with
+  | nil =>
+    cases W with
+    | nil => exact .nil
+    | cons x l => have := same x; simp at this
+  | cons x l ih =>
+    have hx := (same x).mp (by simp)
+    apply List.Perm.trans _ (List.perm_cons_erase hx).symm
+    apply List.Perm.cons
+    apply ih (List.nodup_cons.mp du).2 (dw.erase x)
+    intro y
+    by_cases e : y=x
+    · subst y
+      exact iff_of_false (List.nodup_cons.mp du).1 dw.not_mem_erase
+    · rw [List.mem_erase_of_ne e,←same y,List.mem_cons]; simp [e]
+
+theorem balance (pos : ∀ v∈V, 0<v) (du : V.Nodup) (len : V.length+1=N) :
+    (holes N V).length=(big N V).length+1 ∧
+    2*V.sum + 2*(holes N V).sum = N*N+N+2*(big N V).sum := by
+  let s := V.filter (fun v => !decide (N<v))
+  let b := (base N).filter (fun h => !decide (h∉V))
+  have p : s.Perm b := by
+    apply perm_of_set (List.Pairwise.filter _ du) (List.Pairwise.filter _ (base_info N).1)
+    intro x
+    simp [s,b,base_mem]
+    specialize pos x
+    by_cases hx : x ∈ V
+    · simp [hx,pos hx]
+    · simp [hx]
+  have pv : (big N V ++ s).Perm V := List.filter_append_perm _ V
+  have pb : (holes N V ++ b).Perm (base N) := List.filter_append_perm _ (base N)
+  have plus (u w : List Nat) : (u++w).sum=u.sum+w.sum := by
+    induction u with
+    | nil => simp
+    | cons _ _ ih => simp [ih,Nat.add_assoc]
+  have av:=pv.length_eq
+  have ab:=pb.length_eq
+  rw [List.length_append] at av ab
+  have sv:=perm_sum pv
+  have sb:=perm_sum pb
+  rw [plus] at sv sb
+  have := base_info N
+  have := p.length_eq
+  have := perm_sum p
+  omega
+
+theorem cost_le (upper : ∀ x∈H, x≤N) : (H.map (cost N)).sum ≤ H.length*N := by
+  induction H with
+  | nil => simp
+  | cons h l ih =>
+    have hh:=upper h (by simp)
+    have t:=ih (fun x hx => upper x (by simp [hx]))
+    rw [List.map_cons,List.sum_cons,List.length_cons,Nat.succ_mul]
+    unfold cost at *
+    omega
+
+-- Each distinct divisor in the upper half has a distinct quotient >= 2.
+-- If m is present, reserve its exact cost, overestimate all smaller
+-- quotients by N apiece. This makes the aggregate inequality strict.
+theorem row_aux (vn : N<v) (du : H.Nodup)
+    (valid : ∀ x∈H, x≤N ∧ N<2*x ∧ x ∣ v)
+    (pm : 0<m) (bound : ∀ x∈H, v/x≤m) :
+    H.length<m ∧ (H.map (cost N)).sum + 2*N < 2*v := by
+  induction m generalizing H with
+  | zero => omega
+  | succ k ih =>
+    by_cases z : k=0
+    · subst k
+      cases H with
+      | nil => simp; omega
+      | cons x l =>
+        obtain ⟨a,_,c⟩:=valid x (by simp)
+        have t:=Nat.mul_le_mul_right x (bound x (by simp))
+        rw [Nat.div_mul_cancel c] at t
+        omega
+    by_cases found : ∃ h∈H, v/h=k+1
+    · obtain ⟨h,hh,he⟩:=found
+      obtain ⟨hn,hi,dv⟩:=valid h hh
+      have eq : (k+1)*h=v := he ▸ (Nat.div_mul_cancel dv)
+      have below : ∀ x∈H.erase h, v/x≤k := by
+        intro x hx
+        have a:=List.erase_subset h H hx
+        have b:=bound x a
+        have neq : v/x ≠ k+1 := by
+          intro e
+          have ex := Nat.div_mul_cancel (valid x a).2.2
+          rw [e] at ex
+          have g := Nat.eq_of_mul_eq_mul_left (by omega : 0<k+1) (ex.trans eq.symm)
+          exact du.not_mem_erase (g ▸ hx)
+        omega
+      have val := fun x (hx : x ∈ H.erase h) => valid x (List.erase_subset h H hx)
+      have l:=(ih (du.erase h) val (by omega) below).1
+      have p:=List.perm_cons_erase hh
+      have plen:=p.length_eq
+      rw [List.length_cons] at plen
+      have small:=cost_le (fun x hx => (val x hx).1)
+      have b:=Nat.mul_le_mul_right N l
+      rw [Nat.succ_mul] at b
+      have strict:=Nat.mul_lt_mul_of_pos_left hi (by omega : 0<k)
+      rw [Nat.mul_left_comm k 2 h] at strict
+      rw [Nat.succ_mul] at eq
+      rw [perm_sum (p.map (cost N)),List.map_cons,List.sum_cons]
+      unfold cost at *
+      omega
+    · apply And.intro
+      all_goals
+        have t:=ih du valid (by omega) (fun x hx => by
+          have b:=bound x hx
+          have e : v/x≠k+1 := fun e => found ⟨x,hx,e⟩
+          omega)
+        omega
+
+theorem row (vn : N<v) (du : H.Nodup) (upper : ∀ x∈H, x≤N) :
+    debit N v H + 2*N < 2*v := by
+  have val : ∀ x ∈ group N v H, x≤N ∧ N<2*x ∧ x ∣ v := by
+    intro x hx
+    obtain ⟨a,b⟩:=List.mem_filter.mp hx
+    exact ⟨upper x a, of_decide_eq_true b⟩
+  exact (row_aux vn (List.Pairwise.filter _ du) val (by omega : 0<v)
+    (fun _ _ => Nat.div_le_self _ _)).2
+
+theorem charge_sum (vn : ∀ v∈L, N<v) (du : H.Nodup) (upper : ∀ x∈H, x≤N)
+    (ne : L ≠ []) :
+    (L.map (fun v => debit N v H)).sum + 2*(L.length*N) < 2*L.sum := by
+  induction L with
+  | nil => contradiction
+  | cons v l ih =>
+    have a:=row (vn v (by simp)) du upper
+    rw [List.map_cons,List.sum_cons,List.length_cons,List.sum_cons,Nat.succ_mul l.length N]
+    by_cases e : l=[]
+    · simp [e] at *; omega
+    · have t:=ih (fun x hx => vn x (by simp [hx])) e
+      omega
+
+def col (N h : Nat) (L : List Nat) :=
+  (L.map (fun v => if N<2*h ∧ h ∣ v then cost N h else 0)).sum
+
+theorem sum_cons_debit (N h : Nat) (H L : List Nat) :
+    (L.map (fun v => debit N v (h::H))).sum =
+      col N h L + (L.map (fun v => debit N v H)).sum := by
+  induction L with
+  | nil => simp [col]
+  | cons v l ih =>
+    have e : debit N v (h::H) =
+        (if N<2*h ∧ h ∣ v then cost N h else 0) + debit N v H := by
+      by_cases b : N<2*h ∧ h ∣ v <;> simp [debit,group,List.filter_cons,b]
+    unfold col at *
+    simp only [List.map_cons,List.sum_cons,ih,e]
+    omega
+
+theorem column_lower (c : N<2*h → ∃ v∈L, h ∣ v) :
+    2*h ≤ N + col N h L := by
+  by_cases b : N<2*h
+  · obtain ⟨v,hv,dv⟩:=c b
+    unfold col
+    rw [perm_sum ((List.perm_cons_erase hv).map _),List.map_cons,List.sum_cons,if_pos ⟨b,dv⟩]
+    unfold cost
+    omega
+  · omega
+
+theorem all_columns
+    (cover : ∀ h∈H, N<2*h → ∃ v∈L, h ∣ v) :
+    2*H.sum ≤ H.length*N + (L.map (fun v => debit N v H)).sum := by
+  induction H with
+  | nil => simp
+  | cons h l ih =>
+    have a:=column_lower (cover h (by simp))
+    have t:=ih (fun x hx => cover x (by simp [hx]))
+    rw [List.length_cons,List.sum_cons,Nat.succ_mul l.length N,sum_cons_debit]
+    omega
+
+-- The first use of PC: a missing h>N/2 needs a multiple in L at time 1/h.
+theorem forced (nn : 2≤N) (pc : PC N V) (pos : ∀ v∈V, 0<v)
+    (absent : h ∈ holes N V) (high : N<2*h) : ∃ v∈big N V, h ∣ v := by
+  obtain ⟨⟨ph,hn⟩,miss⟩:=hole.mp absent
+  obtain ⟨v,mem,fail⟩:=pc 1 h (by decide) (by omega)
+  have dv : h ∣ v := by
+    by_cases e : v%h=0
+    · exact Nat.dvd_of_mod_eq_zero e
+    · have b:=Nat.mod_lt v ph
+      have t:=Nat.mul_le_mul_left N (show 1≤min (v%h) (h-v%h) by omega)
+      rw [Nat.mul_one] at t
+      unfold pass at fail
+      rw [Nat.mul_one] at fail
+      omega
+  have pv:=pos v mem
+  have ne : v≠h := fun e => miss (e ▸ mem)
+  have a:=Nat.mul_div_cancel' dv
+  have ge : 2 ≤ v/h := by
+    by_cases z : v/h=0
+    · rw [z,Nat.mul_zero] at a; omega
+    by_cases o : v/h=1
+    · rw [o,Nat.mul_one] at a; omega
+    exact (show ∀ j : Nat, j≠0 → j≠1 → 2≤j by omega) _ z o
+  have w:=Nat.mul_le_mul_left h ge
+  rw [a,Nat.mul_two] at w
+  exact ⟨v,large.mpr ⟨mem,by omega⟩,dv⟩
+
+-- If all speeds are small and h<=N/2 is missing, the rational time
+-- 1/h + 1/(2*N*h), reduced modulo 1 for h=1, is safe.
+theorem small_pass (ph : 0<h) (low : 2*h≤N) (pv : 0<v)
+    (vn : v≤N) (ne : v≠h) :
+    pass N v (2*N+1) (2*N*h) := by
+  let r:=v%h
+  have lt : r<h:=Nat.mod_lt v ph
+  have q : v/h*h+r=v := by unfold r; rw [Nat.mul_comm]; exact Nat.div_add_mod v h
+  have up:=Nat.mul_le_mul_left (2*N) (show r+1≤h by omega)
+  rw [Nat.mul_succ] at up
+  have lo : 2*h ≤ 2*N*r+v := by
+    by_cases z : r=0
+    · rw [z,Nat.mul_zero,Nat.zero_add]
+      have a : 2≤v/h := by
+        apply (show ∀ j : Nat, j≠0 → j≠1 → 2≤j by omega)
+        · intro e; rw [e,Nat.zero_mul] at q; omega
+        · intro e; rw [e,Nat.one_mul] at q; omega
+      have b:=Nat.mul_le_mul_right h a
+      omega
+    · have t:=Nat.mul_le_mul_left (2*N) (show 1≤r by omega)
+      rw [Nat.mul_one] at t
+      omega
+  have e : v*(2*N+1) = (2*N*r+v)+(v/h)*(2*N*h) := by
+    have u:=congrArg (fun x => 2*N*x) q
+    dsimp at u
+    rw [Nat.mul_add, Nat.mul_left_comm (2*N) (v/h)] at u
+    rw [Nat.mul_succ, Nat.mul_comm v (2*N)]
+    omega
+  unfold pass
+  rw [e,Nat.add_mul_mod_self_right,Nat.mod_eq_of_lt (by omega : 2*N*r+v<2*N*h)]
+  have t:=Nat.mul_le_mul_left N (show 2*h≤min (2*N*r+v) (2*N*h-(2*N*r+v)) by omega)
+  rwa [←Nat.mul_assoc, Nat.mul_comm N 2] at t
+
+theorem exists_large (nn : 2≤N) (pc : PC N V) (pos : ∀ v∈V, 0<v)
+    (absent : h∈holes N V) : big N V ≠ [] := by
+  intro empty
+  obtain ⟨⟨ph,hn⟩,miss⟩:=hole.mp absent
+  have small : ∀ v∈V, v≤N := by
+    intro v hv
+    apply Nat.le_of_not_lt
+    intro e
+    have a:=large.mpr ⟨hv,e⟩
+    rw [empty] at a
+    contradiction
+  have low : 2*h≤N := by
+    apply Nat.le_of_not_lt
+    intro e
+    obtain ⟨x,hx,_⟩:=forced nn pc pos absent e
+    rw [empty] at hx
+    contradiction
+  by_cases eq : h=1
+  · subst h
+    obtain ⟨v,hv,f⟩:=pc 1 (2*N) (by decide) (by omega)
+    have b:=small v hv
+    have a:=pos v hv
+    have ne : v≠1 := fun e => miss (e ▸ hv)
+    apply f
+    unfold pass
+    rw [Nat.mul_one,Nat.mod_eq_of_lt (by omega : v<2*N),Nat.mul_comm 2 N]
+    rw [Nat.mul_two]
+    have t:=Nat.mul_le_mul_left N (show 2≤min v (N+N-v) by omega)
+    rwa [Nat.mul_two] at t
+  · have ge:=Nat.mul_le_mul_left (2*N) (show 2≤h by omega)
+    rw [Nat.mul_two] at ge
+    obtain ⟨v,hv,f⟩:=pc (2*N+1) (2*N*h) (by omega) (by omega)
+    exact f (small_pass ph low (pos v hv) (small v hv) (fun e => miss (e ▸ hv)))
+
+def excess (N : Nat) (V : List Nat) := V.sum - N*(N-1)/2
+
+theorem even_base (nn : 2≤N) : 2*(N*(N-1)/2)=N*(N-1) := by
+  have t:=(base_info (N-1)).2.2
+  rw [← Nat.succ_mul, (show (N-1).succ=N by omega)] at t
+  rw [←t, Nat.mul_div_cancel_left _ (by decide : 0<2)]
+
+-- B1, including the strict form. No assumption that the counterexample is
+-- minimal: positivity, distinctness, length and failure of every D3 suffice.
+theorem B1 (nn : 2≤N) (pos : ∀ v∈V, 0<v) (du : V.Nodup)
+    (len : V.length+1=N) (pc : PC N V) :
+    (holes N V).length=(big N V).length+1 ∧
+    (holes N V).length*N < 2*excess N V ∧
+    N < excess N V ∧ (big N V).sum + N ≤ 3*excess N V := by
+  obtain ⟨count,bal⟩:=balance pos du len
+  have uh : ∀ h∈holes N V, h≤N := fun _ a => (hole.mp a).1.2
+  have lv : ∀ v∈big N V, N<v := fun _ a => (large.mp a).2
+  have ne : big N V ≠ [] := by
+    cases e : holes N V with
+    | nil => rw [e,List.length_nil] at count; omega
+    | cons x t => exact exists_large nn pc pos (h:=x) (by rw [e];simp)
+  have lows:=all_columns (L:=big N V) (H:=holes N V) (N:=N)
+    (fun _ a => forced nn pc pos a)
+  have highs:=charge_sum lv uniqueH uh ne
+  have upper : ∀ C : List Nat, (∀ h∈C, h≤N) → C.sum ≤ C.length*N := by
+    intro C
+    induction C with
+    | nil => simp
+    | cons x l ih =>
+      intro t
+      have a:=t x (by simp)
+      have b:=ih (fun _ h => t _ (by simp [h]))
+      rw [List.sum_cons,List.length_cons,Nat.succ_mul l.length N]
+      omega
+  have bnd:=upper _ uh
+  have lt : 1 ≤ (big N V).length := by
+    cases e : big N V with
+    | nil => contradiction
+    | cons => simp
+  have a:=Nat.mul_le_mul_right N lt
+  rw [Nat.one_mul] at a
+  have c:=congrArg (fun x => x*N) count
+  dsimp at c
+  rw [Nat.succ_mul] at c
+  have e:=even_base nn
+  rw [Nat.mul_sub_left_distrib N N 1,Nat.mul_one] at e
+  have nt:=Nat.le_mul_of_pos_left N (by omega : 0<N)
+  unfold excess
+  rw [Nat.mul_sub_left_distrib N N 1,Nat.mul_one]
+  refine ⟨count,?_⟩
+  omega
+
+-- B5: R_N = r/d. phi = phi(h).  Inputs below are the exact three
+-- integer inequalities from B3, B4 and the count of coprime q.
+theorem B5 {r d phi Q : Nat} (nn : 2≤N) (pos : ∀ v∈V, 0<v) (du : V.Nodup)
+    (len : V.length+1=N) (pc : PC N V) (pr : 0<r) (_pd : 0<d)
+    (b3 : N*phi < (big N V).sum) (b4 : N*Q ≤ 3*(big N V).sum)
+    (totient : N*d < (Q+2*phi)*r) :
+    N < excess N V ∧ (N*N)*d+5*r*N < 15*r*excess N V := by
+  obtain ⟨_,_,p,cap⟩:=B1 nn pos du len pc
+  have q : N*(Q+2*phi) < 5*(big N V).sum := by
+    rw [Nat.mul_add, Nat.mul_left_comm N 2]
+    omega
+  have b:=Nat.mul_lt_mul_of_pos_left totient (by omega : 0<N)
+  rw [←Nat.mul_assoc,←Nat.mul_assoc] at b
+  have a:=Nat.mul_lt_mul_of_pos_right q pr
+  have c:=Nat.mul_le_mul_right r cap
+  rw [Nat.add_mul, Nat.mul_assoc 3] at c
+  rw [Nat.mul_assoc 5] at a
+  rw [Nat.mul_assoc 5, Nat.mul_assoc 15, Nat.mul_comm r N, Nat.mul_comm r (excess N V)]
+  omega
+
+#print axioms pc_iff
+#print axioms base_mem
+#print axioms base_info
+#print axioms hole
+#print axioms large
+#print axioms uniqueH
+#print axioms perm_sum
+#print axioms perm_of_set
+#print axioms balance
+#print axioms cost_le
+#print axioms row_aux
+#print axioms row
+#print axioms charge_sum
+#print axioms sum_cons_debit
+#print axioms column_lower
+#print axioms all_columns
+#print axioms forced
+#print axioms small_pass
+#print axioms exists_large
+#print axioms even_base
+#print axioms B1
+#print axioms B5
+end AB45
+
+
+终端公式（TF）OPEN · 关网（WEB OFF）· 不上墙、不改台账

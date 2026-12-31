@@ -1,0 +1,2 @@
+PT019-Q109 TEST package: A49-T01 selector v0.1 with poly45 v2 (a9ce1a4c...) from PT019-Q093-A02.zip q093/a49v2/.
+selector.py, lattice.py, finite.json are byte copies of PT008-TF-R002-A49-T01-selector-v0.1-7a1392b09fb9.zip (f2a09e12...).

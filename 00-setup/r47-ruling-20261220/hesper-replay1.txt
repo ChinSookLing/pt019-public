@@ -1,0 +1,33 @@
+./README.md: OK
+./RULING.md: OK
+./TRIPLES.md: OK
+./audit.out: OK
+./audit.py: OK
+./ref/PT019-R47-A00-NEON-ODD.zip: OK
+./ref/PT019-R47-A03-SEATS-JOINT-ODD.zip: OK
+./replay.sh: OK
+./text/DIRECTED.md: OK
+./text/FULL-RANK.md: OK
+./text/NEON.md: OK
+./text/ODD.md: OK
+./text/REVIEW-NEON.md: OK
+./text/directed.py: OK
+./README.md: OK
+./joint/A04-Kimi-JOINT.md: OK
+./joint/A10-Qwen-JOINT.md: OK
+./joint/cert-check.txt: OK
+./odd/A04-Kimi-ODD.md: OK
+./odd/A10-Qwen-ODD.md: OK
+./odd/ce-check.txt: OK
+q7 1 B 4 rho2 25/196 C margin 4783/14406
+q7 2 B 7 rho2 16/441 C margin 679547/583443
+q7 3 B 12 rho2 9/784 C margin 35593/76832
+q7 4 B 23 rho2 4/1225 C margin 132469/300125
+q7 5 B 55 rho2 1/1764 C margin 1163/11907
+q7 6 B 210 rho2 1/25088 C margin 22996339/236027904
+C rational comparisons q=3..2000, ODD q=4..2000 OK
+S3(1,2,12) empty; delete 12 moving only, 1/3 to 5/16; S4(1,2,6,11) = {1/4,3/4}
+JOINT 60/60 (ceil 42, floor 18), DIRECTED 12/12 original rational certificates OK
+Joint TEST OK. No Lean build.
+ODD finite checks TEST OK. No Lean build.
+R47 joint and odd audit OK. No Lean build.

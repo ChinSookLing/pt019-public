@@ -1,0 +1,1 @@
+random signed/large N=50000 seed=1414 tables 50000 failures 0 [('direct', 15431), ('grid1-13', 11995), ('grid1-19', 664), ('grid1-25', 22), ('grid1-31', 4), ('grid2-13', 2393), ('grid2-17', 299), ('grid2-19', 14), ('grid2-29', 2), ('grid2-5', 5473), ('lower', 7011), ('turn3', 2949), ('turn4', 1995), ('turn5', 1748)] max denominator 326700795176140834324161661448052 1880s

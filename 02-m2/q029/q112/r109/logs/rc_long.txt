@@ -1,0 +1,7 @@
+v2 pl rc=0 wall=5s
+v1 pl rc=0 wall=5s
+v2 pllong rc=0 wall=11s
+v1 pllong rc=0 wall=11s
+v1 fib rc=0 wall=50s
+v2 fib rc=0 wall=50s
+DONE

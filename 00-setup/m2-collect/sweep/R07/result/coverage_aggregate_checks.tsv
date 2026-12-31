@@ -1,0 +1,12 @@
+claim	computed	reported	status
+Q190 original partition	858	858	MATCH; aggregate only
+Q190 GAP types	475	475	MATCH; aggregate only
+Q194 ABCD	475	475	MATCH; aggregate only
+Q194 TEST_MATCH split	156	156	MATCH; aggregate only
+Q194 A split	268	268	MATCH; aggregate only
+Q194 BCD residual	207	207	MATCH; aggregate only
+Q201 B groups	65	65	MATCH; aggregate only
+Q201 B with Q197	69	69	MATCH; aggregate only
+Q201 Fraction logical objects	2487	2487	MATCH; aggregate only
+D43 directed receipts per v2	42	42	REGISTER ONLY; raw receipt absent
+473 OPEN per v2	473	473	REGISTER ONLY; no row-level reconciliation; do not subtract 42

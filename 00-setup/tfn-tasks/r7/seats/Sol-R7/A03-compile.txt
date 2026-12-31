@@ -1,0 +1,1 @@
+A03: NodeImage.lean compiled on R6 6ef404b0 with 2-token fix (if_pos rfl -> ite_true, lines 38,158). 9 theorems axioms propext(+Quot.sound) only, no sorry. Conditional on node premises (Reach not established).

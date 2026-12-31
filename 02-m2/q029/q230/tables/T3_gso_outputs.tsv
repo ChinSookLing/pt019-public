@@ -1,0 +1,29 @@
+run	slot	routine	caller	k m	calls	s_max	integrality_failures (d_j in Z, d_j*mu in Z)	per j: max bits d_j, D_j num/den, mu(col j) num/den
+CL7v6+FP1:replay45	R2	zrd4.gso	zrd4:gram_dets:L36	k=3 m=4	16	14	0	j1 d=27 D=27/1 mu=27/27; j2 d=28 D=28/27 mu=28/28; j3 d=29 D=29/28 mu=-/-
+CL7v6+FP1:replay45	R2	zrd4.gso	zrd4:gram_dets:L36	k=4 m=5	16	12	0	j1 d=23 D=23/1 mu=23/23; j2 d=27 D=27/22 mu=27/27; j3 d=29 D=28/27 mu=27/28; j4 d=29 D=29/28 mu=-/-
+CL7v6+FP1:replay45	R2	zrd4.gso	zrd4:is_lll:L56	k=3 m=4	16	6	0	j1 d=10 D=10/1 mu=9/10; j2 d=20 D=19/10 mu=17/19; j3 d=29 D=29/20 mu=-/-
+CL7v6+FP1:replay45	R2	zrd4.gso	zrd4:is_lll:L56	k=4 m=5	8	5	0	j1 d=7 D=7/1 mu=6/7; j2 d=15 D=15/7 mu=13/15; j3 d=22 D=22/15 mu=20/22; j4 d=29 D=29/22 mu=-/-
+CL7v6+FP1:replay45	R2	zrd4.gso	zrd4:lll:L48	k=3 m=4	204	14	0	j1 d=27 D=27/1 mu=27/27; j2 d=28 D=28/27 mu=32/28; j3 d=29 D=29/28 mu=-/-
+CL7v6+FP1:replay45	R2	zrd4.gso	zrd4:lll:L48	k=4 m=5	249	12	0	j1 d=23 D=23/1 mu=23/23; j2 d=27 D=27/22 mu=28/27; j3 d=29 D=29/27 mu=33/28; j4 d=29 D=29/28 mu=-/-
+CL7v6+FP1:replay45	R2	zrd4.gso	zrd4:lll:L50	k=3 m=4	155	13	0	j1 d=27 D=27/1 mu=25/27; j2 d=28 D=28/27 mu=32/28; j3 d=29 D=29/28 mu=-/-
+CL7v6+FP1:replay45	R2	zrd4.gso	zrd4:lll:L50	k=4 m=5	148	12	0	j1 d=23 D=23/1 mu=23/23; j2 d=27 D=27/22 mu=28/27; j3 d=29 D=29/27 mu=33/28; j4 d=29 D=29/28 mu=-/-
+CL6v10:chain6	B5	chain6_v10.gso	chain6_v10:lll34:L428	k=2 m=3	31	13	0	j1 d=26 D=26/1 mu=24/26; j2 d=27 D=27/26 mu=-/-
+CL6v10:chain6	B5	chain6_v10.gso	chain6_v10:lll34:L428	k=3 m=4	126	12	0	j1 d=23 D=23/1 mu=23/23; j2 d=26 D=26/23 mu=26/26; j3 d=28 D=28/26 mu=-/-
+CL6v10:chain6	B5	chain6_v10.gso	chain6_v10:lll34:L430	k=2 m=3	31	13	0	j1 d=26 D=26/1 mu=22/26; j2 d=27 D=27/26 mu=-/-
+CL6v10:chain6	B5	chain6_v10.gso	chain6_v10:lll34:L430	k=3 m=4	94	11	0	j1 d=23 D=23/1 mu=21/23; j2 d=26 D=26/23 mu=26/26; j3 d=28 D=28/26 mu=-/-
+CL6v10:chain6	B5	chain6_v10.gso	chain6_v10:rel_valid:L439	k=2 m=3	22	9	0	j1 d=14 D=14/1 mu=12/14; j2 d=27 D=27/14 mu=-/-
+CL6v10:chain6	B5	chain6_v10.gso	chain6_v10:rel_valid:L439	k=3 m=4	22	6	0	j1 d=9 D=9/1 mu=8/9; j2 d=18 D=18/9 mu=16/18; j3 d=28 D=28/18 mu=-/-
+CL6v10:chain6	B5	chain6_v10.gso	chain6_v10:signed_conditions:L414	k=2 m=3	22	9	0	j1 d=14 D=14/1 mu=12/14; j2 d=27 D=27/14 mu=-/-
+CL6v10:chain6	B5	chain6_v10.gso	chain6_v10:signed_conditions:L414	k=3 m=4	22	6	0	j1 d=9 D=9/1 mu=8/9; j2 d=18 D=18/9 mu=16/18; j3 d=28 D=28/18 mu=-/-
+CL6v10:chain6	R2	zrd4.gso	zrd4:gram_dets:L36	k=3 m=4	12	12	0	j1 d=23 D=23/1 mu=23/23; j2 d=26 D=26/23 mu=24/26; j3 d=28 D=28/26 mu=-/-
+CL6v10:chain6	R2	zrd4.gso	zrd4:is_lll:L56	k=3 m=4	12	6	0	j1 d=9 D=9/1 mu=8/9; j2 d=18 D=18/9 mu=16/18; j3 d=28 D=28/18 mu=-/-
+CL6v10:chain6	R2	zrd4.gso	zrd4:lll:L48	k=3 m=4	132	12	0	j1 d=23 D=23/1 mu=23/23; j2 d=26 D=26/23 mu=26/26; j3 d=28 D=28/26 mu=-/-
+CL6v10:chain6	R2	zrd4.gso	zrd4:lll:L50	k=3 m=4	98	11	0	j1 d=23 D=23/1 mu=21/23; j2 d=26 D=26/23 mu=26/26; j3 d=28 D=28/26 mu=-/-
+CL6v10:chain6s	B7	chain6_v10.gso	chain6_v10:lll34:L428	k=2 m=3	70	13	0	j1 d=26 D=26/1 mu=24/26; j2 d=28 D=28/26 mu=-/-
+CL6v10:chain6s	B7	chain6_v10.gso	chain6_v10:lll34:L428	k=3 m=4	132	12	0	j1 d=23 D=23/1 mu=23/23; j2 d=26 D=26/23 mu=26/26; j3 d=28 D=28/26 mu=-/-
+CL6v10:chain6s	B7	chain6_v10.gso	chain6_v10:lll34:L430	k=2 m=3	70	13	0	j1 d=26 D=26/1 mu=22/26; j2 d=28 D=28/26 mu=-/-
+CL6v10:chain6s	B7	chain6_v10.gso	chain6_v10:lll34:L430	k=3 m=4	98	11	0	j1 d=23 D=23/1 mu=21/23; j2 d=26 D=26/23 mu=26/26; j3 d=28 D=28/26 mu=-/-
+CL6v10:chain6s	R2	zrd4.gso	zrd4:gram_dets:L36	k=3 m=4	12	12	0	j1 d=23 D=23/1 mu=23/23; j2 d=26 D=26/23 mu=24/26; j3 d=28 D=28/26 mu=-/-
+CL6v10:chain6s	R2	zrd4.gso	zrd4:is_lll:L56	k=3 m=4	12	6	0	j1 d=9 D=9/1 mu=8/9; j2 d=18 D=18/9 mu=16/18; j3 d=28 D=28/18 mu=-/-
+CL6v10:chain6s	R2	zrd4.gso	zrd4:lll:L48	k=3 m=4	132	12	0	j1 d=23 D=23/1 mu=23/23; j2 d=26 D=26/23 mu=26/26; j3 d=28 D=28/26 mu=-/-
+CL6v10:chain6s	R2	zrd4.gso	zrd4:lll:L50	k=3 m=4	98	11	0	j1 d=23 D=23/1 mu=21/23; j2 d=26 D=26/23 mu=26/26; j3 d=28 D=28/26 mu=-/-

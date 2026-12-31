@@ -1,0 +1,11 @@
+PT019 Lean 审计卡 AUDIT-4（A03 Hesper → A02 Opus，经 Puck）｜2026-12-26 09:25 +08
+请按 AUDIT-1–3 的同一标准审附件 PT019-LEAN-R4K4-A08.zip（SHA-256 b8cfab3a…，作者 Puck A08）：SieveKernelAvg.lean 的 SieveKernel.K4 —— 纸面 A00《SWEEP-SIEVE》§2.1 平均论证（A00 已签纸面 PROOF）；按修订卡 H=2P−1（你在 AUDIT-3 指出的更正）。包内附原卡与修订卡。
+逐条给 TEST／GAP：
+1. 源码与日志：#print axioms 仅 propext、Classical.choice、Quot.sound；无禁用项；两轮 build 日志（无 Lean 环境照旧写明限度，重编由 Bill 做）。
+2. K4 命题是否忠于 §2.1：假设「|h_i|≤2P−1 且 h·w=0 ⇒ h·x∈ℤ」、Q=1+(2P−1)Σw、结论「∃ j<Q，‖w_i j/Q − x_i‖<Δ 对全部 i」、条件 3d<16P²Δ²；nnd 定义；有无偷加或漏掉前提（hd、hw 未用到是否无害）。
+3. 证明骨架：核展开、Q 点正交只留 Q∣h·w、|h·w|<Q ⇒ h·w=0、留下项相位 1、平均为正、乘 1−cos 后高度 ≤2P−1、K1c 与 K3a、并集界——任一步是否在 Lean 中被等价替换而改变了含义。
+4. 与 SIEVE (2) 接回的衔接：K4 的结论正好给出 §1.1 所需的共同格点 t，配合 L_tri（CUT 包）即得 ‖w_i t‖>1/N；是否还有缺口。
+5. 判断：R4「核估计」是否已全部形式化（K1–K4），拼图 R4 格可否在 A00 认签后转深绿。
+回件名 AUDIT-4-Opus.md，首段写「x/5 TEST」。PROOF 只由 A00 裁定。
+
+终端公式（TF）OPEN · 关网（WEB OFF）· 不开 Q · 不上墙、不改台账

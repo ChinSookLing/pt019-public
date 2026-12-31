@@ -1,0 +1,6 @@
+'PT019Spec.Farey15.at37' depends on axioms: [propext, Quot.sound]
+'PT019Spec.Farey15.shifted' depends on axioms: [propext, Quot.sound]
+'PT019Spec.Farey15.single' depends on axioms: [propext, Quot.sound]
+'PT019Spec.Farey15.noSmall' depends on axioms: [propext, Quot.sound]
+'PT019Spec.Farey15.noU' depends on axioms: [propext, Quot.sound]
+'PT019Spec.Farey15.noFirst' depends on axioms: [propext, Quot.sound]

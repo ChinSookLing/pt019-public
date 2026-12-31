@@ -1,0 +1,5 @@
+single q=13 classes=39 positions k=1..45: every 5-multiset of outer classes keeps a common k: True  distinct sizes [37, 703, 8473, 73423]  min common bits 1  0.4s
+single q=19 classes=57 positions k=1..66: every 5-multiset of outer classes keeps a common k: True  distinct sizes [55, 1540, 27775, 367990]  min common bits 1  2.2s
+single q=25 classes=75 positions k=1..87: every 5-multiset of outer classes keeps a common k: True  distinct sizes [73, 2701, 64873, 1151021]  min common bits 1  9.2s
+single q=31 classes=93 positions k=1..108: every 5-multiset of outer classes keeps a common k: True  distinct sizes [91, 4186, 125671, 2798161]  min common bits 1  28.2s
+single q=37 classes=111 positions k=1..129: every 5-multiset of outer classes keeps a common k: True  distinct sizes [109, 5995, 215929, 5779060]  min common bits 1  80.0s

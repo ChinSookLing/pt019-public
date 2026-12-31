@@ -1,0 +1,2377 @@
+case	call_id	function	rank	input_width	input_lift_width	output_width	output_limit	output_lift_width	output_lift_limit	loop_count	details	pass
+1	1	affine_integer	1	8		8	537	1	1	0		1
+1	2	egcd	0	1		1	28	0	0	1	divmod=1/5	1
+1	3	egcd	0	2		1	36	0	0	2	divmod=2/7	1
+1	4	egcd	0	3		1	44	0	0	2	divmod=2/9	1
+1	5	egcd	0	5		1	60	0	0	2	divmod=2/13	1
+1	6	egcd	0	8		1	84	0	0	2	divmod=2/19	1
+1	7	egcd	0	2		1	36	0	0	2	divmod=2/7	1
+1	8	egcd	0	3		1	44	0	0	2	divmod=2/9	1
+1	9	egcd	0	5		1	60	0	0	2	divmod=2/13	1
+1	10	egcd	0	8		1	84	0	0	2	divmod=2/19	1
+1	11	egcd	0	1		1	28	0	0	1	divmod=1/5	1
+1	12	egcd	0	2		1	36	0	0	2	divmod=2/7	1
+1	13	egcd	0	3		1	44	0	0	2	divmod=2/9	1
+1	14	egcd	0	5		1	60	0	0	2	divmod=2/13	1
+1	15	egcd	0	8		1	84	0	0	2	divmod=2/19	1
+1	16	hkz	4	8	8	4	5336172401477906	4	4743264356879928	0		1
+1	17	lll	4	8	8	4	3445	4	3974	3	iterations=3/20643; swaps=0/10320; reductions=6/61929; GSO=7/82573; observed max row/lift=8/8	1
+1	18	gso	4	8		16	561896	0	0	0		1
+1	19	gso	4	8		16	561896	0	0	0		1
+1	20	gso	4	8		16	561896	0	0	0		1
+1	21	gso	4	8		16	561896	0	0	0		1
+1	22	gso	4	8		16	561896	0	0	0		1
+1	23	gso	4	8		16	561896	0	0	0		1
+1	24	gso	4	4		16	303976	0	0	0		1
+1	25	shortest_coeff	4	4		1	4	0	0	11	nodes=11/397; coeff=[1, 0, 0, 0]	1
+1	26	gso	4	4		16	303976	0	0	0		1
+1	27	egcd	0	1		1	28	0	0	1	divmod=1/5	1
+1	28	egcd	0	1		1	28	0	0	0	divmod=0/5	1
+1	29	egcd	0	1		1	28	0	0	0	divmod=0/5	1
+1	30	egcd	0	1		1	28	0	0	0	divmod=0/5	1
+1	31	affine_integer	1	1		1	211	1	1	0		1
+1	32	egcd	0	1		1	28	0	0	1	divmod=1/5	1
+1	33	egcd	0	1		1	28	0	0	0	divmod=0/5	1
+1	34	egcd	0	1		1	28	0	0	0	divmod=0/5	1
+1	35	egcd	0	1		1	28	0	0	0	divmod=0/5	1
+1	36	hkz	3	4	1	4	6806344106	1	6239149056	0		1
+1	37	lll	3	4	1	4	821	1	963	2	iterations=2/4898; swaps=0/2448; reductions=0/9796; GSO=1/14695; observed max row/lift=4/1	1
+1	38	gso	3	4		16	17866	0	0	0		1
+1	39	shortest_coeff	3	4		1	3	0	0	6	nodes=6/66; coeff=[1, 0, 0]	1
+1	40	gso	3	4		16	17866	0	0	0		1
+1	41	egcd	0	1		1	28	0	0	1	divmod=1/5	1
+1	42	egcd	0	1		1	28	0	0	0	divmod=0/5	1
+1	43	egcd	0	1		1	28	0	0	0	divmod=0/5	1
+1	44	affine_integer	1	1		1	141	1	1	0		1
+1	45	egcd	0	1		1	28	0	0	1	divmod=1/5	1
+1	46	egcd	0	1		1	28	0	0	0	divmod=0/5	1
+1	47	egcd	0	1		1	28	0	0	0	divmod=0/5	1
+1	48	hkz	2	7	1	7	49776	1	47692	0		1
+1	49	lll	2	7	1	7	490	1	577	1	iterations=1/2917; swaps=0/1458; reductions=0/2917; GSO=1/5835; observed max row/lift=7/1	1
+1	50	gso	2	7		16	1696	0	0	0		1
+1	51	shortest_coeff	2	7		1	2	0	0	5	nodes=5/13; coeff=[1, 0]	1
+1	52	gso	2	7		16	1696	0	0	0		1
+1	53	egcd	0	1		1	28	0	0	1	divmod=1/5	1
+1	54	egcd	0	1		1	28	0	0	0	divmod=0/5	1
+1	55	affine_integer	1	1		1	63	1	1	0		1
+1	56	egcd	0	1		1	28	0	0	1	divmod=1/5	1
+1	57	egcd	0	1		1	28	0	0	0	divmod=0/5	1
+1	58	hkz	1	13	1	13	13	1	1	0		1
+1	59	lll	1	13	1	13	13	1	1	0	iterations=0/0; swaps=0/0; reductions=0/0; GSO=0/0; observed max row/lift=0/0	1
+1	60	image_basis	4	8		7	93311998	7	93310008	11	paired Euclid=11/37323994	1
+1	61	gso	1	2		3	26	0	0	0		1
+1	62	hkz	3	7	7	4	8080992938	4	7407577356	0		1
+1	63	lll	3	7	7	4	1397	4	1641	7	iterations=7/8354; swaps=3/4176; reductions=7/16708; GSO=11/25063; observed max row/lift=7/7	1
+1	64	gso	3	7		18	29236	0	0	0		1
+1	65	gso	3	7		18	29236	0	0	0		1
+1	66	gso	3	6		18	25446	0	0	0		1
+1	67	gso	3	6		18	25446	0	0	0		1
+1	68	gso	3	6		16	25446	0	0	0		1
+1	69	gso	3	4		16	17866	0	0	0		1
+1	70	gso	3	4		16	17866	0	0	0		1
+1	71	gso	3	4		16	17866	0	0	0		1
+1	72	gso	3	4		16	17866	0	0	0		1
+1	73	gso	3	4		16	17866	0	0	0		1
+1	74	gso	3	4		16	17866	0	0	0		1
+1	75	shortest_coeff	3	4		1	3	0	0	6	nodes=6/66; coeff=[1, 0, 0]	1
+1	76	gso	3	4		16	17866	0	0	0		1
+1	77	egcd	0	1		1	28	0	0	1	divmod=1/5	1
+1	78	egcd	0	1		1	28	0	0	0	divmod=0/5	1
+1	79	egcd	0	1		1	28	0	0	0	divmod=0/5	1
+1	80	affine_integer	1	1		1	141	1	1	0		1
+1	81	egcd	0	1		1	28	0	0	1	divmod=1/5	1
+1	82	egcd	0	1		1	28	0	0	0	divmod=0/5	1
+1	83	egcd	0	1		1	28	0	0	0	divmod=0/5	1
+1	84	hkz	2	7	1	7	49776	1	47692	0		1
+1	85	lll	2	7	1	7	490	1	577	1	iterations=1/2917; swaps=0/1458; reductions=0/2917; GSO=1/5835; observed max row/lift=7/1	1
+1	86	gso	2	7		16	1696	0	0	0		1
+1	87	shortest_coeff	2	7		1	2	0	0	5	nodes=5/13; coeff=[1, 0]	1
+1	88	gso	2	7		16	1696	0	0	0		1
+1	89	egcd	0	1		1	28	0	0	1	divmod=1/5	1
+1	90	egcd	0	1		1	28	0	0	0	divmod=0/5	1
+1	91	affine_integer	1	1		1	63	1	1	0		1
+1	92	egcd	0	1		1	28	0	0	1	divmod=1/5	1
+1	93	egcd	0	1		1	28	0	0	0	divmod=0/5	1
+1	94	hkz	1	13	1	13	13	1	1	0		1
+1	95	lll	1	13	1	13	13	1	1	0	iterations=0/0; swaps=0/0; reductions=0/0; GSO=0/0; observed max row/lift=0/0	1
+1	96	affine_integer	2	2		3	8859	1	1	0		1
+1	97	egcd	0	2		2	36	0	0	1	divmod=1/7	1
+1	98	egcd	0	2		1	36	0	0	1	divmod=1/7	1
+1	99	egcd	0	1		1	28	0	0	0	divmod=0/5	1
+1	100	egcd	0	1		1	28	0	0	0	divmod=0/5	1
+1	101	egcd	0	1		1	28	0	0	0	divmod=0/5	1
+1	102	egcd	0	2		1	36	0	0	1	divmod=1/7	1
+1	103	egcd	0	3		3	44	0	0	1	divmod=1/9	1
+1	104	egcd	0	3		1	44	0	0	1	divmod=1/9	1
+1	105	egcd	0	1		1	28	0	0	0	divmod=0/5	1
+1	106	egcd	0	1		1	28	0	0	0	divmod=0/5	1
+1	107	egcd	0	3		1	44	0	0	1	divmod=1/9	1
+1	108	lll	3	3	3	3	629	3	741	5	iterations=5/3746; swaps=2/1872; reductions=0/7492; GSO=3/11239; observed max row/lift=3/3	1
+1	109	gso	3	3		5	14076	0	0	0		1
+1	110	gso	3	3		5	14076	0	0	0		1
+1	111	gso	3	3		5	14076	0	0	0		1
+1	112	image_basis	4	8		7	249718462	7	249686358	5	paired Euclid=5/99874535	1
+1	113	gso	2	2		5	596	0	0	0		1
+1	114	hkz	2	7	7	7	49776	5	47704	0		1
+1	115	lll	2	7	7	7	490	5	583	3	iterations=3/2917; swaps=2/1458; reductions=2/2917; GSO=5/5835; observed max row/lift=7/7	1
+1	116	gso	2	7		16	1696	0	0	0		1
+1	117	gso	2	5		16	1256	0	0	0		1
+1	118	gso	2	5		16	1256	0	0	0		1
+1	119	gso	2	7		16	1696	0	0	0		1
+1	120	gso	2	7		16	1696	0	0	0		1
+1	121	shortest_coeff	2	7		1	2	0	0	5	nodes=5/13; coeff=[1, 0]	1
+1	122	gso	2	7		16	1696	0	0	0		1
+1	123	egcd	0	1		1	28	0	0	1	divmod=1/5	1
+1	124	egcd	0	1		1	28	0	0	0	divmod=0/5	1
+1	125	affine_integer	1	1		1	63	1	1	0		1
+1	126	egcd	0	1		1	28	0	0	1	divmod=1/5	1
+1	127	egcd	0	1		1	28	0	0	0	divmod=0/5	1
+1	128	hkz	1	13	1	13	13	1	1	0		1
+1	129	lll	1	13	1	13	13	1	1	0	iterations=0/0; swaps=0/0; reductions=0/0; GSO=0/0; observed max row/lift=0/0	1
+1	130	gso	3	8		16	33026	0	0	0		1
+1	131	gso	2	16		16	3676	0	0	0		1
+2	1	affine_integer	1	8		8	537	1	1	0		1
+2	2	egcd	0	1		1	28	0	0	1	divmod=1/5	1
+2	3	egcd	0	4		1	52	0	0	2	divmod=2/11	1
+2	4	egcd	0	4		1	52	0	0	2	divmod=2/11	1
+2	5	egcd	0	8		1	84	0	0	2	divmod=2/19	1
+2	6	egcd	0	8		1	84	0	0	2	divmod=2/19	1
+2	7	egcd	0	4		1	52	0	0	2	divmod=2/11	1
+2	8	egcd	0	4		1	52	0	0	2	divmod=2/11	1
+2	9	egcd	0	8		1	84	0	0	2	divmod=2/19	1
+2	10	egcd	0	8		1	84	0	0	2	divmod=2/19	1
+2	11	egcd	0	1		1	28	0	0	1	divmod=1/5	1
+2	12	egcd	0	4		1	52	0	0	2	divmod=2/11	1
+2	13	egcd	0	4		1	52	0	0	2	divmod=2/11	1
+2	14	egcd	0	8		1	84	0	0	2	divmod=2/19	1
+2	15	egcd	0	8		1	84	0	0	2	divmod=2/19	1
+2	16	hkz	4	8	8	3	5336172401477906	3	4743264356879928	0		1
+2	17	lll	4	8	8	3	3445	3	3974	8	iterations=8/20643; swaps=3/10320; reductions=11/61929; GSO=15/82573; observed max row/lift=8/8	1
+2	18	gso	4	8		15	561896	0	0	0		1
+2	19	gso	4	8		15	561896	0	0	0		1
+2	20	gso	4	8		15	561896	0	0	0		1
+2	21	gso	4	8		15	561896	0	0	0		1
+2	22	gso	4	8		15	561896	0	0	0		1
+2	23	gso	4	8		15	561896	0	0	0		1
+2	24	gso	4	8		15	561896	0	0	0		1
+2	25	gso	4	7		15	497416	0	0	0		1
+2	26	gso	4	3		15	239496	0	0	0		1
+2	27	gso	4	3		16	239496	0	0	0		1
+2	28	gso	4	3		16	239496	0	0	0		1
+2	29	gso	4	3		16	239496	0	0	0		1
+2	30	gso	4	3		16	239496	0	0	0		1
+2	31	gso	4	3		16	239496	0	0	0		1
+2	32	gso	4	3		16	239496	0	0	0		1
+2	33	shortest_coeff	4	3		1	4	0	0	7	nodes=7/397; coeff=[1, 0, 0, 0]	1
+2	34	gso	4	3		16	239496	0	0	0		1
+2	35	egcd	0	1		1	28	0	0	1	divmod=1/5	1
+2	36	egcd	0	1		1	28	0	0	0	divmod=0/5	1
+2	37	egcd	0	1		1	28	0	0	0	divmod=0/5	1
+2	38	egcd	0	1		1	28	0	0	0	divmod=0/5	1
+2	39	affine_integer	1	1		1	211	1	1	0		1
+2	40	egcd	0	1		1	28	0	0	1	divmod=1/5	1
+2	41	egcd	0	1		1	28	0	0	0	divmod=0/5	1
+2	42	egcd	0	1		1	28	0	0	0	divmod=0/5	1
+2	43	egcd	0	1		1	28	0	0	0	divmod=0/5	1
+2	44	hkz	3	5	1	5	7231227050	1	6628625152	0		1
+2	45	lll	3	5	1	5	1013	1	1187	2	iterations=2/6050; swaps=0/3024; reductions=0/12100; GSO=1/18151; observed max row/lift=5/1	1
+2	46	gso	3	5		16	21656	0	0	0		1
+2	47	shortest_coeff	3	5		1	3	0	0	8	nodes=8/66; coeff=[1, 0, 0]	1
+2	48	gso	3	5		16	21656	0	0	0		1
+2	49	egcd	0	1		1	28	0	0	1	divmod=1/5	1
+2	50	egcd	0	1		1	28	0	0	0	divmod=0/5	1
+2	51	egcd	0	1		1	28	0	0	0	divmod=0/5	1
+2	52	affine_integer	1	1		1	141	1	1	0		1
+2	53	egcd	0	1		1	28	0	0	1	divmod=1/5	1
+2	54	egcd	0	1		1	28	0	0	0	divmod=0/5	1
+2	55	egcd	0	1		1	28	0	0	0	divmod=0/5	1
+2	56	hkz	2	10	1	10	58488	1	56074	0		1
+2	57	lll	2	10	1	10	688	1	808	1	iterations=1/4105; swaps=0/2052; reductions=0/4105; GSO=1/8211; observed max row/lift=10/1	1
+2	58	gso	2	10		16	2356	0	0	0		1
+2	59	shortest_coeff	2	10		1	2	0	0	5	nodes=5/13; coeff=[1, 0]	1
+2	60	gso	2	10		16	2356	0	0	0		1
+2	61	egcd	0	1		1	28	0	0	1	divmod=1/5	1
+2	62	egcd	0	1		1	28	0	0	0	divmod=0/5	1
+2	63	affine_integer	1	1		1	63	1	1	0		1
+2	64	egcd	0	1		1	28	0	0	1	divmod=1/5	1
+2	65	egcd	0	1		1	28	0	0	0	divmod=0/5	1
+2	66	hkz	1	14	1	14	14	1	1	0		1
+2	67	lll	1	14	1	14	14	1	1	0	iterations=0/0; swaps=0/0; reductions=0/0; GSO=0/0; observed max row/lift=0/0	1
+2	68	image_basis	4	8		9	93311998	6	93310008	15	paired Euclid=15/37323994	1
+2	69	gso	1	2		4	26	0	0	0		1
+2	70	hkz	3	9	6	5	8930758826	4	8186529546	0		1
+2	71	lll	3	9	6	5	1781	4	2088	13	iterations=13/10658; swaps=7/5328; reductions=8/21316; GSO=16/31975; observed max row/lift=9/6	1
+2	72	gso	3	9		23	36816	0	0	0		1
+2	73	gso	3	9		23	36816	0	0	0		1
+2	74	gso	3	9		20	36816	0	0	0		1
+2	75	gso	3	9		19	36816	0	0	0		1
+2	76	gso	3	7		19	29236	0	0	0		1
+2	77	gso	3	7		18	29236	0	0	0		1
+2	78	gso	3	7		18	29236	0	0	0		1
+2	79	gso	3	7		17	29236	0	0	0		1
+2	80	gso	3	7		16	29236	0	0	0		1
+2	81	gso	3	7		16	29236	0	0	0		1
+2	82	gso	3	7		16	29236	0	0	0		1
+2	83	gso	3	7		14	29236	0	0	0		1
+2	84	gso	3	7		14	29236	0	0	0		1
+2	85	gso	3	7		14	29236	0	0	0		1
+2	86	gso	3	7		16	29236	0	0	0		1
+2	87	gso	3	5		16	21656	0	0	0		1
+2	88	shortest_coeff	3	5		1	3	0	0	12	nodes=12/66; coeff=[0, -1, 0]	1
+2	89	gso	3	5		16	21656	0	0	0		1
+2	90	egcd	0	1		1	28	0	0	0	divmod=0/5	1
+2	91	egcd	0	1		1	28	0	0	1	divmod=1/5	1
+2	92	egcd	0	1		1	28	0	0	0	divmod=0/5	1
+2	93	affine_integer	1	1		1	141	1	1	0		1
+2	94	egcd	0	1		1	28	0	0	0	divmod=0/5	1
+2	95	egcd	0	1		1	28	0	0	1	divmod=1/5	1
+2	96	egcd	0	1		1	28	0	0	0	divmod=0/5	1
+2	97	hkz	2	10	1	10	58488	1	56074	0		1
+2	98	lll	2	10	1	10	688	1	808	1	iterations=1/4105; swaps=0/2052; reductions=0/4105; GSO=1/8211; observed max row/lift=10/1	1
+2	99	gso	2	10		16	2356	0	0	0		1
+2	100	shortest_coeff	2	10		1	2	0	0	7	nodes=7/13; coeff=[0, -1]	1
+2	101	gso	2	10		16	2356	0	0	0		1
+2	102	egcd	0	1		1	28	0	0	0	divmod=0/5	1
+2	103	egcd	0	1		1	28	0	0	1	divmod=1/5	1
+2	104	affine_integer	1	1		1	63	1	1	0		1
+2	105	egcd	0	1		1	28	0	0	0	divmod=0/5	1
+2	106	egcd	0	1		1	28	0	0	1	divmod=1/5	1
+2	107	hkz	1	14	1	14	14	1	1	0		1
+2	108	lll	1	14	1	14	14	1	1	0	iterations=0/0; swaps=0/0; reductions=0/0; GSO=0/0; observed max row/lift=0/0	1
+2	109	affine_integer	1	2		2	345	1	439	0		1
+2	110	egcd	0	2		2	36	0	0	1	divmod=1/7	1
+2	111	egcd	0	2		2	36	0	0	2	divmod=2/7	1
+2	112	egcd	0	1		1	28	0	0	1	divmod=1/5	1
+2	113	egcd	0	1		1	28	0	0	0	divmod=0/5	1
+2	114	egcd	0	1		1	28	0	0	0	divmod=0/5	1
+2	115	egcd	0	2		2	36	0	0	2	divmod=2/7	1
+2	116	egcd	0	1		1	28	0	0	1	divmod=1/5	1
+2	117	gso	2	8		16	1916	0	0	0		1
+2	118	gso	3	16		16	63346	0	0	0		1
+3	1	affine_integer	1	7		7	505	1	1	0		1
+3	2	egcd	0	1		1	28	0	0	1	divmod=1/5	1
+3	3	egcd	0	5		1	60	0	0	2	divmod=2/13	1
+3	4	egcd	0	6		1	68	0	0	2	divmod=2/15	1
+3	5	egcd	0	7		1	76	0	0	2	divmod=2/17	1
+3	6	egcd	0	7		1	76	0	0	2	divmod=2/17	1
+3	7	egcd	0	5		1	60	0	0	2	divmod=2/13	1
+3	8	egcd	0	6		1	68	0	0	2	divmod=2/15	1
+3	9	egcd	0	7		1	76	0	0	2	divmod=2/17	1
+3	10	egcd	0	7		1	76	0	0	2	divmod=2/17	1
+3	11	egcd	0	1		1	28	0	0	1	divmod=1/5	1
+3	12	egcd	0	5		1	60	0	0	2	divmod=2/13	1
+3	13	egcd	0	6		1	68	0	0	2	divmod=2/15	1
+3	14	egcd	0	7		1	76	0	0	2	divmod=2/17	1
+3	15	egcd	0	7		1	76	0	0	2	divmod=2/17	1
+3	16	hkz	4	7	7	4	5077061744273906	4	4512943772698000	0		1
+3	17	lll	4	7	7	4	3025	4	3490	8	iterations=8/18123; swaps=3/9060; reductions=12/54369; GSO=16/72493; observed max row/lift=7/7	1
+3	18	gso	4	7		15	497416	0	0	0		1
+3	19	gso	4	7		15	497416	0	0	0		1
+3	20	gso	4	7		15	497416	0	0	0		1
+3	21	gso	4	7		15	497416	0	0	0		1
+3	22	gso	4	7		15	497416	0	0	0		1
+3	23	gso	4	7		15	497416	0	0	0		1
+3	24	gso	4	7		16	497416	0	0	0		1
+3	25	gso	4	7		16	497416	0	0	0		1
+3	26	gso	4	7		16	497416	0	0	0		1
+3	27	gso	4	7		15	497416	0	0	0		1
+3	28	gso	4	7		15	497416	0	0	0		1
+3	29	gso	4	4		15	303976	0	0	0		1
+3	30	gso	4	4		15	303976	0	0	0		1
+3	31	gso	4	4		15	303976	0	0	0		1
+3	32	gso	4	4		15	303976	0	0	0		1
+3	33	gso	4	4		15	303976	0	0	0		1
+3	34	shortest_coeff	4	4		1	4	0	0	12	nodes=12/397; coeff=[0, 0, -1, 0]	1
+3	35	gso	4	4		15	303976	0	0	0		1
+3	36	egcd	0	1		1	28	0	0	0	divmod=0/5	1
+3	37	egcd	0	1		1	28	0	0	0	divmod=0/5	1
+3	38	egcd	0	1		1	28	0	0	1	divmod=1/5	1
+3	39	egcd	0	1		1	28	0	0	0	divmod=0/5	1
+3	40	affine_integer	1	1		1	211	1	1	0		1
+3	41	egcd	0	1		1	28	0	0	0	divmod=0/5	1
+3	42	egcd	0	1		1	28	0	0	0	divmod=0/5	1
+3	43	egcd	0	1		1	28	0	0	1	divmod=1/5	1
+3	44	egcd	0	1		1	28	0	0	0	divmod=0/5	1
+3	45	hkz	3	6	1	6	7656109994	1	7018101248	0		1
+3	46	lll	3	6	1	6	1205	1	1411	2	iterations=2/7202; swaps=0/3600; reductions=0/14404; GSO=1/21607; observed max row/lift=6/1	1
+3	47	gso	3	6		15	25446	0	0	0		1
+3	48	shortest_coeff	3	6		1	3	0	0	10	nodes=10/66; coeff=[1, 0, 0]	1
+3	49	gso	3	6		15	25446	0	0	0		1
+3	50	egcd	0	1		1	28	0	0	1	divmod=1/5	1
+3	51	egcd	0	1		1	28	0	0	0	divmod=0/5	1
+3	52	egcd	0	1		1	28	0	0	0	divmod=0/5	1
+3	53	affine_integer	1	1		1	141	1	1	0		1
+3	54	egcd	0	1		1	28	0	0	1	divmod=1/5	1
+3	55	egcd	0	1		1	28	0	0	0	divmod=0/5	1
+3	56	egcd	0	1		1	28	0	0	0	divmod=0/5	1
+3	57	hkz	2	8	1	8	52680	1	50486	0		1
+3	58	lll	2	8	1	8	556	1	654	1	iterations=1/3313; swaps=0/1656; reductions=0/3313; GSO=1/6627; observed max row/lift=8/1	1
+3	59	gso	2	8		15	1916	0	0	0		1
+3	60	shortest_coeff	2	8		1	2	0	0	5	nodes=5/13; coeff=[1, 0]	1
+3	61	gso	2	8		15	1916	0	0	0		1
+3	62	egcd	0	1		1	28	0	0	1	divmod=1/5	1
+3	63	egcd	0	1		1	28	0	0	0	divmod=0/5	1
+3	64	affine_integer	1	1		1	63	1	1	0		1
+3	65	egcd	0	1		1	28	0	0	1	divmod=1/5	1
+3	66	egcd	0	1		1	28	0	0	0	divmod=0/5	1
+3	67	hkz	1	10	1	10	10	1	1	0		1
+3	68	lll	1	10	1	10	10	1	1	0	iterations=0/0; swaps=0/0; reductions=0/0; GSO=0/0; observed max row/lift=0/0	1
+3	69	affine_integer	1	1		1	313	2	398	0		1
+3	70	egcd	0	1		1	28	0	0	1	divmod=1/5	1
+3	71	egcd	0	1		1	28	0	0	1	divmod=1/5	1
+3	72	egcd	0	1		1	28	0	0	1	divmod=1/5	1
+3	73	egcd	0	1		1	28	0	0	1	divmod=1/5	1
+3	74	egcd	0	1		1	28	0	0	1	divmod=1/5	1
+3	75	egcd	0	1		1	28	0	0	1	divmod=1/5	1
+3	76	egcd	0	1		1	28	0	0	1	divmod=1/5	1
+3	77	egcd	0	1		1	28	0	0	1	divmod=1/5	1
+3	78	egcd	0	1		1	28	0	0	1	divmod=1/5	1
+3	79	image_basis	4	7		7	71756926	6	71755397	18	paired Euclid=18/28702150	1
+3	80	gso	1	1		3	16	0	0	0		1
+3	81	hkz	3	7	6	6	8080992938	4	7407577354	0		1
+3	82	lll	3	7	6	6	1397	4	1640	9	iterations=9/8354; swaps=5/4176; reductions=8/16708; GSO=14/25063; observed max row/lift=7/6	1
+3	83	gso	3	7		19	29236	0	0	0		1
+3	84	gso	3	7		19	29236	0	0	0		1
+3	85	gso	3	7		18	29236	0	0	0		1
+3	86	gso	3	7		18	29236	0	0	0		1
+3	87	gso	3	7		18	29236	0	0	0		1
+3	88	gso	3	7		18	29236	0	0	0		1
+3	89	gso	3	7		18	29236	0	0	0		1
+3	90	gso	3	7		17	29236	0	0	0		1
+3	91	gso	3	7		17	29236	0	0	0		1
+3	92	gso	3	7		15	29236	0	0	0		1
+3	93	gso	3	7		15	29236	0	0	0		1
+3	94	gso	3	7		15	29236	0	0	0		1
+3	95	gso	3	6		15	25446	0	0	0		1
+3	96	gso	3	6		15	25446	0	0	0		1
+3	97	shortest_coeff	3	6		1	3	0	0	10	nodes=10/66; coeff=[1, 0, 0]	1
+3	98	gso	3	6		15	25446	0	0	0		1
+3	99	egcd	0	1		1	28	0	0	1	divmod=1/5	1
+3	100	egcd	0	1		1	28	0	0	0	divmod=0/5	1
+3	101	egcd	0	1		1	28	0	0	0	divmod=0/5	1
+3	102	affine_integer	1	1		1	141	1	1	0		1
+3	103	egcd	0	1		1	28	0	0	1	divmod=1/5	1
+3	104	egcd	0	1		1	28	0	0	0	divmod=0/5	1
+3	105	egcd	0	1		1	28	0	0	0	divmod=0/5	1
+3	106	hkz	2	8	1	8	52680	1	50486	0		1
+3	107	lll	2	8	1	8	556	1	654	1	iterations=1/3313; swaps=0/1656; reductions=0/3313; GSO=1/6627; observed max row/lift=8/1	1
+3	108	gso	2	8		15	1916	0	0	0		1
+3	109	shortest_coeff	2	8		1	2	0	0	5	nodes=5/13; coeff=[1, 0]	1
+3	110	gso	2	8		15	1916	0	0	0		1
+3	111	egcd	0	1		1	28	0	0	1	divmod=1/5	1
+3	112	egcd	0	1		1	28	0	0	0	divmod=0/5	1
+3	113	affine_integer	1	1		1	63	1	1	0		1
+3	114	egcd	0	1		1	28	0	0	1	divmod=1/5	1
+3	115	egcd	0	1		1	28	0	0	0	divmod=0/5	1
+3	116	hkz	1	10	1	10	10	1	1	0		1
+3	117	lll	1	10	1	10	10	1	1	0	iterations=0/0; swaps=0/0; reductions=0/0; GSO=0/0; observed max row/lift=0/0	1
+3	118	affine_integer	2	2		2	8859	1	1	0		1
+3	119	egcd	0	1		1	28	0	0	1	divmod=1/5	1
+3	120	egcd	0	1		1	28	0	0	1	divmod=1/5	1
+3	121	egcd	0	1		1	28	0	0	1	divmod=1/5	1
+3	122	egcd	0	1		1	28	0	0	1	divmod=1/5	1
+3	123	egcd	0	1		1	28	0	0	1	divmod=1/5	1
+3	124	egcd	0	1		1	28	0	0	1	divmod=1/5	1
+3	125	egcd	0	1		1	28	0	0	1	divmod=1/5	1
+3	126	egcd	0	1		1	28	0	0	1	divmod=1/5	1
+3	127	egcd	0	1		1	28	0	0	1	divmod=1/5	1
+3	128	egcd	0	1		1	28	0	0	0	divmod=0/5	1
+3	129	egcd	0	1		1	28	0	0	1	divmod=1/5	1
+3	130	egcd	0	2		1	36	0	0	3	divmod=3/7	1
+3	131	egcd	0	1		1	28	0	0	1	divmod=1/5	1
+3	132	egcd	0	2		1	36	0	0	3	divmod=3/7	1
+3	133	egcd	0	1		1	28	0	0	1	divmod=1/5	1
+3	134	lll	3	2	2	1	437	1	516	4	iterations=4/2594; swaps=1/1296; reductions=3/5188; GSO=5/7783; observed max row/lift=2/2	1
+3	135	gso	3	2		5	10286	0	0	0		1
+3	136	gso	3	2		5	10286	0	0	0		1
+3	137	gso	3	2		5	10286	0	0	0		1
+3	138	gso	3	2		5	10286	0	0	0		1
+3	139	gso	3	1		5	6496	0	0	0		1
+3	140	image_basis	4	7		11	243839806	10	243808457	15	paired Euclid=15/97523375	1
+3	141	gso	2	2		5	596	0	0	0		1
+3	142	hkz	2	11	10	8	61392	5	58886	0		1
+3	143	lll	2	11	10	8	754	5	894	3	iterations=3/4501; swaps=2/2250; reductions=3/4501; GSO=6/9003; observed max row/lift=11/10	1
+3	144	gso	2	11		21	2576	0	0	0		1
+3	145	gso	2	11		19	2576	0	0	0		1
+3	146	gso	2	11		13	2576	0	0	0		1
+3	147	gso	2	8		13	1916	0	0	0		1
+3	148	gso	2	8		15	1916	0	0	0		1
+3	149	gso	2	8		15	1916	0	0	0		1
+3	150	shortest_coeff	2	8		1	2	0	0	5	nodes=5/13; coeff=[1, 0]	1
+3	151	gso	2	8		15	1916	0	0	0		1
+3	152	egcd	0	1		1	28	0	0	1	divmod=1/5	1
+3	153	egcd	0	1		1	28	0	0	0	divmod=0/5	1
+3	154	affine_integer	1	1		1	63	1	1	0		1
+3	155	egcd	0	1		1	28	0	0	1	divmod=1/5	1
+3	156	egcd	0	1		1	28	0	0	0	divmod=0/5	1
+3	157	hkz	1	10	1	10	10	1	1	0		1
+3	158	lll	1	10	1	10	10	1	1	0	iterations=0/0; swaps=0/0; reductions=0/0; GSO=0/0; observed max row/lift=0/0	1
+3	159	affine_integer	3	2		3	150759	1	1	0		1
+3	160	egcd	0	1		1	28	0	0	1	divmod=1/5	1
+3	161	egcd	0	1		1	28	0	0	1	divmod=1/5	1
+3	162	egcd	0	1		1	28	0	0	1	divmod=1/5	1
+3	163	egcd	0	1		1	28	0	0	1	divmod=1/5	1
+3	164	egcd	0	1		1	28	0	0	1	divmod=1/5	1
+3	165	egcd	0	1		1	28	0	0	1	divmod=1/5	1
+3	166	egcd	0	1		1	28	0	0	1	divmod=1/5	1
+3	167	egcd	0	1		1	28	0	0	1	divmod=1/5	1
+3	168	egcd	0	1		1	28	0	0	1	divmod=1/5	1
+3	169	egcd	0	1		1	28	0	0	0	divmod=0/5	1
+3	170	egcd	0	1		1	28	0	0	1	divmod=1/5	1
+3	171	egcd	0	2		1	36	0	0	3	divmod=3/7	1
+3	172	egcd	0	1		1	28	0	0	1	divmod=1/5	1
+3	173	egcd	0	2		1	36	0	0	3	divmod=3/7	1
+3	174	egcd	0	1		1	28	0	0	1	divmod=1/5	1
+3	175	egcd	0	2		2	36	0	0	1	divmod=1/7	1
+3	176	egcd	0	3		1	44	0	0	3	divmod=3/9	1
+3	177	egcd	0	1		1	28	0	0	1	divmod=1/5	1
+3	178	egcd	0	3		1	44	0	0	3	divmod=3/9	1
+3	179	egcd	0	1		1	28	0	0	1	divmod=1/5	1
+3	180	lll	2	3	3	3	226	3	271	2	iterations=2/1333; swaps=1/666; reductions=1/1333; GSO=3/2667; observed max row/lift=3/3	1
+3	181	gso	2	3		7	816	0	0	0		1
+3	182	gso	2	3		7	816	0	0	0		1
+3	183	gso	2	3		7	816	0	0	0		1
+3	184	image_basis	4	7		10	115310734	5	114776897	6	paired Euclid=6/45910753	1
+3	185	gso	3	2		7	10286	0	0	0		1
+3	186	gso	4	7		15	497416	0	0	0		1
+3	187	gso	1	15		15	156	0	0	0		1
+4	1	affine_integer	1	7		10	505	1	1	0		1
+4	2	egcd	0	3		3	44	0	0	1	divmod=1/9	1
+4	3	egcd	0	5		3	60	0	0	4	divmod=4/13	1
+4	4	egcd	0	7		1	76	0	0	2	divmod=2/17	1
+4	5	egcd	0	7		1	76	0	0	2	divmod=2/17	1
+4	6	egcd	0	7		1	76	0	0	2	divmod=2/17	1
+4	7	egcd	0	5		3	60	0	0	4	divmod=4/13	1
+4	8	egcd	0	7		1	76	0	0	2	divmod=2/17	1
+4	9	egcd	0	7		1	76	0	0	2	divmod=2/17	1
+4	10	egcd	0	7		1	76	0	0	2	divmod=2/17	1
+4	11	egcd	0	3		3	44	0	0	1	divmod=1/9	1
+4	12	egcd	0	5		3	60	0	0	4	divmod=4/13	1
+4	13	egcd	0	7		1	76	0	0	2	divmod=2/17	1
+4	14	egcd	0	7		1	76	0	0	2	divmod=2/17	1
+4	15	egcd	0	7		1	76	0	0	2	divmod=2/17	1
+4	16	hkz	4	10	10	3	5854393715885906	3	5203905525243784	0		1
+4	17	lll	4	10	10	3	4285	3	4942	14	iterations=14/25683; swaps=7/12840; reductions=13/77049; GSO=21/102733; observed max row/lift=10/10	1
+4	18	gso	4	10		14	690856	0	0	0		1
+4	19	gso	4	10		14	690856	0	0	0		1
+4	20	gso	4	10		19	690856	0	0	0		1
+4	21	gso	4	10		19	690856	0	0	0		1
+4	22	gso	4	10		19	690856	0	0	0		1
+4	23	gso	4	10		19	690856	0	0	0		1
+4	24	gso	4	10		18	690856	0	0	0		1
+4	25	gso	4	10		18	690856	0	0	0		1
+4	26	gso	4	10		18	690856	0	0	0		1
+4	27	gso	4	10		18	690856	0	0	0		1
+4	28	gso	4	10		14	690856	0	0	0		1
+4	29	gso	4	10		14	690856	0	0	0		1
+4	30	gso	4	3		14	239496	0	0	0		1
+4	31	gso	4	3		14	239496	0	0	0		1
+4	32	gso	4	3		14	239496	0	0	0		1
+4	33	gso	4	3		14	239496	0	0	0		1
+4	34	gso	4	3		14	239496	0	0	0		1
+4	35	gso	4	3		14	239496	0	0	0		1
+4	36	gso	4	3		14	239496	0	0	0		1
+4	37	gso	4	3		14	239496	0	0	0		1
+4	38	gso	4	3		14	239496	0	0	0		1
+4	39	shortest_coeff	4	3		1	4	0	0	7	nodes=7/397; coeff=[1, 0, 0, 0]	1
+4	40	gso	4	3		14	239496	0	0	0		1
+4	41	egcd	0	1		1	28	0	0	1	divmod=1/5	1
+4	42	egcd	0	1		1	28	0	0	0	divmod=0/5	1
+4	43	egcd	0	1		1	28	0	0	0	divmod=0/5	1
+4	44	egcd	0	1		1	28	0	0	0	divmod=0/5	1
+4	45	affine_integer	1	1		1	211	1	1	0		1
+4	46	egcd	0	1		1	28	0	0	1	divmod=1/5	1
+4	47	egcd	0	1		1	28	0	0	0	divmod=0/5	1
+4	48	egcd	0	1		1	28	0	0	0	divmod=0/5	1
+4	49	egcd	0	1		1	28	0	0	0	divmod=0/5	1
+4	50	hkz	3	5	1	5	7231227050	1	6628625152	0		1
+4	51	lll	3	5	1	5	1013	1	1187	2	iterations=2/6050; swaps=0/3024; reductions=0/12100; GSO=1/18151; observed max row/lift=5/1	1
+4	52	gso	3	5		14	21656	0	0	0		1
+4	53	shortest_coeff	3	5		1	3	0	0	6	nodes=6/66; coeff=[1, 0, 0]	1
+4	54	gso	3	5		14	21656	0	0	0		1
+4	55	egcd	0	1		1	28	0	0	1	divmod=1/5	1
+4	56	egcd	0	1		1	28	0	0	0	divmod=0/5	1
+4	57	egcd	0	1		1	28	0	0	0	divmod=0/5	1
+4	58	affine_integer	1	1		1	141	1	1	0		1
+4	59	egcd	0	1		1	28	0	0	1	divmod=1/5	1
+4	60	egcd	0	1		1	28	0	0	0	divmod=0/5	1
+4	61	egcd	0	1		1	28	0	0	0	divmod=0/5	1
+4	62	hkz	2	6	1	6	46872	1	44898	0		1
+4	63	lll	2	6	1	6	424	1	500	1	iterations=1/2521; swaps=0/1260; reductions=0/2521; GSO=1/5043; observed max row/lift=6/1	1
+4	64	gso	2	6		14	1476	0	0	0		1
+4	65	shortest_coeff	2	6		1	2	0	0	5	nodes=5/13; coeff=[1, 0]	1
+4	66	gso	2	6		14	1476	0	0	0		1
+4	67	egcd	0	1		1	28	0	0	1	divmod=1/5	1
+4	68	egcd	0	1		1	28	0	0	0	divmod=0/5	1
+4	69	affine_integer	1	1		1	63	1	1	0		1
+4	70	egcd	0	1		1	28	0	0	1	divmod=1/5	1
+4	71	egcd	0	1		1	28	0	0	0	divmod=0/5	1
+4	72	hkz	1	10	1	10	10	1	1	0		1
+4	73	lll	1	10	1	10	10	1	1	0	iterations=0/0; swaps=0/0; reductions=0/0; GSO=0/0; observed max row/lift=0/0	1
+4	74	affine_integer	1	2		2	345	1	1	0		1
+4	75	egcd	0	1		1	28	0	0	0	divmod=0/5	1
+4	76	egcd	0	1		1	28	0	0	1	divmod=1/5	1
+4	77	egcd	0	1		1	28	0	0	1	divmod=1/5	1
+4	78	egcd	0	2		1	36	0	0	2	divmod=2/7	1
+4	79	egcd	0	1		1	28	0	0	1	divmod=1/5	1
+4	80	egcd	0	1		1	28	0	0	1	divmod=1/5	1
+4	81	egcd	0	2		1	36	0	0	2	divmod=2/7	1
+4	82	egcd	0	1		1	28	0	0	1	divmod=1/5	1
+4	83	image_basis	4	10		7	105069310	7	105067070	19	paired Euclid=19/42026818	1
+4	84	gso	1	2		3	26	0	0	0		1
+4	85	lll	3	7	7	5	1397	3	1641	8	iterations=8/8354; swaps=4/4176; reductions=7/16708; GSO=12/25063; observed max row/lift=7/7	1
+4	86	gso	3	7		19	29236	0	0	0		1
+4	87	gso	3	7		18	29236	0	0	0		1
+4	88	gso	3	7		16	29236	0	0	0		1
+4	89	gso	3	7		15	29236	0	0	0		1
+4	90	gso	3	7		15	29236	0	0	0		1
+4	91	gso	3	6		15	25446	0	0	0		1
+4	92	gso	3	5		15	21656	0	0	0		1
+4	93	gso	3	5		14	21656	0	0	0		1
+4	94	gso	3	5		14	21656	0	0	0		1
+4	95	gso	3	5		14	21656	0	0	0		1
+4	96	gso	3	6		14	25446	0	0	0		1
+4	97	gso	3	5		14	21656	0	0	0		1
+4	98	gso	3	15		14	59556	0	0	0		1
+4	99	gso	2	7		15	1696	0	0	0		1
+4	100	gso	3	15		14	59556	0	0	0		1
+5	1	affine_integer	1	7		14	505	1	1	0		1
+5	2	egcd	0	4		4	52	0	0	1	divmod=1/11	1
+5	3	egcd	0	6		3	68	0	0	5	divmod=5/15	1
+5	4	egcd	0	6		2	68	0	0	2	divmod=2/15	1
+5	5	egcd	0	7		5	76	0	0	3	divmod=3/17	1
+5	6	egcd	0	7		1	76	0	0	2	divmod=2/17	1
+5	7	egcd	0	6		3	68	0	0	5	divmod=5/15	1
+5	8	egcd	0	6		2	68	0	0	2	divmod=2/15	1
+5	9	egcd	0	7		5	76	0	0	3	divmod=3/17	1
+5	10	egcd	0	7		1	76	0	0	2	divmod=2/17	1
+5	11	egcd	0	4		4	52	0	0	1	divmod=1/11	1
+5	12	egcd	0	6		3	68	0	0	5	divmod=5/15	1
+5	13	egcd	0	6		2	68	0	0	2	divmod=2/15	1
+5	14	egcd	0	7		5	76	0	0	3	divmod=3/17	1
+5	15	egcd	0	7		1	76	0	0	2	divmod=2/17	1
+5	16	hkz	4	14	14	2	6890836344701906	2	6125187861971496	0		1
+5	17	lll	4	14	14	2	5965	2	6878	11	iterations=11/35763; swaps=5/17880; reductions=11/107289; GSO=17/143053; observed max row/lift=14/14	1
+5	18	gso	4	14		18	948776	0	0	0		1
+5	19	gso	4	14		18	948776	0	0	0		1
+5	20	gso	4	14		18	948776	0	0	0		1
+5	21	gso	4	14		18	948776	0	0	0		1
+5	22	gso	4	14		18	948776	0	0	0		1
+5	23	gso	4	14		18	948776	0	0	0		1
+5	24	gso	4	14		23	948776	0	0	0		1
+5	25	gso	4	14		23	948776	0	0	0		1
+5	26	gso	4	14		19	948776	0	0	0		1
+5	27	gso	4	14		16	948776	0	0	0		1
+5	28	gso	4	3		14	239496	0	0	0		1
+5	29	gso	4	3		15	239496	0	0	0		1
+5	30	gso	4	3		15	239496	0	0	0		1
+5	31	gso	4	3		15	239496	0	0	0		1
+5	32	gso	4	3		15	239496	0	0	0		1
+5	33	gso	4	3		15	239496	0	0	0		1
+5	34	gso	4	2		15	175016	0	0	0		1
+5	35	shortest_coeff	4	2		1	4	0	0	7	nodes=7/397; coeff=[1, 0, 0, 0]	1
+5	36	gso	4	2		15	175016	0	0	0		1
+5	37	egcd	0	1		1	28	0	0	1	divmod=1/5	1
+5	38	egcd	0	1		1	28	0	0	0	divmod=0/5	1
+5	39	egcd	0	1		1	28	0	0	0	divmod=0/5	1
+5	40	egcd	0	1		1	28	0	0	0	divmod=0/5	1
+5	41	affine_integer	1	1		1	211	1	1	0		1
+5	42	egcd	0	1		1	28	0	0	1	divmod=1/5	1
+5	43	egcd	0	1		1	28	0	0	0	divmod=0/5	1
+5	44	egcd	0	1		1	28	0	0	0	divmod=0/5	1
+5	45	egcd	0	1		1	28	0	0	0	divmod=0/5	1
+5	46	hkz	3	4	1	4	6806344106	1	6239149056	0		1
+5	47	lll	3	4	1	4	821	1	963	2	iterations=2/4898; swaps=0/2448; reductions=0/9796; GSO=1/14695; observed max row/lift=4/1	1
+5	48	gso	3	4		15	17866	0	0	0		1
+5	49	shortest_coeff	3	4		1	3	0	0	6	nodes=6/66; coeff=[1, 0, 0]	1
+5	50	gso	3	4		15	17866	0	0	0		1
+5	51	egcd	0	1		1	28	0	0	1	divmod=1/5	1
+5	52	egcd	0	1		1	28	0	0	0	divmod=0/5	1
+5	53	egcd	0	1		1	28	0	0	0	divmod=0/5	1
+5	54	affine_integer	1	1		1	141	1	1	0		1
+5	55	egcd	0	1		1	28	0	0	1	divmod=1/5	1
+5	56	egcd	0	1		1	28	0	0	0	divmod=0/5	1
+5	57	egcd	0	1		1	28	0	0	0	divmod=0/5	1
+5	58	hkz	2	8	1	8	52680	1	50486	0		1
+5	59	lll	2	8	1	8	556	1	654	1	iterations=1/3313; swaps=0/1656; reductions=0/3313; GSO=1/6627; observed max row/lift=8/1	1
+5	60	gso	2	8		15	1916	0	0	0		1
+5	61	shortest_coeff	2	8		1	2	0	0	5	nodes=5/13; coeff=[1, 0]	1
+5	62	gso	2	8		15	1916	0	0	0		1
+5	63	egcd	0	1		1	28	0	0	1	divmod=1/5	1
+5	64	egcd	0	1		1	28	0	0	0	divmod=0/5	1
+5	65	affine_integer	1	1		1	63	1	1	0		1
+5	66	egcd	0	1		1	28	0	0	1	divmod=1/5	1
+5	67	egcd	0	1		1	28	0	0	0	divmod=0/5	1
+5	68	hkz	1	12	1	12	12	1	1	0		1
+5	69	lll	1	12	1	12	12	1	1	0	iterations=0/0; swaps=0/0; reductions=0/0; GSO=0/0; observed max row/lift=0/0	1
+5	70	affine_integer	1	1		1	313	1	398	0		1
+5	71	egcd	0	1		1	28	0	0	1	divmod=1/5	1
+5	72	egcd	0	1		1	28	0	0	1	divmod=1/5	1
+5	73	egcd	0	1		1	28	0	0	1	divmod=1/5	1
+5	74	egcd	0	1		1	28	0	0	0	divmod=0/5	1
+5	75	egcd	0	1		1	28	0	0	1	divmod=1/5	1
+5	76	egcd	0	1		1	28	0	0	1	divmod=1/5	1
+5	77	egcd	0	1		1	28	0	0	1	divmod=1/5	1
+5	78	egcd	0	1		1	28	0	0	1	divmod=1/5	1
+5	79	image_basis	4	14		7	112907518	7	112905114	26	paired Euclid=26/45162034	1
+5	80	gso	1	1		3	16	0	0	0		1
+5	81	hkz	3	7	7	4	8080992938	3	7407577356	0		1
+5	82	lll	3	7	7	4	1397	3	1641	14	iterations=14/8354; swaps=8/4176; reductions=7/16708; GSO=16/25063; observed max row/lift=7/7	1
+5	83	gso	3	7		22	29236	0	0	0		1
+5	84	gso	3	7		20	29236	0	0	0		1
+5	85	gso	3	7		20	29236	0	0	0		1
+5	86	gso	3	7		18	29236	0	0	0		1
+5	87	gso	3	7		18	29236	0	0	0		1
+5	88	gso	3	7		18	29236	0	0	0		1
+5	89	gso	3	4		18	17866	0	0	0		1
+5	90	gso	3	4		17	17866	0	0	0		1
+5	91	gso	3	4		16	17866	0	0	0		1
+5	92	gso	3	4		16	17866	0	0	0		1
+5	93	gso	3	4		15	17866	0	0	0		1
+5	94	gso	3	4		15	17866	0	0	0		1
+5	95	gso	3	4		15	17866	0	0	0		1
+5	96	gso	3	4		15	17866	0	0	0		1
+5	97	gso	3	4		15	17866	0	0	0		1
+5	98	gso	3	4		15	17866	0	0	0		1
+5	99	shortest_coeff	3	4		1	3	0	0	8	nodes=8/66; coeff=[0, -1, 0]	1
+5	100	gso	3	4		15	17866	0	0	0		1
+5	101	egcd	0	1		1	28	0	0	0	divmod=0/5	1
+5	102	egcd	0	1		1	28	0	0	1	divmod=1/5	1
+5	103	egcd	0	1		1	28	0	0	0	divmod=0/5	1
+5	104	affine_integer	1	1		1	141	1	1	0		1
+5	105	egcd	0	1		1	28	0	0	0	divmod=0/5	1
+5	106	egcd	0	1		1	28	0	0	1	divmod=1/5	1
+5	107	egcd	0	1		1	28	0	0	0	divmod=0/5	1
+5	108	hkz	2	8	1	8	52680	1	50486	0		1
+5	109	lll	2	8	1	8	556	1	654	1	iterations=1/3313; swaps=0/1656; reductions=0/3313; GSO=1/6627; observed max row/lift=8/1	1
+5	110	gso	2	8		15	1916	0	0	0		1
+5	111	shortest_coeff	2	8		1	2	0	0	5	nodes=5/13; coeff=[1, 0]	1
+5	112	gso	2	8		15	1916	0	0	0		1
+5	113	egcd	0	1		1	28	0	0	1	divmod=1/5	1
+5	114	egcd	0	1		1	28	0	0	0	divmod=0/5	1
+5	115	affine_integer	1	1		1	63	1	1	0		1
+5	116	egcd	0	1		1	28	0	0	1	divmod=1/5	1
+5	117	egcd	0	1		1	28	0	0	0	divmod=0/5	1
+5	118	hkz	1	12	1	12	12	1	1	0		1
+5	119	lll	1	12	1	12	12	1	1	0	iterations=0/0; swaps=0/0; reductions=0/0; GSO=0/0; observed max row/lift=0/0	1
+5	120	gso	2	7		15	1696	0	0	0		1
+5	121	gso	3	15		15	59556	0	0	0		1
+6	1	affine_integer	1	9		11	569	1	1	0		1
+6	2	egcd	0	4		4	52	0	0	1	divmod=1/11	1
+6	3	egcd	0	6		3	68	0	0	4	divmod=4/15	1
+6	4	egcd	0	6		1	68	0	0	2	divmod=2/15	1
+6	5	egcd	0	9		1	92	0	0	2	divmod=2/21	1
+6	6	egcd	0	9		1	92	0	0	2	divmod=2/21	1
+6	7	egcd	0	6		3	68	0	0	4	divmod=4/15	1
+6	8	egcd	0	6		1	68	0	0	2	divmod=2/15	1
+6	9	egcd	0	9		1	92	0	0	2	divmod=2/21	1
+6	10	egcd	0	9		1	92	0	0	2	divmod=2/21	1
+6	11	egcd	0	4		4	52	0	0	1	divmod=1/11	1
+6	12	egcd	0	6		3	68	0	0	4	divmod=4/15	1
+6	13	egcd	0	6		1	68	0	0	2	divmod=2/15	1
+6	14	egcd	0	9		1	92	0	0	2	divmod=2/21	1
+6	15	egcd	0	9		1	92	0	0	2	divmod=2/21	1
+6	16	hkz	4	11	11	3	6113504373089906	3	5434226109425712	0		1
+6	17	lll	4	11	11	3	4705	3	5426	10	iterations=10/28203; swaps=4/14100; reductions=12/84609; GSO=17/112813; observed max row/lift=11/11	1
+6	18	gso	4	11		18	755336	0	0	0		1
+6	19	gso	4	11		18	755336	0	0	0		1
+6	20	gso	4	11		18	755336	0	0	0		1
+6	21	gso	4	11		18	755336	0	0	0		1
+6	22	gso	4	11		18	755336	0	0	0		1
+6	23	gso	4	11		18	755336	0	0	0		1
+6	24	gso	4	11		22	755336	0	0	0		1
+6	25	gso	4	11		22	755336	0	0	0		1
+6	26	gso	4	11		18	755336	0	0	0		1
+6	27	gso	4	11		18	755336	0	0	0		1
+6	28	gso	4	4		18	303976	0	0	0		1
+6	29	gso	4	4		18	303976	0	0	0		1
+6	30	gso	4	4		18	303976	0	0	0		1
+6	31	gso	4	4		18	303976	0	0	0		1
+6	32	gso	4	4		18	303976	0	0	0		1
+6	33	gso	4	3		18	239496	0	0	0		1
+6	34	gso	4	3		18	239496	0	0	0		1
+6	35	shortest_coeff	4	3		1	4	0	0	12	nodes=12/397; coeff=[0, -1, 0, 0]	1
+6	36	gso	4	3		18	239496	0	0	0		1
+6	37	egcd	0	1		1	28	0	0	0	divmod=0/5	1
+6	38	egcd	0	1		1	28	0	0	1	divmod=1/5	1
+6	39	egcd	0	1		1	28	0	0	0	divmod=0/5	1
+6	40	egcd	0	1		1	28	0	0	0	divmod=0/5	1
+6	41	affine_integer	1	1		1	211	1	1	0		1
+6	42	egcd	0	1		1	28	0	0	0	divmod=0/5	1
+6	43	egcd	0	1		1	28	0	0	1	divmod=1/5	1
+6	44	egcd	0	1		1	28	0	0	0	divmod=0/5	1
+6	45	egcd	0	1		1	28	0	0	0	divmod=0/5	1
+6	46	hkz	3	7	1	6	8080992938	1	7407577344	0		1
+6	47	lll	3	7	1	5	1397	1	1635	2	iterations=2/8354; swaps=0/4176; reductions=1/16708; GSO=2/25063; observed max row/lift=7/1	1
+6	48	gso	3	7		18	29236	0	0	0		1
+6	49	gso	3	5		18	21656	0	0	0		1
+6	50	shortest_coeff	3	5		1	3	0	0	8	nodes=8/66; coeff=[0, -1, 0]	1
+6	51	gso	3	5		18	21656	0	0	0		1
+6	52	egcd	0	1		1	28	0	0	0	divmod=0/5	1
+6	53	egcd	0	1		1	28	0	0	1	divmod=1/5	1
+6	54	egcd	0	1		1	28	0	0	0	divmod=0/5	1
+6	55	affine_integer	1	1		1	141	1	1	0		1
+6	56	egcd	0	1		1	28	0	0	0	divmod=0/5	1
+6	57	egcd	0	1		1	28	0	0	1	divmod=1/5	1
+6	58	egcd	0	1		1	28	0	0	0	divmod=0/5	1
+6	59	hkz	2	10	1	10	58488	1	56074	0		1
+6	60	lll	2	10	1	10	688	1	808	1	iterations=1/4105; swaps=0/2052; reductions=0/4105; GSO=1/8211; observed max row/lift=10/1	1
+6	61	gso	2	10		18	2356	0	0	0		1
+6	62	shortest_coeff	2	10		1	2	0	0	5	nodes=5/13; coeff=[1, 0]	1
+6	63	gso	2	10		18	2356	0	0	0		1
+6	64	egcd	0	1		1	28	0	0	1	divmod=1/5	1
+6	65	egcd	0	1		1	28	0	0	0	divmod=0/5	1
+6	66	affine_integer	1	1		1	63	1	1	0		1
+6	67	egcd	0	1		1	28	0	0	1	divmod=1/5	1
+6	68	egcd	0	1		1	28	0	0	0	divmod=0/5	1
+6	69	hkz	1	14	1	14	14	1	1	0		1
+6	70	lll	1	14	1	14	14	1	1	0	iterations=0/0; swaps=0/0; reductions=0/0; GSO=0/0; observed max row/lift=0/0	1
+6	71	image_basis	4	11		12	110947966	10	110945601	18	paired Euclid=18/44378230	1
+6	72	gso	1	2		4	26	0	0	0		1
+6	73	hkz	3	12	10	6	10205407658	4	9354957842	0		1
+6	74	lll	3	12	10	6	2357	4	2764	11	iterations=11/14114; swaps=6/7056; reductions=6/28228; GSO=13/42343; observed max row/lift=13/10	1
+6	75	gso	3	12		32	48186	0	0	0		1
+6	76	gso	3	12		29	48186	0	0	0		1
+6	77	gso	3	13		29	51976	0	0	0		1
+6	78	gso	3	13		29	51976	0	0	0		1
+6	79	gso	3	13		20	51976	0	0	0		1
+6	80	gso	3	13		19	51976	0	0	0		1
+6	81	gso	3	13		19	51976	0	0	0		1
+6	82	gso	3	12		16	48186	0	0	0		1
+6	83	gso	3	6		16	25446	0	0	0		1
+6	84	gso	3	6		18	25446	0	0	0		1
+6	85	gso	3	6		18	25446	0	0	0		1
+6	86	gso	3	6		18	25446	0	0	0		1
+6	87	gso	3	6		18	25446	0	0	0		1
+6	88	shortest_coeff	3	6		1	3	0	0	8	nodes=8/66; coeff=[1, 0, 0]	1
+6	89	gso	3	6		18	25446	0	0	0		1
+6	90	egcd	0	1		1	28	0	0	1	divmod=1/5	1
+6	91	egcd	0	1		1	28	0	0	0	divmod=0/5	1
+6	92	egcd	0	1		1	28	0	0	0	divmod=0/5	1
+6	93	affine_integer	1	1		1	141	1	1	0		1
+6	94	egcd	0	1		1	28	0	0	1	divmod=1/5	1
+6	95	egcd	0	1		1	28	0	0	0	divmod=0/5	1
+6	96	egcd	0	1		1	28	0	0	0	divmod=0/5	1
+6	97	hkz	2	10	1	10	58488	1	56074	0		1
+6	98	lll	2	10	1	10	688	1	808	1	iterations=1/4105; swaps=0/2052; reductions=0/4105; GSO=1/8211; observed max row/lift=10/1	1
+6	99	gso	2	10		18	2356	0	0	0		1
+6	100	shortest_coeff	2	10		1	2	0	0	5	nodes=5/13; coeff=[1, 0]	1
+6	101	gso	2	10		18	2356	0	0	0		1
+6	102	egcd	0	1		1	28	0	0	1	divmod=1/5	1
+6	103	egcd	0	1		1	28	0	0	0	divmod=0/5	1
+6	104	affine_integer	1	1		1	63	1	1	0		1
+6	105	egcd	0	1		1	28	0	0	1	divmod=1/5	1
+6	106	egcd	0	1		1	28	0	0	0	divmod=0/5	1
+6	107	hkz	1	14	1	14	14	1	1	0		1
+6	108	lll	1	14	1	14	14	1	1	0	iterations=0/0; swaps=0/0; reductions=0/0; GSO=0/0; observed max row/lift=0/0	1
+6	109	affine_integer	1	2		2	345	2	439	0		1
+6	110	egcd	0	1		1	28	0	0	0	divmod=0/5	1
+6	111	egcd	0	2		2	36	0	0	1	divmod=1/7	1
+6	112	egcd	0	2		1	36	0	0	2	divmod=2/7	1
+6	113	egcd	0	1		1	28	0	0	0	divmod=0/5	1
+6	114	egcd	0	1		1	28	0	0	1	divmod=1/5	1
+6	115	egcd	0	2		1	36	0	0	2	divmod=2/7	1
+6	116	egcd	0	1		1	28	0	0	1	divmod=1/5	1
+6	117	gso	2	9		18	2136	0	0	0		1
+6	118	gso	3	18		18	70926	0	0	0		1
+7	1	affine_integer	1	8		18	537	1	1	0		1
+7	2	egcd	0	5		5	60	0	0	1	divmod=1/13	1
+7	3	egcd	0	6		3	68	0	0	4	divmod=4/15	1
+7	4	egcd	0	7		4	76	0	0	3	divmod=3/17	1
+7	5	egcd	0	7		6	76	0	0	3	divmod=3/17	1
+7	6	egcd	0	8		1	84	0	0	2	divmod=2/19	1
+7	7	egcd	0	6		3	68	0	0	4	divmod=4/15	1
+7	8	egcd	0	7		4	76	0	0	3	divmod=3/17	1
+7	9	egcd	0	7		6	76	0	0	3	divmod=3/17	1
+7	10	egcd	0	8		1	84	0	0	2	divmod=2/19	1
+7	11	egcd	0	5		5	60	0	0	1	divmod=1/13	1
+7	12	egcd	0	6		3	68	0	0	4	divmod=4/15	1
+7	13	egcd	0	7		4	76	0	0	3	divmod=3/17	1
+7	14	egcd	0	7		6	76	0	0	3	divmod=3/17	1
+7	15	egcd	0	8		1	84	0	0	2	divmod=2/19	1
+7	16	hkz	4	18	18	2	7927278973517906	2	7046470198699208	0		1
+7	17	lll	4	18	18	2	7645	2	8814	12	iterations=12/45843; swaps=5/22920; reductions=12/137529; GSO=18/183373; observed max row/lift=18/18	1
+7	18	gso	4	18		21	1206696	0	0	0		1
+7	19	gso	4	18		21	1206696	0	0	0		1
+7	20	gso	4	18		23	1206696	0	0	0		1
+7	21	gso	4	18		23	1206696	0	0	0		1
+7	22	gso	4	18		23	1206696	0	0	0		1
+7	23	gso	4	18		29	1206696	0	0	0		1
+7	24	gso	4	18		29	1206696	0	0	0		1
+7	25	gso	4	18		29	1206696	0	0	0		1
+7	26	gso	4	17		24	1142216	0	0	0		1
+7	27	gso	4	17		19	1142216	0	0	0		1
+7	28	gso	4	3		16	239496	0	0	0		1
+7	29	gso	4	3		16	239496	0	0	0		1
+7	30	gso	4	3		16	239496	0	0	0		1
+7	31	gso	4	3		16	239496	0	0	0		1
+7	32	gso	4	3		16	239496	0	0	0		1
+7	33	gso	4	3		13	239496	0	0	0		1
+7	34	gso	4	3		13	239496	0	0	0		1
+7	35	gso	4	2		13	175016	0	0	0		1
+7	36	shortest_coeff	4	2		1	4	0	0	19	nodes=19/397; coeff=[0, 0, -1, 0]	1
+7	37	gso	4	2		13	175016	0	0	0		1
+7	38	egcd	0	1		1	28	0	0	0	divmod=0/5	1
+7	39	egcd	0	1		1	28	0	0	0	divmod=0/5	1
+7	40	egcd	0	1		1	28	0	0	1	divmod=1/5	1
+7	41	egcd	0	1		1	28	0	0	0	divmod=0/5	1
+7	42	affine_integer	1	1		1	211	1	1	0		1
+7	43	egcd	0	1		1	28	0	0	0	divmod=0/5	1
+7	44	egcd	0	1		1	28	0	0	0	divmod=0/5	1
+7	45	egcd	0	1		1	28	0	0	1	divmod=1/5	1
+7	46	egcd	0	1		1	28	0	0	0	divmod=0/5	1
+7	47	hkz	3	6	1	6	7656109994	1	7018101248	0		1
+7	48	lll	3	6	1	6	1205	1	1411	2	iterations=2/7202; swaps=0/3600; reductions=0/14404; GSO=1/21607; observed max row/lift=6/1	1
+7	49	gso	3	6		13	25446	0	0	0		1
+7	50	shortest_coeff	3	6		1	3	0	0	8	nodes=8/66; coeff=[1, 0, 0]	1
+7	51	gso	3	6		13	25446	0	0	0		1
+7	52	egcd	0	1		1	28	0	0	1	divmod=1/5	1
+7	53	egcd	0	1		1	28	0	0	0	divmod=0/5	1
+7	54	egcd	0	1		1	28	0	0	0	divmod=0/5	1
+7	55	affine_integer	1	1		1	141	1	1	0		1
+7	56	egcd	0	1		1	28	0	0	1	divmod=1/5	1
+7	57	egcd	0	1		1	28	0	0	0	divmod=0/5	1
+7	58	egcd	0	1		1	28	0	0	0	divmod=0/5	1
+7	59	hkz	2	10	1	10	58488	1	56074	0		1
+7	60	lll	2	10	1	10	688	1	808	1	iterations=1/4105; swaps=0/2052; reductions=0/4105; GSO=1/8211; observed max row/lift=10/1	1
+7	61	gso	2	10		13	2356	0	0	0		1
+7	62	shortest_coeff	2	10		1	2	0	0	5	nodes=5/13; coeff=[1, 0]	1
+7	63	gso	2	10		13	2356	0	0	0		1
+7	64	egcd	0	1		1	28	0	0	1	divmod=1/5	1
+7	65	egcd	0	1		1	28	0	0	0	divmod=0/5	1
+7	66	affine_integer	1	1		1	63	1	1	0		1
+7	67	egcd	0	1		1	28	0	0	1	divmod=1/5	1
+7	68	egcd	0	1		1	28	0	0	0	divmod=0/5	1
+7	69	hkz	1	11	1	11	11	1	1	0		1
+7	70	lll	1	11	1	11	11	1	1	0	iterations=0/0; swaps=0/0; reductions=0/0; GSO=0/0; observed max row/lift=0/0	1
+7	71	gso	1	8		16	86	0	0	0		1
+7	72	gso	4	16		13	1077736	0	0	0		1
+8	1	affine_integer	1	9		14	569	1	1	0		1
+8	2	egcd	0	6		6	68	0	0	1	divmod=1/15	1
+8	3	egcd	0	6		3	68	0	0	3	divmod=3/15	1
+8	4	egcd	0	7		6	76	0	0	4	divmod=4/17	1
+8	5	egcd	0	7		1	76	0	0	2	divmod=2/17	1
+8	6	egcd	0	9		1	92	0	0	2	divmod=2/21	1
+8	7	egcd	0	6		3	68	0	0	3	divmod=3/15	1
+8	8	egcd	0	7		6	76	0	0	4	divmod=4/17	1
+8	9	egcd	0	7		1	76	0	0	2	divmod=2/17	1
+8	10	egcd	0	9		1	92	0	0	2	divmod=2/21	1
+8	11	egcd	0	6		6	68	0	0	1	divmod=1/15	1
+8	12	egcd	0	6		3	68	0	0	3	divmod=3/15	1
+8	13	egcd	0	7		6	76	0	0	4	divmod=4/17	1
+8	14	egcd	0	7		1	76	0	0	2	divmod=2/17	1
+8	15	egcd	0	9		1	92	0	0	2	divmod=2/21	1
+8	16	hkz	4	14	14	3	6890836344701906	3	6125187861971496	0		1
+8	17	lll	4	14	14	3	5965	3	6878	11	iterations=11/35763; swaps=5/17880; reductions=9/107289; GSO=15/143053; observed max row/lift=14/14	1
+8	18	gso	4	14		21	948776	0	0	0		1
+8	19	gso	4	14		21	948776	0	0	0		1
+8	20	gso	4	14		25	948776	0	0	0		1
+8	21	gso	4	14		25	948776	0	0	0		1
+8	22	gso	4	14		25	948776	0	0	0		1
+8	23	gso	4	14		25	948776	0	0	0		1
+8	24	gso	4	14		25	948776	0	0	0		1
+8	25	gso	4	14		25	948776	0	0	0		1
+8	26	gso	4	14		21	948776	0	0	0		1
+8	27	gso	4	14		19	948776	0	0	0		1
+8	28	gso	4	14		17	948776	0	0	0		1
+8	29	gso	4	3		17	239496	0	0	0		1
+8	30	gso	4	3		18	239496	0	0	0		1
+8	31	gso	4	3		18	239496	0	0	0		1
+8	32	gso	4	3		18	239496	0	0	0		1
+8	33	shortest_coeff	4	3		1	4	0	0	9	nodes=9/397; coeff=[0, -1, 0, 0]	1
+8	34	gso	4	3		18	239496	0	0	0		1
+8	35	egcd	0	1		1	28	0	0	0	divmod=0/5	1
+8	36	egcd	0	1		1	28	0	0	1	divmod=1/5	1
+8	37	egcd	0	1		1	28	0	0	0	divmod=0/5	1
+8	38	egcd	0	1		1	28	0	0	0	divmod=0/5	1
+8	39	affine_integer	1	1		1	211	1	1	0		1
+8	40	egcd	0	1		1	28	0	0	0	divmod=0/5	1
+8	41	egcd	0	1		1	28	0	0	1	divmod=1/5	1
+8	42	egcd	0	1		1	28	0	0	0	divmod=0/5	1
+8	43	egcd	0	1		1	28	0	0	0	divmod=0/5	1
+8	44	hkz	3	6	1	6	7656109994	1	7018101248	0		1
+8	45	lll	3	6	1	6	1205	1	1411	2	iterations=2/7202; swaps=0/3600; reductions=0/14404; GSO=1/21607; observed max row/lift=6/1	1
+8	46	gso	3	6		18	25446	0	0	0		1
+8	47	shortest_coeff	3	6		1	3	0	0	6	nodes=6/66; coeff=[1, 0, 0]	1
+8	48	gso	3	6		18	25446	0	0	0		1
+8	49	egcd	0	1		1	28	0	0	1	divmod=1/5	1
+8	50	egcd	0	1		1	28	0	0	0	divmod=0/5	1
+8	51	egcd	0	1		1	28	0	0	0	divmod=0/5	1
+8	52	affine_integer	1	1		1	141	1	1	0		1
+8	53	egcd	0	1		1	28	0	0	1	divmod=1/5	1
+8	54	egcd	0	1		1	28	0	0	0	divmod=0/5	1
+8	55	egcd	0	1		1	28	0	0	0	divmod=0/5	1
+8	56	hkz	2	10	1	10	58488	1	56074	0		1
+8	57	lll	2	10	1	10	688	1	808	1	iterations=1/4105; swaps=0/2052; reductions=0/4105; GSO=1/8211; observed max row/lift=10/1	1
+8	58	gso	2	10		18	2356	0	0	0		1
+8	59	shortest_coeff	2	10		1	2	0	0	5	nodes=5/13; coeff=[1, 0]	1
+8	60	gso	2	10		18	2356	0	0	0		1
+8	61	egcd	0	1		1	28	0	0	1	divmod=1/5	1
+8	62	egcd	0	1		1	28	0	0	0	divmod=0/5	1
+8	63	affine_integer	1	1		1	63	1	1	0		1
+8	64	egcd	0	1		1	28	0	0	1	divmod=1/5	1
+8	65	egcd	0	1		1	28	0	0	0	divmod=0/5	1
+8	66	hkz	1	14	1	14	14	1	1	0		1
+8	67	lll	1	14	1	14	14	1	1	0	iterations=0/0; swaps=0/0; reductions=0/0; GSO=0/0; observed max row/lift=0/0	1
+8	68	gso	1	9		18	96	0	0	0		1
+8	69	gso	4	18		18	1206696	0	0	0		1
+9	1	affine_integer	1	12		27	665	1	1	0		1
+9	2	egcd	0	6		6	68	0	0	1	divmod=1/15	1
+9	3	egcd	0	9		6	92	0	0	5	divmod=5/21	1
+9	4	egcd	0	11		10	108	0	0	3	divmod=3/25	1
+9	5	egcd	0	12		1	116	0	0	2	divmod=2/27	1
+9	6	egcd	0	12		1	116	0	0	2	divmod=2/27	1
+9	7	egcd	0	9		6	92	0	0	5	divmod=5/21	1
+9	8	egcd	0	11		10	108	0	0	3	divmod=3/25	1
+9	9	egcd	0	12		1	116	0	0	2	divmod=2/27	1
+9	10	egcd	0	12		1	116	0	0	2	divmod=2/27	1
+9	11	egcd	0	6		6	68	0	0	1	divmod=1/15	1
+9	12	egcd	0	9		6	92	0	0	5	divmod=5/21	1
+9	13	egcd	0	11		10	108	0	0	3	divmod=3/25	1
+9	14	egcd	0	12		1	116	0	0	2	divmod=2/27	1
+9	15	egcd	0	12		1	116	0	0	2	divmod=2/27	1
+9	16	hkz	4	27	27	5	10259274888353906	5	9119355456336560	0		1
+9	17	lll	4	27	27	5	11425	5	13170	12	iterations=12/68523; swaps=6/34260; reductions=15/205569; GSO=22/274093; observed max row/lift=27/27	1
+9	18	gso	4	27		35	1787016	0	0	0		1
+9	19	gso	4	27		35	1787016	0	0	0		1
+9	20	gso	4	27		42	1787016	0	0	0		1
+9	21	gso	4	27		42	1787016	0	0	0		1
+9	22	gso	4	27		42	1787016	0	0	0		1
+9	23	gso	4	27		42	1787016	0	0	0		1
+9	24	gso	4	27		44	1787016	0	0	0		1
+9	25	gso	4	27		44	1787016	0	0	0		1
+9	26	gso	4	27		44	1787016	0	0	0		1
+9	27	gso	4	27		44	1787016	0	0	0		1
+9	28	gso	4	27		44	1787016	0	0	0		1
+9	29	gso	4	27		31	1787016	0	0	0		1
+9	30	gso	4	27		30	1787016	0	0	0		1
+9	31	gso	4	6		25	432936	0	0	0		1
+9	32	gso	4	6		25	432936	0	0	0		1
+9	33	gso	4	6		25	432936	0	0	0		1
+9	34	gso	4	6		25	432936	0	0	0		1
+9	35	gso	4	6		25	432936	0	0	0		1
+9	36	gso	4	6		25	432936	0	0	0		1
+9	37	gso	4	6		25	432936	0	0	0		1
+9	38	gso	4	5		25	368456	0	0	0		1
+9	39	gso	4	5		25	368456	0	0	0		1
+9	40	shortest_coeff	4	5		1	4	0	0	7	nodes=7/397; coeff=[1, 0, 0, 0]	1
+9	41	gso	4	5		25	368456	0	0	0		1
+9	42	egcd	0	1		1	28	0	0	1	divmod=1/5	1
+9	43	egcd	0	1		1	28	0	0	0	divmod=0/5	1
+9	44	egcd	0	1		1	28	0	0	0	divmod=0/5	1
+9	45	egcd	0	1		1	28	0	0	0	divmod=0/5	1
+9	46	affine_integer	1	1		1	211	1	1	0		1
+9	47	egcd	0	1		1	28	0	0	1	divmod=1/5	1
+9	48	egcd	0	1		1	28	0	0	0	divmod=0/5	1
+9	49	egcd	0	1		1	28	0	0	0	divmod=0/5	1
+9	50	egcd	0	1		1	28	0	0	0	divmod=0/5	1
+9	51	hkz	3	8	1	8	8505875882	1	7797053440	0		1
+9	52	lll	3	8	1	8	1589	1	1859	2	iterations=2/9506; swaps=0/4752; reductions=0/19012; GSO=1/28519; observed max row/lift=8/1	1
+9	53	gso	3	8		25	33026	0	0	0		1
+9	54	shortest_coeff	3	8		1	3	0	0	6	nodes=6/66; coeff=[1, 0, 0]	1
+9	55	gso	3	8		25	33026	0	0	0		1
+9	56	egcd	0	1		1	28	0	0	1	divmod=1/5	1
+9	57	egcd	0	1		1	28	0	0	0	divmod=0/5	1
+9	58	egcd	0	1		1	28	0	0	0	divmod=0/5	1
+9	59	affine_integer	1	1		1	141	1	1	0		1
+9	60	egcd	0	1		1	28	0	0	1	divmod=1/5	1
+9	61	egcd	0	1		1	28	0	0	0	divmod=0/5	1
+9	62	egcd	0	1		1	28	0	0	0	divmod=0/5	1
+9	63	hkz	2	13	1	13	67200	1	64456	0		1
+9	64	lll	2	13	1	13	886	1	1039	1	iterations=1/5293; swaps=0/2646; reductions=0/5293; GSO=1/10587; observed max row/lift=13/1	1
+9	65	gso	2	13		25	3016	0	0	0		1
+9	66	shortest_coeff	2	13		1	2	0	0	5	nodes=5/13; coeff=[1, 0]	1
+9	67	gso	2	13		25	3016	0	0	0		1
+9	68	egcd	0	1		1	28	0	0	1	divmod=1/5	1
+9	69	egcd	0	1		1	28	0	0	0	divmod=0/5	1
+9	70	affine_integer	1	1		1	63	1	1	0		1
+9	71	egcd	0	1		1	28	0	0	1	divmod=1/5	1
+9	72	egcd	0	1		1	28	0	0	0	divmod=0/5	1
+9	73	hkz	1	20	1	20	20	1	1	0		1
+9	74	lll	1	20	1	20	20	1	1	0	iterations=0/0; swaps=0/0; reductions=0/0; GSO=0/0; observed max row/lift=0/0	1
+9	75	affine_integer	1	2		2	345	1	1	0		1
+9	76	egcd	0	2		2	36	0	0	1	divmod=1/7	1
+9	77	egcd	0	2		1	36	0	0	1	divmod=1/7	1
+9	78	egcd	0	1		1	28	0	0	0	divmod=0/5	1
+9	79	egcd	0	1		1	28	0	0	1	divmod=1/5	1
+9	80	egcd	0	1		1	28	0	0	1	divmod=1/5	1
+9	81	egcd	0	2		1	36	0	0	1	divmod=1/7	1
+9	82	egcd	0	1		1	28	0	0	1	divmod=1/5	1
+9	83	egcd	0	1		1	28	0	0	1	divmod=1/5	1
+9	84	image_basis	4	27		39	205006462	36	205002097	25	paired Euclid=25/82000822	1
+9	85	gso	1	2		3	26	0	0	0		1
+9	86	lll	3	39	36	8	7541	6	8838	16	iterations=16/45218; swaps=9/22608; reductions=14/90436; GSO=24/135655; observed max row/lift=39/36	1
+9	87	gso	3	39		99	150516	0	0	0		1
+9	88	gso	3	39		98	150516	0	0	0		1
+9	89	gso	3	39		98	150516	0	0	0		1
+9	90	gso	3	39		98	150516	0	0	0		1
+9	91	gso	3	39		61	150516	0	0	0		1
+9	92	gso	3	39		58	150516	0	0	0		1
+9	93	gso	3	39		58	150516	0	0	0		1
+9	94	gso	3	39		51	150516	0	0	0		1
+9	95	gso	3	39		51	150516	0	0	0		1
+9	96	gso	3	38		38	146726	0	0	0		1
+9	97	gso	3	10		29	40606	0	0	0		1
+9	98	gso	3	10		26	40606	0	0	0		1
+9	99	gso	3	10		25	40606	0	0	0		1
+9	100	gso	3	10		25	40606	0	0	0		1
+9	101	gso	3	10		25	40606	0	0	0		1
+9	102	gso	3	8		25	33026	0	0	0		1
+9	103	gso	3	8		25	33026	0	0	0		1
+9	104	gso	3	8		25	33026	0	0	0		1
+9	105	gso	3	6		25	25446	0	0	0		1
+9	106	gso	3	5		25	21656	0	0	0		1
+9	107	gso	3	5		25	21656	0	0	0		1
+9	108	gso	3	5		25	21656	0	0	0		1
+9	109	gso	3	6		25	25446	0	0	0		1
+9	110	gso	3	8		25	33026	0	0	0		1
+9	111	gso	3	25		25	97456	0	0	0		1
+9	112	gso	2	12		25	2796	0	0	0		1
+9	113	gso	3	25		25	97456	0	0	0		1
+10	1	affine_integer	1	8		15	537	1	1	0		1
+10	2	egcd	0	7		7	76	0	0	1	divmod=1/17	1
+10	3	egcd	0	7		2	76	0	0	4	divmod=4/17	1
+10	4	egcd	0	7		6	76	0	0	4	divmod=4/17	1
+10	5	egcd	0	8		1	84	0	0	2	divmod=2/19	1
+10	6	egcd	0	8		1	84	0	0	2	divmod=2/19	1
+10	7	egcd	0	7		2	76	0	0	4	divmod=4/17	1
+10	8	egcd	0	7		6	76	0	0	4	divmod=4/17	1
+10	9	egcd	0	8		1	84	0	0	2	divmod=2/19	1
+10	10	egcd	0	8		1	84	0	0	2	divmod=2/19	1
+10	11	egcd	0	7		7	76	0	0	1	divmod=1/17	1
+10	12	egcd	0	7		2	76	0	0	4	divmod=4/17	1
+10	13	egcd	0	7		6	76	0	0	4	divmod=4/17	1
+10	14	egcd	0	8		1	84	0	0	2	divmod=2/19	1
+10	15	egcd	0	8		1	84	0	0	2	divmod=2/19	1
+10	16	hkz	4	15	15	3	7149947001905906	3	6355508446153424	0		1
+10	17	lll	4	15	15	3	6385	3	7362	14	iterations=14/38283; swaps=7/19140; reductions=12/114849; GSO=20/153133; observed max row/lift=15/15	1
+10	18	gso	4	15		22	1013256	0	0	0		1
+10	19	gso	4	15		22	1013256	0	0	0		1
+10	20	gso	4	15		25	1013256	0	0	0		1
+10	21	gso	4	15		25	1013256	0	0	0		1
+10	22	gso	4	15		25	1013256	0	0	0		1
+10	23	gso	4	15		25	1013256	0	0	0		1
+10	24	gso	4	15		25	1013256	0	0	0		1
+10	25	gso	4	15		25	1013256	0	0	0		1
+10	26	gso	4	15		27	1013256	0	0	0		1
+10	27	gso	4	15		27	1013256	0	0	0		1
+10	28	gso	4	15		27	1013256	0	0	0		1
+10	29	gso	4	15		20	1013256	0	0	0		1
+10	30	gso	4	14		16	948776	0	0	0		1
+10	31	gso	4	3		16	239496	0	0	0		1
+10	32	gso	4	3		16	239496	0	0	0		1
+10	33	gso	4	3		16	239496	0	0	0		1
+10	34	gso	4	3		16	239496	0	0	0		1
+10	35	gso	4	3		16	239496	0	0	0		1
+10	36	gso	4	3		16	239496	0	0	0		1
+10	37	gso	4	3		16	239496	0	0	0		1
+10	38	shortest_coeff	4	3		1	4	0	0	7	nodes=7/397; coeff=[1, 0, 0, 0]	1
+10	39	gso	4	3		16	239496	0	0	0		1
+10	40	egcd	0	1		1	28	0	0	1	divmod=1/5	1
+10	41	egcd	0	1		1	28	0	0	0	divmod=0/5	1
+10	42	egcd	0	1		1	28	0	0	0	divmod=0/5	1
+10	43	egcd	0	1		1	28	0	0	0	divmod=0/5	1
+10	44	affine_integer	1	1		1	211	1	1	0		1
+10	45	egcd	0	1		1	28	0	0	1	divmod=1/5	1
+10	46	egcd	0	1		1	28	0	0	0	divmod=0/5	1
+10	47	egcd	0	1		1	28	0	0	0	divmod=0/5	1
+10	48	egcd	0	1		1	28	0	0	0	divmod=0/5	1
+10	49	hkz	3	5	1	5	7231227050	1	6628625152	0		1
+10	50	lll	3	5	1	5	1013	1	1187	2	iterations=2/6050; swaps=0/3024; reductions=0/12100; GSO=1/18151; observed max row/lift=5/1	1
+10	51	gso	3	5		16	21656	0	0	0		1
+10	52	shortest_coeff	3	5		1	3	0	0	6	nodes=6/66; coeff=[1, 0, 0]	1
+10	53	gso	3	5		16	21656	0	0	0		1
+10	54	egcd	0	1		1	28	0	0	1	divmod=1/5	1
+10	55	egcd	0	1		1	28	0	0	0	divmod=0/5	1
+10	56	egcd	0	1		1	28	0	0	0	divmod=0/5	1
+10	57	affine_integer	1	1		1	141	1	1	0		1
+10	58	egcd	0	1		1	28	0	0	1	divmod=1/5	1
+10	59	egcd	0	1		1	28	0	0	0	divmod=0/5	1
+10	60	egcd	0	1		1	28	0	0	0	divmod=0/5	1
+10	61	hkz	2	9	1	9	55584	1	53280	0		1
+10	62	lll	2	9	1	9	622	1	731	1	iterations=1/3709; swaps=0/1854; reductions=0/3709; GSO=1/7419; observed max row/lift=9/1	1
+10	63	gso	2	9		16	2136	0	0	0		1
+10	64	shortest_coeff	2	9		1	2	0	0	7	nodes=7/13; coeff=[0, -1]	1
+10	65	gso	2	9		16	2136	0	0	0		1
+10	66	egcd	0	1		1	28	0	0	0	divmod=0/5	1
+10	67	egcd	0	1		1	28	0	0	1	divmod=1/5	1
+10	68	affine_integer	1	1		1	63	1	1	0		1
+10	69	egcd	0	1		1	28	0	0	0	divmod=0/5	1
+10	70	egcd	0	1		1	28	0	0	1	divmod=1/5	1
+10	71	hkz	1	15	1	15	15	1	1	0		1
+10	72	lll	1	15	1	15	15	1	1	0	iterations=0/0; swaps=0/0; reductions=0/0; GSO=0/0; observed max row/lift=0/0	1
+10	73	affine_integer	1	1		1	313	2	398	0		1
+10	74	egcd	0	1		1	28	0	0	1	divmod=1/5	1
+10	75	egcd	0	1		1	28	0	0	1	divmod=1/5	1
+10	76	egcd	0	1		1	28	0	0	1	divmod=1/5	1
+10	77	egcd	0	1		1	28	0	0	1	divmod=1/5	1
+10	78	egcd	0	1		1	28	0	0	1	divmod=1/5	1
+10	79	egcd	0	1		1	28	0	0	1	divmod=1/5	1
+10	80	egcd	0	1		1	28	0	0	1	divmod=1/5	1
+10	81	egcd	0	1		1	28	0	0	1	divmod=1/5	1
+10	82	egcd	0	1		1	28	0	0	1	divmod=1/5	1
+10	83	image_basis	4	15		9	118786174	10	118783645	22	paired Euclid=22/47513446	1
+10	84	gso	1	1		3	16	0	0	0		1
+10	85	hkz	3	9	10	5	8930758826	4	8186529554	0		1
+10	86	lll	3	9	10	5	1781	4	2092	12	iterations=12/10658; swaps=6/5328; reductions=12/21316; GSO=19/31975; observed max row/lift=10/10	1
+10	87	gso	3	9		29	36816	0	0	0		1
+10	88	gso	3	10		29	40606	0	0	0		1
+10	89	gso	3	10		28	40606	0	0	0		1
+10	90	gso	3	10		28	40606	0	0	0		1
+10	91	gso	3	10		28	40606	0	0	0		1
+10	92	gso	3	8		26	33026	0	0	0		1
+10	93	gso	3	8		24	33026	0	0	0		1
+10	94	gso	3	8		23	33026	0	0	0		1
+10	95	gso	3	8		23	33026	0	0	0		1
+10	96	gso	3	8		22	33026	0	0	0		1
+10	97	gso	3	7		22	29236	0	0	0		1
+10	98	gso	3	7		16	29236	0	0	0		1
+10	99	gso	3	7		16	29236	0	0	0		1
+10	100	gso	3	7		16	29236	0	0	0		1
+10	101	gso	3	7		16	29236	0	0	0		1
+10	102	gso	3	7		16	29236	0	0	0		1
+10	103	gso	3	7		17	29236	0	0	0		1
+10	104	gso	3	5		17	21656	0	0	0		1
+10	105	gso	3	5		17	21656	0	0	0		1
+10	106	shortest_coeff	3	5		1	3	0	0	6	nodes=6/66; coeff=[1, 0, 0]	1
+10	107	gso	3	5		17	21656	0	0	0		1
+10	108	egcd	0	1		1	28	0	0	1	divmod=1/5	1
+10	109	egcd	0	1		1	28	0	0	0	divmod=0/5	1
+10	110	egcd	0	1		1	28	0	0	0	divmod=0/5	1
+10	111	affine_integer	1	1		1	141	1	1	0		1
+10	112	egcd	0	1		1	28	0	0	1	divmod=1/5	1
+10	113	egcd	0	1		1	28	0	0	0	divmod=0/5	1
+10	114	egcd	0	1		1	28	0	0	0	divmod=0/5	1
+10	115	hkz	2	9	1	9	55584	1	53280	0		1
+10	116	lll	2	9	1	9	622	1	731	1	iterations=1/3709; swaps=0/1854; reductions=0/3709; GSO=1/7419; observed max row/lift=9/1	1
+10	117	gso	2	9		17	2136	0	0	0		1
+10	118	shortest_coeff	2	9		1	2	0	0	5	nodes=5/13; coeff=[1, 0]	1
+10	119	gso	2	9		17	2136	0	0	0		1
+10	120	egcd	0	1		1	28	0	0	1	divmod=1/5	1
+10	121	egcd	0	1		1	28	0	0	0	divmod=0/5	1
+10	122	affine_integer	1	1		1	63	1	1	0		1
+10	123	egcd	0	1		1	28	0	0	1	divmod=1/5	1
+10	124	egcd	0	1		1	28	0	0	0	divmod=0/5	1
+10	125	hkz	1	15	1	15	15	1	1	0		1
+10	126	lll	1	15	1	15	15	1	1	0	iterations=0/0; swaps=0/0; reductions=0/0; GSO=0/0; observed max row/lift=0/0	1
+10	127	gso	2	8		17	1916	0	0	0		1
+10	128	gso	3	17		17	67136	0	0	0		1
+11	1	affine_integer	1	9		10	569	1	1	0		1
+11	2	egcd	0	7		7	76	0	0	1	divmod=1/17	1
+11	3	egcd	0	8		2	84	0	0	4	divmod=4/19	1
+11	4	egcd	0	8		1	84	0	0	2	divmod=2/19	1
+11	5	egcd	0	9		1	92	0	0	2	divmod=2/21	1
+11	6	egcd	0	9		1	92	0	0	2	divmod=2/21	1
+11	7	egcd	0	8		2	84	0	0	4	divmod=4/19	1
+11	8	egcd	0	8		1	84	0	0	2	divmod=2/19	1
+11	9	egcd	0	9		1	92	0	0	2	divmod=2/21	1
+11	10	egcd	0	9		1	92	0	0	2	divmod=2/21	1
+11	11	egcd	0	7		7	76	0	0	1	divmod=1/17	1
+11	12	egcd	0	8		2	84	0	0	4	divmod=4/19	1
+11	13	egcd	0	8		1	84	0	0	2	divmod=2/19	1
+11	14	egcd	0	9		1	92	0	0	2	divmod=2/21	1
+11	15	egcd	0	9		1	92	0	0	2	divmod=2/21	1
+11	16	hkz	4	10	10	3	5854393715885906	3	5203905525243784	0		1
+11	17	lll	4	10	10	3	4285	3	4942	17	iterations=17/25683; swaps=9/12840; reductions=18/77049; GSO=28/102733; observed max row/lift=10/10	1
+11	18	gso	4	10		18	690856	0	0	0		1
+11	19	gso	4	10		18	690856	0	0	0		1
+11	20	gso	4	10		20	690856	0	0	0		1
+11	21	gso	4	10		20	690856	0	0	0		1
+11	22	gso	4	10		21	690856	0	0	0		1
+11	23	gso	4	10		21	690856	0	0	0		1
+11	24	gso	4	10		23	690856	0	0	0		1
+11	25	gso	4	10		23	690856	0	0	0		1
+11	26	gso	4	10		23	690856	0	0	0		1
+11	27	gso	4	10		23	690856	0	0	0		1
+11	28	gso	4	10		14	690856	0	0	0		1
+11	29	gso	4	10		13	690856	0	0	0		1
+11	30	gso	4	10		13	690856	0	0	0		1
+11	31	gso	4	10		13	690856	0	0	0		1
+11	32	gso	4	9		13	626376	0	0	0		1
+11	33	gso	4	7		13	497416	0	0	0		1
+11	34	gso	4	4		13	303976	0	0	0		1
+11	35	gso	4	4		14	303976	0	0	0		1
+11	36	gso	4	4		14	303976	0	0	0		1
+11	37	gso	4	4		14	303976	0	0	0		1
+11	38	gso	4	4		14	303976	0	0	0		1
+11	39	gso	4	3		14	239496	0	0	0		1
+11	40	gso	4	3		14	239496	0	0	0		1
+11	41	gso	4	3		19	239496	0	0	0		1
+11	42	gso	4	3		19	239496	0	0	0		1
+11	43	gso	4	3		19	239496	0	0	0		1
+11	44	gso	4	3		19	239496	0	0	0		1
+11	45	gso	4	3		19	239496	0	0	0		1
+11	46	shortest_coeff	4	3		1	4	0	0	7	nodes=7/397; coeff=[1, 0, 0, 0]	1
+11	47	gso	4	3		19	239496	0	0	0		1
+11	48	egcd	0	1		1	28	0	0	1	divmod=1/5	1
+11	49	egcd	0	1		1	28	0	0	0	divmod=0/5	1
+11	50	egcd	0	1		1	28	0	0	0	divmod=0/5	1
+11	51	egcd	0	1		1	28	0	0	0	divmod=0/5	1
+11	52	affine_integer	1	1		1	211	1	1	0		1
+11	53	egcd	0	1		1	28	0	0	1	divmod=1/5	1
+11	54	egcd	0	1		1	28	0	0	0	divmod=0/5	1
+11	55	egcd	0	1		1	28	0	0	0	divmod=0/5	1
+11	56	egcd	0	1		1	28	0	0	0	divmod=0/5	1
+11	57	hkz	3	4	1	4	6806344106	1	6239149056	0		1
+11	58	lll	3	4	1	4	821	1	963	2	iterations=2/4898; swaps=0/2448; reductions=0/9796; GSO=1/14695; observed max row/lift=4/1	1
+11	59	gso	3	4		19	17866	0	0	0		1
+11	60	shortest_coeff	3	4		1	3	0	0	6	nodes=6/66; coeff=[1, 0, 0]	1
+11	61	gso	3	4		19	17866	0	0	0		1
+11	62	egcd	0	1		1	28	0	0	1	divmod=1/5	1
+11	63	egcd	0	1		1	28	0	0	0	divmod=0/5	1
+11	64	egcd	0	1		1	28	0	0	0	divmod=0/5	1
+11	65	affine_integer	1	1		1	141	1	1	0		1
+11	66	egcd	0	1		1	28	0	0	1	divmod=1/5	1
+11	67	egcd	0	1		1	28	0	0	0	divmod=0/5	1
+11	68	egcd	0	1		1	28	0	0	0	divmod=0/5	1
+11	69	hkz	2	10	1	10	58488	1	56074	0		1
+11	70	lll	2	10	1	10	688	1	808	1	iterations=1/4105; swaps=0/2052; reductions=0/4105; GSO=1/8211; observed max row/lift=10/1	1
+11	71	gso	2	10		19	2356	0	0	0		1
+11	72	shortest_coeff	2	10		1	2	0	0	5	nodes=5/13; coeff=[1, 0]	1
+11	73	gso	2	10		19	2356	0	0	0		1
+11	74	egcd	0	1		1	28	0	0	1	divmod=1/5	1
+11	75	egcd	0	1		1	28	0	0	0	divmod=0/5	1
+11	76	affine_integer	1	1		1	63	1	1	0		1
+11	77	egcd	0	1		1	28	0	0	1	divmod=1/5	1
+11	78	egcd	0	1		1	28	0	0	0	divmod=0/5	1
+11	79	hkz	1	15	1	15	15	1	1	0		1
+11	80	lll	1	15	1	15	15	1	1	0	iterations=0/0; swaps=0/0; reductions=0/0; GSO=0/0; observed max row/lift=0/0	1
+11	81	image_basis	4	10		9	89392894	8	89390990	19	paired Euclid=19/35756386	1
+11	82	gso	1	1		2	16	0	0	0		1
+11	83	hkz	3	9	8	4	8930758826	4	8186529550	0		1
+11	84	lll	3	9	8	4	1781	4	2090	13	iterations=13/10658; swaps=7/5328; reductions=8/21316; GSO=16/31975; observed max row/lift=9/8	1
+11	85	gso	3	9		24	36816	0	0	0		1
+11	86	gso	3	9		22	36816	0	0	0		1
+11	87	gso	3	6		22	25446	0	0	0		1
+11	88	gso	3	6		20	25446	0	0	0		1
+11	89	gso	3	6		20	25446	0	0	0		1
+11	90	gso	3	5		20	21656	0	0	0		1
+11	91	gso	3	5		18	21656	0	0	0		1
+11	92	gso	3	5		18	21656	0	0	0		1
+11	93	gso	3	5		18	21656	0	0	0		1
+11	94	gso	3	5		18	21656	0	0	0		1
+11	95	gso	3	5		18	21656	0	0	0		1
+11	96	gso	3	5		14	21656	0	0	0		1
+11	97	gso	3	5		14	21656	0	0	0		1
+11	98	gso	3	5		14	21656	0	0	0		1
+11	99	gso	3	5		19	21656	0	0	0		1
+11	100	gso	3	4		19	17866	0	0	0		1
+11	101	shortest_coeff	3	4		1	3	0	0	6	nodes=6/66; coeff=[1, 0, 0]	1
+11	102	gso	3	4		19	17866	0	0	0		1
+11	103	egcd	0	1		1	28	0	0	1	divmod=1/5	1
+11	104	egcd	0	1		1	28	0	0	0	divmod=0/5	1
+11	105	egcd	0	1		1	28	0	0	0	divmod=0/5	1
+11	106	affine_integer	1	1		1	141	1	1	0		1
+11	107	egcd	0	1		1	28	0	0	1	divmod=1/5	1
+11	108	egcd	0	1		1	28	0	0	0	divmod=0/5	1
+11	109	egcd	0	1		1	28	0	0	0	divmod=0/5	1
+11	110	hkz	2	10	1	10	58488	1	56074	0		1
+11	111	lll	2	10	1	10	688	1	808	1	iterations=1/4105; swaps=0/2052; reductions=0/4105; GSO=1/8211; observed max row/lift=10/1	1
+11	112	gso	2	10		19	2356	0	0	0		1
+11	113	shortest_coeff	2	10		1	2	0	0	5	nodes=5/13; coeff=[1, 0]	1
+11	114	gso	2	10		19	2356	0	0	0		1
+11	115	egcd	0	1		1	28	0	0	1	divmod=1/5	1
+11	116	egcd	0	1		1	28	0	0	0	divmod=0/5	1
+11	117	affine_integer	1	1		1	63	1	1	0		1
+11	118	egcd	0	1		1	28	0	0	1	divmod=1/5	1
+11	119	egcd	0	1		1	28	0	0	0	divmod=0/5	1
+11	120	hkz	1	15	1	15	15	1	1	0		1
+11	121	lll	1	15	1	15	15	1	1	0	iterations=0/0; swaps=0/0; reductions=0/0; GSO=0/0; observed max row/lift=0/0	1
+11	122	affine_integer	2	3		3	9683	1	1	0		1
+11	123	egcd	0	1		1	28	0	0	1	divmod=1/5	1
+11	124	egcd	0	1		1	28	0	0	1	divmod=1/5	1
+11	125	egcd	0	1		1	28	0	0	0	divmod=0/5	1
+11	126	egcd	0	1		1	28	0	0	1	divmod=1/5	1
+11	127	egcd	0	1		1	28	0	0	0	divmod=0/5	1
+11	128	egcd	0	1		1	28	0	0	1	divmod=1/5	1
+11	129	egcd	0	1		1	28	0	0	1	divmod=1/5	1
+11	130	egcd	0	2		2	36	0	0	1	divmod=1/7	1
+11	131	egcd	0	3		1	44	0	0	2	divmod=2/9	1
+11	132	egcd	0	1		1	28	0	0	1	divmod=1/5	1
+11	133	egcd	0	2		1	36	0	0	2	divmod=2/7	1
+11	134	egcd	0	3		1	44	0	0	3	divmod=3/9	1
+11	135	egcd	0	1		1	28	0	0	1	divmod=1/5	1
+11	136	egcd	0	2		1	36	0	0	2	divmod=2/7	1
+11	137	lll	3	3	3	2	629	2	741	6	iterations=6/3746; swaps=3/1872; reductions=5/7492; GSO=9/11239; observed max row/lift=3/3	1
+11	138	gso	3	3		8	14076	0	0	0		1
+11	139	gso	3	3		7	14076	0	0	0		1
+11	140	gso	3	2		7	10286	0	0	0		1
+11	141	gso	3	2		7	10286	0	0	0		1
+11	142	gso	3	2		7	10286	0	0	0		1
+11	143	gso	3	2		7	10286	0	0	0		1
+11	144	gso	3	2		7	10286	0	0	0		1
+11	145	gso	3	2		7	10286	0	0	0		1
+11	146	gso	3	2		7	10286	0	0	0		1
+11	147	image_basis	4	10		10	334632382	11	334589360	15	paired Euclid=15/133835735	1
+11	148	gso	2	3		7	816	0	0	0		1
+11	149	hkz	2	10	11	10	58488	4	56094	0		1
+11	150	lll	2	10	11	10	688	4	818	2	iterations=2/4105; swaps=1/2052; reductions=2/4105; GSO=4/8211; observed max row/lift=10/11	1
+11	151	gso	2	10		18	2356	0	0	0		1
+11	152	gso	2	9		14	2136	0	0	0		1
+11	153	gso	2	9		19	2136	0	0	0		1
+11	154	gso	2	10		19	2356	0	0	0		1
+11	155	shortest_coeff	2	10		1	2	0	0	5	nodes=5/13; coeff=[1, 0]	1
+11	156	gso	2	10		19	2356	0	0	0		1
+11	157	egcd	0	1		1	28	0	0	1	divmod=1/5	1
+11	158	egcd	0	1		1	28	0	0	0	divmod=0/5	1
+11	159	affine_integer	1	1		1	63	1	1	0		1
+11	160	egcd	0	1		1	28	0	0	1	divmod=1/5	1
+11	161	egcd	0	1		1	28	0	0	0	divmod=0/5	1
+11	162	hkz	1	15	1	15	15	1	1	0		1
+11	163	lll	1	15	1	15	15	1	1	0	iterations=0/0; swaps=0/0; reductions=0/0; GSO=0/0; observed max row/lift=0/0	1
+11	164	gso	3	9		19	36816	0	0	0		1
+11	165	gso	2	19		19	4336	0	0	0		1
+12	1	affine_integer	1	13		23	697	1	1	0		1
+12	2	egcd	0	10		10	100	0	0	1	divmod=1/23	1
+12	3	egcd	0	12		11	116	0	0	7	divmod=7/27	1
+12	4	egcd	0	12		1	116	0	0	2	divmod=2/27	1
+12	5	egcd	0	13		1	124	0	0	2	divmod=2/29	1
+12	6	egcd	0	13		1	124	0	0	2	divmod=2/29	1
+12	7	egcd	0	12		11	116	0	0	7	divmod=7/27	1
+12	8	egcd	0	12		1	116	0	0	2	divmod=2/27	1
+12	9	egcd	0	13		1	124	0	0	2	divmod=2/29	1
+12	10	egcd	0	13		1	124	0	0	2	divmod=2/29	1
+12	11	egcd	0	10		10	100	0	0	1	divmod=1/23	1
+12	12	egcd	0	12		11	116	0	0	7	divmod=7/27	1
+12	13	egcd	0	12		1	116	0	0	2	divmod=2/27	1
+12	14	egcd	0	13		1	124	0	0	2	divmod=2/29	1
+12	15	egcd	0	13		1	124	0	0	2	divmod=2/29	1
+12	16	hkz	4	23	23	5	9222832259537906	5	8198073119608848	0		1
+12	17	lll	4	23	23	5	9745	5	11234	19	iterations=19/58443; swaps=11/29220; reductions=15/175329; GSO=27/233773; observed max row/lift=23/23	1
+12	18	gso	4	23		35	1529096	0	0	0		1
+12	19	gso	4	23		35	1529096	0	0	0		1
+12	20	gso	4	23		35	1529096	0	0	0		1
+12	21	gso	4	23		35	1529096	0	0	0		1
+12	22	gso	4	23		37	1529096	0	0	0		1
+12	23	gso	4	23		37	1529096	0	0	0		1
+12	24	gso	4	23		39	1529096	0	0	0		1
+12	25	gso	4	23		39	1529096	0	0	0		1
+12	26	gso	4	23		39	1529096	0	0	0		1
+12	27	gso	4	23		39	1529096	0	0	0		1
+12	28	gso	4	23		38	1529096	0	0	0		1
+12	29	gso	4	23		38	1529096	0	0	0		1
+12	30	gso	4	23		38	1529096	0	0	0		1
+12	31	gso	4	23		40	1529096	0	0	0		1
+12	32	gso	4	23		40	1529096	0	0	0		1
+12	33	gso	4	23		40	1529096	0	0	0		1
+12	34	gso	4	22		30	1464616	0	0	0		1
+12	35	gso	4	22		25	1464616	0	0	0		1
+12	36	gso	4	5		24	368456	0	0	0		1
+12	37	gso	4	5		25	368456	0	0	0		1
+12	38	gso	4	5		25	368456	0	0	0		1
+12	39	gso	4	5		25	368456	0	0	0		1
+12	40	gso	4	5		25	368456	0	0	0		1
+12	41	gso	4	5		25	368456	0	0	0		1
+12	42	gso	4	5		25	368456	0	0	0		1
+12	43	gso	4	5		25	368456	0	0	0		1
+12	44	gso	4	5		26	368456	0	0	0		1
+12	45	shortest_coeff	4	5		1	4	0	0	7	nodes=7/397; coeff=[1, 0, 0, 0]	1
+12	46	gso	4	5		26	368456	0	0	0		1
+12	47	egcd	0	1		1	28	0	0	1	divmod=1/5	1
+12	48	egcd	0	1		1	28	0	0	0	divmod=0/5	1
+12	49	egcd	0	1		1	28	0	0	0	divmod=0/5	1
+12	50	egcd	0	1		1	28	0	0	0	divmod=0/5	1
+12	51	affine_integer	1	1		1	211	1	1	0		1
+12	52	egcd	0	1		1	28	0	0	1	divmod=1/5	1
+12	53	egcd	0	1		1	28	0	0	0	divmod=0/5	1
+12	54	egcd	0	1		1	28	0	0	0	divmod=0/5	1
+12	55	egcd	0	1		1	28	0	0	0	divmod=0/5	1
+12	56	hkz	3	6	1	6	7656109994	1	7018101248	0		1
+12	57	lll	3	6	1	6	1205	1	1411	2	iterations=2/7202; swaps=0/3600; reductions=0/14404; GSO=1/21607; observed max row/lift=6/1	1
+12	58	gso	3	6		26	25446	0	0	0		1
+12	59	shortest_coeff	3	6		1	3	0	0	6	nodes=6/66; coeff=[1, 0, 0]	1
+12	60	gso	3	6		26	25446	0	0	0		1
+12	61	egcd	0	1		1	28	0	0	1	divmod=1/5	1
+12	62	egcd	0	1		1	28	0	0	0	divmod=0/5	1
+12	63	egcd	0	1		1	28	0	0	0	divmod=0/5	1
+12	64	affine_integer	1	1		1	141	1	1	0		1
+12	65	egcd	0	1		1	28	0	0	1	divmod=1/5	1
+12	66	egcd	0	1		1	28	0	0	0	divmod=0/5	1
+12	67	egcd	0	1		1	28	0	0	0	divmod=0/5	1
+12	68	hkz	2	9	1	9	55584	1	53280	0		1
+12	69	lll	2	9	1	9	622	1	731	1	iterations=1/3709; swaps=0/1854; reductions=0/3709; GSO=1/7419; observed max row/lift=9/1	1
+12	70	gso	2	9		26	2136	0	0	0		1
+12	71	shortest_coeff	2	9		1	2	0	0	5	nodes=5/13; coeff=[1, 0]	1
+12	72	gso	2	9		26	2136	0	0	0		1
+12	73	egcd	0	1		1	28	0	0	1	divmod=1/5	1
+12	74	egcd	0	1		1	28	0	0	0	divmod=0/5	1
+12	75	affine_integer	1	1		1	63	1	1	0		1
+12	76	egcd	0	1		1	28	0	0	1	divmod=1/5	1
+12	77	egcd	0	1		1	28	0	0	0	divmod=0/5	1
+12	78	hkz	1	20	1	20	20	1	1	0		1
+12	79	lll	1	20	1	20	20	1	1	0	iterations=0/0; swaps=0/0; reductions=0/0; GSO=0/0; observed max row/lift=0/0	1
+12	80	image_basis	4	23		34	165815422	34	165811893	29	paired Euclid=29/66324742	1
+12	81	gso	1	1		2	16	0	0	0		1
+12	82	hkz	3	34	34	6	19552832426	5	17923432002	0		1
+12	83	lll	3	34	34	6	6581	5	7716	14	iterations=14/39458; swaps=8/19728; reductions=13/78916; GSO=22/118375; observed max row/lift=34/34	1
+12	84	gso	3	34		94	131566	0	0	0		1
+12	85	gso	3	34		92	131566	0	0	0		1
+12	86	gso	3	34		92	131566	0	0	0		1
+12	87	gso	3	34		92	131566	0	0	0		1
+12	88	gso	3	34		56	131566	0	0	0		1
+12	89	gso	3	34		55	131566	0	0	0		1
+12	90	gso	3	34		55	131566	0	0	0		1
+12	91	gso	3	34		51	131566	0	0	0		1
+12	92	gso	3	34		51	131566	0	0	0		1
+12	93	gso	3	32		36	123986	0	0	0		1
+12	94	gso	3	9		27	36816	0	0	0		1
+12	95	gso	3	9		27	36816	0	0	0		1
+12	96	gso	3	7		26	29236	0	0	0		1
+12	97	gso	3	7		26	29236	0	0	0		1
+12	98	gso	3	7		24	29236	0	0	0		1
+12	99	gso	3	6		24	25446	0	0	0		1
+12	100	gso	3	6		24	25446	0	0	0		1
+12	101	gso	3	6		26	25446	0	0	0		1
+12	102	gso	3	6		26	25446	0	0	0		1
+12	103	gso	3	6		26	25446	0	0	0		1
+12	104	gso	3	6		26	25446	0	0	0		1
+12	105	gso	3	6		26	25446	0	0	0		1
+12	106	shortest_coeff	3	6		1	3	0	0	6	nodes=6/66; coeff=[1, 0, 0]	1
+12	107	gso	3	6		26	25446	0	0	0		1
+12	108	egcd	0	1		1	28	0	0	1	divmod=1/5	1
+12	109	egcd	0	1		1	28	0	0	0	divmod=0/5	1
+12	110	egcd	0	1		1	28	0	0	0	divmod=0/5	1
+12	111	affine_integer	1	1		1	141	1	1	0		1
+12	112	egcd	0	1		1	28	0	0	1	divmod=1/5	1
+12	113	egcd	0	1		1	28	0	0	0	divmod=0/5	1
+12	114	egcd	0	1		1	28	0	0	0	divmod=0/5	1
+12	115	hkz	2	9	1	9	55584	1	53280	0		1
+12	116	lll	2	9	1	9	622	1	731	1	iterations=1/3709; swaps=0/1854; reductions=0/3709; GSO=1/7419; observed max row/lift=9/1	1
+12	117	gso	2	9		26	2136	0	0	0		1
+12	118	shortest_coeff	2	9		1	2	0	0	5	nodes=5/13; coeff=[1, 0]	1
+12	119	gso	2	9		26	2136	0	0	0		1
+12	120	egcd	0	1		1	28	0	0	1	divmod=1/5	1
+12	121	egcd	0	1		1	28	0	0	0	divmod=0/5	1
+12	122	affine_integer	1	1		1	63	1	1	0		1
+12	123	egcd	0	1		1	28	0	0	1	divmod=1/5	1
+12	124	egcd	0	1		1	28	0	0	0	divmod=0/5	1
+12	125	hkz	1	20	1	20	20	1	1	0		1
+12	126	lll	1	20	1	20	20	1	1	0	iterations=0/0; swaps=0/0; reductions=0/0; GSO=0/0; observed max row/lift=0/0	1
+12	127	affine_integer	2	2		3	8859	1	1	0		1
+12	128	egcd	0	1		1	28	0	0	1	divmod=1/5	1
+12	129	egcd	0	1		1	28	0	0	0	divmod=0/5	1
+12	130	egcd	0	1		1	28	0	0	0	divmod=0/5	1
+12	131	egcd	0	1		1	28	0	0	1	divmod=1/5	1
+12	132	egcd	0	1		1	28	0	0	1	divmod=1/5	1
+12	133	egcd	0	1		1	28	0	0	1	divmod=1/5	1
+12	134	egcd	0	1		1	28	0	0	1	divmod=1/5	1
+12	135	egcd	0	1		1	28	0	0	1	divmod=1/5	1
+12	136	egcd	0	2		1	36	0	0	3	divmod=3/7	1
+12	137	egcd	0	3		1	44	0	0	3	divmod=3/9	1
+12	138	egcd	0	2		1	36	0	0	2	divmod=2/7	1
+12	139	egcd	0	2		1	36	0	0	3	divmod=3/7	1
+12	140	egcd	0	3		1	44	0	0	3	divmod=3/9	1
+12	141	egcd	0	2		1	36	0	0	2	divmod=2/7	1
+12	142	lll	3	3	3	2	629	2	741	6	iterations=6/3746; swaps=3/1872; reductions=5/7492; GSO=9/11239; observed max row/lift=3/3	1
+12	143	gso	3	3		7	14076	0	0	0		1
+12	144	gso	3	2		7	10286	0	0	0		1
+12	145	gso	3	2		7	10286	0	0	0		1
+12	146	gso	3	2		7	10286	0	0	0		1
+12	147	gso	3	2		7	10286	0	0	0		1
+12	148	gso	3	2		5	10286	0	0	0		1
+12	149	gso	3	2		5	10286	0	0	0		1
+12	150	gso	3	2		5	10286	0	0	0		1
+12	151	gso	3	2		5	10286	0	0	0		1
+12	152	image_basis	4	23		41	337898302	36	337854873	19	paired Euclid=19/135141935	1
+12	153	gso	2	2		7	596	0	0	0		1
+12	154	hkz	2	41	36	9	148512	9	142758	0		1
+12	155	lll	2	41	36	9	2734	9	3230	8	iterations=8/16381; swaps=7/8190; reductions=7/16381; GSO=15/32763; observed max row/lift=41/36	1
+12	156	gso	2	41		76	9176	0	0	0		1
+12	157	gso	2	41		48	9176	0	0	0		1
+12	158	gso	2	19		32	4336	0	0	0		1
+12	159	gso	2	19		31	4336	0	0	0		1
+12	160	gso	2	19		31	4336	0	0	0		1
+12	161	gso	2	19		29	4336	0	0	0		1
+12	162	gso	2	16		27	3676	0	0	0		1
+12	163	gso	2	16		27	3676	0	0	0		1
+12	164	gso	2	15		27	3456	0	0	0		1
+12	165	gso	2	15		24	3456	0	0	0		1
+12	166	gso	2	12		24	2796	0	0	0		1
+12	167	gso	2	12		27	2796	0	0	0		1
+12	168	gso	2	12		27	2796	0	0	0		1
+12	169	gso	2	12		26	2796	0	0	0		1
+12	170	gso	2	9		26	2136	0	0	0		1
+12	171	shortest_coeff	2	9		1	2	0	0	5	nodes=5/13; coeff=[1, 0]	1
+12	172	gso	2	9		26	2136	0	0	0		1
+12	173	egcd	0	1		1	28	0	0	1	divmod=1/5	1
+12	174	egcd	0	1		1	28	0	0	0	divmod=0/5	1
+12	175	affine_integer	1	1		1	63	1	1	0		1
+12	176	egcd	0	1		1	28	0	0	1	divmod=1/5	1
+12	177	egcd	0	1		1	28	0	0	0	divmod=0/5	1
+12	178	hkz	1	20	1	20	20	1	1	0		1
+12	179	lll	1	20	1	20	20	1	1	0	iterations=0/0; swaps=0/0; reductions=0/0; GSO=0/0; observed max row/lift=0/0	1
+12	180	gso	3	13		27	51976	0	0	0		1
+12	181	gso	2	26		26	5876	0	0	0		1
+13	1	affine_integer	1	14		24	729	1	1	0		1
+13	2	egcd	0	12		12	116	0	0	1	divmod=1/27	1
+13	3	egcd	0	12		11	116	0	0	10	divmod=10/27	1
+13	4	egcd	0	13		1	124	0	0	2	divmod=2/29	1
+13	5	egcd	0	13		1	124	0	0	2	divmod=2/29	1
+13	6	egcd	0	14		1	132	0	0	2	divmod=2/31	1
+13	7	egcd	0	12		11	116	0	0	10	divmod=10/27	1
+13	8	egcd	0	13		1	124	0	0	2	divmod=2/29	1
+13	9	egcd	0	13		1	124	0	0	2	divmod=2/29	1
+13	10	egcd	0	14		1	132	0	0	2	divmod=2/31	1
+13	11	egcd	0	12		12	116	0	0	1	divmod=1/27	1
+13	12	egcd	0	12		11	116	0	0	10	divmod=10/27	1
+13	13	egcd	0	13		1	124	0	0	2	divmod=2/29	1
+13	14	egcd	0	13		1	124	0	0	2	divmod=2/29	1
+13	15	egcd	0	14		1	132	0	0	2	divmod=2/31	1
+13	16	hkz	4	24	24	6	9481942916741906	6	8428393703790776	0		1
+13	17	lll	4	24	24	6	10165	6	11718	14	iterations=14/60963; swaps=7/30480; reductions=14/182889; GSO=22/243853; observed max row/lift=24/24	1
+13	18	gso	4	24		37	1593576	0	0	0		1
+13	19	gso	4	24		37	1593576	0	0	0		1
+13	20	gso	4	24		38	1593576	0	0	0		1
+13	21	gso	4	24		38	1593576	0	0	0		1
+13	22	gso	4	24		41	1593576	0	0	0		1
+13	23	gso	4	24		41	1593576	0	0	0		1
+13	24	gso	4	24		41	1593576	0	0	0		1
+13	25	gso	4	24		41	1593576	0	0	0		1
+13	26	gso	4	24		41	1593576	0	0	0		1
+13	27	gso	4	24		41	1593576	0	0	0		1
+13	28	gso	4	24		41	1593576	0	0	0		1
+13	29	gso	4	24		41	1593576	0	0	0		1
+13	30	gso	4	24		30	1593576	0	0	0		1
+13	31	gso	4	22		28	1464616	0	0	0		1
+13	32	gso	4	7		28	497416	0	0	0		1
+13	33	gso	4	7		28	497416	0	0	0		1
+13	34	gso	4	7		28	497416	0	0	0		1
+13	35	gso	4	7		28	497416	0	0	0		1
+13	36	gso	4	7		28	497416	0	0	0		1
+13	37	gso	4	7		28	497416	0	0	0		1
+13	38	gso	4	6		28	432936	0	0	0		1
+13	39	gso	4	6		28	432936	0	0	0		1
+13	40	shortest_coeff	4	6		1	4	0	0	7	nodes=7/397; coeff=[1, 0, 0, 0]	1
+13	41	gso	4	6		28	432936	0	0	0		1
+13	42	egcd	0	1		1	28	0	0	1	divmod=1/5	1
+13	43	egcd	0	1		1	28	0	0	0	divmod=0/5	1
+13	44	egcd	0	1		1	28	0	0	0	divmod=0/5	1
+13	45	egcd	0	1		1	28	0	0	0	divmod=0/5	1
+13	46	affine_integer	1	1		1	211	1	1	0		1
+13	47	egcd	0	1		1	28	0	0	1	divmod=1/5	1
+13	48	egcd	0	1		1	28	0	0	0	divmod=0/5	1
+13	49	egcd	0	1		1	28	0	0	0	divmod=0/5	1
+13	50	egcd	0	1		1	28	0	0	0	divmod=0/5	1
+13	51	hkz	3	8	1	8	8505875882	1	7797053440	0		1
+13	52	lll	3	8	1	8	1589	1	1859	2	iterations=2/9506; swaps=0/4752; reductions=0/19012; GSO=1/28519; observed max row/lift=8/1	1
+13	53	gso	3	8		28	33026	0	0	0		1
+13	54	shortest_coeff	3	8		1	3	0	0	6	nodes=6/66; coeff=[1, 0, 0]	1
+13	55	gso	3	8		28	33026	0	0	0		1
+13	56	egcd	0	1		1	28	0	0	1	divmod=1/5	1
+13	57	egcd	0	1		1	28	0	0	0	divmod=0/5	1
+13	58	egcd	0	1		1	28	0	0	0	divmod=0/5	1
+13	59	affine_integer	1	1		1	141	1	1	0		1
+13	60	egcd	0	1		1	28	0	0	1	divmod=1/5	1
+13	61	egcd	0	1		1	28	0	0	0	divmod=0/5	1
+13	62	egcd	0	1		1	28	0	0	0	divmod=0/5	1
+13	63	hkz	2	14	1	14	70104	1	67250	0		1
+13	64	lll	2	14	1	14	952	1	1116	1	iterations=1/5689; swaps=0/2844; reductions=0/5689; GSO=1/11379; observed max row/lift=14/1	1
+13	65	gso	2	14		28	3236	0	0	0		1
+13	66	shortest_coeff	2	14		1	2	0	0	5	nodes=5/13; coeff=[1, 0]	1
+13	67	gso	2	14		28	3236	0	0	0		1
+13	68	egcd	0	1		1	28	0	0	1	divmod=1/5	1
+13	69	egcd	0	1		1	28	0	0	0	divmod=0/5	1
+13	70	affine_integer	1	1		1	63	1	1	0		1
+13	71	egcd	0	1		1	28	0	0	1	divmod=1/5	1
+13	72	egcd	0	1		1	28	0	0	0	divmod=0/5	1
+13	73	hkz	1	21	1	21	21	1	1	0		1
+13	74	lll	1	21	1	21	21	1	1	0	iterations=0/0; swaps=0/0; reductions=0/0; GSO=0/0; observed max row/lift=0/0	1
+13	75	image_basis	4	24		14	171694078	15	171690424	25	paired Euclid=25/68676154	1
+13	76	gso	1	1		2	16	0	0	0		1
+13	77	hkz	3	14	15	8	11055173546	7	10133910044	0		1
+13	78	lll	3	14	15	8	2741	7	3217	14	iterations=14/16418; swaps=7/8208; reductions=15/32836; GSO=23/49255; observed max row/lift=15/15	1
+13	79	gso	3	14		45	55766	0	0	0		1
+13	80	gso	3	14		45	55766	0	0	0		1
+13	81	gso	3	15		45	59556	0	0	0		1
+13	82	gso	3	14		45	55766	0	0	0		1
+13	83	gso	3	14		41	55766	0	0	0		1
+13	84	gso	3	12		41	48186	0	0	0		1
+13	85	gso	3	12		41	48186	0	0	0		1
+13	86	gso	3	12		38	48186	0	0	0		1
+13	87	gso	3	11		38	44396	0	0	0		1
+13	88	gso	3	10		38	40606	0	0	0		1
+13	89	gso	3	10		29	40606	0	0	0		1
+13	90	gso	3	10		26	40606	0	0	0		1
+13	91	gso	3	10		26	40606	0	0	0		1
+13	92	gso	3	9		26	36816	0	0	0		1
+13	93	gso	3	9		26	36816	0	0	0		1
+13	94	gso	3	9		28	36816	0	0	0		1
+13	95	gso	3	8		28	33026	0	0	0		1
+13	96	gso	3	8		28	33026	0	0	0		1
+13	97	gso	3	8		28	33026	0	0	0		1
+13	98	gso	3	8		28	33026	0	0	0		1
+13	99	gso	3	8		28	33026	0	0	0		1
+13	100	gso	3	6		28	25446	0	0	0		1
+13	101	gso	3	8		28	33026	0	0	0		1
+13	102	shortest_coeff	3	8		1	3	0	0	6	nodes=6/66; coeff=[1, 0, 0]	1
+13	103	gso	3	8		28	33026	0	0	0		1
+13	104	egcd	0	1		1	28	0	0	1	divmod=1/5	1
+13	105	egcd	0	1		1	28	0	0	0	divmod=0/5	1
+13	106	egcd	0	1		1	28	0	0	0	divmod=0/5	1
+13	107	affine_integer	1	1		1	141	1	1	0		1
+13	108	egcd	0	1		1	28	0	0	1	divmod=1/5	1
+13	109	egcd	0	1		1	28	0	0	0	divmod=0/5	1
+13	110	egcd	0	1		1	28	0	0	0	divmod=0/5	1
+13	111	hkz	2	14	1	14	70104	1	67250	0		1
+13	112	lll	2	14	1	14	952	1	1116	1	iterations=1/5689; swaps=0/2844; reductions=0/5689; GSO=1/11379; observed max row/lift=14/1	1
+13	113	gso	2	14		28	3236	0	0	0		1
+13	114	shortest_coeff	2	14		1	2	0	0	5	nodes=5/13; coeff=[1, 0]	1
+13	115	gso	2	14		28	3236	0	0	0		1
+13	116	egcd	0	1		1	28	0	0	1	divmod=1/5	1
+13	117	egcd	0	1		1	28	0	0	0	divmod=0/5	1
+13	118	affine_integer	1	1		1	63	1	1	0		1
+13	119	egcd	0	1		1	28	0	0	1	divmod=1/5	1
+13	120	egcd	0	1		1	28	0	0	0	divmod=0/5	1
+13	121	hkz	1	21	1	21	21	1	1	0		1
+13	122	lll	1	21	1	21	21	1	1	0	iterations=0/0; swaps=0/0; reductions=0/0; GSO=0/0; observed max row/lift=0/0	1
+13	123	gso	2	14		28	3236	0	0	0		1
+13	124	gso	3	28		28	108826	0	0	0		1
+14	1	affine_integer	1	17		30	825	1	1	0		1
+14	2	egcd	0	13		13	124	0	0	1	divmod=1/29	1
+14	3	egcd	0	15		14	140	0	0	9	divmod=9/33	1
+14	4	egcd	0	16		1	148	0	0	2	divmod=2/35	1
+14	5	egcd	0	16		1	148	0	0	2	divmod=2/35	1
+14	6	egcd	0	17		1	156	0	0	2	divmod=2/37	1
+14	7	egcd	0	15		14	140	0	0	9	divmod=9/33	1
+14	8	egcd	0	16		1	148	0	0	2	divmod=2/35	1
+14	9	egcd	0	16		1	148	0	0	2	divmod=2/35	1
+14	10	egcd	0	17		1	156	0	0	2	divmod=2/37	1
+14	11	egcd	0	13		13	124	0	0	1	divmod=1/29	1
+14	12	egcd	0	15		14	140	0	0	9	divmod=9/33	1
+14	13	egcd	0	16		1	148	0	0	2	divmod=2/35	1
+14	14	egcd	0	16		1	148	0	0	2	divmod=2/35	1
+14	15	egcd	0	17		1	156	0	0	2	divmod=2/37	1
+14	16	hkz	4	30	30	13	11036606859965906	13	9810317208882344	0		1
+14	17	lll	4	30	30	13	12685	13	14622	12	iterations=12/76083; swaps=6/38040; reductions=15/228249; GSO=22/304333; observed max row/lift=30/30	1
+14	18	gso	4	30		45	1980456	0	0	0		1
+14	19	gso	4	30		45	1980456	0	0	0		1
+14	20	gso	4	30		46	1980456	0	0	0		1
+14	21	gso	4	30		46	1980456	0	0	0		1
+14	22	gso	4	30		48	1980456	0	0	0		1
+14	23	gso	4	30		48	1980456	0	0	0		1
+14	24	gso	4	30		48	1980456	0	0	0		1
+14	25	gso	4	30		48	1980456	0	0	0		1
+14	26	gso	4	30		50	1980456	0	0	0		1
+14	27	gso	4	30		50	1980456	0	0	0		1
+14	28	gso	4	30		50	1980456	0	0	0		1
+14	29	gso	4	30		50	1980456	0	0	0		1
+14	30	gso	4	30		50	1980456	0	0	0		1
+14	31	gso	4	28		34	1851496	0	0	0		1
+14	32	gso	4	27		34	1787016	0	0	0		1
+14	33	gso	4	13		34	884296	0	0	0		1
+14	34	gso	4	13		34	884296	0	0	0		1
+14	35	gso	4	13		34	884296	0	0	0		1
+14	36	gso	4	13		34	884296	0	0	0		1
+14	37	gso	4	13		34	884296	0	0	0		1
+14	38	gso	4	13		34	884296	0	0	0		1
+14	39	gso	4	13		34	884296	0	0	0		1
+14	40	shortest_coeff	4	13		1	4	0	0	11	nodes=11/397; coeff=[1, 0, 0, 0]	1
+14	41	gso	4	13		34	884296	0	0	0		1
+14	42	egcd	0	1		1	28	0	0	1	divmod=1/5	1
+14	43	egcd	0	1		1	28	0	0	0	divmod=0/5	1
+14	44	egcd	0	1		1	28	0	0	0	divmod=0/5	1
+14	45	egcd	0	1		1	28	0	0	0	divmod=0/5	1
+14	46	affine_integer	1	1		1	211	1	1	0		1
+14	47	egcd	0	1		1	28	0	0	1	divmod=1/5	1
+14	48	egcd	0	1		1	28	0	0	0	divmod=0/5	1
+14	49	egcd	0	1		1	28	0	0	0	divmod=0/5	1
+14	50	egcd	0	1		1	28	0	0	0	divmod=0/5	1
+14	51	hkz	3	13	1	13	10630290602	1	9744433920	0		1
+14	52	lll	3	13	1	13	2549	1	2979	2	iterations=2/15266; swaps=0/7632; reductions=0/30532; GSO=1/45799; observed max row/lift=13/1	1
+14	53	gso	3	13		34	51976	0	0	0		1
+14	54	shortest_coeff	3	13		1	3	0	0	6	nodes=6/66; coeff=[1, 0, 0]	1
+14	55	gso	3	13		34	51976	0	0	0		1
+14	56	egcd	0	1		1	28	0	0	1	divmod=1/5	1
+14	57	egcd	0	1		1	28	0	0	0	divmod=0/5	1
+14	58	egcd	0	1		1	28	0	0	0	divmod=0/5	1
+14	59	affine_integer	1	1		1	141	1	1	0		1
+14	60	egcd	0	1		1	28	0	0	1	divmod=1/5	1
+14	61	egcd	0	1		1	28	0	0	0	divmod=0/5	1
+14	62	egcd	0	1		1	28	0	0	0	divmod=0/5	1
+14	63	hkz	2	13	1	13	67200	1	64456	0		1
+14	64	lll	2	13	1	13	886	1	1039	1	iterations=1/5293; swaps=0/2646; reductions=0/5293; GSO=1/10587; observed max row/lift=13/1	1
+14	65	gso	2	13		34	3016	0	0	0		1
+14	66	shortest_coeff	2	13		1	2	0	0	5	nodes=5/13; coeff=[1, 0]	1
+14	67	gso	2	13		34	3016	0	0	0		1
+14	68	egcd	0	1		1	28	0	0	1	divmod=1/5	1
+14	69	egcd	0	1		1	28	0	0	0	divmod=0/5	1
+14	70	affine_integer	1	1		1	63	1	1	0		1
+14	71	egcd	0	1		1	28	0	0	1	divmod=1/5	1
+14	72	egcd	0	1		1	28	0	0	0	divmod=0/5	1
+14	73	hkz	1	17	1	17	17	1	1	0		1
+14	74	lll	1	17	1	17	17	1	1	0	iterations=0/0; swaps=0/0; reductions=0/0; GSO=0/0; observed max row/lift=0/0	1
+14	75	image_basis	4	30		13	206966014	13	206961610	15	paired Euclid=15/82784626	1
+14	76	gso	1	1		2	16	0	0	0		1
+14	77	hkz	3	13	13	13	10630290602	13	9744433944	0		1
+14	78	lll	3	13	13	13	2549	13	2991	6	iterations=6/15266; swaps=3/7632; reductions=5/30532; GSO=9/45799; observed max row/lift=13/13	1
+14	79	gso	3	13		34	51976	0	0	0		1
+14	80	gso	3	13		34	51976	0	0	0		1
+14	81	gso	3	13		34	51976	0	0	0		1
+14	82	gso	3	13		34	51976	0	0	0		1
+14	83	gso	3	13		34	51976	0	0	0		1
+14	84	gso	3	13		34	51976	0	0	0		1
+14	85	gso	3	13		34	51976	0	0	0		1
+14	86	gso	3	13		34	51976	0	0	0		1
+14	87	gso	3	13		34	51976	0	0	0		1
+14	88	shortest_coeff	3	13		1	3	0	0	6	nodes=6/66; coeff=[1, 0, 0]	1
+14	89	gso	3	13		34	51976	0	0	0		1
+14	90	egcd	0	1		1	28	0	0	1	divmod=1/5	1
+14	91	egcd	0	1		1	28	0	0	0	divmod=0/5	1
+14	92	egcd	0	1		1	28	0	0	0	divmod=0/5	1
+14	93	affine_integer	1	1		1	141	1	1	0		1
+14	94	egcd	0	1		1	28	0	0	1	divmod=1/5	1
+14	95	egcd	0	1		1	28	0	0	0	divmod=0/5	1
+14	96	egcd	0	1		1	28	0	0	0	divmod=0/5	1
+14	97	hkz	2	13	1	13	67200	1	64456	0		1
+14	98	lll	2	13	1	13	886	1	1039	1	iterations=1/5293; swaps=0/2646; reductions=0/5293; GSO=1/10587; observed max row/lift=13/1	1
+14	99	gso	2	13		34	3016	0	0	0		1
+14	100	shortest_coeff	2	13		1	2	0	0	5	nodes=5/13; coeff=[1, 0]	1
+14	101	gso	2	13		34	3016	0	0	0		1
+14	102	egcd	0	1		1	28	0	0	1	divmod=1/5	1
+14	103	egcd	0	1		1	28	0	0	0	divmod=0/5	1
+14	104	affine_integer	1	1		1	63	1	1	0		1
+14	105	egcd	0	1		1	28	0	0	1	divmod=1/5	1
+14	106	egcd	0	1		1	28	0	0	0	divmod=0/5	1
+14	107	hkz	1	17	1	17	17	1	1	0		1
+14	108	lll	1	17	1	17	17	1	1	0	iterations=0/0; swaps=0/0; reductions=0/0; GSO=0/0; observed max row/lift=0/0	1
+14	109	affine_integer	2	1		2	8035	1	1	0		1
+14	110	egcd	0	1		1	28	0	0	0	divmod=0/5	1
+14	111	egcd	0	1		1	28	0	0	1	divmod=1/5	1
+14	112	egcd	0	1		1	28	0	0	1	divmod=1/5	1
+14	113	egcd	0	1		1	28	0	0	1	divmod=1/5	1
+14	114	egcd	0	1		1	28	0	0	0	divmod=0/5	1
+14	115	egcd	0	1		1	28	0	0	1	divmod=1/5	1
+14	116	egcd	0	1		1	28	0	0	1	divmod=1/5	1
+14	117	egcd	0	1		1	28	0	0	0	divmod=0/5	1
+14	118	egcd	0	1		1	28	0	0	1	divmod=1/5	1
+14	119	egcd	0	1		1	28	0	0	1	divmod=1/5	1
+14	120	egcd	0	1		1	28	0	0	1	divmod=1/5	1
+14	121	egcd	0	1		1	28	0	0	1	divmod=1/5	1
+14	122	egcd	0	1		1	28	0	0	1	divmod=1/5	1
+14	123	lll	3	2	2	1	437	1	516	4	iterations=4/2594; swaps=1/1296; reductions=1/5188; GSO=3/7783; observed max row/lift=2/2	1
+14	124	gso	3	2		3	10286	0	0	0		1
+14	125	gso	3	2		2	10286	0	0	0		1
+14	126	gso	3	1		2	6496	0	0	0		1
+14	127	image_basis	4	30		13	305892286	13	305852980	13	paired Euclid=13/122341175	1
+14	128	gso	2	1		2	376	0	0	0		1
+14	129	hkz	2	13	13	13	67200	13	64480	0		1
+14	130	lll	2	13	13	13	886	13	1051	2	iterations=2/5293; swaps=1/2646; reductions=1/5293; GSO=3/10587; observed max row/lift=13/13	1
+14	131	gso	2	13		34	3016	0	0	0		1
+14	132	gso	2	13		34	3016	0	0	0		1
+14	133	gso	2	13		34	3016	0	0	0		1
+14	134	shortest_coeff	2	13		1	2	0	0	5	nodes=5/13; coeff=[1, 0]	1
+14	135	gso	2	13		34	3016	0	0	0		1
+14	136	egcd	0	1		1	28	0	0	1	divmod=1/5	1
+14	137	egcd	0	1		1	28	0	0	0	divmod=0/5	1
+14	138	affine_integer	1	1		1	63	1	1	0		1
+14	139	egcd	0	1		1	28	0	0	1	divmod=1/5	1
+14	140	egcd	0	1		1	28	0	0	0	divmod=0/5	1
+14	141	hkz	1	17	1	17	17	1	1	0		1
+14	142	lll	1	17	1	17	17	1	1	0	iterations=0/0; swaps=0/0; reductions=0/0; GSO=0/0; observed max row/lift=0/0	1
+14	143	affine_integer	3	3		4	164783	1	1	0		1
+14	144	egcd	0	1		1	28	0	0	0	divmod=0/5	1
+14	145	egcd	0	1		1	28	0	0	1	divmod=1/5	1
+14	146	egcd	0	1		1	28	0	0	1	divmod=1/5	1
+14	147	egcd	0	1		1	28	0	0	1	divmod=1/5	1
+14	148	egcd	0	1		1	28	0	0	0	divmod=0/5	1
+14	149	egcd	0	1		1	28	0	0	1	divmod=1/5	1
+14	150	egcd	0	1		1	28	0	0	1	divmod=1/5	1
+14	151	egcd	0	1		1	28	0	0	0	divmod=0/5	1
+14	152	egcd	0	1		1	28	0	0	1	divmod=1/5	1
+14	153	egcd	0	1		1	28	0	0	1	divmod=1/5	1
+14	154	egcd	0	1		1	28	0	0	1	divmod=1/5	1
+14	155	egcd	0	1		1	28	0	0	1	divmod=1/5	1
+14	156	egcd	0	1		1	28	0	0	1	divmod=1/5	1
+14	157	egcd	0	1		1	28	0	0	0	divmod=0/5	1
+14	158	egcd	0	4		4	52	0	0	1	divmod=1/11	1
+14	159	egcd	0	4		3	52	0	0	3	divmod=3/11	1
+14	160	egcd	0	4		3	52	0	0	2	divmod=2/11	1
+14	161	lll	2	4	4	4	292	4	349	1	iterations=1/1729; swaps=0/864; reductions=0/1729; GSO=1/3459; observed max row/lift=4/4	1
+14	162	gso	2	4		8	1036	0	0	0		1
+14	163	image_basis	4	30		17	177544654	13	176722720	9	paired Euclid=9/70689073	1
+14	164	gso	3	3		7	14076	0	0	0		1
+14	165	gso	4	17		34	1142216	0	0	0		1
+14	166	gso	1	34		34	346	0	0	0		1
+15	1	affine_integer	1	32		62	1305	1	1	0		1
+15	2	egcd	0	32		32	276	0	0	1	divmod=1/67	1
+15	3	egcd	0	32		30	276	0	0	26	divmod=26/67	1
+15	4	egcd	0	32		1	276	0	0	2	divmod=2/67	1
+15	5	egcd	0	32		1	276	0	0	2	divmod=2/67	1
+15	6	egcd	0	32		1	276	0	0	2	divmod=2/67	1
+15	7	egcd	0	32		30	276	0	0	26	divmod=26/67	1
+15	8	egcd	0	32		1	276	0	0	2	divmod=2/67	1
+15	9	egcd	0	32		1	276	0	0	2	divmod=2/67	1
+15	10	egcd	0	32		1	276	0	0	2	divmod=2/67	1
+15	11	egcd	0	32		32	276	0	0	1	divmod=1/67	1
+15	12	egcd	0	32		30	276	0	0	26	divmod=26/67	1
+15	13	egcd	0	32		1	276	0	0	2	divmod=2/67	1
+15	14	egcd	0	32		1	276	0	0	2	divmod=2/67	1
+15	15	egcd	0	32		1	276	0	0	2	divmod=2/67	1
+15	16	hkz	4	62	62	9	19328147890493906	9	17180575902704040	0		1
+15	17	lll	4	62	62	9	26125	9	30110	54	iterations=54/156723; swaps=35/78360; reductions=44/470169; GSO=80/626893; observed max row/lift=62/62	1
+15	18	gso	4	62		94	4043816	0	0	0		1
+15	19	gso	4	62		94	4043816	0	0	0		1
+15	20	gso	4	62		95	4043816	0	0	0		1
+15	21	gso	4	62		95	4043816	0	0	0		1
+15	22	gso	4	62		96	4043816	0	0	0		1
+15	23	gso	4	62		96	4043816	0	0	0		1
+15	24	gso	4	62		98	4043816	0	0	0		1
+15	25	gso	4	62		98	4043816	0	0	0		1
+15	26	gso	4	62		100	4043816	0	0	0		1
+15	27	gso	4	62		100	4043816	0	0	0		1
+15	28	gso	4	62		100	4043816	0	0	0		1
+15	29	gso	4	62		100	4043816	0	0	0		1
+15	30	gso	4	62		103	4043816	0	0	0		1
+15	31	gso	4	62		103	4043816	0	0	0		1
+15	32	gso	4	62		103	4043816	0	0	0		1
+15	33	gso	4	62		103	4043816	0	0	0		1
+15	34	gso	4	62		107	4043816	0	0	0		1
+15	35	gso	4	62		107	4043816	0	0	0		1
+15	36	gso	4	62		108	4043816	0	0	0		1
+15	37	gso	4	62		108	4043816	0	0	0		1
+15	38	gso	4	62		109	4043816	0	0	0		1
+15	39	gso	4	62		109	4043816	0	0	0		1
+15	40	gso	4	62		109	4043816	0	0	0		1
+15	41	gso	4	62		111	4043816	0	0	0		1
+15	42	gso	4	62		111	4043816	0	0	0		1
+15	43	gso	4	62		111	4043816	0	0	0		1
+15	44	gso	4	62		111	4043816	0	0	0		1
+15	45	gso	4	62		111	4043816	0	0	0		1
+15	46	gso	4	62		109	4043816	0	0	0		1
+15	47	gso	4	62		109	4043816	0	0	0		1
+15	48	gso	4	62		109	4043816	0	0	0		1
+15	49	gso	4	62		111	4043816	0	0	0		1
+15	50	gso	4	62		111	4043816	0	0	0		1
+15	51	gso	4	62		111	4043816	0	0	0		1
+15	52	gso	4	62		111	4043816	0	0	0		1
+15	53	gso	4	62		111	4043816	0	0	0		1
+15	54	gso	4	62		111	4043816	0	0	0		1
+15	55	gso	4	62		111	4043816	0	0	0		1
+15	56	gso	4	62		115	4043816	0	0	0		1
+15	57	gso	4	62		115	4043816	0	0	0		1
+15	58	gso	4	62		115	4043816	0	0	0		1
+15	59	gso	4	62		115	4043816	0	0	0		1
+15	60	gso	4	62		114	4043816	0	0	0		1
+15	61	gso	4	62		114	4043816	0	0	0		1
+15	62	gso	4	62		88	4043816	0	0	0		1
+15	63	gso	4	62		73	4043816	0	0	0		1
+15	64	gso	4	11		66	755336	0	0	0		1
+15	65	gso	4	11		66	755336	0	0	0		1
+15	66	gso	4	11		66	755336	0	0	0		1
+15	67	gso	4	11		66	755336	0	0	0		1
+15	68	gso	4	11		66	755336	0	0	0		1
+15	69	gso	4	11		66	755336	0	0	0		1
+15	70	gso	4	11		66	755336	0	0	0		1
+15	71	gso	4	11		64	755336	0	0	0		1
+15	72	gso	4	11		64	755336	0	0	0		1
+15	73	gso	4	11		64	755336	0	0	0		1
+15	74	gso	4	11		64	755336	0	0	0		1
+15	75	gso	4	10		64	690856	0	0	0		1
+15	76	gso	4	10		64	690856	0	0	0		1
+15	77	gso	4	10		63	690856	0	0	0		1
+15	78	gso	4	10		63	690856	0	0	0		1
+15	79	gso	4	10		63	690856	0	0	0		1
+15	80	gso	4	10		63	690856	0	0	0		1
+15	81	gso	4	10		63	690856	0	0	0		1
+15	82	gso	4	10		66	690856	0	0	0		1
+15	83	gso	4	10		66	690856	0	0	0		1
+15	84	gso	4	10		66	690856	0	0	0		1
+15	85	gso	4	10		66	690856	0	0	0		1
+15	86	gso	4	10		66	690856	0	0	0		1
+15	87	gso	4	10		66	690856	0	0	0		1
+15	88	gso	4	9		66	626376	0	0	0		1
+15	89	gso	4	9		66	626376	0	0	0		1
+15	90	gso	4	9		64	626376	0	0	0		1
+15	91	gso	4	9		64	626376	0	0	0		1
+15	92	gso	4	9		64	626376	0	0	0		1
+15	93	gso	4	9		64	626376	0	0	0		1
+15	94	gso	4	9		64	626376	0	0	0		1
+15	95	gso	4	9		64	626376	0	0	0		1
+15	96	gso	4	9		64	626376	0	0	0		1
+15	97	gso	4	9		63	626376	0	0	0		1
+15	98	shortest_coeff	4	9		1	4	0	0	7	nodes=7/397; coeff=[1, 0, 0, 0]	1
+15	99	gso	4	9		63	626376	0	0	0		1
+15	100	egcd	0	1		1	28	0	0	1	divmod=1/5	1
+15	101	egcd	0	1		1	28	0	0	0	divmod=0/5	1
+15	102	egcd	0	1		1	28	0	0	0	divmod=0/5	1
+15	103	egcd	0	1		1	28	0	0	0	divmod=0/5	1
+15	104	affine_integer	1	1		1	211	1	1	0		1
+15	105	egcd	0	1		1	28	0	0	1	divmod=1/5	1
+15	106	egcd	0	1		1	28	0	0	0	divmod=0/5	1
+15	107	egcd	0	1		1	28	0	0	0	divmod=0/5	1
+15	108	egcd	0	1		1	28	0	0	0	divmod=0/5	1
+15	109	hkz	3	24	1	24	15304002986	1	14028670976	0		1
+15	110	lll	3	24	1	24	4661	1	5443	2	iterations=2/27938; swaps=0/13968; reductions=0/55876; GSO=1/83815; observed max row/lift=24/1	1
+15	111	gso	3	24		63	93666	0	0	0		1
+15	112	shortest_coeff	3	24		1	3	0	0	6	nodes=6/66; coeff=[1, 0, 0]	1
+15	113	gso	3	24		63	93666	0	0	0		1
+15	114	egcd	0	1		1	28	0	0	1	divmod=1/5	1
+15	115	egcd	0	1		1	28	0	0	0	divmod=0/5	1
+15	116	egcd	0	1		1	28	0	0	0	divmod=0/5	1
+15	117	affine_integer	1	1		1	141	1	1	0		1
+15	118	egcd	0	1		1	28	0	0	1	divmod=1/5	1
+15	119	egcd	0	1		1	28	0	0	0	divmod=0/5	1
+15	120	egcd	0	1		1	28	0	0	0	divmod=0/5	1
+15	121	hkz	2	39	1	39	142704	1	137100	0		1
+15	122	lll	2	39	1	39	2602	1	3041	1	iterations=1/15589; swaps=0/7794; reductions=0/15589; GSO=1/31179; observed max row/lift=39/1	1
+15	123	gso	2	39		63	8736	0	0	0		1
+15	124	shortest_coeff	2	39		1	2	0	0	5	nodes=5/13; coeff=[1, 0]	1
+15	125	gso	2	39		63	8736	0	0	0		1
+15	126	egcd	0	1		1	28	0	0	1	divmod=1/5	1
+15	127	egcd	0	1		1	28	0	0	0	divmod=0/5	1
+15	128	affine_integer	1	1		1	63	1	1	0		1
+15	129	egcd	0	1		1	28	0	0	1	divmod=1/5	1
+15	130	egcd	0	1		1	28	0	0	0	divmod=0/5	1
+15	131	hkz	1	55	1	55	55	1	1	0		1
+15	132	lll	1	55	1	55	55	1	1	0	iterations=0/0; swaps=0/0; reductions=0/0; GSO=0/0; observed max row/lift=0/0	1
+15	133	gso	1	32		66	326	0	0	0		1
+15	134	gso	4	66		64	4301736	0	0	0		1
+16	1	affine_integer	1	64		184	2329	1	1	0		1
+16	2	egcd	0	64		64	532	0	0	1	divmod=1/131	1
+16	3	egcd	0	64		59	532	0	0	33	divmod=33/131	1
+16	4	egcd	0	64		3	532	0	0	2	divmod=2/131	1
+16	5	egcd	0	64		62	532	0	0	3	divmod=3/131	1
+16	6	egcd	0	64		1	532	0	0	2	divmod=2/131	1
+16	7	egcd	0	64		59	532	0	0	33	divmod=33/131	1
+16	8	egcd	0	64		3	532	0	0	2	divmod=2/131	1
+16	9	egcd	0	64		62	532	0	0	3	divmod=3/131	1
+16	10	egcd	0	64		1	532	0	0	2	divmod=2/131	1
+16	11	egcd	0	64		64	532	0	0	1	divmod=1/131	1
+16	12	egcd	0	64		59	532	0	0	33	divmod=33/131	1
+16	13	egcd	0	64		3	532	0	0	2	divmod=2/131	1
+16	14	egcd	0	64		62	532	0	0	3	divmod=3/131	1
+16	15	egcd	0	64		1	532	0	0	2	divmod=2/131	1
+16	16	hkz	4	184	184	17	50939648069381906	17	45279687172899256	0		1
+16	17	lll	4	184	184	17	77365	17	89158	82	iterations=82/464163; swaps=53/232080; reductions=65/1392489; GSO=119/1856653; observed max row/lift=184/184	1
+16	18	gso	4	184		246	11910376	0	0	0		1
+16	19	gso	4	184		246	11910376	0	0	0		1
+16	20	gso	4	184		247	11910376	0	0	0		1
+16	21	gso	4	184		247	11910376	0	0	0		1
+16	22	gso	4	184		248	11910376	0	0	0		1
+16	23	gso	4	184		248	11910376	0	0	0		1
+16	24	gso	4	184		252	11910376	0	0	0		1
+16	25	gso	4	184		252	11910376	0	0	0		1
+16	26	gso	4	184		255	11910376	0	0	0		1
+16	27	gso	4	184		255	11910376	0	0	0		1
+16	28	gso	4	184		258	11910376	0	0	0		1
+16	29	gso	4	184		258	11910376	0	0	0		1
+16	30	gso	4	184		260	11910376	0	0	0		1
+16	31	gso	4	184		260	11910376	0	0	0		1
+16	32	gso	4	184		258	11910376	0	0	0		1
+16	33	gso	4	184		258	11910376	0	0	0		1
+16	34	gso	4	184		268	11910376	0	0	0		1
+16	35	gso	4	184		268	11910376	0	0	0		1
+16	36	gso	4	184		270	11910376	0	0	0		1
+16	37	gso	4	184		270	11910376	0	0	0		1
+16	38	gso	4	184		268	11910376	0	0	0		1
+16	39	gso	4	184		268	11910376	0	0	0		1
+16	40	gso	4	184		274	11910376	0	0	0		1
+16	41	gso	4	184		274	11910376	0	0	0		1
+16	42	gso	4	184		276	11910376	0	0	0		1
+16	43	gso	4	184		276	11910376	0	0	0		1
+16	44	gso	4	184		276	11910376	0	0	0		1
+16	45	gso	4	184		276	11910376	0	0	0		1
+16	46	gso	4	184		277	11910376	0	0	0		1
+16	47	gso	4	184		277	11910376	0	0	0		1
+16	48	gso	4	184		277	11910376	0	0	0		1
+16	49	gso	4	184		278	11910376	0	0	0		1
+16	50	gso	4	184		278	11910376	0	0	0		1
+16	51	gso	4	184		278	11910376	0	0	0		1
+16	52	gso	4	184		277	11910376	0	0	0		1
+16	53	gso	4	184		277	11910376	0	0	0		1
+16	54	gso	4	184		277	11910376	0	0	0		1
+16	55	gso	4	184		280	11910376	0	0	0		1
+16	56	gso	4	184		280	11910376	0	0	0		1
+16	57	gso	4	184		280	11910376	0	0	0		1
+16	58	gso	4	184		279	11910376	0	0	0		1
+16	59	gso	4	184		279	11910376	0	0	0		1
+16	60	gso	4	184		279	11910376	0	0	0		1
+16	61	gso	4	184		279	11910376	0	0	0		1
+16	62	gso	4	184		279	11910376	0	0	0		1
+16	63	gso	4	184		279	11910376	0	0	0		1
+16	64	gso	4	184		279	11910376	0	0	0		1
+16	65	gso	4	184		279	11910376	0	0	0		1
+16	66	gso	4	184		279	11910376	0	0	0		1
+16	67	gso	4	184		279	11910376	0	0	0		1
+16	68	gso	4	184		279	11910376	0	0	0		1
+16	69	gso	4	184		283	11910376	0	0	0		1
+16	70	gso	4	184		283	11910376	0	0	0		1
+16	71	gso	4	184		283	11910376	0	0	0		1
+16	72	gso	4	184		283	11910376	0	0	0		1
+16	73	gso	4	184		283	11910376	0	0	0		1
+16	74	gso	4	184		283	11910376	0	0	0		1
+16	75	gso	4	184		285	11910376	0	0	0		1
+16	76	gso	4	184		285	11910376	0	0	0		1
+16	77	gso	4	184		285	11910376	0	0	0		1
+16	78	gso	4	184		285	11910376	0	0	0		1
+16	79	gso	4	184		285	11910376	0	0	0		1
+16	80	gso	4	184		285	11910376	0	0	0		1
+16	81	gso	4	184		285	11910376	0	0	0		1
+16	82	gso	4	184		248	11910376	0	0	0		1
+16	83	gso	4	182		204	11781416	0	0	0		1
+16	84	gso	4	22		129	1464616	0	0	0		1
+16	85	gso	4	22		130	1464616	0	0	0		1
+16	86	gso	4	22		130	1464616	0	0	0		1
+16	87	gso	4	22		130	1464616	0	0	0		1
+16	88	gso	4	22		130	1464616	0	0	0		1
+16	89	gso	4	22		130	1464616	0	0	0		1
+16	90	gso	4	22		130	1464616	0	0	0		1
+16	91	gso	4	22		130	1464616	0	0	0		1
+16	92	gso	4	22		130	1464616	0	0	0		1
+16	93	gso	4	22		130	1464616	0	0	0		1
+16	94	gso	4	22		130	1464616	0	0	0		1
+16	95	gso	4	22		130	1464616	0	0	0		1
+16	96	gso	4	20		130	1335656	0	0	0		1
+16	97	gso	4	20		130	1335656	0	0	0		1
+16	98	gso	4	20		130	1335656	0	0	0		1
+16	99	gso	4	20		130	1335656	0	0	0		1
+16	100	gso	4	20		130	1335656	0	0	0		1
+16	101	gso	4	20		130	1335656	0	0	0		1
+16	102	gso	4	20		130	1335656	0	0	0		1
+16	103	gso	4	20		130	1335656	0	0	0		1
+16	104	gso	4	20		130	1335656	0	0	0		1
+16	105	gso	4	20		130	1335656	0	0	0		1
+16	106	gso	4	20		130	1335656	0	0	0		1
+16	107	gso	4	20		130	1335656	0	0	0		1
+16	108	gso	4	20		130	1335656	0	0	0		1
+16	109	gso	4	20		130	1335656	0	0	0		1
+16	110	gso	4	20		130	1335656	0	0	0		1
+16	111	gso	4	20		130	1335656	0	0	0		1
+16	112	gso	4	20		130	1335656	0	0	0		1
+16	113	gso	4	20		130	1335656	0	0	0		1
+16	114	gso	4	20		130	1335656	0	0	0		1
+16	115	gso	4	19		130	1271176	0	0	0		1
+16	116	gso	4	19		130	1271176	0	0	0		1
+16	117	gso	4	19		130	1271176	0	0	0		1
+16	118	gso	4	19		130	1271176	0	0	0		1
+16	119	gso	4	19		130	1271176	0	0	0		1
+16	120	gso	4	19		130	1271176	0	0	0		1
+16	121	gso	4	19		130	1271176	0	0	0		1
+16	122	gso	4	19		130	1271176	0	0	0		1
+16	123	gso	4	19		130	1271176	0	0	0		1
+16	124	gso	4	19		130	1271176	0	0	0		1
+16	125	gso	4	19		130	1271176	0	0	0		1
+16	126	gso	4	18		130	1206696	0	0	0		1
+16	127	gso	4	18		130	1206696	0	0	0		1
+16	128	gso	4	18		130	1206696	0	0	0		1
+16	129	gso	4	18		130	1206696	0	0	0		1
+16	130	gso	4	17		130	1142216	0	0	0		1
+16	131	gso	4	17		130	1142216	0	0	0		1
+16	132	gso	4	17		130	1142216	0	0	0		1
+16	133	gso	4	17		130	1142216	0	0	0		1
+16	134	gso	4	17		130	1142216	0	0	0		1
+16	135	gso	4	17		130	1142216	0	0	0		1
+16	136	gso	4	17		130	1142216	0	0	0		1
+16	137	shortest_coeff	4	17		1	4	0	0	17	nodes=17/397; coeff=[0, 0, -1, 0]	1
+16	138	gso	4	17		130	1142216	0	0	0		1
+16	139	egcd	0	1		1	28	0	0	0	divmod=0/5	1
+16	140	egcd	0	1		1	28	0	0	0	divmod=0/5	1
+16	141	egcd	0	1		1	28	0	0	1	divmod=1/5	1
+16	142	egcd	0	1		1	28	0	0	0	divmod=0/5	1
+16	143	affine_integer	1	1		1	211	1	1	0		1
+16	144	egcd	0	1		1	28	0	0	0	divmod=0/5	1
+16	145	egcd	0	1		1	28	0	0	0	divmod=0/5	1
+16	146	egcd	0	1		1	28	0	0	1	divmod=1/5	1
+16	147	egcd	0	1		1	28	0	0	0	divmod=0/5	1
+16	148	hkz	3	49	1	49	25926076586	1	23765573376	0		1
+16	149	lll	3	49	1	49	9461	1	11043	2	iterations=2/56738; swaps=0/28368; reductions=0/113476; GSO=1/170215; observed max row/lift=49/1	1
+16	150	gso	3	49		130	188416	0	0	0		1
+16	151	shortest_coeff	3	49		1	3	0	0	12	nodes=12/66; coeff=[1, 0, 0]	1
+16	152	gso	3	49		130	188416	0	0	0		1
+16	153	egcd	0	1		1	28	0	0	1	divmod=1/5	1
+16	154	egcd	0	1		1	28	0	0	0	divmod=0/5	1
+16	155	egcd	0	1		1	28	0	0	0	divmod=0/5	1
+16	156	affine_integer	1	1		1	141	1	1	0		1
+16	157	egcd	0	1		1	28	0	0	1	divmod=1/5	1
+16	158	egcd	0	1		1	28	0	0	0	divmod=0/5	1
+16	159	egcd	0	1		1	28	0	0	0	divmod=0/5	1
+16	160	hkz	2	80	1	80	261768	1	251654	0		1
+16	161	lll	2	80	1	80	5308	1	6198	1	iterations=1/31825; swaps=0/15912; reductions=0/31825; GSO=1/63651; observed max row/lift=80/1	1
+16	162	gso	2	80		130	17756	0	0	0		1
+16	163	shortest_coeff	2	80		1	2	0	0	7	nodes=7/13; coeff=[0, -1]	1
+16	164	gso	2	80		130	17756	0	0	0		1
+16	165	egcd	0	1		1	28	0	0	0	divmod=0/5	1
+16	166	egcd	0	1		1	28	0	0	1	divmod=1/5	1
+16	167	affine_integer	1	1		1	63	1	1	0		1
+16	168	egcd	0	1		1	28	0	0	0	divmod=0/5	1
+16	169	egcd	0	1		1	28	0	0	1	divmod=1/5	1
+16	170	hkz	1	113	1	113	113	1	1	0		1
+16	171	lll	1	113	1	113	113	1	1	0	iterations=0/0; swaps=0/0; reductions=0/0; GSO=0/0; observed max row/lift=0/0	1
+16	172	gso	1	64		130	646	0	0	0		1
+16	173	gso	4	130		130	8428456	0	0	0		1
+17	1	affine_integer	1	128		377	4377	1	1	0		1
+17	2	egcd	0	128		128	1044	0	0	1	divmod=1/259	1
+17	3	egcd	0	128		123	1044	0	0	82	divmod=82/259	1
+17	4	egcd	0	128		127	1044	0	0	3	divmod=3/259	1
+17	5	egcd	0	128		1	1044	0	0	2	divmod=2/259	1
+17	6	egcd	0	128		1	1044	0	0	2	divmod=2/259	1
+17	7	egcd	0	128		123	1044	0	0	82	divmod=82/259	1
+17	8	egcd	0	128		127	1044	0	0	3	divmod=3/259	1
+17	9	egcd	0	128		1	1044	0	0	2	divmod=2/259	1
+17	10	egcd	0	128		1	1044	0	0	2	divmod=2/259	1
+17	11	egcd	0	128		128	1044	0	0	1	divmod=1/259	1
+17	12	egcd	0	128		123	1044	0	0	82	divmod=82/259	1
+17	13	egcd	0	128		127	1044	0	0	3	divmod=3/259	1
+17	14	egcd	0	128		1	1044	0	0	2	divmod=2/259	1
+17	15	egcd	0	128		1	1044	0	0	2	divmod=2/259	1
+17	16	hkz	4	377	377	33	100948004909753906	33	89731559920011360	0		1
+17	17	lll	4	377	377	33	158425	33	182570	144	iterations=144/950523; swaps=97/475260; reductions=124/2851569; GSO=222/3802093; observed max row/lift=377/377	1
+17	18	gso	4	377		504	24355016	0	0	0		1
+17	19	gso	4	377		504	24355016	0	0	0		1
+17	20	gso	4	377		508	24355016	0	0	0		1
+17	21	gso	4	377		508	24355016	0	0	0		1
+17	22	gso	4	377		510	24355016	0	0	0		1
+17	23	gso	4	377		510	24355016	0	0	0		1
+17	24	gso	4	377		512	24355016	0	0	0		1
+17	25	gso	4	377		512	24355016	0	0	0		1
+17	26	gso	4	377		515	24355016	0	0	0		1
+17	27	gso	4	377		515	24355016	0	0	0		1
+17	28	gso	4	377		519	24355016	0	0	0		1
+17	29	gso	4	377		519	24355016	0	0	0		1
+17	30	gso	4	377		521	24355016	0	0	0		1
+17	31	gso	4	377		521	24355016	0	0	0		1
+17	32	gso	4	377		524	24355016	0	0	0		1
+17	33	gso	4	377		524	24355016	0	0	0		1
+17	34	gso	4	377		525	24355016	0	0	0		1
+17	35	gso	4	377		525	24355016	0	0	0		1
+17	36	gso	4	377		528	24355016	0	0	0		1
+17	37	gso	4	377		528	24355016	0	0	0		1
+17	38	gso	4	377		533	24355016	0	0	0		1
+17	39	gso	4	377		533	24355016	0	0	0		1
+17	40	gso	4	377		537	24355016	0	0	0		1
+17	41	gso	4	377		537	24355016	0	0	0		1
+17	42	gso	4	377		539	24355016	0	0	0		1
+17	43	gso	4	377		539	24355016	0	0	0		1
+17	44	gso	4	377		540	24355016	0	0	0		1
+17	45	gso	4	377		540	24355016	0	0	0		1
+17	46	gso	4	377		543	24355016	0	0	0		1
+17	47	gso	4	377		543	24355016	0	0	0		1
+17	48	gso	4	377		545	24355016	0	0	0		1
+17	49	gso	4	377		545	24355016	0	0	0		1
+17	50	gso	4	377		545	24355016	0	0	0		1
+17	51	gso	4	377		545	24355016	0	0	0		1
+17	52	gso	4	377		547	24355016	0	0	0		1
+17	53	gso	4	377		547	24355016	0	0	0		1
+17	54	gso	4	377		551	24355016	0	0	0		1
+17	55	gso	4	377		551	24355016	0	0	0		1
+17	56	gso	4	377		553	24355016	0	0	0		1
+17	57	gso	4	377		553	24355016	0	0	0		1
+17	58	gso	4	377		556	24355016	0	0	0		1
+17	59	gso	4	377		556	24355016	0	0	0		1
+17	60	gso	4	377		559	24355016	0	0	0		1
+17	61	gso	4	377		559	24355016	0	0	0		1
+17	62	gso	4	377		560	24355016	0	0	0		1
+17	63	gso	4	377		560	24355016	0	0	0		1
+17	64	gso	4	377		563	24355016	0	0	0		1
+17	65	gso	4	377		563	24355016	0	0	0		1
+17	66	gso	4	377		568	24355016	0	0	0		1
+17	67	gso	4	377		568	24355016	0	0	0		1
+17	68	gso	4	377		570	24355016	0	0	0		1
+17	69	gso	4	377		570	24355016	0	0	0		1
+17	70	gso	4	377		570	24355016	0	0	0		1
+17	71	gso	4	377		570	24355016	0	0	0		1
+17	72	gso	4	377		570	24355016	0	0	0		1
+17	73	gso	4	377		570	24355016	0	0	0		1
+17	74	gso	4	377		570	24355016	0	0	0		1
+17	75	gso	4	377		570	24355016	0	0	0		1
+17	76	gso	4	377		570	24355016	0	0	0		1
+17	77	gso	4	377		571	24355016	0	0	0		1
+17	78	gso	4	377		571	24355016	0	0	0		1
+17	79	gso	4	377		571	24355016	0	0	0		1
+17	80	gso	4	377		571	24355016	0	0	0		1
+17	81	gso	4	377		571	24355016	0	0	0		1
+17	82	gso	4	377		571	24355016	0	0	0		1
+17	83	gso	4	377		571	24355016	0	0	0		1
+17	84	gso	4	377		571	24355016	0	0	0		1
+17	85	gso	4	377		571	24355016	0	0	0		1
+17	86	gso	4	377		571	24355016	0	0	0		1
+17	87	gso	4	377		571	24355016	0	0	0		1
+17	88	gso	4	377		571	24355016	0	0	0		1
+17	89	gso	4	377		575	24355016	0	0	0		1
+17	90	gso	4	377		575	24355016	0	0	0		1
+17	91	gso	4	377		575	24355016	0	0	0		1
+17	92	gso	4	377		575	24355016	0	0	0		1
+17	93	gso	4	377		575	24355016	0	0	0		1
+17	94	gso	4	377		574	24355016	0	0	0		1
+17	95	gso	4	377		574	24355016	0	0	0		1
+17	96	gso	4	377		574	24355016	0	0	0		1
+17	97	gso	4	377		574	24355016	0	0	0		1
+17	98	gso	4	377		575	24355016	0	0	0		1
+17	99	gso	4	377		575	24355016	0	0	0		1
+17	100	gso	4	377		575	24355016	0	0	0		1
+17	101	gso	4	377		575	24355016	0	0	0		1
+17	102	gso	4	377		575	24355016	0	0	0		1
+17	103	gso	4	377		575	24355016	0	0	0		1
+17	104	gso	4	377		571	24355016	0	0	0		1
+17	105	gso	4	377		571	24355016	0	0	0		1
+17	106	gso	4	377		571	24355016	0	0	0		1
+17	107	gso	4	377		575	24355016	0	0	0		1
+17	108	gso	4	377		575	24355016	0	0	0		1
+17	109	gso	4	377		575	24355016	0	0	0		1
+17	110	gso	4	377		575	24355016	0	0	0		1
+17	111	gso	4	377		575	24355016	0	0	0		1
+17	112	gso	4	377		580	24355016	0	0	0		1
+17	113	gso	4	377		580	24355016	0	0	0		1
+17	114	gso	4	377		580	24355016	0	0	0		1
+17	115	gso	4	377		580	24355016	0	0	0		1
+17	116	gso	4	377		580	24355016	0	0	0		1
+17	117	gso	4	377		580	24355016	0	0	0		1
+17	118	gso	4	377		585	24355016	0	0	0		1
+17	119	gso	4	377		585	24355016	0	0	0		1
+17	120	gso	4	377		585	24355016	0	0	0		1
+17	121	gso	4	377		585	24355016	0	0	0		1
+17	122	gso	4	377		585	24355016	0	0	0		1
+17	123	gso	4	377		585	24355016	0	0	0		1
+17	124	gso	4	377		585	24355016	0	0	0		1
+17	125	gso	4	377		585	24355016	0	0	0		1
+17	126	gso	4	377		585	24355016	0	0	0		1
+17	127	gso	4	377		585	24355016	0	0	0		1
+17	128	gso	4	377		586	24355016	0	0	0		1
+17	129	gso	4	377		586	24355016	0	0	0		1
+17	130	gso	4	377		586	24355016	0	0	0		1
+17	131	gso	4	377		586	24355016	0	0	0		1
+17	132	gso	4	377		586	24355016	0	0	0		1
+17	133	gso	4	377		586	24355016	0	0	0		1
+17	134	gso	4	377		586	24355016	0	0	0		1
+17	135	gso	4	377		586	24355016	0	0	0		1
+17	136	gso	4	377		586	24355016	0	0	0		1
+17	137	gso	4	377		586	24355016	0	0	0		1
+17	138	gso	4	377		586	24355016	0	0	0		1
+17	139	gso	4	377		588	24355016	0	0	0		1
+17	140	gso	4	377		588	24355016	0	0	0		1
+17	141	gso	4	377		588	24355016	0	0	0		1
+17	142	gso	4	377		588	24355016	0	0	0		1
+17	143	gso	4	377		588	24355016	0	0	0		1
+17	144	gso	4	377		588	24355016	0	0	0		1
+17	145	gso	4	377		588	24355016	0	0	0		1
+17	146	gso	4	377		588	24355016	0	0	0		1
+17	147	gso	4	377		588	24355016	0	0	0		1
+17	148	gso	4	377		588	24355016	0	0	0		1
+17	149	gso	4	377		588	24355016	0	0	0		1
+17	150	gso	4	377		588	24355016	0	0	0		1
+17	151	gso	4	377		588	24355016	0	0	0		1
+17	152	gso	4	377		588	24355016	0	0	0		1
+17	153	gso	4	377		505	24355016	0	0	0		1
+17	154	gso	4	375		415	24226056	0	0	0		1
+17	155	gso	4	44		259	2883176	0	0	0		1
+17	156	gso	4	44		259	2883176	0	0	0		1
+17	157	gso	4	44		259	2883176	0	0	0		1
+17	158	gso	4	44		259	2883176	0	0	0		1
+17	159	gso	4	43		259	2818696	0	0	0		1
+17	160	gso	4	43		259	2818696	0	0	0		1
+17	161	gso	4	43		259	2818696	0	0	0		1
+17	162	gso	4	43		259	2818696	0	0	0		1
+17	163	gso	4	43		259	2818696	0	0	0		1
+17	164	gso	4	43		259	2818696	0	0	0		1
+17	165	gso	4	43		259	2818696	0	0	0		1
+17	166	gso	4	42		259	2754216	0	0	0		1
+17	167	gso	4	42		259	2754216	0	0	0		1
+17	168	gso	4	42		259	2754216	0	0	0		1
+17	169	gso	4	42		259	2754216	0	0	0		1
+17	170	gso	4	42		259	2754216	0	0	0		1
+17	171	gso	4	42		259	2754216	0	0	0		1
+17	172	gso	4	42		255	2754216	0	0	0		1
+17	173	gso	4	42		255	2754216	0	0	0		1
+17	174	gso	4	42		255	2754216	0	0	0		1
+17	175	gso	4	42		255	2754216	0	0	0		1
+17	176	gso	4	42		255	2754216	0	0	0		1
+17	177	gso	4	42		255	2754216	0	0	0		1
+17	178	gso	4	41		255	2689736	0	0	0		1
+17	179	gso	4	41		259	2689736	0	0	0		1
+17	180	gso	4	41		259	2689736	0	0	0		1
+17	181	gso	4	41		259	2689736	0	0	0		1
+17	182	gso	4	41		259	2689736	0	0	0		1
+17	183	gso	4	41		259	2689736	0	0	0		1
+17	184	gso	4	40		259	2625256	0	0	0		1
+17	185	gso	4	41		259	2689736	0	0	0		1
+17	186	gso	4	40		259	2625256	0	0	0		1
+17	187	gso	4	40		259	2625256	0	0	0		1
+17	188	gso	4	39		259	2560776	0	0	0		1
+17	189	gso	4	39		259	2560776	0	0	0		1
+17	190	gso	4	39		259	2560776	0	0	0		1
+17	191	gso	4	39		259	2560776	0	0	0		1
+17	192	gso	4	39		259	2560776	0	0	0		1
+17	193	gso	4	39		259	2560776	0	0	0		1
+17	194	gso	4	39		259	2560776	0	0	0		1
+17	195	gso	4	39		259	2560776	0	0	0		1
+17	196	gso	4	39		259	2560776	0	0	0		1
+17	197	gso	4	39		259	2560776	0	0	0		1
+17	198	gso	4	39		259	2560776	0	0	0		1
+17	199	gso	4	39		259	2560776	0	0	0		1
+17	200	gso	4	39		259	2560776	0	0	0		1
+17	201	gso	4	39		259	2560776	0	0	0		1
+17	202	gso	4	38		259	2496296	0	0	0		1
+17	203	gso	4	38		259	2496296	0	0	0		1
+17	204	gso	4	38		259	2496296	0	0	0		1
+17	205	gso	4	37		259	2431816	0	0	0		1
+17	206	gso	4	37		259	2431816	0	0	0		1
+17	207	gso	4	37		259	2431816	0	0	0		1
+17	208	gso	4	37		259	2431816	0	0	0		1
+17	209	gso	4	37		259	2431816	0	0	0		1
+17	210	gso	4	37		259	2431816	0	0	0		1
+17	211	gso	4	37		259	2431816	0	0	0		1
+17	212	gso	4	37		259	2431816	0	0	0		1
+17	213	gso	4	37		259	2431816	0	0	0		1
+17	214	gso	4	37		259	2431816	0	0	0		1
+17	215	gso	4	37		259	2431816	0	0	0		1
+17	216	gso	4	37		259	2431816	0	0	0		1
+17	217	gso	4	37		259	2431816	0	0	0		1
+17	218	gso	4	37		259	2431816	0	0	0		1
+17	219	gso	4	37		259	2431816	0	0	0		1
+17	220	gso	4	37		259	2431816	0	0	0		1
+17	221	gso	4	36		259	2367336	0	0	0		1
+17	222	gso	4	34		259	2238376	0	0	0		1
+17	223	gso	4	34		255	2238376	0	0	0		1
+17	224	gso	4	34		255	2238376	0	0	0		1
+17	225	gso	4	34		255	2238376	0	0	0		1
+17	226	gso	4	34		255	2238376	0	0	0		1
+17	227	gso	4	34		255	2238376	0	0	0		1
+17	228	gso	4	34		259	2238376	0	0	0		1
+17	229	gso	4	34		259	2238376	0	0	0		1
+17	230	gso	4	34		259	2238376	0	0	0		1
+17	231	gso	4	34		259	2238376	0	0	0		1
+17	232	gso	4	34		259	2238376	0	0	0		1
+17	233	gso	4	33		259	2173896	0	0	0		1
+17	234	gso	4	33		259	2173896	0	0	0		1
+17	235	gso	4	33		255	2173896	0	0	0		1
+17	236	gso	4	33		255	2173896	0	0	0		1
+17	237	gso	4	33		255	2173896	0	0	0		1
+17	238	gso	4	33		255	2173896	0	0	0		1
+17	239	gso	4	33		255	2173896	0	0	0		1
+17	240	shortest_coeff	4	33		1	4	0	0	12	nodes=12/397; coeff=[0, -1, 0, 0]	1
+17	241	gso	4	33		255	2173896	0	0	0		1
+17	242	egcd	0	1		1	28	0	0	0	divmod=0/5	1
+17	243	egcd	0	1		1	28	0	0	1	divmod=1/5	1
+17	244	egcd	0	1		1	28	0	0	0	divmod=0/5	1
+17	245	egcd	0	1		1	28	0	0	0	divmod=0/5	1
+17	246	affine_integer	1	1		1	211	1	1	0		1
+17	247	egcd	0	1		1	28	0	0	0	divmod=0/5	1
+17	248	egcd	0	1		1	28	0	0	1	divmod=1/5	1
+17	249	egcd	0	1		1	28	0	0	0	divmod=0/5	1
+17	250	egcd	0	1		1	28	0	0	0	divmod=0/5	1
+17	251	hkz	3	97	1	97	46320457898	1	42460425984	0		1
+17	252	lll	3	97	1	97	18677	1	21795	2	iterations=2/112034; swaps=0/56016; reductions=0/224068; GSO=1/336103; observed max row/lift=97/1	1
+17	253	gso	3	97		255	370336	0	0	0		1
+17	254	shortest_coeff	3	97		1	3	0	0	6	nodes=6/66; coeff=[1, 0, 0]	1
+17	255	gso	3	97		255	370336	0	0	0		1
+17	256	egcd	0	1		1	28	0	0	1	divmod=1/5	1
+17	257	egcd	0	1		1	28	0	0	0	divmod=0/5	1
+17	258	egcd	0	1		1	28	0	0	0	divmod=0/5	1
+17	259	affine_integer	1	1		1	141	1	1	0		1
+17	260	egcd	0	1		1	28	0	0	1	divmod=1/5	1
+17	261	egcd	0	1		1	28	0	0	0	divmod=0/5	1
+17	262	egcd	0	1		1	28	0	0	0	divmod=0/5	1
+17	263	hkz	2	161	1	161	496992	1	477968	0		1
+17	264	lll	2	161	1	161	10654	1	12435	1	iterations=1/63901; swaps=0/31950; reductions=0/63901; GSO=1/127803; observed max row/lift=161/1	1
+17	265	gso	2	161		255	35576	0	0	0		1
+17	266	shortest_coeff	2	161		1	2	0	0	5	nodes=5/13; coeff=[1, 0]	1
+17	267	gso	2	161		255	35576	0	0	0		1
+17	268	egcd	0	1		1	28	0	0	1	divmod=1/5	1
+17	269	egcd	0	1		1	28	0	0	0	divmod=0/5	1
+17	270	affine_integer	1	1		1	63	1	1	0		1
+17	271	egcd	0	1		1	28	0	0	1	divmod=1/5	1
+17	272	egcd	0	1		1	28	0	0	0	divmod=0/5	1
+17	273	hkz	1	224	1	224	224	1	1	0		1
+17	274	lll	1	224	1	224	224	1	1	0	iterations=0/0; swaps=0/0; reductions=0/0; GSO=0/0; observed max row/lift=0/0	1
+17	275	gso	1	128		259	1286	0	0	0		1
+17	276	gso	4	259		257	16746376	0	0	0		1

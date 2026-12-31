@@ -1,0 +1,360 @@
+# PT019-Q067 joint TEST | order=AB | part=FALLBACK | /tmp/g3/PT019-Q040-A02/sample7.out 1 250
+# loaded a49 as pt019cl7.main.a49: lattice, poly45, selector
+# loaded c45 as pt019cl7.main.c45: pairs, q4, q41_layers, rank3, selector, selector7, sub, t7
+FB natural key#1 HNF=((1, 1, 2, 3, 4, 6), (0, 4, 4, 4, 5, 9)) L=15: members=30247; chain sources={'pair': 30247} (natural C45 sub-threshold fallbacks = 0)
+FB constructed key#1: forced pair-step miss on 265 members (every 250-th + equality layer 144): all went through the CL7 chain C45 fallback in this process and passed 7*min>=D; routes={'C45-fallback:rank-3': 103, 'C45-fallback:read at rank 0': 131, 'C45-fallback:read at rank 1': 5, 'C45-fallback:read at rank 2': 26}; outputs with an equality row=0; differs from the pair witness on 265; max D=59582380
+#    x=(1, 1) u=[1, 5, 6, 7, 9, 15] -> C45 308/1251 (read at rank 2); natural pair witness 2/8
+#    x=(1, 251) u=[1, 1005, 1006, 1007, 1259, 2265] -> C45 9734809/19502834 (read at rank 0); natural pair witness 144/1008
+#    x=(1, 314) u=[1, 1257, 1258, 1259, 1574, 2832] -> C45 9249368/45736185 (read at rank 2); natural pair witness 180/1260
+# post-run: all module/data hashes and identities re-verified; no bare package name in sys.modules; RESULT TEST
+# PT019-Q067 joint TEST | order=BA | part=FALLBACK | /tmp/g3/PT019-Q040-A02/sample7.out 2 25
+# loaded c45 as pt019cl7.main.c45: pairs, q4, q41_layers, rank3, selector, selector7, sub, t7
+# loaded a49 as pt019cl7.main.a49: lattice, poly45, selector
+FB natural key#2 HNF=((1, 4, 3, 4, 4, 7), (0, 7, 4, 6, 5, 11)) L=18: members=2174; chain sources={'pair': 2174} (natural C45 sub-threshold fallbacks = 0)
+FB constructed key#2: forced pair-step miss on 91 members (every 25-th + equality layer 7): all went through the CL7 chain C45 fallback in this process and passed 7*min>=D; routes={'C45-fallback:read at rank 0': 91}; outputs with an equality row=0; differs from the pair witness on 91; max D=3808702
+#    x=(5, -2) u=[5, 6, 7, 8, 10, 13] -> C45 49/886 (read at rank 0); natural pair witness 1/18
+#    x=(30, -11) u=[30, 43, 46, 54, 65, 89] -> C45 15081/39854 (read at rank 0); natural pair witness 2/73
+#    x=(43, -18) u=[43, 46, 57, 64, 82, 103] -> C45 16497/57286 (read at rank 0); natural pair witness 5/89
+# post-run: all module/data hashes and identities re-verified; no bare package name in sys.modules; RESULT TEST
+# PT019-Q067 joint TEST | order=AB | part=FALLBACK | /tmp/g3/PT019-Q040-A02/sample7.out 3 25
+# loaded a49 as pt019cl7.main.a49: lattice, poly45, selector
+# loaded c45 as pt019cl7.main.c45: pairs, q4, q41_layers, rank3, selector, selector7, sub, t7
+FB natural key#3 HNF=((1, 3, 1, 2, 2, 3), (0, 5, -2, 0, -1, 1)) L=8: members=546; chain sources={'pair': 546} (natural C45 sub-threshold fallbacks = 0)
+FB constructed key#3: forced pair-step miss on 25 members (every 25-th + equality layer 3): all went through the CL7 chain C45 fallback in this process and passed 7*min>=D; routes={'C45-fallback:read at rank 0': 25}; outputs with an equality row=0; differs from the pair witness on 25; max D=642638
+#    x=(3, -1) u=[3, 4, 5, 6, 7, 8] -> C45 33/398 (read at rank 0); natural pair witness 1/10
+#    x=(28, -11) u=[28, 29, 50, 56, 67, 73] -> C45 2133/11386 (read at rank 0); natural pair witness 13/57
+#    x=(38, -13) u=[38, 49, 64, 76, 89, 101] -> C45 19687/21226 (read at rank 0); natural pair witness 10/87
+# post-run: all module/data hashes and identities re-verified; no bare package name in sys.modules; RESULT TEST
+# PT019-Q067 joint TEST | order=BA | part=FALLBACK | /tmp/g3/PT019-Q040-A02/sample7.out 4 25
+# loaded c45 as pt019cl7.main.c45: pairs, q4, q41_layers, rank3, selector, selector7, sub, t7
+# loaded a49 as pt019cl7.main.a49: lattice, poly45, selector
+FB natural key#4 HNF=((1, 3, 0, 3, -1, -1), (0, 0, 1, 1, 2, 3)) L=4: members=430; chain sources={'pair': 430} (natural C45 sub-threshold fallbacks = 0)
+FB constructed key#4: forced pair-step miss on 22 members (every 25-th + equality layer 4): all went through the CL7 chain C45 fallback in this process and passed 7*min>=D; routes={'C45-fallback:read at rank 0': 22}; outputs with an equality row=0; differs from the pair witness on 22; max D=191402
+#    x=(1, 5) u=[1, 3, 5, 8, 9, 14] -> C45 199/376 (read at rank 0); natural pair witness 1/6
+#    x=(1, 30) u=[1, 3, 30, 33, 59, 89] -> C45 11935/26802 (read at rank 0); natural pair witness 1/4
+#    x=(1, 55) u=[1, 3, 55, 58, 109, 164] -> C45 2501/5647 (read at rank 0); natural pair witness 8/56
+# post-run: all module/data hashes and identities re-verified; no bare package name in sys.modules; RESULT TEST
+# PT019-Q067 joint TEST | order=AB | part=FALLBACK | /tmp/g3/PT019-Q040-A02/sample7.out 5 25
+# loaded a49 as pt019cl7.main.a49: lattice, poly45, selector
+# loaded c45 as pt019cl7.main.c45: pairs, q4, q41_layers, rank3, selector, selector7, sub, t7
+FB natural key#5 HNF=((3, 0, 1, 1, -5, -4), (0, 1, 1, 2, 3, 3)) L=8: members=1228; chain sources={'pair': 1228} (natural C45 sub-threshold fallbacks = 0)
+FB constructed key#5: forced pair-step miss on 57 members (every 25-th + equality layer 7): all went through the CL7 chain C45 fallback in this process and passed 7*min>=D; routes={'C45-fallback:read at rank 0': 57}; outputs with an equality row=0; differs from the pair witness on 57; max D=661372
+#    x=(1, 7) u=[3, 7, 8, 15, 16, 17] -> C45 811/892 (read at rank 0); natural pair witness 1/10
+#    x=(1, 32) u=[3, 32, 33, 65, 91, 92] -> C45 1195/11546 (read at rank 0); natural pair witness 4/35
+#    x=(1, 57) u=[3, 57, 58, 115, 166, 167] -> C45 8347/75292 (read at rank 0); natural pair witness 6/60
+# post-run: all module/data hashes and identities re-verified; no bare package name in sys.modules; RESULT TEST
+# PT019-Q067 joint TEST | order=BA | part=FALLBACK | /tmp/g3/PT019-Q040-A02/sample7.out 6 25
+# loaded c45 as pt019cl7.main.c45: pairs, q4, q41_layers, rank3, selector, selector7, sub, t7
+# loaded a49 as pt019cl7.main.a49: lattice, poly45, selector
+FB natural key#6 HNF=((3, 0, 2, 1, 3, 3), (0, 1, 2, 4, 4, 6)) L=9: members=2724; chain sources={'pair': 2724} (natural C45 sub-threshold fallbacks = 0)
+FB constructed key#6: forced pair-step miss on 133 members (every 25-th + equality layer 28): all went through the CL7 chain C45 fallback in this process and passed 7*min>=D; routes={'C45-fallback:read at rank 0': 133}; outputs with an equality row=0; differs from the pair witness on 133; max D=5162578
+#    x=(1, 4) u=[3, 4, 10, 17, 19, 27] -> C45 203/1504 (read at rank 0); natural pair witness 1/7
+#    x=(1, 29) u=[3, 29, 60, 117, 119, 177] -> C45 19871/127258 (read at rank 0); natural pair witness 5/32
+#    x=(1, 54) u=[3, 54, 110, 217, 219, 327] -> C45 8567/54251 (read at rank 0); natural pair witness 3/57
+# post-run: all module/data hashes and identities re-verified; no bare package name in sys.modules; RESULT TEST
+# PT019-Q067 joint TEST | order=AB | part=FALLBACK | /tmp/g3/PT019-Q040-A02/sample7.out 7 25
+# loaded a49 as pt019cl7.main.a49: lattice, poly45, selector
+# loaded c45 as pt019cl7.main.c45: pairs, q4, q41_layers, rank3, selector, selector7, sub, t7
+FB natural key#7 HNF=((1, 0, -2, 1, 1, -3), (0, 1, 2, 1, 2, 4)) L=7: members=549; chain sources={'pair': 549} (natural C45 sub-threshold fallbacks = 0)
+FB constructed key#7: forced pair-step miss on 29 members (every 25-th + equality layer 8): all went through the CL7 chain C45 fallback in this process and passed 7*min>=D; routes={'C45-fallback:read at rank 0': 29}; outputs with an equality row=0; differs from the pair witness on 29; max D=230684
+#    x=(2, 5) u=[2, 5, 6, 7, 12, 14] -> C45 49/454 (read at rank 0); natural pair witness 1/9
+#    x=(9, 25) u=[9, 25, 32, 34, 59, 73] -> C45 5683/11696 (read at rank 0); natural pair witness 1/41
+#    x=(13, 32) u=[13, 32, 38, 45, 77, 89] -> C45 5249/9256 (read at rank 0); natural pair witness 7/51
+# post-run: all module/data hashes and identities re-verified; no bare package name in sys.modules; RESULT TEST
+# PT019-Q067 joint TEST | order=BA | part=FALLBACK | /tmp/g3/PT019-Q040-A02/sample7.out 8 25
+# loaded c45 as pt019cl7.main.c45: pairs, q4, q41_layers, rank3, selector, selector7, sub, t7
+# loaded a49 as pt019cl7.main.a49: lattice, poly45, selector
+FB natural key#8 HNF=((2, 0, 1, 3, 0, 2), (0, 1, 1, 1, 2, 2)) L=4: members=540; chain sources={'pair': 540} (natural C45 sub-threshold fallbacks = 0)
+FB constructed key#8: forced pair-step miss on 27 members (every 25-th + equality layer 6): all went through the CL7 chain C45 fallback in this process and passed 7*min>=D; routes={'C45-fallback:read at rank 0': 27}; outputs with an equality row=0; differs from the pair witness on 27; max D=150842
+#    x=(1, 4) u=[2, 4, 5, 7, 8, 10] -> C45 57/86 (read at rank 0); natural pair witness 1/6
+#    x=(1, 29) u=[2, 29, 30, 32, 58, 60] -> C45 12531/19466 (read at rank 0); natural pair witness 5/31
+#    x=(1, 54) u=[2, 54, 55, 57, 108, 110] -> C45 10580/16479 (read at rank 0); natural pair witness 8/56
+# post-run: all module/data hashes and identities re-verified; no bare package name in sys.modules; RESULT TEST
+# PT019-Q067 joint TEST | order=AB | part=FALLBACK | /tmp/g3/PT019-Q040-A02/sample7.out 9 25
+# loaded a49 as pt019cl7.main.a49: lattice, poly45, selector
+# loaded c45 as pt019cl7.main.c45: pairs, q4, q41_layers, rank3, selector, selector7, sub, t7
+FB natural key#9 HNF=((2, 3, 0, 2, 5, 7), (0, 0, 1, 1, 1, 2)) L=9: members=2724; chain sources={'pair': 2724} (natural C45 sub-threshold fallbacks = 0)
+FB constructed key#9: forced pair-step miss on 133 members (every 25-th + equality layer 28): all went through the CL7 chain C45 fallback in this process and passed 7*min>=D; routes={'C45-fallback:rank-3': 45, 'C45-fallback:read at rank 0': 68, 'C45-fallback:read at rank 2': 20}; outputs with an equality row=0; differs from the pair witness on 133; max D=8869665
+#    x=(1, 4) u=[2, 3, 4, 6, 9, 15] -> C45 123/1484 (read at rank 2); natural pair witness 1/11
+#    x=(1, 29) u=[2, 3, 29, 31, 34, 65] -> C45 795/3598 (read at rank 0); natural pair witness 5/33
+#    x=(1, 54) u=[2, 3, 54, 56, 59, 115] -> C45 8903/91084 (read at rank 2); natural pair witness 9/58
+# post-run: all module/data hashes and identities re-verified; no bare package name in sys.modules; RESULT TEST
+# PT019-Q067 joint TEST | order=BA | part=FALLBACK | /tmp/g3/PT019-Q040-A02/sample7.out 10 25
+# loaded c45 as pt019cl7.main.c45: pairs, q4, q41_layers, rank3, selector, selector7, sub, t7
+# loaded a49 as pt019cl7.main.a49: lattice, poly45, selector
+FB natural key#10 HNF=((1, 1, 1, 2, 2, 2), (0, 3, 4, 5, 6, 7)) L=9: members=10903; chain sources={'pair': 10903} (natural C45 sub-threshold fallbacks = 0)
+FB constructed key#10: forced pair-step miss on 543 members (every 25-th + equality layer 108): all went through the CL7 chain C45 fallback in this process and passed 7*min>=D; routes={'C45-fallback:read at rank 0': 542, 'C45-fallback:read at rank 2': 1}; outputs with an equality row=0; differs from the pair witness on 543; max D=9575246
+#    x=(1, 1) u=[1, 4, 5, 7, 8, 9] -> C45 73/236 (read at rank 2); natural pair witness 1/6
+#    x=(1, 26) u=[1, 79, 105, 132, 158, 184] -> C45 71719/187022 (read at rank 0); natural pair witness 12/80
+#    x=(1, 51) u=[1, 154, 205, 257, 308, 359] -> C45 69601/177768 (read at rank 0); natural pair witness 24/155
+# post-run: all module/data hashes and identities re-verified; no bare package name in sys.modules; RESULT TEST
+# PT019-Q067 joint TEST | order=AB | part=FALLBACK | /tmp/g3/PT019-Q040-A02/sample7.out 11 25
+# loaded a49 as pt019cl7.main.a49: lattice, poly45, selector
+# loaded c45 as pt019cl7.main.c45: pairs, q4, q41_layers, rank3, selector, selector7, sub, t7
+FB natural key#11 HNF=((1, 0, 1, -3, -5, -4), (0, 1, 1, 5, 7, 7)) L=12: members=9672; chain sources={'pair': 9672} (natural C45 sub-threshold fallbacks = 0)
+FB constructed key#11: forced pair-step miss on 421 members (every 25-th + equality layer 36): all went through the CL7 chain C45 fallback in this process and passed 7*min>=D; routes={'C45-fallback:read at rank 0': 421}; outputs with an equality row=0; differs from the pair witness on 421; max D=15673046
+#    x=(1, 2) u=[1, 2, 3, 7, 9, 10] -> C45 21/122 (read at rank 0); natural pair witness 1/4
+#    x=(1, 27) u=[1, 27, 28, 132, 184, 185] -> C45 53325/174038 (read at rank 0); natural pair witness 10/29
+#    x=(1, 52) u=[1, 52, 53, 257, 359, 360] -> C45 103309/330044 (read at rank 0); natural pair witness 10/54
+# post-run: all module/data hashes and identities re-verified; no bare package name in sys.modules; RESULT TEST
+# PT019-Q067 joint TEST | order=BA | part=FALLBACK | /tmp/g3/PT019-Q040-A02/sample7.out 12 25
+# loaded c45 as pt019cl7.main.c45: pairs, q4, q41_layers, rank3, selector, selector7, sub, t7
+# loaded a49 as pt019cl7.main.a49: lattice, poly45, selector
+FB natural key#12 HNF=((1, 3, 0, 3, 2, 3), (0, 0, 2, 1, 2, 2)) L=5: members=505; chain sources={'pair': 505} (natural C45 sub-threshold fallbacks = 0)
+FB constructed key#12: forced pair-step miss on 28 members (every 25-th + equality layer 7): all went through the CL7 chain C45 fallback in this process and passed 7*min>=D; routes={'C45-fallback:rank-3': 1, 'C45-fallback:read at rank 0': 27}; outputs with an equality row=0; differs from the pair witness on 28; max D=341522
+#    x=(1, 2) u=[1, 3, 4, 5, 6, 7] -> C45 213/392 (rank-3); natural pair witness 5/11
+#    x=(7, 20) u=[7, 21, 40, 41, 54, 61] -> C45 2177/10408 (read at rank 0); natural pair witness 3/28
+#    x=(11, 20) u=[11, 33, 40, 53, 62, 73] -> C45 3179/3698 (read at rank 0); natural pair witness 2/44
+# post-run: all module/data hashes and identities re-verified; no bare package name in sys.modules; RESULT TEST
+# PT019-Q067 joint TEST | order=AB | part=FALLBACK | /tmp/g3/PT019-Q040-A02/sample7.out 13 25
+# loaded a49 as pt019cl7.main.a49: lattice, poly45, selector
+# loaded c45 as pt019cl7.main.c45: pairs, q4, q41_layers, rank3, selector, selector7, sub, t7
+FB natural key#13 HNF=((1, 1, 3, 3, 4, 5), (0, 4, 5, 6, 7, 7)) L=12: members=19345; chain sources={'pair': 19345} (natural C45 sub-threshold fallbacks = 0)
+FB constructed key#13: forced pair-step miss on 841 members (every 25-th + equality layer 72): all went through the CL7 chain C45 fallback in this process and passed 7*min>=D; routes={'C45-fallback:read at rank 0': 841}; outputs with an equality row=0; differs from the pair witness on 841; max D=21900038
+#    x=(1, 1) u=[1, 5, 8, 9, 11, 12] -> C45 131/436 (read at rank 0); natural pair witness 3/10
+#    x=(1, 26) u=[1, 105, 133, 159, 186, 187] -> C45 88087/247122 (read at rank 0); natural pair witness 19/106
+#    x=(1, 51) u=[1, 205, 258, 309, 361, 362] -> C45 83353/232718 (read at rank 0); natural pair witness 31/206
+# post-run: all module/data hashes and identities re-verified; no bare package name in sys.modules; RESULT TEST
+# PT019-Q067 joint TEST | order=BA | part=FALLBACK | /tmp/g3/PT019-Q040-A02/sample7.out 14 25
+# loaded c45 as pt019cl7.main.c45: pairs, q4, q41_layers, rank3, selector, selector7, sub, t7
+# loaded a49 as pt019cl7.main.a49: lattice, poly45, selector
+FB natural key#14 HNF=((2, 0, -1, 1, 3, 3), (0, 1, 2, 2, 2, 3)) L=6: members=1609; chain sources={'pair': 1609} (natural C45 sub-threshold fallbacks = 0)
+FB constructed key#14: forced pair-step miss on 77 members (every 25-th + equality layer 12): all went through the CL7 chain C45 fallback in this process and passed 7*min>=D; routes={'C45-fallback:rank-3': 1, 'C45-fallback:read at rank 0': 76}; outputs with an equality row=0; differs from the pair witness on 77; max D=340852
+#    x=(1, 3) u=[2, 3, 5, 7, 9, 12] -> C45 433/588 (rank-3); natural pair witness 1/14
+#    x=(1, 28) u=[2, 28, 55, 57, 59, 87] -> C45 1751/18112 (read at rank 0); natural pair witness 5/30
+#    x=(1, 53) u=[2, 53, 105, 107, 109, 162] -> C45 6819/63412 (read at rank 0); natural pair witness 8/55
+# post-run: all module/data hashes and identities re-verified; no bare package name in sys.modules; RESULT TEST
+# PT019-Q067 joint TEST | order=AB | part=FALLBACK | /tmp/g3/PT019-Q040-A02/sample7.out 15 25
+# loaded a49 as pt019cl7.main.a49: lattice, poly45, selector
+# loaded c45 as pt019cl7.main.c45: pairs, q4, q41_layers, rank3, selector, selector7, sub, t7
+FB natural key#15 HNF=((1, 0, 0, 1, 3, 3), (0, 1, 3, 4, 6, 9)) L=12: members=9672; chain sources={'pair': 9672} (natural C45 sub-threshold fallbacks = 0)
+FB constructed key#15: forced pair-step miss on 421 members (every 25-th + equality layer 36): all went through the CL7 chain C45 fallback in this process and passed 7*min>=D; routes={'C45-fallback:read at rank 0': 421}; outputs with an equality row=0; differs from the pair witness on 421; max D=18067522
+#    x=(1, 2) u=[1, 2, 6, 9, 15, 21] -> C45 551/788 (read at rank 0); natural pair witness 3/10
+#    x=(1, 27) u=[1, 27, 81, 109, 165, 246] -> C45 106667/213826 (read at rank 0); natural pair witness 4/28
+#    x=(1, 52) u=[1, 52, 156, 209, 315, 471] -> C45 66467/130596 (read at rank 0); natural pair witness 11/53
+# post-run: all module/data hashes and identities re-verified; no bare package name in sys.modules; RESULT TEST
+# PT019-Q067 joint TEST | order=BA | part=FALLBACK | /tmp/g3/PT019-Q040-A02/sample7.out 16 25
+# loaded c45 as pt019cl7.main.c45: pairs, q4, q41_layers, rank3, selector, selector7, sub, t7
+# loaded a49 as pt019cl7.main.a49: lattice, poly45, selector
+FB natural key#16 HNF=((1, 1, 1, 3, 3, 4), (0, 2, 4, 7, 8, 9)) L=13: members=22745; chain sources={'pair': 22745} (natural C45 sub-threshold fallbacks = 0)
+FB constructed key#16: forced pair-step miss on 1049 members (every 25-th + equality layer 144): all went through the CL7 chain C45 fallback in this process and passed 7*min>=D; routes={'C45-fallback:read at rank 0': 1048, 'C45-fallback:read at rank 2': 1}; outputs with an equality row=0; differs from the pair witness on 1049; max D=31759882
+#    x=(1, 1) u=[1, 3, 5, 10, 11, 13] -> C45 553/1275 (read at rank 2); natural pair witness 1/4
+#    x=(1, 26) u=[1, 53, 105, 185, 211, 238] -> C45 115081/298450 (read at rank 0); natural pair witness 8/54
+#    x=(1, 51) u=[1, 103, 205, 360, 411, 463] -> C45 444051/1131050 (read at rank 0); natural pair witness 16/104
+# post-run: all module/data hashes and identities re-verified; no bare package name in sys.modules; RESULT TEST
+# PT019-Q067 joint TEST | order=AB | part=FALLBACK | /tmp/g3/PT019-Q040-A02/sample7.out 17 25
+# loaded a49 as pt019cl7.main.a49: lattice, poly45, selector
+# loaded c45 as pt019cl7.main.c45: pairs, q4, q41_layers, rank3, selector, selector7, sub, t7
+FB natural key#17 HNF=((1, 1, 3, 2, 3, 2), (0, 2, -3, 2, -2, 3)) L=6: members=160; chain sources={'pair': 160} (natural C45 sub-threshold fallbacks = 0)
+FB constructed key#17: forced pair-step miss on 9 members (every 25-th + equality layer 2): all went through the CL7 chain C45 fallback in this process and passed 7*min>=D; routes={'C45-fallback:read at rank 0': 9}; outputs with an equality row=0; differs from the pair witness on 9; max D=298708
+#    x=(9, 2) u=[9, 13, 21, 22, 23, 24] -> C45 7/285 (read at rank 0); natural pair witness 1/30
+#    x=(41, 10) u=[41, 61, 93, 102, 103, 112] -> C45 9411/11902 (read at rank 0); natural pair witness 1/134
+#    x=(58, 13) u=[58, 84, 135, 142, 148, 155] -> C45 28453/94738 (read at rank 0); natural pair witness 1/193
+# post-run: all module/data hashes and identities re-verified; no bare package name in sys.modules; RESULT TEST
+# PT019-Q067 joint TEST | order=BA | part=FALLBACK | /tmp/g3/PT019-Q040-A02/sample7.out 18 25
+# loaded c45 as pt019cl7.main.c45: pairs, q4, q41_layers, rank3, selector, selector7, sub, t7
+# loaded a49 as pt019cl7.main.a49: lattice, poly45, selector
+FB natural key#18 HNF=((1, 0, -4, -4, -5, -7), (0, 1, 6, 7, 9, 11)) L=18: members=21732; chain sources={'pair': 21732} (natural C45 sub-threshold fallbacks = 0)
+FB constructed key#18: forced pair-step miss on 920 members (every 25-th + equality layer 54): all went through the CL7 chain C45 fallback in this process and passed 7*min>=D; routes={'C45-fallback:read at rank 0': 919, 'C45-fallback:read at rank 2': 1}; outputs with an equality row=0; differs from the pair witness on 920; max D=81604126
+#    x=(1, 2) u=[1, 2, 8, 10, 13, 15] -> C45 296/1689 (read at rank 2); natural pair witness 2/11
+#    x=(1, 27) u=[1, 27, 158, 185, 238, 290] -> C45 168143/401326 (read at rank 0); natural pair witness 7/28
+#    x=(1, 52) u=[1, 52, 308, 360, 463, 565] -> C45 623433/1521526 (read at rank 0); natural pair witness 13/53
+# post-run: all module/data hashes and identities re-verified; no bare package name in sys.modules; RESULT TEST
+# PT019-Q067 joint TEST | order=AB | part=FALLBACK | /tmp/g3/PT019-Q040-A02/sample7.out 19 25
+# loaded a49 as pt019cl7.main.a49: lattice, poly45, selector
+# loaded c45 as pt019cl7.main.c45: pairs, q4, q41_layers, rank3, selector, selector7, sub, t7
+FB natural key#19 HNF=((2, 0, -2, -1, 3, -2), (0, 1, 2, 2, 1, 3)) L=5: members=288; chain sources={'pair': 288} (natural C45 sub-threshold fallbacks = 0)
+FB constructed key#19: forced pair-step miss on 16 members (every 25-th + equality layer 4): all went through the CL7 chain C45 fallback in this process and passed 7*min>=D; routes={'C45-fallback:read at rank 0': 16}; outputs with an equality row=0; differs from the pair witness on 16; max D=217342
+#    x=(1, 3) u=[2, 3, 4, 5, 6, 7] -> C45 27/278 (read at rank 0); natural pair witness 1/9
+#    x=(7, 27) u=[14, 27, 40, 47, 48, 67] -> C45 3665/23054 (read at rank 0); natural pair witness 10/41
+#    x=(11, 31) u=[22, 31, 40, 51, 64, 71] -> C45 279/29566 (read at rank 0); natural pair witness 11/53
+# post-run: all module/data hashes and identities re-verified; no bare package name in sys.modules; RESULT TEST
+# PT019-Q067 joint TEST | order=BA | part=FALLBACK | /tmp/g3/PT019-Q040-A02/sample7.out 20 25
+# loaded c45 as pt019cl7.main.c45: pairs, q4, q41_layers, rank3, selector, selector7, sub, t7
+# loaded a49 as pt019cl7.main.a49: lattice, poly45, selector
+FB natural key#20 HNF=((1, 0, 2, 3, 2, 5), (0, 3, 1, 0, 3, 3)) L=8: members=2152; chain sources={'pair': 2152} (natural C45 sub-threshold fallbacks = 0)
+FB constructed key#20: forced pair-step miss on 99 members (every 25-th + equality layer 12): all went through the CL7 chain C45 fallback in this process and passed 7*min>=D; routes={'C45-fallback:read at rank 0': 99}; outputs with an equality row=0; differs from the pair witness on 99; max D=1941794
+#    x=(2, 1) u=[2, 3, 5, 6, 7, 13] -> C45 31/292 (read at rank 0); natural pair witness 2/8
+#    x=(11, 9) u=[11, 27, 31, 33, 49, 82] -> C45 11943/24050 (read at rank 0); natural pair witness 2/38
+#    x=(16, 13) u=[16, 39, 45, 48, 71, 119] -> C45 8263/12654 (read at rank 0); natural pair witness 2/55
+# post-run: all module/data hashes and identities re-verified; no bare package name in sys.modules; RESULT TEST
+# PT019-Q067 joint TEST | order=AB | part=FALLBACK | /tmp/g3/PT019-Q040-A02/sample7.out 21 25
+# loaded a49 as pt019cl7.main.a49: lattice, poly45, selector
+# loaded c45 as pt019cl7.main.c45: pairs, q4, q41_layers, rank3, selector, selector7, sub, t7
+FB natural key#21 HNF=((1, 0, -3, -1, 0, -3), (0, 1, 2, 2, 2, 3)) L=6: members=1207; chain sources={'pair': 1207} (natural C45 sub-threshold fallbacks = 0)
+FB constructed key#21: forced pair-step miss on 58 members (every 25-th + equality layer 10): all went through the CL7 chain C45 fallback in this process and passed 7*min>=D; routes={'C45-fallback:read at rank 0': 57, 'C45-fallback:read at rank 2': 1}; outputs with an equality row=0; differs from the pair witness on 58; max D=273314
+#    x=(1, 4) u=[1, 4, 5, 7, 8, 9] -> C45 73/236 (read at rank 2); natural pair witness 1/6
+#    x=(1, 29) u=[1, 29, 55, 57, 58, 84] -> C45 7455/17536 (read at rank 0); natural pair witness 7/30
+#    x=(1, 54) u=[1, 54, 105, 107, 108, 159] -> C45 3367/7792 (read at rank 0); natural pair witness 13/55
+# post-run: all module/data hashes and identities re-verified; no bare package name in sys.modules; RESULT TEST
+# PT019-Q067 joint TEST | order=BA | part=FALLBACK | /tmp/g3/PT019-Q040-A02/sample7.out 22 25
+# loaded c45 as pt019cl7.main.c45: pairs, q4, q41_layers, rank3, selector, selector7, sub, t7
+# loaded a49 as pt019cl7.main.a49: lattice, poly45, selector
+FB natural key#22 HNF=((1, 1, 3, 5, 7, 8), (0, 2, 2, 2, 5, 5)) L=13: members=22745; chain sources={'pair': 22745} (natural C45 sub-threshold fallbacks = 0)
+FB constructed key#22: forced pair-step miss on 1049 members (every 25-th + equality layer 144): all went through the CL7 chain C45 fallback in this process and passed 7*min>=D; routes={'C45-fallback:read at rank 0': 1049}; outputs with an equality row=0; differs from the pair witness on 1049; max D=21965834
+#    x=(1, 1) u=[1, 3, 5, 7, 12, 13] -> C45 409/794 (read at rank 0); natural pair witness 5/19
+#    x=(1, 26) u=[1, 53, 55, 57, 137, 138] -> C45 45329/93794 (read at rank 0); natural pair witness 8/54
+#    x=(1, 51) u=[1, 103, 105, 107, 262, 263] -> C45 160869/341794 (read at rank 0); natural pair witness 16/104
+# post-run: all module/data hashes and identities re-verified; no bare package name in sys.modules; RESULT TEST
+# PT019-Q067 joint TEST | order=AB | part=FALLBACK | /tmp/g3/PT019-Q040-A02/sample7.out 23 25
+# loaded a49 as pt019cl7.main.a49: lattice, poly45, selector
+# loaded c45 as pt019cl7.main.c45: pairs, q4, q41_layers, rank3, selector, selector7, sub, t7
+FB natural key#23 HNF=((2, 0, 1, -1, -4, -1), (0, 1, 1, 2, 3, 3)) L=7: members=1649; chain sources={'pair': 1649} (natural C45 sub-threshold fallbacks = 0)
+FB constructed key#23: forced pair-step miss on 85 members (every 25-th + equality layer 20): all went through the CL7 chain C45 fallback in this process and passed 7*min>=D; routes={'C45-fallback:read at rank 0': 85}; outputs with an equality row=0; differs from the pair witness on 85; max D=1013870
+#    x=(1, 4) u=[2, 4, 5, 7, 8, 11] -> C45 377/558 (read at rank 0); natural pair witness 1/6
+#    x=(1, 29) u=[2, 29, 30, 57, 83, 86] -> C45 2303/2966 (read at rank 0); natural pair witness 8/31
+#    x=(1, 54) u=[2, 54, 55, 107, 158, 161] -> C45 104979/136558 (read at rank 0); natural pair witness 13/56
+# post-run: all module/data hashes and identities re-verified; no bare package name in sys.modules; RESULT TEST
+# PT019-Q067 joint TEST | order=BA | part=FALLBACK | /tmp/g3/PT019-Q040-A02/sample7.out 24 25
+# loaded c45 as pt019cl7.main.c45: pairs, q4, q41_layers, rank3, selector, selector7, sub, t7
+# loaded a49 as pt019cl7.main.a49: lattice, poly45, selector
+FB natural key#24 HNF=((1, 0, -2, -1, 0, -2), (0, 1, 3, 3, 3, 6)) L=8: members=4304; chain sources={'pair': 4304} (natural C45 sub-threshold fallbacks = 0)
+FB constructed key#24: forced pair-step miss on 197 members (every 25-th + equality layer 24): all went through the CL7 chain C45 fallback in this process and passed 7*min>=D; routes={'C45-fallback:rank-3': 1, 'C45-fallback:read at rank 0': 196}; outputs with an equality row=0; differs from the pair witness on 197; max D=1777892
+#    x=(1, 2) u=[1, 2, 4, 5, 6, 10] -> C45 51/140 (rank-3); natural pair witness 1/7
+#    x=(1, 27) u=[1, 27, 79, 80, 81, 160] -> C45 11323/22766 (read at rank 0); natural pair witness 4/28
+#    x=(1, 52) u=[1, 52, 154, 155, 156, 310] -> C45 43431/85441 (read at rank 0); natural pair witness 8/53
+# post-run: all module/data hashes and identities re-verified; no bare package name in sys.modules; RESULT TEST
+# PT019-Q067 joint TEST | order=AB | part=FALLBACK | /tmp/g3/PT019-Q040-A02/sample7.out 25 25
+# loaded a49 as pt019cl7.main.a49: lattice, poly45, selector
+# loaded c45 as pt019cl7.main.c45: pairs, q4, q41_layers, rank3, selector, selector7, sub, t7
+FB natural key#25 HNF=((1, 1, 2, 3, 4, 5), (0, 2, 2, 1, 2, 2)) L=7: members=3298; chain sources={'pair': 3298} (natural C45 sub-threshold fallbacks = 0)
+FB constructed key#25: forced pair-step miss on 174 members (every 25-th + equality layer 42): all went through the CL7 chain C45 fallback in this process and passed 7*min>=D; routes={'C45-fallback:read at rank 0': 174}; outputs with an equality row=0; differs from the pair witness on 174; max D=2403194
+#    x=(2, 1) u=[2, 4, 6, 7, 10, 12] -> C45 441/698 (read at rank 0); natural pair witness 3/8
+#    x=(9, 7) u=[9, 23, 32, 34, 50, 59] -> C45 16253/17542 (read at rank 0); natural pair witness 1/41
+#    x=(13, 6) u=[13, 25, 38, 45, 64, 77] -> C45 911/3572 (read at rank 0); natural pair witness 3/51
+# post-run: all module/data hashes and identities re-verified; no bare package name in sys.modules; RESULT TEST
+# PT019-Q067 joint TEST | order=BA | part=FALLBACK | /tmp/g3/PT019-Q040-A02/sample7.out 26 25
+# loaded c45 as pt019cl7.main.c45: pairs, q4, q41_layers, rank3, selector, selector7, sub, t7
+# loaded a49 as pt019cl7.main.a49: lattice, poly45, selector
+FB natural key#26 HNF=((2, 0, -1, -1, -3, -3), (0, 1, 2, 3, 4, 6)) L=9: members=3633; chain sources={'pair': 3633} (natural C45 sub-threshold fallbacks = 0)
+FB constructed key#26: forced pair-step miss on 180 members (every 25-th + equality layer 36): all went through the CL7 chain C45 fallback in this process and passed 7*min>=D; routes={'C45-fallback:read at rank 0': 179, 'C45-fallback:read at rank 1': 1}; outputs with an equality row=0; differs from the pair witness on 180; max D=2281870
+#    x=(1, 3) u=[2, 3, 5, 8, 9, 15] -> C45 5/6 (read at rank 1); natural pair witness 1/7
+#    x=(1, 28) u=[2, 28, 55, 83, 109, 165] -> C45 38187/49808 (read at rank 0); natural pair witness 5/30
+#    x=(1, 53) u=[2, 53, 105, 158, 209, 315] -> C45 69367/90854 (read at rank 0); natural pair witness 6/55
+# post-run: all module/data hashes and identities re-verified; no bare package name in sys.modules; RESULT TEST
+# PT019-Q067 joint TEST | order=AB | part=FALLBACK | /tmp/g3/PT019-Q040-A02/sample7.out 27 25
+# loaded a49 as pt019cl7.main.a49: lattice, poly45, selector
+# loaded c45 as pt019cl7.main.c45: pairs, q4, q41_layers, rank3, selector, selector7, sub, t7
+FB natural key#27 HNF=((2, 0, 2, 3, 4, 5), (0, 1, 1, 1, 1, 2)) L=7: members=2199; chain sources={'pair': 2199} (natural C45 sub-threshold fallbacks = 0)
+FB constructed key#27: forced pair-step miss on 114 members (every 25-th + equality layer 28): all went through the CL7 chain C45 fallback in this process and passed 7*min>=D; routes={'C45-fallback:rank-3': 1, 'C45-fallback:read at rank 0': 113}; outputs with an equality row=0; differs from the pair witness on 114; max D=369376
+#    x=(1, 3) u=[2, 3, 5, 6, 7, 11] -> C45 187/244 (read at rank 0); natural pair witness 2/8
+#    x=(1, 28) u=[2, 28, 30, 31, 32, 61] -> C45 1765/7394 (read at rank 0); natural pair witness 5/33
+#    x=(1, 53) u=[2, 53, 55, 56, 57, 111] -> C45 4557/6136 (read at rank 0); natural pair witness 9/58
+# post-run: all module/data hashes and identities re-verified; no bare package name in sys.modules; RESULT TEST
+# PT019-Q067 joint TEST | order=BA | part=FALLBACK | /tmp/g3/PT019-Q040-A02/sample7.out 28 25
+# loaded c45 as pt019cl7.main.c45: pairs, q4, q41_layers, rank3, selector, selector7, sub, t7
+# loaded a49 as pt019cl7.main.a49: lattice, poly45, selector
+FB natural key#28 HNF=((1, 3, 0, 1, -1, 1), (0, 0, 1, 1, 2, 2)) L=3: members=306; chain sources={'pair': 306} (natural C45 sub-threshold fallbacks = 0)
+FB constructed key#28: forced pair-step miss on 20 members (every 25-th + equality layer 8): all went through the CL7 chain C45 fallback in this process and passed 7*min>=D; routes={'C45-fallback:rank-3': 10, 'C45-fallback:read at rank 0': 8, 'C45-fallback:read at rank 2': 2}; outputs with an equality row=0; differs from the pair witness on 20; max D=58562
+#    x=(1, 4) u=[1, 3, 4, 5, 7, 9] -> C45 271/504 (rank-3); natural pair witness 1/6
+#    x=(1, 29) u=[1, 3, 29, 30, 57, 59] -> C45 3089/16962 (read at rank 0); natural pair witness 1/4
+#    x=(1, 54) u=[1, 3, 54, 55, 107, 109] -> C45 10067/58562 (read at rank 0); natural pair witness 1/4
+# post-run: all module/data hashes and identities re-verified; no bare package name in sys.modules; RESULT TEST
+# PT019-Q067 joint TEST | order=AB | part=FALLBACK | /tmp/g3/PT019-Q040-A02/sample7.out 29 25
+# loaded a49 as pt019cl7.main.a49: lattice, poly45, selector
+# loaded c45 as pt019cl7.main.c45: pairs, q4, q41_layers, rank3, selector, selector7, sub, t7
+FB natural key#29 HNF=((1, 0, 0, -2, -1, -3), (0, 1, 2, 4, 5, 9)) L=12: members=9672; chain sources={'pair': 9672} (natural C45 sub-threshold fallbacks = 0)
+FB constructed key#29: forced pair-step miss on 421 members (every 25-th + equality layer 36): all went through the CL7 chain C45 fallback in this process and passed 7*min>=D; routes={'C45-fallback:read at rank 0': 421}; outputs with an equality row=0; differs from the pair witness on 421; max D=13493086
+#    x=(1, 2) u=[1, 2, 4, 6, 9, 15] -> C45 151/242 (read at rank 0); natural pair witness 1/7
+#    x=(1, 27) u=[1, 27, 54, 106, 134, 240] -> C45 16325/45219 (read at rank 0); natural pair witness 4/28
+#    x=(1, 52) u=[1, 52, 104, 206, 259, 465] -> C45 244627/678526 (read at rank 0); natural pair witness 11/53
+# post-run: all module/data hashes and identities re-verified; no bare package name in sys.modules; RESULT TEST
+# PT019-Q067 joint TEST | order=BA | part=FALLBACK | /tmp/g3/PT019-Q040-A02/sample7.out 30 25
+# loaded c45 as pt019cl7.main.c45: pairs, q4, q41_layers, rank3, selector, selector7, sub, t7
+# loaded a49 as pt019cl7.main.a49: lattice, poly45, selector
+FB natural key#30 HNF=((1, 0, 1, 2, 3, 3), (0, 3, 1, 1, 3, 6)) L=9: members=908; chain sources={'pair': 908} (natural C45 sub-threshold fallbacks = 0)
+FB constructed key#30: forced pair-step miss on 44 members (every 25-th + equality layer 8): all went through the CL7 chain C45 fallback in this process and passed 7*min>=D; routes={'C45-fallback:read at rank 0': 44}; outputs with an equality row=0; differs from the pair witness on 44; max D=1074800
+#    x=(5, 2) u=[5, 6, 7, 12, 21, 27] -> C45 87/1424 (read at rank 0); natural pair witness 4/11
+#    x=(23, 9) u=[23, 27, 32, 55, 96, 123] -> C45 397/29652 (read at rank 0); natural pair witness 4/50
+#    x=(31, 15) u=[31, 45, 46, 77, 138, 183] -> C45 4739/63564 (read at rank 0); natural pair witness 14/76
+# post-run: all module/data hashes and identities re-verified; no bare package name in sys.modules; RESULT TEST
+# PT019-Q067 joint TEST | order=AB | part=FALLBACK | /tmp/g3/PT019-Q040-A02/sample7.out 31 25
+# loaded a49 as pt019cl7.main.a49: lattice, poly45, selector
+# loaded c45 as pt019cl7.main.c45: pairs, q4, q41_layers, rank3, selector, selector7, sub, t7
+FB natural key#31 HNF=((1, 1, 2, 3, 3, 5), (0, 2, 3, 3, 6, 9)) L=14: members=26349; chain sources={'pair': 26349} (natural C45 sub-threshold fallbacks = 0)
+FB constructed key#31: forced pair-step miss on 1136 members (every 25-th + equality layer 84): all went through the CL7 chain C45 fallback in this process and passed 7*min>=D; routes={'C45-fallback:read at rank 0': 1136}; outputs with an equality row=0; differs from the pair witness on 1136; max D=23044310
+#    x=(1, 1) u=[1, 3, 5, 6, 9, 14] -> C45 41/87 (read at rank 0); natural pair witness 1/4
+#    x=(1, 26) u=[1, 53, 80, 81, 159, 239] -> C45 64607/196346 (read at rank 0); natural pair witness 9/54
+#    x=(1, 51) u=[1, 103, 155, 156, 309, 464] -> C45 120043/369748 (read at rank 0); natural pair witness 17/104
+# post-run: all module/data hashes and identities re-verified; no bare package name in sys.modules; RESULT TEST
+# PT019-Q067 joint TEST | order=BA | part=FALLBACK | /tmp/g3/PT019-Q040-A02/sample7.out 32 25
+# loaded c45 as pt019cl7.main.c45: pairs, q4, q41_layers, rank3, selector, selector7, sub, t7
+# loaded a49 as pt019cl7.main.a49: lattice, poly45, selector
+FB natural key#32 HNF=((1, 0, -2, -3, -1, -3), (0, 1, 3, 4, 3, 6)) L=9: members=1817; chain sources={'pair': 1817} (natural C45 sub-threshold fallbacks = 0)
+FB constructed key#32: forced pair-step miss on 90 members (every 25-th + equality layer 18): all went through the CL7 chain C45 fallback in this process and passed 7*min>=D; routes={'C45-fallback:read at rank 0': 90}; outputs with an equality row=0; differs from the pair witness on 90; max D=1167358
+#    x=(2, 3) u=[2, 3, 5, 6, 7, 12] -> C45 59/534 (read at rank 0); natural pair witness 1/9
+#    x=(9, 16) u=[9, 16, 30, 37, 39, 69] -> C45 4207/8888 (read at rank 0); natural pair witness 1/25
+#    x=(13, 19) u=[13, 19, 31, 37, 44, 75] -> C45 14913/20842 (read at rank 0); natural pair witness 14/32
+# post-run: all module/data hashes and identities re-verified; no bare package name in sys.modules; RESULT TEST
+# PT019-Q067 joint TEST | order=AB | part=FALLBACK | /tmp/g3/PT019-Q040-A02/sample7.out 33 25
+# loaded a49 as pt019cl7.main.a49: lattice, poly45, selector
+# loaded c45 as pt019cl7.main.c45: pairs, q4, q41_layers, rank3, selector, selector7, sub, t7
+FB natural key#33 HNF=((1, 0, 1, 2, 2, 2), (0, 1, 1, 2, 3, 4)) L=6: members=2415; chain sources={'pair': 2415} (natural C45 sub-threshold fallbacks = 0)
+FB constructed key#33: forced pair-step miss on 115 members (every 25-th + equality layer 18): all went through the CL7 chain C45 fallback in this process and passed 7*min>=D; routes={'C45-fallback:rank-3': 1, 'C45-fallback:read at rank 0': 114}; outputs with an equality row=0; differs from the pair witness on 115; max D=978278
+#    x=(1, 2) u=[1, 2, 3, 6, 8, 10] -> C45 81/140 (rank-3); natural pair witness 1/7
+#    x=(1, 27) u=[1, 27, 28, 56, 83, 110] -> C45 23059/47278 (read at rank 0); natural pair witness 6/29
+#    x=(1, 52) u=[1, 52, 53, 106, 158, 210] -> C45 19954/42907 (read at rank 0); natural pair witness 11/54
+# post-run: all module/data hashes and identities re-verified; no bare package name in sys.modules; RESULT TEST
+# PT019-Q067 joint TEST | order=BA | part=FALLBACK | /tmp/g3/PT019-Q040-A02/sample7.out 34 25
+# loaded c45 as pt019cl7.main.c45: pairs, q4, q41_layers, rank3, selector, selector7, sub, t7
+# loaded a49 as pt019cl7.main.a49: lattice, poly45, selector
+FB natural key#34 HNF=((1, 1, 3, 4, 4, 6), (0, 2, 4, 5, 6, 10)) L=16: members=34341; chain sources={'pair': 34341} (natural C45 sub-threshold fallbacks = 0)
+FB constructed key#34: forced pair-step miss on 1465 members (every 25-th + equality layer 96): all went through the CL7 chain C45 fallback in this process and passed 7*min>=D; routes={'C45-fallback:read at rank 0': 1465}; outputs with an equality row=0; differs from the pair witness on 1465; max D=39245222
+#    x=(1, 1) u=[1, 3, 7, 9, 10, 16] -> C45 235/496 (read at rank 0); natural pair witness 3/17
+#    x=(1, 26) u=[1, 53, 107, 134, 160, 266] -> C45 50755/85714 (read at rank 0); natural pair witness 8/54
+#    x=(1, 51) u=[1, 103, 207, 259, 310, 516] -> C45 71945/120724 (read at rank 0); natural pair witness 15/104
+# post-run: all module/data hashes and identities re-verified; no bare package name in sys.modules; RESULT TEST
+# PT019-Q067 joint TEST | order=AB | part=FALLBACK | /tmp/g3/PT019-Q040-A02/sample7.out 35 25
+# loaded a49 as pt019cl7.main.a49: lattice, poly45, selector
+# loaded c45 as pt019cl7.main.c45: pairs, q4, q41_layers, rank3, selector, selector7, sub, t7
+FB natural key#35 HNF=((1, 0, 0, 1, 2, 3), (0, 1, 3, 3, 5, 6)) L=9: members=5451; chain sources={'pair': 5451} (natural C45 sub-threshold fallbacks = 0)
+FB constructed key#35: forced pair-step miss on 269 members (every 25-th + equality layer 54): all went through the CL7 chain C45 fallback in this process and passed 7*min>=D; routes={'C45-fallback:read at rank 0': 269}; outputs with an equality row=0; differs from the pair witness on 269; max D=5678382
+#    x=(1, 2) u=[1, 2, 6, 7, 12, 15] -> C45 23/102 (read at rank 0); natural pair witness 3/8
+#    x=(1, 27) u=[1, 27, 81, 82, 137, 165] -> C45 33031/120018 (read at rank 0); natural pair witness 4/28
+#    x=(1, 52) u=[1, 52, 156, 157, 262, 315] -> C45 121855/439118 (read at rank 0); natural pair witness 8/53
+# post-run: all module/data hashes and identities re-verified; no bare package name in sys.modules; RESULT TEST
+# PT019-Q067 joint TEST | order=BA | part=FALLBACK | /tmp/g3/PT019-Q040-A02/sample7.out 36 25
+# loaded c45 as pt019cl7.main.c45: pairs, q4, q41_layers, rank3, selector, selector7, sub, t7
+# loaded a49 as pt019cl7.main.a49: lattice, poly45, selector
+FB natural key#36 HNF=((1, 0, 3, 0, 2, 3), (0, 1, 0, 3, 4, 6)) L=9: members=2726; chain sources={'pair': 2726} (natural C45 sub-threshold fallbacks = 0)
+FB constructed key#36: forced pair-step miss on 132 members (every 25-th + equality layer 26): all went through the CL7 chain C45 fallback in this process and passed 7*min>=D; routes={'C45-fallback:read at rank 0': 132}; outputs with an equality row=0; differs from the pair witness on 132; max D=3053406
+#    x=(1, 2) u=[1, 2, 3, 6, 10, 15] -> C45 179/750 (read at rank 0); natural pair witness 1/4
+#    x=(7, 10) u=[7, 10, 21, 30, 54, 81] -> C45 17207/21934 (read at rank 0); natural pair witness 1/17
+#    x=(9, 20) u=[9, 20, 27, 60, 98, 147] -> C45 30593/72046 (read at rank 0); natural pair witness 4/29
+# post-run: all module/data hashes and identities re-verified; no bare package name in sys.modules; RESULT TEST
+# PT019-Q067 joint TEST | order=AB | part=FALLBACK | /tmp/g3/PT019-Q040-A02/sample7.out 37 25
+# loaded a49 as pt019cl7.main.a49: lattice, poly45, selector
+# loaded c45 as pt019cl7.main.c45: pairs, q4, q41_layers, rank3, selector, selector7, sub, t7
+FB natural key#37 HNF=((1, 2, 0, -1, -3, -3), (0, 0, 3, 4, 5, 6)) L=9: members=3633; chain sources={'pair': 3633} (natural C45 sub-threshold fallbacks = 0)
+FB constructed key#37: forced pair-step miss on 180 members (every 25-th + equality layer 36): all went through the CL7 chain C45 fallback in this process and passed 7*min>=D; routes={'C45-fallback:read at rank 0': 180}; outputs with an equality row=0; differs from the pair witness on 180; max D=3025696
+#    x=(1, 3) u=[1, 2, 9, 11, 12, 15] -> C45 43/144 (read at rank 0); natural pair witness 3/10
+#    x=(1, 28) u=[1, 2, 84, 111, 137, 165] -> C45 3619/16344 (read at rank 0); natural pair witness 14/85
+#    x=(1, 53) u=[1, 2, 159, 211, 262, 315] -> C45 54727/237676 (read at rank 0); natural pair witness 23/160
+# post-run: all module/data hashes and identities re-verified; no bare package name in sys.modules; RESULT TEST
+# PT019-Q067 joint TEST | order=BA | part=FALLBACK | /tmp/g3/PT019-Q040-A02/sample7.out 38 25
+# loaded c45 as pt019cl7.main.c45: pairs, q4, q41_layers, rank3, selector, selector7, sub, t7
+# loaded a49 as pt019cl7.main.a49: lattice, poly45, selector
+FB natural key#38 HNF=((1, 0, 1, 0, 3, 3), (0, 1, 1, 3, 5, 6)) L=9: members=5451; chain sources={'pair': 5451} (natural C45 sub-threshold fallbacks = 0)
+FB constructed key#38: forced pair-step miss on 269 members (every 25-th + equality layer 54): all went through the CL7 chain C45 fallback in this process and passed 7*min>=D; routes={'C45-fallback:read at rank 0': 269}; outputs with an equality row=0; differs from the pair witness on 269; max D=1278786
+#    x=(1, 2) u=[1, 2, 3, 6, 13, 15] -> C45 127/222 (read at rank 0); natural pair witness 1/4
+#    x=(1, 27) u=[1, 27, 28, 81, 138, 165] -> C45 12281/27172 (read at rank 0); natural pair witness 7/29
+#    x=(1, 52) u=[1, 52, 53, 156, 263, 315] -> C45 23062/49561 (read at rank 0); natural pair witness 11/54
+# post-run: all module/data hashes and identities re-verified; no bare package name in sys.modules; RESULT TEST
+# PT019-Q067 joint TEST | order=AB | part=FALLBACK | /tmp/g3/PT019-Q040-A02/sample7.out 39 25
+# loaded a49 as pt019cl7.main.a49: lattice, poly45, selector
+# loaded c45 as pt019cl7.main.c45: pairs, q4, q41_layers, rank3, selector, selector7, sub, t7
+FB natural key#39 HNF=((1, 2, 0, 5, 9, 12), (0, 0, 1, 1, 4, 5)) L=17: members=12941; chain sources={'pair': 12941} (natural C45 sub-threshold fallbacks = 0)
+FB constructed key#39: forced pair-step miss on 581 members (every 25-th + equality layer 64): all went through the CL7 chain C45 fallback in this process and passed 7*min>=D; routes={'C45-fallback:read at rank 0': 581}; outputs with an equality row=0; differs from the pair witness on 581; max D=23024574
+#    x=(1, 3) u=[1, 2, 3, 8, 21, 27] -> C45 43/208 (read at rank 0); natural pair witness 6/22
+#    x=(1, 28) u=[1, 2, 28, 33, 121, 152] -> C45 18005/79246 (read at rank 0); natural pair witness 9/29
+#    x=(1, 53) u=[1, 2, 53, 58, 221, 277] -> C45 30695/131748 (read at rank 0); natural pair witness 1/3
+# post-run: all module/data hashes and identities re-verified; no bare package name in sys.modules; RESULT TEST
+# PT019-Q067 joint TEST | order=BA | part=FALLBACK | /tmp/g3/PT019-Q040-A02/sample7.out 40 25
+# loaded c45 as pt019cl7.main.c45: pairs, q4, q41_layers, rank3, selector, selector7, sub, t7
+# loaded a49 as pt019cl7.main.a49: lattice, poly45, selector
+FB natural key#40 HNF=((3, 0, 0, -3, 1, 3), (0, 1, 2, 3, 2, 2)) L=6: members=240; chain sources={'pair': 240} (natural C45 sub-threshold fallbacks = 0)
+FB constructed key#40: forced pair-step miss on 12 members (every 25-th + equality layer 2): all went through the CL7 chain C45 fallback in this process and passed 7*min>=D; routes={'C45-fallback:read at rank 0': 12}; outputs with an equality row=0; differs from the pair witness on 12; max D=219568
+#    x=(2, 7) u=[6, 7, 14, 15, 16, 20] -> C45 267/1162 (read at rank 0); natural pair witness 3/13
+#    x=(9, 34) u=[27, 34, 68, 75, 77, 95] -> C45 3115/6772 (read at rank 0); natural pair witness 3/61
+#    x=(13, 45) u=[39, 45, 90, 96, 103, 129] -> C45 33827/48112 (read at rank 0); natural pair witness 3/84
+# post-run: all module/data hashes and identities re-verified; no bare package name in sys.modules; RESULT TEST

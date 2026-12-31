@@ -1,0 +1,22 @@
+interval maximum counts 3 2 [2]
+interval maximum counts 3 3 [6, 2]
+interval maximum counts 3 4 [18, 6, 2]
+interval maximum counts 3 5 [54, 18, 6, 2]
+interval maximum counts 5 3 [20, 4]
+interval maximum counts 5 4 [100, 20, 4]
+interval maximum counts 7 3 [42, 6]
+family m, old heights all blocked, old weight, r=2 wins, unit-grid wins, max row, witness minimum 27 [3, 9] 8 18 72 12 1/28
+family m, old heights all blocked, old weight, r=2 wins, unit-grid wins, max row, witness minimum 81 [3, 9, 27] 26 54 648 54 1/82
+family m, old heights all blocked, old weight, r=2 wins, unit-grid wins, max row, witness minimum 243 [3, 9, 27, 81] 82 162 6156 162 1/244
+exact tie; zero tag works 2 4
+exact tie; zero tag works 3 9
+exact tie; zero tag works 5 25
+exact tie; zero tag works 7 49
+binary exception v,t,g,levels,capacity,target 154 800 2 [3, 4, 5, 6, 7] 10 8
+alternative scale 270000 27000 90001/2430000 89977/2430000
+general capacity m, q, D, phi(m), gcd cases 35 7 5 24 2
+general capacity m, q, D, phi(m), gcd cases 72 12 6 24 10
+general capacity m, q, D, phi(m), gcd cases 105 15 7 48 6
+general capacity m, q, D, phi(m), gcd cases 64 8 8 32 5
+general capacity m, q, D, phi(m), gcd cases 90 15 6 24 10
+composite m, H, E debits, wins by r, first win 35 29 [3, 3, 24, 24, 0] [11, 11, 11, 12] (1, 1)

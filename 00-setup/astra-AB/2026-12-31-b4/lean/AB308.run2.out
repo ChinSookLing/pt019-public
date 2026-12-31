@@ -1,0 +1,19 @@
+AB308.lean:19:2: error: too many variable names provided at alternative 'one', #3 provided, but #2 expected
+AB308.lean:20:19: error: application type mismatch
+  gap b
+argument
+  b
+has type
+  Pass P Q u a : Prop
+but is expected to have type
+  Nat : Type
+AB308.lean:21:19: error: unknown identifier 'h'
+AB308.lean:23:2: error: too many variable names provided at alternative 'more', #6 provided, but #5 expected
+AB308.lean:24:19: error: application type mismatch
+  gap z
+argument
+  z
+has type
+  Chain P Q u a : Prop
+but is expected to have type
+  Nat : Type

@@ -1,0 +1,20 @@
+(1) H(N)=(N(N-1)/2)^(N-2): {2: 1, 3: 3, 4: 36, 5: 1000, 6: 50625, 7: 4084101, 8: 481890304}; matches text: True; uniform Q=N(N-1): {4: 144, 5: 8000, 6: 810000} (text 144, 8000, 810000: True)
+(3) (1,2,37) Q=6: x,y=0,1 U=[1, 2, 0] j=0 P=38 R=1 V=[37, 74, -37] C=[2, 1]; child 1/3 folds [1, 1] (3*F>=3: True); c=13 A=38 D=111 parent folds [38, 35, 37] min 4F-D=29
+(4) X small: N=8 gcd(W)=1 M>box=True (box 481890304) x,y=1,5 b=4 j=2 child rows 6 all<M True raw child C [5, 9, 18, 3, 2, 1] == listed (author column = raw C of outermost step) True; gcd(C)=1
+(4) X uniform: N=8 gcd(W)=1 M>box=True (box 30840979456) x,y=1,5 b=4 j=2 child rows 6 all<M True raw child C [5, 9, 18, 3, 2, 1] == listed (author column = raw C of outermost step) True; gcd(C)=1
+(4) M7 small: N=7 gcd(W)=1 M>box=True (box 4084101) x,y=1,8 b=7 j=2 child rows 5 all<M True raw child C [15, 30, 40, 85, 55] == listed (author column = raw C of outermost step) True; gcd(C)=5
+(4) M7 uniform: N=7 gcd(W)=1 M>box=True (box 130691232) x,y=1,8 b=7 j=2 child rows 5 all<M True raw child C [15, 30, 40, 85, 55] == listed (author column = raw C of outermost step) True; gcd(C)=5
+(4) M8 small: N=8 gcd(W)=1 M>box=True (box 481890304) x,y=1,8 b=7 j=5 child rows 6 all<M True raw child C [33, 243, 66, 126, 168, 39] == listed (author column = raw C of outermost step) True; gcd(C)=3
+(4) M8 uniform: N=8 gcd(W)=1 M>box=True (box 30840979456) x,y=1,8 b=7 j=5 child rows 6 all<M True raw child C [33, 243, 66, 126, 168, 39] == listed (author column = raw C of outermost step) True; gcd(C)=3
+(4) Neon9 small: N=9 gcd(W)=1 M>box=False (box 78364164096) x,y=1,10 b=9 j=6 child rows 7 all<M True raw child C [5, 10, 19, 8, 21, 33, 11] == listed (author column = raw C of outermost step) True; gcd(C)=1
+(4) Neon9 uniform: N=9 gcd(W)=1 M>box=False (box 10030613004288) x,y=1,10 b=9 j=6 child rows 7 all<M True raw child C [5, 10, 19, 8, 21, 33, 11] == listed (author column = raw C of outermost step) True; gcd(C)=1
+(4) Puck10 small: N=10 gcd(W)=1 M>box=False (box 16815125390625) x,y=1,11 b=10 j=7 child rows 8 all<M True raw child C [7, 14, 9, 16, 72, 65, 39, 13] == listed (author column = raw C of outermost step) True; gcd(C)=1
+(4) Puck10 uniform: N=10 gcd(W)=1 M>box=False (box 4304672100000000) x,y=1,11 b=10 j=7 child rows 8 all<M True raw child C [7, 14, 9, 16, 72, 65, 39, 13] == listed (author column = raw C of outermost step) True; gcd(C)=1
+(5) N=4, all ordered tables in [1,36]^3: 46656; endpoint-time exists vs exact interval-complement safe set nonempty: mismatches 0; tables with no safe time 0 (equivalence vacuous here since all pass)
+(5b) threshold 1/5, 3 rows, sorted tables in [1,24]: 2600; safe set empty for 0; endpoint vs interval mismatches 0
+(5b) threshold 1/6, 3 rows, sorted tables in [1,20]: 1540; safe set empty for 0; endpoint vs interval mismatches 0
+(5b) threshold 1/4, 4 rows, sorted tables in [1,14]: 2380; safe set empty for 28; endpoint vs interval mismatches 0
+(5b) threshold 1/5, 4 rows, sorted tables in [1,10]: 715; safe set empty for 0; endpoint vs interval mismatches 0
+(6) N=2 box [1,1]^1: 1 ordered tables, all have a D3 time (interval method + endpoint): True
+(6) N=3 box [1,3]^2: 9 ordered tables, all have a D3 time (interval method + endpoint): True
+(6) N=4 box [1,36]^3: 46656 ordered tables = 36^3 True; all have a safe time: True

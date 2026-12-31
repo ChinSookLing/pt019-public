@@ -1,0 +1,15 @@
+{
+ "args": [
+  "D",
+  "xs0chain",
+  "55"
+ ],
+ "cfg": "v6",
+ "counts": {
+  "lr7bind6.lr7_read": 1,
+  "lr7ip.solve": 1,
+  "lr7ip.solve status OK": 1
+ },
+ "exit": null,
+ "script": "q218/test218.py"
+}

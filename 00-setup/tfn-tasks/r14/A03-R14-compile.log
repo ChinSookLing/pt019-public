@@ -1,0 +1,82 @@
+TFN_Spec_v02 ok
+GridAux ok
+Run2 ok
+ShortTrig ok
+ShortAvg ok
+ShortCoef ok
+ShortForb ok
+ShortRatio ok
+ShortTwo ok
+ShortRank ok
+ShortDUp ok
+ShortFib ok
+ShortFib.lean:233:6: warning: '(rw [← Finset.sum_sdiff (Finset.inter_subset_left : T ∩ L ⊆ T), Finset.sdiff_inter_self_left,
+    add_comm])' tactic does nothing
+note: this linter can be disabled with `set_option linter.unusedTactic false`
+ShortFib.lean:233:6: warning: this tactic is never executed
+note: this linter can be disabled with `set_option linter.unreachableTactic false`
+'PT019Spec.R8Short.moment' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PT019Spec.R8Short.fibre' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PT019Spec.R8Short.zcount' depends on axioms: [propext, Classical.choice, Quot.sound]
+ShortZ ok
+ShortZ.lean:87:8: warning: 'rfl' tactic does nothing
+note: this linter can be disabled with `set_option linter.unusedTactic false`
+ShortZ.lean:91:8: warning: 'rfl' tactic does nothing
+note: this linter can be disabled with `set_option linter.unusedTactic false`
+ShortZ.lean:95:8: warning: 'rfl' tactic does nothing
+note: this linter can be disabled with `set_option linter.unusedTactic false`
+ShortZ.lean:87:8: warning: this tactic is never executed
+note: this linter can be disabled with `set_option linter.unreachableTactic false`
+ShortZ.lean:91:8: warning: this tactic is never executed
+note: this linter can be disabled with `set_option linter.unreachableTactic false`
+ShortZ.lean:95:8: warning: this tactic is never executed
+note: this linter can be disabled with `set_option linter.unreachableTactic false`
+ShortZ.lean:343:6: warning: 'exact le_trans (le_of_eq (LinearEquiv.ofInjective f hf).finrank_eq) (Submodule.finrank_le _)' tactic does nothing
+note: this linter can be disabled with `set_option linter.unusedTactic false`
+ShortZ.lean:343:6: warning: this tactic is never executed
+note: this linter can be disabled with `set_option linter.unreachableTactic false`
+ShortZ.lean:348:6: warning: 'rw [Module.finrank_pi, Fintype.card_coe]' tactic does nothing
+note: this linter can be disabled with `set_option linter.unusedTactic false`
+ShortZ.lean:349:6: warning: 'simp' tactic does nothing
+note: this linter can be disabled with `set_option linter.unusedTactic false`
+ShortZ.lean:348:6: warning: this tactic is never executed
+note: this linter can be disabled with `set_option linter.unreachableTactic false`
+ShortZ.lean:349:6: warning: this tactic is never executed
+note: this linter can be disabled with `set_option linter.unreachableTactic false`
+'PT019Spec.R8Short.zenergy' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PT019Spec.R8Short.pairs_fs' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PT019Spec.R8Short.red_exists' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PT019Spec.R8Short.zH_lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PT019Spec.R8Short.zLow' depends on axioms: [propext, Classical.choice, Quot.sound]
+ShortCert ok
+ShortCert.lean:69:8: warning: 'exact Int.natCast_natAbs (x k)' tactic does nothing
+note: this linter can be disabled with `set_option linter.unusedTactic false`
+ShortCert.lean:69:8: warning: this tactic is never executed
+note: this linter can be disabled with `set_option linter.unreachableTactic false`
+ShortCert.lean:86:10: warning: '(rw [Int.cast_natCast]; exact h0)' tactic does nothing
+note: this linter can be disabled with `set_option linter.unusedTactic false`
+ShortCert.lean:86:10: warning: this tactic is never executed
+note: this linter can be disabled with `set_option linter.unreachableTactic false`
+ShortCert.lean:234:6: warning: 'exact le_trans (le_of_eq (LinearEquiv.ofInjective f hf).finrank_eq) (Submodule.finrank_le _)' tactic does nothing
+note: this linter can be disabled with `set_option linter.unusedTactic false`
+ShortCert.lean:234:6: warning: this tactic is never executed
+note: this linter can be disabled with `set_option linter.unreachableTactic false`
+ShortCert.lean:239:6: warning: 'rw [Module.finrank_pi, Fintype.card_coe]' tactic does nothing
+note: this linter can be disabled with `set_option linter.unusedTactic false`
+ShortCert.lean:240:6: warning: 'simp' tactic does nothing
+note: this linter can be disabled with `set_option linter.unusedTactic false`
+ShortCert.lean:239:6: warning: this tactic is never executed
+note: this linter can be disabled with `set_option linter.unreachableTactic false`
+ShortCert.lean:240:6: warning: this tactic is never executed
+note: this linter can be disabled with `set_option linter.unreachableTactic false`
+'PT019Spec.R8Short.twoBasis_card' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PT019Spec.R8Short.par_int' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PT019Spec.R8Short.certExists' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PT019Spec.R8Short.dUp' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PT019Spec.R8Short.thmA_Z' depends on axioms: [propext, Classical.choice, Quot.sound]
+ShortA ok
+'PT019Spec.R8Short.thmA' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+real	2m39.004s
+user	1m28.184s
+sys	0m13.646s

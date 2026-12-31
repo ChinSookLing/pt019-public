@@ -1,0 +1,9 @@
+06:17:14 P1 r109 seven
+06:19:31 P1 done
+06:19:31 P2 r109 long
+06:20:21 P2 done
+06:20:21 P3 r111 chain/edge/stress
+06:28:41 P3 done
+06:28:41 P3b w6
+06:28:49 P4 r111 long + c45
+06:32:47 ALLDONE

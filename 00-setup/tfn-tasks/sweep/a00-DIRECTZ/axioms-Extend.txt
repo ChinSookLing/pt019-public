@@ -1,0 +1,5 @@
+'Direct.forced_count' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Direct.land' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Direct.missing_landing' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Direct.ninety_word' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Direct.ninety_speed' depends on axioms: [propext, Classical.choice, Quot.sound]

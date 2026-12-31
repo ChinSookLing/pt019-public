@@ -1,0 +1,32 @@
+PASS exact interval certificates and reader tests
+Lean (version 4.16.0, aarch64-unknown-linux-gnu, commit 128a1e6b0a82, Release)
+PASS Chain
+PASS Z
+PASS Rank
+PASS Slot
+PASS Tick
+PASS Count
+PASS Capacity
+PASS Window
+PASS Ledger
+PASS Back
+PASS Owners
+PASS Pair
+PASS Origin
+PASS Residue
+PASS Sample
+PASS Cover
+PASS Steps
+PASS Cascade
+PASS Small
+PASS Main
+PASS Orbit
+PASS Triple
+PASS Wide
+PASS Lift
+PASS Middle
+PASS PrimeWindow
+PASS Simultaneous
+PASS NewPart
+Replay OK, unrestricted WHY remains OPEN.
+done

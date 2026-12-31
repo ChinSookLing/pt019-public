@@ -1,0 +1,484 @@
+# input_tag	function	args	count	bound	ok
+fib n=900	poly45.egcd	ab_bits=625 b_bits=623	897	1248	1
+fib n=900	polygons	S=27 D=301 Pi=1680	T=227 N5=12	T<=1933 N5<=1570 S<=51 LB=1	1
+fib n=900	rule	ab_bits=625	scanned_headers=2	-	1
+fib n=910	poly45.egcd	ab_bits=632 b_bits=630	907	1262	1
+fib n=910	polygons	S=27 D=301 Pi=1680	T=227 N5=12	T<=1933 N5<=1570 S<=51 LB=1	1
+fib n=910	rule	ab_bits=632	scanned_headers=2	-	1
+fib n=920	poly45.egcd	ab_bits=639 b_bits=637	916	1276	1
+fib n=920	polygons	S=27 D=301 Pi=1680	T=227 N5=12	T<=1933 N5<=1570 S<=51 LB=1	1
+fib n=920	rule	ab_bits=639	scanned_headers=2	-	1
+fib n=930	poly45.egcd	ab_bits=646 b_bits=644	926	1290	1
+fib n=930	polygons	S=27 D=301 Pi=1680	T=227 N5=12	T<=1933 N5<=1570 S<=51 LB=1	1
+fib n=930	rule	ab_bits=646	scanned_headers=2	-	1
+fib n=940	poly45.egcd	ab_bits=653 b_bits=651	937	1304	1
+fib n=940	polygons	S=27 D=301 Pi=1680	T=227 N5=12	T<=1933 N5<=1570 S<=51 LB=1	1
+fib n=940	rule	ab_bits=653	scanned_headers=2	-	1
+fib n=950	poly45.egcd	ab_bits=660 b_bits=658	947	1318	1
+fib n=950	polygons	S=27 D=301 Pi=1680	T=227 N5=12	T<=1933 N5<=1570 S<=51 LB=1	1
+fib n=950	rule	ab_bits=660	scanned_headers=2	-	1
+fib n=960	poly45.egcd	ab_bits=667 b_bits=665	956	1332	1
+fib n=960	polygons	S=27 D=301 Pi=1680	T=227 N5=12	T<=1933 N5<=1570 S<=51 LB=1	1
+fib n=960	rule	ab_bits=667	scanned_headers=2	-	1
+fib n=970	poly45.egcd	ab_bits=673 b_bits=672	966	1346	1
+fib n=970	polygons	S=27 D=301 Pi=1680	T=227 N5=12	T<=1933 N5<=1570 S<=51 LB=1	1
+fib n=970	rule	ab_bits=673	scanned_headers=2	-	1
+fib n=980	poly45.egcd	ab_bits=680 b_bits=679	977	1360	1
+fib n=980	polygons	S=27 D=301 Pi=1680	T=227 N5=12	T<=1933 N5<=1570 S<=51 LB=1	1
+fib n=980	rule	ab_bits=680	scanned_headers=2	-	1
+fib n=981	poly45.egcd	ab_bits=680 b_bits=680	978	1362	1
+fib n=981	polygons	S=27 D=301 Pi=1680	T=235 N5=12	T<=1927 N5<=1570 S<=51 LB=1	1
+fib n=981	rule	ab_bits=680	scanned_headers=2	-	1
+fib n=982	poly45.egcd	ab_bits=682 b_bits=680	979	1362	1
+fib n=982	polygons	S=27 D=301 Pi=1680	T=227 N5=12	T<=1933 N5<=1570 S<=51 LB=1	1
+fib n=982	rule	ab_bits=682	scanned_headers=2	-	1
+fib n=983	poly45.egcd	ab_bits=682 b_bits=681	979	1364	1
+fib n=983	polygons	S=27 D=301 Pi=1680	T=235 N5=12	T<=1927 N5<=1570 S<=51 LB=1	1
+fib n=983	rule	ab_bits=682	scanned_headers=2	-	1
+fib n=984	poly45.egcd	ab_bits=683 b_bits=682	980	1366	1
+fib n=984	polygons	S=27 D=301 Pi=1680	T=227 N5=12	T<=1933 N5<=1570 S<=51 LB=1	1
+fib n=984	rule	ab_bits=683	scanned_headers=2	-	1
+fib n=985	poly45.egcd	ab_bits=683 b_bits=682	981	1366	1
+fib n=985	polygons	S=27 D=301 Pi=1680	T=235 N5=12	T<=1927 N5<=1570 S<=51 LB=1	1
+fib n=985	rule	ab_bits=683	scanned_headers=2	-	1
+fib n=986	poly45.egcd	ab_bits=685 b_bits=683	982	1368	1
+fib n=986	polygons	S=27 D=301 Pi=1680	T=227 N5=12	T<=1933 N5<=1570 S<=51 LB=1	1
+fib n=986	rule	ab_bits=685	scanned_headers=2	-	1
+fib n=987	poly45.egcd	ab_bits=685 b_bits=684	984	1370	1
+fib n=987	polygons	S=27 D=301 Pi=1680	T=235 N5=12	T<=1927 N5<=1570 S<=51 LB=1	1
+fib n=987	rule	ab_bits=685	scanned_headers=2	-	1
+fib n=988	poly45.egcd	ab_bits=686 b_bits=685	985	1372	1
+fib n=988	polygons	S=27 D=301 Pi=1680	T=227 N5=12	T<=1933 N5<=1570 S<=51 LB=1	1
+fib n=988	rule	ab_bits=686	scanned_headers=2	-	1
+fib n=989	poly45.egcd	ab_bits=686 b_bits=685	986	1372	1
+fib n=989	polygons	S=27 D=301 Pi=1680	T=235 N5=12	T<=1927 N5<=1570 S<=51 LB=1	1
+fib n=989	rule	ab_bits=686	scanned_headers=2	-	1
+fib n=990	poly45.egcd	ab_bits=687 b_bits=686	986	1374	1
+fib n=990	polygons	S=27 D=301 Pi=1680	T=227 N5=12	T<=1933 N5<=1570 S<=51 LB=1	1
+fib n=990	rule	ab_bits=687	scanned_headers=2	-	1
+fib n=991	poly45.egcd	ab_bits=687 b_bits=687	988	1376	1
+fib n=991	polygons	S=27 D=301 Pi=1680	T=235 N5=12	T<=1927 N5<=1570 S<=51 LB=1	1
+fib n=991	rule	ab_bits=687	scanned_headers=2	-	1
+fib n=992	poly45.egcd	ab_bits=689 b_bits=687	988	1376	1
+fib n=992	polygons	S=27 D=301 Pi=1680	T=227 N5=12	T<=1933 N5<=1570 S<=51 LB=1	1
+fib n=992	rule	ab_bits=689	scanned_headers=2	-	1
+fib n=993	poly45.egcd	ab_bits=689 b_bits=688	989	1378	1
+fib n=993	polygons	S=27 D=301 Pi=1680	T=235 N5=12	T<=1927 N5<=1570 S<=51 LB=1	1
+fib n=993	rule	ab_bits=689	scanned_headers=2	-	1
+fib n=994	poly45.egcd	ab_bits=690 b_bits=689	990	1380	1
+fib n=994	polygons	S=27 D=301 Pi=1680	T=227 N5=12	T<=1933 N5<=1570 S<=51 LB=1	1
+fib n=994	rule	ab_bits=690	scanned_headers=2	-	1
+fib n=995	poly45.egcd	ab_bits=690 b_bits=689	992	1380	1
+fib n=995	polygons	S=27 D=301 Pi=1680	T=235 N5=12	T<=1927 N5<=1570 S<=51 LB=1	1
+fib n=995	rule	ab_bits=690	scanned_headers=2	-	1
+fib n=996	poly45.egcd	ab_bits=691 b_bits=690	993	1382	1
+fib n=996	polygons	S=27 D=301 Pi=1680	T=227 N5=12	T<=1933 N5<=1570 S<=51 LB=1	1
+fib n=996	rule	ab_bits=691	scanned_headers=2	-	1
+fib n=997	poly45.egcd	ab_bits=691 b_bits=691	993	1384	1
+fib n=997	polygons	S=27 D=301 Pi=1680	T=235 N5=12	T<=1927 N5<=1570 S<=51 LB=1	1
+fib n=997	rule	ab_bits=691	scanned_headers=2	-	1
+fib n=998	poly45.egcd	ab_bits=693 b_bits=691	995	1384	1
+fib n=998	polygons	S=27 D=301 Pi=1680	T=227 N5=12	T<=1933 N5<=1570 S<=51 LB=1	1
+fib n=998	rule	ab_bits=693	scanned_headers=2	-	1
+fib n=999	poly45.egcd	ab_bits=693 b_bits=692	996	1386	1
+fib n=999	polygons	S=27 D=301 Pi=1680	T=235 N5=12	T<=1927 N5<=1570 S<=51 LB=1	1
+fib n=999	rule	ab_bits=693	scanned_headers=2	-	1
+fib n=1000	poly45.egcd	ab_bits=694 b_bits=693	996	1388	1
+fib n=1000	polygons	S=27 D=301 Pi=1680	T=227 N5=12	T<=1933 N5<=1570 S<=51 LB=1	1
+fib n=1000	rule	ab_bits=694	scanned_headers=2	-	1
+fib n=1001	poly45.egcd	ab_bits=694 b_bits=694	997	1390	1
+fib n=1001	polygons	S=27 D=301 Pi=1680	T=235 N5=12	T<=1927 N5<=1570 S<=51 LB=1	1
+fib n=1001	rule	ab_bits=694	scanned_headers=2	-	1
+fib n=1002	poly45.egcd	ab_bits=696 b_bits=694	999	1390	1
+fib n=1002	polygons	S=27 D=301 Pi=1680	T=227 N5=12	T<=1933 N5<=1570 S<=51 LB=1	1
+fib n=1002	rule	ab_bits=696	scanned_headers=2	-	1
+fib n=1003	poly45.egcd	ab_bits=696 b_bits=695	1000	1392	1
+fib n=1003	polygons	S=27 D=301 Pi=1680	T=235 N5=12	T<=1927 N5<=1570 S<=51 LB=1	1
+fib n=1003	rule	ab_bits=696	scanned_headers=2	-	1
+fib n=1004	poly45.egcd	ab_bits=697 b_bits=696	1001	1394	1
+fib n=1004	polygons	S=27 D=301 Pi=1680	T=227 N5=12	T<=1933 N5<=1570 S<=51 LB=1	1
+fib n=1004	rule	ab_bits=697	scanned_headers=2	-	1
+fib n=1005	poly45.egcd	ab_bits=697 b_bits=696	1002	1394	1
+fib n=1005	polygons	S=27 D=301 Pi=1680	T=235 N5=12	T<=1927 N5<=1570 S<=51 LB=1	1
+fib n=1005	rule	ab_bits=697	scanned_headers=2	-	1
+fib n=1006	poly45.egcd	ab_bits=698 b_bits=697	1003	1396	1
+fib n=1006	polygons	S=27 D=301 Pi=1680	T=227 N5=12	T<=1933 N5<=1570 S<=51 LB=1	1
+fib n=1006	rule	ab_bits=698	scanned_headers=2	-	1
+fib n=1007	poly45.egcd	ab_bits=698 b_bits=698	1003	1398	1
+fib n=1007	polygons	S=27 D=301 Pi=1680	T=235 N5=12	T<=1927 N5<=1570 S<=51 LB=1	1
+fib n=1007	rule	ab_bits=698	scanned_headers=2	-	1
+fib n=1008	poly45.egcd	ab_bits=700 b_bits=698	1004	1398	1
+fib n=1008	polygons	S=27 D=301 Pi=1680	T=227 N5=12	T<=1933 N5<=1570 S<=51 LB=1	1
+fib n=1008	rule	ab_bits=700	scanned_headers=2	-	1
+fib n=1009	poly45.egcd	ab_bits=700 b_bits=699	1005	1400	1
+fib n=1009	polygons	S=27 D=301 Pi=1680	T=235 N5=12	T<=1927 N5<=1570 S<=51 LB=1	1
+fib n=1009	rule	ab_bits=700	scanned_headers=2	-	1
+fib n=1010	poly45.egcd	ab_bits=701 b_bits=700	1007	1402	1
+fib n=1010	polygons	S=27 D=301 Pi=1680	T=227 N5=12	T<=1933 N5<=1570 S<=51 LB=1	1
+fib n=1010	rule	ab_bits=701	scanned_headers=2	-	1
+fib n=1100	poly45.egcd	ab_bits=764 b_bits=762	1097	1526	1
+fib n=1100	polygons	S=27 D=301 Pi=1680	T=227 N5=12	T<=1933 N5<=1570 S<=51 LB=1	1
+fib n=1100	rule	ab_bits=764	scanned_headers=2	-	1
+fib n=1150	poly45.egcd	ab_bits=798 b_bits=797	1147	1596	1
+fib n=1150	polygons	S=27 D=301 Pi=1680	T=227 N5=12	T<=1933 N5<=1570 S<=51 LB=1	1
+fib n=1150	rule	ab_bits=798	scanned_headers=2	-	1
+fib n=1200	poly45.egcd	ab_bits=833 b_bits=832	1196	1666	1
+fib n=1200	polygons	S=27 D=301 Pi=1680	T=227 N5=12	T<=1933 N5<=1570 S<=51 LB=1	1
+fib n=1200	rule	ab_bits=833	scanned_headers=2	-	1
+fib n=1250	poly45.egcd	ab_bits=868 b_bits=866	1247	1734	1
+fib n=1250	polygons	S=27 D=301 Pi=1680	T=227 N5=12	T<=1933 N5<=1570 S<=51 LB=1	1
+fib n=1250	rule	ab_bits=868	scanned_headers=2	-	1
+fib n=1300	poly45.egcd	ab_bits=903 b_bits=901	1297	1804	1
+fib n=1300	polygons	S=27 D=301 Pi=1680	T=227 N5=12	T<=1933 N5<=1570 S<=51 LB=1	1
+fib n=1300	rule	ab_bits=903	scanned_headers=2	-	1
+fib n=1350	poly45.egcd	ab_bits=937 b_bits=936	1346	1874	1
+fib n=1350	polygons	S=27 D=301 Pi=1680	T=227 N5=12	T<=1933 N5<=1570 S<=51 LB=1	1
+fib n=1350	rule	ab_bits=937	scanned_headers=2	-	1
+fib n=1400	poly45.egcd	ab_bits=972 b_bits=971	1396	1944	1
+fib n=1400	polygons	S=27 D=301 Pi=1680	T=227 N5=12	T<=1933 N5<=1570 S<=51 LB=1	1
+fib n=1400	rule	ab_bits=972	scanned_headers=2	-	1
+fib n=1450	poly45.egcd	ab_bits=1007 b_bits=1005	1446	2012	1
+fib n=1450	polygons	S=27 D=301 Pi=1680	T=227 N5=12	T<=1933 N5<=1570 S<=51 LB=1	1
+fib n=1450	rule	ab_bits=1007	scanned_headers=2	-	1
+fib n=1500	poly45.egcd	ab_bits=1041 b_bits=1040	1497	2082	1
+fib n=1500	polygons	S=27 D=301 Pi=1680	T=227 N5=12	T<=1933 N5<=1570 S<=51 LB=1	1
+fib n=1500	rule	ab_bits=1041	scanned_headers=2	-	1
+fib n=2000	poly45.egcd	ab_bits=1389 b_bits=1387	1996	2776	1
+fib n=2000	polygons	S=27 D=301 Pi=1680	T=227 N5=12	T<=1933 N5<=1570 S<=51 LB=1	1
+fib n=2000	rule	ab_bits=1389	scanned_headers=2	-	1
+fib n=2500	poly45.egcd	ab_bits=1736 b_bits=1734	2497	3470	1
+fib n=2500	polygons	S=27 D=301 Pi=1680	T=227 N5=12	T<=1933 N5<=1570 S<=51 LB=1	1
+fib n=2500	rule	ab_bits=1736	scanned_headers=2	-	1
+fib n=3000	poly45.egcd	ab_bits=2083 b_bits=2081	2996	4164	1
+fib n=3000	polygons	S=27 D=301 Pi=1680	T=227 N5=12	T<=1933 N5<=1570 S<=51 LB=1	1
+fib n=3000	rule	ab_bits=2083	scanned_headers=2	-	1
+fib n=3500	poly45.egcd	ab_bits=2430 b_bits=2428	3497	4858	1
+fib n=3500	polygons	S=27 D=301 Pi=1680	T=227 N5=12	T<=1933 N5<=1570 S<=51 LB=1	1
+fib n=3500	rule	ab_bits=2430	scanned_headers=2	-	1
+fib n=4000	poly45.egcd	ab_bits=2777 b_bits=2776	3996	5554	1
+fib n=4000	polygons	S=27 D=301 Pi=1680	T=227 N5=12	T<=1933 N5<=1570 S<=51 LB=1	1
+fib n=4000	rule	ab_bits=2777	scanned_headers=2	-	1
+fib n=4500	poly45.egcd	ab_bits=3124 b_bits=3123	4497	6248	1
+fib n=4500	polygons	S=27 D=301 Pi=1680	T=227 N5=12	T<=1933 N5<=1570 S<=51 LB=1	1
+fib n=4500	rule	ab_bits=3124	scanned_headers=2	-	1
+fib n=5000	poly45.egcd	ab_bits=3471 b_bits=3470	4996	6942	1
+fib n=5000	polygons	S=27 D=301 Pi=1680	T=227 N5=12	T<=1933 N5<=1570 S<=51 LB=1	1
+fib n=5000	rule	ab_bits=3471	scanned_headers=2	-	1
+fib n=10000	poly45.egcd	ab_bits=6942 b_bits=6941	9996	13884	1
+fib n=10000	polygons	S=27 D=301 Pi=1680	T=227 N5=12	T<=1933 N5<=1570 S<=51 LB=1	1
+fib n=10000	rule	ab_bits=6942	scanned_headers=2	-	1
+pl	centre_grid	site L135 k=3	6083	6083	1
+pl	centre_grid	site L144 k=2	649	649	1
+pl	poly45.egcd	ab_bits=5 b_bits=4	2	10	1
+pl	polygons	S=29 D=457 Pi=2304	T=345 N5=30	T<=2529 N5<=1802 S<=61 LB=1	1
+pl	rule	ab_bits=5	scanned_headers=2	-	1
+pl	centre_grid	site L135 k=3	6083	6083	1
+pl	centre_grid	site L144 k=2	649	649	1
+pl	poly45.egcd	ab_bits=5 b_bits=4	2	10	1
+pl	polygons	S=29 D=457 Pi=2304	T=345 N5=30	T<=2529 N5<=1802 S<=61 LB=1	1
+pl	rule	ab_bits=5	scanned_headers=2	-	1
+pl	centre_grid	site L135 k=3	6083	6083	1
+pl	centre_grid	site L144 k=2	649	649	1
+pl	poly45.egcd	ab_bits=4 b_bits=4	2	10	1
+pl	polygons	S=27 D=449 Pi=768	T=203 N5=22	T<=843 N5<=768 S<=61 LB=1	1
+pl	rule	ab_bits=4	scanned_headers=2	-	1
+pl	centre_grid	site L135 k=3	6083	6083	1
+pl	centre_grid	site L144 k=2	649	649	1
+pl	poly45.egcd	ab_bits=5 b_bits=4	3	10	1
+pl	polygons	S=29 D=457 Pi=2304	T=345 N5=30	T<=2529 N5<=1802 S<=61 LB=1	1
+pl	rule	ab_bits=5	scanned_headers=3	-	1
+pl	centre_grid	site L135 k=3	6083	6083	1
+pl	centre_grid	site L144 k=2	649	649	1
+pl	poly45.egcd	ab_bits=5 b_bits=4	2	10	1
+pl	polygons	S=29 D=457 Pi=2304	T=345 N5=30	T<=2529 N5<=1802 S<=61 LB=1	1
+pl	rule	ab_bits=5	scanned_headers=2	-	1
+pl	centre_grid	site L135 k=3	6083	6083	1
+pl	centre_grid	site L144 k=2	649	649	1
+pl	poly45.egcd	ab_bits=4 b_bits=4	3	10	1
+pl	polygons	S=35 D=366 Pi=3000	T=205 N5=14	T<=3225 N5<=2594 S<=55 LB=1	1
+pl	rule	ab_bits=4	scanned_headers=2	-	1
+pl	centre_grid	site L135 k=3	6083	6083	1
+pl	centre_grid	site L144 k=2	649	649	1
+pl	poly45.egcd	ab_bits=4 b_bits=4	1	10	1
+pl	polygons	S=27 D=449 Pi=768	T=203 N5=22	T<=843 N5<=768 S<=61 LB=1	1
+pl	rule	ab_bits=4	scanned_headers=2	-	1
+pl	centre_grid	site L135 k=3	6083	6083	1
+pl	centre_grid	site L144 k=2	649	649	1
+pl	poly45.egcd	ab_bits=5 b_bits=4	2	10	1
+pl	polygons	S=29 D=457 Pi=2304	T=345 N5=30	T<=2529 N5<=1802 S<=61 LB=1	1
+pl	rule	ab_bits=5	scanned_headers=3	-	1
+pl	centre_grid	site L135 k=3	6083	6083	1
+pl	centre_grid	site L144 k=2	649	649	1
+pl	poly45.egcd	ab_bits=4 b_bits=4	2	10	1
+pl	polygons	S=29 D=457 Pi=2304	T=345 N5=30	T<=2529 N5<=1802 S<=61 LB=1	1
+pl	rule	ab_bits=4	scanned_headers=2	-	1
+pl	centre_grid	site L135 k=3	6083	6083	1
+pl	centre_grid	site L144 k=2	649	649	1
+pl	poly45.egcd	ab_bits=4 b_bits=4	1	10	1
+pl	polygons	S=31 D=473 Pi=4608	T=367 N5=30	T<=5055 N5<=2050 S<=62 LB=1	1
+pl	rule	ab_bits=4	scanned_headers=2	-	1
+pl	centre_grid	site L135 k=3	6083	6083	1
+pl	centre_grid	site L144 k=2	649	649	1
+pl	poly45.egcd	ab_bits=4 b_bits=4	3	10	1
+pl	polygons	S=39 D=438 Pi=5280	T=316 N5=14	T<=5646 N5<=3202 S<=60 LB=1	1
+pl	rule	ab_bits=4	scanned_headers=2	-	1
+pl	centre_grid	site L135 k=3	6083	6083	1
+pl	centre_grid	site L144 k=2	649	649	1
+pl	poly45.egcd	ab_bits=4 b_bits=4	1	10	1
+pl	polygons	S=27 D=449 Pi=768	T=203 N5=22	T<=843 N5<=768 S<=61 LB=1	1
+pl	rule	ab_bits=4	scanned_headers=2	-	1
+pl	centre_grid	site L135 k=3	6083	6083	1
+pl	centre_grid	site L144 k=2	649	649	1
+pl	poly45.egcd	ab_bits=4 b_bits=4	2	10	1
+pl	polygons	S=29 D=457 Pi=2304	T=345 N5=30	T<=2529 N5<=1802 S<=61 LB=1	1
+pl	rule	ab_bits=4	scanned_headers=2	-	1
+pl	centre_grid	site L135 k=3	6083	6083	1
+pl	centre_grid	site L144 k=2	649	649	1
+pl	poly45.egcd	ab_bits=4 b_bits=4	2	10	1
+pl	polygons	S=31 D=473 Pi=4608	T=367 N5=30	T<=5055 N5<=2050 S<=62 LB=1	1
+pl	rule	ab_bits=4	scanned_headers=2	-	1
+pl	centre_grid	site L135 k=3	6056	6083	1
+pl	centre_grid	site L144 k=2	649	649	1
+pl	poly45.egcd	ab_bits=4 b_bits=4	3	10	1
+pl	polygons	S=33 D=270 Pi=3600	T=218 N5=10	T<=4006 N5<=2314 S<=48 LB=1	1
+pl	rule	ab_bits=4	scanned_headers=2	-	1
+pl	centre_grid	site L135 k=3	6083	6083	1
+pl	centre_grid	site L144 k=2	649	649	1
+pl	poly45.egcd	ab_bits=4 b_bits=4	3	10	1
+pl	polygons	S=29 D=457 Pi=2304	T=345 N5=30	T<=2529 N5<=1802 S<=61 LB=1	1
+pl	rule	ab_bits=4	scanned_headers=2	-	1
+pl	centre_grid	site L135 k=3	6083	6083	1
+pl	centre_grid	site L144 k=2	649	649	1
+pl	poly45.egcd	ab_bits=4 b_bits=4	2	10	1
+pl	polygons	S=35 D=366 Pi=3000	T=205 N5=14	T<=3225 N5<=2594 S<=55 LB=1	1
+pl	rule	ab_bits=4	scanned_headers=2	-	1
+pl	centre_grid	site L135 k=3	6083	6083	1
+pl	centre_grid	site L144 k=2	649	649	1
+pl	poly45.egcd	ab_bits=5 b_bits=3	3	8	1
+pl	polygons	S=47 D=702 Pi=8232	T=397 N5=20	T<=8657 N5<=4610 S<=74 LB=1	1
+pl	rule	ab_bits=5	scanned_headers=2	-	1
+pl	centre_grid	site L135 k=3	6083	6083	1
+pl	centre_grid	site L144 k=2	649	649	1
+pl	poly45.egcd	ab_bits=6 b_bits=3	1	8	1
+pl	polygons	S=19 D=321 Pi=720	T=118 N5=22	T<=1044 N5<=720 S<=53 LB=1	1
+pl	rule	ab_bits=6	scanned_headers=2	-	1
+pl	centre_grid	site L135 k=3	6083	6083	1
+pl	centre_grid	site L144 k=2	649	649	1
+pl	poly45.egcd	ab_bits=4 b_bits=4	1	10	1
+pl	polygons	S=31 D=473 Pi=4608	T=367 N5=30	T<=5055 N5<=2050 S<=62 LB=1	1
+pl	rule	ab_bits=4	scanned_headers=2	-	1
+pl	centre_grid	site L135 k=3	6083	6083	1
+pl	centre_grid	site L144 k=2	649	649	1
+pl	poly45.egcd	ab_bits=5 b_bits=4	3	10	1
+pl	polygons	S=25 D=174 Pi=840	T=124 N5=8	T<=940 N5<=840 S<=40 LB=1	1
+pl	rule	ab_bits=5	scanned_headers=2	-	1
+pl	centre_grid	site L135 k=3	6083	6083	1
+pl	centre_grid	site L144 k=2	649	649	1
+pl	poly45.egcd	ab_bits=7 b_bits=4	3	10	1
+pl	polygons	S=22 D=273 Pi=720	T=152 N5=16	T<=990 N5<=720 S<=48 LB=1	1
+pl	rule	ab_bits=7	scanned_headers=2	-	1
+pl	centre_grid	site L135 k=3	6083	6083	1
+pl	centre_grid	site L144 k=2	649	649	1
+pl	poly45.egcd	ab_bits=6 b_bits=3	2	8	1
+pl	polygons	S=19 D=438 Pi=504	T=154 N5=20	T<=856 N5<=504 S<=60 LB=1	1
+pl	rule	ab_bits=6	scanned_headers=2	-	1
+pl	centre_grid	site L135 k=3	6083	6083	1
+pl	centre_grid	site L144 k=2	649	649	1
+pl	poly45.egcd	ab_bits=6 b_bits=3	2	8	1
+pl	polygons	S=47 D=702 Pi=8232	T=400 N5=20	T<=8660 N5<=4610 S<=74 LB=1	1
+pl	rule	ab_bits=6	scanned_headers=2	-	1
+pl	centre_grid	site L135 k=3	6083	6083	1
+pl	centre_grid	site L144 k=2	649	649	1
+pl	poly45.egcd	ab_bits=6 b_bits=3	2	8	1
+pl	polygons	S=38 D=411 Pi=4620	T=304 N5=12	T<=4964 N5<=3044 S<=59 LB=1	1
+pl	rule	ab_bits=6	scanned_headers=2	-	1
+pl	centre_grid	site L135 k=3	6056	6083	1
+pl	centre_grid	site L144 k=2	649	649	1
+pl	poly45.egcd	ab_bits=5 b_bits=4	1	10	1
+pl	polygons	S=33 D=270 Pi=3600	T=218 N5=10	T<=4006 N5<=2314 S<=48 LB=1	1
+pl	rule	ab_bits=5	scanned_headers=2	-	1
+pl	centre_grid	site L135 k=3	6083	6083	1
+pl	centre_grid	site L144 k=2	649	649	1
+pl	poly45.egcd	ab_bits=5 b_bits=5	4	12	1
+pl	polygons	S=17 D=489 Pi=240	T=119 N5=16	T<=305 N5<=240 S<=63 LB=1	1
+pl	rule	ab_bits=5	scanned_headers=2	-	1
+pl	centre_grid	site L135 k=3	6083	6083	1
+pl	centre_grid	site L144 k=2	649	649	1
+pl	poly45.egcd	ab_bits=4 b_bits=4	1	10	1
+pl	polygons	S=33 D=497 Pi=7680	T=425 N5=34	T<=8425 N5<=2314 S<=63 LB=1	1
+pl	rule	ab_bits=4	scanned_headers=2	-	1
+pl	centre_grid	site L135 k=3	6083	6083	1
+pl	centre_grid	site L144 k=2	649	649	1
+pl	poly45.egcd	ab_bits=6 b_bits=4	4	10	1
+pl	polygons	S=19 D=321 Pi=720	T=132 N5=22	T<=1036 N5<=720 S<=53 LB=1	1
+pl	rule	ab_bits=6	scanned_headers=2	-	1
+pl	centre_grid	site L135 k=3	6083	6083	1
+pl	centre_grid	site L144 k=2	649	649	1
+pl	poly45.egcd	ab_bits=6 b_bits=4	2	10	1
+pl	polygons	S=35 D=366 Pi=3000	T=208 N5=14	T<=3228 N5<=2594 S<=55 LB=1	1
+pl	rule	ab_bits=6	scanned_headers=2	-	1
+pl	centre_grid	site L135 k=3	6083	6083	1
+pl	centre_grid	site L144 k=2	649	649	1
+pl	poly45.egcd	ab_bits=5 b_bits=5	3	12	1
+pl	polygons	S=16 D=366 Pi=288	T=136 N5=20	T<=400 N5<=288 S<=55 LB=1	1
+pl	rule	ab_bits=5	scanned_headers=2	-	1
+pl	centre_grid	site L135 k=3	6083	6083	1
+pl	centre_grid	site L144 k=2	649	649	1
+pl	poly45.egcd	ab_bits=6 b_bits=4	2	10	1
+pl	polygons	S=25 D=174 Pi=840	T=127 N5=8	T<=951 N5<=840 S<=40 LB=1	1
+pl	rule	ab_bits=6	scanned_headers=2	-	1
+pl	centre_grid	site L135 k=3	6083	6083	1
+pl	centre_grid	site L144 k=2	649	649	1
+pl	poly45.egcd	ab_bits=6 b_bits=4	1	10	1
+pl	polygons	S=19 D=321 Pi=720	T=132 N5=22	T<=1036 N5<=720 S<=53 LB=1	1
+pl	rule	ab_bits=6	scanned_headers=2	-	1
+pl	centre_grid	site L135 k=3	6056	6083	1
+pl	centre_grid	site L144 k=2	649	649	1
+pl	poly45.egcd	ab_bits=6 b_bits=3	1	8	1
+pl	polygons	S=44 D=513 Pi=10752	T=408 N5=12	T<=11488 N5<=4052 S<=64 LB=1	1
+pl	rule	ab_bits=6	scanned_headers=2	-	1
+pl	centre_grid	site L135 k=3	6083	6083	1
+pl	centre_grid	site L144 k=2	649	649	1
+pl	poly45.egcd	ab_bits=4 b_bits=4	2	10	1
+pl	polygons	S=33 D=497 Pi=7680	T=425 N5=34	T<=8425 N5<=2314 S<=63 LB=1	1
+pl	rule	ab_bits=4	scanned_headers=2	-	1
+pllong n=1100	centre_grid	site L135 k=3	6083	6083	1
+pllong n=1100	centre_grid	site L144 k=2	649	649	1
+pllong n=2000	centre_grid	site L135 k=3	6083	6083	1
+pllong n=2000	centre_grid	site L144 k=2	649	649	1
+pllong n=1100	centre_grid	site L135 k=3	6083	6083	1
+pllong n=1100	centre_grid	site L144 k=2	649	649	1
+pllong n=2000	centre_grid	site L135 k=3	6083	6083	1
+pllong n=2000	centre_grid	site L144 k=2	649	649	1
+pllong n=1100	centre_grid	site L135 k=3	6083	6083	1
+pllong n=1100	centre_grid	site L144 k=2	649	649	1
+pllong n=2000	centre_grid	site L135 k=3	6083	6083	1
+pllong n=2000	centre_grid	site L144 k=2	649	649	1
+pllong n=1100	centre_grid	site L135 k=3	6083	6083	1
+pllong n=1100	centre_grid	site L144 k=2	649	649	1
+pllong n=2000	centre_grid	site L135 k=3	6083	6083	1
+pllong n=2000	centre_grid	site L144 k=2	649	649	1
+pllong n=1100	centre_grid	site L135 k=3	6083	6083	1
+pllong n=1100	centre_grid	site L144 k=2	649	649	1
+pllong n=2000	centre_grid	site L135 k=3	6083	6083	1
+pllong n=2000	centre_grid	site L144 k=2	649	649	1
+pllong n=1100	centre_grid	site L135 k=3	6083	6083	1
+pllong n=1100	centre_grid	site L144 k=2	649	649	1
+pllong n=2000	centre_grid	site L135 k=3	6083	6083	1
+pllong n=2000	centre_grid	site L144 k=2	649	649	1
+pllong n=1100	centre_grid	site L135 k=3	6083	6083	1
+pllong n=1100	centre_grid	site L144 k=2	649	649	1
+pllong n=2000	centre_grid	site L135 k=3	6083	6083	1
+pllong n=2000	centre_grid	site L144 k=2	649	649	1
+pllong n=1100	centre_grid	site L135 k=3	6083	6083	1
+pllong n=1100	centre_grid	site L144 k=2	649	649	1
+pllong n=2000	centre_grid	site L135 k=3	6083	6083	1
+pllong n=2000	centre_grid	site L144 k=2	649	649	1
+pllong n=1100	centre_grid	site L135 k=3	6083	6083	1
+pllong n=1100	centre_grid	site L144 k=2	649	649	1
+pllong n=2000	centre_grid	site L135 k=3	6083	6083	1
+pllong n=2000	centre_grid	site L144 k=2	649	649	1
+pllong n=1100	centre_grid	site L135 k=3	6083	6083	1
+pllong n=1100	centre_grid	site L144 k=2	649	649	1
+pllong n=2000	centre_grid	site L135 k=3	6083	6083	1
+pllong n=2000	centre_grid	site L144 k=2	649	649	1
+pllong n=1100	centre_grid	site L135 k=3	6083	6083	1
+pllong n=1100	centre_grid	site L144 k=2	649	649	1
+pllong n=2000	centre_grid	site L135 k=3	6083	6083	1
+pllong n=2000	centre_grid	site L144 k=2	649	649	1
+pllong n=1100	centre_grid	site L135 k=3	6083	6083	1
+pllong n=1100	centre_grid	site L144 k=2	649	649	1
+pllong n=2000	centre_grid	site L135 k=3	6083	6083	1
+pllong n=2000	centre_grid	site L144 k=2	649	649	1
+pllong n=1100	centre_grid	site L135 k=3	6083	6083	1
+pllong n=1100	centre_grid	site L144 k=2	649	649	1
+pllong n=2000	centre_grid	site L135 k=3	6083	6083	1
+pllong n=2000	centre_grid	site L144 k=2	649	649	1
+pllong n=1100	centre_grid	site L135 k=3	6083	6083	1
+pllong n=1100	centre_grid	site L144 k=2	649	649	1
+pllong n=2000	centre_grid	site L135 k=3	6083	6083	1
+pllong n=2000	centre_grid	site L144 k=2	649	649	1
+pllong n=1100	centre_grid	site L135 k=3	6056	6083	1
+pllong n=1100	centre_grid	site L144 k=2	649	649	1
+pllong n=2000	centre_grid	site L135 k=3	6056	6083	1
+pllong n=2000	centre_grid	site L144 k=2	649	649	1
+pllong n=1100	centre_grid	site L135 k=3	6083	6083	1
+pllong n=1100	centre_grid	site L144 k=2	649	649	1
+pllong n=2000	centre_grid	site L135 k=3	6083	6083	1
+pllong n=2000	centre_grid	site L144 k=2	649	649	1
+pllong n=1100	centre_grid	site L135 k=3	6083	6083	1
+pllong n=1100	centre_grid	site L144 k=2	649	649	1
+pllong n=2000	centre_grid	site L135 k=3	6083	6083	1
+pllong n=2000	centre_grid	site L144 k=2	649	649	1
+pllong n=1100	centre_grid	site L135 k=3	6083	6083	1
+pllong n=1100	centre_grid	site L144 k=2	649	649	1
+pllong n=2000	centre_grid	site L135 k=3	6083	6083	1
+pllong n=2000	centre_grid	site L144 k=2	649	649	1
+pllong n=1100	centre_grid	site L135 k=3	6083	6083	1
+pllong n=1100	centre_grid	site L144 k=2	649	649	1
+pllong n=2000	centre_grid	site L135 k=3	6083	6083	1
+pllong n=2000	centre_grid	site L144 k=2	649	649	1
+pllong n=1100	centre_grid	site L135 k=3	6083	6083	1
+pllong n=1100	centre_grid	site L144 k=2	649	649	1
+pllong n=2000	centre_grid	site L135 k=3	6083	6083	1
+pllong n=2000	centre_grid	site L144 k=2	649	649	1
+pllong n=1100	centre_grid	site L135 k=3	6083	6083	1
+pllong n=1100	centre_grid	site L144 k=2	649	649	1
+pllong n=2000	centre_grid	site L135 k=3	6083	6083	1
+pllong n=2000	centre_grid	site L144 k=2	649	649	1
+pllong n=1100	centre_grid	site L135 k=3	6083	6083	1
+pllong n=1100	centre_grid	site L144 k=2	649	649	1
+pllong n=2000	centre_grid	site L135 k=3	6083	6083	1
+pllong n=2000	centre_grid	site L144 k=2	649	649	1
+pllong n=1100	centre_grid	site L135 k=3	6083	6083	1
+pllong n=1100	centre_grid	site L144 k=2	649	649	1
+pllong n=2000	centre_grid	site L135 k=3	6083	6083	1
+pllong n=2000	centre_grid	site L144 k=2	649	649	1
+pllong n=1100	centre_grid	site L135 k=3	6083	6083	1
+pllong n=1100	centre_grid	site L144 k=2	649	649	1
+pllong n=2000	centre_grid	site L135 k=3	6083	6083	1
+pllong n=2000	centre_grid	site L144 k=2	649	649	1
+pllong n=1100	centre_grid	site L135 k=3	6083	6083	1
+pllong n=1100	centre_grid	site L144 k=2	649	649	1
+pllong n=2000	centre_grid	site L135 k=3	6083	6083	1
+pllong n=2000	centre_grid	site L144 k=2	649	649	1
+pllong n=1100	centre_grid	site L135 k=3	6056	6083	1
+pllong n=1100	centre_grid	site L144 k=2	649	649	1
+pllong n=2000	centre_grid	site L135 k=3	6056	6083	1
+pllong n=2000	centre_grid	site L144 k=2	649	649	1
+pllong n=1100	centre_grid	site L135 k=3	6083	6083	1
+pllong n=1100	centre_grid	site L144 k=2	649	649	1
+pllong n=2000	centre_grid	site L135 k=3	6083	6083	1
+pllong n=2000	centre_grid	site L144 k=2	649	649	1
+pllong n=1100	centre_grid	site L135 k=3	6083	6083	1
+pllong n=1100	centre_grid	site L144 k=2	649	649	1
+pllong n=2000	centre_grid	site L135 k=3	6083	6083	1
+pllong n=2000	centre_grid	site L144 k=2	649	649	1
+pllong n=1100	centre_grid	site L135 k=3	6083	6083	1
+pllong n=1100	centre_grid	site L144 k=2	649	649	1
+pllong n=2000	centre_grid	site L135 k=3	6083	6083	1
+pllong n=2000	centre_grid	site L144 k=2	649	649	1
+pllong n=1100	centre_grid	site L135 k=3	6083	6083	1
+pllong n=1100	centre_grid	site L144 k=2	649	649	1
+pllong n=2000	centre_grid	site L135 k=3	6083	6083	1
+pllong n=2000	centre_grid	site L144 k=2	649	649	1
+pllong n=1100	centre_grid	site L135 k=3	6083	6083	1
+pllong n=1100	centre_grid	site L144 k=2	649	649	1
+pllong n=2000	centre_grid	site L135 k=3	6083	6083	1
+pllong n=2000	centre_grid	site L144 k=2	649	649	1
+pllong n=1100	centre_grid	site L135 k=3	6083	6083	1
+pllong n=1100	centre_grid	site L144 k=2	649	649	1
+pllong n=2000	centre_grid	site L135 k=3	6083	6083	1
+pllong n=2000	centre_grid	site L144 k=2	649	649	1
+pllong n=1100	centre_grid	site L135 k=3	6083	6083	1
+pllong n=1100	centre_grid	site L144 k=2	649	649	1
+pllong n=2000	centre_grid	site L135 k=3	6083	6083	1
+pllong n=2000	centre_grid	site L144 k=2	649	649	1
+pllong n=1100	centre_grid	site L135 k=3	6056	6083	1
+pllong n=1100	centre_grid	site L144 k=2	649	649	1
+pllong n=2000	centre_grid	site L135 k=3	6056	6083	1
+pllong n=2000	centre_grid	site L144 k=2	649	649	1
+pllong n=1100	centre_grid	site L135 k=3	6083	6083	1
+pllong n=1100	centre_grid	site L144 k=2	649	649	1
+pllong n=2000	centre_grid	site L135 k=3	6083	6083	1
+pllong n=2000	centre_grid	site L144 k=2	649	649	1

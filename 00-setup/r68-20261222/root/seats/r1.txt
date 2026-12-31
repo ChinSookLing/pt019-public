@@ -1,0 +1,23 @@
+OK A00 and Fable checksums
+OK A00 pass 1: low, planes, read
+OK A00 pass 2: low, planes, read
+checksums OK
+summary (quick) identical
+tight patterns (quick) identical
+rootplane identical
+lines identical
+contr_list identical
+margin identical
+rootread identical
+decomp identical
+planes identical
+ALL OK
+summary_full.out identical
+tight_full.out identical
+rebox PASS 1002.9
+PT019-ROOT-A00 PASS
+
+real	17m3.637s
+user	26m19.140s
+sys	0m1.168s
+rc=0

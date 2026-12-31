@@ -1,0 +1,45 @@
+TFN_Spec_v02 ok
+GridAux ok
+Run2 ok
+ShortTrig ok
+ShortAvg ok
+ShortCoef ok
+ShortForb ok
+ShortRatio ok
+ShortTwo ok
+ShortGrid ok
+ShortRL ok
+ShortRL.lean:148:8: warning: 'field_simp' tactic does nothing
+note: this linter can be disabled with `set_option linter.unusedTactic false`
+ShortRL.lean:148:8: warning: this tactic is never executed
+note: this linter can be disabled with `set_option linter.unreachableTactic false`
+'PT019Spec.R8Short.chain_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PT019Spec.R8Short.rl_row' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PT019Spec.R8Short.RL' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PT019Spec.R8Short.RL_grid' depends on axioms: [propext, Classical.choice, Quot.sound]
+ShortRL2 ok
+ShortRL2.lean:158:8: warning: 'norm_num' tactic does nothing
+note: this linter can be disabled with `set_option linter.unusedTactic false`
+ShortRL2.lean:158:8: warning: this tactic is never executed
+note: this linter can be disabled with `set_option linter.unreachableTactic false`
+ShortRL2.lean:168:8: warning: 'norm_num' tactic does nothing
+note: this linter can be disabled with `set_option linter.unusedTactic false`
+ShortRL2.lean:168:8: warning: this tactic is never executed
+note: this linter can be disabled with `set_option linter.unreachableTactic false`
+ShortRL2.lean:187:21: warning: 'ring' tactic does nothing
+note: this linter can be disabled with `set_option linter.unusedTactic false`
+ShortRL2.lean:202:8: warning: 'field_simp' tactic does nothing
+note: this linter can be disabled with `set_option linter.unusedTactic false`
+ShortRL2.lean:202:8: warning: this tactic is never executed
+note: this linter can be disabled with `set_option linter.unreachableTactic false`
+'PT019Spec.R8Short.runLen_attained' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PT019Spec.R8Short.RL_max' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PT019Spec.R8Short.RL_grid_max' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PT019Spec.R8Short.RL_abs' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PT019Spec.R8Short.cl_two' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PT019Spec.R8Short.RL_int' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PT019Spec.R8Short.runLe_two' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+real	1m59.072s
+user	1m12.803s
+sys	0m8.809s

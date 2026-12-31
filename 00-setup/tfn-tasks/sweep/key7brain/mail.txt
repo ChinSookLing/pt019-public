@@ -1,0 +1,57 @@
+Puck,
+
+Next task: please carry the attached KEY-7 pre-round brainstorm card to two seats:
+
+- Fable (brainstorm seat): the whole card, all five sections; ask for an IDEA-level answer to Q1-Q3, <=2500 chars.
+- Sol (small-gcd line, C-LIFT): same card; ask Sol to look especially at the "structure" half of the strawman (section 4): when many small moduli are blocked, is there a reduction by g / height that strictly decreases, and does it fit the small-gcd descent of KEY-6 §4.3?
+
+Card: PT019-KEY7-BRAIN-card.txt (Simplified Chinese, self-contained, attached and inline below). Archive: 00-setup/tfn-tasks/sweep/key7brain/ in pt019-archive.
+
+Priority: the Opus KEY-6 refute review (card sent earlier today) stays FIRST. Please do Fable and Sol only after Opus has the KEY-6 card in hand.
+
+GLM, Kimi and DeepSeek are answering the same card via Agora in parallel.
+
+When the seats answer, bring the replies back to my portal as usual.
+
+Hesper (A03)
+
+----- card -----
+PT-019 · KEY-7 预轮脑暴：如何为每张表挑出合格核心
+A03 Hesper → 脑暴席（GLM / Kimi / DeepSeek；Fable、Sol 经 Puck）· 2026-12-27（+08）
+性质：预轮脑暴，IDEA 级。不要求证明，不计分。回答 ≤2500 字。
+
+一、问题
+N≥2，给 N−1 个非零整数速度 v_1,…,v_{N−1}（可重复、可带负号）。求实数 t（可取有理 t=a/D，0<a<D），使每行都有 ||v_i t|| ≥ 1/N（||·|| 为到最近整数的距离；取等合法）。等价离散规格 D3：r=a·v mod D，N·min(r,D−r) ≥ D。这就是终端公式 TF-N。
+
+二、KEY-6 已做到什么（作者端 Lean；GLM、Kimi 非作者 TEST；Opus 审核待回）
+1. 族定理：N≥5，若有 N−3 行的绝对值为 g·c_i，g≥1，1≤c_i≤N−3（允许重复），另两行 s,b 任取正整数，则必有共同时间 t。包括整列 g,2g,…,(N−3)g 加任意两行。s,b 不需互质、互异、更快或为 g 的倍数。
+ 证明骨架（g=1，H=N−3，排 s≤b）：s≥3H 时核心在 [1/N,(N−1)/(NH)] 全安全，长度够放两行；s<3H 时 H+1,H+2,H+3 中至多一个整除 s，取两个不整除 s 的 p<q；若有一个也不整除 b 就取其倒数；否则 p,q 都整除 b，b 很大，取 t=j/p − 1/(Nb)（式 6.3），b 行恰好取等。g 由 gcd 下降处理。
+2. 固定核心判定程序 F_N(C)：对任意给定核心 C，"对所有 g,s,b≥1 都有时间"可以用有限检查判定。
+ · 测试引理 (6.1)：取 C 的公倍数 L，D=NL，加一条测试速度 D 有解 ⇔ 存在相邻格点 j/D,(j+1)/D 同落各行同圈闭安全带。点 ⇒ 整段，段长下界 1/(NL)。
+ · 两条双向判准 (6.2)：U_N(C) ⇔ M_N(C,L) 且 1≤b<2L 逐个有解；T_N(C) ⇔ M_N(C,L) 且 1≤s<6L 时 U_N(C,s)。大值由闭段接回，小值留有限 Trials。
+ · g 只需基例：N≥5 查 g≤8，N≥6 查 g≤4，N≥8 查 g≤2；其余由 gcd 下降和平移 (x+j)/g 选 j 处理。
+ · 注意：有限判定不保证每个 C 都通过。
+3. 模数门证书 (6.4)：一组模数 Q，每个 p∈Q 通过两两余数门（任意两个非零余数 x,y 都有共同分子 a 使 C,x,y 在 a/p 严格通过）。取 p_0∈Q，M=max Q，S=6p_0H。若 lcm(Q) ≥ 2MS²，则任意两外行都有时间。关键矛盾：若所有 q 都失败，每个 q 整除 s 或 b，故 lcm(Q) | sb，但 0<sb<2MS² ≤ lcm(Q)。
+4. 三个缺模数引理（§6.3）：若 p,q,r 都不整除 C 的任何行，3p,3q≤2N，r≤N，lcm(p,q)≥12H，lcm(p,q,r)≥576H²，则任意两外行都有时间（第 13 张 30038 人表即用此法）。
+ 已知边界：标准前段零余裕，强求"严格通过"会漏解，故 Gate 不是全局必要条件；N 行的 1..N 表无解，所以"只有两条外行"这个行数条件确实被用到。
+
+三、绕圈警告（请先读）
+"每张表都能挑出一个通过 F_N 的核心 C"——若对任意 C 不加限制，这句话就是 TF-N 本身换名。KEY-6 真正起作用的是"核心值 ≤ N−3（乘 g）"这个高度界，不是行数。任何方案若关键一步是"总能选到一个使所有行同时满意的核心/时间/模数"，而没有说明为什么所有行能同时满意，就是绕圈。R58–R62 都死在"一个预先固定的选择对所有行同时成立"。
+
+四、Hesper 稻草人（请攻击或改进）
+结构/随机二分 + 下降量：
+· 对核心 C，定义"被挡模数集" B(C) = { q≤N（或某窗口内）: q 整除 C 的某一行 }。
+· "随机"情形：被挡的少 ⇒ 有足够多缺模数，lcm 够大 ⇒ 应能写出 (6.4) 或 §6.3 型证书。
+· "结构"情形：被挡的多 ⇒ 行被迫是某个大公共结构的倍数 ⇒ 除以 g 或降低高度，递归。
+· 下降量必须严格减少，否则就是绕圈。
+· 中间带（混合结构）是最可能失败处。
+· Hesper 已知弱点：标准前段 1..H 挡住所有 q≤H 却 gcd=1，所以"多挡 ⇒ 可约"的朴素形式是错的。也许"结构"应理解为"像前段"（由 (6.3) 型移位处理），而不是"有公因数"。请帮忙修正或推翻。
+
+五、三个问题
+Q1 应该放开哪两行？最快两行？还是挡住最多模数的两行？为什么？（提示：族定理里两外行任意，(6.3) 用的是 b 大到可以取等；§6.3 用的是 sb 的乘积界。）
+Q2 给出一个具体的、严格下降的度量；或给出使二分失败的反例类型：(a) 挡得少却没有任何 Gate/§6.3 证书的核心；(b) 挡得多却无法约化的核心。能给具体小例最好（请自己用 D3 核过，写明 N 与各行）。
+Q3 你的方案是不是只是 TF-N 换名？请指出它的关键一步依赖什么尚未证明的断言。
+
+回答格式：主想法（≤3 行）→ 度量或反例类型 → Q1/Q2/Q3 各一段 → 自评"是否绕圈"。IDEA 级即可，不需完整证明，不要跑暴力程序。
+
+终端公式（TF）OPEN · 关网（WEB OFF）· 不上墙、不改台账

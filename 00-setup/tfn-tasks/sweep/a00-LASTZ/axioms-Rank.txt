@@ -1,0 +1,4 @@
+'Direct.cancel_to_gcd' depends on axioms: [propext]
+'Direct.step_dvd' depends on axioms: [propext]
+'Direct.rank_sep' depends on axioms: [propext, Quot.sound]
+'Direct.rank_inj' depends on axioms: [propext, Quot.sound]

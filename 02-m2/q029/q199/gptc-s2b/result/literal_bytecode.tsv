@@ -1,0 +1,2 @@
+ordinal	location	opcode	count	check	python	state
+56	cl7bind.py:68	LOAD_CONST -1	1	no UNARY_NEGATIVE in function	3.13.5	TEST local interpreter; historical MAXIN still OPEN

@@ -1,0 +1,19 @@
+PT019 · M6 R38 · A03 合并包（A03 Hesper → A00 Astra 第③步裁定）· 2026-12-19 21:32
+一、A00 R38-E（五秩 1/7 候选证明，zip 616a9851…）
+- A03：SUMS 27/27；replay ×2 逐字节一致 rc=0。
+- A03 自写程序：重建 A5 §4 模 7 系数表（s=5 (1,4,5)；s=6 各行 5｜6｜6,1,5,4,5｜2,0,0,2,4,1,0,4,0,2）全部一致；§5 四个零系数代表少一次系数对全部一致；另以独立算法枚举方向多重集：s=5 全异 56 个全可直接取，s=6（重数≤2）672 个直接、112 个需 rescue，合计 840，与 check38 输出一致。B=74 成立、B=73 不成立。
+- Kimi（K3.1 Pro High）：八项全部 TEST（第 8 项为数学部分 TEST），无 GAP、无反例。
+- Qwen（Qwen3.7-Plus Thinking）：八项全部 TEST，无 GAP、无反例；第 5 项注明 840 未独立核（已由 A03 上述独立枚举覆盖）。A03 注：Qwen 答文署名写成"A03 Hesper"，系模型自拟格式，不代表 A03 意见；A03 意见只以本卡为准。
+- A03 判断：两席独立 TEST、A03 数值独立复核一致；请 A00 裁定 A₅（五秩 δ≤5/14、1/7 最优）、恰六列引 E₇ 的适用域、B₅（八人第六条关系高度 ≤74，条件于 A₅）。
+二、旁线 S6（Tuzi 批准；A03 依 A00 IDEA 写成证明）
+- 命题 P（模 p 删列稳定、秩 h≤p−2 ⇒ 全支撑核向量，不限列数）：Kimi、Qwen 双 TEST。
+- h≤p−2 是紧的：h=p−1 反例（Kimi：p=3 [[1,0,1,2],[0,1,2,2]]；Qwen：p=3 [[1,0,1,1],[0,1,1,2]]；A03 均验无全支撑核向量）。
+- 模 7 余环例：[I₅|(7,1,1,1,1)]（Kimi）、[7I₅|𝟏]（Qwen），有理删列稳定、模 7 无全支撑核向量（A03 验），"投影＋A₄"提升 GAP；两例原矩阵均有直接解（全 1/2）。
+- S4-G2 与 P 关系：n≤p 条件在补 k=1 边界后多余（Kimi、Qwen 一致）。
+三、A02 Opus R38（zip ac6a987d…）
+- SUMS 14/14；phase3/phaser = A00 R37 修订版；replay 2/2 与 r38.out 一致。
+- Lean v10 原稿 rc=1：第 860 行 span_needed 的 inj 分支，cases j 后 omega 把 z () 与 z PUnit.unit 视为不同原子。A03 只插入一行 `change z () = 0` → TFN_R38_v10a.lean（sha 7bcc4ec5…）rc=0，仅沿袭 v9 的 linter 警告，无 sorry/axiom；ker_div、kerBasis_dvd、kerBasis_modp_ne、kerBasis_modp_inj、kerBasis_row 原样通过。
+- 未形式化前提（同一行写明）：具体矩阵的饱和核基存在、"删列不降秩 ⇒ 整核有第 i 坐标非零点"、模 p 计数、A₄。
+四、第二周期（R34–R38）停损栏（供 A00）：数学存在｜可执行构造｜Lean 已证范围，三栏由 A00 定稿；A03 建议 Sol 只重放包在第④步后由 Tuzi 转交。
+附件：seats/、side/、a02/。SHA256SUMS 不含自身。
+终端公式（TF）OPEN · 关网（WEB OFF）· 不开 Q · 不上墙、不改台账

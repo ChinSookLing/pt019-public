@@ -1,0 +1,215 @@
+PT019-Q114 compare, rerun = K11 /workspace/work/pt019/q114/k11/res
+
+######## reference CPython 3.12.16
+== q109/run/out : /workspace/work/pt019/q109/run/out vs /workspace/work/pt019/q114/k11/res/q109/run/out
+DIFFERENT OUT.sha256 | no result field differs; differing fields: {'order (sha256sum line order: ls|sort collation differs by locale)': 1}
+IDENTICAL chain6.a49.tsv
+IDENTICAL chain6.chain.tsv
+DIFFERENT chain6.err | no result field differs; differing fields: {'path': 1}
+IDENTICAL chain6.f5.tsv
+IDENTICAL chain6.fchk.tsv
+IDENTICAL chain6.out
+IDENTICAL chain6b.a49.tsv
+IDENTICAL chain6b.chain.tsv
+DIFFERENT chain6b.err | no result field differs; differing fields: {'path': 1}
+IDENTICAL chain6b.f5.tsv
+IDENTICAL chain6b.fchk.tsv
+IDENTICAL chain6b.out
+IDENTICAL chain6s.a49.tsv
+IDENTICAL chain6s.chain.tsv
+DIFFERENT chain6s.err | no result field differs; differing fields: {'path': 1}
+IDENTICAL chain6s.f5.tsv
+IDENTICAL chain6s.fchk.tsv
+IDENTICAL chain6s.out
+DIFFERENT e0.err | no result field differs; differing fields: {'path': 1}
+IDENTICAL e0.out
+IDENTICAL edge.a49.tsv
+DIFFERENT edge.err | no result field differs; differing fields: {'path': 1}
+IDENTICAL edge.f5.tsv
+IDENTICAL edge.out
+DIFFERENT python.txt | no result field differs; differing fields: {'version': 1}
+DIFFERENT rc.txt | no result field differs; differing fields: {'order': 1}
+IDENTICAL zr7.chain.tsv
+DIFFERENT zr7.err | no result field differs; differing fields: {'path': 1}
+IDENTICAL zr7.f5.tsv
+IDENTICAL zr7.fchk.tsv
+IDENTICAL zr7.out
+IDENTICAL zr8.chain.tsv
+DIFFERENT zr8.err | no result field differs; differing fields: {'path': 1}
+IDENTICAL zr8.f5.tsv
+IDENTICAL zr8.fchk.tsv
+IDENTICAL zr8.out
+== q109/logs : /workspace/work/pt019/q109/logs vs /workspace/work/pt019/q114/k11/res/q109/logs
+IDENTICAL long_v1_fib.err
+IDENTICAL long_v1_fib.out
+DIFFERENT long_v1_fib.tsv | no result field differs; differing fields: {'time': 45, 'version': 1}
+IDENTICAL long_v1_pl.err
+IDENTICAL long_v1_pl.out
+DIFFERENT long_v1_pl.tsv | no result field differs; differing fields: {'time': 35, 'version': 1}
+IDENTICAL long_v1_pllong.err
+IDENTICAL long_v1_pllong.out
+DIFFERENT long_v1_pllong.tsv | no result field differs; differing fields: {'time': 70, 'version': 1}
+DIFFERENT long_v2_fib.err | no result field differs; differing fields: {'path': 1}
+IDENTICAL long_v2_fib.out
+DIFFERENT long_v2_fib.tsv | no result field differs; differing fields: {'time': 56, 'version': 1}
+DIFFERENT long_v2_pl.err | no result field differs; differing fields: {'path': 1}
+IDENTICAL long_v2_pl.out
+DIFFERENT long_v2_pl.tsv | no result field differs; differing fields: {'time': 35, 'version': 1}
+DIFFERENT long_v2_pllong.err | no result field differs; differing fields: {'path': 1}
+IDENTICAL long_v2_pllong.out
+DIFFERENT long_v2_pllong.tsv | no result field differs; differing fields: {'time': 70, 'version': 1}
+DIFFERENT rc_long.txt | no result field differs; differing fields: {'order': 1}
+== q111/logs : /workspace/work/pt019/q111/logs vs /workspace/work/pt019/q114/k11/res/q111/logs
+IDENTICAL c45force.tsv
+IDENTICAL chain45.calls.tsv
+DIFFERENT chain45.err | no result field differs; differing fields: {'time': 1}
+IDENTICAL chain45.out
+DIFFERENT chain45.stats | no result field differs; differing fields: {'time': 1, 'version': 1}
+IDENTICAL chain46.calls.tsv
+DIFFERENT chain46.err | no result field differs; differing fields: {'time': 1}
+IDENTICAL chain46.out
+DIFFERENT chain46.stats | no result field differs; differing fields: {'time': 1, 'version': 1}
+IDENTICAL edge.calls.tsv
+IDENTICAL edge.err
+IDENTICAL edge.out
+DIFFERENT edge.stats | no result field differs; differing fields: {'time': 1, 'version': 1}
+IDENTICAL long_v1_fib.err
+IDENTICAL long_v1_fib.out
+DIFFERENT long_v1_fib.tsv | no result field differs; differing fields: {'time': 112, 'version': 1}
+IDENTICAL long_v1_pad.err
+IDENTICAL long_v1_pad.out
+DIFFERENT long_v1_pad.tsv | no result field differs; differing fields: {'time': 30, 'version': 1}
+IDENTICAL long_v1_pl.err
+IDENTICAL long_v1_pl.out
+DIFFERENT long_v1_pl.tsv | no result field differs; differing fields: {'time': 70, 'version': 1}
+IDENTICAL long_v2_fib.err
+IDENTICAL long_v2_fib.out
+DIFFERENT long_v2_fib.tsv | no result field differs; differing fields: {'time': 111, 'version': 1}
+IDENTICAL long_v2_pad.err
+IDENTICAL long_v2_pad.out
+DIFFERENT long_v2_pad.tsv | no result field differs; differing fields: {'time': 30, 'version': 1}
+IDENTICAL long_v2_pl.err
+IDENTICAL long_v2_pl.out
+DIFFERENT long_v2_pl.tsv | no result field differs; differing fields: {'time': 70, 'version': 1}
+DIFFERENT rc.txt | no result field differs; differing fields: {'extra-lines': 1}
+     only rerun: c45force rc=0 wall=#
+     only rerun: w6 rc=0 wall=#
+DIFFERENT rc_long.txt | no result field differs; differing fields: {'order': 1}
+IDENTICAL stress.calls.tsv
+DIFFERENT stress.err | no result field differs; differing fields: {'time': 1}
+IDENTICAL stress.out
+DIFFERENT stress.stats | no result field differs; differing fields: {'time': 1, 'version': 1}
+IDENTICAL w6.calls.tsv
+IDENTICAL w6.out
+DIFFERENT w6.stats | no result field differs; differing fields: {'time': 1, 'version': 1}
+EXTRA     c45force.err (no file of this name in the reference set)
+EXTRA     c45force.out (no file of this name in the reference set)
+EXTRA     w6.err (no file of this name in the reference set)
+TOTAL vs 3.12.16 {'files': 96, 'identical': 60, 'different': 36, 'result_identical': 96, 'result_diff': 0, 'missing': 0, 'extra': 3}
+
+######## reference CPython 3.13.5
+== q109/run/out : /workspace/work/pt019/q112/r109/run/out vs /workspace/work/pt019/q114/k11/res/q109/run/out
+DIFFERENT OUT.sha256 | no result field differs; differing fields: {'order (sha256sum line order: ls|sort collation differs by locale)': 1}
+IDENTICAL chain6.a49.tsv
+IDENTICAL chain6.chain.tsv
+DIFFERENT chain6.err | no result field differs; differing fields: {'path': 1}
+IDENTICAL chain6.f5.tsv
+IDENTICAL chain6.fchk.tsv
+IDENTICAL chain6.out
+IDENTICAL chain6b.a49.tsv
+IDENTICAL chain6b.chain.tsv
+DIFFERENT chain6b.err | no result field differs; differing fields: {'path': 1}
+IDENTICAL chain6b.f5.tsv
+IDENTICAL chain6b.fchk.tsv
+IDENTICAL chain6b.out
+IDENTICAL chain6s.a49.tsv
+IDENTICAL chain6s.chain.tsv
+DIFFERENT chain6s.err | no result field differs; differing fields: {'path': 1}
+IDENTICAL chain6s.f5.tsv
+IDENTICAL chain6s.fchk.tsv
+IDENTICAL chain6s.out
+DIFFERENT e0.err | no result field differs; differing fields: {'path': 1}
+IDENTICAL e0.out
+IDENTICAL edge.a49.tsv
+DIFFERENT edge.err | no result field differs; differing fields: {'path': 1}
+IDENTICAL edge.f5.tsv
+IDENTICAL edge.out
+DIFFERENT python.txt | no result field differs; differing fields: {'version': 1}
+DIFFERENT rc.txt | no result field differs; differing fields: {'order': 1}
+IDENTICAL zr7.chain.tsv
+DIFFERENT zr7.err | no result field differs; differing fields: {'path': 1}
+IDENTICAL zr7.f5.tsv
+IDENTICAL zr7.fchk.tsv
+IDENTICAL zr7.out
+IDENTICAL zr8.chain.tsv
+DIFFERENT zr8.err | no result field differs; differing fields: {'path': 1}
+IDENTICAL zr8.f5.tsv
+IDENTICAL zr8.fchk.tsv
+IDENTICAL zr8.out
+== q109/logs : /workspace/work/pt019/q112/r109/logs vs /workspace/work/pt019/q114/k11/res/q109/logs
+IDENTICAL long_v1_fib.err
+IDENTICAL long_v1_fib.out
+DIFFERENT long_v1_fib.tsv | no result field differs; differing fields: {'time': 56, 'version': 1}
+IDENTICAL long_v1_pl.err
+IDENTICAL long_v1_pl.out
+DIFFERENT long_v1_pl.tsv | no result field differs; differing fields: {'time': 35, 'version': 1}
+IDENTICAL long_v1_pllong.err
+IDENTICAL long_v1_pllong.out
+DIFFERENT long_v1_pllong.tsv | no result field differs; differing fields: {'time': 70, 'version': 1}
+DIFFERENT long_v2_fib.err | no result field differs; differing fields: {'path': 1}
+IDENTICAL long_v2_fib.out
+DIFFERENT long_v2_fib.tsv | no result field differs; differing fields: {'time': 56, 'version': 1}
+DIFFERENT long_v2_pl.err | no result field differs; differing fields: {'path': 1}
+IDENTICAL long_v2_pl.out
+DIFFERENT long_v2_pl.tsv | no result field differs; differing fields: {'time': 35, 'version': 1}
+DIFFERENT long_v2_pllong.err | no result field differs; differing fields: {'path': 1}
+IDENTICAL long_v2_pllong.out
+DIFFERENT long_v2_pllong.tsv | no result field differs; differing fields: {'time': 70, 'version': 1}
+DIFFERENT rc_long.txt | no result field differs; differing fields: {'order': 1}
+== q111/logs : /workspace/work/pt019/q112/r111/logs vs /workspace/work/pt019/q114/k11/res/q111/logs
+IDENTICAL c45force.err
+DIFFERENT c45force.out | no result field differs; differing fields: {'time': 1}
+IDENTICAL c45force.tsv
+IDENTICAL chain45.calls.tsv
+DIFFERENT chain45.err | no result field differs; differing fields: {'time': 1}
+IDENTICAL chain45.out
+DIFFERENT chain45.stats | no result field differs; differing fields: {'time': 1, 'version': 1}
+IDENTICAL chain46.calls.tsv
+DIFFERENT chain46.err | no result field differs; differing fields: {'time': 1}
+IDENTICAL chain46.out
+DIFFERENT chain46.stats | no result field differs; differing fields: {'time': 1, 'version': 1}
+IDENTICAL edge.calls.tsv
+IDENTICAL edge.err
+IDENTICAL edge.out
+DIFFERENT edge.stats | no result field differs; differing fields: {'time': 1, 'version': 1}
+IDENTICAL long_v1_fib.err
+IDENTICAL long_v1_fib.out
+DIFFERENT long_v1_fib.tsv | no result field differs; differing fields: {'time': 111, 'version': 1}
+IDENTICAL long_v1_pad.err
+IDENTICAL long_v1_pad.out
+DIFFERENT long_v1_pad.tsv | no result field differs; differing fields: {'time': 30, 'version': 1}
+IDENTICAL long_v1_pl.err
+IDENTICAL long_v1_pl.out
+DIFFERENT long_v1_pl.tsv | no result field differs; differing fields: {'time': 70, 'version': 1}
+IDENTICAL long_v2_fib.err
+IDENTICAL long_v2_fib.out
+DIFFERENT long_v2_fib.tsv | no result field differs; differing fields: {'time': 112, 'version': 1}
+IDENTICAL long_v2_pad.err
+IDENTICAL long_v2_pad.out
+DIFFERENT long_v2_pad.tsv | no result field differs; differing fields: {'time': 30, 'version': 1}
+IDENTICAL long_v2_pl.err
+IDENTICAL long_v2_pl.out
+DIFFERENT long_v2_pl.tsv | no result field differs; differing fields: {'time': 70, 'version': 1}
+DIFFERENT rc.txt | no result field differs; differing fields: {'order': 1}
+DIFFERENT rc_long.txt | no result field differs; differing fields: {'order': 1}
+IDENTICAL stress.calls.tsv
+DIFFERENT stress.err | no result field differs; differing fields: {'time': 1}
+IDENTICAL stress.out
+DIFFERENT stress.stats | no result field differs; differing fields: {'time': 1, 'version': 1}
+IDENTICAL w6.calls.tsv
+DIFFERENT w6.err | no result field differs; differing fields: {'time': 1}
+IDENTICAL w6.out
+DIFFERENT w6.stats | no result field differs; differing fields: {'time': 1, 'version': 1}
+TOTAL vs 3.13.5 {'files': 99, 'identical': 61, 'different': 38, 'result_identical': 99, 'result_diff': 0, 'missing': 0, 'extra': 0}
+
+SUMMARY {"3.12.16": {"files": 96, "identical": 60, "different": 36, "result_identical": 96, "result_diff": 0, "missing": 0, "extra": 3}, "3.13.5": {"files": 99, "identical": 61, "different": 38, "result_identical": 99, "result_diff": 0, "missing": 0, "extra": 0}}

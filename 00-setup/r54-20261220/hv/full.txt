@@ -1,0 +1,22 @@
+R54-E.md: OK
+README.md: OK
+attack.py: OK
+cert54.jsonl: OK
+direct54.py: OK
+ref/NEXT-R54.md: OK
+ref/R53-RULING.md: OK
+ref/c16n.py: OK
+replay.sh: OK
+synthesis.py: OK
+verify54.out: OK
+verify54.py: OK
+TEST generated certificates are byte-identical
+blocks 2415
+first_incomplete 17
+mixed_positions 54
+prefixes 1903
+sampled_band_ends 4765
+singleton_bounds 10
+wide 1909
+TEST exact coverage of the recorded inputs only. Universal conclusion GAP.
+rc=0

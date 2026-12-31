@@ -1,0 +1,42 @@
+PASS manifest 68
+2 1 {'nodes': 1, 'free': 1}
+3 3 {'nodes': 1, 'pack': 1}
+4 36 {'nodes': 201, 'pack': 100, 'free': 1}
+five 41425 [('align', 5230), ('core2', 6534), ('core3', 1400), ('draw1', 1680), ('draw2', 503), ('free', 17625), ('near', 7228), ('repeat', 1225)]
+rejected mixed-step rule: one singleton and two different steps cover all five
+quota [('composite', 2085), ('paid', 5010), ('shift_or_reduced_grid', 2473), ('total', 7004)]
+examples [('OPEN', 1), ('hit', 27)]
+base13, 30038, old D3 only
+guard6 ordered by max then lex, distinct primitive and max<5*penultimate 126256 (4, 11, 13, 17, 30)
+PASS scoped checks only. WHY OPEN.
+PASS Lean Chain
+PASS Lean Z
+PASS Lean Capped11
+PASS Lean Tree11
+PASS Lean Table2
+PASS Lean Table3
+PASS Lean Table4
+PASS Lean Merge12
+PASS Lean DistanceB
+PASS Lean BoxesB
+PASS Lean SelectB
+PASS Lean ReturnB
+PASS Lean GateB
+PASS Lean InductB
+PASS Lean HeightB
+PASS Lean ReaderB
+PASS Lean FiniteB
+PASS Lean FinishB
+PASS Lean TiltC
+PASS Lean SlotsC
+PASS Lean QuotaC
+PASS Lean FifthC
+PASS Lean MasksC
+PASS Lean AlignC
+PASS Lean PairC
+PASS Lean FiveAllC
+PASS Lean BridgeC
+PASS Lean GuardC
+PASS axiom reports 178 old GateB 62 additional namespace checks 75
+PASS KEY-12C five runners and grid criterion. General existence OPEN.
+ELAPSED 96 s

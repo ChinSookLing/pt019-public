@@ -1,0 +1,3 @@
+STRESS7 seed=1 rank 5: 300 (six-row family, primitive x up to 1e9), rho = 1/(42L): ZR output 26 (all strict, 7 min > D on six speeds); failed 274 (frozen bound held in all; worst ratio 0.0412)
+STRESS7 seed=1 rank 4: 300 (six-row family, primitive x up to 1e9), rho = 1/(42L): ZR output 95 (all strict, 7 min > D on six speeds); failed 205 (frozen bound held in all; worst ratio 0.0810)
+STRESS7 seed=1 rank 3: 300 (six-row family, primitive x up to 1e9), rho = 1/(42L): ZR output 178 (all strict, 7 min > D on six speeds); failed 122 (frozen bound held in all; worst ratio 0.3421)

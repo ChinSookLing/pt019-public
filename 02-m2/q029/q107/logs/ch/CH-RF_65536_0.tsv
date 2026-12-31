@@ -1,0 +1,5 @@
+CH-RF	65536	n=94403	60577233844831	True	interp	2d	3	adjacent	True	False	False	eq	3	0.0000	[]	6.067867040634155
+CH-RF	65536	n=94401	60577233844831	True	interp	2d	3	adjacent	False	False	False	eq	65540	0.9999	[]	7.452957391738892
+CH-RF	65536	n=94402	60577233844831	True	interp	2d	4	adjacent	False	False	False	eq	65537	0.9997	[]	7.133273601531982
+CH-RF	65536	n=94401	60577233844831	True	interp	2d	3	adjacent	False	False	False	eq	65535	0.9998	[]	7.009572505950928
+#end CH-RF 65536 0 seed=60577233844831 rows=4 fail=0 secs=28.9

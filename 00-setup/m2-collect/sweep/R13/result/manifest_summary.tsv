@@ -1,0 +1,17 @@
+manifest	entries	pass	missing	known_erratum	mismatch
+R12 supply	705	705	0	0	0
+q224	570	570	0	0	0
+q229	13	13	0	0	0
+q230	87	87	0	0	0
+q231/a02	3	3	0	0	0
+q233	4	4	0	0	0
+TABLES-RUN1.sha256	20	20	0	0	0
+TABLES-RUN2.sha256	20	20	0	0	0
+Q227 cross-directory	20	14	5	1	0
+Q231 cross-directory	7	7	0	0	0
+q234 ZIP	4	4	0	0	0
+PT019-Q233-A03.zip	4	4	0	0	0
+PT019-Q231-A02.zip	3	3	0	0	0
+q247 ZIP	3	3	0	0	0
+q231/a02 separate ZIP	3	3	0	0	0
+q233 separate ZIP	4	4	0	0	0

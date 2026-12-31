@@ -1,0 +1,27 @@
+'Star.translate' depends on axioms: [propext, Quot.sound]
+'Star.across' depends on axioms: [propext, Quot.sound]
+'Star.twoRows' depends on axioms: [propext, Quot.sound]
+'Star.triangle' depends on axioms: [propext, Quot.sound]
+'Star.sameBlocker' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Star.exclude' depends on axioms: [propext, Quot.sound]
+'Star.opposite' depends on axioms: [propext, Quot.sound]
+'Star.twice' depends on axioms: [propext, Quot.sound]
+'Star.movesAway' depends on axioms: [propext, Quot.sound]
+'Star.viaTwelve' depends on axioms: [propext, Quot.sound]
+'Star.first8' depends on axioms: [propext]
+'Star.second8' depends on axioms: [propext]
+'Star.disjoint8' depends on axioms: [propext, Quot.sound]
+'Star.eliminate' depends on axioms: [propext]
+'Star.scaleBridge' depends on axioms: [propext, Quot.sound]
+'Star.bothSides' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Star.align' depends on axioms: [propext, Quot.sound]
+'Star.alignChild' depends on axioms: [propext]
+'Star.scalePointOnly' depends on axioms: [propext, Quot.sound]
+'Star.coprimeFailure' depends on axioms: [propext, Quot.sound]
+'Star.contact8' does not depend on any axioms
+'Star.via12' does not depend on any axioms
+'Star.falseCandidate' does not depend on any axioms
+'Star.variableParent' does not depend on any axioms
+'Star.variableChild' does not depend on any axioms
+'Star.peakExample' does not depend on any axioms
+'Star.peakChild' does not depend on any axioms

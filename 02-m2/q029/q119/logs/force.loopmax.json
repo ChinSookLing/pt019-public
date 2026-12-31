@@ -1,0 +1,35 @@
+{
+ "gmax": {
+  "complete_basis:q4.py:L11": 9,
+  "complete_basis:q4.py:L13": 51,
+  "complete_basis:q4.py:L21": 7,
+  "complete_basis:q4.py:L24": 42,
+  "gso:q4.py:L34": 6,
+  "gso:q4.py:L36": 15,
+  "lll_pairs:q4.py:L43": 84,
+  "lll_pairs:q4.py:L45": 257,
+  "nearby_lattice_preimage:selector.py:L105": 4,
+  "read:t7.py:L83": 1,
+  "solve:rank3.py:L44": 3,
+  "solve:rank3.py:L48": 6,
+  "to_rank3:q41_layers.py:L27": 1
+ },
+ "invocations": {
+  "dot:q4.py:L6": 720164,
+  "complete_basis:q4.py:L8": 500,
+  "proj:q4.py:L30": 3000,
+  "gso:q4.py:L32": 32563,
+  "lll_pairs:q4.py:L40": 500,
+  "frac:q41_layers.py:L17": 3000,
+  "strict:q41_layers.py:L18": 500,
+  "to_rank3:q41_layers.py:L24": 500,
+  "solve:rank3.py:L39": 500,
+  "combination:selector.py:L27": 500,
+  "nearby_lattice_preimage:selector.py:L99": 500,
+  "error_squared:selector.py:L115": 2000,
+  "safe_center:selector7.py:L77": 500,
+  "certified_anchors:t7.py:L37": 500,
+  "exact_result:t7.py:L66": 500,
+  "read:t7.py:L73": 500
+ }
+}

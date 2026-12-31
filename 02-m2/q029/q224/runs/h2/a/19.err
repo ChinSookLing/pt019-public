@@ -1,0 +1,24 @@
+Q111 CL7 BIND a49=v2 poly45 a9ce1a4c46adc9ac8a968fee28c8d4385eb313295dcc01eb093284d12a53e44e (zip a67b381d087f3cf3ea6fbede520390f6fdd0c45fff6e956de06cd4507ab7bff6) | c45 t7 da69f1048267c0ef599d2507e74465b9a84372d579a20ad78b9e2974dbc28f46 (zip 39e22f4e8f46d6a2186b6a61e9745329a42e88521cd8cbb783fc54d0dfa1bfdd) | cl7load 7272416bc0803fcafe5806f757817b9d84b4513d3858443b2739d9b4261ef4b0 | recursionlimit 1000
+TIME N f741cb4f80ad6630 dispatch 0.7899 s
+TIME N 3e1ed90aed341729 dispatch 1.0284 s
+TIME   [3e1ed90aed341729#0] lr7 0.2097 s
+TIME   [3e1ed90aed341729#0] old 0.0654 s
+TIME N 187f55800e394173 dispatch 0.9587 s
+TIME   [187f55800e394173#0] lr7 0.1566 s
+TIME   [187f55800e394173#0] old 0.1405 s
+TIME N 318a8a6e4990d7b3 dispatch 0.8096 s
+TIME   [318a8a6e4990d7b3#0] lr7 0.0002 s
+TIME   [318a8a6e4990d7b3#0] old 0.2260 s
+TIME N f565c21cd5236851 dispatch 0.8239 s
+TIME   [f565c21cd5236851#0] lr7 0.0002 s
+TIME   [f565c21cd5236851#0] old 0.5404 s
+TIME N 13eb9d310a12aebd dispatch 0.9444 s
+TIME   [13eb9d310a12aebd#0] lr7 0.1365 s
+TIME   [13eb9d310a12aebd#0] old 0.0916 s
+TIME N c083ac6733f94a2e dispatch 0.7983 s
+TIME   [c083ac6733f94a2e#0] lr7 0.0002 s
+TIME   [c083ac6733f94a2e#0] old 0.7429 s
+TIME N 4d50c6ba41fb278d dispatch 0.8424 s
+TIME   [4d50c6ba41fb278d#0] lr7 0.0002 s
+TIME   [4d50c6ba41fb278d#0] old 0.0970 s
+FP224 acc_calls=4 acc_cmp=56 acc_mod=48 acc_mul=72 acc_sub=24 calls=7 gate_cmp=32 gate_k1=1 gate_k3=1 gate_k4=1 gate_k6=4 gate_mod=32 hit=4 miss=3 miss_gate=3

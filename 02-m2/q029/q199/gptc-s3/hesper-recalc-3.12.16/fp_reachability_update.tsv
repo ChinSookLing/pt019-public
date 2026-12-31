@@ -1,0 +1,4 @@
+e	lift_count	dim	local_status	exact_routing	remaining
+55	1772	4	local COUNTEREXAMPLE per Q209	not high-rank reachable for these u; (d) e55 passes / e60,100 fails by A00 receipt only	other natural high-rank reachability OPEN; no code change
+60	1772	4	local COUNTEREXAMPLE per Q209	not high-rank reachable for these u; (d) e55 passes / e60,100 fails by A00 receipt only	other natural high-rank reachability OPEN; no code change
+100	1772	4	local COUNTEREXAMPLE per Q209	not high-rank reachable for these u; (d) e55 passes / e60,100 fails by A00 receipt only	other natural high-rank reachability OPEN; no code change

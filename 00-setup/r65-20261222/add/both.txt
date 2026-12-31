@@ -1,0 +1,113 @@
+./ADD.md: OK
+./cross.py: OK
+./expected/cross.out: OK
+./expected/families.out: OK
+./expected/levels.csv: OK
+./expected/levels.out: OK
+./expected/verify.out: OK
+./expected/witnesses.csv: OK
+./families.py: OK
+./inputs/PT019-R65-A00-E.zip: OK
+./inputs/PT019-R65H-A03.zip: OK
+./levels.py: OK
+./replay.sh: OK
+./verify.py: OK
+A00 37/37 A03 19/19 PASS
+first hit 1/7 45 1 2 6 7 8 9 10 11 12 13 14 15 16 17 18 20 21 22 23 24 25 26 27 29 30 31 32 33 34 35 36 37 38 39 40 41 42 43 44 45 46 47 48 49 50
+first hit 6/43 3 3 4 5
+first hit 5/37 2 19 28
+three disjoint bands: (2/15,11/81] (3/22,11/78] (11/78,1/7]
+positive shifts 50, D3 50, mu > M(0) 50 PASS
+checked safe laps 588 bands 50 witnesses 50 PASS
+A03 stored 455 = 405 R1 + 45 COVER + 5 search cap
+row 13: multi-level [3/2,31/16), safety [3/2,31/16] PASS
+row 28: four local labels, switch 5/36, nearest at 1/7 blocked, max 2/17 PASS
+row 50: single [-1/8,29/24] vs merged [-29/24,53/24] PASS
+recovered 45..49. Full shift 50/50 PASS
+input by size [(5, 100), (6, 414), (7, 37), (8, 36), (9, 8), (10, 6), (11, 5), (12, 3), (13, 5), (14, 4), (15, 3)]
+A1 704 455 point-only [(1, 2, 3, 4, 5, 6)]
+A2 741 455 added 0
+A3 326 84 added 0
+total, stored, missing, extra 455 455 0 0
+integer family check PASS
+REPORT.md: OK
+audit.py: OK
+lib.py: OK
+gen.py: OK
+gen2.py: OK
+gen3.py: OK
+scanA.py: OK
+taskA_check.py: OK
+taskB.py: OK
+replay.sh: OK
+nontrivial_q5to15.txt: OK
+candidates.txt: OK
+candidates2.txt: OK
+candidates3.txt: OK
+scanA.csv: OK
+scanA2.csv: OK
+scanA3.csv: OK
+taskA_check.out: OK
+taskB.out: OK
+R65H-A03 replay PASS
+./AUDIT.md: OK
+./PLAN.md: OK
+./R65-E.md: OK
+./README.md: OK
+./REVIEW.md: OK
+./check_variant.py: OK
+./coverage.py: OK
+./expected/card50.csv: OK
+./expected/coverage.csv: OK
+./expected/coverage.out: OK
+./expected/lower.out: OK
+./expected/peaks.csv: OK
+./expected/reduce.out: OK
+./expected/selector.out: OK
+./expected/sieve_a.out: OK
+./expected/sieve_b.out: OK
+./expected/states.sha256: OK
+./expected/variant.out: OK
+./expected/verify_coverage.out: OK
+./expected/verify_lock.out: OK
+./lock.py: OK
+./lock.txt: OK
+./lower.cpp: OK
+./reduce.py: OK
+./ref/LEVER-PRE.md: OK
+./ref/PT019-R65-ADD-FABLE.md: OK
+./ref/geometry.py: OK
+./ref/nontrivial_q5to15.txt: OK
+./replay.sh: OK
+./seeds.txt: OK
+./selector.py: OK
+./sieve_a.cpp: OK
+./sieve_b.cpp: OK
+./templates.txt: OK
+./test_selector.py: OK
+./verify_coverage.py: OK
+./verify_lock.py: OK
+PASS lower.out
+PASS sieve_a.out
+PASS sieve_b.out
+PASS states.sha256
+PASS reduce.out
+totals 47302 38469 34704 3765 templates 165
+PASS verify_lock.out
+AP six-row witnesses 31, width 1/84
+T 165 AP 28 at 2/4/8 leaves 12075 3196 256 unchanged AP 34
+depth 1/2/3 170 21 2 PASS
+PASS peaks.csv
+PASS card50.csv
+PASS coverage.csv
+PASS coverage.out
+PASS verify_coverage.out
+templates < = > 1/7 27 136 2
+AP 23 card 50 old 37 new 13
+coverage intervals 72 D3 50 PASS
+PASS variant.out
+PASS selector.out
+D3 PASS
+R65 FULL PASS
+R65H ADD --both PASS
+rc=0

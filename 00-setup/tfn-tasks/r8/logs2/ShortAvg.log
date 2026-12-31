@@ -1,0 +1,4 @@
+'PT019Spec.R8Short.avg_exists' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PT019Spec.R8Short.grid_accept' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PT019Spec.R8Short.row_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PT019Spec.R8Short.short_accept' depends on axioms: [propext, Classical.choice, Quot.sound]

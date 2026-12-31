@@ -1,0 +1,3 @@
+{"label": "exhaustive nondecr primitive max<=20", "N": 8, "n": 645482, "secs": 16.1, "stats": {"grid": 645479, "primes": {"367": 645482}, "exact": 3}, "fails": [], "nfail": 0}
+{"label": "exhaustive nondecr primitive max<=16", "N": 9, "n": 483340, "secs": 15.8, "stats": {"grid": 483339, "primes": {"383": 483340}, "exact": 1}, "fails": [], "nfail": 0}
+{"label": "exhaustive nondecr primitive max<=14", "N": 10, "n": 492185, "secs": 15.8, "stats": {"grid": 492184, "primes": {"269": 492185}, "exact": 1}, "fails": [], "nfail": 0}

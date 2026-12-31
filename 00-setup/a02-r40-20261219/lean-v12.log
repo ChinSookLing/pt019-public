@@ -1,0 +1,13 @@
+PT019/TFN_R40_v12.lean:752:14: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+note: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+PT019/TFN_R40_v12.lean:1071:14: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+note: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+PT019/TFN_R40_v12.lean:1095:16: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+note: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+PT019/TFN_R40_v12.lean:1561:95: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+note: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+
+real	6m52.017s
+user	0m26.499s
+sys	0m2.660s
+rc=0

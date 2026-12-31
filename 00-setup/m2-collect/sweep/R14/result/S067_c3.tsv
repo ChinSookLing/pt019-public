@@ -1,0 +1,5 @@
+quantity	exact_value	status
+2*3*(3/2)^2	27/2	exact
+2^3	8	insufficient
+2^4	16	adopted by Q234
+c3	4	old text X; numerical tables unchanged

@@ -1,0 +1,10 @@
+id	row	cell	color
+S014	M2 今日 12-10	umn_v2 採用 P5 · Q182 TEST	TEST·終點
+S015	M2 今日 12-10	v9 替換回放 · 逐位元一致	TEST·終點
+S016	M2 今日 12-10	chain6_v10 · CL6 TEST 基線	TEST·終點
+S017	M2 今日 12-10	Q173 GPT-C 終版 · T3 齊件 Q183	TEST·終點
+S018	M2 今日 12-10	κ≥2 下界 · Q179 TEST	TEST·待升
+S019	M2 今日 12-10	SRM κ≤3 · Q179 卡情形 C	OPEN/GAP
+S020	M2 今日 12-10	S 族可達性 · OPEN	OPEN/GAP
+S021	M2 今日 12-10	GPT-C C_R7 Q177 · 4/4 Q183 收件	TEST·終點
+S022	M2 今日 12-10	DeepSeek 復算 · Q180 0 差 TEST	TEST·終點

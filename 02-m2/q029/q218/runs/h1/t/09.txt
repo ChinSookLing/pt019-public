@@ -1,0 +1,7 @@
+== T4 Q=2^60 x=XS[1] Q210-tag=umn config=cl7chain_v5-test budget=120s
+rank-3 centre (unsorted rows): umn_r7 (v4) ok, ZR failed, frozen r=3 failure bound held True (ratio 5.06e-20)
+log: rank 3: ZR failed, C3 along b1 (|b1|_inf=2, bound ratio 0.000) ; rank 2: LR2-SQ 1569275433846670190366377515281001110953123899791251576393/1569275433846670191867962074519361076244966789001450094596 (|x|_1=5902958103...
+rank-2 tail: A=[(1, 0), (-2, 1), (0, 1), (1, 1), (1152921504606846974, 1), (1152921504606846975, 1)] x=(1180591620717411303425, 4722366482869645213701) | |x|_1=5902958103587056517126 21L=24211351596743786496 -> route LR2-SQ | frozen umn.construct: AssertionError | umn_v2.construct: ok w=(-1, 1152921504606846976)
+chain_zr certified: route LR2-SQ, a/D sha c84c2b330405202c, accept (7 min >= D) True
+Q210 same job: chain_zr not completed: AssertionError consecutive-lines lemma violated
+T4 PASS

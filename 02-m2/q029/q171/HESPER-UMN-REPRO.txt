@@ -1,0 +1,7 @@
+52 L23 AssertionError consecutive-lines lemma violated
+53 L23 AssertionError consecutive-lines lemma violated
+61 L23 AssertionError consecutive-lines lemma violated
+1101 OverflowError int too large to convert to float
+# Hesper 独立复现（2026-12-09 22:3x +08）：S=[(x,1),(x+1,1),(2x+1,2)], x=2^k。
+# float atan2 三者并列，按元组排序选中 (x,1),(x+1,1)，但真角序里 (2x+1,2) 夹在两者之间且 = a+b → L23 断言。k=52 起即触发（GPT-C 报 62 bits）。
+# x=2^1100：L14 int→float OverflowError。与 v8 L266 同族（FP-ORDER），同一整数精确键可修。可达性未证 → 局部 TEST，不是 M2 反例。

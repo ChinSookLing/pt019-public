@@ -1,0 +1,5 @@
+case	category	route	u	a	D	closed	strict	scope
+Q132-replay45-6	natural-dim3	ZR3	[2696, 3621, 6749, 9463, 10811, 12159]	2935	5116	True	True	frozen certificate acceptance replay; not full dispatch
+Q132-replay45-14	natural-dim2	ZR3	[2163, 4719, 5600, 5803, 10183, 11262]	397781	459240	True	True	frozen certificate acceptance replay; not full dispatch
+Q132-replay46-1	natural-dim3	ZR3	[1718, 2353, 6369, 7102, 7507, 9455]	9481	11173	True	True	frozen certificate acceptance replay; not full dispatch
+boundary	local	closed not strict	[1,2,3,4,5,6]	1	7	True	False	local equality guard test; no natural route claim

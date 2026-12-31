@@ -1,0 +1,91 @@
+README.md: OK
+RULING.md: OK
+audit49.py: OK
+audit49.out: OK
+replay.sh: OK
+ref/PT019-R49-A00-E.zip: OK
+ref/PT019-R49-E-SEATS.zip: OK
+README.md: OK
+RULING.md: OK
+R49-E.md: OK
+verify.py: OK
+verify.out: OK
+windows.tsv: OK
+replay.sh: OK
+ref/MAIN.md: OK
+ref/PT019-R48-S-FABLE-K.zip: OK
+ref/PT019-R48S-S-SEATS.zip: OK
+ref/R28-C-RULING.md: OK
+ref/R28-C.md: OK
+ref/SIGNED.md: OK
+ref/audit.out: OK
+ref/audit.py: OK
+ref/guard.json: OK
+ref/v19a-extract.txt: OK
+A03-note.md: OK
+A04-kimi-R49E.md: OK
+A10-qwen-R49E.md: OK
+README.md: OK
+RULING.md: OK
+R49-E.md: OK
+verify.py: OK
+verify.out: OK
+windows.tsv: OK
+replay.sh: OK
+ref/MAIN.md: OK
+ref/PT019-R48-S-FABLE-K.zip: OK
+ref/PT019-R48S-S-SEATS.zip: OK
+ref/R28-C-RULING.md: OK
+ref/R28-C.md: OK
+ref/SIGNED.md: OK
+ref/audit.out: OK
+ref/audit.py: OK
+ref/guard.json: OK
+ref/v19a-extract.txt: OK
+PT019-R48-S-FABLE-K.zip 10 hashes OK
+Fable summary only (no scan): 16055996395 84369 0 0
+PT019-R48S-S-SEATS.zip 5 hashes OK
+closed at 2/15: 14/45 7/15 8/15 31/45 strict: empty
+t 7/15 edges [(4, 11, '2/15'), (4, 39, '6/43')] deletion windows [(4, '36/77', '10/21')]
+t 14/45 edges [(6, 39, '2/15')] deletion windows [(6, '85/273', '30/91'), (39, '15/49', '13/42')]
+row | components | max on closure | gamma | (b+gamma)/2 - max | first strong point
+1 6 6/49 34/273 43/3822 1/24
+4 4 10/77 269/2184 151/48048 19/78
+5 8 9/77 67/546 191/12012 85/429
+6 6 12/91 89/728 1/1456 179/1078
+7 6 5/39 19/156 3/728 23/78
+11 4 3/35 131/1092 499/10920 167/455
+39 2 1/14 19/308 19/616 181/588
+s=t=29/62 folds [29, 8, 21, 12, 17, 9, 15] parent margins [170, 2, 106, 34, 74, 10, 58]
+child (omit 4) margins [141, 85, 22, 57, 1, 43]
+D witness 7 4 beta 617/4368 R 4843/42588 s 29/62 t 29/62
+H* correction, strict parent, all powers obstruction guard: TEST
+D witness 7 1 beta 185/1344 R 1159/16128 s 6/49 t 1/8
+Qwen: padded energy 4 q=19 bound 92081/186200
+direct exponents 1 415062 4875150 interval /10000 10890 11135
+direct exponents 2 18556925035462 150422684132490 interval /10000 702 735
+TEST. General R48-S, hS, TF-N, full Lean OPEN.
+R49-E replay x2 identical
+v count max gamma slack
+1 6 6/49 34/273 43/3822
+4 4 10/77 269/2184 151/48048
+5 8 9/77 67/546 191/12012
+6 6 12/91 89/728 1/1456
+7 6 5/39 19/156 3/728
+11 4 3/35 131/1092 499/10920
+39 2 1/14 19/308 19/616
+windows.tsv 36/36, seat endpoints 7/7, smallest slack 1/1456 at v=6
+break D at speed 4 beta 617/4368 R 4843/42588 u 29/62 s 29/62 t 29/62 child/parent integer margins 1 2
+break D at speed 1 beta 185/1344 R 1159/16128 u 6/49 s 6/49 t 1/8 child/parent integer margins 0 0
+break D at speed 1 beta 185/1344 R 1159/16128 u 43/49 s 43/49 t 7/8 child/parent integer margins 0 0
+break D at speed 12 beta 31/96 R -7/8 u 1/3 s 1/3 t 17/48 child/parent integer margins 0 0
+fixed v=7 | open interval | max on closure
+185/1344 2503/16128 199/2304
+1529/5376 1159/4032 7/576
+6905/16128 1159/2688 7/384
+1529/2688 9223/16128 7/384
+2873/4032 3847/5376 7/576
+13625/16128 1159/1344 199/2304
+D holds for v=7 for all u, yet G(7) via 1/7 -> 1/8. D breaks for v=1.
+TEST exact rational checks passed
+A00 ruling | exact audit x2 identical | general hS and TF-N OPEN

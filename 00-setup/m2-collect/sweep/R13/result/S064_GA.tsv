@@ -1,0 +1,6 @@
+k	m	s	R0	env	Q234_swap_bound	Q234_round_bound	result
+3	4	14	30	[30, 60, 90]	-	-	PASS
+4	5	12	27	[27, 53, 79, 106]	-	-	PASS
+2	3	14	30	[30, 60]	20	21	PASS
+3	4	12	26	[26, 52, 78]	-	-	PASS
+2	3	13	28	[28, 56]	19	20	PASS

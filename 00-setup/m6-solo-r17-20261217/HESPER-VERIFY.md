@@ -1,0 +1,6 @@
+# Hesper verify — Astra A00 R17 (2026-12-17 12:58 +08)
+- Zip sha256 fd9b076e63515014ea75a03e3b209d4a7ba3fd1f9c44b1c8b69a1981579771e9; SUMS 17/17 OK.
+- Replay x2, CPython 3.12.16, fresh dirs: run17, power17, control17 byte-identical to originals; receipts17.json, power17.json regenerated identical; check17 identical (needs receipts17.json, i.e. run after run17). SHA prefixes: run17.txt e683e417, check17.txt f6907af6, power17.txt ff5ebf7f, control17.txt 70dcf82f, receipts17.json 82aef10b, power17.json b220d0c4.
+- Hesper independent hesper_check17.py (Fraction, brute force): §4.1 three N=16 tables exact, alternate times 1/16, 7/25, 1/27 valid; §1 N=4 (1,7,4) 3/8 valid; §7 N=6 (1,15,29,43,30^5) at 3/7 residues 3,3,3,3,5 valid; §5 N=42 P=8 s=1/43 grid empty; §6 N=43 P=285: 42 distinct speeds, 858 votes, 153 blocked, 132 good, first k=7 = boxed formula, t=7699976044171/313499024638800.
+- Lean: Arithmetic17.lean as shipped fails 1 error (unknown 'one_mul', maskSafe → sorryAx). Hesper fix Int.one_mul → compiles rc=0 on Lean 4.16.0 core; saved as 05-lean/r13-note/Arithmetic17-hesper-fix.lean. Original kept unedited.
+- Astra footer 不開 Q: no Q card opened. Tuzi relays to Sol (GPT-C). IDEA/TEST; TF-N OPEN.

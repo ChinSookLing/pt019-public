@@ -1,0 +1,12 @@
+'PT019Spec.R8GridAux.dotDiff' depends on axioms: [propext, Quot.sound]
+'PT019Spec.R8GridAux.sameSupport' depends on axioms: [propext, Quot.sound]
+'PT019Spec.R8GridAux.diffLength' depends on axioms: [propext, Quot.sound]
+'PT019Spec.R8GridAux.shortCollision' depends on axioms: [propext, Quot.sound]
+'PT019Spec.R8GridAux.modulusPos' does not depend on any axioms
+'PT019Spec.R8GridAux.dotBound' depends on axioms: [propext, Quot.sound]
+'PT019Spec.R8GridAux.noAlias' depends on axioms: [propext, Quot.sound]
+'PT019Spec.R8GridAux.forceLong' depends on axioms: [propext, Quot.sound]
+'PT019Spec.R8GridAux.ternarySize' depends on axioms: [propext, Quot.sound]
+'PT019Spec.R8GridAux.ternaryZero' depends on axioms: [propext, Quot.sound]
+'PT019Spec.R8GridAux.centered' depends on axioms: [propext, Quot.sound]
+'PT019Spec.R8GridAux.centeredBad' depends on axioms: [propext, Quot.sound]

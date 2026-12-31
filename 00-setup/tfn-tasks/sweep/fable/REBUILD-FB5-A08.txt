@@ -1,0 +1,101 @@
+# PT-019 Non-Author Lean 4.16.0 Double-Compile Record — FB5.lean (A08 Puck)
+
+- Timestamp: 2026-12-28 14:58–15:00 MYT (UTC+8)
+- Verifier: Puck (A08, non-author)
+- Toolchain: Lean (version 4.16.0, x86_64-unknown-linux-gnu, commit 128a1e6b0a82, Release)
+- Binary: /home/box/.elan/toolchains/leanprover--lean4---v4.16.0/bin/lean
+- Imports: none (FB5.lean has no `import` line; core library only, no Std/Mathlib). Built standalone with `-R <run dir>`. No local .lean dependencies inside the zip.
+
+## Inputs (downloads/)
+| file | bytes | SHA-256 |
+|---|---|---|
+| PT019-FB-5-FABLE.zip | 25878 | 4ce1662b0565f43cb521f23b04e539975fece9d6ed8d2dd6fefa5bedbb8349a7 |
+| FB-5-Fable.md | 23158 | 3a0ecf936be3ef9471f265f85d7e630607f6596c80b25fb87d2e9744c45441ce |
+| FB5.lean | 9730 | c475155157e6efc1263d449fbd5eb7ec14f6651bc6541d9c0cfb1b5f1454bffa |
+
+- `unzip -t PT019-FB-5-FABLE.zip`: No errors detected. Zip holds 9 entries + directory (FB5.lean, FB-5-Fable.md, FB5.lean.out, fb5_check.py/.out, fb5_kick_census.py/.out, replay.sh, SHA256SUMS).
+- Unpacked to /workspace/pt019-fable-fb5/unpacked/PT019-FB-5-FABLE/
+
+## Zip SHA256SUMS (sha256sum -c): 8/8 OK, 0 FAIL
+```
+FB-5-Fable.md: OK
+FB5.lean: OK
+FB5.lean.out: OK
+fb5_check.py: OK
+fb5_check.out: OK
+fb5_kick_census.py: OK
+fb5_kick_census.out: OK
+replay.sh: OK
+```
+
+## Byte-for-byte match, zip vs standalone downloads
+- FB5.lean: identical (cmp)
+- FB-5-Fable.md: identical (cmp)
+
+## Double compile
+Run 1 (build/run1, clean folder, source copied from downloads/FB5.lean):
+- start 2026-12-28 14:58:04 MYT, end 14:58:07 MYT, elapsed ≈ 3.2 s
+- command: `lean -R . -o FB5.olean FB5.lean`
+- rc=0; stderr 0 bytes (0 warnings); stdout 673 bytes = the 12 `#print axioms` lines shipped by the author; "Try this:" = 0
+- FB5.olean SHA-256: 3da5aebb5eb892f7d31b6f8296006c93ae764fcd918aa065e2a2b0a30060173a (1,383,672 bytes)
+
+Run 2 (build/run2, separate clean folder):
+- start 2026-12-28 14:58:07 MYT, end 14:58:11 MYT, elapsed ≈ 3.3 s
+- command: `lean -R . -o FB5.olean FB5.lean`
+- rc=0; stderr 0 bytes (0 warnings); stdout 673 bytes; "Try this:" = 0
+- FB5.olean SHA-256: 3da5aebb5eb892f7d31b6f8296006c93ae764fcd918aa065e2a2b0a30060173a (1,383,672 bytes)
+
+- Byte-identical .olean Run 1 vs Run 2: YES (cmp)
+- Run 1 stdout identical to author's FB5.lean.out (b2d63f93…): YES
+
+## Author replay (copy in build/replay, originals untouched)
+- lean FB5.lean output identical to FB5.lean.out
+- python3 -I fb5_check.py: rc=0, output byte-identical to fb5_check.out
+- python3 -I fb5_kick_census.py: rc=0, output byte-identical to fb5_kick_census.out
+
+## Forbidden-token scan (FB5.lean)
+Outside comments (block and line comments stripped):
+- sorry = 0
+- admit = 0
+- native_decide = 0
+- "axiom " = 0
+- partial def = 0
+- unsafe = 0
+- implemented_by = 0
+- extern = 0
+Raw text: sorry, native_decide, "axiom ", partial def each appear once, all on line 3, inside the header comment 「不用 sorry / axiom / native_decide / partial def。」; the remaining raw hits of "axiom" are the 12 `#print axioms` commands (lines 227–238). None is code.
+(`decide` is used in code, 14 occurrences; it is a kernel-checked decision procedure, not native_decide.)
+
+## #print axioms — every declaration in FB5.lean (23: 5 def + 18 theorem)
+Checked on a copy (build/axioms/FB5_allax.lean = FB5.lean + 23 appended `#print axioms` lines); rc=0, stderr 0 bytes. The first 12 lines are the author's own prints, repeated below in declaration order.
+```
+'FB5.fold' does not depend on any axioms
+'FB5.passes' does not depend on any axioms
+'FB5.foldr' does not depend on any axioms
+'FB5.addm' does not depend on any axioms
+'FB5.subm' does not depend on any axioms
+'FB5.fold_eq' does not depend on any axioms
+'FB5.passes_cons' does not depend on any axioms
+'FB5.add_mod_addm' depends on axioms: [propext, Quot.sound]
+'FB5.neg_mod' depends on axioms: [propext, Quot.sound]
+'FB5.addm_neg' depends on axioms: [propext, Quot.sound]
+'FB5.sub_mod_subm' depends on axioms: [propext, Quot.sound]
+'FB5.arc3_lin' depends on axioms: [propext, Quot.sound]
+'FB5.arc3' depends on axioms: [propext, Quot.sound]
+'FB5.kick' depends on axioms: [propext, Quot.sound]
+'FB5.phase_lock' depends on axioms: [propext, Quot.sound]
+'FB5.foldr_step' depends on axioms: [propext, Quot.sound]
+'FB5.fold_step' depends on axioms: [propext, Quot.sound]
+'FB5.margin_pass' depends on axioms: [propext, Quot.sound]
+'FB5.kick_demo' depends on axioms: [propext, Quot.sound]
+'FB5.kick_demo_x_fails' does not depend on any axioms
+'FB5.kick_demo_kicked' does not depend on any axioms
+'FB5.variantC_demo' does not depend on any axioms
+'FB5.margin_demo' depends on axioms: [propext, Quot.sound]
+```
+Result: 23/23 clean. 12 depend only on [propext, Quot.sound]; 11 depend on no axioms. Classical.choice: 0. No custom axioms, no sorryAx, no Lean.ofReduceBool.
+
+## Verdict
+A08 non-author Lean 4.16.0 double-compile of FB5.lean: **PASS**.
+
+终端公式（TF）OPEN · 关网（WEB OFF）· 不开 Q · 不上墙、不改台账

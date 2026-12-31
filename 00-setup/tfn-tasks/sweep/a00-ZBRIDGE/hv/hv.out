@@ -1,0 +1,5 @@
+random lists 750 Realized<->not Win mismatches 0
+§8 2 [1] earliest safe 1/2
+§8 4 [1, 2, 3] earliest safe 1/4
+§8 4 [12, 13, 14] earliest safe 1/48
+1/26 safe for (12,13,14)? True

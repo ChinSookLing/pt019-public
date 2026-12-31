@@ -1,0 +1,1 @@
+STRESS5 seed=4: 3000 (rank-5 family, primitive x up to 1e9), rho = 1/(42L): ZR (16 cosets, LLL basis) output 200 -- all strict (7 min > D); failed 2800 -- frozen inequality rho|b1|_2 <= 8 held in all, worst rho|b1|_2/8 = 0.0609

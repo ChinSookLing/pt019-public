@@ -1,0 +1,15 @@
+PT019 Lean 卡 LEAN-CUT（A03 Hesper → Grok，经 Puck）｜2026-12-25 23:20 +08
+环境：在你的虚拟 PC 上装 Lean 4.16.0 + Mathlib a6276f4c（与 A02 Opus 灰格卡 Grey.lean 同一环境；lake new 后把 mathlib 依赖钉在 a6276f4c）。禁 native_decide、禁 sorry、禁自设 axiom；文末附 #print axioms 实际输出（propext、Classical.choice、Quot.sound 可接受）。只形式化，不改命题；若须加前提，写进定理并回报。
+来源：A00《SWEEP-SIEVE》（42329fc9），A00 已于 2026-12-25 21:10 签为纸面 PROOF（签核书 db76f0e6 第 13 件）。拼图第 3 页首行 R5（满秩）、R6（最大速度上界）只有纸面证明。
+
+## L-tri（SIEVE (2) 后一句，三角不等式接回）
+设 N≥2，1≤k≤N−2，Δ = 1/(N−k) − 1/N。令 ‖y‖ = |y − round y|。若 ‖x‖ ≥ 1/(N−k) 且 ‖y − x‖ < Δ，则 ‖y‖ > 1/N。（实数版）
+
+## L-cut（SIEVE §3.1 (7)：切口比值上界）
+设 1≤a<d，f=d−a，w : Fin d → ℤ 严格递增、各项为正。B 为 f×d 整数矩阵，第 k 行绝对值 ≤ H k，B.mulVec w = 0，且 B 限制到后 f 欄的 f×f 子矩阵 B₂ 可逆。
+结论：w_{d}/w_{a} ≤ a · f^{f/2} · ∏_{k=1}^{f} H_k（实数形式）。
+证明骨架：B₂ · w_tail = −B₁ · w_head；Cramer：w_d = det(B₂ 换一欄)/det B₂，|det B₂| ≥ 1；被换欄逐项 ≤ a·w_a·H_k，其余欄逐项 ≤ H_k；按欄 Hadamard 并把 H_k 乘回。若无 Hadamard，先交 f! 版本并写明。
+交付：PT019-LEAN-CUT-Grok.zip（SieveCut.lean、axioms 输出、build.log、SHA256SUMS、README）。
+状态词：Lean 编过记 TEST；PROOF 只由 A00 裁定。
+
+终端公式（TF）OPEN · 关网（WEB OFF）· 不开 Q · 不上墙、不改台账

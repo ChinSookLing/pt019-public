@@ -1,0 +1,72 @@
+a01 rc=0 wall=0s : ACC
+a02 rc=0 wall=1s : ILL
+a03 rc=0 wall=0s : D xs0chain 55
+a04 rc=0 wall=1s : D xs0chain 60
+a05 rc=0 wall=0s : D xs0chain 100
+a06 rc=0 wall=2s : D xs0disp 55
+a07 rc=0 wall=1s : D xs0disp 60
+a08 rc=0 wall=2s : D xs0disp 100
+a09 rc=0 wall=0s : D a00 8
+a10 rc=0 wall=1s : D a00 10
+a11 rc=0 wall=1s : D a00 12
+a12 rc=0 wall=0s : D a00 55
+a13 rc=0 wall=1s : D a00 60
+a14 rc=0 wall=0s : D a00 100
+r_replay45 rc=0 wall=24s
+a15 rc=0 wall=17s : N chain 10 1 8
+r_replay46 rc=0 wall=23s
+a16 rc=0 wall=20s : N chain 14 1 8
+a17 rc=0 wall=23s : N chain 18 1 8
+a18 rc=0 wall=42s : N low 10 1 8
+a19 rc=0 wall=21s : N low 12 1 8
+a20 rc=0 wall=23s : N low 14 1 8
+a21 rc=0 wall=40s : N low 16 1 8
+a22 rc=0 wall=25s : N low 18 1 8
+a23 rc=0 wall=56s : N low 20 1 4
+t01 rc=0 wall=1s : T4 55 0 umn 900
+t02 rc=0 wall=0s : T4 55 0 v2 900
+t03 rc=0 wall=0s : T4 55 1 umn 120
+t04 rc=0 wall=1s : T4 55 1 v2 120
+t05 rc=0 wall=0s : T4 55 2 umn 120
+t06 rc=0 wall=0s : T4 55 2 v2 120
+t07 rc=0 wall=0s : T4 60 0 umn 900
+t08 rc=0 wall=1s : T4 60 0 v2 900
+t09 rc=0 wall=0s : T4 60 1 umn 120
+t10 rc=0 wall=0s : T4 60 1 v2 120
+t11 rc=0 wall=1s : T4 60 2 umn 120
+t12 rc=0 wall=0s : T4 60 2 v2 120
+t13 rc=0 wall=0s : T4 100 0 umn 900
+t14 rc=0 wall=1s : T4 100 0 v2 900
+t15 rc=0 wall=0s : T4 100 1 umn 120
+t16 rc=0 wall=0s : T4 100 1 v2 120
+t17 rc=0 wall=1s : T4 100 2 umn 120
+t18 rc=0 wall=0s : T4 100 2 v2 120
+t19 rc=0 wall=1s : T5 30 r3 300
+t20 rc=0 wall=0s : T5 30 r2 300
+t21 rc=0 wall=0s : T5 53 r3 300
+t22 rc=0 wall=1s : T5 53 r2 300
+t23 rc=0 wall=0s : T5 55 r3 300
+t24 rc=0 wall=1s : T5 55 r2 300
+t25 rc=0 wall=0s : T5 60 r3 300
+t26 rc=0 wall=1s : T5 60 r2 300
+t27 rc=0 wall=0s : T5 100 r3 300
+t28 rc=0 wall=1s : T5 100 r2 300
+r_edge rc=0 wall=262s
+r_w6 rc=0 wall=10s
+r_stress rc=0 wall=87s
+r_dir4 rc=0 wall=82s
+r_dir5 rc=0 wall=93s
+m_v6_w6_1 rc=0 wall=2s
+m_v6_w6_2 rc=0 wall=2s
+m_v6_stress_1 rc=0 wall=9s
+m_v6_edge_1 rc=0 wall=58s
+m_v6_stress_2 rc=0 wall=8s
+m_v6_edge_2 rc=0 wall=43s
+m_v6_stress_3 rc=0 wall=8s
+m_v6_edge_3 rc=0 wall=42s
+r_chain46 rc=0 wall=494s
+r_chain45 rc=0 wall=303s
+m_v6_chain_1 rc=0 wall=38s
+m_v6_chain_2 rc=0 wall=43s
+m_v6_chain_3 rc=0 wall=31s
+DONE

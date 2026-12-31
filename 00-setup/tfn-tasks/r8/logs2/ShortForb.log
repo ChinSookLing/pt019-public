@@ -1,0 +1,19 @@
+R8b/ShortForb.lean:27:6: warning: 'exact lt_of_lt_of_le Real.pi_lt_d4 (by norm_num)' tactic does nothing
+note: this linter can be disabled with `set_option linter.unusedTactic false`
+R8b/ShortForb.lean:28:6: warning: 'exact lt_of_lt_of_le Real.pi_lt_315 (by norm_num)' tactic does nothing
+note: this linter can be disabled with `set_option linter.unusedTactic false`
+R8b/ShortForb.lean:27:6: warning: this tactic is never executed
+note: this linter can be disabled with `set_option linter.unreachableTactic false`
+R8b/ShortForb.lean:28:6: warning: this tactic is never executed
+note: this linter can be disabled with `set_option linter.unreachableTactic false`
+R8b/ShortForb.lean:60:92: warning: 'exact Real.one_sub_sq_div_two_le_cos _' tactic does nothing
+note: this linter can be disabled with `set_option linter.unusedTactic false`
+R8b/ShortForb.lean:60:92: warning: this tactic is never executed
+note: this linter can be disabled with `set_option linter.unreachableTactic false`
+R8b/ShortForb.lean:187:94: warning: 'exact Real.one_sub_sq_div_two_le_cos _' tactic does nothing
+note: this linter can be disabled with `set_option linter.unusedTactic false`
+R8b/ShortForb.lean:187:94: warning: this tactic is never executed
+note: this linter can be disabled with `set_option linter.unreachableTactic false`
+'PT019Spec.R8Short.forb3' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PT019Spec.R8Short.forb4' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PT019Spec.R8Short.forbK' depends on axioms: [propext, Classical.choice, Quot.sound]

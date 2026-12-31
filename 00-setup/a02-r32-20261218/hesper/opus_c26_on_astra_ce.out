@@ -1,0 +1,2 @@
+run: {'mode': 'single', 'free': (), 'status': 'MISS'} <class 'dict'>
+profile: [('joint', None, 'no-cell', None), ('single', 19, 'split122', ((2,), (3, 4), (0, 1))), ('single', 534, 'split122', ((2, 3), (1,), (0, 4))), ('single', 41, 'split122', ((0, 1), (2, 3), (4,)))]

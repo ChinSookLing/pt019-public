@@ -1,0 +1,27 @@
+rc=0
+rc=0
+SAME
+./sources/COMMON.md: OK
+./sources/OPUS.md: OK
+./sources/PT019-FAREY-A00-FO.md: OK
+./test.out: OK
+log gate | N >= 1000 f/N <= 1/6 rational comparison OK
+log gate | N >= 4000 f/N <= 1/5 rational comparison OK
+three gate | last comparison OK
+three gate | disjoint groups 23180
+B | odd b exceptions 121 (b,a) pairs 13129 least rounded ratio 705897/50000000 15 10
+rear half-orbit | cyclic starts checked 125247
+positive turn | exact one-row charges 24448
+weak multiples | unique charges 57294
+family | N, f, back holes, q, front windows, witness b, denominator bits 2001 500 504 2 101531 1002 5779
+family | N, f, back holes, q, front windows, witness b, denominator bits 2001 333 671 2 45057 1002 5779
+family | N, f, back holes, q, front windows, witness b, denominator bits 3001 750 755 3 228093 1502 8651
+family | N, f, back holes, q, front windows, witness b, denominator bits 3001 500 1005 3 101531 1502 8651
+guard | N, Band, blocked windows, (A) witnesses 8 False 7 27/80, 33/64, 161/240
+guard | N, Band, blocked windows, (A) witnesses 9 True 8 1/45, 46/135, 37/72, 91/135
+A00 TEST OK
+REPLAY quick OK
+Lean (version 4.16.0, aarch64-unknown-linux-gnu, commit 128a1e6b0a82, Release)
+leanrc=0
+AXIOMS-MATCH
+0

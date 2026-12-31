@@ -1,0 +1,2 @@
+rand {'tables': 200000, 'branch_counts': {'align': 75996, 'free': 40973, 'core3': 16527, 'core2': 26713, 'draw2': 12761, 'draw1': 39798, 'near': 19329, 'repeat': 1019}, 'failures': [], 'nfail': 0}
+elapsed 7.9 s

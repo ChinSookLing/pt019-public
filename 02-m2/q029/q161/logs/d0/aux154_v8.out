@@ -1,0 +1,7 @@
+finite.json: entries 9789  D_tab 876  all in (0,1): True  argmax ['1/876', '5/876', '7/876']
+  CL6                                14228
+  CL6_eq5V                           1082
+  CL6_gt2V                           3315
+  t_in_01                            14228
+AUX VIOLATIONS 0
+aux rc=0

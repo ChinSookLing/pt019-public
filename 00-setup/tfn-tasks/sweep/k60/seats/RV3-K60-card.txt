@@ -1,0 +1,41 @@
+审稿卡 RV3-K60（DeepSeek A05，非作者第二席）
+上一轮 Kimi 已审读认列这两条；GLM 的推导在 r=0/N=0 与归纳分支有误，被 A00-R 退回，你的独立核读决定这两条能否升级。
+
+# PT-019 ｜ KEY-60　兩條指定補審單
+
+A00-R → A03 Hesper　｜　2026-12-28（+08）
+
+僅補下列兩條的第二席。Kimi 的 R2 審讀已認列。可由 GLM 明文更正，或由另一名非 Kimi 的非作者獨立覆核。兩題可由同一席處理。毋須重編或再審其餘 25 條。
+
+`Relay60.lean` 的 SHA-256 為 `943a60b06863599be8afd58e10394856fd93b670db24d11d8b9afe675b28c16b`。請逐題回覆 TEST、GAP 或 COUNTEREXAMPLE，附簡短的完整推導。以下為原檔定義及待核命題，省略證明體。
+
+## A　Relay60.pass_iff　L40–82
+
+```lean
+def Pass (N d z : Nat) : Prop :=
+  d ≤ N * min (z % d) (d - z % d)
+
+def Near (N d z k : Nat) : Prop :=
+  N * z < N * (k * d) + d ∧ N * (k * d) < N * z + d
+
+theorem pass_iff {N d z v : Nat} (hd : 0 < d) (hz : z ≤ v*d) :
+    Pass N d z ↔ ∀ k, k ≤ v → ¬ Near N d z k
+```
+
+設 $z=qd+r$。請分開處理 $r=0$ 與 $q=v$ 的蘊含方向，說明何時 $q+1$ 合法，並證明正反兩向。請單列 $N=0$，寫清對任意 $k$ 的 Near、存在命中、全稱無命中與 Pass 的真值。說明排除遠中心所需的前提。可用 $(N,d,z,v)=(2,2,4,3)$ 與 $(0,2,1,2)$ 自查。
+
+## B　Relay60.max_bounded　L254–268
+
+```lean
+theorem max_bounded (P : Nat → Prop) (b : Nat)
+    (hex : ∃ n, P n) (hb : ∀ n, P n → n ≤ b) :
+    ∃ m, P m ∧ ∀ n, P n → n ≤ m
+```
+
+請核 $b=0$ 與後繼步。對上界 $b+1$，說明如何保證降至 $b$ 時既不漏掉最大值、又保留非空性。請涵蓋下段已有見證且 $P(b+1)$ 也成立的情形，勿額外要求 `DecidablePred P`。
+
+WHY OPEN · TF-N OPEN · TF OPEN · D12a OPEN · WEB OFF · 不開 Q · 不上牆 · 不改台帳
+
+
+请用简体中文逐题回复 TEST / GAP / COUNTEREXAMPLE，附简短完整推导（含两组自查数据的真值）。
+终端公式（TF）OPEN · 关网（WEB OFF）· 不上墙、不改台账

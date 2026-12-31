@@ -1,0 +1,6 @@
+§1 N 6 b safe True b<1/2 True earliest<=b True earliest>=s True win True
+§1 N 7 b safe True b<1/2 True earliest<=b True earliest>=s True win True
+§1 N 8 b safe True b<1/2 True earliest<=b True earliest>=s True win True
+§1 N 9 b safe True b<1/2 True earliest<=b True earliest>=s True win True
+§1 N 10 b safe True b<1/2 True earliest<=b True earliest>=s True win True
+§2 t* earliest 20 / 20

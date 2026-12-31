@@ -1,0 +1,10 @@
+u=1,2,31,32,33 | drop0 L=32 |x|1=41 15L=480 table 1/6 | drop1 L=32 |x|1=64 15L=480 table 1/6 | drop2 L=19 |x|1=40 15L=285 table 1/6 | drop3 L=4 |x|1=65 15L=60 LR2-SQ 2/5
+u=2,4,29,31,33 | drop0 L=38 |x|1=49 15L=570 table 1/12 | drop1 L=31 |x|1=62 15L=465 table 1/12 | drop2 L=17 |x|1=36 15L=255 table 1/12 | drop3 L=4 |x|1=64 15L=60 LR2-SQ 45/64
+u=1,2,32,33,34 | drop0 L=47 |x|1=59 15L=705 table 1/6 | drop1 L=17 |x|1=35 15L=255 table 1/6 | drop2 L=25 |x|1=49 15L=375 table 1/6 | drop3 L=4 |x|1=67 15L=60 LR2-SQ 26/67
+u=3,6,28,31,34 | drop0 L=47 |x|1=55 15L=705 table 13/168 | drop1 L=17 |x|1=33 15L=255 table 13/168 | drop2 L=23 |x|1=45 15L=345 table 13/168 | drop3 L=4 |x|1=65 15L=60 LR2-SQ 4/5
+u=1,2,33,34,35 | drop0 L=51 |x|1=60 15L=765 table 1/6 | drop1 L=34 |x|1=68 15L=510 table 1/6 | drop2 L=17 |x|1=38 15L=255 table 1/6 | drop3 L=4 |x|1=69 15L=60 LR2-SQ 28/69
+u=2,4,31,33,35 | drop0 L=41 |x|1=52 15L=615 table 19/186 | drop1 L=34 |x|1=66 15L=510 table 19/186 | drop2 L=18 |x|1=46 15L=270 table 19/186 | drop3 L=4 |x|1=68 15L=60 LR2-SQ 7/34
+u=1,2,34,35,36 | drop0 L=38 |x|1=44 15L=570 table 37/204 | drop1 L=18 |x|1=37 15L=270 table 37/204 | drop2 L=17 |x|1=39 15L=255 table 37/204 | drop3 L=4 |x|1=71 15L=60 LR2-SQ 28/71
+u=1,2,35,36,37 | drop0 L=37 |x|1=46 15L=555 table 37/210 | drop1 L=37 |x|1=72 15L=555 table 37/210 | drop2 L=18 |x|1=43 15L=270 table 37/210 | drop3 L=4 |x|1=73 15L=60 LR2-SQ 30/73
+u=1,2,36,37,38 | drop0 L=54 |x|1=66 15L=810 table 37/216 | drop1 L=19 |x|1=39 15L=285 table 37/216 | drop2 L=12 |x|1=24 15L=180 table 37/216 | drop3 L=4 |x|1=75 15L=60 LR2-SQ 2/5
+CHECK6 pass 36 fail 0

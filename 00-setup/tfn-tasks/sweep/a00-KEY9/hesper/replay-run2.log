@@ -1,0 +1,14 @@
+PASS manifest 141
+PASS regenerated lean files 19
+domains 4 30 cores 435 max q 32 max stages 4 beyond 4N in this path 12
+residual 4 30 [4060, 3472, 3068, 1585, 988, 968, 0] example after cut tests ((4, 5, 9), Fraction(1, 12))
+domains 5 30 cores 4060 max q 25 max stages 4 beyond 4N in this path 12
+residual 5 30 [27405, 25819, 20842, 18022, 13441, 13101, 0] example after cut tests ((1, 5, 6, 11), Fraction(1, 4))
+domains 6 24 cores 10626 max q 29 max stages 4 beyond 4N in this path 4
+residual 6 24 [42504, 41656, 39324, 32987, 26847, 26016, 0] example after cut tests ((1, 2, 6, 7, 13), Fraction(1, 5))
+total [73969, 70947, 63234, 52594, 41276, 40085, 0]
+PASS KEY-9 finite checks only
+PASS Finite9
+PASS Connect9
+PASS Lean 64 modules
+ELAPSED 348 s

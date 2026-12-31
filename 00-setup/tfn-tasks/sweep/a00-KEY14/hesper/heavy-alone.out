@@ -1,0 +1,12 @@
+built DistanceB
+built DeckE
+built PackE
+built SpeedE
+cmp: EOF on A37E.log which is empty
+HEAVY A37E rc=137 58s peakVmHWM=3116072kB log-vs-axioms=DIFF
+cmp: EOF on B37E.log which is empty
+HEAVY B37E rc=137 28s peakVmHWM=2729968kB log-vs-axioms=DIFF
+cmp: EOF on B41E.log which is empty
+HEAVY B41E rc=143 40s peakVmHWM=1072284kB log-vs-axioms=DIFF
+cmp: EOF on B43E.log which is empty
+HEAVY B43E rc=137 36s peakVmHWM=4424640kB log-vs-axioms=DIFF

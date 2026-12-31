@@ -1,0 +1,6 @@
+'GateB.estimate' depends on axioms: [propext, Quot.sound]
+'GateB.return_any' depends on axioms: [propext, Quot.sound]
+'GateB.uniform' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GateB.height_gate' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GateB.small_gate' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GateB.numbers' does not depend on any axioms

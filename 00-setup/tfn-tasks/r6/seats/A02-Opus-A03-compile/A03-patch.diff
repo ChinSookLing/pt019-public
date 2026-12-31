@@ -1,0 +1,8 @@
+84c84
+<     have h2 : (Wp + 2) ^ (r + 1 + 1) = (Wp + 2) ^ (r + 1) * (Wp + 2) := Nat.pow_succ
+---
+>     have h2 : (Wp + 2) ^ (r + 1 + 1) = (Wp + 2) ^ (r + 1) * (Wp + 2) := Nat.pow_succ _ _
+107c107
+<   (List.range ((getD s.reg 1 - getD s.reg 13).toNat + 1)).map fun i =>
+---
+>   (List.range ((getD s.reg 1 - getD s.reg 13).toNat + 1)).map fun (i : Nat) =>

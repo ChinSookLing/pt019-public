@@ -1,0 +1,40 @@
+== c6_chain6.d0.jsonl.gz
+== FILE c6_chain6.d0.jsonl.gz ==
+  CL6                                          70
+  CL6_maxD0_over_V_x1000                       5000
+VIOLATIONS 0 (every asserted bound held on every record)
+rc=0
+== c6_chain6b.d0.jsonl.gz
+== FILE c6_chain6b.d0.jsonl.gz ==
+  CL6                                          64
+  CL6_maxD0_over_V_x1000                       5000
+VIOLATIONS 0 (every asserted bound held on every record)
+rc=0
+== c6_chain6s.d0.jsonl.gz
+== FILE c6_chain6s.d0.jsonl.gz ==
+  CL6                                          84
+  CL6_maxD0_over_V_x1000                       5000
+VIOLATIONS 0 (every asserted bound held on every record)
+rc=0
+== c6_e0.d0.jsonl.gz
+== FILE c6_e0.d0.jsonl.gz ==
+VIOLATIONS 0 (every asserted bound held on every record)
+rc=0
+== c6_edge.d0.jsonl.gz
+== FILE c6_edge.d0.jsonl.gz ==
+  CL6                                          313
+  CL6_maxD0_over_V_x1000                       5000
+VIOLATIONS 0 (every asserted bound held on every record)
+rc=0
+== c6_zr7.d0.jsonl.gz
+== FILE c6_zr7.d0.jsonl.gz ==
+  CL6                                          1643
+  CL6_maxD0_over_V_x1000                       5000
+VIOLATIONS 0 (every asserted bound held on every record)
+rc=0
+== c6_zr8.d0.jsonl.gz
+== FILE c6_zr8.d0.jsonl.gz ==
+  CL6                                          12054
+  CL6_maxD0_over_V_x1000                       5000
+VIOLATIONS 0 (every asserted bound held on every record)
+rc=0

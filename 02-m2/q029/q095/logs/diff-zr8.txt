@@ -1,0 +1,4 @@
+4a5,7
+> Q095 F5-adapter: calls 12054, dedupe removed rows 12054, sign normalised 11890, idempotent 12054; passed lengths {1: 71, 2: 1376, 3: 4716, 4: 5891}
+> Q095 FAILCHK zr seed=8 stress rank 4: ZR failures 2920; relation valid 2920; used basis meets signed cond 2677 (S 2810, Lv 2783); rank-drop ok n/a; |b1|_inf bound 2920; l2 bound 2920; worst h/bound 0.0495 | sandbox signed-type basis: valid+cond 2920, same b1 2525, same basis 711, ZR closes 0, bound 2920
+> Q095 FAILCHK zr seed=8 stress rank 3: ZR failures 1786; relation valid 1786; used basis meets signed cond 1697 (S 1786, Lagr 1697); rank-drop ok n/a; |b1|_inf bound 1786; l2 bound 1786; worst h/bound 0.4714 | sandbox signed-type basis: valid+cond 1786, same b1 1690, same basis 1158, ZR closes 0, bound 1786

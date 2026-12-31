@@ -1,0 +1,76 @@
+dim	quantity	recomputed_coeff_b	old_width	status
+1	theta	7024,0,0,0,0	7024	MATCH; reduced bound, not tight implementation TR
+1	rho	1400,0,0,0,0	1400	MATCH; reduced bound, not tight implementation TR
+1	L1	1394,1,0,0,0	1394*b^0 + 1*b^1	MATCH; reduced bound, not tight implementation TR
+1	f0	16835,2,0,0,0	16835*b^0 + 2*b^1	MATCH; reduced bound, not tight implementation TR
+1	rhoL1	2794,1,0,0,0	2794*b^0 + 1*b^1	MATCH; reduced bound, not tight implementation TR
+1	lo/hi	19630,3,0,0,0	19630*b^0 + 3*b^1	MATCH; reduced bound, not tight implementation TR
+1	ceil k	19631,3,0,0,0	19631*b^0 + 3*b^1	MATCH; reduced bound, not tight implementation TR
+1	tau	37861,6,0,0,0	37861*b^0 + 6*b^1	MATCH; reduced bound, not tight implementation TR
+1	theta prime	44887,6,0,0,0	44887*b^0 + 6*b^1	MATCH; reduced bound, not tight implementation TR
+1	theta check	92561,14,0,0,0	92561*b^0 + 14*b^1	MATCH; reduced bound, not tight implementation TR
+1	raw k*inverse	21026,4,0,0,0	21026*b^0 + 4*b^1	MATCH; reduced bound, not tight implementation TR
+1	t before mod	47675,8,0,0,0	47675*b^0 + 8*b^1	MATCH; reduced bound, not tight implementation TR
+1	t after mod	95352,16,0,0,0	95352*b^0 + 16*b^1	MATCH; reduced bound, not tight implementation TR
+1	final integrality check	141634,23,0,0,0	141634*b^0 + 23*b^1	MATCH; reduced bound, not tight implementation TR
+1	uniform operand width	141638,23,0,0,0	141638*b^0 + 23*b^1	MATCH; reduced bound, not tight implementation TR
+2	theta	5686,0,0,0,0	5686	MATCH; reduced bound, not tight implementation TR
+2	rho	1132,0,0,0,0	1132	MATCH; reduced bound, not tight implementation TR
+2	L1	1126,1,0,0,0	1126*b^0 + 1*b^1	MATCH; reduced bound, not tight implementation TR
+2	f0	13623,2,0,0,0	13623*b^0 + 2*b^1	MATCH; reduced bound, not tight implementation TR
+2	rhoL1	2258,1,0,0,0	2258*b^0 + 1*b^1	MATCH; reduced bound, not tight implementation TR
+2	lo/hi	15882,3,0,0,0	15882*b^0 + 3*b^1	MATCH; reduced bound, not tight implementation TR
+2	ceil k	15883,3,0,0,0	15883*b^0 + 3*b^1	MATCH; reduced bound, not tight implementation TR
+2	tau	30633,6,0,0,0	30633*b^0 + 6*b^1	MATCH; reduced bound, not tight implementation TR
+2	theta prime	36321,6,0,0,0	36321*b^0 + 6*b^1	MATCH; reduced bound, not tight implementation TR
+2	theta check	74893,14,0,0,0	74893*b^0 + 14*b^1	MATCH; reduced bound, not tight implementation TR
+2	raw k*inverse	17010,4,0,0,0	17010*b^0 + 4*b^1	MATCH; reduced bound, not tight implementation TR
+2	t before mod	38573,8,0,0,0	38573*b^0 + 8*b^1	MATCH; reduced bound, not tight implementation TR
+2	t after mod	77148,16,0,0,0	77148*b^0 + 16*b^1	MATCH; reduced bound, not tight implementation TR
+2	final integrality check	114596,23,0,0,0	114596*b^0 + 23*b^1	MATCH; reduced bound, not tight implementation TR
+2	uniform operand width	114600,23,0,0,0	114600*b^0 + 23*b^1	MATCH; reduced bound, not tight implementation TR
+3	theta	5379,0,0,0,0	5379	MATCH; reduced bound, not tight implementation TR
+3	rho	1071,0,0,0,0	1071	MATCH; reduced bound, not tight implementation TR
+3	L1	1065,1,0,0,0	1065*b^0 + 1*b^1	MATCH; reduced bound, not tight implementation TR
+3	f0	12887,2,0,0,0	12887*b^0 + 2*b^1	MATCH; reduced bound, not tight implementation TR
+3	rhoL1	2136,1,0,0,0	2136*b^0 + 1*b^1	MATCH; reduced bound, not tight implementation TR
+3	lo/hi	15024,3,0,0,0	15024*b^0 + 3*b^1	MATCH; reduced bound, not tight implementation TR
+3	ceil k	15025,3,0,0,0	15025*b^0 + 3*b^1	MATCH; reduced bound, not tight implementation TR
+3	tau	28978,6,0,0,0	28978*b^0 + 6*b^1	MATCH; reduced bound, not tight implementation TR
+3	theta prime	34359,6,0,0,0	34359*b^0 + 6*b^1	MATCH; reduced bound, not tight implementation TR
+3	theta check	70847,14,0,0,0	70847*b^0 + 14*b^1	MATCH; reduced bound, not tight implementation TR
+3	raw k*inverse	16091,4,0,0,0	16091*b^0 + 4*b^1	MATCH; reduced bound, not tight implementation TR
+3	t before mod	36489,8,0,0,0	36489*b^0 + 8*b^1	MATCH; reduced bound, not tight implementation TR
+3	t after mod	72980,16,0,0,0	72980*b^0 + 16*b^1	MATCH; reduced bound, not tight implementation TR
+3	final integrality check	108405,23,0,0,0	108405*b^0 + 23*b^1	MATCH; reduced bound, not tight implementation TR
+3	uniform operand width	108409,23,0,0,0	108409*b^0 + 23*b^1	MATCH; reduced bound, not tight implementation TR
+4	theta	171,0,0,0,0	171	MATCH; reduced bound, not tight implementation TR
+4	rho	29,0,0,0,0	29	MATCH; reduced bound, not tight implementation TR
+4	L1	23,1,0,0,0	23*b^0 + 1*b^1	MATCH; reduced bound, not tight implementation TR
+4	f0	387,2,0,0,0	387*b^0 + 2*b^1	MATCH; reduced bound, not tight implementation TR
+4	rhoL1	52,1,0,0,0	52*b^0 + 1*b^1	MATCH; reduced bound, not tight implementation TR
+4	lo/hi	440,3,0,0,0	440*b^0 + 3*b^1	MATCH; reduced bound, not tight implementation TR
+4	ceil k	441,3,0,0,0	441*b^0 + 3*b^1	MATCH; reduced bound, not tight implementation TR
+4	tau	852,6,0,0,0	852*b^0 + 6*b^1	MATCH; reduced bound, not tight implementation TR
+4	theta prime	1025,6,0,0,0	1025*b^0 + 6*b^1	MATCH; reduced bound, not tight implementation TR
+4	theta check	2095,14,0,0,0	2095*b^0 + 14*b^1	MATCH; reduced bound, not tight implementation TR
+4	raw k*inverse	465,4,0,0,0	465*b^0 + 4*b^1	MATCH; reduced bound, not tight implementation TR
+4	t before mod	1071,8,0,0,0	1071*b^0 + 8*b^1	MATCH; reduced bound, not tight implementation TR
+4	t after mod	2144,16,0,0,0	2144*b^0 + 16*b^1	MATCH; reduced bound, not tight implementation TR
+4	final integrality check	3193,23,0,0,0	3193*b^0 + 23*b^1	MATCH; reduced bound, not tight implementation TR
+4	uniform operand width	3197,23,0,0,0	3197*b^0 + 23*b^1	MATCH; reduced bound, not tight implementation TR
+5	theta	171,0,0,0,0	171	MATCH; reduced bound, not tight implementation TR
+5	rho	29,0,0,0,0	29	MATCH; reduced bound, not tight implementation TR
+5	L1	23,1,0,0,0	23*b^0 + 1*b^1	MATCH; reduced bound, not tight implementation TR
+5	f0	387,2,0,0,0	387*b^0 + 2*b^1	MATCH; reduced bound, not tight implementation TR
+5	rhoL1	52,1,0,0,0	52*b^0 + 1*b^1	MATCH; reduced bound, not tight implementation TR
+5	lo/hi	440,3,0,0,0	440*b^0 + 3*b^1	MATCH; reduced bound, not tight implementation TR
+5	ceil k	441,3,0,0,0	441*b^0 + 3*b^1	MATCH; reduced bound, not tight implementation TR
+5	tau	852,6,0,0,0	852*b^0 + 6*b^1	MATCH; reduced bound, not tight implementation TR
+5	theta prime	1025,6,0,0,0	1025*b^0 + 6*b^1	MATCH; reduced bound, not tight implementation TR
+5	theta check	2095,14,0,0,0	2095*b^0 + 14*b^1	MATCH; reduced bound, not tight implementation TR
+5	raw k*inverse	465,4,0,0,0	465*b^0 + 4*b^1	MATCH; reduced bound, not tight implementation TR
+5	t before mod	1071,8,0,0,0	1071*b^0 + 8*b^1	MATCH; reduced bound, not tight implementation TR
+5	t after mod	2144,16,0,0,0	2144*b^0 + 16*b^1	MATCH; reduced bound, not tight implementation TR
+5	final integrality check	3193,23,0,0,0	3193*b^0 + 23*b^1	MATCH; reduced bound, not tight implementation TR
+5	uniform operand width	3197,23,0,0,0	3197*b^0 + 23*b^1	MATCH; reduced bound, not tight implementation TR

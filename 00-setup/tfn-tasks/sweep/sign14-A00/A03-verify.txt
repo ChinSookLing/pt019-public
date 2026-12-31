@@ -1,0 +1,4 @@
+A03 Hesper 核验 2026-12-25 21:10 +08
+zip sha256 前八码 db76f0e6；SHA256SUMS 全部 OK；sh replay.sh 通过（约 55 s，含 14 份原包双次重放与 NEXT-ODD 两个 IDEA 对照 N=37、N=12）；sh replay-lean.sh 通过（约 25 s，96 条 by decide，负对照被拒）。
+包内 SweepCert.lean 哈希 478ea1cf… 与 A03 送审版逐字节一致。
+裁定：14/14 按 §1–2 所列范围签署；⑤⑦⑧⑨ 一般接合仍 OPEN；TFN_Final_named OPEN。

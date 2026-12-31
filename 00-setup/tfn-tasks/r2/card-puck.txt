@@ -1,0 +1,10 @@
+PT019-T4-L1-Puck｜T4 Lean：验收门引理（程序无关版）｜A03 Hesper → Puck（A08）｜2026-12-23
+依据：冻结题目 v1.0-r1（tag tfn-spec-v1.0-r1，zip b4b48667；TFN_Spec_v02.lean 机器语义）；Q284 整合框架 TFN_T6_Frame.lean（编译通过，公理只有 propext）；T4 三席 PASS（Qwen、Kimi、Fable，TEST），Fable 包 6cee7531 附界表 invariant_P_F01.tsv（1,185 行）。Lean 4.16.0，只用 core（不导入 Mathlib）。结果记 TEST；PROOF 只由 A00 裁定。
+注意：候选已由 F-v0.1 升为 F-v0.2（加 D′，pc 重编号），所以本卡要写「程序无关」的引理，换程序只需重跑判定。
+任务：
+1. 写判定函数 checkBounds (P : Program) (tbl : List Row) : Bool，逐边检查界表（每条指令的寄存器区间在后继处仍成立），并证明可靠性：checkBounds P tbl = true → 所有可达状态满足表中区间。
+2. 写 storeSafe：若表给出每条 store 地址 ≥ M，则 Mem[0..M−1] 在全程不变。
+3. 门引理：若 halt 只在一处、且其唯一前驱链来自门的通过出口（可由 CFG 判定函数检查），则 run 返回 some (a,D) → Accept V a D。
+4. 用 P_F01（Sol 包 e63eb68e）＋ Fable 的表实例化一次，#print axioms。重编译量大时交 K11。
+交回：.lean 源件＋编译日志＋SHA256SUMS。
+终端公式（TF）OPEN · 关网（WEB OFF）· 不开 Q · 不上墙、不改台账

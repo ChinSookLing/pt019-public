@@ -1,0 +1,4 @@
+seeds 21-28 x 2500 iterations (N cycles 4..8; uniform extra with prob 1/5)
+{"tables": 24060, "tables_uniform": 4060, "neg_b": 5070, "qual_d30": 1024685, "qual_ties": 22715, "qual_equality_child": 133874, "tables_with_qual": 24059, "full_returns": 3958, "full_none": 0, "rand_identity": 72180}
+byN [tables, qualified child times d<=30 returned, full recursive returns]: {"4s": [4000, 160740, 745], "4u": [868, 34314, 0], "5s": [4000, 167681, 790], "5u": [799, 33401, 0], "6s": [4000, 178048, 800], "6u": [789, 34555, 0], "7s": [4000, 170689, 812], "7u": [794, 33996, 0], "8s": [4000, 175748, 811], "8u": [810, 35513, 0]}
+direction method: {'pigeon': 29497, 'lll': 5604}

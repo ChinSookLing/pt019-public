@@ -1,0 +1,368 @@
+[
+{
+"file": "/workspace/work/pt019/q109/run/ext/a49v2/selector.py",
+"line": 182,
+"name": "select",
+"calls": 754
+},
+{
+"file": "/workspace/work/pt019/q109/run/ext/a49v2/selector.py",
+"line": 184,
+"name": "select.<locals>.<genexpr>",
+"calls": 754
+},
+{
+"file": "/workspace/work/pt019/q109/run/ext/a49v2/lattice.py",
+"line": 6,
+"name": "dot",
+"calls": 805395
+},
+{
+"file": "/workspace/work/pt019/q109/run/ext/a49v2/lattice.py",
+"line": 7,
+"name": "dot.<locals>.<genexpr>",
+"calls": 805395
+},
+{
+"file": "/workspace/work/pt019/q109/run/ext/a49v2/selector.py",
+"line": 153,
+"name": "geometric",
+"calls": 646
+},
+{
+"file": "/workspace/work/pt019/q109/run/ext/a49v2/lattice.py",
+"line": 72,
+"name": "kernel",
+"calls": 2705
+},
+{
+"file": "/workspace/work/pt019/q109/run/ext/a49v2/lattice.py",
+"line": 41,
+"name": "affine_integer",
+"calls": 2816
+},
+{
+"file": "/workspace/work/pt019/q109/run/ext/a49v2/lattice.py",
+"line": 18,
+"name": "identity",
+"calls": 5495
+},
+{
+"file": "/workspace/work/pt019/q109/run/ext/a49v2/lattice.py",
+"line": 32,
+"name": "bezout",
+"calls": 5526
+},
+{
+"file": "/workspace/work/pt019/q109/run/ext/a49v2/lattice.py",
+"line": 22,
+"name": "egcd",
+"calls": 22357
+},
+{
+"file": "/workspace/work/pt019/q109/run/ext/a49v2/lattice.py",
+"line": 14,
+"name": "combo",
+"calls": 31430
+},
+{
+"file": "/workspace/work/pt019/q109/run/ext/a49v2/lattice.py",
+"line": 10,
+"name": "sub",
+"calls": 355325
+},
+{
+"file": "/workspace/work/pt019/q109/run/ext/a49v2/lattice.py",
+"line": 58,
+"name": "affine_integer.<locals>.<genexpr>",
+"calls": 2847
+},
+{
+"file": "/workspace/work/pt019/q109/run/ext/a49v2/lattice.py",
+"line": 169,
+"name": "hkz",
+"calls": 2737
+},
+{
+"file": "/workspace/work/pt019/q109/run/ext/a49v2/lattice.py",
+"line": 118,
+"name": "lll",
+"calls": 2854
+},
+{
+"file": "/workspace/work/pt019/q109/run/ext/a49v2/lattice.py",
+"line": 76,
+"name": "gso",
+"calls": 49118
+},
+{
+"file": "/usr/local/lib/python3.12/fractions.py",
+"line": 613,
+"name": "Fraction._operator_fallbacks.<locals>.forward",
+"calls": 4582527
+},
+{
+"file": "/usr/local/lib/python3.12/fractions.py",
+"line": 742,
+"name": "Fraction._mul",
+"calls": 3148043
+},
+{
+"file": "/usr/local/lib/python3.12/fractions.py",
+"line": 627,
+"name": "Fraction._operator_fallbacks.<locals>.reverse",
+"calls": 1754230
+},
+{
+"file": "/usr/local/lib/python3.12/fractions.py",
+"line": 726,
+"name": "Fraction._sub",
+"calls": 1523664
+},
+{
+"file": "/usr/local/lib/python3.12/fractions.py",
+"line": 710,
+"name": "Fraction._add",
+"calls": 1637335
+},
+{
+"file": "/usr/local/lib/python3.12/fractions.py",
+"line": 882,
+"name": "Fraction.__round__",
+"calls": 54461
+},
+{
+"file": "/usr/local/lib/python3.12/fractions.py",
+"line": 801,
+"name": "Fraction.__pow__",
+"calls": 42730
+},
+{
+"file": "/usr/local/lib/python3.12/fractions.py",
+"line": 967,
+"name": "Fraction.__ge__",
+"calls": 31206
+},
+{
+"file": "/usr/local/lib/python3.12/fractions.py",
+"line": 933,
+"name": "Fraction._richcmp",
+"calls": 49534
+},
+{
+"file": "/workspace/work/pt019/q109/run/ext/a49v2/lattice.py",
+"line": 140,
+"name": "shortest_coeff",
+"calls": 2033
+},
+{
+"file": "/workspace/work/pt019/q109/run/ext/a49v2/lattice.py",
+"line": 147,
+"name": "shortest_coeff.<locals>.visit",
+"calls": 13572
+},
+{
+"file": "/usr/local/lib/python3.12/fractions.py",
+"line": 959,
+"name": "Fraction.__gt__",
+"calls": 13572
+},
+{
+"file": "/usr/local/lib/python3.12/fractions.py",
+"line": 758,
+"name": "Fraction._div",
+"calls": 26799
+},
+{
+"file": "/workspace/work/pt019/q109/run/ext/a49v2/lattice.py",
+"line": 156,
+"name": "shortest_coeff.<locals>.visit.<locals>.<genexpr>",
+"calls": 7357
+},
+{
+"file": "/usr/local/lib/python3.12/fractions.py",
+"line": 873,
+"name": "Fraction.__floor__",
+"calls": 7357
+},
+{
+"file": "/usr/local/lib/python3.12/fractions.py",
+"line": 851,
+"name": "Fraction.__neg__",
+"calls": 5324
+},
+{
+"file": "/usr/local/lib/python3.12/fractions.py",
+"line": 955,
+"name": "Fraction.__lt__",
+"calls": 4379
+},
+{
+"file": "/workspace/work/pt019/q109/run/ext/a49v2/lattice.py",
+"line": 89,
+"name": "project",
+"calls": 5270
+},
+{
+"file": "/workspace/work/pt019/q109/run/ext/a49v2/lattice.py",
+"line": 195,
+"name": "dual",
+"calls": 646
+},
+{
+"file": "/workspace/work/pt019/q109/run/ext/a49v2/lattice.py",
+"line": 199,
+"name": "dual.<locals>.<genexpr>",
+"calls": 2430
+},
+{
+"file": "/usr/local/lib/python3.12/fractions.py",
+"line": 971,
+"name": "Fraction.__bool__",
+"calls": 2430
+},
+{
+"file": "/workspace/work/pt019/q109/run/ext/a49v2/selector.py",
+"line": 63,
+"name": "time_at",
+"calls": 646
+},
+{
+"file": "/workspace/work/pt019/q109/run/ext/a49v2/lattice.py",
+"line": 208,
+"name": "nearest",
+"calls": 646
+},
+{
+"file": "/workspace/work/pt019/q109/run/ext/a49v2/lattice.py",
+"line": 216,
+"name": "lift_projection",
+"calls": 646
+},
+{
+"file": "/workspace/work/pt019/q109/run/ext/a49v2/lattice.py",
+"line": 219,
+"name": "lift_projection.<locals>.<genexpr>",
+"calls": 646
+},
+{
+"file": "/usr/local/lib/python3.12/fractions.py",
+"line": 859,
+"name": "Fraction.__int__",
+"calls": 6330
+},
+{
+"file": "/usr/local/lib/python3.12/fractions.py",
+"line": 794,
+"name": "Fraction._mod",
+"calls": 916
+},
+{
+"file": "<string>",
+"line": 2,
+"name": "__create_fn__.<locals>.__init__",
+"calls": 1508
+},
+{
+"file": "/workspace/work/pt019/q109/run/ext/a49v2/selector.py",
+"line": 29,
+"name": "safe",
+"calls": 754
+},
+{
+"file": "/workspace/work/pt019/q109/run/ext/a49v2/selector.py",
+"line": 44,
+"name": "short_input",
+"calls": 108
+},
+{
+"file": "/workspace/work/pt019/q109/run/ext/a49v2/selector.py",
+"line": 122,
+"name": "low_relation",
+"calls": 27
+},
+{
+"file": "/workspace/work/pt019/q109/run/ext/a49v2/selector.py",
+"line": 71,
+"name": "first_center",
+"calls": 27
+},
+{
+"file": "/workspace/work/pt019/q109/run/ext/a49v2/selector.py",
+"line": 77,
+"name": "first_center.<locals>.<genexpr>",
+"calls": 17
+},
+{
+"file": "/workspace/work/pt019/q109/run/ext/a49v2/selector.py",
+"line": 77,
+"name": "first_center.<locals>.<lambda>",
+"calls": 47
+},
+{
+"file": "/usr/local/lib/python3.12/fractions.py",
+"line": 912,
+"name": "Fraction.__eq__",
+"calls": 17
+},
+{
+"file": "/workspace/work/pt019/q109/run/ext/a49v2/lattice.py",
+"line": 95,
+"name": "image_basis",
+"calls": 154
+},
+{
+"file": "/workspace/work/pt019/q109/run/ext/a49v2/lattice.py",
+"line": 99,
+"name": "image_basis.<locals>.<genexpr>",
+"calls": 154
+},
+{
+"file": "/workspace/work/pt019/q109/run/ext/a49v2/lattice.py",
+"line": 104,
+"name": "image_basis.<locals>.<genexpr>",
+"calls": 770
+},
+{
+"file": "/workspace/work/pt019/q109/run/ext/a49v2/selector.py",
+"line": 126,
+"name": "low_relation.<locals>.<genexpr>",
+"calls": 27
+},
+{
+"file": "/workspace/work/pt019/q109/run/ext/a49v2/selector.py",
+"line": 85,
+"name": "centre_grid",
+"calls": 26
+},
+{
+"file": "/usr/local/lib/python3.12/fractions.py",
+"line": 963,
+"name": "Fraction.__le__",
+"calls": 377
+},
+{
+"file": "/workspace/work/pt019/q109/run/ext/a49v2/selector.py",
+"line": 91,
+"name": "centre_grid.<locals>.<genexpr>",
+"calls": 1175
+},
+{
+"file": "/workspace/work/pt019/q109/run/ext/a49v2/selector.py",
+"line": 55,
+"name": "centred",
+"calls": 20
+},
+{
+"file": "/workspace/work/pt019/q109/run/ext/a49v2/selector.py",
+"line": 58,
+"name": "centred.<locals>.<genexpr>",
+"calls": 20
+},
+{
+"file": "/workspace/work/pt019/q109/run/ext/a49v2/selector.py",
+"line": 115,
+"name": "reduced_plane",
+"calls": 5
+}
+]

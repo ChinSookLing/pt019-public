@@ -1,0 +1,19 @@
+README.md: OK
+R51-E.md: OK
+replay.sh: OK
+verify51.py: OK
+verify51.out: OK
+ref/NEXT-R51.md: OK
+ref/PT019-M6-R29-DEFS-v1.md: OK
+ref/R49-RULING.md: OK
+ref/R50-RULING.md: OK
+ref/v19a-extract.txt: OK
+Sources match: 5
+Sign and length, cleared polynomials in X=q-4: [2, 5, 1] [2]
+Fold identities (abstract phases): 200 boundary equalities: 32
+Affine contacts: coincident / parallel disjoint / single 13/72
+Reverse shifts: both signs, two sides. Lengths: 1/22 1/26
+Formal cancellation, lifted mean: 1/2 reduced denominator divides cycle length
+Packing: strict spacing at integer cutoffs, coarse cap >= one slot
+R51 arithmetic TEST complete. No speed, population or time-grid enumeration.
+R51-E TEST PASS x2

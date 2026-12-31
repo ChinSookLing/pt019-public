@@ -1,0 +1,6 @@
+route	source	event_cap	mul	mod	sub	compare	owner
+ZR	g2cl7.py:101 -> L91 -> d4cl7.py:23	1 on hit	18	12	6	14	closed pass, nested in strict wrapper
+ZR	g2cl7.py:91 strict all	1 on hit	18	12	6	12	strict pass (no repeated 0<a<D)
+ZR	dispatch7.py:55	1	18	12	6	14	shared outer closed pass; assign ZR only here
+ZR	dispatch7.py:56-57	1	13	12	6	12	minsafe includes two products+mods per row, 6 inner/5 outer comparisons, final scale and equality
+LR2/R7	g2cl7.py:118	1 only rank2	18	12	6	14	already Q194/S2C; no ZR early fee

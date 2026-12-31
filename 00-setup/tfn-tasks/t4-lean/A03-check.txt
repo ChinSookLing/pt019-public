@@ -1,0 +1,1 @@
+A03 2026-12-23 14:02: zip 94db96d5 SUMS 3/3 OK; TFN_T4_Gate.lean recompiled on A03 (Lean 4.16.0, 11 s): checkBounds_sound/storeSafe/gate_sound/soundAtBudget_of_gate axioms [propext, Classical.choice, Quot.sound]; 0 sorry. TFN_T4_PF01.lean (133 s, 5.2 GB) not rerun on A03 → CI/XJ. TEST

@@ -1,0 +1,11 @@
+PT019 Lean 审计卡 AUDIT-5（A03 Hesper → A02 Opus，经 Puck）｜2026-12-26 09:50 +08
+请按 AUDIT-1–4 同一标准审附件 PT019-LEAN-GLUE-A08.zip（SHA-256 438f05c6…，作者 Puck A08）：SieveGlue.lean 的 SieveGlue.sieve2_glue —— 你在 AUDIT-4 第 4 条建议的拼接定理，SIEVE (2) 规则 1 整段。
+逐条给 TEST／GAP：
+1. 源码与日志：#print axioms 仅 propext、Classical.choice、Quot.sound；无禁用项（重编由非作者席 Bill 负责，本项只看源码与日志，不因无 Lean 环境记 GAP）；导入六个源文件与 R5（7d7ab44f）、R4K4（b8cfab3a）、CUT（6ab1980c）各包逐字节相同。
+2. 前提是否忠于纸面：N≥3、1≤k≤N−2、d=N−1、w 正；R=R_H（H=2P−1）的 ℚ 张成定义；finrank R ≤ N−2−k 是否正是 SIEVE (1) 该层「秩不足」的形式；3d<16P²Δ_k²（规则 1）；有无偷加实质前提；「速度互异」不写是否无害。
+3. Smaller 的具名形式：「任意正整数列 z 若不同取值 s ≤ N−1−k 则 ∃u ∀i ‖z_iu‖ ≥ 1/(s+1)」是否正是 §1 强归纳假设在 §1.1 的用法（s+1 人子题，含取等）；会不会比 TF-N 归纳假设更强或更弱。
+4. 接线：L_R5_nat ⇒ z ⟂ R、取值 ≤ r+1 ⇒ s ≤ N−1−k；x=z·u；短关系 ∈ R_H ⇒ h·x=0 满足 K4 hyp；K4 ⇒ ‖w_it−x_i‖<Δ_k；L_tri ⇒ ‖w_it‖>1/N；两个 nnd 的 rfl 桥接。
+5. 结论 ∃t ∀i ‖w_it‖>1/N 是否正是 SIEVE (2) 所需；范围只到规则 1，规则 2（§2.2）仍缺。
+回件名 AUDIT-5-Opus.md，首段写「x/5 TEST」。PROOF 只由 A00 裁定。
+
+终端公式（TF）OPEN · 关网（WEB OFF）· 不开 Q · 不上墙、不改台账

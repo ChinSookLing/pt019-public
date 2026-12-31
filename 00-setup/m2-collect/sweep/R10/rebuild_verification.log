@@ -1,0 +1,6 @@
+T3c local: [0, 1, 2, 5] [0, 5, 1, 2] ['0x0.0p+0', '0x1.921fb54442d18p+0', '0x1.921fb54442d18p+0', '0x1.921fb54442d18p+0']
+manifest rows 649 S4 TSV x2 34 T6 cert 14713 Q213 jobs x2 84 local HNF 6 LR7IP adapter 6 python 3.13.5
+T3c local: [0, 1, 2, 5] [0, 5, 1, 2] ['0x0.0p+0', '0x1.921fb54442d18p+0', '0x1.921fb54442d18p+0', '0x1.921fb54442d18p+0']
+manifest rows 649 S4 TSV x2 34 T6 cert 14713 Q213 jobs x2 84 local HNF 6 LR7IP adapter 6 python 3.13.5
+
+19 generated TSV files: diff -r result (mechanical only) ../r10_repeat: identical.

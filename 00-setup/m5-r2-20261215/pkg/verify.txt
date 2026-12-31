@@ -1,0 +1,10 @@
+pair random 3000 nonempty 1144
+pair grid 4200 nonempty 1268
+windows 3000 [(('negative', 'hit'), 813), (('positive', 'empty'), 178), (('positive', 'hit'), 473), (('positive', 'skip'), 895), (('zero', 'empty'), 407), (('zero', 'hit'), 234)]
+large pairs 6
+case [('start', 14, 1, 6, 0), ('debit', 3, [4, 5], -1)] ('hit', 1)
+case [('start', 14, 8, 13, 0), ('debit', 9, [3, 6], -1)] ('hit', 12)
+case [('start', 14, 1, 13, 2), ('debit', 7, [2, 4, 6], 0), ('debit', 3, [4, 5], -1)] ('hit', 1)
+case [('start', 14, 0, 14, 6)] ('skip', None)
+outside guarantee (35, 134, 144, 182, 216, 230) 24 minimum E minus cap 1 (120, 245, 35, 17, 'choice')
+call stats Counter({'pair': 10516, 'nearest': 3812, 'polygon': 3765, 'lift': 175, 'max3': 2, 'max2': 2})

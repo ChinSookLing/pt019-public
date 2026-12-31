@@ -1,0 +1,13 @@
+item	value	scope
+407 n	295240	Q201/Q199 S3 report
+407 Emax	34934068	Q208 as reported by Q199 S3; original E(n) not supplied
+key cost	19485840	conditional arithmetic
+comparison cost	2934461712	conditional arithmetic
+total	2953947552	conditional, not implementation binding
+local sort comparisons	5	local Python only; not worst-case proof
+ZR multiplication	67	Q199 S3 reported event ledger arithmetic
+ZR modulus	48	same
+ZR subtraction	24	same
+ZR comparison	52	same
+ZR M coefficient	115	conditional output verification only
+ZR A coefficient	76	conditional output verification only

@@ -1,0 +1,15 @@
+EXCLUDED_DIAGNOSTIC 227
+GAP_MISSING_BINDING 64
+FIRST_GAP_MISSING_BINDING CL7v4:cl7bind:89:8-89:24:1 cl7bind.py:89 call:a49_w6 call edge is not a primitive charge; instrument matched callee paths separately
+GAP_MISSING_BOUND 116
+FIRST_GAP_MISSING_BOUND CL7v4:cl7bind:59:8-59:25:1 cl7bind.py:59 - no matching Q160/Q177/167 width and count contract bound to this source slot
+GAP_MODEL 97
+FIRST_GAP_MODEL CL7v4:cl7bind:28:53-28:72:1 cl7bind.py:28 compare:In log/load/float/error/container not priced by Φ_V2 (integer-only fragments still need explicit binding)
+GAP_SCOPE_OR_MODEL 148
+FIRST_GAP_SCOPE_OR_MODEL CL7v4:cl7bind:59:12-59:25:1 cl7bind.py:59 call:math.floor guard/aggregate/callee needs a matching certified source-slot envelope
+GAP_TRANSIENT_INVISIBLE 7
+FIRST_GAP_TRANSIENT_INVISIBLE CL7v4:plane7:41:17-41:29:1 plane7.py:41 call:divmod CP2 did not expose separate quotient and remainder widths for tuple result; CP03 ledger exists
+GAP_UNOBSERVED 43
+FIRST_GAP_UNOBSERVED CL7v4:cl7bind:65:8-65:40:1 cl7bind.py:65 + CP2 did not execute this static site; never price as zero
+TEST_MATCH 156
+total 858 checks 1302 passing 1302

@@ -1,0 +1,56 @@
+== A  swap bounds for lll34 k=2 (delta = 1) at |b1|^2 < 2^R0: Q234 (main account), sqrt3 integer form (Q244-A00 sec. 3), Pell (alternative)
+  R0=26: Q234 sw<=18 rounds<=19 lll34 GSO<=38 G_B5<=42 ; ceil(log_3 x0)=17 ; Pell sw<=20
+  R0=27: Q234 sw<=19 rounds<=20 lll34 GSO<=40 G_B5<=44 ; ceil(log_3 x0)=18 ; Pell sw<=21
+  R0=28: Q234 sw<=19 rounds<=20 lll34 GSO<=40 G_B5<=44 ; ceil(log_3 x0)=18 ; Pell sw<=22
+  R0=30: Q234 sw<=20 rounds<=21 lll34 GSO<=42 G_B5<=46 ; ceil(log_3 x0)=19 ; Pell sw<=23
+  R0=32: Q234 sw<=22 rounds<=23 lll34 GSO<=46 G_B5<=50 ; ceil(log_3 x0)=21 ; Pell sw<=25
+== B  model C2: B5 / B7 per-call upper prices, split (bit-operation units; widths G-A1..A4 at entry width s)
+  m=3 s=13 [main, Q246 entry]: R0=28 env=[28, 56, 84] sw<=203 G_lll34<=1020 G_B5<=1024 | s_x=42 l=44 w_U=133 raw=159 rounds<=87
+    per gso 77271288 | B5 parts: gso 79125798912, signed_conditions own 92510502, rel_valid own 1037639106, lll34 own 17163772560, int_kernel 8357071
+    per fail_check (B5) <= 97428078151 ; per B7 descent (L541) <= 95988843391
+  m=3 s=13 s_x=minor IDEA: R0=28 env=[28, 56, 84] sw<=203 G_lll34<=1020 G_B5<=1024 | s_x=42 l=44 w_U=133 raw=159 rounds<=87
+    per gso 77271288 | B5 parts: gso 79125798912, signed_conditions own 92510502, rel_valid own 1037639106, lll34 own 17163772560, int_kernel 8357071
+    per fail_check (B5) <= 97428078151 ; per B7 descent (L541) <= 95988843391
+  m=3 s=13 s_x=14 (Q246 TEST): R0=28 env=[28, 56, 84] sw<=203 G_lll34<=1020 G_B5<=1024 | s_x=14 l=16 w_U=49 raw=59 rounds<=31
+    per gso 77271288 | B5 parts: gso 79125798912, signed_conditions own 92510502, rel_valid own 1037593242, lll34 own 17163772560, int_kernel 416727
+    per fail_check (B5) <= 97420091943 ; per B7 descent (L541) <= 95980903047
+  m=3 s=12 [Q242 row, superseded]: R0=26 env=[26, 52, 78] sw<=188 G_lll34<=945 G_B5<=949 | s_x=39 l=41 w_U=124 raw=148 rounds<=81
+    per gso 66780648 | B5 parts: gso 63374834952, signed_conditions own 80072902, rel_valid own 909541690, lll34 own 13763701980, int_kernel 6771787
+    per fail_check (B5) <= 78134923311 ; per B7 descent (L541) <= 76878186127
+  m=2 s=13 [main, Q234 sw]: R0=28 env=[28, 56] sw<=19 G_lll34<=40 G_B5<=44 | s_x=28 l=30 w_U=91 raw=109 rounds<=59
+    per gso 9459226 | B5 parts: gso 416205944, signed_conditions own 2213504, rel_valid own 21770996, lll34 own 176667960, int_kernel 1451235
+    per fail_check (B5) <= 618309639 ; per B7 descent (L541) <= 556488235
+  m=2 s=13 Pell sw [alternative]: R0=28 env=[28, 56] sw<=22 G_lll34<=46 G_B5<=50 | s_x=28 l=30 w_U=91 raw=109 rounds<=59
+    per gso 9459226 | B5 parts: gso 472961300, signed_conditions own 2213504, rel_valid own 21770996, lll34 own 203168154, int_kernel 1451235
+    per fail_check (B5) <= 701565189 ; per B7 descent (L541) <= 639743785
+  m=2 s=13 Q234 sw, s_x=minor IDEA: R0=28 env=[28, 56] sw<=19 G_lll34<=40 G_B5<=44 | s_x=27 l=29 w_U=88 raw=105 rounds<=57
+    per gso 9459226 | B5 parts: gso 416205944, signed_conditions own 2213504, rel_valid own 21770434, lll34 own 176667960, int_kernel 1312152
+    per fail_check (B5) <= 618169994 ; per B7 descent (L541) <= 556349152
+  m=2 s=13 Q234 sw, s_x=14 (Q246 TEST): R0=28 env=[28, 56] sw<=19 G_lll34<=40 G_B5<=44 | s_x=14 l=16 w_U=49 raw=59 rounds<=31
+    per gso 9459226 | B5 parts: gso 416205944, signed_conditions own 2213504, rel_valid own 21764220, lll34 own 176667960, int_kernel 226281
+    per fail_check (B5) <= 617077909 ; per B7 descent (L541) <= 555263281
+== B  model V2: B5 / B7 per-call upper prices, split (bit-operation units; widths G-A1..A4 at entry width s)
+  m=3 s=13 [main, Q246 entry]: R0=28 env=[28, 56, 84] sw<=203 G_lll34<=1020 G_B5<=1024 | s_x=42 l=44 w_U=133 raw=159 rounds<=87
+    per gso 6902270538 | B5 parts: gso 7067925030912, signed_conditions own 16678835722, rel_valid own 273274481096, lll34 own 3093170306160, int_kernel 8357071
+    per fail_check (B5) <= 10451057010961 ; per B7 descent (L541) <= 10133494611991
+  m=3 s=13 s_x=minor IDEA: R0=28 env=[28, 56, 84] sw<=203 G_lll34<=1020 G_B5<=1024 | s_x=42 l=44 w_U=133 raw=159 rounds<=87
+    per gso 6902270538 | B5 parts: gso 7067925030912, signed_conditions own 16678835722, rel_valid own 273274481096, lll34 own 3093170306160, int_kernel 8357071
+    per fail_check (B5) <= 10451057010961 ; per B7 descent (L541) <= 10133494611991
+  m=3 s=13 s_x=14 (Q246 TEST): R0=28 env=[28, 56, 84] sw<=203 G_lll34<=1020 G_B5<=1024 | s_x=14 l=16 w_U=49 raw=59 rounds<=31
+    per gso 6902270538 | B5 parts: gso 7067925030912, signed_conditions own 16678835722, rel_valid own 273274435232, lll34 own 3093170306160, int_kernel 416727
+    per fail_check (B5) <= 10451049024753 ; per B7 descent (L541) <= 10133486671647
+  m=3 s=12 [Q242 row, superseded]: R0=26 env=[26, 52, 78] sw<=188 G_lll34<=945 G_B5<=949 | s_x=39 l=41 w_U=124 raw=148 rounds<=81
+    per gso 5546183148 | B5 parts: gso 5263327807452, signed_conditions own 13431514162, rel_valid own 224331110582, lll34 own 2307781404180, int_kernel 6771787
+    per fail_check (B5) <= 7808878608163 ; per B7 descent (L541) <= 7548931250827
+  m=2 s=13 [main, Q234 sw]: R0=28 env=[28, 56] sw<=19 G_lll34<=40 G_B5<=44 | s_x=28 l=30 w_U=91 raw=109 rounds<=59
+    per gso 512569976 | B5 parts: gso 22553078944, signed_conditions own 204174020, rel_valid own 1589985596, lll34 own 16333261560, int_kernel 1451235
+    per fail_check (B5) <= 40681951355 ; per B7 descent (L541) <= 36837511835
+  m=2 s=13 Pell sw [alternative]: R0=28 env=[28, 56] sw<=22 G_lll34<=46 G_B5<=50 | s_x=28 l=30 w_U=91 raw=109 rounds<=59
+    per gso 512569976 | B5 parts: gso 25628498800, signed_conditions own 204174020, rel_valid own 1589985596, lll34 own 18783250794, int_kernel 1451235
+    per fail_check (B5) <= 46207360445 ; per B7 descent (L541) <= 42362920925
+  m=2 s=13 Q234 sw, s_x=minor IDEA: R0=28 env=[28, 56] sw<=19 G_lll34<=40 G_B5<=44 | s_x=27 l=29 w_U=88 raw=105 rounds<=57
+    per gso 512569976 | B5 parts: gso 22553078944, signed_conditions own 204174020, rel_valid own 1589985034, lll34 own 16333261560, int_kernel 1312152
+    per fail_check (B5) <= 40681811710 ; per B7 descent (L541) <= 36837372752
+  m=2 s=13 Q234 sw, s_x=14 (Q246 TEST): R0=28 env=[28, 56] sw<=19 G_lll34<=40 G_B5<=44 | s_x=14 l=16 w_U=49 raw=59 rounds<=31
+    per gso 512569976 | B5 parts: gso 22553078944, signed_conditions own 204174020, rel_valid own 1589978820, lll34 own 16333261560, int_kernel 226281
+    per fail_check (B5) <= 40680719625 ; per B7 descent (L541) <= 36836286881

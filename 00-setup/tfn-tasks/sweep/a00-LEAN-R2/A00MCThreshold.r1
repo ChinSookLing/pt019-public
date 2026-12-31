@@ -1,0 +1,5 @@
+'A00MCThreshold.half_square' depends on axioms: [propext, Quot.sound]
+'A00MCThreshold.floor_cut' depends on axioms: [propext, Classical.choice, Quot.sound]
+'A00MCThreshold.threshold_budget' depends on axioms: [propext, Classical.choice, Quot.sound]
+'A00MCThreshold.sum_floor' depends on axioms: [propext, Quot.sound]
+'A00MCThreshold.blocked_step_bound' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,5 @@
+'A00K22S1.gaps_add' depends on axioms: [propext, Quot.sound]
+'A00K22S1.weighted' depends on axioms: [propext, Quot.sound]
+'A00K22S1.threshold' depends on axioms: [propext, Classical.choice, Quot.sound]
+'A00K22S1.equality_case' does not depend on any axioms
+'A00K22S1.half_height' depends on axioms: [propext, Classical.choice, Quot.sound]

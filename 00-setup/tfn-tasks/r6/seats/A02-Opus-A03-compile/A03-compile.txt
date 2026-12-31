@@ -1,0 +1,1 @@
+A03 compile (Lean 4.16.0, on BRIDGE 8a47a133 oleans): R6_Run rc=0, R6_PFacts rc=0, R6_DFS rc=0 after 1-token fix (Nat.pow_succ -> Nat.pow_succ _ _), R6_InBudget rc=0 after 1-token fix (fun i -> fun (i : Nat)). All axioms within propext, Quot.sound; dim_sites none. No sorry.

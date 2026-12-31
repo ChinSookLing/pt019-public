@@ -1,0 +1,77 @@
+PASS manifest 143
+2 1 {'nodes': 1, 'free': 1}
+3 3 {'nodes': 1, 'pack': 1}
+4 36 {'nodes': 201, 'pack': 100, 'free': 1}
+five 41425 [('align', 5230), ('core2', 6534), ('core3', 1400), ('draw1', 1680), ('draw2', 503), ('free', 17625), ('near', 7228), ('repeat', 1225)]
+rejected mixed-step rule: one singleton and two different steps cover all five
+quota [('composite', 2085), ('paid', 5010), ('shift_or_reduced_grid', 2473), ('total', 7004)]
+examples [('OPEN', 1), ('hit', 27)]
+base13, 30038, old D3 only
+guard6 ordered by max then lex, distinct primitive and max<5*penultimate 126256 (4, 11, 13, 17, 30)
+PASS scoped checks only. WHY OPEN.
+types 60 39 99 ordered 35283600 pair masks 1761 4815 min hits 1
+odd grid 172800 [('division', 12239), ('found', 160281), ('quarter', 280)]
+all positive distinct <=30 142506 [('direct', 54296), ('fastest', 1), ('half', 31983), ('multiple', 21146), ('near', 8), ('parity', 17560), ('thirty', 17512)]
+signed scaled large 3000 [('direct', 109), ('half', 738), ('multiple', 1144), ('parity', 765), ('thirty', 244)]
+guard6 | (4, 11, 13, 17, 30) | thirty | 61/180 | [384, 294, 438, 258, 180]
+PASS six-reader tests
+targeted 21
+exhaustive 1..25 177100
+stress 2400 total 179521
+[('direct', 75015), ('grid1-13', 79364), ('grid1-19', 39), ('grid1-25', 3), ('grid1-31', 1), ('grid1-37', 1), ('grid2-13', 61), ('grid2-17', 8), ('grid2-19', 2), ('grid2-29', 1), ('grid2-31', 1), ('grid2-37', 1), ('grid2-41', 1), ('grid2-43', 1), ('grid2-5', 22078), ('lower', 1), ('turn3', 2141), ('turn4', 201), ('turn5', 601)]
+splits 512 optimal 1108927 1110265 ordinary product cutoff 1109595
+blocked (7771855, 7762489, 1, 2, 3, 4) all nine; 2/11 residues [6, 7, 2, 4, 6, 8]
+first permitted 1108927 1110264 5 6/35
+first permitted 1110264 1110264 5 6/35
+first permitted 1 1 5 6/35
+first permitted 1108927 1 5 6/35
+PASS Lean Chain
+PASS Lean Z
+PASS Lean Capped11
+PASS Lean Tree11
+PASS Lean Table2
+PASS Lean Table3
+PASS Lean Table4
+PASS Lean Merge12
+PASS Lean DistanceB
+PASS Lean BoxesB
+PASS Lean SelectB
+PASS Lean ReturnB
+PASS Lean GateB
+PASS Lean InductB
+PASS Lean HeightB
+PASS Lean ReaderB
+PASS Lean FiniteB
+PASS Lean FinishB
+PASS Lean TiltC
+PASS Lean SlotsC
+PASS Lean QuotaC
+PASS Lean FifthC
+PASS Lean MasksC
+PASS Lean AlignC
+PASS Lean PairC
+PASS Lean FiveAllC
+PASS Lean BridgeC
+PASS Lean GuardC
+PASS Lean CoreD
+PASS Lean CubeD
+PASS Lean DialsD
+PASS Lean SingleD
+PASS Lean LiftD
+PASS Lean OrbitD
+PASS Lean QuarterD
+PASS Lean SpacingD
+PASS Lean DoubleD
+PASS Lean CycleD
+PASS Lean SixAllD
+PASS Lean DeckE
+PASS Lean PackE
+PASS Lean SpeedE
+PASS Lean FastE
+PASS Lean ScaleE
+PASS Lean PayE
+PASS Lean RotateE
+PASS Lean SmallE
+PASS Lean A25E
+PASS Lean A31E
+Killed

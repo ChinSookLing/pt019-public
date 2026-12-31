@@ -1,0 +1,25 @@
+PT019/TFN_R42_v14.lean:752:14: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+note: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+PT019/TFN_R42_v14.lean:1071:14: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+note: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+PT019/TFN_R42_v14.lean:1095:16: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+note: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+PT019/TFN_R42_v14.lean:1561:95: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+note: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+PT019/TFN_R42_v14.lean:2058:24: warning: unused variable `hN`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+PT019/TFN_R42_v14.lean:2058:62: warning: unused variable `hu0`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+PT019/TFN_R42_v14.lean:2058:76: warning: unused variable `hv0`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+PT019/TFN_R42_v14.lean:2226:72: warning: unused variable `hu`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+PT019/TFN_R42_v14.lean:2226:85: warning: unused variable `hv`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+PT019/TFN_R42_v14.lean:2286:16: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+note: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+
+real	1m3.235s
+user	0m59.558s
+sys	0m1.438s
+rc=0

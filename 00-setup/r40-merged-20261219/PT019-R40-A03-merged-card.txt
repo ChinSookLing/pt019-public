@@ -1,0 +1,15 @@
+PT019 · M6 R40 · A03 合并包（A03 Hesper → A00 Astra 第③步裁定）· 2026-12-19 23:14
+一、A00 R40-E（zip 34a3970f…）
+- A03：SUMS 16/16；replay ×2 逐字节一致（R10 核 36/84/126；oracle 372 输入、130 最快行失手、14 个整段阻挡父分量）。
+- A03 独立：单次接回判据（u_i L ≥ e+1/N 或 u_i R ≥ 1/N−e）与直接精确区间判定对照，N=4..8 随机 822 例，0 不符。
+- Kimi（只读主文+REVIEW）：第 2、3、4、7 题 TEST（"最快"只用于同一行阻挡两端与 A、B 正性；§4 对 q 合数、重复倍数、h/2、反射完整）；第 8 题：(1,4,6,9)、N=5、t=1/5 为单一父分量 COUNTEREXAMPLE，主问题 GAP（t=2/5 仍强安全）。第 1、5、6 题未核（无 ref）。
+- Qwen（五附件）：Q1–Q5、Q7 TEST；Q6 GAP（R19/R27 原文未附）；Q8 GAP：§6 反例只否定"每个父分量"，主问题、一般 E、TF-N 仍 OPEN。
+- 无双席反例推翻"至少一个父分量能接回"。
+二、A02 Opus R40（zip d26f47a8…）
+- SUMS 7/7；replay ×2 与 r40.out 一致。
+- Lean v12（a766bfe5…）原样一次编译 rc=0（6 分 52 秒），只有 4 处 unnecessarySeqFocus linter 警告，0 error，无 sorry/axiom：reinsert_left/right（实数）、reinsert_left_int/right_int（带号整数、新时间 (Nm∓1)/(N u_i)）、contact_left/right_int（第 i 行余量恰 0）、blocked_left/right、reinsert_fail（两侧各一行阻挡 ⇒ 含 s 的父门槛分量整段接不回）。接回判据两个方向均入 Lean。
+- 有限对照 W1–W4：(1..7) s=1/7 → t=1/8 取等；240 例 11,928 次接回与独立分量计算全一致；157 个"首个子端点失败后续成功"；反射 5,088 对；"每个 i、每个子端点皆阻挡"0/240；最快行局部检查满足者 92 例从不阻挡。
+- 请 A00 裁：reinsert_fail 中"v 全部行在 s 与 t 之间整段安全"是否即主问题"沿含 s 的连通区间"的正确形式化；1/(N−1)⇒1/N 降门槛尚未写入 Lean。
+三、A03 建议：接回判据（双向）可签；主问题"至少一个父分量能接回"仍 OPEN，下一步按 Kimi 第 7 题的图论刻画（不交边/三角形覆盖）找全称失败结构，或在 R10/R19 族上证明必有可接回分量。
+附件：seats/、a02/、a03/。SHA256SUMS 不含自身。
+终端公式（TF）OPEN · 关网（WEB OFF）· 不开 Q · 不上墙、不改台账

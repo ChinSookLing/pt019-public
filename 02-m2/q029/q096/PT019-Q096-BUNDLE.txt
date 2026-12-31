@@ -1,0 +1,790 @@
+PT019-Q096-BUNDLE · Hesper（A03）合集附件 · 2026-12-09（+08）
+拆分规则：每段以「==== BEGIN 路径 | sha256 完整值 | bytes N」开始，以「==== END 路径」结束；两行之间为原文件内容（原文件末尾换行保留，END 行前不再另加换行）。
+opus/ 下各段为 Opus Q093-A02-SRC 中逐字节还原（SHA 命中）的文件；hesper/ 下为 Hesper 自写测试与日志。
+
+==== BEGIN PT019-Q093-A02.md | 5e3f2e82df65fd13adf5459a0c2a225bc3b55f4c622ab6c8a27fd2447d6c7ee7 | bytes 14838
+# PT019-Q093-A02 · Q087-A02-v2 修订＋poly45 v2（迭代 egcd）（Opus）
+
+2026-12-09（+08）｜A02 Opus → A00 技术主席；经 A03 Hesper 转交｜Kimi 复核等价证明与成本口径；DeepSeek 做新旧版本回归
+
+**依据：**
+- Q093 卡（92d57e10…8c88）；
+- Q090-A00（d87bb93c…c8a3）§1、§3；Q091-A04（8a9a4489…0f97）；
+- PT019-Q087-A02（90f8ef50…c905）；
+- 冻结 A49-poly45.py（22fa8940…46b0），另用此前到件的 selector.py（43310791…27ad）与 lattice.py（da729a71…88bb）。
+
+以上 SHA 均已重算，全部相符。
+
+**状态：**
+- 甲部（Q087-A02-v2）与乙部的 §B.2、§B.3 为 **PROOF 候选**（附证明，待审）；
+- 运行结果为 **TEST**；
+- 冻结版的递归反例是 **COUNTEREXAMPLE**（Q090 已登记，本件补上标准编号与 SRC）；
+- CL6 / CL7 两条实际 A49 调用路径改用 v2 后的回归与重绑仍 **OPEN**（Q090 §3，由各自路径负责）。
+
+**交付（分件）：**
+- `PT019-Q087-A02-v2.md`：甲部全文，同 Q 重交；
+- 本件：甲部摘要与乙部全文；
+- `PT019-Q093-A02-SRC.md`：全部源码、输出、SHA256SUMS 与 RERUN.sh，纯文本；
+- `PT019-Q093-A02.zip`：内容同 SRC，另附运行目录。
+
+---
+
+## 甲 · Q087-A02-v2 修订摘要（全文见 PT019-Q087-A02-v2.md）
+
+| # | 卡上要求 | 修订 | 数值界 |
+|---|---|---|---|
+| 1 | ARR：先合并同一几何直线，再计交点；退化线段／点的极点仍须两条独立 active constraints | §1.3 重写。𝓛_i 取条带线的几何直线集合（已合并）。V_i 只数正方形角、ℓ 与边界的交点，以及**不同且不平行**的两条直线的交点。每条直线取坐标编号最小的记号为代表；代表坐标相同的直线互相平行。由此 {ℓ, ℓ′} ↦ 代表记号对 是单射，交点数 ≤ Σ_{j<j′}(2c_j)(2c_{j′})。极点处的两条独立 active 约束用局部扰动论证：若 active 约束的法向量张不成 ℝ²，可沿正交方向 ±εw 移动，与极点矛盾。这对点、线段形的 P_k 同样成立 | **不变**：N_i ≤ 4 + 4S_i + 4Σc_jc_{j′} ≤ 2S_i² + 4S_i + 4，T ≤ (2S³ + 6S² + 12S)/3 |
+| 2 | 退化点／线段的顶点与裁剪计数 | §2.1 逐行列出。**点**：1 次求值，0 次求交（fs = fe，两个分支都不进），输出 ≤ 1。**线段**：2 次求值；两端异号时恰 2 次求交，算出同一点，去重后输出 ≤ 2（例：[X, A, X] → [X, A]）。**一般**：n 次求值，≤ 2 次求交，输出 ≤ n + 1 | **不变**：≤ 13 / 14 个顶点，求值 26T，求交 4T |
+| 3 | 插值在极值顶点连线（可为弦）上，分母从实际有理式推出 | §4.2 重写。Xm = u/δ_m，Xp = v/δ_p，μ = b·u_x − a·u_y，ν = b·v_x − a·v_y，N = ν·δ_m − μ·δ_p。由 L50 得 X = u/δ_m + (jδ_m − μ)(δ_m v − δ_p u)/(δ_m N)，所以 **δ(X) ≤ δ_m·N ≤ 2(\|a\|+\|b\|)·δ_m²·δ_p ≤ 2(\|a\|+\|b\|)·Λ³**；t 的分母整除 δ(X)。v1「X 在某条边上」的陈述撤回 | v1 没有给这个数。新界显式：plane-low 中 log₂δ(X) ≤ log₂‖U‖₂ + 57 |
+| 4 | 命中时 set(P) 可执行两次 | §2.2：L53 的 `or` 左边是第二次 set，所以 set(P) 至多 2 次（≤ 28 次散列），area2 至多 1 次 | 只改命中时的常数附加项；扫描、clip 与 §3 数值表**不变** |
+| 5 | 位长 O(log‖U‖) 不推出线性位成本 | §4.3：送签的是算术次数、顶点位长界与 §4.2 的 X、t 位长界。§4.4 附注：每次 Fraction 运算的位成本为 O(B²)，B = log₂‖U‖ + O(1)，所以位成本对 log‖U‖ 是多项式的；此附注**不送签**。v1「线性」一句撤回 | **不变** |
+| — | （自查）Fibonacci 编号 | v1 的 crash.py 用 fib[0] = fib[1] = 1，所以 v1 的 F_n 即标准编号的 F_{n+1}。§5 改用标准编号 F₀ = 0、F₁ = 1，位长数字不变 | — |
+
+**TEST（甲部）：**
+- `degen.out`：clip 的 9,955 个点输入、9,761 个线段输入、10,091 个多边形输入，输出分别 ≤ 1、≤ 2、≤ n + 1，输出顶点都满足半平面；
+- `chord.out`：300 次插值命中，|a|、|b| 达到 10⁴⁰。逐个核对 δ_m、δ_p ≤ Λ，X ∈ [0, 1]²，δ(X) ≤ 2(|a|+|b|)δ_m²δ_p，den(t) ≤ δ(X)，全部成立；实测指数比最大 0.957。
+
+---
+
+## 乙 · poly45 v2（迭代 egcd）
+
+### B.1 新文件、SHA 与 diff
+
+**改动范围。** 只把 poly45.egcd（冻结 L6–8，3 行）换成迭代实现（v2 L6–9，4 行），其余字节一个不动。selector.py 与 lattice.py 不改，字节相同。
+
+| 文件 | SHA-256 | 行数 |
+|---|---|---|
+| a49/poly45.py（冻结基线，保留） | `22fa89404ad921f103ef947bcfbf586f674f4f29315d3fa41eb7f74a73f946b0` | 57 |
+| **a49v2/poly45.py（v2）** | **`a9ce1a4c46adc9ac8a968fee28c8d4385eb313295dcc01eb093284d12a53e44e`** | 58 |
+| a49v2/selector.py（= 冻结） | `43310791ed25a12304fa9135481105dcfad1b810e4a62df74a607db32b5d27ad` | — |
+| a49v2/lattice.py（= 冻结） | `da729a7152396157af07de01d620de55874c4d7908eb2939b2c4f328d45288bb` | — |
+| poly45-v2.diff | `9ebd219e6b20ad511dce369c853d8a0b78eaf822d7e0b8523c6f5e8dddedf610` | — |
+
+**diff（全文）：**
+
+```diff
+--- a49/poly45.py
++++ a49v2/poly45.py
+@@ -4,8 +4,9 @@
+ from math import gcd, floor, ceil
+ SIX = F(1, 6); FIVE6 = F(5, 6)
+ def egcd(a, b):
+-    if b == 0: return (abs(a), 1 if a >= 0 else -1, 0)
+-    g, x, y = egcd(b, a % b); return g, y, x - (a // b) * y
++    p, q, r, s = 1, 0, 0, 1
++    while b: d, rem = divmod(a, b); a, b, p, q, r, s = b, rem, r, s, p - d * r, q - d * s
++    return (a, p, q) if a >= 0 else (-a, -p, -q)
+ def clip(poly, A, B, C):
+```
+
+**v2 的 egcd（L6–9）：**
+
+```python
+def egcd(a, b):
+    p, q, r, s = 1, 0, 0, 1
+    while b: d, rem = divmod(a, b); a, b, p, q, r, s = b, rem, r, s, p - d * r, q - d * s
+    return (a, p, q) if a >= 0 else (-a, -p, -q)
+```
+
+**v2 行号：** egcd L6–9，clip L10–26，polygons L27–41，rule L42–56，area2 L57–58，即冻结行号 +1。
+
+**文本核对（`bytes.out`）：**
+- v2 的第 1–5 行等于冻结第 1–5 行，v2 的第 10–58 行等于冻结第 9–57 行；
+- clip、polygons、rule、area2 的源码与常数 SIX、FIVE6 逐字相同。
+
+### B.2 逐项等价（PROOF 候选）
+
+**命题。** 对任意整数 a、b，冻结 poly45.egcd（递归）、v2 poly45.egcd（迭代）与 lattice.egcd（L22–30，迭代）返回**同一个三元组** (g, α, β)。并且：
+- g = gcd(|a|, |b|) ≥ 0；
+- α·a + β·b = g；
+- egcd(0, 0) = (0, 1, 0)；
+- b = 0 时 egcd(a, 0) = (|a|, sgn₊a, 0)，其中 sgn₊a = 1（a ≥ 0）或 −1（a < 0）；
+- a = 0 ≠ b 时 egcd(0, b) = (|b|, 0, sgn b)。
+
+（这里只说冻结版「若返回」时的值；冻结版不能返回的情形见 §B.4 的反例。）
+
+**1. 带号商（同一条余数列）。**
+- Python 对整数保证 divmod(x, y) == (x // y, x % y)，且 x == (x // y)·y + x % y，其中 // 是向下取整。
+- 冻结版用 `a % b`、`a // b`，v2 与 lattice 版用 `divmod(a, b)`，所以三者每一步的商与余数相同。
+- 定义余数列：x₀ = a，x₁ = b；只要 x_i ≠ 0，就令 d_i = x_{i−1} // x_i，x_{i+1} = x_{i−1} − d_i·x_i（= x_{i−1} % x_i）。
+- 令 n = min{ i ≥ 0 : x_{i+1} = 0 }。
+- 余数满足：若 x_i > 0，则 0 ≤ x_{i+1} < x_i；若 x_i < 0，则 x_i < x_{i+1} ≤ 0。所以对 i ≥ 1，|x_{i+1}| < |x_i|，n 有限。
+- 三个实现走的都是这一条 (x_i, d_i)。
+
+**2. 余因子矩阵。** 令 E_i = [[0, 1], [1, −d_i]]，M₀ = I，M_k = E_k·M_{k−1}。则对 0 ≤ k ≤ n，
+
+  M_k·(a, b)ᵀ = (x_k, x_{k+1})ᵀ。
+
+（归纳：E_k·(x_{k−1}, x_k)ᵀ = (x_k, x_{k−1} − d_k x_k)ᵀ。）
+
+令 σ = 1（x_n ≥ 0）或 −1（x_n < 0）。
+
+**3. v2（与 lattice.egcd）。**
+- 循环不变式：第 k 轮后，(a, b) = (x_k, x_{k+1})，[[p, q], [r, s]] = M_k。
+- 更新 (p, q, r, s) ← (r, s, p − d·r, q − d·s) 恰是左乘 E_k：E_k·[[p, q], [r, s]] = [[r, s], [p − d r, q − d s]]。Python 的元组赋值先求右边全部值再赋值，所以用的都是旧值。
+- 循环在 b = x_{n+1} = 0 时停，这时 a = x_n，(p, q) 是 M_n 的第一行，且 p·a₀ + q·b₀ = x_n。
+- 返回 σ·(x_n, p, q) = (|x_n|, σ·M_n[0])。
+- lattice.egcd 的 L23–30 是同一循环（赋值分成两行，但每行仍是元组赋值），末尾 sign·(a, p, q) 与 v2 的条件表达式逐项相同。
+
+**4. 冻结递归版。** 对 k = n, n−1, …, 0 归纳证明：egcd(x_k, x_{k+1}) 返回 (|x_n|, σ·(E_n⋯E_{k+1})[0])，其中空积为 I，[0] 表示第一行。
+- **k = n：** x_{n+1} = 0，返回 (|x_n|, sgn₊x_n, 0) = (|x_n|, σ·(1, 0))。
+- **k < n：** 设 (g, x, y) = egcd(x_{k+1}, x_{k+2}) = (|x_n|, σ·R)，R = (E_n⋯E_{k+2})[0]。返回 (g, y, x − d_{k+1}·y)，而 (y, x − d·y) = (x, y)·E_{k+1}（行向量右乘 [[0, 1], [1, −d]]）。所以第二、三项是 σ·R·E_{k+1} = σ·(E_n⋯E_{k+1})[0]。
+- 取 k = 0 得 (|x_n|, σ·M_n[0])，与第 3 条相同。∎
+
+**5. gcd 及其符号。**
+- 每一步 (x_{i−1}, x_i) ↦ (x_i, x_{i+1}) 保持两数生成的理想，所以 |x_n| = gcd(|a|, |b|)；a = b = 0 时为 0。
+- 返回的 g = |x_n| ≥ 0。由第 2 条，σ·M_n[0]·(a, b)ᵀ = σ·x_n = g，Bézout 成立。
+- x_n 本身可以是负数（向下取整时余数与除数同号），由 σ 统一归一。
+
+**6. 零输入。**
+- (0, 0)：n = 0，x₀ = 0，σ = 1，三者都返回 (0, 1, 0)；
+- (a, 0)：n = 0，返回 (|a|, sgn₊a, 0)；
+- (0, b)，b ≠ 0：d₁ = 0 // b = 0，x₂ = 0，n = 1，M₁ = E₁ = [[0, 1], [1, 0]]，返回 (|b|, 0, sgn b)。
+
+三者在这些情形都逐项相同。
+
+**7. 推论。**
+- **egcd 是只依赖两个整数参数的纯函数，三者逐项相同。** 所以在冻结 select／rule 能返回的每个输入上，v2 返回同一结果，逐对象相同。冻结版的不同只在于还可能抛出 RecursionError。
+- Q076 的 EG-cof（|α| ≤ max(1, |b|/g)，|β| ≤ max(1, |a|/g)）与 EG-s（n ≤ 2⌊log₂max(|a|, |b|)⌋ + 3）只依赖余数列，所以对 v2 照样成立。
+
+### B.3 v2 不再有随位长增长的递归（PROOF 候选）
+
+- v2 的 egcd 是一个 while 循环，至多 n + 1 次判断、n ≤ 2⌊log₂max⌋ + 3 轮，栈深度为常数。
+- **整个 v2 包的静态调用图（`callgraph.out`）里，剩下的环只有 lattice 的 hkz 与 visit。**
+  - 冻结包的环是 egcd、hkz、visit；
+  - hkz 每层把行数减 1，visit 每层把下标 i 减 1，所以两者的递归深度都不超过输入的行数加 1，**与输入的位长无关**。
+- 因此 v2 包在固定的 CPython 递归上限下，不会因为输入变长而出现 RecursionError。
+- **适用范围：** select() 函数本身。selector 的命令行入口 main 用 argparse 读整数、用 json 输出，受 CPython ≥ 3.11 的 4,300 位十进制整数转换上限约束，这是 I/O 层的事，不属于 I4 所说的 select 接口。select() 内部没有整数与字符串之间的转换（`select_a49v2_25000.out`：17,358 位的输入正常返回）。
+
+**由此，对 I4 的结论（PROOF 候选，送 A00 裁）：**
+1. 在 A49 v2 包（selector 43310791…，lattice da729a71…，poly45 a9ce1a4c…）上，select() 的返回值与冻结版能返回时逐项相同（B.2 第 7 条）；
+2. 冻结版因递归深度失败的输入，v2 按同一数学过程走完（B.3）；
+3. 因此 Q090 撤下的「任意位长有限步总返回」可以按 v2 重新申请，前提仍是 Lemma A45 与 A49-T01 的数学终止（未改）。
+
+内存与时间只受多项式的位成本约束（甲 §4.4 附注）。
+
+### B.4 TEST（`python3 -I`；两套文件按路径、在不同的模块名下加载，先核 SHA；递归上限断言为 1000）
+
+| 运行 | 结果 |
+|---|---|
+| `bytes.out` | B.1 的文本核对 |
+| `callgraph.out` | 冻结包的环：egcd、hkz、visit；v2 包的环：hkz、visit |
+| `eq.out` | **360,801 对**，全部逐项相同：\|a\|、\|b\| ≤ 200 的全部 160,801 对（含零与各种符号），加上 200,000 对随机带号整数（到 10¹⁵⁰，在冻结版递归能走完的范围内）。比较的是冻结 poly45.egcd、v2 poly45.egcd、lattice.egcd 三者的返回三元组。另有显式核对：egcd(0,0) = (0,1,0)，(5,0) = (5,1,0)，(−5,0) = (5,−1,0)，(0,7) = (7,0,1)，(0,−7) = (7,0,−1)，以及混合符号，全部同时满足 g = math.gcd 与 Bézout |
+| `rule.out` | 400 个随机 LLL 约化平面，配上可取正、互素的 (a, b)，\|a\|、\|b\| 到 10⁴⁰：冻结与 v2 的 polygons 输出逐项相同；rule 的输出（不用预建列表、用预建列表）逐项相同 |
+| `long.out` | 递归上限 1000，标准编号。以 Q087 平面与 (F_n, −F_{n−1}) 直接调用 rule，n = 999、1000、1001、1100、**1101**、1102、1500、3000、10000：**冻结版全部 RecursionError；v2 全部返回，闭整数证书 6·min(u·N mod D, D − u·N mod D) ≥ D 对 U 的每个分量都成立**（t = N/D；U 最长 6,944 位） |
+| `select_a49.out` | 冻结 select（U = F_n·p − F_{n−1}·q）：n = 990 正常返回（plane-middle，Z = 7，D = 301，证书 OK）；**n = 999、1000、1001、1100、1101 RecursionError** |
+| `select_a49v2.out` | v2 select：n = 990、999、1000、1001、1100、1101、1500、3000、10000 **全部返回**（plane-middle，Z = 7，D = 301），闭整数证书全部 OK |
+| `select_a49v2_25000.out`（可选，`RERUN_LONG=1`） | v2 select，n = 25,000（U 达 17,358 位，超过 4,300 位十进制的 str 上限）：返回，证书 OK |
+| `degen.out`、`chord.out` | 甲部 |
+
+RERUN.sh 先用 `sha256sum -c` 核对 9 个源文件（`SHA256SUMS.src`），断言递归上限为 1000，重新生成 diff 并与 `poly45-v2.diff` 逐字节比较，然后跑以上全部模式。这台机器上用 CPython 3.13 跑完约 2.5 分钟。
+
+**这批数据补上 Q090 §2 所列的「完整 select 路径反例的 SRC 与全路径回放」**：冻结 select 的失败与 v2 的恢复，在同一个 harness、同一组输入下对照。独立回放仍请 DeepSeek 按 RERUN.sh 做。
+
+### B.5 留给后续的（OPEN）
+
+- CL6 阈下的 A49-T01 路径，以及 CL7 经 W6 中心等调用 A49 的路径：改用 v2 后各自回归、重绑（Q090 §3）。本件只到 A49 包这一层。
+- Hesper 记录原版与 v2 的完整 SHA 及依赖。冻结 a49 保留为可复现基线，本件没有改动它。
+
+---
+
+**请审：**
+1. 甲部的五项修订（全文见 Q087-A02-v2）；
+2. B.2 的三方逐项等价，包括带号商、零输入、gcd 符号与 Bézout 三元组；
+3. B.3 的「无随位长增长的递归」及 I4 的适用范围；
+4. B.4 的回归。
+
+R003a OPEN · M2 无扫描 OPEN · G3 工程 OPEN · TF-N OPEN · WEB OFF · 不上墙、不改台账　—— Opus · PT019-Q093-A02
+==== END PT019-Q093-A02.md
+==== BEGIN PT019-Q093-HESPER-CHECK.md | 3fff24118fcaedfca380ebe44c3e71c331311139a24af13164d980332df5c06f | bytes 8706
+# PT019-Q093-HESPER-CHECK · Q093-A02 到件核对与 poly45 v2 独立沙箱测试（Hesper）
+
+Hesper（A03）· 2026-12-09（+08）· 沙箱内完成；未联系任何人，未使用 K11
+本件只用状态词 TEST／GAP；不宣告 PROOF，不作裁定。
+
+## 0 · 依据
+
+- PT019-Q093 卡 `92d57e1081538fd200922fd654b21d754e9020064429aff8c5c36a11033b8c88`
+- PT019-Q090-A00 `d87bb93c7d32e713c7a3033a9cc8ee9c0e016b638c5419ef1d8dcdc69f21c8a3`（§3：DeepSeek 新旧版本回归，Kimi 复核等价证明与成本口径）
+- 冻结 A49：poly45 `22fa89404ad921f103ef947bcfbf586f674f4f29315d3fa41eb7f74a73f946b0`；selector `43310791ed25a12304fa9135481105dcfad1b810e4a62df74a607db32b5d27ad`；lattice `da729a7152396157af07de01d620de55874c4d7908eb2939b2c4f328d45288bb`；finite.json `ac9e2b951b205d02242fea7734553d05807c2f698b4ebf469a6a378f47ec9b72`（selector 的 finite 分支数据，取自 pt008 close1413/a49）
+
+## 1 · 到件字节核对
+
+| 文件 | Opus SHA-256 | 结果 |
+|---|---|---|
+| PT019-Q093-A02.md | `5e3f2e82df65fd13adf5459a0c2a225bc3b55f4c622ab6c8a27fd2447d6c7ee7` | **TEST：逐字节一致**（"Download all" 直接下载） |
+| a49v2/poly45.py（v2） | `a9ce1a4c46adc9ac8a968fee28c8d4385eb313295dcc01eb093284d12a53e44e` | **TEST：逐字节一致**。预览直接抽取失败（行首缩进丢失，2,551 B ≠ 2,926 B）；改由冻结文件 + diff（把冻结 L7–8 换成 4 空格缩进的 3 行新体）重建，2,926 B，SHA 命中 |
+| poly45-v2.diff | `9ebd219e6b20ad511dce369c853d8a0b78eaf822d7e0b8523c6f5e8dddedf610` | **TEST：逐字节一致**（`diff -u --label a49/poly45.py --label a49v2/poly45.py` 与 difflib 两种方式重生成，均命中） |
+| w/RERUN.sh | `09f690a7…4810c` | TEST：一致（直接抽取） |
+| w/SHA256SUMS.src | `bfbee256…2b4` | TEST：一致（修复：预览把 sha256sum 的两个空格压成一个） |
+| q093/SHA256SUMS | `f9ce9707…7731` | TEST：一致（同上修复） |
+| w/callgraph.py | `172c1ef4…d981` | TEST：一致（按 Python 块结构补回 24 个 4 空格缩进） |
+| w/extract_src.py | `833bd8b1…ae108` | TEST：一致（补回 19 个 4 空格缩进） |
+| w/chord.out | `9a094486…0909` | TEST：一致（修复 Part 5/6 分段：去掉转录说明行与 10 字符重叠） |
+| w/bytes.out、callgraph.out、eq.out、rule.out、degen.out、long.out、select_a49.out、select_a49v2.out、select_a49v2_25000.out | 见 q093/SHA256SUMS | TEST：9 份全部一致（直接抽取） |
+| w/q093.py（Opus harness） | `42156120c476247252df2ed2e76e63d5043ee4fdc981a78ea82d2e4a9db47f3f` | **GAP**：缩进与文档串内对齐空白丢失，且 Part 1/2 分段处 `chord SEED N` 一行有字符缺失，无法按字节还原。另存功能重建件 `SRC/q093/w/q093.py.GAP-functional-reconstruction`（`b5956df0…91b2`，可解析，**不是原件**，未用于本件任何结论） |
+| PT019-Q087-A02-v2.md | `1a72094628d1915ef38cc0f9101f5d4c7190445dc93829d46fd64d182a57042d` | **GAP**：仅有预览转录本（空行、缩进、分段行受损），存为 `PT019-Q087-A02-v2.md` 并在首行标注「PREVIEW COPY — NOT BYTE-EXACT」（`82474635…94e7`）。按启发式补空行的尝试在已知原件 Q093-A02 上亦不能复原，故未再强求 |
+| PT019-Q093-A02-SRC.md | `9018d3e0…4545f96972` | **GAP**：预览本存为 `PT019-Q093-A02-SRC.PREVIEW.md`（加标注）；其中各文件已按上表分别还原 |
+| PT019-Q093-A02.zip | `adecff10…5468e5f2` | **GAP**：下载控件被遮挡，未取得 |
+
+`SRC/q093/SHA256SUMS` 的 24 项中 22 项 `sha256sum -c` OK；缺的 2 项即 q093.py 与 PT019-Q087-A02-v2.md（GAP）。冻结件与 a49v2 的 selector／lattice 按 Opus 用法说明放入 `SRC/q093/a49/`、`a49v2/`，`SHA256SUMS.src` 9 项中 8 项 OK（缺 q093.py）。
+
+## 2 · 独立测试（TEST；Python 3.12.16，`python3 -I`，递归上限 1000 已断言）
+
+测试脚本 `hesper/hesper_q093_test.py`（`3f4765fb…8c214`）由 Hesper 自写，不用 Opus harness。冻结文件从未改动：`hesper/pkg_frozen/` 与 `hesper/pkg_v2/` 是两份独立拷贝包（v2 包只换 poly45.py，selector／lattice／finite.json 字节不变），每次运行前核对 6 个 SHA。
+
+| # | 内容 | 结果 |
+|---|---|---|
+| T0 | diff 范围：v2 第 1–5 行 = 冻结第 1–5 行；v2 第 10–58 行 = 冻结第 9–57 行；AST 比较 clip、polygons、rule、area2 全同，只有 egcd 不同；非函数顶层语句全同；重生成 diff 的 SHA = `9ebd219e…f610` | TEST 通过（`logs/T0_diffscope.log`、`T0_regen.diff`） |
+| T1 | egcd 冻结递归版 vs v2：\|a\|、\|b\| ≤ 300 全部 361,201 对（含零与各种符号）+ 50,000 对随机（到 10⁶⁰，递归可走完的范围）；共 **411,201 对**三元组逐项相同；另核 g = math.gcd 与 Bézout | TEST 通过（`logs/T1_eq.log`） |
+| T2 | v2 vs lattice.egcd：3 个种子共 **126,366 对**（120,000 对随机，位数到 150，每 400 对一对到 3,000 位，含 9,707 个零分量、各种符号；每种子 402 对坐标轴零输入；带号 Fibonacci 相邻对 n = 2..199 与 999..4749 步长 250）三元组逐项相同，g = math.gcd，Bézout 成立；显式 (0,0)=(0,1,0)，(5,0)=(5,1,0)，(−5,0)=(5,−1,0)，(0,7)=(7,0,1)，(0,−7)=(7,0,−1) 三个实现一致 | TEST 通过（`logs/T2_eq2_seed{1,2,3}.log`） |
+| T3 | rule()：4 个种子共 **1,000 个**随机平面（\|p_i\|、\|q_i\| ≤ 6，与 Opus 的 LLL 平面生成器不同），可取正互素 (a,b) 到 10³⁰：polygons 输出相同；rule 输出（冻结、v2 不预建、v2 预建列表）三者相同；1,000 个都返回时间，闭整数证书全部 OK | TEST 通过（`logs/T3_rule_seed1{1..4}.log`） |
+| T3b | select() 整包：600 个随机带号五速度输入（到 10⁶⁰），冻结包与 v2 包在独立子进程中返回的 (time, branch, Z, D) 逐项相同，0 异常；分支分布 finite 183、rank4 396、middle-babai 17、rank1／rank2／rank3／rank3-Z14 各 1 | TEST 通过（`logs/T3b_sel_seed21.log`）；**未覆盖 plane-low 分支** |
+| T4 | 长 Fibonacci，递归上限 1000，Q087 平面 p=(0,−1,0,1,0)、q=(−1,−5,−5,−6,−8)：rule(p,q,F_n,−F_{n−1}) 与 select(U)，U = F_n·p − F_{n−1}·q；n = 990、995–1003、1100–1102、1200–5000 步长 100，共 52 个 | 见下 |
+| T5 | Opus callgraph.py（字节一致件）跑两套拷贝包：冻结包环 egcd、hkz、visit；v2 包环 hkz、visit | TEST 通过（`logs/T5_callgraph.log`，与 Opus callgraph.out 一致） |
+
+**T4 结果**（`logs/T4_long_frozen.log`、`T4_long_v2.log`、`T4_compare.log`）：
+
+- v2 包：52 个 n 全部 rule 与 select 都返回，**闭整数证书 6·min(uN mod D, D − uN mod D) ≥ D 对 U 每个分量都成立**；select 全部 plane-middle，Z = 7，D = 301；U 最长 3,473 位（n = 5000）。
+- 冻结包：rule 在 n ≥ 1000 全部 RecursionError（46 个）；select 在 n ≥ 996 全部 RecursionError（50 个）。
+- 冻结包能返回的地方（rule n = 990、995–999；select n = 990、995），输出与 v2 逐字相同。
+- 与 Opus `long.out` 共有的 n（999、1000、1001、1100、1101、1102、1500、3000）：v2 rule 的 t 分母位数逐个相同（695、695、694、765、766、766、1043、2084）。
+
+**一处差异（记录，不影响结论）：** Opus `long.out` 记冻结 rule 在 n = 999 RecursionError；Hesper 沙箱里冻结 rule 在 n = 999 返回、n = 1000 起失败，冻结 select 从 n = 996 起失败。失败阈值取决于调用方已占用的栈帧数（Opus harness 经 lambda→mode_long 多一层），属同一个递归深度现象，不是新反例；Q090 登记的 (F₁₁₀₁, −F₁₁₀₀) 在两边都复现。Opus 未测 n = 991–998。
+
+## 3 · 未做与仍开放
+
+- GAP：Opus q093.py 原件、PT019-Q087-A02-v2.md 原件、SRC.md 原件与 zip 均未按字节取得；因此 Opus RERUN.sh 无法原样跑通（第一步 `sha256sum -c` 缺 q093.py）。可请 Opus 以 .txt 附件重发 q093.py 与 Q087-A02-v2.md，或改用其他下载路径。
+- Hesper 未跑 n = 25,000（Opus 的可选项），未测 select 的 plane-low 分支随机输入，未审 B.2／B.3 证明（交 Kimi，见 Q097）。
+- CL6／CL7 实际 A49 调用路径改用 v2 后的回归与重绑仍 OPEN（Q090 §3）。
+
+## 4 · 本件文件
+
+`/workspace/work/pt019/q029/q093/`：PT019-Q093-A02.md（字节一致）；PT019-Q087-A02-v2.md（预览本，非字节一致）；PT019-Q093-A02-SRC.PREVIEW.md（预览本）；SRC/q093/…（还原件，GAP 件带后缀）；hesper/（测试脚本、RERUN_HESPER.sh、拷贝包、logs、预览抽取脚本）；SHA256SUMS。
+
+终端公式（TF）OPEN · 关网（WEB OFF）· 不上墙、不改台账
+==== END PT019-Q093-HESPER-CHECK.md
+==== BEGIN hesper/hesper_q093_test.py | 3f4765fb24d5611973fc7b1b953afc294c0072a4460e681bdd25ba23a36c8214 | bytes 9394
+"""PT019-Q093 Hesper (A03) independent TEST of poly45 v2 (iterative egcd).
+Independent of Opus's q093.py harness (written from scratch). Frozen files are never edited:
+pkg_frozen/ = copies of frozen poly45 22fa8940..., selector 43310791..., lattice da729a71... (+ finite.json ac9e2b95...)
+pkg_v2/     = same selector/lattice/finite.json + poly45 v2 a9ce1a4c...
+usage: python3 -I hesper_q093_test.py MODE [args]
+  eq                      T1 frozen==v2 egcd (all |a|,|b|<=300 + 50k random up to 1e60)
+  eq2 SEED N              T2 v2==lattice.egcd on N random pairs (+ zeros, signs, Fibonacci); run with several seeds, total >= 100k
+  rule SEED N             T3 rule()/polygons() frozen==v2 on N random planes
+  sel SEED N              T3b select() frozen package == v2 package on N random 5-speed inputs
+  long PKG n1 n2 ...      T4 under recursion limit 1000: rule (Q087 plane, (F_n,-F_(n-1))) and select(U=F_n p - F_(n-1) q) in package PKG
+"""
+import sys, os, hashlib, random, math, importlib.util
+from fractions import Fraction as F
+HERE = os.path.dirname(os.path.abspath(__file__))
+PIN = {('pkg_frozen', 'poly45.py'): '22fa89404ad921f103ef947bcfbf586f674f4f29315d3fa41eb7f74a73f946b0',
+       ('pkg_v2', 'poly45.py'): 'a9ce1a4c46adc9ac8a968fee28c8d4385eb313295dcc01eb093284d12a53e44e',
+       ('pkg_frozen', 'selector.py'): '43310791ed25a12304fa9135481105dcfad1b810e4a62df74a607db32b5d27ad',
+       ('pkg_v2', 'selector.py'): '43310791ed25a12304fa9135481105dcfad1b810e4a62df74a607db32b5d27ad',
+       ('pkg_frozen', 'lattice.py'): 'da729a7152396157af07de01d620de55874c4d7908eb2939b2c4f328d45288bb',
+       ('pkg_v2', 'lattice.py'): 'da729a7152396157af07de01d620de55874c4d7908eb2939b2c4f328d45288bb'}
+for (d, f), h in PIN.items():
+    assert hashlib.sha256(open(os.path.join(HERE, d, f), 'rb').read()).hexdigest() == h, (d, f)
+assert sys.getrecursionlimit() == 1000, sys.getrecursionlimit()
+
+def load(d, f, name):
+    spec = importlib.util.spec_from_file_location(name, os.path.join(HERE, d, f))
+    m = importlib.util.module_from_spec(spec); spec.loader.exec_module(m); return m
+
+PP, QQ = (0, -1, 0, 1, 0), (-1, -5, -5, -6, -8)   # Q087 plane
+
+def fib(n):
+    a, b = 0, 1
+    for _ in range(n): a, b = b, a + b
+    return a          # standard F_0 = 0, F_1 = 1
+
+def closed_ok(U, t):
+    n, d = t.numerator, t.denominator
+    return all(6 * min(u * n % d, d - u * n % d) >= d for u in U)
+
+def check_triple(a, b, r):
+    g, x, y = r
+    assert g == math.gcd(a, b) and x * a + y * b == g, (a, b, r)
+
+def mode_eq():
+    P1 = load('pkg_frozen', 'poly45.py', 'p45_frozen'); P2 = load('pkg_v2', 'poly45.py', 'p45_v2')
+    LT = load('pkg_frozen', 'lattice.py', 'lat_frozen')
+    n1 = 0
+    for a in range(-300, 301):
+        for b in range(-300, 301):
+            x = P1.egcd(a, b); y = P2.egcd(a, b)
+            assert x == y, (a, b, x, y); check_triple(a, b, y); n1 += 1
+    rng = random.Random(93)
+    for _ in range(50000):
+        a = rng.randint(-10 ** 60, 10 ** 60) // 10 ** rng.randint(0, 59)
+        b = rng.randint(-10 ** 60, 10 ** 60) // 10 ** rng.randint(0, 59)
+        assert P1.egcd(a, b) == P2.egcd(a, b); n1 += 1
+    print('T1 EQ frozen-vs-v2: %d pairs (all |a|,|b|<=300 incl. zeros/signs + 50,000 random up to 1e60): identical triples, g=math.gcd, Bezout OK' % n1)
+
+def mode_eq2(seed, count):
+    P1 = load('pkg_frozen', 'poly45.py', 'p45_frozen'); P2 = load('pkg_v2', 'poly45.py', 'p45_v2')
+    LT = load('pkg_frozen', 'lattice.py', 'lat_frozen')
+    rng = random.Random(seed)
+    n2 = 0; zeros = 0
+    def both(a, b):
+        y = P2.egcd(a, b); z = LT.egcd(a, b); assert y == z, (a, b, y, z); check_triple(a, b, y)
+    for a in range(-100, 101):
+        for b in (0,):
+            both(a, b); both(b, a); n2 += 2; zeros += 2
+    for i in range(count):
+        k = 3000 if i % 400 == 0 else rng.choice([3, 20, 60, 150])
+        a = rng.randint(-10 ** k, 10 ** k) // 10 ** rng.randint(0, k - 1)
+        b = rng.randint(-10 ** k, 10 ** k) // 10 ** rng.randint(0, k - 1)
+        if rng.random() < 0.03: a = 0
+        if rng.random() < 0.03: b = 0
+        zeros += (a == 0) + (b == 0)
+        both(a, b); n2 += 1
+    for n in list(range(2, 200)) + list(range(999, 5001, 250)):
+        for s1 in (1, -1):
+            for s2 in (1, -1):
+                both(s1 * fib(n), s2 * fib(n - 1)); both(s1 * fib(n - 1), s2 * fib(n)); n2 += 2
+    for (a, b), want in {(0, 0): (0, 1, 0), (5, 0): (5, 1, 0), (-5, 0): (5, -1, 0), (0, 7): (7, 0, 1), (0, -7): (7, 0, -1)}.items():
+        assert P2.egcd(a, b) == want == LT.egcd(a, b) == P1.egcd(a, b), (a, b)
+    print('T2 EQ v2-vs-lattice.egcd seed=%d: %d pairs (%d random, digits up to 150 and every 400th up to 3000, with %d zero entries, both signs; 402 zero-axis pairs; '
+          'signed Fibonacci pairs n=2..199 and 999..4749 step 250): identical triples, g=math.gcd, Bezout OK; '
+          'explicit (0,0)=(0,1,0),(5,0)=(5,1,0),(-5,0)=(5,-1,0),(0,7)=(7,0,1),(0,-7)=(7,0,-1) in all three' % (seed, n2, count, zeros))
+
+def rand_case(rng, big):
+    while True:
+        p = tuple(rng.randint(-6, 6) for _ in range(5)); q = tuple(rng.randint(-6, 6) for _ in range(5))
+        if any(x == 0 and y == 0 for x, y in zip(p, q)): continue
+        if all(x * q[0] == y * p[0] for x, y in zip(p, q)) and (p[0] or q[0]): continue
+        for _ in range(200):
+            a = rng.randint(-big, big); b = rng.randint(-big, big)
+            if math.gcd(a, b) == 1 and all(a * x + b * y > 0 for x, y in zip(p, q)): return p, q, a, b
+
+def mode_rule(seed, count):
+    P1 = load('pkg_frozen', 'poly45.py', 'p45_frozen'); P2 = load('pkg_v2', 'poly45.py', 'p45_v2')
+    rng = random.Random(seed); hits = 0
+    for i in range(count):
+        p, q, a, b = rand_case(rng, rng.choice([10, 10 ** 5, 10 ** 30]))
+        pl1 = P1.polygons(p, q); pl2 = P2.polygons(p, q); assert pl1 == pl2
+        r1 = P1.rule(p, q, a, b); r2 = P2.rule(p, q, a, b); r3 = P2.rule(p, q, a, b, polys=pl1)
+        assert r1 == r2 == r3, (p, q, a, b); hits += r1 is not None
+        if r1 is not None:
+            U = [a * x + b * y for x, y in zip(p, q)]; assert closed_ok(U, r1[0])
+    print('T3 RULE seed=%d: %d random planes (|p_i|,|q_i|<=6), primitive positive (a,b) up to 1e30: polygons and rule output identical '
+          'frozen vs v2 (with/without prebuilt list); %d returned a time, each closed certificate OK' % (seed, count, hits))
+
+def mode_sel(seed, count):
+    import subprocess, json
+    rng = random.Random(seed); inputs = []
+    for _ in range(count):
+        k = rng.choice([1, 2, 4, 8, 20, 60])
+        U = [rng.randint(1, 10 ** k) * rng.choice([1, -1]) for _ in range(5)]
+        inputs.append(U)
+    outs = {}
+    for pkg in ('pkg_frozen', 'pkg_v2'):
+        code = ('import sys,json;sys.path.insert(0,%r);import selector as S;out=[]\n'
+                'for U in json.load(sys.stdin):\n'
+                ' try:\n  r=S.select(U);out.append([str(r.time),r.branch,r.shortest_relation_squared,r.plane_determinant])\n'
+                ' except Exception as e:\n  out.append(["EXC",type(e).__name__,str(e)[:80],None])\n'
+                'print(json.dumps(out))') % os.path.join(HERE, pkg)
+        res = subprocess.run([sys.executable, '-I', '-c', code], input=json.dumps(inputs), capture_output=True, text=True, check=True)
+        outs[pkg] = json.loads(res.stdout)
+    assert outs['pkg_frozen'] == outs['pkg_v2']
+    br = {}
+    for o in outs['pkg_v2']: br[o[1]] = br.get(o[1], 0) + 1
+    exc = sum(o[0] == 'EXC' for o in outs['pkg_v2'])
+    print('T3b SELECT seed=%d: %d random signed 5-speed inputs (up to 1e60): frozen package and v2 package return identical '
+          '(time, branch, Z, D) on every input; exceptions %d; branches %s' % (seed, count, exc, dict(sorted(br.items()))))
+
+def mode_long(pkg, ns):
+    sys.path.insert(0, os.path.join(HERE, pkg))
+    import poly45, selector
+    assert hashlib.sha256(open(poly45.__file__, 'rb').read()).hexdigest() == PIN[(pkg, 'poly45.py')]
+    assert hashlib.sha256(open(selector.__file__, 'rb').read()).hexdigest() == PIN[(pkg, 'selector.py')]
+    print('recursion limit %d; package %s; poly45 %s' % (sys.getrecursionlimit(), pkg, PIN[(pkg, 'poly45.py')][:8]))
+    for n in ns:
+        a, b = fib(n), -fib(n - 1)
+        U = [a * x + b * y for x, y in zip(PP, QQ)]; assert all(u > 0 for u in U)
+        try:
+            r = poly45.rule(PP, QQ, a, b); ok = r is not None and closed_ok(U, r[0])
+            rr = 'returned, t den %d bits, closed cert %s' % (r[0].denominator.bit_length(), 'OK' if ok else 'FAIL') if r else 'None'
+        except RecursionError:
+            rr = 'RecursionError'
+        try:
+            s = selector.select(U); ok = closed_ok(U, s.time)
+            sr = 'returned branch=%s Z=%s D=%s, t den %d bits, closed cert %s' % (s.branch, s.shortest_relation_squared, s.plane_determinant,
+                                                                         s.time.denominator.bit_length(), 'OK' if ok else 'FAIL')
+        except RecursionError:
+            sr = 'RecursionError'
+        print('n=%d (U max %d bits): rule %s | select %s' % (n, max(U).bit_length(), rr, sr), flush=True)
+
+if __name__ == '__main__':
+    a = sys.argv[1:]
+    if a[0] == 'eq': mode_eq()
+    elif a[0] == 'eq2': mode_eq2(int(a[1]), int(a[2]))
+    elif a[0] == 'rule': mode_rule(int(a[1]), int(a[2]))
+    elif a[0] == 'sel': mode_sel(int(a[1]), int(a[2]))
+    elif a[0] == 'long': mode_long(a[1], [int(x) for x in a[2:]])
+==== END hesper/hesper_q093_test.py
+==== BEGIN hesper/RERUN_HESPER.sh | 4a833fb9b9507c08f4e5db216ef07b4116980b7ac83e201dab9af70d58f61506 | bytes 859
+#!/bin/sh
+# PT019-Q093 Hesper independent TEST rerun (sandbox, python3 -I, default recursion limit 1000). ~4 min on 2 cores.
+set -e
+cd "$(dirname "$0")"
+sha256sum pkg_frozen/poly45.py pkg_frozen/selector.py pkg_frozen/lattice.py pkg_v2/poly45.py pkg_v2/selector.py pkg_v2/lattice.py
+diff -u --label a49/poly45.py --label a49v2/poly45.py pkg_frozen/poly45.py pkg_v2/poly45.py > /tmp/q093_regen.diff || true
+echo "9ebd219e6b20ad511dce369c853d8a0b78eaf822d7e0b8523c6f5e8dddedf610  /tmp/q093_regen.diff" | sha256sum -c
+python3 -I hesper_q093_test.py eq
+for s in 1 2 3; do python3 -I hesper_q093_test.py eq2 $s 40000; done
+for s in 11 12 13 14; do python3 -I hesper_q093_test.py rule $s 250; done
+python3 -I hesper_q093_test.py sel 21 600
+NS=$(cat logs/long_ns.txt)
+python3 -I hesper_q093_test.py long pkg_frozen $NS
+python3 -I hesper_q093_test.py long pkg_v2 $NS
+==== END hesper/RERUN_HESPER.sh
+==== BEGIN hesper/logs/long_ns.txt | df093f89c5488a4757855f05bac639e2d18ee49cc4bad56dbfd3a1de89c50296 | bytes 254
+990 995 996 997 998 999 1000 1001 1002 1003 1100 1101 1102 1200 1300 1400 1500 1600 1700 1800 1900 2000 2100 2200 2300 2400 2500 2600 2700 2800 2900 3000 3100 3200 3300 3400 3500 3600 3700 3800 3900 4000 4100 4200 4300 4400 4500 4600 4700 4800 4900 5000
+==== END hesper/logs/long_ns.txt
+==== BEGIN hesper/logs/T0_diffscope.log | 0d9a7f7cc9201dc93e7617af66488751e5187ed52be3c26acf2b830f9392cd75 | bytes 301
+frozen lines 57 v2 lines 58
+lines 1-5 equal: True | frozen 9..end == v2 10..end: True
+functions: ['area2', 'clip', 'egcd', 'polygons', 'rule']
+  area2 AST identical
+  clip AST identical
+  egcd AST DIFFERS
+  polygons AST identical
+  rule AST identical
+non-function top-level statements identical: True
+==== END hesper/logs/T0_diffscope.log
+==== BEGIN hesper/logs/T0_regen.diff | 9ebd219e6b20ad511dce369c853d8a0b78eaf822d7e0b8523c6f5e8dddedf610 | bytes 607
+--- a49/poly45.py
++++ a49v2/poly45.py
+@@ -4,8 +4,9 @@
+ from math import gcd, floor, ceil
+ SIX = F(1, 6); FIVE6 = F(5, 6)
+ def egcd(a, b):
+-    if b == 0: return (abs(a), 1 if a >= 0 else -1, 0)
+-    g, x, y = egcd(b, a % b); return g, y, x - (a // b) * y
++    p, q, r, s = 1, 0, 0, 1
++    while b: d, rem = divmod(a, b); a, b, p, q, r, s = b, rem, r, s, p - d * r, q - d * s
++    return (a, p, q) if a >= 0 else (-a, -p, -q)
+ def clip(poly, A, B, C):
+     """closed half-plane A x + B y + C >= 0 applied to a convex polygon given as a vertex list (degenerate lists allowed)."""
+     out = []; n = len(poly)
+==== END hesper/logs/T0_regen.diff
+==== BEGIN hesper/logs/T1_eq.log | 8b7ed80bbf1d578eb0120a35b0f5d4bfcc83e63a66ebd851554e2a055cf8077f | bytes 181
+T1 EQ frozen-vs-v2: 411201 pairs (all |a|,|b|<=300 incl. zeros/signs + 50,000 random up to 1e60): identical triples, g=math.gcd, Bezout OK
+
+real	0m1.799s
+user	0m1.773s
+sys	0m0.020s
+==== END hesper/logs/T1_eq.log
+==== BEGIN hesper/logs/T2_eq2_seed1.log | acb3373e0f87d78a4e4d1adc344d234933ca08f27b03f91f84105eaffa22ea6f | bytes 399
+T2 EQ v2-vs-lattice.egcd seed=1: 42122 pairs (40000 random, digits up to 150 and every 400th up to 3000, with 3239 zero entries, both signs; 402 zero-axis pairs; signed Fibonacci pairs n=2..199 and 999..4749 step 250): identical triples, g=math.gcd, Bezout OK; explicit (0,0)=(0,1,0),(5,0)=(5,1,0),(-5,0)=(5,-1,0),(0,7)=(7,0,1),(0,-7)=(7,0,-1) in all three
+
+real	0m3.124s
+user	0m2.006s
+sys	0m0.012s
+==== END hesper/logs/T2_eq2_seed1.log
+==== BEGIN hesper/logs/T2_eq2_seed2.log | 07c4fc00f12662f492ac04a070e0e7c64fb9219c2a95ea9dc88521f2eda33f44 | bytes 399
+T2 EQ v2-vs-lattice.egcd seed=2: 42122 pairs (40000 random, digits up to 150 and every 400th up to 3000, with 3256 zero entries, both signs; 402 zero-axis pairs; signed Fibonacci pairs n=2..199 and 999..4749 step 250): identical triples, g=math.gcd, Bezout OK; explicit (0,0)=(0,1,0),(5,0)=(5,1,0),(-5,0)=(5,-1,0),(0,7)=(7,0,1),(0,-7)=(7,0,-1) in all three
+
+real	0m2.936s
+user	0m2.040s
+sys	0m0.004s
+==== END hesper/logs/T2_eq2_seed2.log
+==== BEGIN hesper/logs/T2_eq2_seed3.log | 8b46aa2fc48776ea14274bf947317203110d6debf37cb6b4243805dc62a8e11e | bytes 399
+T2 EQ v2-vs-lattice.egcd seed=3: 42122 pairs (40000 random, digits up to 150 and every 400th up to 3000, with 3212 zero entries, both signs; 402 zero-axis pairs; signed Fibonacci pairs n=2..199 and 999..4749 step 250): identical triples, g=math.gcd, Bezout OK; explicit (0,0)=(0,1,0),(5,0)=(5,1,0),(-5,0)=(5,-1,0),(0,7)=(7,0,1),(0,-7)=(7,0,-1) in all three
+
+real	0m3.003s
+user	0m2.029s
+sys	0m0.008s
+==== END hesper/logs/T2_eq2_seed3.log
+==== BEGIN hesper/logs/T3_rule_seed11.log | fcd496cc192057eaac3b3c02c1da3fac01b1ca82ece6b7edc132321053a7bc0e | bytes 260
+T3 RULE seed=11: 250 random planes (|p_i|,|q_i|<=6), primitive positive (a,b) up to 1e30: polygons and rule output identical frozen vs v2 (with/without prebuilt list); 250 returned a time, each closed certificate OK
+
+real	0m52.433s
+user	0m20.635s
+sys	0m0.020s
+==== END hesper/logs/T3_rule_seed11.log
+==== BEGIN hesper/logs/T3_rule_seed12.log | 4ced1d2c6bf47230263878fd316e57507a44361452facc05d1e14b0f1d81ce48 | bytes 260
+T3 RULE seed=12: 250 random planes (|p_i|,|q_i|<=6), primitive positive (a,b) up to 1e30: polygons and rule output identical frozen vs v2 (with/without prebuilt list); 250 returned a time, each closed certificate OK
+
+real	0m53.406s
+user	0m21.317s
+sys	0m0.016s
+==== END hesper/logs/T3_rule_seed12.log
+==== BEGIN hesper/logs/T3_rule_seed13.log | c8310dc32718d13ed49b1f7333a928661057dbaa0eb0e797062eae1456e0c5cc | bytes 260
+T3 RULE seed=13: 250 random planes (|p_i|,|q_i|<=6), primitive positive (a,b) up to 1e30: polygons and rule output identical frozen vs v2 (with/without prebuilt list); 250 returned a time, each closed certificate OK
+
+real	0m54.096s
+user	0m21.986s
+sys	0m0.012s
+==== END hesper/logs/T3_rule_seed13.log
+==== BEGIN hesper/logs/T3_rule_seed14.log | 8534ad526b930db9bba2f758ebc5e4d520d64362779a2aa5ceaae18cb504bdff | bytes 260
+T3 RULE seed=14: 250 random planes (|p_i|,|q_i|<=6), primitive positive (a,b) up to 1e30: polygons and rule output identical frozen vs v2 (with/without prebuilt list); 250 returned a time, each closed certificate OK
+
+real	0m52.907s
+user	0m21.026s
+sys	0m0.000s
+==== END hesper/logs/T3_rule_seed14.log
+==== BEGIN hesper/logs/T3b_sel_seed21.log | 516b96ccb4c7d388ab322ebe5756acf533ebc4ad85fe913f3019e11db8302e21 | bytes 320
+T3b SELECT seed=21: 600 random signed 5-speed inputs (up to 1e60): frozen package and v2 package return identical (time, branch, Z, D) on every input; exceptions 0; branches {'finite': 183, 'middle-babai': 17, 'rank1': 1, 'rank2': 1, 'rank3': 1, 'rank3-Z14': 1, 'rank4': 396}
+
+real	0m59.698s
+user	0m27.705s
+sys	0m0.040s
+==== END hesper/logs/T3b_sel_seed21.log
+==== BEGIN hesper/logs/T4_compare.log | 9bd0191c8dac0520f15198d8c3ab027fdd4568343f7b420d1d1502c40a682178 | bytes 296
+n=990 frozen-returned items vs v2: rule SAME, select SAME
+n=995 frozen-returned items vs v2: rule SAME, select SAME
+n=996 frozen-returned items vs v2: rule SAME
+n=997 frozen-returned items vs v2: rule SAME
+n=998 frozen-returned items vs v2: rule SAME
+n=999 frozen-returned items vs v2: rule SAME
+==== END hesper/logs/T4_compare.log
+==== BEGIN hesper/logs/T4_long_frozen.log | 68bdda85122c080ecca58d566eb386a67d8e8fea00aad11b23978a9005ba03e7 | bytes 3940
+recursion limit 1000; package pkg_frozen; poly45 22fa8940
+n=990 (U max 689 bits): rule returned, t den 3 bits, closed cert OK | select returned branch=plane-middle Z=7 D=301, t den 3 bits, closed cert OK
+n=995 (U max 692 bits): rule returned, t den 692 bits, closed cert OK | select returned branch=plane-middle Z=7 D=301, t den 692 bits, closed cert OK
+n=996 (U max 693 bits): rule returned, t den 693 bits, closed cert OK | select RecursionError
+n=997 (U max 694 bits): rule returned, t den 693 bits, closed cert OK | select RecursionError
+n=998 (U max 694 bits): rule returned, t den 694 bits, closed cert OK | select RecursionError
+n=999 (U max 695 bits): rule returned, t den 695 bits, closed cert OK | select RecursionError
+n=1000 (U max 696 bits): rule RecursionError | select RecursionError
+n=1001 (U max 697 bits): rule RecursionError | select RecursionError
+n=1002 (U max 697 bits): rule RecursionError | select RecursionError
+n=1003 (U max 698 bits): rule RecursionError | select RecursionError
+n=1100 (U max 765 bits): rule RecursionError | select RecursionError
+n=1101 (U max 766 bits): rule RecursionError | select RecursionError
+n=1102 (U max 767 bits): rule RecursionError | select RecursionError
+n=1200 (U max 835 bits): rule RecursionError | select RecursionError
+n=1300 (U max 904 bits): rule RecursionError | select RecursionError
+n=1400 (U max 974 bits): rule RecursionError | select RecursionError
+n=1500 (U max 1043 bits): rule RecursionError | select RecursionError
+n=1600 (U max 1112 bits): rule RecursionError | select RecursionError
+n=1700 (U max 1182 bits): rule RecursionError | select RecursionError
+n=1800 (U max 1251 bits): rule RecursionError | select RecursionError
+n=1900 (U max 1321 bits): rule RecursionError | select RecursionError
+n=2000 (U max 1390 bits): rule RecursionError | select RecursionError
+n=2100 (U max 1460 bits): rule RecursionError | select RecursionError
+n=2200 (U max 1529 bits): rule RecursionError | select RecursionError
+n=2300 (U max 1598 bits): rule RecursionError | select RecursionError
+n=2400 (U max 1668 bits): rule RecursionError | select RecursionError
+n=2500 (U max 1737 bits): rule RecursionError | select RecursionError
+n=2600 (U max 1807 bits): rule RecursionError | select RecursionError
+n=2700 (U max 1876 bits): rule RecursionError | select RecursionError
+n=2800 (U max 1946 bits): rule RecursionError | select RecursionError
+n=2900 (U max 2015 bits): rule RecursionError | select RecursionError
+n=3000 (U max 2084 bits): rule RecursionError | select RecursionError
+n=3100 (U max 2154 bits): rule RecursionError | select RecursionError
+n=3200 (U max 2223 bits): rule RecursionError | select RecursionError
+n=3300 (U max 2293 bits): rule RecursionError | select RecursionError
+n=3400 (U max 2362 bits): rule RecursionError | select RecursionError
+n=3500 (U max 2431 bits): rule RecursionError | select RecursionError
+n=3600 (U max 2501 bits): rule RecursionError | select RecursionError
+n=3700 (U max 2570 bits): rule RecursionError | select RecursionError
+n=3800 (U max 2640 bits): rule RecursionError | select RecursionError
+n=3900 (U max 2709 bits): rule RecursionError | select RecursionError
+n=4000 (U max 2779 bits): rule RecursionError | select RecursionError
+n=4100 (U max 2848 bits): rule RecursionError | select RecursionError
+n=4200 (U max 2917 bits): rule RecursionError | select RecursionError
+n=4300 (U max 2987 bits): rule RecursionError | select RecursionError
+n=4400 (U max 3056 bits): rule RecursionError | select RecursionError
+n=4500 (U max 3126 bits): rule RecursionError | select RecursionError
+n=4600 (U max 3195 bits): rule RecursionError | select RecursionError
+n=4700 (U max 3265 bits): rule RecursionError | select RecursionError
+n=4800 (U max 3334 bits): rule RecursionError | select RecursionError
+n=4900 (U max 3403 bits): rule RecursionError | select RecursionError
+n=5000 (U max 3473 bits): rule RecursionError | select RecursionError
+==== END hesper/logs/T4_long_frozen.log
+==== BEGIN hesper/logs/T4_long_v2.log | f5f126277c4ebe0325121b6a658942eca4839c6f1f314c84852592567d200fe7 | bytes 8000
+recursion limit 1000; package pkg_v2; poly45 a9ce1a4c
+n=990 (U max 689 bits): rule returned, t den 3 bits, closed cert OK | select returned branch=plane-middle Z=7 D=301, t den 3 bits, closed cert OK
+n=995 (U max 692 bits): rule returned, t den 692 bits, closed cert OK | select returned branch=plane-middle Z=7 D=301, t den 692 bits, closed cert OK
+n=996 (U max 693 bits): rule returned, t den 693 bits, closed cert OK | select returned branch=plane-middle Z=7 D=301, t den 693 bits, closed cert OK
+n=997 (U max 694 bits): rule returned, t den 693 bits, closed cert OK | select returned branch=plane-middle Z=7 D=301, t den 693 bits, closed cert OK
+n=998 (U max 694 bits): rule returned, t den 694 bits, closed cert OK | select returned branch=plane-middle Z=7 D=301, t den 3 bits, closed cert OK
+n=999 (U max 695 bits): rule returned, t den 695 bits, closed cert OK | select returned branch=plane-middle Z=7 D=301, t den 695 bits, closed cert OK
+n=1000 (U max 696 bits): rule returned, t den 695 bits, closed cert OK | select returned branch=plane-middle Z=7 D=301, t den 695 bits, closed cert OK
+n=1001 (U max 697 bits): rule returned, t den 694 bits, closed cert OK | select returned branch=plane-middle Z=7 D=301, t den 694 bits, closed cert OK
+n=1002 (U max 697 bits): rule returned, t den 3 bits, closed cert OK | select returned branch=plane-middle Z=7 D=301, t den 697 bits, closed cert OK
+n=1003 (U max 698 bits): rule returned, t den 698 bits, closed cert OK | select returned branch=plane-middle Z=7 D=301, t den 698 bits, closed cert OK
+n=1100 (U max 765 bits): rule returned, t den 765 bits, closed cert OK | select returned branch=plane-middle Z=7 D=301, t den 765 bits, closed cert OK
+n=1101 (U max 766 bits): rule returned, t den 766 bits, closed cert OK | select returned branch=plane-middle Z=7 D=301, t den 763 bits, closed cert OK
+n=1102 (U max 767 bits): rule returned, t den 766 bits, closed cert OK | select returned branch=plane-middle Z=7 D=301, t den 766 bits, closed cert OK
+n=1200 (U max 835 bits): rule returned, t den 834 bits, closed cert OK | select returned branch=plane-middle Z=7 D=301, t den 834 bits, closed cert OK
+n=1300 (U max 904 bits): rule returned, t den 904 bits, closed cert OK | select returned branch=plane-middle Z=7 D=301, t den 904 bits, closed cert OK
+n=1400 (U max 974 bits): rule returned, t den 973 bits, closed cert OK | select returned branch=plane-middle Z=7 D=301, t den 973 bits, closed cert OK
+n=1500 (U max 1043 bits): rule returned, t den 1043 bits, closed cert OK | select returned branch=plane-middle Z=7 D=301, t den 1043 bits, closed cert OK
+n=1600 (U max 1112 bits): rule returned, t den 1112 bits, closed cert OK | select returned branch=plane-middle Z=7 D=301, t den 1112 bits, closed cert OK
+n=1700 (U max 1182 bits): rule returned, t den 1181 bits, closed cert OK | select returned branch=plane-middle Z=7 D=301, t den 1181 bits, closed cert OK
+n=1800 (U max 1251 bits): rule returned, t den 1251 bits, closed cert OK | select returned branch=plane-middle Z=7 D=301, t den 1251 bits, closed cert OK
+n=1900 (U max 1321 bits): rule returned, t den 1320 bits, closed cert OK | select returned branch=plane-middle Z=7 D=301, t den 1320 bits, closed cert OK
+n=2000 (U max 1390 bits): rule returned, t den 1390 bits, closed cert OK | select returned branch=plane-middle Z=7 D=301, t den 1390 bits, closed cert OK
+n=2100 (U max 1460 bits): rule returned, t den 1459 bits, closed cert OK | select returned branch=plane-middle Z=7 D=301, t den 1459 bits, closed cert OK
+n=2200 (U max 1529 bits): rule returned, t den 1529 bits, closed cert OK | select returned branch=plane-middle Z=7 D=301, t den 1529 bits, closed cert OK
+n=2300 (U max 1598 bits): rule returned, t den 1598 bits, closed cert OK | select returned branch=plane-middle Z=7 D=301, t den 1598 bits, closed cert OK
+n=2400 (U max 1668 bits): rule returned, t den 1667 bits, closed cert OK | select returned branch=plane-middle Z=7 D=301, t den 1667 bits, closed cert OK
+n=2500 (U max 1737 bits): rule returned, t den 1737 bits, closed cert OK | select returned branch=plane-middle Z=7 D=301, t den 1737 bits, closed cert OK
+n=2600 (U max 1807 bits): rule returned, t den 1806 bits, closed cert OK | select returned branch=plane-middle Z=7 D=301, t den 1806 bits, closed cert OK
+n=2700 (U max 1876 bits): rule returned, t den 1876 bits, closed cert OK | select returned branch=plane-middle Z=7 D=301, t den 1876 bits, closed cert OK
+n=2800 (U max 1946 bits): rule returned, t den 1945 bits, closed cert OK | select returned branch=plane-middle Z=7 D=301, t den 1945 bits, closed cert OK
+n=2900 (U max 2015 bits): rule returned, t den 2015 bits, closed cert OK | select returned branch=plane-middle Z=7 D=301, t den 2015 bits, closed cert OK
+n=3000 (U max 2084 bits): rule returned, t den 2084 bits, closed cert OK | select returned branch=plane-middle Z=7 D=301, t den 2084 bits, closed cert OK
+n=3100 (U max 2154 bits): rule returned, t den 2153 bits, closed cert OK | select returned branch=plane-middle Z=7 D=301, t den 2153 bits, closed cert OK
+n=3200 (U max 2223 bits): rule returned, t den 2223 bits, closed cert OK | select returned branch=plane-middle Z=7 D=301, t den 2223 bits, closed cert OK
+n=3300 (U max 2293 bits): rule returned, t den 2292 bits, closed cert OK | select returned branch=plane-middle Z=7 D=301, t den 2292 bits, closed cert OK
+n=3400 (U max 2362 bits): rule returned, t den 2362 bits, closed cert OK | select returned branch=plane-middle Z=7 D=301, t den 2362 bits, closed cert OK
+n=3500 (U max 2431 bits): rule returned, t den 2431 bits, closed cert OK | select returned branch=plane-middle Z=7 D=301, t den 2431 bits, closed cert OK
+n=3600 (U max 2501 bits): rule returned, t den 2501 bits, closed cert OK | select returned branch=plane-middle Z=7 D=301, t den 2501 bits, closed cert OK
+n=3700 (U max 2570 bits): rule returned, t den 2570 bits, closed cert OK | select returned branch=plane-middle Z=7 D=301, t den 2570 bits, closed cert OK
+n=3800 (U max 2640 bits): rule returned, t den 2639 bits, closed cert OK | select returned branch=plane-middle Z=7 D=301, t den 2639 bits, closed cert OK
+n=3900 (U max 2709 bits): rule returned, t den 2709 bits, closed cert OK | select returned branch=plane-middle Z=7 D=301, t den 2709 bits, closed cert OK
+n=4000 (U max 2779 bits): rule returned, t den 2778 bits, closed cert OK | select returned branch=plane-middle Z=7 D=301, t den 2778 bits, closed cert OK
+n=4100 (U max 2848 bits): rule returned, t den 2848 bits, closed cert OK | select returned branch=plane-middle Z=7 D=301, t den 2848 bits, closed cert OK
+n=4200 (U max 2917 bits): rule returned, t den 2917 bits, closed cert OK | select returned branch=plane-middle Z=7 D=301, t den 2917 bits, closed cert OK
+n=4300 (U max 2987 bits): rule returned, t den 2986 bits, closed cert OK | select returned branch=plane-middle Z=7 D=301, t den 2986 bits, closed cert OK
+n=4400 (U max 3056 bits): rule returned, t den 3056 bits, closed cert OK | select returned branch=plane-middle Z=7 D=301, t den 3056 bits, closed cert OK
+n=4500 (U max 3126 bits): rule returned, t den 3125 bits, closed cert OK | select returned branch=plane-middle Z=7 D=301, t den 3125 bits, closed cert OK
+n=4600 (U max 3195 bits): rule returned, t den 3195 bits, closed cert OK | select returned branch=plane-middle Z=7 D=301, t den 3195 bits, closed cert OK
+n=4700 (U max 3265 bits): rule returned, t den 3264 bits, closed cert OK | select returned branch=plane-middle Z=7 D=301, t den 3264 bits, closed cert OK
+n=4800 (U max 3334 bits): rule returned, t den 3334 bits, closed cert OK | select returned branch=plane-middle Z=7 D=301, t den 3334 bits, closed cert OK
+n=4900 (U max 3403 bits): rule returned, t den 3403 bits, closed cert OK | select returned branch=plane-middle Z=7 D=301, t den 3403 bits, closed cert OK
+n=5000 (U max 3473 bits): rule returned, t den 3472 bits, closed cert OK | select returned branch=plane-middle Z=7 D=301, t den 3472 bits, closed cert OK
+==== END hesper/logs/T4_long_v2.log
+==== BEGIN hesper/logs/T5_callgraph.log | 9a34946ebd8a34bafda4c806a6175b64dbf071c965388c74114e97b309b87cfe | bytes 141
+CALLGRAPH pkg_frozen: 36 functions; cycles: [('egcd',), ('hkz',), ('visit',)]
+CALLGRAPH pkg_v2: 36 functions; cycles: [('hkz',), ('visit',)]
+==== END hesper/logs/T5_callgraph.log
+==== BEGIN opus/q093/w/RERUN.sh | 09f690a769bf7dae2245260f4c5cd4b55bd99e2feafeb67c4aabbf698874810c | bytes 1470
+#!/bin/sh
+# PT019-Q093-A02 (Opus): rerun every TEST of this card. Layout: ../a49 (frozen A49), ../a49v2 (poly45 v2 + identical selector/lattice), ./ (this dir).
+# Needs python3 (>= 3.9, CPython, default recursion limit 1000) and sha256sum. About 3 minutes; RERUN_LONG=1 adds about 5 minutes.
+set -e
+cd "$(dirname "$0")"
+(cd .. && sha256sum -c w/SHA256SUMS.src)
+python3 -I -c "import sys; assert sys.getrecursionlimit() == 1000, sys.getrecursionlimit()"
+diff -u --label a49/poly45.py --label a49v2/poly45.py ../a49/poly45.py ../a49v2/poly45.py > poly45-v2.diff.re || true
+cmp poly45-v2.diff poly45-v2.diff.re && rm poly45-v2.diff.re
+python3 -I q093.py bytes > bytes.out
+python3 -I callgraph.py ../a49 > callgraph.out
+python3 -I callgraph.py ../a49v2 >> callgraph.out
+python3 -I q093.py eq > eq.out
+python3 -I q093.py rule 2 400 > rule.out
+python3 -I q093.py degen 3 30000 > degen.out
+python3 -I q093.py chord 4 300 > chord.out
+python3 -I q093.py long > long.out
+python3 -I q093.py select a49 990 999 1000 1001 1100 1101 > select_a49.out
+python3 -I q093.py select a49v2 990 999 1000 1001 1100 1101 1500 3000 10000 > select_a49v2.out
+# optional (about 5 minutes): one input past CPython's 4300-decimal-digit str limit, to show select() itself never converts to str
+if [ "${RERUN_LONG:-0}" = 1 ]; then python3 -I q093.py select a49v2 25000 > select_a49v2_25000.out; fi
+cat bytes.out callgraph.out eq.out rule.out degen.out chord.out long.out select_a49.out select_a49v2.out
+==== END opus/q093/w/RERUN.sh
+==== BEGIN opus/q093/w/callgraph.py | 172c1ef4aa773ccdc59bc368a135f6c288931c43d2b35802aca00e111ff0d981 | bytes 1085
+"""PT019-Q093: static call graph of the a49v2 package (poly45, selector, lattice); lists every cycle (direct or mutual recursion).
+Usage: python3 -I callgraph.py DIR"""
+import ast, sys, os
+D = sys.argv[1]; defs = {}
+for f in ('poly45.py', 'selector.py', 'lattice.py'):
+    t = ast.parse(open(os.path.join(D, f), encoding='utf-8').read())
+    for fn in [n for n in ast.walk(t) if isinstance(n, (ast.FunctionDef, ast.AsyncFunctionDef))]:
+        calls = set()
+        for c in ast.walk(fn):
+            if isinstance(c, ast.Call):
+                if isinstance(c.func, ast.Name): calls.add(c.func.id)
+                elif isinstance(c.func, ast.Attribute): calls.add(c.func.attr)
+        defs.setdefault(fn.name, set()).update(calls)
+G = {k: {c for c in v if c in defs} for k, v in defs.items()}
+cycles = set()
+def dfs(start, node, path):
+    for nx in G[node]:
+        if nx == start: cycles.add(tuple(path))
+        elif nx not in path and nx > start: dfs(start, nx, path + [nx])
+for s in G: dfs(s, s, [s])
+print('CALLGRAPH %s: %d functions; cycles: %s' % (D, len(G), sorted(cycles)))
+==== END opus/q093/w/callgraph.py
+==== BEGIN opus/q093/w/bytes.out | 8f6a2587955b34ef5de173087ae36066690219ba2c97f774d759708c2dda34a2 | bytes 248
+BYTES: v2 = frozen lines 1-5 + new egcd (4 lines, was 3) + frozen lines 9-57 unchanged; sources of clip, polygons, rule, area2 and the constants SIX, FIVE6 identical; new line map: egcd L6-9, clip L10-26, polygons L27-41, rule L42-56, area2 L57-58
+==== END opus/q093/w/bytes.out
+==== BEGIN opus/q093/w/callgraph.out | 20b9fb81848ac08fb87a16c268c9f2b1a8493a5854c95c07fe429e33efb84445 | bytes 139
+CALLGRAPH ../a49: 36 functions; cycles: [('egcd',), ('hkz',), ('visit',)]
+CALLGRAPH ../a49v2: 36 functions; cycles: [('hkz',), ('visit',)]
+==== END opus/q093/w/callgraph.out
+==== BEGIN opus/q093/w/eq.out | 995cd08d5a48cee1438e2241a6f1e75bfa4a00a1eb514325502d17b3afbc0f9c | bytes 293
+EQ: 360801 pairs (all |a|,|b| <= 200 incl. zeros and both signs, + 200,000 random up to 1e150): frozen poly45.egcd, v2 poly45.egcd and lattice.egcd return identical triples; explicit cases egcd(0,0)=(0,1,0), (5,0)=(5,1,0), (-5,0)=(5,-1,0), (0,7)=(7,0,1), (0,-7)=(7,0,-1) and mixed signs agree
+==== END opus/q093/w/eq.out
+==== BEGIN opus/q093/w/rule.out | abe636f007d041e13a5adad341a81d4fa46669ce3b625cc75dc2ceb3a1235ade | bytes 158
+RULE seed=2: 400 (plane, primitive positive (a,b)) with |a|,|b| up to 1e40: polygons and rule outputs of frozen and v2 identical in all (400 returned a time)
+==== END opus/q093/w/rule.out
+==== BEGIN opus/q093/w/long.out | c0be56f6dbffaffc4d629c304d6f32033ba0b4fbf31556133f00ef3f4a1a0ba3 | bytes 1570
+recursion limit 1000; Fibonacci indexing F_0=0, F_1=1
+LONG n=999 (a=F_999, b=-F_998; U up to 695 bits): frozen rule RecursionError; v2 rule returns t with a 695-bit denominator, closed certificate 6 min >= D holds on U
+LONG n=1000 (a=F_1000, b=-F_999; U up to 696 bits): frozen rule RecursionError; v2 rule returns t with a 695-bit denominator, closed certificate 6 min >= D holds on U
+LONG n=1001 (a=F_1001, b=-F_1000; U up to 697 bits): frozen rule RecursionError; v2 rule returns t with a 694-bit denominator, closed certificate 6 min >= D holds on U
+LONG n=1100 (a=F_1100, b=-F_1099; U up to 765 bits): frozen rule RecursionError; v2 rule returns t with a 765-bit denominator, closed certificate 6 min >= D holds on U
+LONG n=1101 (a=F_1101, b=-F_1100; U up to 766 bits): frozen rule RecursionError; v2 rule returns t with a 766-bit denominator, closed certificate 6 min >= D holds on U
+LONG n=1102 (a=F_1102, b=-F_1101; U up to 767 bits): frozen rule RecursionError; v2 rule returns t with a 766-bit denominator, closed certificate 6 min >= D holds on U
+LONG n=1500 (a=F_1500, b=-F_1499; U up to 1043 bits): frozen rule RecursionError; v2 rule returns t with a 1043-bit denominator, closed certificate 6 min >= D holds on U
+LONG n=3000 (a=F_3000, b=-F_2999; U up to 2084 bits): frozen rule RecursionError; v2 rule returns t with a 2084-bit denominator, closed certificate 6 min >= D holds on U
+LONG n=10000 (a=F_10000, b=-F_9999; U up to 6944 bits): frozen rule RecursionError; v2 rule returns t with a 6944-bit denominator, closed certificate 6 min >= D holds on U
+==== END opus/q093/w/long.out
+==== BEGIN opus/q093/w/select_a49.out | 0da5a6331bae4ae08a99b51ee89bf8843f9e38278f457578b42ad033c08ec019 | bytes 487
+SELECT a49 n=990 (U = F_990 p - F_989 q, up to 689 bits): branch=plane-middle Z=7 D=301, closed certificate OK
+SELECT a49 n=999 (U = F_999 p - F_998 q, up to 695 bits): RecursionError
+SELECT a49 n=1000 (U = F_1000 p - F_999 q, up to 696 bits): RecursionError
+SELECT a49 n=1001 (U = F_1001 p - F_1000 q, up to 697 bits): RecursionError
+SELECT a49 n=1100 (U = F_1100 p - F_1099 q, up to 765 bits): RecursionError
+SELECT a49 n=1101 (U = F_1101 p - F_1100 q, up to 766 bits): RecursionError
+==== END opus/q093/w/select_a49.out
+==== BEGIN opus/q093/w/select_a49v2.out | e7f73730f2fe00aacbcce2d563adc2a2d102f1db1dcd1a83328379e794355571 | bytes 1042
+SELECT a49v2 n=990 (U = F_990 p - F_989 q, up to 689 bits): branch=plane-middle Z=7 D=301, closed certificate OK
+SELECT a49v2 n=999 (U = F_999 p - F_998 q, up to 695 bits): branch=plane-middle Z=7 D=301, closed certificate OK
+SELECT a49v2 n=1000 (U = F_1000 p - F_999 q, up to 696 bits): branch=plane-middle Z=7 D=301, closed certificate OK
+SELECT a49v2 n=1001 (U = F_1001 p - F_1000 q, up to 697 bits): branch=plane-middle Z=7 D=301, closed certificate OK
+SELECT a49v2 n=1100 (U = F_1100 p - F_1099 q, up to 765 bits): branch=plane-middle Z=7 D=301, closed certificate OK
+SELECT a49v2 n=1101 (U = F_1101 p - F_1100 q, up to 766 bits): branch=plane-middle Z=7 D=301, closed certificate OK
+SELECT a49v2 n=1500 (U = F_1500 p - F_1499 q, up to 1043 bits): branch=plane-middle Z=7 D=301, closed certificate OK
+SELECT a49v2 n=3000 (U = F_3000 p - F_2999 q, up to 2084 bits): branch=plane-middle Z=7 D=301, closed certificate OK
+SELECT a49v2 n=10000 (U = F_10000 p - F_9999 q, up to 6944 bits): branch=plane-middle Z=7 D=301, closed certificate OK
+==== END opus/q093/w/select_a49v2.out
+==== BEGIN opus/q093/w/select_a49v2_25000.out | 40cbd11a210def5238f6241a389bf6b04a289fe53f32095dec1c1131f60f3fb8 | bytes 121
+SELECT a49v2 n=25000 (U = F_25000 p - F_24999 q, up to 17358 bits): branch=plane-middle Z=7 D=301, closed certificate OK
+==== END opus/q093/w/select_a49v2_25000.out
+==== BEGIN opus/q093/w/SHA256SUMS.src | bfbee2562a8d27db3ae86248127195acd276fd85a91d760e3392e84b7c2d32b4 | bytes 732
+22fa89404ad921f103ef947bcfbf586f674f4f29315d3fa41eb7f74a73f946b0  a49/poly45.py
+43310791ed25a12304fa9135481105dcfad1b810e4a62df74a607db32b5d27ad  a49/selector.py
+da729a7152396157af07de01d620de55874c4d7908eb2939b2c4f328d45288bb  a49/lattice.py
+a9ce1a4c46adc9ac8a968fee28c8d4385eb313295dcc01eb093284d12a53e44e  a49v2/poly45.py
+43310791ed25a12304fa9135481105dcfad1b810e4a62df74a607db32b5d27ad  a49v2/selector.py
+da729a7152396157af07de01d620de55874c4d7908eb2939b2c4f328d45288bb  a49v2/lattice.py
+42156120c476247252df2ed2e76e63d5043ee4fdc981a78ea82d2e4a9db47f3f  w/q093.py
+172c1ef4aa773ccdc59bc368a135f6c288931c43d2b35802aca00e111ff0d981  w/callgraph.py
+9ebd219e6b20ad511dce369c853d8a0b78eaf822d7e0b8523c6f5e8dddedf610  w/poly45-v2.diff
+==== END opus/q093/w/SHA256SUMS.src
+==== BEGIN opus/q093/SHA256SUMS | f9ce97075e825771578d4e8c794064b3a96d935d178432834cbd93d918787731 | bytes 1954
+22fa89404ad921f103ef947bcfbf586f674f4f29315d3fa41eb7f74a73f946b0  a49/poly45.py
+43310791ed25a12304fa9135481105dcfad1b810e4a62df74a607db32b5d27ad  a49/selector.py
+da729a7152396157af07de01d620de55874c4d7908eb2939b2c4f328d45288bb  a49/lattice.py
+a9ce1a4c46adc9ac8a968fee28c8d4385eb313295dcc01eb093284d12a53e44e  a49v2/poly45.py
+43310791ed25a12304fa9135481105dcfad1b810e4a62df74a607db32b5d27ad  a49v2/selector.py
+da729a7152396157af07de01d620de55874c4d7908eb2939b2c4f328d45288bb  a49v2/lattice.py
+42156120c476247252df2ed2e76e63d5043ee4fdc981a78ea82d2e4a9db47f3f  w/q093.py
+172c1ef4aa773ccdc59bc368a135f6c288931c43d2b35802aca00e111ff0d981  w/callgraph.py
+09f690a769bf7dae2245260f4c5cd4b55bd99e2feafeb67c4aabbf698874810c  w/RERUN.sh
+bfbee2562a8d27db3ae86248127195acd276fd85a91d760e3392e84b7c2d32b4  w/SHA256SUMS.src
+9ebd219e6b20ad511dce369c853d8a0b78eaf822d7e0b8523c6f5e8dddedf610  w/poly45-v2.diff
+833bd8b1f76a35d3e82b6331eebc743b914e3addc683437c34211340b26ae108  w/extract_src.py
+8f6a2587955b34ef5de173087ae36066690219ba2c97f774d759708c2dda34a2  w/bytes.out
+20b9fb81848ac08fb87a16c268c9f2b1a8493a5854c95c07fe429e33efb84445  w/callgraph.out
+995cd08d5a48cee1438e2241a6f1e75bfa4a00a1eb514325502d17b3afbc0f9c  w/eq.out
+abe636f007d041e13a5adad341a81d4fa46669ce3b625cc75dc2ceb3a1235ade  w/rule.out
+ef343e1c57d26039fcd7259c22d996a38aa63329c25cd680f4ad50cd7a7fdd1e  w/degen.out
+9a094486f1ad90007cd7ea81782527d366356636c11feb2eacf0308807630909  w/chord.out
+c0be56f6dbffaffc4d629c304d6f32033ba0b4fbf31556133f00ef3f4a1a0ba3  w/long.out
+0da5a6331bae4ae08a99b51ee89bf8843f9e38278f457578b42ad033c08ec019  w/select_a49.out
+e7f73730f2fe00aacbcce2d563adc2a2d102f1db1dcd1a83328379e794355571  w/select_a49v2.out
+40cbd11a210def5238f6241a389bf6b04a289fe53f32095dec1c1131f60f3fb8  w/select_a49v2_25000.out
+5e3f2e82df65fd13adf5459a0c2a225bc3b55f4c622ab6c8a27fd2447d6c7ee7  w/PT019-Q093-A02.md
+1a72094628d1915ef38cc0f9101f5d4c7190445dc93829d46fd64d182a57042d  w/PT019-Q087-A02-v2.md
+==== END opus/q093/SHA256SUMS

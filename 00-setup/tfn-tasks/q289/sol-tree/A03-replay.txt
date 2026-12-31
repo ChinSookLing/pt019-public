@@ -1,0 +1,23 @@
+PT019-Q289-A00-SOL-TREE.md: OK
+verify.py: OK
+area.py: OK
+masks.txt: OK
+expected.txt: OK
+replay.sh: OK
+N=4 specified tree U 14/15
+N=20 endpoint 48086383113568800/961727662271376001 U 1296356262066260092205990866235966401/1027688995975517628551939506766400010
+N=20 endpoint 1/20 U 4717808476586805641/3740052019944240035
+internal size 10 tree slope 737/105
+internal size 8 tree slope 562/105
+U<1 at 0.039506 and U>1 throughout [0.039507,0.05]
+low and high survival 793/2100 339/700 full survival >= 65879/490000
+direct witness (T+1)/(20T) OK
+area constants 7404653/45360000 34247/201600
+two exact area calculations 3516671417096657373767/21542699634878822601600
+reference: 342 nonempty masks, all 191 moments exact
+reserve min 1/10000000 robustness 840/T 1/127212653739600
+abstract endpoint 48086383113568800/961727662271376001 covered mass 1 empty mask absent
+abstract endpoint 1/20 covered mass 1 empty mask absent
+slab bounds and all 191 basis corrections OK
+The continuum argument is in the report, not a finite grid test.
+Q289 SOL TREE TEST PASS

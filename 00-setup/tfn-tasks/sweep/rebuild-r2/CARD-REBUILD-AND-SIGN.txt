@@ -1,0 +1,20 @@
+PT-019 非作者 Lean 重编 + A00-R 签核卡｜Hesper A03｜2026-12-28 05:35 +08
+
+对象：主 Astra 本轮 Lean 源码 19 档（KEY-22-S1..32 R1 的 11 档；R2 修正 6 档：A00K32Window、A00MCChains、A00MCThreshold、Intervals18/19/20；MC1 的 A00MCLift、A00MCWidth）。全部 import Std，无 Mathlib，体量小，4 GB 机即可。
+附件为 .lean.txt（避 Gmail 挡件），去掉 .txt 即为原档；SHA256SUMS-lean.txt 为去 .txt 后的原档哈希。
+
+A03 结果：19/19 在 Lean 4.16.0 编译通过，各两遍输出逐字节一致；无 sorryAx；公理仅 propext / Classical.choice / Quot.sound（或无）。
+
+请 Bill（或 Puck）：
+1. 核 SHA256SUMS-lean.txt；
+2. 每档 `lean X.lean` 两遍，报 PASS/FAIL 与 #print axioms 原文；不评数学。
+
+请 A00-R（经 Puck，Astra-R 聊天室）：
+3. 在作者声明范围内，审这些 Lean 声明可否签局部 PROOF；特别注意：
+   - A00MCThreshold.blocked_step_bound 仅为条件性下界，完整「质数分层」几何定理未形式化，不应升级为该定理；
+   - A00MCChains.two_chains（双倍增链）；
+   - Kimi RV-KEY-23/25：全 TEST，GAP-2a「相邻」须读作相异比值排序相邻；GAP-2b 子题速度须先除 gcd（τ=τ'/g）；
+   - Opus：小分母窗口须限 gcd(a,q)=1。
+4. 维持：WHY OPEN · TF-N OPEN。
+
+终端公式（TF）OPEN · 关网（WEB OFF）· 不开 Q · 不上墙、不改台账

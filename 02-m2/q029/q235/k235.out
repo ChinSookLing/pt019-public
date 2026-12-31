@@ -1,0 +1,64 @@
+== inputs
+  python 3.12.16  fractions d52d1ab9d5be2692
+  chain6_v10.py 33ab17e79e666543 ; m2_first ef21a943889ebc74 ; zrd4 175ab6d452579225
+  L181-181 sha16 59ffe187daf62dad
+  L401-409 sha16 b69a26a6ceadcfa1
+  L411-419 sha16 06ccb354937564f3
+  L421-433 sha16 28f99da3aa8f0f1d
+  L435-441 sha16 4db49defc8735da9
+== gso call sites in chain6_v10.py (AST, all functions): signed_conditions:L414, lll34:L428, lll34:L430, rel_valid:L439
+  callers of signed_conditions: fail_check:L450, fail_check:L456
+  callers of rel_valid: fail_check:L452, fail_check:L459
+  callers of lll34: fail_check:L456, _chain:L541
+== replay inputs (Q223 coverage run of the Q178 commands; fchk tsv = one row per fail_check invocation)
+  chain6   02-m2/q029/q223/cov/chain6.fchk.tsv  sha16 b2075fd7ce1b46f7  rows 22 (where=chain)
+  chain6b  02-m2/q029/q223/cov/chain6b.fchk.tsv  sha16 e2873a6acb485f23  rows 16 (where=chain)
+  zr7      02-m2/q029/q223/cov/zr7.fchk.tsv  sha16 e374c647d8f96548  rows 640 (where=stress)
+  replay == record (rel, S, Lv, s_swaps, s_ok, same_basis): 678 / 678 invocations
+== per gso call: measured fractions.py calls vs source formula (m rows, n = m+1 columns, P = C(m,2))
+  gso calls replayed: 11663 ; formula mismatches: 0
+  m=2 n=3 P=1  formula: __bool__=1 __new__/copy=1 __new__/int=14 _add=9 _div=1 _mul=12 _sub=3
+            measured max: __bool__=1 __new__/copy=1 __new__/int=14 _add=9 _div=1 _from_coprime_ints=25 _mul=12 _sub=3 denominator=1 forward=19 gcd=40 numerator=1 reverse=6 ; gcd per call min/max 38/40
+            core ops (_add+_sub+_mul+_div) = P(4n+1)+2mn = 25 ; constructions int 14 + copy(D1) 1 ; __bool__(D2) 1
+  m=3 n=4 P=3  formula: __bool__=3 __new__/copy=3 __new__/int=33 _add=24 _div=3 _mul=36 _sub=12
+            measured max: __bool__=3 __new__/copy=3 __new__/int=33 _add=24 _div=3 _from_coprime_ints=75 _mul=36 _sub=12 denominator=3 forward=57 gcd=127 numerator=3 reverse=18 ; gcd per call min/max 114/127
+            core ops (_add+_sub+_mul+_div) = P(4n+1)+2mn = 75 ; constructions int 33 + copy(D1) 3 ; __bool__(D2) 3
+== site-own fractions.py calls (outside gso), summed over the replay, by site and m
+  signed_conditions __abs__=2992 __ge__=1636 __le__=2992 __new__/2arg=4628 __pow__=1636 _from_coprime_ints=7900 _mul=1636 _richcmp=4628 _sub=1636 denominator=4628 forward=3272 gcd=9932 numerator=4628
+  rel_valid         __eq__=11114 __new__/int=14400 _div=5303 _from_coprime_ints=49319 _mul=23773 _sub=20243 forward=49319 gcd=80883
+  lll34             __floor__=5034 __ge__=3917 __new__/2arg=5443 __new__/int=269 __pow__=3917 _add=5034 _from_coprime_ints=16785 _mul=3917 _richcmp=3917 _sub=3917 denominator=3917 forward=12868 gcd=24337 numerator=3917
+== B5 per fail_check invocation: gso calls by site (measured), and lll34 structure
+  chain6  m=3 invocations 11: signed_conditions L414 22, rel_valid L439 22, lll34 L428 126, L430 94; gso total 264 (max/inv 28; lll34 max 24); swaps sum 51 max 6; checks: L428/L430 = iteration split True, lll34 gso = 2a+3b True, site sum True; D1 copies = D2 bools = P*gso = 792
+  chain6  m=2 invocations 11: signed_conditions L414 22, rel_valid L439 22, lll34 L428 31, L430 31; gso total 106 (max/inv 14; lll34 max 10); swaps sum 20 max 4; checks: L428/L430 = iteration split True, lll34 gso = 2(sw+1) True, site sum True; D1 copies = D2 bools = P*gso = 106
+  chain6b m=3 invocations 7: signed_conditions L414 14, rel_valid L439 14, lll34 L428 94, L430 72; gso total 194 (max/inv 43; lll34 max 39); swaps sum 43 max 11; checks: L428/L430 = iteration split True, lll34 gso = 2a+3b True, site sum True; D1 copies = D2 bools = P*gso = 582
+  chain6b m=2 invocations 9: signed_conditions L414 18, rel_valid L439 18, lll34 L428 26, L430 26; gso total 88 (max/inv 14; lll34 max 10); swaps sum 17 max 4; checks: L428/L430 = iteration split True, lll34 gso = 2(sw+1) True, site sum True; D1 copies = D2 bools = P*gso = 88
+  zr7     m=3 invocations 391: signed_conditions L414 782, rel_valid L439 782, lll34 L428 4208, L430 3145; gso total 8917 (max/inv 41; lll34 max 37); swaps sum 1691 max 10; checks: L428/L430 = iteration split True, lll34 gso = 2a+3b True, site sum True; D1 copies = D2 bools = P*gso = 26751
+  zr7     m=2 invocations 249: signed_conditions L414 498, rel_valid L439 498, lll34 L428 549, L430 549; gso total 2094 (max/inv 12; lll34 max 8); swaps sum 300 max 3; checks: L428/L430 = iteration split True, lll34 gso = 2(sw+1) True, site sum True; D1 copies = D2 bools = P*gso = 2094
+  m=3 swap split (all sources): gso(lll34) == 2*s1 + 5*s2 + 5 with s1 = a-b, s2 = b-1, s1+s2 = swaps : True ; max s1 7, max s2 4
+== measured totals inside gso by caller site (all sources): calls, core ops, int constructions, D1 copies, D2 bools, gcd
+  m=2 signed_conditions:L414  calls 538  core 13450  cons_int 7532  D1 538  D2 538  gcd 21328
+  m=2 lll34:L428  calls 606  core 15150  cons_int 8484  D1 606  D2 606  gcd 24034
+  m=2 lll34:L430  calls 606  core 15150  cons_int 8484  D1 606  D2 606  gcd 24034
+  m=2 rel_valid:L439  calls 538  core 13450  cons_int 7532  D1 538  D2 538  gcd 21328
+  m=3 signed_conditions:L414  calls 818  core 61350  cons_int 26994  D1 2454  D2 2454  gcd 101360
+  m=3 lll34:L428  calls 4428  core 332100  cons_int 146124  D1 13284  D2 13284  gcd 550075
+  m=3 lll34:L430  calls 3311  core 248325  cons_int 109263  D1 9933  D2 9933  gcd 411520
+  m=3 rel_valid:L439  calls 818  core 61350  cons_int 26994  D1 2454  D2 2454  gcd 101360
+== B7 (L541 lll34 only) from archived Q230 probe JSON (q230/runs/h{1,2}/c6/chain6s.json); B5 cross-check chain6.json
+  chain6s.json (h1==h2 True) chain6_v10.lll34|k=2 m=3: calls 24, gso sum 140 (max/call 10), swaps sum 46 (max 4)
+  chain6s.json (h1==h2 True) chain6_v10.lll34|k=3 m=4: calls 12, gso sum 230 (max/call 24), swaps sum 52 (max 6)
+     chain6_v10:lll34:L428|k=2 m=3: 70 gso calls
+     chain6_v10:lll34:L428|k=3 m=4: 132 gso calls
+     chain6_v10:lll34:L430|k=2 m=3: 70 gso calls
+     chain6_v10:lll34:L430|k=3 m=4: 98 gso calls
+  chain6.json (h1==h2 True) chain6_v10.lll34|k=2 m=3: calls 11, gso sum 62 (max/call 10), swaps sum 20 (max 4)
+  chain6.json (h1==h2 True) chain6_v10.lll34|k=3 m=4: calls 11, gso sum 220 (max/call 24), swaps sum 51 (max 6)
+     chain6_v10:lll34:L428|k=2 m=3: 31 gso calls
+     chain6_v10:lll34:L428|k=3 m=4: 126 gso calls
+     chain6_v10:lll34:L430|k=2 m=3: 31 gso calls
+     chain6_v10:lll34:L430|k=3 m=4: 94 gso calls
+     chain6_v10:rel_valid:L439|k=2 m=3: 22 gso calls
+     chain6_v10:rel_valid:L439|k=3 m=4: 22 gso calls
+     chain6_v10:signed_conditions:L414|k=2 m=3: 22 gso calls
+     chain6_v10:signed_conditions:L414|k=3 m=4: 22 gso calls
+== done

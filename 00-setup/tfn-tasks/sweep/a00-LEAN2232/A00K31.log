@@ -1,0 +1,4 @@
+'A00K31.feedback' depends on axioms: [propext, Quot.sound]
+'A00K31.error_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'A00K31.strict_margin' depends on axioms: [propext, Classical.choice, Quot.sound]
+'A00K31.descend' depends on axioms: [propext, Classical.choice, Quot.sound]

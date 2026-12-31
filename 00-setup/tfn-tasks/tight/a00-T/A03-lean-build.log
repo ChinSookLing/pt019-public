@@ -1,0 +1,21 @@
+Lean (version 4.16.0, aarch64-unknown-linux-gnu, commit 128a1e6b0a82, Release)
+Building TFN_Spec_v02
+Building Endpoint
+Building Shift
+Building Block
+Building Core
+Building TightOwner
+'PT019Spec.Tight24.slot_of_own' depends on axioms: [propext, Quot.sound]
+'PT019Spec.Tight24.unique_slot' depends on axioms: [propext, Quot.sound]
+'PT019Spec.Tight24.noMultiple' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PT019Spec.Tight24.readSlots' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PT019Spec.Tight24.present' depends on axioms: [propext, Quot.sound]
+Building TightCharge
+'PT019Spec.Tight24.sumLe' depends on axioms: [propext, Quot.sound]
+'PT019Spec.Tight24.localDensity' depends on axioms: [propext, Quot.sound]
+'PT019Spec.Tight24.readFromCharge' depends on axioms: [propext, Classical.choice, Quot.sound]
+Lean fresh build PASS
+
+real	0m35.861s
+user	0m5.410s
+sys	0m0.385s

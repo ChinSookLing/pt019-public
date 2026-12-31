@@ -1,0 +1,61 @@
+key	file	line	role	text
+C6.solve.assert_int	chain6_v10	216	x integer	assert all(v.denominator == 1 for v in x); x = [int(v) for v in x]
+C6.solve.assert_Ax	chain6_v10	217	A x = u exactly	assert [dot(A[i], x) for i in range(len(A))] == list(u)
+C6.solve.rank	chain6_v10	214	A full column rank r	assert len(piv) == r
+C6.entry.dim1-3	chain6_v10	591	entry x (dim 1-3)	Kk = M.int_kernel(Bl, n); A = [[Kk[q][i] for q in range(r)] for i in range(n)]; x = solve(A, u)
+C6.entry.dim4	chain6_v10	577	dim 4 entry (rank 2, no relation kernel)	Kk = M.int_kernel(three, n); A = [[Kk[q][i] for q in range(2)] for i in range(n)]; x = solve(A, u)
+C6.chain.R2	chain6_v10	522	R2 call per rank r>=3	th0, rho, L, tau = umn_r(A); Mrel = relation_basis(x)
+C6.relbasis.zrd4	chain6_v10	345	R2 -> zrd4.relation_basis	R = [list(b) for b in Z.relation_basis(list(x))]; BASIS['r%d' % r] += 1
+C6.relbasis.D1	chain6_v10	347	D1 diag (PT019_DIAG_PW=1)	P = reduced_relations(x)                           # diagnostic comparison only (Q095 basis)
+C6.D1.kernel	chain6_v10	323	D1 relation kernel	E = [list(e) for e in M.int_kernel([list(x)], len(x))]
+C6.D1.shrink	chain6_v10	333	D1 replaces only by a shorter vector	if n2(c) < n2(E[i]): E[i] = c; changed = True
+C6.relbasis.r2	chain6_v10	351	r=2 relation kernel (zr_stress only)	BASIS['r2'] += 1; return [list(e) for e in M.int_kernel([list(x)], 2)]
+C6.chain.B5	chain6_v10	533	B5 (USE_ZR True, ZR failed)	fc = fail_check('chain', tuple(u), x, r, th0, rho, L, Mrel)
+C6.fail_check.lll34	chain6_v10	456	B5 -> lll34	Bs, sw = lll34(x); S2, Lv2 = signed_conditions(Bs)
+C6.chain.B7	chain6_v10	541	B7 (USE_ZR False, diagnostic)	tz, _ = zr_readout(x, th0, rho, Mrel); Bs, _ = lll34(x); ts, _ = zr_readout(x, th0, rho, Bs)   # diagnostic only
+C6.lll34.L424	chain6_v10	424	L424 relation kernel	Bs = [list(e) for e in M.int_kernel([list(x)], len(x))]; k = 1; swaps = 0
+C6.lll34.delta	chain6_v10	425	lll34 delta (Lagrange for 2 vectors)	delta = F(1) if len(Bs) == 2 else F(3, 4)          # rank 3 (2 vectors): Lagrange (delta = 1); rank 4: LLL delta = 3/4
+C6.lll34.size	chain6_v10	428	lll34 nearest-integer size reduction	mu, D2 = gso(Bs); q = floor(mu[k][j] + F(1, 2))
+C6.lll34.lovasz	chain6_v10	431	lll34 exit condition	if D2[k] >= (delta - mu[k][k - 1] ** 2) * D2[k - 1]: k += 1
+C6.C3.solve	chain6_v10	555	x after C3 descent	x = solve(A, u); r -= 1; STATS['descents'] += 1
+C6.C3.prim	chain6_v10	558	C3: x primitive, rank r	assert g == 1 and all(any(rw) for rw in A) and M.rank_exact(A) == r
+C6.C3.kernel	chain6_v10	553	C3 kernel (NOT relation kernel; excluded)	B = M.int_kernel([c], r); Bm = [[B[q][i] for q in range(r - 1)] for i in range(r)]
+C6.stress.sc	chain6_v10	735	stress x scale <= 10^5 < 2^17	sc = 10 ** rng.randint(1, 5)
+C6.stress.x	chain6_v10	736	stress x	x = [rng.randint(-sc, sc) for _ in range(r)]
+C6.stress.R2	chain6_v10	742	stress R2	Mrel = relation_basis(x); t, dist = zr_readout(x, th0, rho, Mrel)
+C6.stress.B5	chain6_v10	747	B5-stress	if r >= 3: fail_check('stress', tuple(u), x, r, th0, rho, L, Mrel)
+C6.flag	chain6_v10	756	diagnostic config switch	if a[0] == 'sample-signed': USE_ZR = False; a[0] = 'sample'
+M2F.int_kernel	m2_first	127	single-row IE	def int_kernel(rows, m):
+M2F.unimodular	m2_first	149	unimodular column update (A and U)	row[c] -= q * row[piv_col]
+M2F.swap	m2_first	142	column swap	row[piv_col], row[c0] = row[c0], row[piv_col]
+M2F.ker	m2_first	156	kernel rows = columns of U (saturated)	ker = [[U[i][c] for i in range(m)] for c in range(piv_col, m)]
+Z.relbasis.kernel	zrd4	74	R2 relation kernel	E = M.int_kernel([list(x)], len(x))
+Z.relbasis.lagrange	zrd4	75	r=3 Lagrange	if len(x) == 3: R = lagrange(*E)
+Z.relbasis.lll	zrd4	77	r=4 LLL asserted	R, _, _ = lll(E); ok, _, _ = is_lll(R); assert ok
+Z.lagrange.assert	zrd4	69	Lagrange-reduced asserted	assert 2 * abs(dot(b1, b2)) <= n2(b1) <= n2(b2)
+Z.lagrange.step	zrd4	66	nearest-integer step (norm non-increasing)	b2 = [a - q * c for a, c in zip(b2, b1)]
+Z.is_lll.size	zrd4	57	is_lll size condition	size = all(abs(mu[i][j]) <= F(1, 2) for i in range(len(B)) for j in range(i))
+G1.rb5.kernel	g1	28	CL7 r=5 relation kernel	E = M.int_kernel([list(x)], 5); R, sw, phi0 = Z.lll(E)
+G1.rb5.lll	g1	29	r=5 LLL asserted	ok, mu, D = Z.is_lll(R); assert ok
+G1.rb5.det	g1	31	r=5 det^2 = ||x||^2 asserted	assert M.rank_exact(R) == 4 and Z.gram_dets(R)[-1] == n2(x)      # basis of the full saturated lattice
+G2v4.rel_basis	g2cl7_v4	87	CL7 R2 dispatch	return G1.relation_basis5(x)[0] if len(x) == 5 else Z.relation_basis(x)
+G2v4.chain.R2	g2cl7_v4	103	CL7 R2 call per rank r>=3	th0, rho, L = umn_r7(A); R = rel_basis(x)
+G2v4.C3.kernel	g2cl7_v4	116	CL7 C3 kernel (excluded)	B = M.int_kernel([b1], r); Bm = [[B[q][i] for q in range(r - 1)] for i in range(r)]
+G2v4.C3.solve	g2cl7_v4	118	CL7 x after C3	x = C6.solve(A, u); r -= 1
+G2v4.C3.prim	g2cl7_v4	121	CL7 C3: x primitive, rank r	assert g == 1 and all(any(rw) for rw in A) and M.rank_exact(A) == r
+G2fz.chain.R2	g2cl7_frozen	97	frozen cl7chain_v4 line (= v4 L103 - 6)	th0, rho, L = umn_r7(A); R = rel_basis(x)
+D7.entry	dispatch7	41	CL7 entry x (dim 1-3)	A = [[K[q][i] for q in range(r)] for i in range(6)]; x = C6.solve(A, u)
+D7.chain	dispatch7	42	CL7 entry -> chain_zr	a_, D_, how = G.chain_zr(u, A, x, log)
+C6fz.solve.assert_int	chain6_frozen	47	CL7 solve: x integer	assert all(v.denominator == 1 for v in x); x = [int(v) for v in x]
+C6fz.solve.assert_Ax	chain6_frozen	48	CL7 solve: A x = u	assert [dot(A[i], x) for i in range(len(A))] == list(u)
+PIN	chain6_v10	-	q178/chain6_v10.py	33ab17e79e666543dcdce9a5928b38540bc546a7b74b5d80d7006d7f38bf7f60
+PIN	m2_first	-	srczip/Q058/A/q058/m2_first.py	ef21a943889ebc74adc10bd2d175a31667ec7f69771dba95a7ac0a7beaccde39
+PIN	zrd4	-	srczip/Q058/A/q058/zrd4.py	175ab6d45257922590160a70de06611383521a2e751257f644c62843d40b3011
+PIN	g1	-	srczip/Q058/A/q058/g1.py	e6ade9a2fe7009ccfb70054376abde31dbfc1444083295915b824ebe49340b17
+PIN	chain6_frozen	-	srczip/Q058/A/q058/chain6.py	53a9bfe5f5f84002ddd18441003223fac82f84d6566487e05f00cbe675cf5c53
+PIN	g2cl7_v4	-	q210/g2cl7_v4.py	e87706427e75f15974c24b83238ec016488927589e601eea8526751cf5eceebb
+PIN	g2cl7_frozen	-	q132/cl7chain_v4/g2cl7.py	9c0c4d1b6487846772f5df5936d14fdffd059c5df365e1183c36f42b7a0f58fe
+PIN	dispatch7	-	q132/cl7chain_v4/dispatch7.py	8b43b6158c88bd0d599988394f62202f3aea2920b162acceb5be9c4be0b166d4
+PIN	umn_v2	-	q172/a02/umn_v2.py	60cd0040e8d1a97d8aa75a18e0341fa818f6c3f9b90189d20591649c5abc7824
+PIN	cp02_zip	-	q173/gptc-cp02/PT019-Q173-GPT-C-CP02.zip	63e2779153e3ed33d9a9eaf4ae17ac6fb79bc2bb3e10ce0db2ced565eb8407e7
+PIN	cp02_family_height_layers	-	cp02_zip!PT019-Q173-GPT-C-CP02/family_height_layers.tsv	749cf690d42754dc02dec6e90fae6180e02510768c5576b9273720674e43c605

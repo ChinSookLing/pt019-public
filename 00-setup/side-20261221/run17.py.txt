@@ -1,0 +1,101 @@
+"""Generate receipts17.json. All counts in production use compressed rules."""
+from fractions import Fraction as F
+from math import gcd,lcm
+import json
+from gates15 import select15,structure,shifts,safe
+from gates16 import solve16,period_options
+from gates17 import Mask,Sieve,grid17,core,two_grid
+from projection17 import adaptive,integrated,select17,forge17
+if not __debug__: raise RuntimeError('keep asserts on')
+
+def large_family(m,P):
+    N=19*m//12+5
+    assert m>=24 and P>2*N and P%30==15
+    L=lcm(*range(1,m+1))
+    M=L*P
+    J=sorted(set(range(3,m+1))|{2*i for i in range(3,m+1,2)}|{2*m})
+    B=(1,P//5)+tuple(i*P//3 for i in range(1,m//2+1) if i%3)
+    V=B+tuple(M//j for j in J)+(9*M//8+1,9*M//8+2,N*M)
+    U,s,H,B0=structure(V)
+    assert len(V)+1==N and set(B0)==set(B)
+    assert len(H)==5*m//4-1 and len(B)==m//3+2
+    assert all(k==P for v,k in period_options(H,N*M))
+    assert select15(V) is None and solve16(V) is None
+    _,raw,_=shifts(V,s,P)
+    a=(P+N-1)//N
+    k=next(k for k in (a,a+1,a+2) if gcd(k,15)==1)
+    t=s+F(k,P)
+    t1,info=Mask(V,s,P).read()
+    assert t1==t and info['terms']==4 and info['residual']==3
+    t2,plan=adaptive(V,s,P)
+    assert t2 is not None and plan['initial']==3 and plan['L']==1 and plan['D']==1
+    assert safe(V,t) and safe(V,t2)
+    if m<=96:
+        assert select17(V)==t
+        assert select17(tuple(17*v*(-1)**i for i,v in enumerate(V)))==t/17
+    print('family',m,'N',N,'B',len(B),'Pbits',P.bit_length(),
+          'kbits',k.bit_length(),'mask_terms',info['terms'],'steps',info['steps'],
+          'L',plan['L'],'safe',info['credit'] if P.bit_length()<50 else str(info['credit'].bit_length())+' bits')
+    return dict(m=m,P=P,N=N,first=k,raw=raw,credit=info['credit'],B=len(B),
+                steps=info['steps'],t=str(t),sieve_k=plan['k'],sieve_t=str(t2))
+
+def sample30():
+    N=30;P=15;M=P*lcm(*range(1,25))
+    V=(3,5,10,20)+tuple(M//i for i in range(3,25))+(9*M//8+1,9*M//8+2,N*M)
+    U,s,H,B=structure(V)
+    A=Mask(V,s,P)
+    t,info=A.read()
+    assert A.total()==6 and info['k']==1 and t==F(4818805993801,72282089880000)
+    assert select17(V)==t and gcd(N*M,*H)==P
+    raw=shifts(V,s,P)[1]
+    assert raw==20
+    print('N30 raw',raw,'unique',P-A.total(),'safe',A.total(),'first',info['k'],'t',t)
+    return dict(V=V,s=str(s),P=P,t=str(t),info=info,raw=raw,terms=sorted((r,d,w) for (r,d),w in A.terms.items()))
+
+def controls():
+    out=[]
+    for V,s,P,count in [((1,2,3),F(0),4,2),((4,7,17,18),F(1,20),4,1),((4,7,17,30),F(1,20),4,0)]:
+        t,info=grid17(V,s,P)
+        assert info['exact_total']==count
+        print('old',V,'safe',count,'t',t)
+        out.append(dict(V=V,s=str(s),P=P,t=str(t),safe=count))
+    V=(46657,46662,699876,700056,701136,707616)
+    assert safe(V,F(1,93312))
+    for p in V:
+        t,info=integrated(V,F(1,7*p),p)
+        assert t is None and info['empty'] is None
+    assert forge17(V)==F(1,5)
+    print('M5 R3 six full-grid misses; prime gate 1/5; previous witness 1/93312')
+    V=(1,15,29,43,30**5)
+    assert forge17(V) is None and safe(V,F(3,7))
+    print('forge17 miss',V,'witness 3/7')
+    return out
+
+def sharp():
+    out=[]
+    for N,P,vs,alt in [(16,3,(17,5,22),F(1,16)),(16,4,(34,21,55),F(7,25)),
+                        (16,8,(17,76,42,25),F(1,27))]:
+        V=vs+tuple(P*(1+17*j) for j in range(N-1-len(vs)))
+        s=F(1,17)
+        assert safe(V,alt)
+        d,c,r=core(V,s,P)
+        t,rec=two_grid(V,s,P)
+        assert not t and rec['empty'] and c==(1 if P==8 else 0)
+        print('sharp',P,'offzero',rec['exceptions'],'d',d,'core count',c,'grid empty',rec['empty'],'alternative',alt)
+        out.append(dict(N=N,V=V,s=str(s),P=P,alt=str(alt),d=d,c=c))
+    # Same dyadic obstruction with three exceptions at an N covered by the extension.
+    V=(43,236,322,193)+tuple(8*(1+43*j) for j in range(37))
+    assert all(v%43==21 for v in V[1:4])
+    assert [v%8 for v in V[1:4]]==[4,2,1]
+    t,meta=adaptive(V,F(1,43),8)
+    assert meta['empty'] and meta['L']==8 and core(V,F(1,43),8)[1]>0
+    print('N42 dyadic obstruction','D',meta['D'],'L',meta['L'],'empty',meta['empty'])
+    out.append(dict(N=42,V=V,s='1/43',P=8,plan=meta))
+    return out
+
+if __name__=='__main__':
+    data={'N30':sample30(),'old':controls(),'sharp':sharp(),'families':[]}
+    for j,w in [(3,2),(3,6),(4,22),(5,66),(6,196),(7,512),(8,1024)]:
+        data['families'].append(large_family(3*2**j,60*2**w+45))
+    with open('receipts17.json','w',encoding='utf-8') as fp:
+        json.dump(data,fp,sort_keys=True,indent=2);fp.write('\n')

@@ -1,0 +1,9 @@
+PT019-T5-R2 丙｜T5.1 三条短命题审读｜A03 Hesper → Qwen（A10）｜2026-12-23
+来源：A02 Opus T5.5 逐字对照补页（zip 9e942ffc，A03 重放两次一致）；F-v0.3 py 662a5867（A00 T5-R1 zip 038ab3cc）；B 分支 Lean 文件 BBranch.lean（sha bb4d90ab，Lean 4.16.0 编译通过）。关网。结果记 TEST；PROOF 只由 A00 裁定。
+附件：PT019_TFN_F_v03.py.txt、BBranch.lean.txt。
+请逐条给 PASS／GAP／错误（附具体式子）：
+(1) B 分支正确性：若存在 2≤q≤n 不整除任何一行 u_i，则 t=1/q 时 r_i=u_i mod q 满足 n·min(r_i,q−r_i)≥q。核对 BBranch.lean 的陈述是否与 F 的 B 分支（附件 py 中 B 的判定与输出）及 TF-N 验收式 N·min(r,D−r)≥D 一致（D=q，N=n）。
+(2) 版本继承：v0.3 只在 D、D′ 都返回 None 之后才试 D″（v0.2 只在 D 返回 None 之后试 D′），A、B、C、D 次序与代码不变。故若一张输入在旧版每层都不 MISS，新版逐层分支、s、输出完全相同（对层数归纳）。请对照附件 py 核实「只在耗尽后才调用」这一源码事实，并检查归纳是否完整。
+(3) 命题 20b：在 F 任一层（U，n=p+1），若 R71 §1.2 入口成立——a,b∈U，a≤b，gcd(a,n)=1，(a+b)/gcd(a,b)≤n，且除 b 外无 n 的倍数行——则 U 中没有 n 的倍数，故 B 至迟在 q=n 成功。证：若 n|b，由 gcd(a,n)=1 得 gcd(gcd(a,b),n)=1，于是 n·gcd(a,b)|b，推出 a+b>b≥n·gcd(a,b)，与入口条件矛盾。请核对每一步（尤其 n·g|b 一步）。
+简体中文，每条一段即可。
+终端公式（TF）OPEN · 关网（WEB OFF）· 不开 Q · 不上墙、不改台账

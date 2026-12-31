@@ -1,0 +1,24 @@
+trigger	entry	exception	stdout_sha256
+T01	directed: cl7bind.a49_w6	A49Domain: d43: not a strictly increasing primitive positive 5-tuple: [1, 1, 2, 3, 4]	e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+T02	directed: cl7bind.w6_time	A49Domain: d43: zero value in [0, 1]	e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+T03	directed: cl7bind.w6_time	A49Domain: d43: 6 > 5 distinct |v| in [1, 2, 3, 4, 5, 6]	e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+T04	directed: cl7bind.w6_time		e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+T05	directed: cl7bind.w6_time		e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+T06	directed: cl7bind.c45_fallback		e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+T07	directed: d4cl7.lr2sq		e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+T08	injected: dispatch7.dimL->([],0)	E0Violation: E0(7) violated: dim L = 0 for [1, 2, 3, 4, 5, 6]	e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+T09	injected: dispatch7.dimL->([],6)	DomainError7: dispatch7: dim L = 6 outside 0..5	e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+T10	real: dispatch7.dispatch7	DomainError7: dispatch7: N = 7 needs six speeds, got (1,)	e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+T11	real: dispatch7.dispatch7	DomainError7: dispatch7: non-integer speed (1, 2, 3, 4, 5, 6.0)	e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+T12	real: dispatch7.dispatch7	DomainError7: dispatch7: speeds must be nonzero (positive representative) (0, 1, 2, 3, 4, 5)	e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+T13	real: dispatch7.dispatch7	DomainError7: dispatch7: speeds must be strictly increasing (1, 1, 2, 3, 4, 5)	e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+T14	real: dispatch7.dispatch7	DomainError7: dispatch7: gcd(u) = 2 != 1 (2, 4, 6, 8, 10, 12)	e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+T15	directed: g2cl7.chain_zr	DomainError7: chain_zr: shape A 6x2 / x 2 expected	e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+T16	directed: g2cl7.chain_zr	DomainError7: chain_zr: non-integer A/x	e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+T17	directed: g2cl7.chain_zr	DomainError7: chain_zr: zero row in A	e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+T18	directed: g2cl7.chain_zr	DomainError7: chain_zr: x not primitive (gcd 2)	e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+T19	directed: g2cl7.chain_zr	DomainError7: chain_zr: u != A x	e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+T20	directed: g2cl7.chain_zr	DomainError7: chain_zr: rank A != 2	e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+T21	main: g2cl7.py w6 190 1		feb4a7f088689ad8bd00eebb5f9fd9dcc900c85b20c6d7be352bf24cf6c28be7
+T22	main: threefcl7.py check 1,2,3,4,5,6		4670feff8dc116508a44240bef40b2bc040db779bbae4b9949928551fa3f1c6d
+T23	main: threefcl7.py list U5.txt 2 190		152a57584d36243acc074d39ca15985678a8c0b99bda497eab314e055020e4e4

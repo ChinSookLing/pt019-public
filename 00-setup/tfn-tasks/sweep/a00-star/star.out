@@ -1,0 +1,20 @@
+ N8 (0, 1, 1, 2, 2, 2, 3) r 2/5 interval 1/7 3/14 potential [(5, 4)]
+ N8 (0, 0, 1, 1, 1, 1, 2) r 4/9 interval 1/7 6/35 potential [(2, 7)]
+ V (12, 20, 27) p (0, 1, 1) incidences 8 window 1/16 1/16
+ potential [(20, 27)] true blockers []
+ start (vi,vj,L,H) [(12, 20, 20, 24), (12, 27, 24, 24), (20, 12, 8, 8), (20, 27, 11, 13), (27, 12, 15, 15), (27, 20, 31, 34)]
+ eliminated 20 27 via 12 old 11 inputs 8 24 new 13
+ after closure []
+ V (1, 5, 22, 25, 28) p (0, 0, 3, 4, 4) incidences 5 window 1/6 1/6
+ potential [(1, 22), (1, 25), (1, 28), (22, 5)] true blockers []
+ eliminated 1 22 via 5 old 3 inputs 1 16 new 4
+ eliminated 1 25 via 22 old 4 inputs 4 18 new 5
+ eliminated 1 28 via 22 old 4 inputs 4 10 new 5
+ after closure [(22, 5)]
+ V (12, 17, 22, 23) p (4, 6, 8, 9) incidences 12 window 2/5 2/5
+ potential [(23, 22)] true blockers []
+ eliminated 23 22 via 12 old 7 inputs 7 20 new 9
+ after closure []
+ G2 regression (1, 2, 3, 5, 7, 8, 12) vertices 88 direct 0 certificate one (0, 0, 0, 1, 1, 1, 2)
+ G2 regression (2, 5, 7, 12, 17, 19) vertices 100 direct 0 certificate one (0, 0, 0, 1, 1, 1)
+ sample from G2 B<=19 163 [(4, 49), (5, 41), (6, 16), (7, 18), (8, 13), (9, 8), (10, 5), (11, 2), (12, 2), (13, 2), (14, 1), (15, 1), (16, 1), (17, 1), (18, 1), (19, 1), (20, 1)] [('one', 146), ('two', 17)]

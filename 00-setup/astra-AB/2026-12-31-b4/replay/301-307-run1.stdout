@@ -1,0 +1,16 @@
+V8 cycle 1/5 | 1/16 7/16 1/4
+V8 cycle 21/80 | 3/80 21/80 1/4
+V8 cycle 3/10 | 7/110 49/110 3/11
+V8 cycle 4/11 | 29/352 149/352 31/88
+V8 cycle 9/32 | 13/160 69/160 3/8
+V8 | D 1760 | labels 32 | pair survivors 0 | phase survivors 0 | max covered 4 / 5
+standard8 | D 8 | labels 8 | pair survivors 0 | phase survivors 0 | max covered 2 / 3
+AB255 | D 210 | labels 8 | pair survivors 0 | phase survivors 0 | max covered 2 / 3
+double5 | D 20 | labels 64 | pair survivors 0 | phase survivors 0 | max covered 5 / 6
+KEY78 | D 56 | labels 16 | pair survivors 0 | phase survivors 0 | max covered 3 / 4
+S215 | D 3960 | labels 177147 | pair survivors 0 | phase survivors 0 | max covered 10 / 11
+H1 shift residues [{2, 3}, {1}]
+H1 | D 12 | labels 256 | pair survivors 4 | phase survivors 0 | max covered 7 / 8
+H2 shift residues [{1, 2}, {0, 3}]
+H2 | D 28 | labels 256 | pair survivors 16 | phase survivors 0 | max covered 7 / 8
+PASS 8 fixed cases, 177787 labels. No universal claim.

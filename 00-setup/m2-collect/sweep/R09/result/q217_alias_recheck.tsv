@@ -1,0 +1,15 @@
+manifest_path	prior_member	renamed_member	expected	actual	status
+run1/a00.out	q217/a02/hesper-h1/a00.out	q217-a02-out-txt/hesper-h1-a00.out.txt	f66c76fcf6a597e66792ee4dcf2b9311836da645614b9fe77b4e5120f4856efc	f66c76fcf6a597e66792ee4dcf2b9311836da645614b9fe77b4e5120f4856efc	PASS
+run1/big.out	q217/a02/hesper-h1/big.out	q217-a02-out-txt/hesper-h1-big.out.txt	f05bf40b52e4dbc42830a8c6e2c99cf82254590118949e7aec2d5b99815037c9	f05bf40b52e4dbc42830a8c6e2c99cf82254590118949e7aec2d5b99815037c9	PASS
+run1/brute.out	q217/a02/hesper-h1/brute.out	q217-a02-out-txt/hesper-h1-brute.out.txt	51cd9a1ad3eeb9cf49464df08601a34274b834ecc9e6944bc071ad95542bec45	51cd9a1ad3eeb9cf49464df08601a34274b834ecc9e6944bc071ad95542bec45	PASS
+run1/none.out	q217/a02/hesper-h1/none.out	q217-a02-out-txt/hesper-h1-none.out.txt	b7e5a44f7e1ea383185328c3c0e577ba80d1a47e0bf614daa4bdabf7847c4579	b7e5a44f7e1ea383185328c3c0e577ba80d1a47e0bf614daa4bdabf7847c4579	PASS
+run1/table.out	q217/a02/hesper-h1/table.out	q217-a02-out-txt/hesper-h1-table.out.txt	280b4f1e7dc9ac9b8d10c8ab46adbb3fa53450720bcaab0dfd319938d2c13c24	280b4f1e7dc9ac9b8d10c8ab46adbb3fa53450720bcaab0dfd319938d2c13c24	PASS
+run1/tight.out	q217/a02/hesper-h1/tight.out	q217-a02-out-txt/hesper-h1-tight.out.txt	c9e8e9130379367678932c1b2392450e83da2446925cf3739f31849fdcfae9c5	c9e8e9130379367678932c1b2392450e83da2446925cf3739f31849fdcfae9c5	PASS
+run1/xs0.out	q217/a02/hesper-h1/xs0.out	q217-a02-out-txt/hesper-h1-xs0.out.txt	69584edaa5bba2fdbb51a0db5550453b1495ea274f4a12d67dfcc9c532654855	69584edaa5bba2fdbb51a0db5550453b1495ea274f4a12d67dfcc9c532654855	PASS
+run2/a00.out	q217/a02/hesper-h2/a00.out	q217-a02-out-txt/hesper-h2-a00.out.txt	f66c76fcf6a597e66792ee4dcf2b9311836da645614b9fe77b4e5120f4856efc	f66c76fcf6a597e66792ee4dcf2b9311836da645614b9fe77b4e5120f4856efc	PASS
+run2/big.out	q217/a02/hesper-h2/big.out	q217-a02-out-txt/hesper-h2-big.out.txt	f05bf40b52e4dbc42830a8c6e2c99cf82254590118949e7aec2d5b99815037c9	f05bf40b52e4dbc42830a8c6e2c99cf82254590118949e7aec2d5b99815037c9	PASS
+run2/brute.out	q217/a02/hesper-h2/brute.out	q217-a02-out-txt/hesper-h2-brute.out.txt	51cd9a1ad3eeb9cf49464df08601a34274b834ecc9e6944bc071ad95542bec45	51cd9a1ad3eeb9cf49464df08601a34274b834ecc9e6944bc071ad95542bec45	PASS
+run2/none.out	q217/a02/hesper-h2/none.out	q217-a02-out-txt/hesper-h2-none.out.txt	b7e5a44f7e1ea383185328c3c0e577ba80d1a47e0bf614daa4bdabf7847c4579	b7e5a44f7e1ea383185328c3c0e577ba80d1a47e0bf614daa4bdabf7847c4579	PASS
+run2/table.out	q217/a02/hesper-h2/table.out	q217-a02-out-txt/hesper-h2-table.out.txt	280b4f1e7dc9ac9b8d10c8ab46adbb3fa53450720bcaab0dfd319938d2c13c24	280b4f1e7dc9ac9b8d10c8ab46adbb3fa53450720bcaab0dfd319938d2c13c24	PASS
+run2/tight.out	q217/a02/hesper-h2/tight.out	q217-a02-out-txt/hesper-h2-tight.out.txt	c9e8e9130379367678932c1b2392450e83da2446925cf3739f31849fdcfae9c5	c9e8e9130379367678932c1b2392450e83da2446925cf3739f31849fdcfae9c5	PASS
+run2/xs0.out	q217/a02/hesper-h2/xs0.out	q217-a02-out-txt/hesper-h2-xs0.out.txt	69584edaa5bba2fdbb51a0db5550453b1495ea274f4a12d67dfcc9c532654855	69584edaa5bba2fdbb51a0db5550453b1495ea274f4a12d67dfcc9c532654855	PASS

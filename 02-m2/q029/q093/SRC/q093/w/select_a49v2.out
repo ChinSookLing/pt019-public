@@ -1,0 +1,9 @@
+SELECT a49v2 n=990 (U = F_990 p - F_989 q, up to 689 bits): branch=plane-middle Z=7 D=301, closed certificate OK
+SELECT a49v2 n=999 (U = F_999 p - F_998 q, up to 695 bits): branch=plane-middle Z=7 D=301, closed certificate OK
+SELECT a49v2 n=1000 (U = F_1000 p - F_999 q, up to 696 bits): branch=plane-middle Z=7 D=301, closed certificate OK
+SELECT a49v2 n=1001 (U = F_1001 p - F_1000 q, up to 697 bits): branch=plane-middle Z=7 D=301, closed certificate OK
+SELECT a49v2 n=1100 (U = F_1100 p - F_1099 q, up to 765 bits): branch=plane-middle Z=7 D=301, closed certificate OK
+SELECT a49v2 n=1101 (U = F_1101 p - F_1100 q, up to 766 bits): branch=plane-middle Z=7 D=301, closed certificate OK
+SELECT a49v2 n=1500 (U = F_1500 p - F_1499 q, up to 1043 bits): branch=plane-middle Z=7 D=301, closed certificate OK
+SELECT a49v2 n=3000 (U = F_3000 p - F_2999 q, up to 2084 bits): branch=plane-middle Z=7 D=301, closed certificate OK
+SELECT a49v2 n=10000 (U = F_10000 p - F_9999 q, up to 6944 bits): branch=plane-middle Z=7 D=301, closed certificate OK

@@ -1,0 +1,17 @@
+printed_row	location	counts	sum
+CL6 v7 L526（dim4 单删）	Q141 §4	36	36
+CL6 v7 L540（dim1–3）	Q141 §4	108	108
+CL6 v7 zrd4 L74	Q141 §4	6902	6902
+CL6 v7 L304（秩 2）	Q141 §4	3400	3400
+CL6 v7 L264 umn_r ／ L277 ／ L377 ／ L503	Q141 §4	8074,6902,5420,74	20470
+CL6 v6 L518（四删，交叉）	Q141 §4	144	144
+CL7 dispatch7 L40 ＋ g2cl7 L137	Q141 §4	96	96
+CL7 g7.dispatch L172（dim4）	Q141 §4	30	30
+CL7 threefcl7 L38（dim5 R12）	Q141 §4	30	30
+CL7 zrd4 L74 ／ g1 L28	Q141 §4	6160,3032	9192
+CL7 umn_r7 L68 ／ chain_zr L110	Q141 §4	9192,182	9374
+zero：全零行、和／倍数相关行、重复行、首行零、k > m（pc ≥ m 跳出）、全零矩阵 R=0	Q141 §5	206,207	413
+signed：负的最小绝对值元、全负行、交替号 Fibonacci 行、±1 行	Q141 §5	200,200	400
+tierH：盒 \|h\|∞ ≤ 19（CL6）／≤ 24（CL7）及 B=5 全幅 ±31，k = 1…m−1	Q141 §5	1200,1500	2700
+tierH-beyond：k ≥ m，R = m（核空，超出链用法）	Q141 §5	600,600	1200
+tier1：单行 B 至 40 bit，m = 2–6	Q141 §5	300,300	600

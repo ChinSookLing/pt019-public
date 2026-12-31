@@ -1,0 +1,97 @@
+./BRIDGE.md: OK
+./H3.md: OK
+./REVIEW.md: OK
+./RULING.md: OK
+./audit.out: OK
+./audit.py: OK
+./ref/DIRECTED.md: OK
+./ref/PT019-R48-S-A02.zip: OK
+./ref/PT019-R48S-A00-JOINT.zip: OK
+./ref/PT019-R48S-JOINT-SEATS.zip: OK
+./replay.sh: OK
+./A03-lean-joint-test.log: OK
+./A04-Kimi-Q5-8.md: OK
+./A10-Qwen-Q1-4.md: OK
+./README.md: OK
+PT019-R48-S-A02.md: OK
+genfam.py: OK
+r48s.out: OK
+r48s.py: OK
+replay.sh: OK
+runscans.sh: OK
+scan.c: OK
+scans/fam_q4.out: OK
+scans/fam_q5.out: OK
+scans/fam_q6.out: OK
+scans/quick_q3_M60.out: OK
+scans/quick_q4_M40.out: OK
+scans/quick_q5_M30.out: OK
+scans/quick_q6_M24.out: OK
+scans/scan_q3_M300.out: OK
+scans/scan_q4_M180.out: OK
+scans/scan_q5_M64.out: OK
+scans/scan_q6_M40.out: OK
+scans/scan_q7_M32.out: OK
+scans/scan_q8_M27.out: OK
+R48 A00 side TEST PASS
+H3 finite modular certificate: h, survivors; rejected c in increasing order have witness j below
+3 [] [1]
+4 [2] [2, 0]
+5 [2] [2, 0]
+6 [] [2, 2, 3]
+7 [2, 3] [3, 0, 0]
+8 [2] [3, 0, 4, 3]
+9 [] [3, 3, 4, 3]
+10 [2] [4, 0, 5, 4, 5]
+11 [2, 5] [4, 0, 5, 4, 0]
+12 [] [4, 4, 6, 4, 4, 5]
+13 [2, 5, 6] [5, 0, 6, 5, 0, 0]
+14 [2] [5, 0, 7, 5, 7, 6, 5]
+15 [] [5, 5, 7, 5, 5, 6, 5]
+16 [2] [6, 0, 8, 6, 8, 7, 6, 7]
+17 [2, 8] [6, 0, 8, 6, 8, 7, 6, 0]
+18 [] [6, 6, 8, 6, 6, 7, 6, 6, 7]
+19 [2, 9] [7, 0, 9, 7, 9, 8, 7, 8, 0]
+20 [2] [7, 0, 9, 7, 10, 8, 7, 9, 8, 7]
+21 [] [7, 7, 10, 7, 7, 9, 7, 7, 8, 7]
+22 [2] [8, 0, 10, 8, 11, 9, 8, 10, 11, 8, 9]
+23 [2, 11] [8, 0, 11, 8, 11, 9, 8, 10, 9, 8, 0]
+24 [] [8, 8, 11, 8, 8, 10, 8, 8, 9, 8, 8, 9]
+25 [2, 12] [9, 0, 12, 9, 12, 10, 9, 11, 10, 9, 10, 0]
+26 [2] [9, 0, 12, 9, 13, 11, 9, 11, 10, 9, 11, 10, 9]
+27 [] [9, 9, 12, 9, 9, 11, 9, 9, 10, 9, 9, 10, 9]
+28 [2] [10, 0, 13, 10, 14, 11, 10, 12, 11, 10, 14, 13, 10, 11]
+29 [2, 14] [10, 0, 13, 10, 14, 12, 10, 13, 11, 10, 12, 11, 10, 0]
+30 [] [10, 10, 14, 10, 10, 12, 10, 10, 12, 10, 10, 11, 10, 10, 11]
+31 [2, 15] [11, 0, 14, 11, 15, 13, 11, 13, 12, 11, 13, 12, 11, 12, 0]
+32 [2] [11, 0, 15, 11, 15, 13, 11, 14, 12, 11, 13, 12, 11, 15, 12, 11]
+33 [] [11, 11, 15, 11, 11, 13, 11, 11, 13, 11, 11, 12, 11, 11, 12, 11]
+34 [2] [12, 0, 16, 12, 16, 14, 12, 15, 13, 12, 14, 13, 12, 13, 15, 12, 13]
+35 [2, 17] [12, 0, 16, 12, 17, 14, 12, 15, 13, 12, 14, 13, 12, 14, 13, 12, 0]
+h=13 {(1, 5, 8): 3, (2, 3, 10): 6, (4, 6, 7): 12}
+optimal up to reflection (1, 2, 3, 4) 1/5
+1/5 [(Fraction(1, 5), (1, 4)), (Fraction(1, 4), (1, 3)), (Fraction(1, 3), (1, 2))]
+2/5 [(Fraction(1, 5), (2, 3)), (Fraction(2, 7), (3, 4)), (Fraction(1, 3), (1, 2))]
+optimal up to reflection (1, 4, 5, 6, 7, 11, 13) 1/8
+1/8 [(Fraction(1, 8), (1, 7)), (Fraction(1, 7), (1, 6)), (Fraction(1, 7), (1, 13))]
+3/8 [(Fraction(1, 8), (5, 11)), (Fraction(1, 8), (11, 13)), (Fraction(2, 11), (5, 6))]
+optimal up to reflection (1, 4, 5, 6, 7, 11, 26) 2/15
+7/15 [(Fraction(2, 15), (4, 11)), (Fraction(2, 15), (4, 26)), (Fraction(3, 17), (6, 11))]
+pair 4 219/800 11/40
+pair 5 389/1800 13/60
+pair 6 629/3528 5/28
+pair 7 951/6272 17/112
+pair 8 1367/10368 19/144
+pair 11 3299/34848 25/264
+pair 23 27047/609408 49/1104
+pair 100 2050299/204020000 203/20200
+pair 101 2111909/212262408 205/20604
+alternate lap 1873 235/1873
+alternate lap 1901 238/1901
+alternate lap 2003 251/2003
+alternate lap 100000000000000000000000000001 12500000000000000000000000001/100000000000000000000000000001
+six full ranges [10375, 3340, 36, 59, 23, 13] 13846
+13 scan files: no-parent=0, nonstar optimum=0, mid=0
+H3 family check 60 414 20 overlap=1 433
+H3 family check 300 10276 100 overlap=1 10375
+R48S combined TEST PASS

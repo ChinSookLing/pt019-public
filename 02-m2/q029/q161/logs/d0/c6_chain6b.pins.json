@@ -1,0 +1,21 @@
+{
+ "label": "c6_chain6b",
+ "which": "cl6",
+ "args": [
+  "sample",
+  "50",
+  "12"
+ ],
+ "pins": {
+  "chain6_v8.py": "c54ee37608a73ef8285758ae22bab20b8e80c9ed0e4ff3efcc01d17f8a773d50",
+  "cl7load.py": "7272416bc0803fcafe5806f757817b9d84b4513d3858443b2739d9b4261ef4b0",
+  "c45/pairs.py": "671d332661497030f8763228031a60d10f094924ecc3acee3e9d5b7c99122174",
+  "c45/q4.py": "e67b0aa45dd821503c2cc43fdc57feea1d7fb597784dd819272936f6c02db278",
+  "c45/q41_layers.py": "733b8e0f610e89d68df0113776cf08d6abbc1731907b28b56d5697c539bbdaef",
+  "c45/rank3.py": "f5667b0677f44103835ca7683a254bc7367949653a0e6bf3c0a7f8be63d40997",
+  "c45/selector.py": "98b3f0ff273dfc2f8f5ad879fb78d0b40f3d0c6be6e88647be0193bf113cfcfa",
+  "c45/selector7.py": "34586891d2dbc6bff341d7b780bde4b542ec9a5559d9be4930f49630cc101040",
+  "c45/sub.py": "4e59fbf8a5b23fc5a1e9a7bf740c6268aa669237ba2abd032f6c3841ed31b07c",
+  "c45/t7.py": "da69f1048267c0ef599d2507e74465b9a84372d579a20ad78b9e2974dbc28f46"
+ }
+}

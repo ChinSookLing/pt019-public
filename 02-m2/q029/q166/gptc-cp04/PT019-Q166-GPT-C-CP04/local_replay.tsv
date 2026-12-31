@@ -1,0 +1,156 @@
+case	call_id	function	caller_line	input_bits	observed_output_bits	candidate_limit	details	status
+1	1	first_center	123		2	423		PASS
+1	2	centre_grid	135	1	3	11	grid:6083/6083,columns:11140/30415,improvements:6/36	PASS
+1	3	reduced_plane	143	4	4	349	D bits 8/1408	PASS
+1	4	centre_grid	144	4	0	14	grid:649/649,columns:1621/3245,improvements:0/36	PASS
+1	5	centre_grid	146	4	5	14	grid:4250/4250,columns:8611/21250,improvements:6/108	PASS
+1	6	dual	149	16	34	685		PASS
+1	7	time_at	149	5	38	41		PASS
+1	8	nearest	66	34	34	829		PASS
+1	9	lift_projection	67	34	27	294		PASS
+2	1	first_center	123		2	423		PASS
+2	2	centre_grid	135	1	3	11	grid:6083/6083,columns:10631/30415,improvements:6/36	PASS
+2	3	reduced_plane	143	4	4	349	D bits 8/1408	PASS
+2	4	centre_grid	144	4	0	14	grid:649/649,columns:1483/3245,improvements:0/36	PASS
+2	5	centre_grid	146	4	5	14	grid:4250/4250,columns:8196/21250,improvements:6/108	PASS
+2	6	dual	149	15	23	644		PASS
+2	7	time_at	149	5	27	31		PASS
+2	8	nearest	66	23	24	576		PASS
+2	9	lift_projection	67	24	16	209		PASS
+4	1	first_center	123		2	468		PASS
+4	2	centre_grid	135	3	3	13	grid:6056/6083,columns:7922/30415,improvements:6/36	PASS
+4	3	dual	141	7	16	2479		PASS
+4	4	time_at	141	3	16	23		PASS
+4	5	nearest	66	16	13	34163		PASS
+4	6	lift_projection	67	13	7	99		PASS
+5	1	centred	167	2	2	462		PASS
+5	2	dual	167	5	16	10960		PASS
+5	3	time_at	167	2	15	23		PASS
+5	4	nearest	66	16	14	3458264		PASS
+5	5	lift_projection	67	14	7	105		PASS
+6	1	first_center	123		4	423		PASS
+6	2	centred	75	3	4	423		PASS
+6	3	centre_grid	135	1	4	11	grid:6056/6083,columns:8182/30415,improvements:18/36	PASS
+6	4	reduced_plane	143	3	3	271	D bits 7/1096	PASS
+6	5	centre_grid	144	3	4	13	grid:640/649,columns:932/3245,improvements:6/36	PASS
+6	6	dual	149	10	15	439		PASS
+6	7	time_at	149	4	18	21		PASS
+6	8	nearest	66	15	15	385		PASS
+6	9	lift_projection	67	15	6	110		PASS
+9	1	dual	160	3	17	37901		PASS
+9	2	time_at	160	2	18	25		PASS
+9	3	nearest	66	17	17	373768221		PASS
+9	4	lift_projection	67	17	12	144		PASS
+11	1	first_center	123		2	423		PASS
+11	2	centred	73	2	2	417		PASS
+11	3	dual	128	4	15	9037		PASS
+11	4	time_at	128	2	15	21		PASS
+11	5	nearest	66	15	14	3251566		PASS
+11	6	lift_projection	67	14	13	134		PASS
+12	1	centred	167	2	3	462		PASS
+12	2	dual	167	6	18	12883		PASS
+12	3	time_at	167	3	19	25		PASS
+12	4	nearest	66	18	18	3872528		PASS
+12	5	lift_projection	67	18	9	140		PASS
+13	1	dual	172	6	16	12883		PASS
+13	2	time_at	175	2	17	21		PASS
+13	3	nearest	66	16	16	3458698		PASS
+13	4	lift_projection	67	16	11	136		PASS
+14	1	dual	172	6	16	12883		PASS
+14	2	time_at	175	2	17	23		PASS
+14	3	nearest	66	16	16	3458698		PASS
+14	4	lift_projection	67	16	10	142		PASS
+15	1	first_center	123		2	468		PASS
+15	2	centre_grid	135	2	2	12	grid:6056/6083,columns:8376/30415,improvements:6/36	PASS
+15	3	reduced_plane	143	4	2	349	D bits 8/1408	PASS
+15	4	centre_grid	144	2	4	12	grid:649/649,columns:1114/3245,improvements:18/36	PASS
+15	5	dual	149	10	15	439		PASS
+15	6	time_at	149	4	15	23		PASS
+15	7	nearest	66	15	15	385		PASS
+15	8	lift_projection	67	15	6	126		PASS
+16	1	dual	160	2	16	27657		PASS
+16	2	time_at	160	2	14	23		PASS
+16	3	nearest	66	16	16	352668490		PASS
+16	4	lift_projection	67	16	15	167		PASS
+17	1	centred	167	2	3	462		PASS
+17	2	dual	167	4	16	9037		PASS
+17	3	time_at	167	3	16	23		PASS
+17	4	nearest	66	16	15	3458481		PASS
+17	5	lift_projection	67	15	10	131		PASS
+18	1	first_center	123		2	468		PASS
+18	2	centre_grid	135	4	4	14	grid:6056/6083,columns:8414/30415,improvements:6/36	PASS
+18	3	dual	141	7	18	2479		PASS
+18	4	time_at	141	4	20	25		PASS
+18	5	nearest	66	18	19	38278		PASS
+18	6	lift_projection	67	19	12	156		PASS
+19	1	dual	160	3	17	37901		PASS
+19	2	time_at	160	2	16	25		PASS
+19	3	nearest	66	17	17	373766924		PASS
+19	4	lift_projection	67	17	14	159		PASS
+20	1	dual	172	8	25	16729		PASS
+20	2	time_at	175	2	26	31		PASS
+20	3	nearest	66	25	25	5321584		PASS
+20	4	lift_projection	67	25	26	250		PASS
+21	1	first_center	123		4	423		PASS
+21	2	centred	75	3	4	423		PASS
+21	3	dual	128	5	17	10960		PASS
+21	4	time_at	128	4	16	23		PASS
+21	5	nearest	66	17	16	3665830		PASS
+21	6	lift_projection	67	16	15	147		PASS
+22	1	first_center	123		4	423		PASS
+22	2	centred	75	3	4	423		PASS
+22	3	dual	128	8	28	16729		PASS
+22	4	time_at	128	4	27	35		PASS
+22	5	nearest	66	28	27	5941895		PASS
+22	6	lift_projection	67	27	25	249		PASS
+23	1	first_center	123		2	423		PASS
+23	2	centre_grid	135	2	2	12	grid:6056/6083,columns:8548/30415,improvements:6/36	PASS
+23	3	dual	141	10	19	3445		PASS
+23	4	time_at	141	2	20	25		PASS
+23	5	nearest	66	19	15	40243		PASS
+23	6	lift_projection	67	15	7	117		PASS
+24	1	first_center	123		2	468		PASS
+24	2	dual	128	6	20	12883		PASS
+24	3	time_at	128	2	20	27		PASS
+24	4	nearest	66	20	20	4286575		PASS
+24	5	lift_projection	67	20	24	213		PASS
+25	1	first_center	123		2	423		PASS
+25	2	centre_grid	135	2	3	12	grid:6056/6083,columns:8607/30415,improvements:6/36	PASS
+25	3	dual	141	9	26	3123		PASS
+25	4	time_at	141	3	27	33		PASS
+25	5	nearest	66	26	27	54590		PASS
+25	6	lift_projection	67	27	20	238		PASS
+26	1	first_center	123		2	423		PASS
+26	2	centre_grid	135	1	3	11	grid:6083/6083,columns:11142/30415,improvements:6/36	PASS
+26	3	reduced_plane	143	4	4	349	D bits 8/1408	PASS
+26	4	centre_grid	144	4	0	14	grid:649/649,columns:1621/3245,improvements:0/36	PASS
+26	5	centre_grid	146	4	5	14	grid:4250/4250,columns:8611/21250,improvements:6/108	PASS
+26	6	dual	149	14	33	603		PASS
+26	7	time_at	149	5	37	41		PASS
+26	8	nearest	66	33	33	792		PASS
+26	9	lift_projection	67	33	41	353		PASS
+27	1	first_center	123		2	423		PASS
+27	2	centre_grid	135	1	3	11	grid:6083/6083,columns:11140/30415,improvements:6/36	PASS
+27	3	reduced_plane	143	4	4	349	D bits 8/1408	PASS
+27	4	centre_grid	144	4	0	14	grid:649/649,columns:1621/3245,improvements:0/36	PASS
+27	5	centre_grid	146	4	5	14	grid:4250/4250,columns:8611/21250,improvements:6/108	PASS
+27	6	dual	149	17	34	726		PASS
+27	7	time_at	149	5	38	41		PASS
+27	8	nearest	66	34	34	808		PASS
+27	9	lift_projection	67	34	29	299		PASS
+28	1	dual	160	9	66	99365		PASS
+28	2	time_at	160	2	67	71		PASS
+28	3	nearest	66	66	64	1407655040		PASS
+28	4	lift_projection	67	64	86	714		PASS
+29	1	dual	160	17	130	181317		PASS
+29	2	time_at	160	2	125	135		PASS
+29	3	nearest	66	130	128	2758033933		PASS
+29	4	lift_projection	67	128	124	1155		PASS
+30	1	dual	160	33	258	345221		PASS
+30	2	time_at	160	2	2	263		PASS
+30	3	nearest	66	258	258	5458802095		PASS
+30	4	lift_projection	67	258	375	2934		PASS
+31	1	dual	160	2	16	27657		PASS
+31	2	time_at	160	2	14	23		PASS
+31	3	nearest	66	16	16	352668490		PASS
+31	4	lift_projection	67	16	15	167		PASS

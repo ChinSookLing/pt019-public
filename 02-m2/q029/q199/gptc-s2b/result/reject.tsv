@@ -1,0 +1,5 @@
+entry	raw_values	error	selector_calls	status
+w6	(0, 1, 2, 3, 4, 4)	AssertionError	0	PASS expected local reject
+w6	(1, 2, 3, 4, 5, 6)	AssertionError	0	PASS expected local reject
+certify	(0, 1, 2, 3, 4, 4)	DomainError	0	PASS expected local reject
+certify	(1, 2, 3, 4, 5, 6)	DomainError	0	PASS expected local reject

@@ -1,0 +1,16 @@
+N	dim_L	initial_rank	r	A_bits	d_path=cl2(r!*A^(r-1))	cp02_status
+6	1	4	4	17	53	conditional on frozen failure guard and successful C3
+6	1	4	3	91	184	conditional on frozen failure guard and successful C3
+6	1	4	2	349	350	endpoint; success conditional
+6	2	3	3	74	150	conditional on frozen failure guard and successful C3
+6	2	3	2	288	289	endpoint; success conditional
+6	3	2	2	279	280	endpoint; success conditional
+7	1	5	5	17	73	conditional on frozen failure guard and successful C3
+7	1	5	4	97	295	conditional on frozen failure guard and successful C3
+7	1	5	3	381	764	conditional on frozen failure guard and successful C3
+7	1	5	2	1391	1392	endpoint; success conditional
+7	2	4	4	77	233	conditional on frozen failure guard and successful C3
+7	2	4	3	307	615	conditional on frozen failure guard and successful C3
+7	2	4	2	1123	1124	endpoint; success conditional
+7	3	3	3	289	581	conditional on frozen failure guard and successful C3
+7	3	3	2	1062	1063	endpoint; success conditional

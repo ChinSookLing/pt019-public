@@ -1,0 +1,14 @@
+== S natural sample kind=chain Q=2^14 seed=1 n=8
+module tmp/pt019a/02-m2/q029/q132/cl7chain_v4/dispatch7.py 8b43b6158c88bd0d599988394f62202f3aea2920b162acceb5be9c4be0b166d4
+module tmp/pt019a/02-m2/q029/q132/cl7chain_v4/plane7.py 6f9d792d68e634c9c48a4bc64dbd31316f45a1d3fef5342e4cbe4b6011034c1c
+module workspace/work/pt019/q029/q099/frozen/q058/g7.py da32a0a335ac85c0a1edcb359d5aa8f790ea88025c9e4086da124216fd2730fa
+module tmp/pt019a/02-m2/q029/q132/cl7chain_v4/g2cl7.py 9c0c4d1b6487846772f5df5936d14fdffd059c5df365e1183c36f42b7a0f58fe
+u=c128fdf52f08a8a2 max u=2^14.53 dim 3 how ZR3 | tail L=None |x|_1=None 21L=None | table polygons 0
+u=73e273bbc480e9b3 max u=2^14.74 dim 2 how LR2-SQ | tail L=421 |x|_1=27565 21L=8841 | table polygons 0
+u=b45e01a059633a81 max u=2^14.07 dim 3 how ZR3 | tail L=None |x|_1=None 21L=None | table polygons 0
+u=bf367de51485341d max u=2^14.80 dim 3 how ZR3 | tail L=None |x|_1=None 21L=None | table polygons 0
+u=4077d3aa44a600f1 max u=2^14.49 dim 3 how table | tail L=1225 |x|_1=24566 21L=25725 | table polygons 2508
+u=19a2dbb2a33a0bc4 max u=2^13.41 dim 4 how LR2-SQ | tail L=57 |x|_1=2611 21L=1197 | table polygons 0
+u=8cdcc73f26933eb0 max u=2^15.37 dim 1 how table | tail L=7492 |x|_1=23878 21L=157332 | table polygons 32582
+u=be8e88e62e2a93de max u=2^14.58 dim 3 how LR2-SQ | tail L=293 |x|_1=25387 21L=6153 | table polygons 0
+S-SUM kind=chain Q=2^14 inputs=8 tries=59 (dim,route) {(1, 'table'): 1, (2, 'LR2-SQ'): 1, (3, 'LR2-SQ'): 1, (3, 'ZR3'): 3, (3, 'table'): 1, (4, 'LR2-SQ'): 1} | max tail L 7492 | max table polygons 32582

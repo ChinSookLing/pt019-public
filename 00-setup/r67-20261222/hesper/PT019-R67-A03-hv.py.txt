@@ -1,0 +1,44 @@
+from fractions import Fraction as F
+from math import gcd, floor, ceil
+import sys
+def ok(d,a,b,L):
+    N=3*L+1
+    rows=[i*d for i in range(1,L+1)]+[a+j*d for j in range(L)]+[b+j*d for j in range(L)]
+    if any(r==0 for r in rows): return None
+    for k in range(d):
+        bad=[]
+        for v in rows:
+            # X in [1,3]: phase = v*k/d + v*X/(N d); bad if within 1/N of integer m
+            # N d * phase = N v k + v X ; bad if |N v k + v X - m N d| < d
+            lo,hi=sorted([v*1,v*3]); 
+            base=N*v*k
+            # values y = base + vX range over [base+lo, base+hi]
+            mlo=floor((base+lo-d)/(N*d)); mhi=ceil((base+hi+d)/(N*d))
+            for m in range(mlo,mhi+1):
+                # base+vX in (mNd-d, mNd+d)
+                x1=F(m*N*d-d-base,v); x2=F(m*N*d+d-base,v)
+                if x1>x2:x1,x2=x2,x1
+                bad.append((x1,x2))
+        bad.sort(); cur=F(1)
+        # find point in [1,3] not in any open interval
+        for x1,x2 in bad:
+            if x1>=cur: break   # cur is free (x1>=cur means open interval doesn't contain cur)
+            cur=max(cur,x2)
+            if cur>3: break
+        if cur<=3: return (k,cur)
+    return False
+fails=0;cnt=0
+for L in [3,4,5,6,7]:
+  for d in [1,2,3]:
+    B=6*d*(3*L+1)
+    for a in range(-d*L,B):
+      if gcd(a,d)!=1: continue
+      for b in range(a,B):
+        if gcd(b,d)!=1: continue
+        r=ok(d,a,b,L)
+        if r is None: continue
+        cnt+=1
+        if r is False:
+            fails+=1
+            if fails<10: print('FAIL',L,d,a,b)
+  print('L',L,'cnt',cnt,'fails',fails,flush=True)

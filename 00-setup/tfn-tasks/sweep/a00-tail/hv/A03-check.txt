@@ -1,0 +1,1 @@
+A03 check TAIL (15:55 +08): zip 63dcbd50, md 29a86aba; SUMS OK; replay x2 OK; Lean 4.16.0 16 decls OK; spot checks §6.1 seven, §8.3, §7 N=212 pass (1).

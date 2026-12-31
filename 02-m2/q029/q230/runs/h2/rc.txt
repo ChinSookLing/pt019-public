@@ -1,0 +1,5 @@
+q_edge rc=0 wall=147s load=0.95 0.83 0.64
+q_replay45 rc=0 wall=28s load=0.97 0.84 0.65
+c6_chain6 rc=0 wall=69s load=0.99 0.88 0.68
+c6_chain6s rc=0 wall=68s load=1.00 0.91 0.71
+DONE

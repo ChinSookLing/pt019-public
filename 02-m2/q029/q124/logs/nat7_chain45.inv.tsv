@@ -1,0 +1,263 @@
+S0b	T	aub	bound	cand	cosets	f	fired	inb	it	k	kerrows	m	minb	n	ok	okH	okI	okS	okT	okc	outb	phi0b	r	swaps	xb
+	1/2;1/2;1/2	5				q058:g7.int_kernel		3		3	3	6	1			1			1		5				
+	1/2	2				q058:m2_first.int_kernel		2		1	2	3	1			1			1		2				
+	8/26	13				q058:m2_first.int_kernel		13		1	2	3	13			1			1		9				
+13	1		17.75			q058:zrd4.lagrange		9							1			1							
+				10	4	q058:chain6.zr_readout	0								1					1			3		13
+	2/8	6				q058:m2_first.int_kernel		6		1	2	3	4			1			1		6				
+	1/2;1/2;2/4	3				q058:g7.int_kernel		2		3	3	6	1			1			1		3				
+	1/2	1				q058:m2_first.int_kernel		1		1	2	3	1			1			1		1				
+	5/24	14				q058:m2_first.int_kernel		14		1	2	3	12			1			1		12				
+17	2		22.96			q058:zrd4.lagrange		12							1			1							
+				10	4	q058:chain6.zr_readout	0								1					1			3		14
+	3/6	5				q058:m2_first.int_kernel		5		1	2	3	3			1			1		5				
+	1/2;1/2;1/2	3				q058:g7.int_kernel		2		3	3	6	1			1			1		4				
+	1/2	4				q058:m2_first.int_kernel		4		1	2	3	1			1			1		4				
+	6/26	14				q058:m2_first.int_kernel		14		1	2	3	13			1			1		8				
+14	1		18.87			q058:zrd4.lagrange		8							1			1							
+				10	4	q058:chain6.zr_readout	0								1					1			3		14
+	3/12	7				q058:m2_first.int_kernel		7		1	2	3	6			1			1		6				
+	1/2;1/2;1/2	2				q058:g7.int_kernel		2		3	3	6	1			1			1		3				
+	1/2	3				q058:m2_first.int_kernel		3		1	2	3	1			1			1		3				
+	6/24	13				q058:m2_first.int_kernel		13		1	2	3	12			1			1		8				
+16	2		21.56			q058:zrd4.lagrange		8							1			1							
+				10	4	q058:chain6.zr_readout	0								1					1			3		13
+	3/6	7				q058:m2_first.int_kernel		7		1	2	3	3			1			1		7				
+	1/2;1/2;1/2	3				q058:g7.int_kernel		1		3	3	6	1			1			1		3				
+	2/4	3				q058:m2_first.int_kernel		3		1	2	3	2			1			1		3				
+	5/24	13				q058:m2_first.int_kernel		13		1	2	3	12			1			1		11				
+11	1		15.67			q058:zrd4.lagrange		11							1			1							
+				10	4	q058:chain6.zr_readout	0								1					1			3		13
+	3/8	6				q058:m2_first.int_kernel		6		1	2	3	4			1			1		5				
+	1/2;1/2;3/4	3				q058:g7.int_kernel		2		3	3	6	1			1			1		3				
+	1/2	3				q058:m2_first.int_kernel		3		1	2	3	1			1			1		3				
+	8/24	14				q058:m2_first.int_kernel		14		1	2	3	12			1			1		8				
+12	1		16.00			q058:zrd4.lagrange		8							1			1							
+				10	4	q058:chain6.zr_readout	1								1					1			3		14
+	1/2;1/2;2/4	3				q058:g7.int_kernel		2		3	3	6	1			1			1		3				
+	1/4	2				q058:m2_first.int_kernel		2		1	2	3	2			1			1		1				
+	7/22	12				q058:m2_first.int_kernel		12		1	2	3	11			1			1		10				
+15	2		20.31			q058:zrd4.lagrange		10							1			1							
+				10	4	q058:chain6.zr_readout	0								1					1			3		12
+	2/8	5				q058:m2_first.int_kernel		5		1	2	3	4			1			1		5				
+	1/2;1/2;1/2	4				q058:g7.int_kernel		2		3	3	6	1			1			1		4				
+	1/2	2				q058:m2_first.int_kernel		2		1	2	3	1			1			1		2				
+	5/24	13				q058:m2_first.int_kernel		13		1	2	3	12			1			1		10				
+17	2		22.49			q058:zrd4.lagrange		10							1			1							
+				10	4	q058:chain6.zr_readout	0								1					1			3		13
+	2/10	7				q058:m2_first.int_kernel		7		1	2	3	5			1			1		7				
+	1/2;2/4	3				q058:g7.int_kernel		2		2	4	6	1			1			1		2				
+	1/2	2				q058:m2_first.int_kernel		2		1	3	4	1			1			1		2				
+	3/24	14				q058:m2_first.int_kernel		14		1	3	4	12			1			1		13				
+						q058:zrd4.lll			15					3	1		1					48		10	
+				17	8	q058:chain6.zr_readout	0								1					1			4		14
+	2/4	4				q058:m2_first.int_kernel		4		1	3	4	2			1			1		4				
+	2/4	4				q058:m2_first.int_kernel		4		1	2	3	2			1			1		4				
+	6/18	13				q058:m2_first.int_kernel		13		1	2	3	9			1			1		10				
+18	3		24.25			q058:zrd4.lagrange		10							1			1							
+				10	4	q058:chain6.zr_readout	0								1					1			3		13
+	5/10	6				q058:m2_first.int_kernel		6		1	2	3	5			1			1		5				
+	1/2;1/2	3				q058:g7.int_kernel		2		2	4	6	1			1			1		3				
+	1/2	3				q058:m2_first.int_kernel		3		1	3	4	1			1			1		3				
+	5/24	13				q058:m2_first.int_kernel		13		1	3	4	12			1			1		10				
+						q058:zrd4.lll			8					3	1		1					38		4	
+				17	8	q058:chain6.zr_readout	0								1					1			4		13
+	2/4	3				q058:m2_first.int_kernel		3		1	3	4	2			1			1		3				
+	3/10	6				q058:m2_first.int_kernel		6		1	2	3	5			1			1		6				
+	8/26	14				q058:m2_first.int_kernel		14		1	2	3	13			1			1		12				
+22	2		28.68			q058:zrd4.lagrange		12							1			1							
+				10	4	q058:chain6.zr_readout	0								1					1			3		14
+	3/6	5				q058:m2_first.int_kernel		5		1	2	3	3			1			1		5				
+	1/2;2/4	3				q058:g7.int_kernel		3		2	4	6	1			1			1		2				
+	2/4	2				q058:m2_first.int_kernel		2		1	3	4	2			1			1		2				
+	6/22	13				q058:m2_first.int_kernel		13		1	3	4	11			1			1		8				
+						q058:zrd4.lll			9					3	1		1					38		4	
+				17	8	q058:chain6.zr_readout	0								1					1			4		13
+	2/4	5				q058:m2_first.int_kernel		5		1	3	4	2			1			1		5				
+	1/2	3				q058:m2_first.int_kernel		3		1	2	3	1			1			1		3				
+	4/22	13				q058:m2_first.int_kernel		13		1	2	3	11			1			1		11				
+14	2		18.68			q058:zrd4.lagrange		11							1			1							
+				10	4	q058:chain6.zr_readout	0								1					1			3		13
+	2/10	6				q058:m2_first.int_kernel		6		1	2	3	5			1			1		6				
+	1/2;1/2	4				q058:g7.int_kernel		3		2	4	6	1			1			1		4				
+	2/4	4				q058:m2_first.int_kernel		4		1	3	4	2			1			1		4				
+	8/26	14				q058:m2_first.int_kernel		14		1	3	4	13			1			1		8				
+						q058:zrd4.lll			12					3	1		1					41		7	
+				17	8	q058:chain6.zr_readout	0								1					1			4		14
+	2/4	5				q058:m2_first.int_kernel		5		1	3	4	2			1			1		5				
+	1/10	8				q058:m2_first.int_kernel		8		1	2	3	5			1			1		3				
+	10/28	14				q058:m2_first.int_kernel		14		1	2	3	14			1			1		11				
+19	3		24.83			q058:zrd4.lagrange		11							1			1							
+				10	4	q058:chain6.zr_readout	0								1					1			3		14
+	3/8	7				q058:m2_first.int_kernel		7		1	2	3	4			1			1		4				
+	1/2;1/2	3				q058:g7.int_kernel		2		2	4	6	1			1			1		3				
+	1/2	3				q058:m2_first.int_kernel		3		1	3	4	1			1			1		3				
+	8/26	14				q058:m2_first.int_kernel		14		1	3	4	13			1			1		8				
+						q058:zrd4.lll			7					3	1		1					39		4	
+				17	8	q058:chain6.zr_readout	0								1					1			4		14
+	2/4	5				q058:m2_first.int_kernel		5		1	3	4	2			1			1		4				
+	2/6	6				q058:m2_first.int_kernel		6		1	2	3	3			1			1		5				
+	5/26	14				q058:m2_first.int_kernel		14		1	2	3	13			1			1		12				
+22	4		29.31			q058:zrd4.lagrange		12							1			1							
+				10	4	q058:chain6.zr_readout	0								1					1			3		14
+	4/12	7				q058:m2_first.int_kernel		7		1	2	3	6			1			1		6				
+	1/2;2/4	2				q058:g7.int_kernel		2		2	4	6	1			1			1		2				
+	1/2	1				q058:m2_first.int_kernel		1		1	3	4	1			1			1		1				
+	8/26	14				q058:m2_first.int_kernel		14		1	3	4	13			1			1		8				
+						q058:zrd4.lll			5					3	1		1					37		2	
+				17	8	q058:chain6.zr_readout	0								1					1			4		14
+	3/6	4				q058:m2_first.int_kernel		4		1	3	4	3			1			1		4				
+	2/6	4				q058:m2_first.int_kernel		4		1	2	3	3			1			1		3				
+	9/24	14				q058:m2_first.int_kernel		14		1	2	3	12			1			1		9				
+12	1		16.32			q058:zrd4.lagrange		9							1			1							
+				10	4	q058:chain6.zr_readout	1								1					1			3		14
+	1/2;1/2	3				q058:g7.int_kernel		3		2	4	6	1			1			1		3				
+	1/2	1				q058:m2_first.int_kernel		1		1	3	4	1			1			1		1				
+	5/22	14				q058:m2_first.int_kernel		14		1	3	4	11			1			1		11				
+						q058:zrd4.lll			13					3	1		1					48		8	
+				17	8	q058:chain6.zr_readout	0								1					1			4		14
+	2/4	4				q058:m2_first.int_kernel		4		1	3	4	2			1			1		4				
+	1/2	2				q058:m2_first.int_kernel		2		1	2	3	1			1			1		2				
+	3/22	14				q058:m2_first.int_kernel		14		1	2	3	11			1			1		12				
+17	2		23.40			q058:zrd4.lagrange		12							1			1							
+				10	4	q058:chain6.zr_readout	0								1					1			3		14
+	2/6	6				q058:m2_first.int_kernel		6		1	2	3	3			1			1		5				
+	1/2;2/4	2				q058:g7.int_kernel		2		2	4	6	1			1			1		2				
+	1/2	1				q058:m2_first.int_kernel		1		1	3	4	1			1			1		1				
+	5/26	14				q058:m2_first.int_kernel		14		1	3	4	13			1			1		13				
+						q058:zrd4.lll			13					3	1		1					53		9	
+				17	8	q058:chain6.zr_readout	0								1					1			4		14
+	1/2	4				q058:m2_first.int_kernel		4		1	3	4	1			1			1		4				
+	2/6	4				q058:m2_first.int_kernel		4		1	2	3	3			1			1		4				
+	6/26	14				q058:m2_first.int_kernel		14		1	2	3	13			1			1		8				
+14	1		19.00			q058:zrd4.lagrange		8							1			1							
+				10	4	q058:chain6.zr_readout	0								1					1			3		14
+	6/10	7				q058:m2_first.int_kernel		7		1	2	3	5			1			1		5				
+	1/2	1				q058:g7.int_kernel		1		1	5	6	1			1			1		1				
+	1/2	1				q058:m2_first.int_kernel		1		1	4	5	1			1			1		1				
+	5/26	14				q058:m2_first.int_kernel		14		1	4	5	13			1			1		8				
+						q058:zrd4.lll			18					4	1		1					67		10	
+				26	16	q058:chain6.zr_readout	0								1					1			5		14
+	1/2	3				q058:m2_first.int_kernel		3		1	4	5	1			1			1		3				
+	2/4	3				q058:m2_first.int_kernel		3		1	3	4	2			1			1		3				
+	6/26	14				q058:m2_first.int_kernel		14		1	3	4	13			1			1		11				
+						q058:zrd4.lll			10					3	1		1					41		6	
+				17	8	q058:chain6.zr_readout	0								1					1			4		14
+	2/6	5				q058:m2_first.int_kernel		5		1	3	4	3			1			1		5				
+	3/8	4				q058:m2_first.int_kernel		4		1	2	3	4			1			1		3				
+	7/26	14				q058:m2_first.int_kernel		14		1	2	3	13			1			1		10				
+12	1		16.70			q058:zrd4.lagrange		10							1			1							
+				10	4	q058:chain6.zr_readout	0								1					1			3		14
+	4/8	6				q058:m2_first.int_kernel		6		1	2	3	4			1			1		4				
+	1/2	2				q058:g7.int_kernel		2		1	5	6	1			1			1		2				
+	1/2	1				q058:m2_first.int_kernel		1		1	4	5	1			1			1		1				
+	5/26	14				q058:m2_first.int_kernel		14		1	4	5	13			1			1		11				
+						q058:zrd4.lll			23					4	1		1					74		13	
+				26	16	q058:chain6.zr_readout	0								1					1			5		14
+	1/2	4				q058:m2_first.int_kernel		4		1	4	5	1			1			1		4				
+	1/2	1				q058:m2_first.int_kernel		1		1	3	4	1			1			1		1				
+	5/26	14				q058:m2_first.int_kernel		14		1	3	4	13			1			1		11				
+						q058:zrd4.lll			12					3	1		1					42		7	
+				17	8	q058:chain6.zr_readout	0								1					1			4		14
+	2/4	4				q058:m2_first.int_kernel		4		1	3	4	2			1			1		3				
+	2/4	3				q058:m2_first.int_kernel		3		1	2	3	2			1			1		3				
+	9/26	14				q058:m2_first.int_kernel		14		1	2	3	13			1			1		10				
+19	2		24.87			q058:zrd4.lagrange		10							1			1							
+				10	4	q058:chain6.zr_readout	0								1					1			3		14
+	4/10	7				q058:m2_first.int_kernel		7		1	2	3	5			1			1		5				
+	1/2	1				q058:g7.int_kernel		1		1	5	6	1			1			1		1				
+	1/2	1				q058:m2_first.int_kernel		1		1	4	5	1			1			1		1				
+	4/26	13				q058:m2_first.int_kernel		13		1	4	5	13			1			1		10				
+						q058:zrd4.lll			20					4	1		1					73		11	
+				26	16	q058:chain6.zr_readout	0								1					1			5		13
+	1/2	3				q058:m2_first.int_kernel		3		1	4	5	1			1			1		3				
+	2/4	3				q058:m2_first.int_kernel		3		1	3	4	2			1			1		3				
+	4/26	13				q058:m2_first.int_kernel		13		1	3	4	13			1			1		10				
+						q058:zrd4.lll			9					3	1		1					42		5	
+				17	8	q058:chain6.zr_readout	0								1					1			4		13
+	2/4	4				q058:m2_first.int_kernel		4		1	3	4	2			1			1		4				
+	3/4	6				q058:m2_first.int_kernel		6		1	2	3	2			1			1		5				
+	8/22	13				q058:m2_first.int_kernel		13		1	2	3	11			1			1		10				
+18	3		24.32			q058:zrd4.lagrange		10							1			1							
+				10	4	q058:chain6.zr_readout	0								1					1			3		13
+	5/12	6				q058:m2_first.int_kernel		6		1	2	3	6			1			1		4				
+	1/2	1				q058:g7.int_kernel		1		1	5	6	1			1			1		1				
+	1/2	1				q058:m2_first.int_kernel		1		1	4	5	1			1			1		1				
+	5/26	14				q058:m2_first.int_kernel		14		1	4	5	13			1			1		12				
+						q058:zrd4.lll			17					4	1		1					72		8	
+				26	16	q058:chain6.zr_readout	0								1					1			5		14
+	1/2	3				q058:m2_first.int_kernel		3		1	4	5	1			1			1		3				
+	2/6	4				q058:m2_first.int_kernel		4		1	3	4	3			1			1		3				
+	7/26	14				q058:m2_first.int_kernel		14		1	3	4	13			1			1		8				
+						q058:zrd4.lll			6					3	1		1					35		3	
+				17	8	q058:chain6.zr_readout	0								1					1			4		14
+	4/6	4				q058:m2_first.int_kernel		4		1	3	4	3			1			1		4				
+	1/2	7				q058:m2_first.int_kernel		7		1	2	3	1			1			1		7				
+	6/22	14				q058:m2_first.int_kernel		14		1	2	3	11			1			1		13				
+23	3		30.27			q058:zrd4.lagrange		13							1			1							
+				10	4	q058:chain6.zr_readout	0								1					1			3		14
+	5/14	7				q058:m2_first.int_kernel		7		1	2	3	7			1			1		6				
+	1/2	1				q058:g7.int_kernel		1		1	5	6	1			1			1		1				
+	1/2	1				q058:m2_first.int_kernel		1		1	4	5	1			1			1		1				
+	7/26	14				q058:m2_first.int_kernel		14		1	4	5	13			1			1		8				
+						q058:zrd4.lll			18					4	1		1					68		9	
+				26	16	q058:chain6.zr_readout	0								1					1			5		14
+	1/2	3				q058:m2_first.int_kernel		3		1	4	5	1			1			1		3				
+	1/2	1				q058:m2_first.int_kernel		1		1	3	4	1			1			1		1				
+	5/26	14				q058:m2_first.int_kernel		14		1	3	4	13			1			1		11				
+						q058:zrd4.lll			9					3	1		1					47		5	
+				17	8	q058:chain6.zr_readout	0								1					1			4		14
+	3/4	4				q058:m2_first.int_kernel		4		1	3	4	2			1			1		4				
+	2/6	3				q058:m2_first.int_kernel		3		1	2	3	3			1			1		3				
+	5/24	13				q058:m2_first.int_kernel		13		1	2	3	12			1			1		13				
+21	3		27.87			q058:zrd4.lagrange		13							1			1							
+				10	4	q058:chain6.zr_readout	0								1					1			3		13
+	2/10	7				q058:m2_first.int_kernel		7		1	2	3	5			1			1		6				
+	1/2	1				q058:g7.int_kernel		1		1	5	6	1			1			1		1				
+	1/2	1				q058:m2_first.int_kernel		1		1	4	5	1			1			1		1				
+	5/26	14				q058:m2_first.int_kernel		14		1	4	5	13			1			1		10				
+						q058:zrd4.lll			17					4	1		1					71		9	
+				26	16	q058:chain6.zr_readout	0								1					1			5		14
+	2/4	3				q058:m2_first.int_kernel		3		1	4	5	2			1			1		3				
+	1/2	3				q058:m2_first.int_kernel		3		1	3	4	1			1			1		3				
+	4/26	14				q058:m2_first.int_kernel		14		1	3	4	13			1			1		14				
+						q058:zrd4.lll			11					3	1		1					54		7	
+				17	8	q058:chain6.zr_readout	0								1					1			4		14
+	2/6	4				q058:m2_first.int_kernel		4		1	3	4	3			1			1		4				
+	3/4	5				q058:m2_first.int_kernel		5		1	2	3	2			1			1		5				
+	4/24	13				q058:m2_first.int_kernel		13		1	2	3	12			1			1		14				
+23	3		30.66			q058:zrd4.lagrange		14							1			1							
+				10	4	q058:chain6.zr_readout	0								1					1			3		13
+	2/4	7				q058:m2_first.int_kernel		7		1	2	3	2			1			1		6				
+	1/2	1				q058:g7.int_kernel		1		1	5	6	1			1			1		1				
+	1/2	1				q058:m2_first.int_kernel		1		1	4	5	1			1			1		1				
+	4/26	14				q058:m2_first.int_kernel		14		1	4	5	13			1			1		11				
+						q058:zrd4.lll			17					4	1		1					75		9	
+				26	16	q058:chain6.zr_readout	0								1					1			5		14
+	1/2	4				q058:m2_first.int_kernel		4		1	4	5	1			1			1		4				
+	1/2	4				q058:m2_first.int_kernel		4		1	3	4	1			1			1		4				
+	5/26	14				q058:m2_first.int_kernel		14		1	3	4	13			1			1		10				
+						q058:zrd4.lll			11					3	1		1					46		7	
+				17	8	q058:chain6.zr_readout	0								1					1			4		14
+	3/6	4				q058:m2_first.int_kernel		4		1	3	4	3			1			1		3				
+	4/10	6				q058:m2_first.int_kernel		6		1	2	3	5			1			1		6				
+	6/24	13				q058:m2_first.int_kernel		13		1	2	3	12			1			1		12				
+21	4		27.26			q058:zrd4.lagrange		12							1			1							
+				10	4	q058:chain6.zr_readout	0								1					1			3		13
+	4/12	7				q058:m2_first.int_kernel		7		1	2	3	6			1			1		6				
+	1/2	1				q058:g7.int_kernel		1		1	5	6	1			1			1		1				
+	1/2	1				q058:m2_first.int_kernel		1		1	4	5	1			1			1		1				
+	6/26	14				q058:m2_first.int_kernel		14		1	4	5	13			1			1		12				
+						q058:zrd4.lll			18					4	1		1					75		10	
+				26	16	q058:chain6.zr_readout	0								1					1			5		14
+	2/4	3				q058:m2_first.int_kernel		3		1	4	5	2			1			1		3				
+	1/2	2				q058:m2_first.int_kernel		2		1	3	4	1			1			1		2				
+	6/26	14				q058:m2_first.int_kernel		14		1	3	4	13			1			1		8				
+						q058:zrd4.lll			5					3	1		1					38		2	
+				17	8	q058:chain6.zr_readout	0								1					1			4		14
+	2/4	5				q058:m2_first.int_kernel		5		1	3	4	2			1			1		4				
+	2/4	4				q058:m2_first.int_kernel		4		1	2	3	2			1			1		4				
+	3/10	14				q058:m2_first.int_kernel		14		1	2	3	5			1			1		14				
+26	4		33.96			q058:zrd4.lagrange		14							1			1							
+				10	4	q058:chain6.zr_readout	0								1					1			3		14
+	5/8	5				q058:m2_first.int_kernel		5		1	2	3	4			1			1		4				

@@ -1,0 +1,8 @@
+1768 [('boundary', 860), ('multiple', 28), ('odd', 388), ('oneodd', 492)]
+16362 [('diagonal', 15), ('long', 12742), ('pair', 3605)]
+1 [('diagonal', 1)]
+1500 [('boundary', 59), ('long', 1296), ('odd', 22), ('oneodd', 60), ('pair', 63)]
+triple PASS
+335238 481890304
+regression ('boundary', [Fraction(3, 4), Fraction(1, 2), Fraction(3, 4)])
+sharp ('boundary', [Fraction(1, 4), Fraction(1, 2), Fraction(3, 4), Fraction(1, 2), Fraction(1, 2), Fraction(1, 2), Fraction(1, 2)])

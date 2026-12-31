@@ -1,0 +1,229 @@
+ordinal	site_id	file_line	function	primitive	expression	status
+33	CL7v4:cl7bind:59:8-59:25:1	cl7bind.py:59	nrm	-	x - math.floor(x)	NEXT_CHECKPOINT
+34	CL7v4:cl7bind:59:12-59:25:1	cl7bind.py:59	nrm	call:math.floor	math.floor(x)	NEXT_CHECKPOINT
+35	CL7v4:cl7bind:59:34-59:47:1	cl7bind.py:59	nrm	call:min	min(x, 1 - x)	NEXT_CHECKPOINT
+36	CL7v4:cl7bind:59:41-59:46:1	cl7bind.py:59	nrm	-	1 - x	NEXT_CHECKPOINT
+39	CL7v4:cl7bind:63:65-63:74:1	cl7bind.py:63	a49_w6	compare:Gt	S2[0] > 0	NEXT_CHECKPOINT
+40	CL7v4:cl7bind:63:83-63:100:1	cl7bind.py:63	a49_w6	compare:Lt	S2[k] < S2[k + 1]	NEXT_CHECKPOINT
+41	CL7v4:cl7bind:63:94-63:99:1	cl7bind.py:63	a49_w6	+	k + 1	NEXT_CHECKPOINT
+42	CL7v4:cl7bind:64:16-64:29:1	cl7bind.py:64	a49_w6	call:math.gcd	math.gcd(*S2)	NEXT_CHECKPOINT
+43	CL7v4:cl7bind:64:16-64:34:1	cl7bind.py:64	a49_w6	compare:Eq	math.gcd(*S2) == 1	NEXT_CHECKPOINT
+56	CL7v4:cl7bind:68:38-68:40:1	cl7bind.py:68	a49_w6	unary -	-1	NEXT_CHECKPOINT
+59	CL7v4:cl7bind:74:11-74:17:1	cl7bind.py:74	w6_time	compare:Eq	v == 0	NEXT_CHECKPOINT
+64	CL7v4:cl7bind:76:19-76:25:1	cl7bind.py:76	w6_time	call:abs	abs(v)	NEXT_CHECKPOINT
+72	CL7v4:cl7bind:81:20-81:34:1	cl7bind.py:81	w6_time	call:math.gcd	math.gcd(g, s)	NEXT_CHECKPOINT
+73	CL7v4:cl7bind:82:10-82:16:1	cl7bind.py:82	w6_time	//	s // g	NEXT_CHECKPOINT
+78	CL7v4:cl7bind:87:7-87:17:1	cl7bind.py:87	w6_time	compare:Lt	len(S) < 5	NEXT_CHECKPOINT
+80	CL7v4:cl7bind:87:28-87:34:1	cl7bind.py:87	w6_time	//	s // g	NEXT_CHECKPOINT
+83	CL7v4:cl7bind:88:7-88:12:1	cl7bind.py:88	w6_time	compare:Gt	g > 1	NEXT_CHECKPOINT
+87	CL7v4:cl7bind:90:15-90:48:1	cl7bind.py:90	w6_time	*	6 * min(a * x % D, D - a * x % D)	NEXT_CHECKPOINT
+88	CL7v4:cl7bind:90:15-90:53:1	cl7bind.py:90	w6_time	compare:GtE	6 * min(a * x % D, D - a * x % D) >= D	NEXT_CHECKPOINT
+89	CL7v4:cl7bind:90:19-90:48:1	cl7bind.py:90	w6_time	call:min	min(a * x % D, D - a * x % D)	NEXT_CHECKPOINT
+90	CL7v4:cl7bind:90:23-90:28:1	cl7bind.py:90	w6_time	*	a * x	NEXT_CHECKPOINT
+91	CL7v4:cl7bind:90:23-90:32:1	cl7bind.py:90	w6_time	%	a * x % D	NEXT_CHECKPOINT
+92	CL7v4:cl7bind:90:34-90:47:1	cl7bind.py:90	w6_time	-	D - a * x % D	NEXT_CHECKPOINT
+93	CL7v4:cl7bind:90:38-90:43:1	cl7bind.py:90	w6_time	*	a * x	NEXT_CHECKPOINT
+94	CL7v4:cl7bind:90:38-90:47:1	cl7bind.py:90	w6_time	%	a * x % D	NEXT_CHECKPOINT
+95	CL7v4:cl7bind:91:8-91:19:1	cl7bind.py:91	w6_time	call:F	F(a, D * g)	NEXT_CHECKPOINT
+96	CL7v4:cl7bind:91:13-91:18:1	cl7bind.py:91	w6_time	*	D * g	NEXT_CHECKPOINT
+97	CL7v4:cl7bind:92:15-92:25:1	cl7bind.py:92	w6_time	call:nrm	nrm(t * v)	NEXT_CHECKPOINT
+98	CL7v4:cl7bind:92:15-92:36:1	cl7bind.py:92	w6_time	compare:GtE	nrm(t * v) >= F(1, 6)	NEXT_CHECKPOINT
+99	CL7v4:cl7bind:92:19-92:24:1	cl7bind.py:92	w6_time	*	t * v	NEXT_CHECKPOINT
+100	CL7v4:cl7bind:92:29-92:36:1	cl7bind.py:92	w6_time	call:F	F(1, 6)	NEXT_CHECKPOINT
+103	CL7v4:d4cl7:22:8-22:20:1	d4cl7.py:22	nrm	-	x - floor(x)	NEXT_CHECKPOINT
+104	CL7v4:d4cl7:22:12-22:20:1	d4cl7.py:22	nrm	call:floor	floor(x)	NEXT_CHECKPOINT
+105	CL7v4:d4cl7:22:29-22:42:1	d4cl7.py:22	nrm	call:min	min(x, 1 - x)	NEXT_CHECKPOINT
+106	CL7v4:d4cl7:22:36-22:41:1	d4cl7.py:22	nrm	-	1 - x	NEXT_CHECKPOINT
+107	CL7v4:d4cl7:28:8-28:27:1	d4cl7.py:28	witness	call:P7.r7_read	P7.r7_read(A, x, u)	NEXT_CHECKPOINT
+109	CL7v4:d4cl7:32:11-32:22:1	d4cl7.py:32	witness	call:ok	ok(u, a, D)	NEXT_CHECKPOINT
+110	CL7v4:d4cl7:41:19-41:36:1	d4cl7.py:41	sgn	-	(x > 0) - (x < 0)	NEXT_CHECKPOINT
+111	CL7v4:d4cl7:41:20-41:25:1	d4cl7.py:41	sgn	compare:Gt	x > 0	NEXT_CHECKPOINT
+112	CL7v4:d4cl7:41:30-41:35:1	d4cl7.py:41	sgn	compare:Lt	x < 0	NEXT_CHECKPOINT
+113	CL7v4:d4cl7:43:9-43:15:1	d4cl7.py:43	lr2sq	call:abs	abs(s)	NEXT_CHECKPOINT
+114	CL7v4:d4cl7:43:9-43:24:1	d4cl7.py:43	lr2sq	+	abs(s) + abs(p)	NEXT_CHECKPOINT
+115	CL7v4:d4cl7:43:18-43:24:1	d4cl7.py:43	lr2sq	call:abs	abs(p)	NEXT_CHECKPOINT
+116	CL7v4:d4cl7:43:31-43:43:1	d4cl7.py:43	lr2sq	*	p * theta[0]	NEXT_CHECKPOINT
+117	CL7v4:d4cl7:43:31-43:58:1	d4cl7.py:43	lr2sq	-	p * theta[0] - s * theta[1]	NEXT_CHECKPOINT
+118	CL7v4:d4cl7:43:46-43:58:1	d4cl7.py:43	lr2sq	*	s * theta[1]	NEXT_CHECKPOINT
+119	CL7v4:d4cl7:43:64-43:83:1	d4cl7.py:43	lr2sq	call:ceil	ceil(f0 - rho * L1)	NEXT_CHECKPOINT
+120	CL7v4:d4cl7:43:69-43:82:1	d4cl7.py:43	lr2sq	-	f0 - rho * L1	NEXT_CHECKPOINT
+121	CL7v4:d4cl7:43:74-43:82:1	d4cl7.py:43	lr2sq	*	rho * L1	NEXT_CHECKPOINT
+122	CL7v4:d4cl7:43:92-43:110:1	d4cl7.py:43	lr2sq	compare:LtE	k <= f0 + rho * L1	NEXT_CHECKPOINT
+123	CL7v4:d4cl7:43:97-43:110:1	d4cl7.py:43	lr2sq	+	f0 + rho * L1	NEXT_CHECKPOINT
+124	CL7v4:d4cl7:43:102-43:110:1	d4cl7.py:43	lr2sq	*	rho * L1	NEXT_CHECKPOINT
+125	CL7v4:d4cl7:44:10-44:23:1	d4cl7.py:44	lr2sq	/	(k - f0) / L1	NEXT_CHECKPOINT
+126	CL7v4:d4cl7:44:11-44:17:1	d4cl7.py:44	lr2sq	-	k - f0	NEXT_CHECKPOINT
+127	CL7v4:d4cl7:44:31-44:54:1	d4cl7.py:44	lr2sq	+	theta[0] + tau * sgn(p)	NEXT_CHECKPOINT
+128	CL7v4:d4cl7:44:42-44:54:1	d4cl7.py:44	lr2sq	*	tau * sgn(p)	NEXT_CHECKPOINT
+129	CL7v4:d4cl7:44:48-44:54:1	d4cl7.py:44	lr2sq	call:sgn	sgn(p)	NEXT_CHECKPOINT
+130	CL7v4:d4cl7:44:56-44:79:1	d4cl7.py:44	lr2sq	-	theta[1] - tau * sgn(s)	NEXT_CHECKPOINT
+131	CL7v4:d4cl7:44:67-44:79:1	d4cl7.py:44	lr2sq	*	tau * sgn(s)	NEXT_CHECKPOINT
+132	CL7v4:d4cl7:44:73-44:79:1	d4cl7.py:44	lr2sq	call:sgn	sgn(s)	NEXT_CHECKPOINT
+133	CL7v4:d4cl7:45:7-45:13:1	d4cl7.py:45	lr2sq	compare:NotEq	s != 0	NEXT_CHECKPOINT
+134	CL7v4:d4cl7:46:12-46:18:1	d4cl7.py:46	lr2sq	call:abs	abs(s)	NEXT_CHECKPOINT
+135	CL7v4:d4cl7:46:29-46:35:1	d4cl7.py:46	lr2sq	compare:Eq	S == 1	NEXT_CHECKPOINT
+136	CL7v4:d4cl7:46:41-46:71:1	d4cl7.py:46	lr2sq	%	((-k) * pow(p % S, -1, S)) % S	NEXT_CHECKPOINT
+137	CL7v4:d4cl7:46:42-46:66:1	d4cl7.py:46	lr2sq	*	(-k) * pow(p % S, -1, S)	NEXT_CHECKPOINT
+138	CL7v4:d4cl7:46:43-46:45:1	d4cl7.py:46	lr2sq	unary -	-k	NEXT_CHECKPOINT
+140	CL7v4:d4cl7:46:53-46:58:1	d4cl7.py:46	lr2sq	%	p % S	NEXT_CHECKPOINT
+141	CL7v4:d4cl7:46:60-46:62:1	d4cl7.py:46	lr2sq	unary -	-1	NEXT_CHECKPOINT
+142	CL7v4:d4cl7:46:77-46:92:1	d4cl7.py:46	lr2sq	/	(th[0] + m) / s	NEXT_CHECKPOINT
+143	CL7v4:d4cl7:46:78-46:87:1	d4cl7.py:46	lr2sq	+	th[0] + m	NEXT_CHECKPOINT
+145	CL7v4:d4cl7:49:11-49:23:1	d4cl7.py:49	lr2sq	-	t - floor(t)	NEXT_CHECKPOINT
+146	CL7v4:d4cl7:49:15-49:23:1	d4cl7.py:49	lr2sq	call:floor	floor(t)	NEXT_CHECKPOINT
+226	CL7v4:g2cl7:31:8-31:20:1	g2cl7.py:31	nrm	-	x - floor(x)	NEXT_CHECKPOINT
+227	CL7v4:g2cl7:31:12-31:20:1	g2cl7.py:31	nrm	call:floor	floor(x)	NEXT_CHECKPOINT
+228	CL7v4:g2cl7:31:29-31:42:1	g2cl7.py:31	nrm	call:min	min(x, 1 - x)	NEXT_CHECKPOINT
+229	CL7v4:g2cl7:31:36-31:41:1	g2cl7.py:31	nrm	-	1 - x	NEXT_CHECKPOINT
+231	CL7v4:g2cl7:36:19-36:25:1	g2cl7.py:36	w6	call:abs	abs(v)	NEXT_CHECKPOINT
+232	CL7v4:g2cl7:36:56-36:64:1	g2cl7.py:36	w6	compare:Gt	S[0] > 0	NEXT_CHECKPOINT
+234	CL7v4:g2cl7:38:20-38:29:1	g2cl7.py:38	w6	call:gcd	gcd(g, s)	NEXT_CHECKPOINT
+235	CL7v4:g2cl7:39:10-39:16:1	g2cl7.py:39	w6	//	s // g	NEXT_CHECKPOINT
+237	CL7v4:g2cl7:41:11-41:22:1	g2cl7.py:41	w6	compare:NotIn	c not in S2	NEXT_CHECKPOINT
+238	CL7v4:g2cl7:42:8-42:14:1	g2cl7.py:42	w6	+	c += 1	NEXT_CHECKPOINT
+241	CL7v4:g2cl7:45:15-45:48:1	g2cl7.py:45	w6	*	6 * min(a * s % D, D - a * s % D)	NEXT_CHECKPOINT
+242	CL7v4:g2cl7:45:15-45:53:1	g2cl7.py:45	w6	compare:GtE	6 * min(a * s % D, D - a * s % D) >= D	NEXT_CHECKPOINT
+243	CL7v4:g2cl7:45:19-45:48:1	g2cl7.py:45	w6	call:min	min(a * s % D, D - a * s % D)	NEXT_CHECKPOINT
+244	CL7v4:g2cl7:45:23-45:28:1	g2cl7.py:45	w6	*	a * s	NEXT_CHECKPOINT
+245	CL7v4:g2cl7:45:23-45:32:1	g2cl7.py:45	w6	%	a * s % D	NEXT_CHECKPOINT
+246	CL7v4:g2cl7:45:34-45:47:1	g2cl7.py:45	w6	-	D - a * s % D	NEXT_CHECKPOINT
+247	CL7v4:g2cl7:45:38-45:43:1	g2cl7.py:45	w6	*	a * s	NEXT_CHECKPOINT
+248	CL7v4:g2cl7:45:38-45:47:1	g2cl7.py:45	w6	%	a * s % D	NEXT_CHECKPOINT
+249	CL7v4:g2cl7:46:8-46:19:1	g2cl7.py:46	w6	call:F	F(a, D * g)	NEXT_CHECKPOINT
+250	CL7v4:g2cl7:46:13-46:18:1	g2cl7.py:46	w6	*	D * g	NEXT_CHECKPOINT
+251	CL7v4:g2cl7:47:15-47:25:1	g2cl7.py:47	w6	call:nrm	nrm(t * v)	NEXT_CHECKPOINT
+252	CL7v4:g2cl7:47:15-47:36:1	g2cl7.py:47	w6	compare:GtE	nrm(t * v) >= F(1, 6)	NEXT_CHECKPOINT
+253	CL7v4:g2cl7:47:19-47:24:1	g2cl7.py:47	w6	*	t * v	NEXT_CHECKPOINT
+254	CL7v4:g2cl7:47:29-47:36:1	g2cl7.py:47	w6	call:F	F(1, 6)	NEXT_CHECKPOINT
+257	CL7v4:g2cl7:56:16-56:35:1	g2cl7.py:56	umn_r7.coords	*	A[i][c1] * A[j][c2]	NEXT_CHECKPOINT
+258	CL7v4:g2cl7:56:16-56:57:1	g2cl7.py:56	umn_r7.coords	-	A[i][c1] * A[j][c2] - A[i][c2] * A[j][c1]	NEXT_CHECKPOINT
+259	CL7v4:g2cl7:56:38-56:57:1	g2cl7.py:56	umn_r7.coords	*	A[i][c2] * A[j][c1]	NEXT_CHECKPOINT
+260	CL7v4:g2cl7:57:26-57:67:1	g2cl7.py:57	umn_r7.coords	call:F	F(l[c1] * A[j][c2] - l[c2] * A[j][c1], D)	NEXT_CHECKPOINT
+261	CL7v4:g2cl7:57:28-57:44:1	g2cl7.py:57	umn_r7.coords	*	l[c1] * A[j][c2]	NEXT_CHECKPOINT
+262	CL7v4:g2cl7:57:28-57:63:1	g2cl7.py:57	umn_r7.coords	-	l[c1] * A[j][c2] - l[c2] * A[j][c1]	NEXT_CHECKPOINT
+263	CL7v4:g2cl7:57:47-57:63:1	g2cl7.py:57	umn_r7.coords	*	l[c2] * A[j][c1]	NEXT_CHECKPOINT
+264	CL7v4:g2cl7:57:69-57:110:1	g2cl7.py:57	umn_r7.coords	call:F	F(A[i][c1] * l[c2] - A[i][c2] * l[c1], D)	NEXT_CHECKPOINT
+265	CL7v4:g2cl7:57:71-57:87:1	g2cl7.py:57	umn_r7.coords	*	A[i][c1] * l[c2]	NEXT_CHECKPOINT
+266	CL7v4:g2cl7:57:71-57:106:1	g2cl7.py:57	umn_r7.coords	-	A[i][c1] * l[c2] - A[i][c2] * l[c1]	NEXT_CHECKPOINT
+267	CL7v4:g2cl7:57:90-57:106:1	g2cl7.py:57	umn_r7.coords	*	A[i][c2] * l[c1]	NEXT_CHECKPOINT
+268	CL7v4:g2cl7:60:15-60:27:1	g2cl7.py:60	umn_r7	call:coords	coords(A[k])	NEXT_CHECKPOINT
+269	CL7v4:g2cl7:60:39-60:44:1	g2cl7.py:60	umn_r7	compare:Gt	b > 0	NEXT_CHECKPOINT
+270	CL7v4:g2cl7:60:49-60:55:1	g2cl7.py:60	umn_r7	compare:Eq	b == 0	NEXT_CHECKPOINT
+271	CL7v4:g2cl7:60:60-60:65:1	g2cl7.py:60	umn_r7	compare:Gt	a > 0	NEXT_CHECKPOINT
+272	CL7v4:g2cl7:60:73-60:75:1	g2cl7.py:60	umn_r7	unary -	-1	NEXT_CHECKPOINT
+275	CL7v4:g2cl7:61:38-61:43:1	g2cl7.py:61	umn_r7	*	s * b	NEXT_CHECKPOINT
+277	CL7v4:g2cl7:61:52-61:57:1	g2cl7.py:61	umn_r7	*	s * a	NEXT_CHECKPOINT
+278	CL7v4:g2cl7:61:68-61:73:1	g2cl7.py:61	umn_r7	*	s * a	NEXT_CHECKPOINT
+279	CL7v4:g2cl7:61:75-61:80:1	g2cl7.py:61	umn_r7	*	s * b	NEXT_CHECKPOINT
+281	CL7v4:g2cl7:64:24-64:47:1	g2cl7.py:64	umn_r7	*	lines[-1][3][0] * ab[1]	NEXT_CHECKPOINT
+282	CL7v4:g2cl7:64:24-64:73:1	g2cl7.py:64	umn_r7	-	lines[-1][3][0] * ab[1] - lines[-1][3][1] * ab[0]	NEXT_CHECKPOINT
+283	CL7v4:g2cl7:64:24-64:78:1	g2cl7.py:64	umn_r7	compare:NotEq	lines[-1][3][0] * ab[1] - lines[-1][3][1] * ab[0] != 0	NEXT_CHECKPOINT
+284	CL7v4:g2cl7:64:30-64:32:1	g2cl7.py:64	umn_r7	unary -	-1	NEXT_CHECKPOINT
+285	CL7v4:g2cl7:64:50-64:73:1	g2cl7.py:64	umn_r7	*	lines[-1][3][1] * ab[0]	NEXT_CHECKPOINT
+286	CL7v4:g2cl7:64:56-64:58:1	g2cl7.py:64	umn_r7	unary -	-1	NEXT_CHECKPOINT
+287	CL7v4:g2cl7:66:9-66:22:1	g2cl7.py:66	umn_r7	*	s1 * A[k1][c]	NEXT_CHECKPOINT
+288	CL7v4:g2cl7:66:9-66:38:1	g2cl7.py:66	umn_r7	+	s1 * A[k1][c] + s2 * A[k2][c]	NEXT_CHECKPOINT
+289	CL7v4:g2cl7:66:25-66:38:1	g2cl7.py:66	umn_r7	*	s2 * A[k2][c]	NEXT_CHECKPOINT
+292	CL7v4:g2cl7:69:24-69:38:1	g2cl7.py:69	umn_r7	*	ROWS * (r - 2)	NEXT_CHECKPOINT
+293	CL7v4:g2cl7:69:24-69:42:1	g2cl7.py:69	umn_r7	+	ROWS * (r - 2) + 1	NEXT_CHECKPOINT
+294	CL7v4:g2cl7:69:32-69:37:1	g2cl7.py:69	umn_r7	-	r - 2	NEXT_CHECKPOINT
+295	CL7v4:g2cl7:70:13-70:59:1	g2cl7.py:70	umn_r7	call:sum	sum(tau ** q * E[q][c] for q in range(len(E)))	NEXT_CHECKPOINT
+296	CL7v4:g2cl7:70:17-70:25:1	g2cl7.py:70	umn_r7	**	tau ** q	NEXT_CHECKPOINT
+297	CL7v4:g2cl7:70:17-70:35:1	g2cl7.py:70	umn_r7	*	tau ** q * E[q][c]	NEXT_CHECKPOINT
+298	CL7v4:g2cl7:71:15-71:27:1	g2cl7.py:71	umn_r7	call:dot	dot(A[k], w)	NEXT_CHECKPOINT
+299	CL7v4:g2cl7:71:15-71:32:1	g2cl7.py:71	umn_r7	compare:NotEq	dot(A[k], w) != 0	NEXT_CHECKPOINT
+300	CL7v4:g2cl7:73:19-73:41:1	g2cl7.py:73	umn_r7	call:max	max(STATS['tau'], tau)	NEXT_CHECKPOINT
+301	CL7v4:g2cl7:74:9-74:21:1	g2cl7.py:74	umn_r7	call:dot	dot(A[k], w)	NEXT_CHECKPOINT
+302	CL7v4:g2cl7:74:52-74:62:1	g2cl7.py:74	umn_r7	call:abs	abs(v[k1])	NEXT_CHECKPOINT
+303	CL7v4:g2cl7:74:52-74:76:1	g2cl7.py:74	umn_r7	compare:Eq	abs(v[k1]) == abs(v[k2])	NEXT_CHECKPOINT
+304	CL7v4:g2cl7:74:66-74:76:1	g2cl7.py:74	umn_r7	call:abs	abs(v[k2])	NEXT_CHECKPOINT
+307	CL7v4:g2cl7:75:21-75:26:1	g2cl7.py:75	umn_r7	*	t * c	NEXT_CHECKPOINT
+308	CL7v4:g2cl7:76:8-76:53:1	g2cl7.py:76	umn_r7	call:max	max(sum(map(abs, A[k])) for k in range(ROWS))	NEXT_CHECKPOINT
+309	CL7v4:g2cl7:76:12-76:31:1	g2cl7.py:76	umn_r7	call:sum	sum(map(abs, A[k]))	NEXT_CHECKPOINT
+310	CL7v4:g2cl7:76:61-76:73:1	g2cl7.py:76	umn_r7	call:F	F(1, 42 * L)	NEXT_CHECKPOINT
+311	CL7v4:g2cl7:76:66-76:72:1	g2cl7.py:76	umn_r7	*	42 * L	NEXT_CHECKPOINT
+312	CL7v4:g2cl7:77:15-77:40:1	g2cl7.py:77	umn_r7	*	rho * sum(map(abs, A[k]))	NEXT_CHECKPOINT
+313	CL7v4:g2cl7:77:15-77:72:1	g2cl7.py:77	umn_r7	compare:LtE	rho * sum(map(abs, A[k])) <= nrm(dot(A[k], th)) - F(1, 7)	NEXT_CHECKPOINT
+314	CL7v4:g2cl7:77:21-77:40:1	g2cl7.py:77	umn_r7	call:sum	sum(map(abs, A[k]))	NEXT_CHECKPOINT
+315	CL7v4:g2cl7:77:44-77:62:1	g2cl7.py:77	umn_r7	call:nrm	nrm(dot(A[k], th))	NEXT_CHECKPOINT
+316	CL7v4:g2cl7:77:44-77:72:1	g2cl7.py:77	umn_r7	-	nrm(dot(A[k], th)) - F(1, 7)	NEXT_CHECKPOINT
+317	CL7v4:g2cl7:77:48-77:61:1	g2cl7.py:77	umn_r7	call:dot	dot(A[k], th)	NEXT_CHECKPOINT
+318	CL7v4:g2cl7:77:65-77:72:1	g2cl7.py:77	umn_r7	call:F	F(1, 7)	NEXT_CHECKPOINT
+320	CL7v4:g2cl7:81:39-81:50:1	g2cl7.py:81	rel_basis	compare:Eq	len(x) == 5	NEXT_CHECKPOINT
+322	CL7v4:g2cl7:84:8-84:14:1	g2cl7.py:84	fail_bound	call:n2	n2(b1)	NEXT_CHECKPOINT
+323	CL7v4:g2cl7:85:7-85:13:1	g2cl7.py:85	fail_bound	compare:Eq	r == 5	NEXT_CHECKPOINT
+324	CL7v4:g2cl7:86:9-86:15:1	g2cl7.py:86	fail_bound	compare:Eq	r == 4	NEXT_CHECKPOINT
+329	CL7v4:g2cl7:96:10-96:16:1	g2cl7.py:96	chain_zr	compare:GtE	r >= 3	NEXT_CHECKPOINT
+342	CL7v4:g2cl7:109:15-109:21:1	g2cl7.py:109	chain_zr	compare:Eq	g == 1	NEXT_CHECKPOINT
+343	CL7v4:g2cl7:109:26-109:36:1	g2cl7.py:109	chain_zr	call:dot	dot(b1, x)	NEXT_CHECKPOINT
+344	CL7v4:g2cl7:109:26-109:41:1	g2cl7.py:109	chain_zr	compare:Eq	dot(b1, x) == 0	NEXT_CHECKPOINT
+346	CL7v4:g2cl7:110:65-110:70:1	g2cl7.py:110	chain_zr	-	r - 1	NEXT_CHECKPOINT
+347	CL7v4:g2cl7:111:14-111:57:1	g2cl7.py:111	chain_zr	call:sum	sum(A[row][i] * Bm[i][q] for i in range(r))	NEXT_CHECKPOINT
+348	CL7v4:g2cl7:111:18-111:38:1	g2cl7.py:111	chain_zr	*	A[row][i] * Bm[i][q]	NEXT_CHECKPOINT
+349	CL7v4:g2cl7:111:73-111:78:1	g2cl7.py:111	chain_zr	-	r - 1	NEXT_CHECKPOINT
+351	CL7v4:g2cl7:112:28-112:34:1	g2cl7.py:112	chain_zr	-	r -= 1	NEXT_CHECKPOINT
+352	CL7v4:g2cl7:114:24-114:33:1	g2cl7.py:114	chain_zr	call:gcd	gcd(g, z)	NEXT_CHECKPOINT
+353	CL7v4:g2cl7:115:15-115:21:1	g2cl7.py:115	chain_zr	compare:Eq	g == 1	NEXT_CHECKPOINT
+355	CL7v4:g2cl7:115:55-115:75:1	g2cl7.py:115	chain_zr	compare:Eq	M.rank_exact(A) == r	NEXT_CHECKPOINT
+358	CL7v4:g2cl7:116:88-116:93:1	g2cl7.py:116	chain_zr	+	r + 1	NEXT_CHECKPOINT
+359	CL7v4:g2cl7:116:95-116:112:1	g2cl7.py:116	chain_zr	call:max	max(map(abs, b1))	NEXT_CHECKPOINT
+361	CL7v4:g2cl7:118:11-118:27:1	g2cl7.py:118	chain_zr	call:d4.ok	d4.ok(u, a_, D_)	NEXT_CHECKPOINT
+364	CL7v4:g2cl7:119:69-119:78:1	g2cl7.py:119	chain_zr	call:abs	abs(x[0])	NEXT_CHECKPOINT
+365	CL7v4:g2cl7:119:69-119:90:1	g2cl7.py:119	chain_zr	+	abs(x[0]) + abs(x[1])	NEXT_CHECKPOINT
+366	CL7v4:g2cl7:119:81-119:90:1	g2cl7.py:119	chain_zr	call:abs	abs(x[1])	NEXT_CHECKPOINT
+367	CL7v4:g2cl7:119:92-119:98:1	g2cl7.py:119	chain_zr	*	21 * L	NEXT_CHECKPOINT
+392	CL7v4:threefcl7:24:9-24:22:1	threefcl7.py:24	<module>	*	4 * g7.H ** 2	NEXT_CHECKPOINT
+393	CL7v4:threefcl7:24:9-24:35:1	threefcl7.py:24	<module>	+	4 * g7.H ** 2 + g7.HI ** 2	NEXT_CHECKPOINT
+394	CL7v4:threefcl7:24:9-24:48:1	threefcl7.py:24	<module>	+	4 * g7.H ** 2 + g7.HI ** 2 + g7.HN ** 2	NEXT_CHECKPOINT
+395	CL7v4:threefcl7:24:13-24:22:1	threefcl7.py:24	<module>	**	g7.H ** 2	NEXT_CHECKPOINT
+396	CL7v4:threefcl7:24:25-24:35:1	threefcl7.py:24	<module>	**	g7.HI ** 2	NEXT_CHECKPOINT
+397	CL7v4:threefcl7:24:38-24:48:1	threefcl7.py:24	<module>	**	g7.HN ** 2	NEXT_CHECKPOINT
+398	CL7v4:threefcl7:25:7-25:20:1	threefcl7.py:25	<module>	compare:Eq	K1NORM == 954	NEXT_CHECKPOINT
+401	CL7v4:threefcl7:32:20-32:29:1	threefcl7.py:32	reduce12	call:gcd	gcd(g, v)	NEXT_CHECKPOINT
+402	CL7v4:threefcl7:33:11-33:40:1	threefcl7.py:33	reduce12	call:sum	sum((v // g) ** 2 for v in u)	NEXT_CHECKPOINT
+403	CL7v4:threefcl7:33:11-33:55:1	threefcl7.py:33	reduce12	compare:LtE	sum((v // g) ** 2 for v in u) <= K1NORM ** 5	NEXT_CHECKPOINT
+404	CL7v4:threefcl7:33:15-33:28:1	threefcl7.py:33	reduce12	**	(v // g) ** 2	NEXT_CHECKPOINT
+405	CL7v4:threefcl7:33:16-33:22:1	threefcl7.py:33	reduce12	//	v // g	NEXT_CHECKPOINT
+406	CL7v4:threefcl7:33:44-33:55:1	threefcl7.py:33	reduce12	**	K1NORM ** 5	NEXT_CHECKPOINT
+414	CL7v4:threefcl7:40:12-40:29:1	threefcl7.py:40	reduce12	*	A[i][0] * A[j][1]	NEXT_CHECKPOINT
+415	CL7v4:threefcl7:40:12-40:49:1	threefcl7.py:40	reduce12	-	A[i][0] * A[j][1] - A[i][1] * A[j][0]	NEXT_CHECKPOINT
+416	CL7v4:threefcl7:40:32-40:49:1	threefcl7.py:40	reduce12	*	A[i][1] * A[j][0]	NEXT_CHECKPOINT
+417	CL7v4:threefcl7:42:16-42:53:1	threefcl7.py:42	reduce12	call:F	F(u[i] * A[j][1] - u[j] * A[i][1], D)	NEXT_CHECKPOINT
+418	CL7v4:threefcl7:42:18-42:32:1	threefcl7.py:42	reduce12	*	u[i] * A[j][1]	NEXT_CHECKPOINT
+419	CL7v4:threefcl7:42:18-42:49:1	threefcl7.py:42	reduce12	-	u[i] * A[j][1] - u[j] * A[i][1]	NEXT_CHECKPOINT
+420	CL7v4:threefcl7:42:35-42:49:1	threefcl7.py:42	reduce12	*	u[j] * A[i][1]	NEXT_CHECKPOINT
+421	CL7v4:threefcl7:42:59-42:96:1	threefcl7.py:42	reduce12	call:F	F(A[i][0] * u[j] - A[j][0] * u[i], D)	NEXT_CHECKPOINT
+422	CL7v4:threefcl7:42:61-42:75:1	threefcl7.py:42	reduce12	*	A[i][0] * u[j]	NEXT_CHECKPOINT
+423	CL7v4:threefcl7:42:61-42:92:1	threefcl7.py:42	reduce12	-	A[i][0] * u[j] - A[j][0] * u[i]	NEXT_CHECKPOINT
+424	CL7v4:threefcl7:42:78-42:92:1	threefcl7.py:42	reduce12	*	A[j][0] * u[i]	NEXT_CHECKPOINT
+429	CL7v4:threefcl7:44:11-44:51:1	threefcl7.py:44	reduce12	compare:Eq	[a * x[0] + b * x[1] for a, b in A] == u	NEXT_CHECKPOINT
+430	CL7v4:threefcl7:44:12-44:20:1	threefcl7.py:44	reduce12	*	a * x[0]	NEXT_CHECKPOINT
+431	CL7v4:threefcl7:44:12-44:31:1	threefcl7.py:44	reduce12	+	a * x[0] + b * x[1]	NEXT_CHECKPOINT
+432	CL7v4:threefcl7:44:23-44:31:1	threefcl7.py:44	reduce12	*	b * x[1]	NEXT_CHECKPOINT
+438	CL7v4:threefcl7:50:66-50:74:1	threefcl7.py:50	certify	*	t * w[0]	NEXT_CHECKPOINT
+439	CL7v4:threefcl7:50:76-50:84:1	threefcl7.py:50	certify	*	t * w[1]	NEXT_CHECKPOINT
+440	CL7v4:threefcl7:51:8-51:42:1	threefcl7.py:51	certify	call:max	max(abs(a) + abs(b) for a, b in A)	NEXT_CHECKPOINT
+441	CL7v4:threefcl7:51:12-51:18:1	threefcl7.py:51	certify	call:abs	abs(a)	NEXT_CHECKPOINT
+442	CL7v4:threefcl7:51:12-51:27:1	threefcl7.py:51	certify	+	abs(a) + abs(b)	NEXT_CHECKPOINT
+443	CL7v4:threefcl7:51:21-51:27:1	threefcl7.py:51	certify	call:abs	abs(b)	NEXT_CHECKPOINT
+444	CL7v4:threefcl7:51:50-51:62:1	threefcl7.py:51	certify	call:F	F(1, 42 * L)	NEXT_CHECKPOINT
+445	CL7v4:threefcl7:51:55-51:61:1	threefcl7.py:51	certify	*	42 * L	NEXT_CHECKPOINT
+446	CL7v4:threefcl7:52:15-52:38:1	threefcl7.py:52	certify	*	rho * (abs(a) + abs(b))	NEXT_CHECKPOINT
+447	CL7v4:threefcl7:52:15-52:81:1	threefcl7.py:52	certify	compare:LtE	rho * (abs(a) + abs(b)) <= d4.nrm(a * th[0] + b * th[1]) - F(1, 7)	NEXT_CHECKPOINT
+448	CL7v4:threefcl7:52:22-52:28:1	threefcl7.py:52	certify	call:abs	abs(a)	NEXT_CHECKPOINT
+449	CL7v4:threefcl7:52:22-52:37:1	threefcl7.py:52	certify	+	abs(a) + abs(b)	NEXT_CHECKPOINT
+450	CL7v4:threefcl7:52:31-52:37:1	threefcl7.py:52	certify	call:abs	abs(b)	NEXT_CHECKPOINT
+451	CL7v4:threefcl7:52:42-52:71:1	threefcl7.py:52	certify	call:d4.nrm	d4.nrm(a * th[0] + b * th[1])	NEXT_CHECKPOINT
+452	CL7v4:threefcl7:52:42-52:81:1	threefcl7.py:52	certify	-	d4.nrm(a * th[0] + b * th[1]) - F(1, 7)	NEXT_CHECKPOINT
+453	CL7v4:threefcl7:52:49-52:58:1	threefcl7.py:52	certify	*	a * th[0]	NEXT_CHECKPOINT
+454	CL7v4:threefcl7:52:49-52:70:1	threefcl7.py:52	certify	+	a * th[0] + b * th[1]	NEXT_CHECKPOINT
+455	CL7v4:threefcl7:52:61-52:70:1	threefcl7.py:52	certify	*	b * th[1]	NEXT_CHECKPOINT
+456	CL7v4:threefcl7:52:74-52:81:1	threefcl7.py:52	certify	call:F	F(1, 7)	NEXT_CHECKPOINT
+457	CL7v4:threefcl7:53:7-53:16:1	threefcl7.py:53	certify	call:abs	abs(x[0])	NEXT_CHECKPOINT
+458	CL7v4:threefcl7:53:7-53:28:1	threefcl7.py:53	certify	+	abs(x[0]) + abs(x[1])	NEXT_CHECKPOINT
+459	CL7v4:threefcl7:53:7-53:37:1	threefcl7.py:53	certify	compare:Gt	abs(x[0]) + abs(x[1]) > 21 * L	NEXT_CHECKPOINT
+460	CL7v4:threefcl7:53:19-53:28:1	threefcl7.py:53	certify	call:abs	abs(x[1])	NEXT_CHECKPOINT
+461	CL7v4:threefcl7:53:31-53:37:1	threefcl7.py:53	certify	*	21 * L	NEXT_CHECKPOINT
+462	CL7v4:threefcl7:54:13-54:42:1	threefcl7.py:54	certify	call:d4.lr2sq	d4.lr2sq(th, rho, x[0], x[1])	NEXT_CHECKPOINT
+463	CL7v4:threefcl7:56:17-56:36:1	threefcl7.py:56	certify	call:d4.witness	d4.witness(u, A, x)	NEXT_CHECKPOINT
+464	CL7v4:threefcl7:57:11-57:27:1	threefcl7.py:57	certify	call:d4.ok	d4.ok(u, a_, D_)	NEXT_CHECKPOINT

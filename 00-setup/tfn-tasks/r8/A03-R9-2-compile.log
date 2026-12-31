@@ -1,0 +1,21 @@
+TFN_Spec_v02 ok
+GridAux ok
+ShortTrig ok
+ShortAvg ok
+ShortCoef ok
+ShortForb ok
+ShortRatio ok
+ShortRank ok
+ShortRatio.lean:451:14: warning: 'exact (Finset.card_insert_le _ _).trans (by simp)' tactic does nothing
+note: this linter can be disabled with `set_option linter.unusedTactic false`
+ShortRatio.lean:454:12: warning: 'exact (Finset.card_le_of_subset hsub).trans h4' tactic does nothing
+note: this linter can be disabled with `set_option linter.unusedTactic false`
+ShortRatio.lean:451:14: warning: this tactic is never executed
+note: this linter can be disabled with `set_option linter.unreachableTactic false`
+ShortRatio.lean:454:12: warning: this tactic is never executed
+note: this linter can be disabled with `set_option linter.unreachableTactic false`
+'PT019Spec.R8Short.ratio_accept' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PT019Spec.R8Short.o_accept' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PT019Spec.R8Short.thmO1' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PT019Spec.R8Short.thmO2' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PT019Spec.R8Short.thmA_of' depends on axioms: [propext, Classical.choice, Quot.sound]

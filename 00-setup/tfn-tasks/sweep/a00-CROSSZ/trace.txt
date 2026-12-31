@@ -1,0 +1,15 @@
+Minimum weighted lags verified for d=3..180. Exceptional pairs [(3, 1), (4, 2), (6, 2), (10, 12), (12, 16), (30, 92)]
+Demand bounds for N=6..95: 4455 first kind, 14542 second kind
+Integer slot tests, all numerators including zero: 2319888
+Euler bounds: 2004725/338688 70763125/29528064 11130476231875/1656671698944 and all 3 ratio checks PASS
+Cross-denominator arithmetic checks PASS
+Seven, d j e 1 0 7 on 1/14 6/49 strict chain [(13, 1), (10, 1), (8, 1)]
+Seven, d j e 3 1 5 on 5/14 13/35 strict chain [(14, 5), (8, 3)]
+Seven, d j e 3 2 7 on 29/42 34/49 strict chain [(10, 7)]
+Seven, d j e 4 3 5 on 43/56 27/35 strict chain [(13, 10)]
+Seven, d j e 5 3 3 on 43/70 13/21 strict chain [(8, 5)]
+Seven, d j e 5 1 4 on 3/14 3/14 strict chain [(14, 3)]
+Full safe set for N=7 [(Fraction(15, 56), Fraction(27, 98)), (Fraction(29, 70), Fraction(41, 98)), (Fraction(57, 98), Fraction(41, 70)), (Fraction(71, 98), Fraction(41, 56))]
+3/11 folded residues [5, 4, 2, 3, 5, 2]
+N=90, M=2 row threshold 1980/89
+PASS. Finite tests only.

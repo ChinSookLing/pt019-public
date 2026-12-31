@@ -1,0 +1,23 @@
+{
+ "kind": "nat",
+ "argv": [
+  "nat",
+  "stress",
+  "2",
+  "3000",
+  "stress"
+ ],
+ "wall_s": 82.2,
+ "result": {
+  "identical_to_q126": true
+ },
+ "status": {},
+ "closed": 0,
+ "eq": 0,
+ "by_dim_how": {},
+ "reduce12_per_input": {},
+ "calls": {},
+ "exc": {},
+ "dom_checks": {},
+ "R12CALLS_drop": {}
+}

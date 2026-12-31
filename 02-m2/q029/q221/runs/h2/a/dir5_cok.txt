@@ -1,0 +1,385 @@
+config cl7chain_v6-lr7 | python 3.12.16 | flags isolated=1 optimize=0 asserts=True | d4cl7 943f1f9743b009bf | lr7bind6 cbc9312b40e7f5f0 | lr7ip 752caa21e9bc224b | plane7 6f9d792d68e634c9 | dispatch7 8b43b6158c88bd0d
+inputs q218/runs/h1/r/dir5.tsv sha d8d999007a7ea180 | q218/runs/h1/r/dir5.r7.tsv sha 4adc0b1af2203816
+== call 01 u=[1, 2, 3, 4, 5, 6] dim 5 route K1+reduce12+certify how table | table exit (A, x) A sha 84428b62f671dacf x=(1, 2) | LR7 solve calls 1 status OK m=0 tried=[0] nodes(d1..6)=[1, 1, 0, 0, 0, 0] width=16
+   cert a/D=2/7 closed True eq True | Q218 h1 cert 2/7 same True | Q218 h1 r7 row (u, A, x, a, D) same True
+   C_ok 5: d4cl7.py:32 1, dispatch7.py:55 1, lr7bind6.py:37 1, lr7ip.py:330 1, threefcl7.py:57 1
+     C_ok site lr7ip.py:330 -> True ops mul 18/mod 12/sub 6/cmp 14
+     C_ok site lr7bind6.py:37 -> True ops mul 18/mod 12/sub 6/cmp 14
+     C_ok site d4cl7.py:32 -> True ops mul 18/mod 12/sub 6/cmp 14
+     C_ok site threefcl7.py:57 -> True ops mul 18/mod 12/sub 6/cmp 14
+     C_ok site dispatch7.py:55 -> True ops mul 18/mod 12/sub 6/cmp 14
+   minsafe (apart from C_ok) dispatch7.py:56 -> m=1 ops mul 12/mod 12/sub 6/cmp 11 | L57 eq flag 7*m == D ops mul 1/eq 1 -> True
+   solver box checks: lr7ip.py:196 inP 130 (cmp 1549), lr7ip.py:325 final box 1 (cmp 12)
+   congruence checks: lr7ip.py:159 lambda_basis closure 1, lr7ip.py:325 congruence 1 | ops lr7ip.py:159 lambda_basis closure eq 7, lr7ip.py:159 lambda_basis closure mod 1, lr7ip.py:325 congruence eq 6, lr7ip.py:325 congruence mod 6, lr7ip.py:325 congruence mul 6, lr7ip.py:325 congruence sub 6
+   family_prep 0 plane7._CACHE 0 | full receipt (dim 5, LR7, 5 sites x1 each 18/12/6/14, closed, dispatch7:56 apart, family_prep 0): True
+== call 02 u=[18, 28, 43, 48, 51, 52] dim 5 route K1+reduce12+certify how table | table exit (A, x) A sha 14b6b85c3a85826d x=(1, 28) | LR7 solve calls 1 status OK m=0 tried=[0] nodes(d1..6)=[1, 0, 0, 0, 0, 0] width=22
+   cert a/D=239/364 closed True eq True | Q218 h1 cert 239/364 same True | Q218 h1 r7 row (u, A, x, a, D) same True
+   C_ok 5: d4cl7.py:32 1, dispatch7.py:55 1, lr7bind6.py:37 1, lr7ip.py:330 1, threefcl7.py:57 1
+     C_ok site lr7ip.py:330 -> True ops mul 18/mod 12/sub 6/cmp 14
+     C_ok site lr7bind6.py:37 -> True ops mul 18/mod 12/sub 6/cmp 14
+     C_ok site d4cl7.py:32 -> True ops mul 18/mod 12/sub 6/cmp 14
+     C_ok site threefcl7.py:57 -> True ops mul 18/mod 12/sub 6/cmp 14
+     C_ok site dispatch7.py:55 -> True ops mul 18/mod 12/sub 6/cmp 14
+   minsafe (apart from C_ok) dispatch7.py:56 -> m=52 ops mul 12/mod 12/sub 6/cmp 11 | L57 eq flag 7*m == D ops mul 1/eq 1 -> True
+   solver box checks: lr7ip.py:196 inP 65 (cmp 780), lr7ip.py:325 final box 1 (cmp 12)
+   congruence checks: lr7ip.py:159 lambda_basis closure 1, lr7ip.py:325 congruence 1 | ops lr7ip.py:159 lambda_basis closure eq 7, lr7ip.py:159 lambda_basis closure mod 1, lr7ip.py:325 congruence eq 6, lr7ip.py:325 congruence mod 6, lr7ip.py:325 congruence mul 6, lr7ip.py:325 congruence sub 6
+   family_prep 0 plane7._CACHE 0 | full receipt (dim 5, LR7, 5 sites x1 each 18/12/6/14, closed, dispatch7:56 apart, family_prep 0): True
+== call 03 u=[8, 11, 17, 22, 24, 28] dim 5 route K1+reduce12+certify how table | table exit (A, x) A sha 9af9388397245cc1 x=(8, 11) | LR7 solve calls 1 status OK m=0 tried=[0] nodes(d1..6)=[1, 1, 0, 0, 0, 0] width=20
+   cert a/D=78/119 closed True eq True | Q218 h1 cert 78/119 same True | Q218 h1 r7 row (u, A, x, a, D) same True
+   C_ok 5: d4cl7.py:32 1, dispatch7.py:55 1, lr7bind6.py:37 1, lr7ip.py:330 1, threefcl7.py:57 1
+     C_ok site lr7ip.py:330 -> True ops mul 18/mod 12/sub 6/cmp 14
+     C_ok site lr7bind6.py:37 -> True ops mul 18/mod 12/sub 6/cmp 14
+     C_ok site d4cl7.py:32 -> True ops mul 18/mod 12/sub 6/cmp 14
+     C_ok site threefcl7.py:57 -> True ops mul 18/mod 12/sub 6/cmp 14
+     C_ok site dispatch7.py:55 -> True ops mul 18/mod 12/sub 6/cmp 14
+   minsafe (apart from C_ok) dispatch7.py:56 -> m=17 ops mul 12/mod 12/sub 6/cmp 11 | L57 eq flag 7*m == D ops mul 1/eq 1 -> True
+   solver box checks: lr7ip.py:196 inP 194 (cmp 2160), lr7ip.py:325 final box 1 (cmp 12)
+   congruence checks: lr7ip.py:159 lambda_basis closure 1, lr7ip.py:325 congruence 1 | ops lr7ip.py:159 lambda_basis closure eq 7, lr7ip.py:159 lambda_basis closure mod 1, lr7ip.py:325 congruence eq 6, lr7ip.py:325 congruence mod 6, lr7ip.py:325 congruence mul 6, lr7ip.py:325 congruence sub 6
+   family_prep 0 plane7._CACHE 0 | full receipt (dim 5, LR7, 5 sites x1 each 18/12/6/14, closed, dispatch7:56 apart, family_prep 0): True
+== call 04 u=[1, 4, 6, 9, 10, 11] dim 5 route K1+reduce12+certify how table | table exit (A, x) A sha b781a2b105f2742a x=(1, 4) | LR7 solve calls 1 status OK m=0 tried=[0] nodes(d1..6)=[1, 1, 1, 0, 0, 0] width=15
+   cert a/D=6/7 closed True eq True | Q218 h1 cert 6/7 same True | Q218 h1 r7 row (u, A, x, a, D) same True
+   C_ok 5: d4cl7.py:32 1, dispatch7.py:55 1, lr7bind6.py:37 1, lr7ip.py:330 1, threefcl7.py:57 1
+     C_ok site lr7ip.py:330 -> True ops mul 18/mod 12/sub 6/cmp 14
+     C_ok site lr7bind6.py:37 -> True ops mul 18/mod 12/sub 6/cmp 14
+     C_ok site d4cl7.py:32 -> True ops mul 18/mod 12/sub 6/cmp 14
+     C_ok site threefcl7.py:57 -> True ops mul 18/mod 12/sub 6/cmp 14
+     C_ok site dispatch7.py:55 -> True ops mul 18/mod 12/sub 6/cmp 14
+   minsafe (apart from C_ok) dispatch7.py:56 -> m=1 ops mul 12/mod 12/sub 6/cmp 11 | L57 eq flag 7*m == D ops mul 1/eq 1 -> True
+   solver box checks: lr7ip.py:196 inP 179 (cmp 2127), lr7ip.py:325 final box 1 (cmp 12)
+   congruence checks: lr7ip.py:159 lambda_basis closure 1, lr7ip.py:325 congruence 1 | ops lr7ip.py:159 lambda_basis closure eq 7, lr7ip.py:159 lambda_basis closure mod 1, lr7ip.py:325 congruence eq 6, lr7ip.py:325 congruence mod 6, lr7ip.py:325 congruence mul 6, lr7ip.py:325 congruence sub 6
+   family_prep 0 plane7._CACHE 0 | full receipt (dim 5, LR7, 5 sites x1 each 18/12/6/14, closed, dispatch7:56 apart, family_prep 0): True
+== call 05 u=[1, 3, 6, 7, 8, 11] dim 5 route K1+reduce12+certify how table | table exit (A, x) A sha 9cc66e5f84902be4 x=(1, 3) | LR7 solve calls 1 status OK m=1 tried=[0, 1] nodes(d1..6)=[2, 1, 2, 2, 2, 0] width=17
+   cert a/D=11/21 closed True eq True | Q218 h1 cert 11/21 same True | Q218 h1 r7 row (u, A, x, a, D) same True
+   C_ok 5: d4cl7.py:32 1, dispatch7.py:55 1, lr7bind6.py:37 1, lr7ip.py:330 1, threefcl7.py:57 1
+     C_ok site lr7ip.py:330 -> True ops mul 18/mod 12/sub 6/cmp 14
+     C_ok site lr7bind6.py:37 -> True ops mul 18/mod 12/sub 6/cmp 14
+     C_ok site d4cl7.py:32 -> True ops mul 18/mod 12/sub 6/cmp 14
+     C_ok site threefcl7.py:57 -> True ops mul 18/mod 12/sub 6/cmp 14
+     C_ok site dispatch7.py:55 -> True ops mul 18/mod 12/sub 6/cmp 14
+   minsafe (apart from C_ok) dispatch7.py:56 -> m=3 ops mul 12/mod 12/sub 6/cmp 11 | L57 eq flag 7*m == D ops mul 1/eq 1 -> True
+   solver box checks: lr7ip.py:196 inP 841 (cmp 6437), lr7ip.py:325 final box 1 (cmp 12)
+   congruence checks: lr7ip.py:159 lambda_basis closure 2, lr7ip.py:325 congruence 1 | ops lr7ip.py:159 lambda_basis closure eq 14, lr7ip.py:159 lambda_basis closure mod 2, lr7ip.py:325 congruence eq 6, lr7ip.py:325 congruence mod 6, lr7ip.py:325 congruence mul 6, lr7ip.py:325 congruence sub 6
+   family_prep 0 plane7._CACHE 0 | full receipt (dim 5, LR7, 5 sites x1 each 18/12/6/14, closed, dispatch7:56 apart, family_prep 0): True
+== call 06 u=[3, 6, 25, 26, 36, 41] dim 5 route K1+reduce12+certify how table | table exit (A, x) A sha 0aca8fe28f8ba237 x=(3, 5) | LR7 solve calls 1 status OK m=0 tried=[0] nodes(d1..6)=[1, 0, 0, 0, 0, 0] width=16
+   cert a/D=3/7 closed True eq True | Q218 h1 cert 3/7 same True | Q218 h1 r7 row (u, A, x, a, D) same True
+   C_ok 5: d4cl7.py:32 1, dispatch7.py:55 1, lr7bind6.py:37 1, lr7ip.py:330 1, threefcl7.py:57 1
+     C_ok site lr7ip.py:330 -> True ops mul 18/mod 12/sub 6/cmp 14
+     C_ok site lr7bind6.py:37 -> True ops mul 18/mod 12/sub 6/cmp 14
+     C_ok site d4cl7.py:32 -> True ops mul 18/mod 12/sub 6/cmp 14
+     C_ok site threefcl7.py:57 -> True ops mul 18/mod 12/sub 6/cmp 14
+     C_ok site dispatch7.py:55 -> True ops mul 18/mod 12/sub 6/cmp 14
+   minsafe (apart from C_ok) dispatch7.py:56 -> m=1 ops mul 12/mod 12/sub 6/cmp 11 | L57 eq flag 7*m == D ops mul 1/eq 1 -> True
+   solver box checks: lr7ip.py:196 inP 65 (cmp 780), lr7ip.py:325 final box 1 (cmp 12)
+   congruence checks: lr7ip.py:159 lambda_basis closure 1, lr7ip.py:325 congruence 1 | ops lr7ip.py:159 lambda_basis closure eq 7, lr7ip.py:159 lambda_basis closure mod 1, lr7ip.py:325 congruence eq 6, lr7ip.py:325 congruence mod 6, lr7ip.py:325 congruence mul 6, lr7ip.py:325 congruence sub 6
+   family_prep 0 plane7._CACHE 0 | full receipt (dim 5, LR7, 5 sites x1 each 18/12/6/14, closed, dispatch7:56 apart, family_prep 0): True
+== call 07 u=[9, 33, 35, 41, 46, 55] dim 5 route K1+reduce12+certify how table | table exit (A, x) A sha 7326df5f25b1cb9f x=(1, 33) | LR7 solve calls 1 status OK m=0 tried=[0] nodes(d1..6)=[1, 0, 0, 0, 0, 0] width=24
+   cert a/D=323/385 closed True eq True | Q218 h1 cert 323/385 same True | Q218 h1 r7 row (u, A, x, a, D) same True
+   C_ok 5: d4cl7.py:32 1, dispatch7.py:55 1, lr7bind6.py:37 1, lr7ip.py:330 1, threefcl7.py:57 1
+     C_ok site lr7ip.py:330 -> True ops mul 18/mod 12/sub 6/cmp 14
+     C_ok site lr7bind6.py:37 -> True ops mul 18/mod 12/sub 6/cmp 14
+     C_ok site d4cl7.py:32 -> True ops mul 18/mod 12/sub 6/cmp 14
+     C_ok site threefcl7.py:57 -> True ops mul 18/mod 12/sub 6/cmp 14
+     C_ok site dispatch7.py:55 -> True ops mul 18/mod 12/sub 6/cmp 14
+   minsafe (apart from C_ok) dispatch7.py:56 -> m=55 ops mul 12/mod 12/sub 6/cmp 11 | L57 eq flag 7*m == D ops mul 1/eq 1 -> True
+   solver box checks: lr7ip.py:196 inP 65 (cmp 780), lr7ip.py:325 final box 1 (cmp 12)
+   congruence checks: lr7ip.py:159 lambda_basis closure 1, lr7ip.py:325 congruence 1 | ops lr7ip.py:159 lambda_basis closure eq 7, lr7ip.py:159 lambda_basis closure mod 1, lr7ip.py:325 congruence eq 6, lr7ip.py:325 congruence mod 6, lr7ip.py:325 congruence mul 6, lr7ip.py:325 congruence sub 6
+   family_prep 0 plane7._CACHE 0 | full receipt (dim 5, LR7, 5 sites x1 each 18/12/6/14, closed, dispatch7:56 apart, family_prep 0): True
+== call 08 u=[4, 5, 10, 13, 17, 20] dim 5 route K1+reduce12+certify how table | table exit (A, x) A sha e75a90085fc505c3 x=(2, 5) | LR7 solve calls 1 status OK m=0 tried=[0] nodes(d1..6)=[1, 1, 1, 0, 0, 0] width=18
+   cert a/D=29/91 closed True eq True | Q218 h1 cert 29/91 same True | Q218 h1 r7 row (u, A, x, a, D) same True
+   C_ok 5: d4cl7.py:32 1, dispatch7.py:55 1, lr7bind6.py:37 1, lr7ip.py:330 1, threefcl7.py:57 1
+     C_ok site lr7ip.py:330 -> True ops mul 18/mod 12/sub 6/cmp 14
+     C_ok site lr7bind6.py:37 -> True ops mul 18/mod 12/sub 6/cmp 14
+     C_ok site d4cl7.py:32 -> True ops mul 18/mod 12/sub 6/cmp 14
+     C_ok site threefcl7.py:57 -> True ops mul 18/mod 12/sub 6/cmp 14
+     C_ok site dispatch7.py:55 -> True ops mul 18/mod 12/sub 6/cmp 14
+   minsafe (apart from C_ok) dispatch7.py:56 -> m=13 ops mul 12/mod 12/sub 6/cmp 11 | L57 eq flag 7*m == D ops mul 1/eq 1 -> True
+   solver box checks: lr7ip.py:196 inP 323 (cmp 2818), lr7ip.py:325 final box 1 (cmp 12)
+   congruence checks: lr7ip.py:159 lambda_basis closure 1, lr7ip.py:325 congruence 1 | ops lr7ip.py:159 lambda_basis closure eq 7, lr7ip.py:159 lambda_basis closure mod 1, lr7ip.py:325 congruence eq 6, lr7ip.py:325 congruence mod 6, lr7ip.py:325 congruence mul 6, lr7ip.py:325 congruence sub 6
+   family_prep 0 plane7._CACHE 0 | full receipt (dim 5, LR7, 5 sites x1 each 18/12/6/14, closed, dispatch7:56 apart, family_prep 0): True
+== call 09 u=[2, 5, 7, 8, 11, 12] dim 5 route K1+reduce12+certify how table | table exit (A, x) A sha 145f54ceade7e26d x=(1, 5) | LR7 solve calls 1 status OK m=0 tried=[0] nodes(d1..6)=[1, 1, 0, 0, 0, 0] width=20
+   cert a/D=1/14 closed True eq True | Q218 h1 cert 1/14 same True | Q218 h1 r7 row (u, A, x, a, D) same True
+   C_ok 5: d4cl7.py:32 1, dispatch7.py:55 1, lr7bind6.py:37 1, lr7ip.py:330 1, threefcl7.py:57 1
+     C_ok site lr7ip.py:330 -> True ops mul 18/mod 12/sub 6/cmp 14
+     C_ok site lr7bind6.py:37 -> True ops mul 18/mod 12/sub 6/cmp 14
+     C_ok site d4cl7.py:32 -> True ops mul 18/mod 12/sub 6/cmp 14
+     C_ok site threefcl7.py:57 -> True ops mul 18/mod 12/sub 6/cmp 14
+     C_ok site dispatch7.py:55 -> True ops mul 18/mod 12/sub 6/cmp 14
+   minsafe (apart from C_ok) dispatch7.py:56 -> m=2 ops mul 12/mod 12/sub 6/cmp 11 | L57 eq flag 7*m == D ops mul 1/eq 1 -> True
+   solver box checks: lr7ip.py:196 inP 162 (cmp 1429), lr7ip.py:325 final box 1 (cmp 12)
+   congruence checks: lr7ip.py:159 lambda_basis closure 1, lr7ip.py:325 congruence 1 | ops lr7ip.py:159 lambda_basis closure eq 7, lr7ip.py:159 lambda_basis closure mod 1, lr7ip.py:325 congruence eq 6, lr7ip.py:325 congruence mod 6, lr7ip.py:325 congruence mul 6, lr7ip.py:325 congruence sub 6
+   family_prep 0 plane7._CACHE 0 | full receipt (dim 5, LR7, 5 sites x1 each 18/12/6/14, closed, dispatch7:56 apart, family_prep 0): True
+== call 10 u=[3, 5, 6, 7, 9, 11] dim 5 route K1+reduce12+certify how table | table exit (A, x) A sha 7d5904e8312866ea x=(1, 5) | LR7 solve calls 1 status OK m=0 tried=[0] nodes(d1..6)=[1, 1, 1, 0, 0, 0] width=17
+   cert a/D=1/21 closed True eq True | Q218 h1 cert 1/21 same True | Q218 h1 r7 row (u, A, x, a, D) same True
+   C_ok 5: d4cl7.py:32 1, dispatch7.py:55 1, lr7bind6.py:37 1, lr7ip.py:330 1, threefcl7.py:57 1
+     C_ok site lr7ip.py:330 -> True ops mul 18/mod 12/sub 6/cmp 14
+     C_ok site lr7bind6.py:37 -> True ops mul 18/mod 12/sub 6/cmp 14
+     C_ok site d4cl7.py:32 -> True ops mul 18/mod 12/sub 6/cmp 14
+     C_ok site threefcl7.py:57 -> True ops mul 18/mod 12/sub 6/cmp 14
+     C_ok site dispatch7.py:55 -> True ops mul 18/mod 12/sub 6/cmp 14
+   minsafe (apart from C_ok) dispatch7.py:56 -> m=3 ops mul 12/mod 12/sub 6/cmp 11 | L57 eq flag 7*m == D ops mul 1/eq 1 -> True
+   solver box checks: lr7ip.py:196 inP 323 (cmp 2945), lr7ip.py:325 final box 1 (cmp 12)
+   congruence checks: lr7ip.py:159 lambda_basis closure 1, lr7ip.py:325 congruence 1 | ops lr7ip.py:159 lambda_basis closure eq 7, lr7ip.py:159 lambda_basis closure mod 1, lr7ip.py:325 congruence eq 6, lr7ip.py:325 congruence mod 6, lr7ip.py:325 congruence mul 6, lr7ip.py:325 congruence sub 6
+   family_prep 0 plane7._CACHE 0 | full receipt (dim 5, LR7, 5 sites x1 each 18/12/6/14, closed, dispatch7:56 apart, family_prep 0): True
+== call 11 u=[10, 14, 15, 18, 28, 41] dim 5 route K1+reduce12+certify how table | table exit (A, x) A sha 1e74dfb061fbd4c1 x=(5, 14) | LR7 solve calls 1 status OK m=0 tried=[0] nodes(d1..6)=[1, 0, 0, 0, 0, 0] width=19
+   cert a/D=15/98 closed True eq True | Q218 h1 cert 15/98 same True | Q218 h1 r7 row (u, A, x, a, D) same True
+   C_ok 5: d4cl7.py:32 1, dispatch7.py:55 1, lr7bind6.py:37 1, lr7ip.py:330 1, threefcl7.py:57 1
+     C_ok site lr7ip.py:330 -> True ops mul 18/mod 12/sub 6/cmp 14
+     C_ok site lr7bind6.py:37 -> True ops mul 18/mod 12/sub 6/cmp 14
+     C_ok site d4cl7.py:32 -> True ops mul 18/mod 12/sub 6/cmp 14
+     C_ok site threefcl7.py:57 -> True ops mul 18/mod 12/sub 6/cmp 14
+     C_ok site dispatch7.py:55 -> True ops mul 18/mod 12/sub 6/cmp 14
+   minsafe (apart from C_ok) dispatch7.py:56 -> m=14 ops mul 12/mod 12/sub 6/cmp 11 | L57 eq flag 7*m == D ops mul 1/eq 1 -> True
+   solver box checks: lr7ip.py:196 inP 65 (cmp 780), lr7ip.py:325 final box 1 (cmp 12)
+   congruence checks: lr7ip.py:159 lambda_basis closure 1, lr7ip.py:325 congruence 1 | ops lr7ip.py:159 lambda_basis closure eq 7, lr7ip.py:159 lambda_basis closure mod 1, lr7ip.py:325 congruence eq 6, lr7ip.py:325 congruence mod 6, lr7ip.py:325 congruence mul 6, lr7ip.py:325 congruence sub 6
+   family_prep 0 plane7._CACHE 0 | full receipt (dim 5, LR7, 5 sites x1 each 18/12/6/14, closed, dispatch7:56 apart, family_prep 0): True
+== call 12 u=[1, 3, 6, 7, 9, 10] dim 5 route K1+reduce12+certify how table | table exit (A, x) A sha 5a8941d0881d0080 x=(1, 3) | LR7 solve calls 1 status OK m=1 tried=[0, 1] nodes(d1..6)=[2, 2, 1, 1, 0, 0] width=18
+   cert a/D=5/21 closed True eq True | Q218 h1 cert 5/21 same True | Q218 h1 r7 row (u, A, x, a, D) same True
+   C_ok 5: d4cl7.py:32 1, dispatch7.py:55 1, lr7bind6.py:37 1, lr7ip.py:330 1, threefcl7.py:57 1
+     C_ok site lr7ip.py:330 -> True ops mul 18/mod 12/sub 6/cmp 14
+     C_ok site lr7bind6.py:37 -> True ops mul 18/mod 12/sub 6/cmp 14
+     C_ok site d4cl7.py:32 -> True ops mul 18/mod 12/sub 6/cmp 14
+     C_ok site threefcl7.py:57 -> True ops mul 18/mod 12/sub 6/cmp 14
+     C_ok site dispatch7.py:55 -> True ops mul 18/mod 12/sub 6/cmp 14
+   minsafe (apart from C_ok) dispatch7.py:56 -> m=3 ops mul 12/mod 12/sub 6/cmp 11 | L57 eq flag 7*m == D ops mul 1/eq 1 -> True
+   solver box checks: lr7ip.py:196 inP 550 (cmp 4465), lr7ip.py:325 final box 1 (cmp 12)
+   congruence checks: lr7ip.py:159 lambda_basis closure 2, lr7ip.py:325 congruence 1 | ops lr7ip.py:159 lambda_basis closure eq 14, lr7ip.py:159 lambda_basis closure mod 2, lr7ip.py:325 congruence eq 6, lr7ip.py:325 congruence mod 6, lr7ip.py:325 congruence mul 6, lr7ip.py:325 congruence sub 6
+   family_prep 0 plane7._CACHE 0 | full receipt (dim 5, LR7, 5 sites x1 each 18/12/6/14, closed, dispatch7:56 apart, family_prep 0): True
+== call 13 u=[3, 4, 5, 6, 8, 12] dim 5 route K1+reduce12+certify how table | table exit (A, x) A sha 610159f13020c505 x=(1, 4) | LR7 solve calls 1 status OK m=0 tried=[0] nodes(d1..6)=[1, 0, 0, 0, 0, 0] width=16
+   cert a/D=15/28 closed True eq True | Q218 h1 cert 15/28 same True | Q218 h1 r7 row (u, A, x, a, D) same True
+   C_ok 5: d4cl7.py:32 1, dispatch7.py:55 1, lr7bind6.py:37 1, lr7ip.py:330 1, threefcl7.py:57 1
+     C_ok site lr7ip.py:330 -> True ops mul 18/mod 12/sub 6/cmp 14
+     C_ok site lr7bind6.py:37 -> True ops mul 18/mod 12/sub 6/cmp 14
+     C_ok site d4cl7.py:32 -> True ops mul 18/mod 12/sub 6/cmp 14
+     C_ok site threefcl7.py:57 -> True ops mul 18/mod 12/sub 6/cmp 14
+     C_ok site dispatch7.py:55 -> True ops mul 18/mod 12/sub 6/cmp 14
+   minsafe (apart from C_ok) dispatch7.py:56 -> m=4 ops mul 12/mod 12/sub 6/cmp 11 | L57 eq flag 7*m == D ops mul 1/eq 1 -> True
+   solver box checks: lr7ip.py:196 inP 65 (cmp 780), lr7ip.py:325 final box 1 (cmp 12)
+   congruence checks: lr7ip.py:159 lambda_basis closure 1, lr7ip.py:325 congruence 1 | ops lr7ip.py:159 lambda_basis closure eq 7, lr7ip.py:159 lambda_basis closure mod 1, lr7ip.py:325 congruence eq 6, lr7ip.py:325 congruence mod 6, lr7ip.py:325 congruence mul 6, lr7ip.py:325 congruence sub 6
+   family_prep 0 plane7._CACHE 0 | full receipt (dim 5, LR7, 5 sites x1 each 18/12/6/14, closed, dispatch7:56 apart, family_prep 0): True
+== call 14 u=[3, 5, 6, 12, 13, 17] dim 5 route K1+reduce12+certify how table | table exit (A, x) A sha 2a415e890bf1b42e x=(3, 5) | LR7 solve calls 1 status OK m=0 tried=[0] nodes(d1..6)=[1, 0, 0, 0, 0, 0] width=15
+   cert a/D=50/91 closed True eq True | Q218 h1 cert 50/91 same True | Q218 h1 r7 row (u, A, x, a, D) same True
+   C_ok 5: d4cl7.py:32 1, dispatch7.py:55 1, lr7bind6.py:37 1, lr7ip.py:330 1, threefcl7.py:57 1
+     C_ok site lr7ip.py:330 -> True ops mul 18/mod 12/sub 6/cmp 14
+     C_ok site lr7bind6.py:37 -> True ops mul 18/mod 12/sub 6/cmp 14
+     C_ok site d4cl7.py:32 -> True ops mul 18/mod 12/sub 6/cmp 14
+     C_ok site threefcl7.py:57 -> True ops mul 18/mod 12/sub 6/cmp 14
+     C_ok site dispatch7.py:55 -> True ops mul 18/mod 12/sub 6/cmp 14
+   minsafe (apart from C_ok) dispatch7.py:56 -> m=13 ops mul 12/mod 12/sub 6/cmp 11 | L57 eq flag 7*m == D ops mul 1/eq 1 -> True
+   solver box checks: lr7ip.py:196 inP 65 (cmp 780), lr7ip.py:325 final box 1 (cmp 12)
+   congruence checks: lr7ip.py:159 lambda_basis closure 1, lr7ip.py:325 congruence 1 | ops lr7ip.py:159 lambda_basis closure eq 7, lr7ip.py:159 lambda_basis closure mod 1, lr7ip.py:325 congruence eq 6, lr7ip.py:325 congruence mod 6, lr7ip.py:325 congruence mul 6, lr7ip.py:325 congruence sub 6
+   family_prep 0 plane7._CACHE 0 | full receipt (dim 5, LR7, 5 sites x1 each 18/12/6/14, closed, dispatch7:56 apart, family_prep 0): True
+== call 15 u=[7, 10, 18, 21, 22, 29] dim 5 route K1+reduce12+certify how table | table exit (A, x) A sha db97ef5c6abbb25f x=(7, -1) | LR7 solve calls 1 status OK m=0 tried=[0] nodes(d1..6)=[1, 1, 1, 0, 0, 0] width=22
+   cert a/D=26/49 closed True eq True | Q218 h1 cert 26/49 same True | Q218 h1 r7 row (u, A, x, a, D) same True
+   C_ok 5: d4cl7.py:32 1, dispatch7.py:55 1, lr7bind6.py:37 1, lr7ip.py:330 1, threefcl7.py:57 1
+     C_ok site lr7ip.py:330 -> True ops mul 18/mod 12/sub 6/cmp 14
+     C_ok site lr7bind6.py:37 -> True ops mul 18/mod 12/sub 6/cmp 14
+     C_ok site d4cl7.py:32 -> True ops mul 18/mod 12/sub 6/cmp 14
+     C_ok site threefcl7.py:57 -> True ops mul 18/mod 12/sub 6/cmp 14
+     C_ok site dispatch7.py:55 -> True ops mul 18/mod 12/sub 6/cmp 14
+   minsafe (apart from C_ok) dispatch7.py:56 -> m=7 ops mul 12/mod 12/sub 6/cmp 11 | L57 eq flag 7*m == D ops mul 1/eq 1 -> True
+   solver box checks: lr7ip.py:196 inP 307 (cmp 2404), lr7ip.py:325 final box 1 (cmp 12)
+   congruence checks: lr7ip.py:159 lambda_basis closure 1, lr7ip.py:325 congruence 1 | ops lr7ip.py:159 lambda_basis closure eq 7, lr7ip.py:159 lambda_basis closure mod 1, lr7ip.py:325 congruence eq 6, lr7ip.py:325 congruence mod 6, lr7ip.py:325 congruence mul 6, lr7ip.py:325 congruence sub 6
+   family_prep 0 plane7._CACHE 0 | full receipt (dim 5, LR7, 5 sites x1 each 18/12/6/14, closed, dispatch7:56 apart, family_prep 0): True
+== call 16 u=[1, 3, 4, 5, 7, 10] dim 5 route K1+reduce12+certify how table | table exit (A, x) A sha e881f57c9ec0d172 x=(1, 3) | LR7 solve calls 1 status OK m=2 tried=[0, 1, 2] nodes(d1..6)=[3, 2, 4, 10, 9, 5] width=22
+   cert a/D=22/49 closed True eq True | Q218 h1 cert 22/49 same True | Q218 h1 r7 row (u, A, x, a, D) same True
+   C_ok 5: d4cl7.py:32 1, dispatch7.py:55 1, lr7bind6.py:37 1, lr7ip.py:330 1, threefcl7.py:57 1
+     C_ok site lr7ip.py:330 -> True ops mul 18/mod 12/sub 6/cmp 14
+     C_ok site lr7bind6.py:37 -> True ops mul 18/mod 12/sub 6/cmp 14
+     C_ok site d4cl7.py:32 -> True ops mul 18/mod 12/sub 6/cmp 14
+     C_ok site threefcl7.py:57 -> True ops mul 18/mod 12/sub 6/cmp 14
+     C_ok site dispatch7.py:55 -> True ops mul 18/mod 12/sub 6/cmp 14
+   minsafe (apart from C_ok) dispatch7.py:56 -> m=7 ops mul 12/mod 12/sub 6/cmp 11 | L57 eq flag 7*m == D ops mul 1/eq 1 -> True
+   solver box checks: lr7ip.py:196 inP 2645 (cmp 14603), lr7ip.py:203 d=1 zero row 3 (cmp 6), lr7ip.py:325 final box 1 (cmp 12)
+   congruence checks: lr7ip.py:159 lambda_basis closure 3, lr7ip.py:325 congruence 1 | ops lr7ip.py:159 lambda_basis closure eq 21, lr7ip.py:159 lambda_basis closure mod 3, lr7ip.py:325 congruence eq 6, lr7ip.py:325 congruence mod 6, lr7ip.py:325 congruence mul 6, lr7ip.py:325 congruence sub 6
+   family_prep 0 plane7._CACHE 0 | full receipt (dim 5, LR7, 5 sites x1 each 18/12/6/14, closed, dispatch7:56 apart, family_prep 0): True
+== call 17 u=[4, 7, 10, 12, 15, 19] dim 5 route K1+reduce12+certify how table | table exit (A, x) A sha acc41028ef01a5ec x=(4, 1) | LR7 solve calls 1 status OK m=0 tried=[0] nodes(d1..6)=[1, 1, 0, 0, 0, 0] width=17
+   cert a/D=85/133 closed True eq True | Q218 h1 cert 85/133 same True | Q218 h1 r7 row (u, A, x, a, D) same True
+   C_ok 5: d4cl7.py:32 1, dispatch7.py:55 1, lr7bind6.py:37 1, lr7ip.py:330 1, threefcl7.py:57 1
+     C_ok site lr7ip.py:330 -> True ops mul 18/mod 12/sub 6/cmp 14
+     C_ok site lr7bind6.py:37 -> True ops mul 18/mod 12/sub 6/cmp 14
+     C_ok site d4cl7.py:32 -> True ops mul 18/mod 12/sub 6/cmp 14
+     C_ok site threefcl7.py:57 -> True ops mul 18/mod 12/sub 6/cmp 14
+     C_ok site dispatch7.py:55 -> True ops mul 18/mod 12/sub 6/cmp 14
+   minsafe (apart from C_ok) dispatch7.py:56 -> m=19 ops mul 12/mod 12/sub 6/cmp 11 | L57 eq flag 7*m == D ops mul 1/eq 1 -> True
+   solver box checks: lr7ip.py:196 inP 194 (cmp 2167), lr7ip.py:325 final box 1 (cmp 12)
+   congruence checks: lr7ip.py:159 lambda_basis closure 1, lr7ip.py:325 congruence 1 | ops lr7ip.py:159 lambda_basis closure eq 7, lr7ip.py:159 lambda_basis closure mod 1, lr7ip.py:325 congruence eq 6, lr7ip.py:325 congruence mod 6, lr7ip.py:325 congruence mul 6, lr7ip.py:325 congruence sub 6
+   family_prep 0 plane7._CACHE 0 | full receipt (dim 5, LR7, 5 sites x1 each 18/12/6/14, closed, dispatch7:56 apart, family_prep 0): True
+== call 18 u=[3, 4, 15, 31, 52, 58] dim 5 route K1+reduce12+certify how table | table exit (A, x) A sha acf81c48d1a6ddcf x=(3, 2) | LR7 solve calls 1 status OK m=0 tried=[0] nodes(d1..6)=[1, 1, 0, 0, 0, 0] width=16
+   cert a/D=5/7 closed True eq True | Q218 h1 cert 5/7 same True | Q218 h1 r7 row (u, A, x, a, D) same True
+   C_ok 5: d4cl7.py:32 1, dispatch7.py:55 1, lr7bind6.py:37 1, lr7ip.py:330 1, threefcl7.py:57 1
+     C_ok site lr7ip.py:330 -> True ops mul 18/mod 12/sub 6/cmp 14
+     C_ok site lr7bind6.py:37 -> True ops mul 18/mod 12/sub 6/cmp 14
+     C_ok site d4cl7.py:32 -> True ops mul 18/mod 12/sub 6/cmp 14
+     C_ok site threefcl7.py:57 -> True ops mul 18/mod 12/sub 6/cmp 14
+     C_ok site dispatch7.py:55 -> True ops mul 18/mod 12/sub 6/cmp 14
+   minsafe (apart from C_ok) dispatch7.py:56 -> m=1 ops mul 12/mod 12/sub 6/cmp 11 | L57 eq flag 7*m == D ops mul 1/eq 1 -> True
+   solver box checks: lr7ip.py:196 inP 130 (cmp 1550), lr7ip.py:325 final box 1 (cmp 12)
+   congruence checks: lr7ip.py:159 lambda_basis closure 1, lr7ip.py:325 congruence 1 | ops lr7ip.py:159 lambda_basis closure eq 7, lr7ip.py:159 lambda_basis closure mod 1, lr7ip.py:325 congruence eq 6, lr7ip.py:325 congruence mod 6, lr7ip.py:325 congruence mul 6, lr7ip.py:325 congruence sub 6
+   family_prep 0 plane7._CACHE 0 | full receipt (dim 5, LR7, 5 sites x1 each 18/12/6/14, closed, dispatch7:56 apart, family_prep 0): True
+== call 19 u=[5, 9, 15, 17, 19, 20] dim 5 route K1+reduce12+certify how table | table exit (A, x) A sha 8cb945419a467d2e x=(5, 2) | LR7 solve calls 1 status OK m=0 tried=[0] nodes(d1..6)=[1, 0, 0, 0, 0, 0] width=19
+   cert a/D=127/140 closed True eq True | Q218 h1 cert 127/140 same True | Q218 h1 r7 row (u, A, x, a, D) same True
+   C_ok 5: d4cl7.py:32 1, dispatch7.py:55 1, lr7bind6.py:37 1, lr7ip.py:330 1, threefcl7.py:57 1
+     C_ok site lr7ip.py:330 -> True ops mul 18/mod 12/sub 6/cmp 14
+     C_ok site lr7bind6.py:37 -> True ops mul 18/mod 12/sub 6/cmp 14
+     C_ok site d4cl7.py:32 -> True ops mul 18/mod 12/sub 6/cmp 14
+     C_ok site threefcl7.py:57 -> True ops mul 18/mod 12/sub 6/cmp 14
+     C_ok site dispatch7.py:55 -> True ops mul 18/mod 12/sub 6/cmp 14
+   minsafe (apart from C_ok) dispatch7.py:56 -> m=20 ops mul 12/mod 12/sub 6/cmp 11 | L57 eq flag 7*m == D ops mul 1/eq 1 -> True
+   solver box checks: lr7ip.py:196 inP 65 (cmp 780), lr7ip.py:325 final box 1 (cmp 12)
+   congruence checks: lr7ip.py:159 lambda_basis closure 1, lr7ip.py:325 congruence 1 | ops lr7ip.py:159 lambda_basis closure eq 7, lr7ip.py:159 lambda_basis closure mod 1, lr7ip.py:325 congruence eq 6, lr7ip.py:325 congruence mod 6, lr7ip.py:325 congruence mul 6, lr7ip.py:325 congruence sub 6
+   family_prep 0 plane7._CACHE 0 | full receipt (dim 5, LR7, 5 sites x1 each 18/12/6/14, closed, dispatch7:56 apart, family_prep 0): True
+== call 20 u=[1, 4, 7, 23, 24, 27] dim 5 route K1+reduce12+certify how table | table exit (A, x) A sha e1d0fd1566bc387a x=(1, 4) | LR7 solve calls 1 status OK m=1 tried=[0, 1] nodes(d1..6)=[2, 1, 0, 0, 0, 0] width=20
+   cert a/D=113/168 closed True eq True | Q218 h1 cert 113/168 same True | Q218 h1 r7 row (u, A, x, a, D) same True
+   C_ok 5: d4cl7.py:32 1, dispatch7.py:55 1, lr7bind6.py:37 1, lr7ip.py:330 1, threefcl7.py:57 1
+     C_ok site lr7ip.py:330 -> True ops mul 18/mod 12/sub 6/cmp 14
+     C_ok site lr7bind6.py:37 -> True ops mul 18/mod 12/sub 6/cmp 14
+     C_ok site d4cl7.py:32 -> True ops mul 18/mod 12/sub 6/cmp 14
+     C_ok site threefcl7.py:57 -> True ops mul 18/mod 12/sub 6/cmp 14
+     C_ok site dispatch7.py:55 -> True ops mul 18/mod 12/sub 6/cmp 14
+   minsafe (apart from C_ok) dispatch7.py:56 -> m=24 ops mul 12/mod 12/sub 6/cmp 11 | L57 eq flag 7*m == D ops mul 1/eq 1 -> True
+   solver box checks: lr7ip.py:196 inP 195 (cmp 2324), lr7ip.py:325 final box 1 (cmp 12)
+   congruence checks: lr7ip.py:159 lambda_basis closure 2, lr7ip.py:325 congruence 1 | ops lr7ip.py:159 lambda_basis closure eq 14, lr7ip.py:159 lambda_basis closure mod 2, lr7ip.py:325 congruence eq 6, lr7ip.py:325 congruence mod 6, lr7ip.py:325 congruence mul 6, lr7ip.py:325 congruence sub 6
+   family_prep 0 plane7._CACHE 0 | full receipt (dim 5, LR7, 5 sites x1 each 18/12/6/14, closed, dispatch7:56 apart, family_prep 0): True
+== call 21 u=[3, 7, 10, 12, 14, 17] dim 5 route K1+reduce12+certify how table | table exit (A, x) A sha 4c6806c4d06635fa x=(3, 7) | LR7 solve calls 1 status OK m=0 tried=[0] nodes(d1..6)=[1, 1, 1, 0, 0, 0] width=17
+   cert a/D=1/21 closed True eq True | Q218 h1 cert 1/21 same True | Q218 h1 r7 row (u, A, x, a, D) same True
+   C_ok 5: d4cl7.py:32 1, dispatch7.py:55 1, lr7bind6.py:37 1, lr7ip.py:330 1, threefcl7.py:57 1
+     C_ok site lr7ip.py:330 -> True ops mul 18/mod 12/sub 6/cmp 14
+     C_ok site lr7bind6.py:37 -> True ops mul 18/mod 12/sub 6/cmp 14
+     C_ok site d4cl7.py:32 -> True ops mul 18/mod 12/sub 6/cmp 14
+     C_ok site threefcl7.py:57 -> True ops mul 18/mod 12/sub 6/cmp 14
+     C_ok site dispatch7.py:55 -> True ops mul 18/mod 12/sub 6/cmp 14
+   minsafe (apart from C_ok) dispatch7.py:56 -> m=3 ops mul 12/mod 12/sub 6/cmp 11 | L57 eq flag 7*m == D ops mul 1/eq 1 -> True
+   solver box checks: lr7ip.py:196 inP 211 (cmp 1997), lr7ip.py:325 final box 1 (cmp 12)
+   congruence checks: lr7ip.py:159 lambda_basis closure 1, lr7ip.py:325 congruence 1 | ops lr7ip.py:159 lambda_basis closure eq 7, lr7ip.py:159 lambda_basis closure mod 1, lr7ip.py:325 congruence eq 6, lr7ip.py:325 congruence mod 6, lr7ip.py:325 congruence mul 6, lr7ip.py:325 congruence sub 6
+   family_prep 0 plane7._CACHE 0 | full receipt (dim 5, LR7, 5 sites x1 each 18/12/6/14, closed, dispatch7:56 apart, family_prep 0): True
+== call 22 u=[1, 5, 7, 8, 11, 12] dim 5 route K1+reduce12+certify how table | table exit (A, x) A sha 64ce07913f2712bd x=(1, 5) | LR7 solve calls 1 status OK m=1 tried=[0, 1] nodes(d1..6)=[2, 1, 1, 0, 0, 0] width=19
+   cert a/D=15/49 closed True eq True | Q218 h1 cert 15/49 same True | Q218 h1 r7 row (u, A, x, a, D) same True
+   C_ok 5: d4cl7.py:32 1, dispatch7.py:55 1, lr7bind6.py:37 1, lr7ip.py:330 1, threefcl7.py:57 1
+     C_ok site lr7ip.py:330 -> True ops mul 18/mod 12/sub 6/cmp 14
+     C_ok site lr7bind6.py:37 -> True ops mul 18/mod 12/sub 6/cmp 14
+     C_ok site d4cl7.py:32 -> True ops mul 18/mod 12/sub 6/cmp 14
+     C_ok site threefcl7.py:57 -> True ops mul 18/mod 12/sub 6/cmp 14
+     C_ok site dispatch7.py:55 -> True ops mul 18/mod 12/sub 6/cmp 14
+   minsafe (apart from C_ok) dispatch7.py:56 -> m=7 ops mul 12/mod 12/sub 6/cmp 11 | L57 eq flag 7*m == D ops mul 1/eq 1 -> True
+   solver box checks: lr7ip.py:196 inP 388 (cmp 3806), lr7ip.py:325 final box 1 (cmp 12)
+   congruence checks: lr7ip.py:159 lambda_basis closure 2, lr7ip.py:325 congruence 1 | ops lr7ip.py:159 lambda_basis closure eq 14, lr7ip.py:159 lambda_basis closure mod 2, lr7ip.py:325 congruence eq 6, lr7ip.py:325 congruence mod 6, lr7ip.py:325 congruence mul 6, lr7ip.py:325 congruence sub 6
+   family_prep 0 plane7._CACHE 0 | full receipt (dim 5, LR7, 5 sites x1 each 18/12/6/14, closed, dispatch7:56 apart, family_prep 0): True
+== call 23 u=[10, 13, 23, 33, 49, 50] dim 5 route K1+reduce12+certify how table | table exit (A, x) A sha 9c465af3700f08e6 x=(10, 13) | LR7 solve calls 1 status OK m=0 tried=[0] nodes(d1..6)=[1, 1, 1, 1, 0, 0] width=21
+   cert a/D=9/14 closed True eq True | Q218 h1 cert 9/14 same True | Q218 h1 r7 row (u, A, x, a, D) same True
+   C_ok 5: d4cl7.py:32 1, dispatch7.py:55 1, lr7bind6.py:37 1, lr7ip.py:330 1, threefcl7.py:57 1
+     C_ok site lr7ip.py:330 -> True ops mul 18/mod 12/sub 6/cmp 14
+     C_ok site lr7bind6.py:37 -> True ops mul 18/mod 12/sub 6/cmp 14
+     C_ok site d4cl7.py:32 -> True ops mul 18/mod 12/sub 6/cmp 14
+     C_ok site threefcl7.py:57 -> True ops mul 18/mod 12/sub 6/cmp 14
+     C_ok site dispatch7.py:55 -> True ops mul 18/mod 12/sub 6/cmp 14
+   minsafe (apart from C_ok) dispatch7.py:56 -> m=2 ops mul 12/mod 12/sub 6/cmp 11 | L57 eq flag 7*m == D ops mul 1/eq 1 -> True
+   solver box checks: lr7ip.py:196 inP 332 (cmp 2161), lr7ip.py:325 final box 1 (cmp 12)
+   congruence checks: lr7ip.py:159 lambda_basis closure 1, lr7ip.py:325 congruence 1 | ops lr7ip.py:159 lambda_basis closure eq 7, lr7ip.py:159 lambda_basis closure mod 1, lr7ip.py:325 congruence eq 6, lr7ip.py:325 congruence mod 6, lr7ip.py:325 congruence mul 6, lr7ip.py:325 congruence sub 6
+   family_prep 0 plane7._CACHE 0 | full receipt (dim 5, LR7, 5 sites x1 each 18/12/6/14, closed, dispatch7:56 apart, family_prep 0): True
+== call 24 u=[2, 5, 13, 16, 17, 18] dim 5 route K1+reduce12+certify how table | table exit (A, x) A sha a2fc7decc9b3476c x=(2, 5) | LR7 solve calls 1 status OK m=0 tried=[0] nodes(d1..6)=[1, 1, 0, 0, 0, 0] width=15
+   cert a/D=15/112 closed True eq True | Q218 h1 cert 15/112 same True | Q218 h1 r7 row (u, A, x, a, D) same True
+   C_ok 5: d4cl7.py:32 1, dispatch7.py:55 1, lr7bind6.py:37 1, lr7ip.py:330 1, threefcl7.py:57 1
+     C_ok site lr7ip.py:330 -> True ops mul 18/mod 12/sub 6/cmp 14
+     C_ok site lr7bind6.py:37 -> True ops mul 18/mod 12/sub 6/cmp 14
+     C_ok site d4cl7.py:32 -> True ops mul 18/mod 12/sub 6/cmp 14
+     C_ok site threefcl7.py:57 -> True ops mul 18/mod 12/sub 6/cmp 14
+     C_ok site dispatch7.py:55 -> True ops mul 18/mod 12/sub 6/cmp 14
+   minsafe (apart from C_ok) dispatch7.py:56 -> m=16 ops mul 12/mod 12/sub 6/cmp 11 | L57 eq flag 7*m == D ops mul 1/eq 1 -> True
+   solver box checks: lr7ip.py:196 inP 130 (cmp 1553), lr7ip.py:325 final box 1 (cmp 12)
+   congruence checks: lr7ip.py:159 lambda_basis closure 1, lr7ip.py:325 congruence 1 | ops lr7ip.py:159 lambda_basis closure eq 7, lr7ip.py:159 lambda_basis closure mod 1, lr7ip.py:325 congruence eq 6, lr7ip.py:325 congruence mod 6, lr7ip.py:325 congruence mul 6, lr7ip.py:325 congruence sub 6
+   family_prep 0 plane7._CACHE 0 | full receipt (dim 5, LR7, 5 sites x1 each 18/12/6/14, closed, dispatch7:56 apart, family_prep 0): True
+== call 25 u=[8, 12, 22, 31, 36, 58] dim 5 route K1+reduce12+certify how table | table exit (A, x) A sha bfa83c096d890361 x=(8, -3) | LR7 solve calls 1 status OK m=0 tried=[0] nodes(d1..6)=[1, 1, 2, 2, 0, 0] width=22
+   cert a/D=197/252 closed True eq True | Q218 h1 cert 197/252 same True | Q218 h1 r7 row (u, A, x, a, D) same True
+   C_ok 5: d4cl7.py:32 1, dispatch7.py:55 1, lr7bind6.py:37 1, lr7ip.py:330 1, threefcl7.py:57 1
+     C_ok site lr7ip.py:330 -> True ops mul 18/mod 12/sub 6/cmp 14
+     C_ok site lr7bind6.py:37 -> True ops mul 18/mod 12/sub 6/cmp 14
+     C_ok site d4cl7.py:32 -> True ops mul 18/mod 12/sub 6/cmp 14
+     C_ok site threefcl7.py:57 -> True ops mul 18/mod 12/sub 6/cmp 14
+     C_ok site dispatch7.py:55 -> True ops mul 18/mod 12/sub 6/cmp 14
+   minsafe (apart from C_ok) dispatch7.py:56 -> m=36 ops mul 12/mod 12/sub 6/cmp 11 | L57 eq flag 7*m == D ops mul 1/eq 1 -> True
+   solver box checks: lr7ip.py:196 inP 582 (cmp 3422), lr7ip.py:325 final box 1 (cmp 12)
+   congruence checks: lr7ip.py:159 lambda_basis closure 1, lr7ip.py:325 congruence 1 | ops lr7ip.py:159 lambda_basis closure eq 7, lr7ip.py:159 lambda_basis closure mod 1, lr7ip.py:325 congruence eq 6, lr7ip.py:325 congruence mod 6, lr7ip.py:325 congruence mul 6, lr7ip.py:325 congruence sub 6
+   family_prep 0 plane7._CACHE 0 | full receipt (dim 5, LR7, 5 sites x1 each 18/12/6/14, closed, dispatch7:56 apart, family_prep 0): True
+== call 26 u=[4, 9, 11, 15, 16, 19] dim 5 route K1+reduce12+certify how table | table exit (A, x) A sha 65789067265eff45 x=(4, 9) | LR7 solve calls 1 status OK m=0 tried=[0] nodes(d1..6)=[1, 1, 0, 0, 0, 0] width=19
+   cert a/D=2/7 closed True eq True | Q218 h1 cert 2/7 same True | Q218 h1 r7 row (u, A, x, a, D) same True
+   C_ok 5: d4cl7.py:32 1, dispatch7.py:55 1, lr7bind6.py:37 1, lr7ip.py:330 1, threefcl7.py:57 1
+     C_ok site lr7ip.py:330 -> True ops mul 18/mod 12/sub 6/cmp 14
+     C_ok site lr7bind6.py:37 -> True ops mul 18/mod 12/sub 6/cmp 14
+     C_ok site d4cl7.py:32 -> True ops mul 18/mod 12/sub 6/cmp 14
+     C_ok site threefcl7.py:57 -> True ops mul 18/mod 12/sub 6/cmp 14
+     C_ok site dispatch7.py:55 -> True ops mul 18/mod 12/sub 6/cmp 14
+   minsafe (apart from C_ok) dispatch7.py:56 -> m=1 ops mul 12/mod 12/sub 6/cmp 11 | L57 eq flag 7*m == D ops mul 1/eq 1 -> True
+   solver box checks: lr7ip.py:196 inP 130 (cmp 1549), lr7ip.py:325 final box 1 (cmp 12)
+   congruence checks: lr7ip.py:159 lambda_basis closure 1, lr7ip.py:325 congruence 1 | ops lr7ip.py:159 lambda_basis closure eq 7, lr7ip.py:159 lambda_basis closure mod 1, lr7ip.py:325 congruence eq 6, lr7ip.py:325 congruence mod 6, lr7ip.py:325 congruence mul 6, lr7ip.py:325 congruence sub 6
+   family_prep 0 plane7._CACHE 0 | full receipt (dim 5, LR7, 5 sites x1 each 18/12/6/14, closed, dispatch7:56 apart, family_prep 0): True
+== call 27 u=[1, 4, 6, 7, 8, 9] dim 5 route K1+reduce12+certify how table | table exit (A, x) A sha 2fd327d305217389 x=(1, 4) | LR7 solve calls 1 status OK m=1 tried=[0, 1] nodes(d1..6)=[2, 2, 1, 1, 0, 0] width=23
+   cert a/D=29/49 closed True eq True | Q218 h1 cert 29/49 same True | Q218 h1 r7 row (u, A, x, a, D) same True
+   C_ok 5: d4cl7.py:32 1, dispatch7.py:55 1, lr7bind6.py:37 1, lr7ip.py:330 1, threefcl7.py:57 1
+     C_ok site lr7ip.py:330 -> True ops mul 18/mod 12/sub 6/cmp 14
+     C_ok site lr7bind6.py:37 -> True ops mul 18/mod 12/sub 6/cmp 14
+     C_ok site d4cl7.py:32 -> True ops mul 18/mod 12/sub 6/cmp 14
+     C_ok site threefcl7.py:57 -> True ops mul 18/mod 12/sub 6/cmp 14
+     C_ok site dispatch7.py:55 -> True ops mul 18/mod 12/sub 6/cmp 14
+   minsafe (apart from C_ok) dispatch7.py:56 -> m=7 ops mul 12/mod 12/sub 6/cmp 11 | L57 eq flag 7*m == D ops mul 1/eq 1 -> True
+   solver box checks: lr7ip.py:196 inP 502 (cmp 4431), lr7ip.py:325 final box 1 (cmp 12)
+   congruence checks: lr7ip.py:159 lambda_basis closure 2, lr7ip.py:325 congruence 1 | ops lr7ip.py:159 lambda_basis closure eq 14, lr7ip.py:159 lambda_basis closure mod 2, lr7ip.py:325 congruence eq 6, lr7ip.py:325 congruence mod 6, lr7ip.py:325 congruence mul 6, lr7ip.py:325 congruence sub 6
+   family_prep 0 plane7._CACHE 0 | full receipt (dim 5, LR7, 5 sites x1 each 18/12/6/14, closed, dispatch7:56 apart, family_prep 0): True
+== call 28 u=[3, 6, 8, 9, 11, 12] dim 5 route K1+reduce12+certify how table | table exit (A, x) A sha dce8adac21f2af98 x=(3, 8) | LR7 solve calls 1 status OK m=0 tried=[0] nodes(d1..6)=[1, 1, 0, 0, 0, 0] width=22
+   cert a/D=2/7 closed True eq True | Q218 h1 cert 2/7 same True | Q218 h1 r7 row (u, A, x, a, D) same True
+   C_ok 5: d4cl7.py:32 1, dispatch7.py:55 1, lr7bind6.py:37 1, lr7ip.py:330 1, threefcl7.py:57 1
+     C_ok site lr7ip.py:330 -> True ops mul 18/mod 12/sub 6/cmp 14
+     C_ok site lr7bind6.py:37 -> True ops mul 18/mod 12/sub 6/cmp 14
+     C_ok site d4cl7.py:32 -> True ops mul 18/mod 12/sub 6/cmp 14
+     C_ok site threefcl7.py:57 -> True ops mul 18/mod 12/sub 6/cmp 14
+     C_ok site dispatch7.py:55 -> True ops mul 18/mod 12/sub 6/cmp 14
+   minsafe (apart from C_ok) dispatch7.py:56 -> m=1 ops mul 12/mod 12/sub 6/cmp 11 | L57 eq flag 7*m == D ops mul 1/eq 1 -> True
+   solver box checks: lr7ip.py:196 inP 162 (cmp 1477), lr7ip.py:325 final box 1 (cmp 12)
+   congruence checks: lr7ip.py:159 lambda_basis closure 1, lr7ip.py:325 congruence 1 | ops lr7ip.py:159 lambda_basis closure eq 7, lr7ip.py:159 lambda_basis closure mod 1, lr7ip.py:325 congruence eq 6, lr7ip.py:325 congruence mod 6, lr7ip.py:325 congruence mul 6, lr7ip.py:325 congruence sub 6
+   family_prep 0 plane7._CACHE 0 | full receipt (dim 5, LR7, 5 sites x1 each 18/12/6/14, closed, dispatch7:56 apart, family_prep 0): True
+== call 29 u=[3, 10, 13, 17, 25, 39] dim 5 route K1+reduce12+certify how table | table exit (A, x) A sha ffb28d0469973c35 x=(3, 1) | LR7 solve calls 1 status OK m=0 tried=[0] nodes(d1..6)=[1, 0, 0, 0, 0, 0] width=17
+   cert a/D=2/7 closed True eq True | Q218 h1 cert 2/7 same True | Q218 h1 r7 row (u, A, x, a, D) same True
+   C_ok 5: d4cl7.py:32 1, dispatch7.py:55 1, lr7bind6.py:37 1, lr7ip.py:330 1, threefcl7.py:57 1
+     C_ok site lr7ip.py:330 -> True ops mul 18/mod 12/sub 6/cmp 14
+     C_ok site lr7bind6.py:37 -> True ops mul 18/mod 12/sub 6/cmp 14
+     C_ok site d4cl7.py:32 -> True ops mul 18/mod 12/sub 6/cmp 14
+     C_ok site threefcl7.py:57 -> True ops mul 18/mod 12/sub 6/cmp 14
+     C_ok site dispatch7.py:55 -> True ops mul 18/mod 12/sub 6/cmp 14
+   minsafe (apart from C_ok) dispatch7.py:56 -> m=1 ops mul 12/mod 12/sub 6/cmp 11 | L57 eq flag 7*m == D ops mul 1/eq 1 -> True
+   solver box checks: lr7ip.py:196 inP 65 (cmp 780), lr7ip.py:325 final box 1 (cmp 12)
+   congruence checks: lr7ip.py:159 lambda_basis closure 1, lr7ip.py:325 congruence 1 | ops lr7ip.py:159 lambda_basis closure eq 7, lr7ip.py:159 lambda_basis closure mod 1, lr7ip.py:325 congruence eq 6, lr7ip.py:325 congruence mod 6, lr7ip.py:325 congruence mul 6, lr7ip.py:325 congruence sub 6
+   family_prep 0 plane7._CACHE 0 | full receipt (dim 5, LR7, 5 sites x1 each 18/12/6/14, closed, dispatch7:56 apart, family_prep 0): True
+== call 30 u=[9, 12, 13, 26, 39, 41] dim 5 route K1+reduce12+certify how table | table exit (A, x) A sha fab644a38489c3ac x=(9, 2) | LR7 solve calls 1 status OK m=0 tried=[0] nodes(d1..6)=[1, 0, 0, 0, 0, 0] width=21
+   cert a/D=43/91 closed True eq True | Q218 h1 cert 43/91 same True | Q218 h1 r7 row (u, A, x, a, D) same True
+   C_ok 5: d4cl7.py:32 1, dispatch7.py:55 1, lr7bind6.py:37 1, lr7ip.py:330 1, threefcl7.py:57 1
+     C_ok site lr7ip.py:330 -> True ops mul 18/mod 12/sub 6/cmp 14
+     C_ok site lr7bind6.py:37 -> True ops mul 18/mod 12/sub 6/cmp 14
+     C_ok site d4cl7.py:32 -> True ops mul 18/mod 12/sub 6/cmp 14
+     C_ok site threefcl7.py:57 -> True ops mul 18/mod 12/sub 6/cmp 14
+     C_ok site dispatch7.py:55 -> True ops mul 18/mod 12/sub 6/cmp 14
+   minsafe (apart from C_ok) dispatch7.py:56 -> m=13 ops mul 12/mod 12/sub 6/cmp 11 | L57 eq flag 7*m == D ops mul 1/eq 1 -> True
+   solver box checks: lr7ip.py:196 inP 65 (cmp 780), lr7ip.py:325 final box 1 (cmp 12)
+   congruence checks: lr7ip.py:159 lambda_basis closure 1, lr7ip.py:325 congruence 1 | ops lr7ip.py:159 lambda_basis closure eq 7, lr7ip.py:159 lambda_basis closure mod 1, lr7ip.py:325 congruence eq 6, lr7ip.py:325 congruence mod 6, lr7ip.py:325 congruence mul 6, lr7ip.py:325 congruence sub 6
+   family_prep 0 plane7._CACHE 0 | full receipt (dim 5, LR7, 5 sites x1 each 18/12/6/14, closed, dispatch7:56 apart, family_prep 0): True
+== SUMMARY calls 30 | full receipts 30/30 | cert same as Q218 h1 30/30 | table-exit row (u, A, x, a, D) same as Q218 h1 30/30
+   total C_ok d4cl7.py:32 30
+   total C_ok dispatch7.py:55 30
+   total C_ok lr7bind6.py:37 30
+   total C_ok lr7ip.py:330 30
+   total C_ok threefcl7.py:57 30
+   total box cmp lr7ip.py:196 inP 74394
+   total box cmp lr7ip.py:203 d=1 zero row 6
+   total box cmp lr7ip.py:325 final box 360
+   total box lr7ip.py:196 inP 9195
+   total box lr7ip.py:203 d=1 zero row 3
+   total box lr7ip.py:325 final box 30
+   total cong lr7ip.py:159 lambda_basis closure 37
+   total cong lr7ip.py:325 congruence 30
+   total cong ops lr7ip.py:159 lambda_basis closure eq 259
+   total cong ops lr7ip.py:159 lambda_basis closure mod 37
+   total cong ops lr7ip.py:325 congruence eq 180
+   total cong ops lr7ip.py:325 congruence mod 180
+   total cong ops lr7ip.py:325 congruence mul 180
+   total cong ops lr7ip.py:325 congruence sub 180
+   total family_prep 0
+   total lr7 solve calls 30
+   total minsafe dispatch7.py:56 30

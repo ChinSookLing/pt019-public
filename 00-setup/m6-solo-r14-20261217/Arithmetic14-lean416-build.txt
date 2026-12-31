@@ -1,0 +1,12 @@
+'PT019.R14.exampleOne' does not depend on any axioms
+'PT019.R14.exampleTwo' does not depend on any axioms
+'PT019.R14.exampleThree' does not depend on any axioms
+'PT019.R14.exampleThreeOther' does not depend on any axioms
+'PT019.R14.onePeriod' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PT019.R14.fourSurvive' depends on axioms: [propext, Quot.sound]
+'PT019.R14.twoStripes' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PT019.R14.connectedImpossible' depends on axioms: [propext, Quot.sound]
+'PT019.R14.splitImpossible' depends on axioms: [propext, Quot.sound]
+'PT019.R14.longA' depends on axioms: [propext, Quot.sound]
+'PT019.R14.mixed' depends on axioms: [propext, Quot.sound]
+leanrc=0

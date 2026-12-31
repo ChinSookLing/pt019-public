@@ -1,0 +1,2 @@
+# Q236 S3 · TEST
+S1 FINAL, S2 + ADDENDUM retained unchanged. S3 completed in scope: k235 double-run, actual chain6/chain6s double observation, 678 B5 / 11663 GSO, 36 B7 / 370 GSO, 41 source rows. Original k235 output differs only interpreter line. Q230 archival JSON absent, regenerated actual observed counts (not archived bytes); Q240 formula from incoming README only, source checked. No PROOF or ledger edit. Q215 FINAL OPEN. Stop.

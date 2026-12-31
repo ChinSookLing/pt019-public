@@ -1,0 +1,6 @@
+id	item	source	application	state
+E1	dom7.rank storage 7a+7; TR limited to cross-reduction; 5a+7 counterexample	Q204 L7 and user A00 report	not imported into W6; generic 2beta+1 raw bound; no counterexample rerun	reported signed scope, no new proof
+E2	319 rank5 k parameter	Q204 L8	no table k bound at high rank	numeric OPEN
+E3	410 dim5 independent rank slot	Q204 L9	17952440920484 -> 8434470884; control <=20A(3)=80 separate; old slot retained	TEST candidate; do not change P7
+E4	407 sort	Q204 L10	295240 enumeration retained; comparator implementation OPEN; W6 small-sort model also conditional	OPEN
+E5	290/436 atan2	Q204 L11	original domain GAP; not tested in W6 replay	OPEN

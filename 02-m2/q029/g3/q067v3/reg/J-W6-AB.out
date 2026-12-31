@@ -1,0 +1,13 @@
+# PT019-Q067 joint TEST | order=AB | part=W6 | 1000
+# loaded a49 as pt019cl7.main.a49: lattice, poly45, selector
+# loaded c45 as pt019cl7.main.c45: pairs, q4, q41_layers, rank3, selector, selector7, sub, t7
+# a49 data finite.json consumed from pinned verified bytes sha256 ac9e2b951b205d02242fea7734553d05807c2f698b4ebf469a6a378f47ec9b72
+# c45 data c36_scan.out consumed from pinned verified bytes sha256 5f4c43ea9d285918fcc9522cf59d292079c7e838910d7f8ae4d49d0eda745fac
+# a49 zip f2a09e1251c71b2bb25f7f564521f0a5236eb08dd3c2d3a0cc2e2b8c5997a54a | lattice=da729a7152396157 poly45=22fa89404ad921f1 selector=43310791ed25a123
+# c45 zip 39e22f4e8f46d6a2186b6a61e9745329a42e88521cd8cbb783fc54d0dfa1bfdd | pairs=671d332661497030 q4=e67b0aa45dd82150 q41_layers=733b8e0f610e89d6 rank3=f5667b0677f44103 selector=98b3f0ff273dfc2f selector7=34586891d2dbc6bf sub=4e59fbf8a5b23fc5 t7=da69f1048267c0ef
+T3 CL7 W6 centre -> A49-T01: r=2 families=1000 all: six rows >=1/6, box rho=1/(42L) exact, deterministic; max tau=0 (bound 0); max distinct |v|=5; branches={'finite': 1000}; max centre denominator=168
+T3 CL7 W6 centre -> A49-T01: r=3 families=1000 all: six rows >=1/6, box rho=1/(42L) exact, deterministic; max tau=3 (bound 6); max distinct |v|=5; branches={'finite': 1000}; max centre denominator=216
+T3 CL7 W6 centre -> A49-T01: r=4 families=1000 all: six rows >=1/6, box rho=1/(42L) exact, deterministic; max tau=4 (bound 12); max distinct |v|=5; branches={'finite': 1000}; max centre denominator=624
+T3 CL7 W6 centre -> A49-T01: r=5 families=1000 all: six rows >=1/6, box rho=1/(42L) exact, deterministic; max tau=3 (bound 18); max distinct |v|=5; branches={'finite': 986, 'middle-babai': 10, 'rank1': 1, 'rank2': 2, 'rank3': 1}; max centre denominator=262418
+# interleaved C45 calls: 40 all pass 7*min>=D
+# post-run: all module/data hashes and identities re-verified; no bare package name in sys.modules; RESULT TEST

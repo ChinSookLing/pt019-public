@@ -1,0 +1,9 @@
+97 input hashes + zip members verified; 1715 cost rows, 1004 call rows
+command: python3 -I -S -B recalc.py
+Python: 3.13.5
+unique direct inputs: 338
+branches: {'finite': 47, 'middle-babai': 61, 'rank1': 117, 'rank2': 43, 'rank3': 46, 'rank3-Z14': 12, 'rank4': 12}
+L146 executions: 18
+closed+match failures: 0
+missing directed branches: []
+Full loader/chain not run: dependencies absent. Direct frozen selector only.

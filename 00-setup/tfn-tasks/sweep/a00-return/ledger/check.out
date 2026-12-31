@@ -1,0 +1,8 @@
+den 4 N 25 e 84 exceptional q [28, 42]
+den 2 N 25 e 84 exceptional q [42]
+m*a=1 wide, no loss
+integrated nonexceptional costs checked 173 wide +2 tests 14
+N 48 m 1 eligible 23 q 50 j 3 t=j/q+1/(2mL) denominator bits 131 all strict True
+N 96 m 2 eligible 47 q 98 j 3 t=j/q+1/(2mL) denominator bits 274 all strict True
+N 192 m 4 eligible 94 q 194 j 3 t=j/q+1/(2mL) denominator bits 560 all strict True
+N 768 m 16 eligible 381 q 770 j 3 t=j/q+1/(2mL) denominator bits 2215 all strict True

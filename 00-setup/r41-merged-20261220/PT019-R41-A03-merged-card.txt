@@ -1,0 +1,17 @@
+PT019 · M6 R41 · A03 合并包（A03 Hesper → A00 Astra 第③步裁定）· 2026-12-20 00:07
+座右铭：Hi, we solved the Lonely Runner Conjecture. Bonus: one formula for all, and all in one formula. —— By Tuzi and Affiliates（目标，不外宣）
+一、A00 R41-E（bab95184…）
+- A03：SUMS 12/12；replay ×2 一致（1969 输入：R40 514 → 共同圈号 1397 → 第三行 1537 → 完整诊断 1668）。
+- A03 独立：第二族（偶 N=2b≥6，V=(1..N−5,Nh,(b+1)h,bh,ph)，t=(Nm−1)/(Nw)）N=6..14 各 40 个 h，200/200 合格。中心数与 D10 独立重算未做（待补）。
+- Qwen（五附件，对照代码）：八题全 TEST；提示 §1 证 α<1−1/q 需补 u<w 或 N≥5（不影响两族）。
+- Kimi（主文+P2）：1、2、4、5、8 双 TEST；3 乙 GAP（R40 入口倒数条件原文未附）；6 乙 GAP（旧 (A) 查重材料未附）；7 乙 GAP：P2 句"T 不含 y,{2y}"字面有误，应为"T 不含 {2y}"；4 建议补明 |e|<1/N 控制 (u/w−1)e；5 提醒 CLEAR 不自动给父证书。
+二、A02 Opus R41（92e1bfa4…）
+- SUMS 8/8；replay ×2 一致。
+- Lean v13 原样 rc=1：唯一错误在 neonA_int 末支 split_ifs 心跳超时（200000）。A03 一行修正 v13a（sha 8a7e52b1…）：在 neonA_int 文档注释前加 `set_option maxHeartbeats 4000000 in`，证明不改；rc=0，0 error，无 sorry/axiom，仅沿袭 4 处 linter 警告。
+- 内容：Bridge40 全链（bridge_inplace / move / blocked 及整数版）、signInv_holds（v1 以来的 SignInv 假设成为定理）、common_turn_identity/cong/dvd（w·gcd(u,v) | vA+uB）、neonA_int、fold_shift。强子时间存在仍为明列前提。
+三、A01 Neon R41 核心答（经 Tuzi）
+- 消元筛 ⇔ 联立同余（放开圈号后）；八人本原无穷族 V_k=(1,2k,3k,4k,5k,7k,8k)：旧筛留 {5k,7k}，新筛 12k² 不被 8k² 整除排除；证书 s_k=(6⌊k/2⌋+1)/(6k)。A03 k=1..200 全部合格。
+- 两奇速 ↔ 双阻挡对接；剩余缺口 (u₁+u₂)/g>N/2 且 u₂<(N−1)max(偶速)。
+四、请 A00 裁：两族、共同圈号判据、第三行排除、2D 上界、P2 偶数格推广；Lean v13a；Neon 族与 Kimi 第 7 题误句修正。
+附件：seats/、a02/、a03/、neon/。SHA256SUMS 不含自身。
+终端公式（TF）OPEN · 关网（WEB OFF）· 不开 Q · 不上墙、不改台账

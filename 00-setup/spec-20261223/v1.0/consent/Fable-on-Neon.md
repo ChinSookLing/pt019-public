@@ -1,0 +1,1 @@
+Fable 关于 Neon 表态的附注（2026-12-23 09:30，经 Tuzi 转）：Neon 表态与 Fable 所读一致；Neon 未见 TFN_Final.lean 原码，仅依说明页核认，Fable 确认原码与说明页一字不差（三句：TFN_Final_named、final_of_final_named、exists_of_final_named）；Neon 列 SHA 前八位（两包、候选、八个内含档）全对；丙段末 [cite: ...] 为界面残留，入档可删；"程序与文档一致"Fable 只能佐证到计数相符。

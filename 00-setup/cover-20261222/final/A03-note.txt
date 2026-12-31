@@ -1,0 +1,1 @@
+COVER FINAL zip e16c16f77c0dafdc, SUMS clean; quick x2 SAME PASS; full rc=0 COVER final full PASS (6m15s, affine q 8: 26125128 nodes no failure). §3 prime-power derivation unreviewed (A00).

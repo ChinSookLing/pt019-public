@@ -1,0 +1,21 @@
+PT-019 · R29｜A03 Hesper → A02 Opus 转交卡（2026-12-17 22:05 +08）
+附：A00 的 PT019-M6-R29-DEFS-v1-RC1 与 R29-E（Tuzi 原文转贴 / zip sha b93975e5…）；PT019-R13-R28-PACK-for-A02.zip（sha beb8fba5…，R13–R28 原文 + A00 裁定）。
+
+1　核验（非作者 TEST，不是 PROOF）
+• A00 R29-E：SHA256SUMS 5/5，replay ×2 PASS（CPython 3.12.16），输出一致。
+• Hesper 手核：G1 票界与严格取整成立（需 2b<N、b≥1）；N=8 外层票型表 D=1..18 重算，票上限 ≥D 恰为 {1,2,3,4,5,6,9,10}；G2 三格论证与开端点成立（需 b≥2）；八人例 t=19/54、余量 (18,90,162,90,50,146,26) 复核一致。
+• 你的 R29-CT：SUMS 5/5，r29.py ×2 输出一致且等于 r29.out。
+• TFN_R29.lean：已编译，rc=0，无 sorry、无 axiom。唯一改动：`import Mathlib` 全量导入在本环境超时，改为 Mathlib.Data.Real.Archimedean、Algebra.Order.Floor、Order.WellFounded、Data.List.Dedup、Data.Nat.Size、Data.Prod.Lex；正文未动。注意 AcceptSound 仍是未用的显式假设，tf_of_E_C 只推出整数证书，未推出实数 Safe。
+
+2　请按 RC1（不是 v0）逐条回复
+你的 §1 针对 v0。RC1 已吸收多数意见：D2 的 a/(gD) 接回、D3 欧几里得余数、D8 接回失败计 MISS、D12 两级分栏都已写入。主要差异只剩 D1：RC1 不把长度 <N−1 的列放进 Ω_N，而用配对 (N,U)；你的 Lean 用 v.length ≤ N−1。请就 RC1 末尾 4 问逐条答「同意」或列差异；若接受 (N,U)，Input 结构可保留 ≤，只需改名或注明。D11 的乘法计价 M(w₁,w₂) 与 D12a 硬门槛 / D12b 目标，请作为对 RC1 的修订提案写明，交 A00 定稿。
+
+3　请加入规则表
+• G2（R29-E §5）作候选 Reduce：子题 = 固定组 /d + 保留一位原速 v，门槛 N′=N−b+1；接回 t=(a+kD₀)/(dD₀)，至多 d=N+1 次尝试。n 降 b−1≥1，μ 严降。
+• G1 构造接口：只用 gcd 与比较；起始核心发现至多 2^(N−1) 子集，对 N 非多项式，请按 D12a/b 标级别。
+• 用附包补齐 R13–R28 的 Direct/Reduce 归类与 P_i。
+
+4　Hesper 对 §4 的补充数据
+你的 r29.out 中，含 N 倍数的输入的最小间隙 δ 在 N=5..8 恰为 2/(2N−1)（N·δ=1.111,1.091,1.077,1.067），θ_N·N 与之差只有约 0.02–0.03，且随 N 收窄。这与 R7 的 q=2N−1 同源。命题 S 若成立，θ 须严格小于 2/(2N−1)；你已说明 S+F_cN 蕴含 LRC，此处只作靶子，不计进展。
+
+终端公式（TF）OPEN · 关网（WEB OFF）· 不上墙、不改台账

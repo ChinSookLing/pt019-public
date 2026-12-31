@@ -1,0 +1,11 @@
+§1 z* min U 65/396 >1/9 True
+ z 10/63 small U min 1/9 labels blocked: [(1, True), (5, True), (7, True)]
+ z 8/45 small U min 1/9 labels blocked: [(1, True), (5, True), (7, True)]
+ z 1/6 small U min 1/6 labels blocked: [(1, True), (5, True), (7, True)]
+§1 mother t 13/132 =13/132? True >=1/12 True
+§2 5/36 C min 1/12 B fold 1/18
+§2 all 12 blocked True
+§2 269/1950,271/1950,2/39 ['1/15', '1/15', '1/13']
+§4.1 299/780 1/20 301/780 7/130 1/42 1/14
+  z 15/98 [(19, True), (52, True), (14, True)]
+  z 13/84 [(19, True), (52, True), (14, True)]

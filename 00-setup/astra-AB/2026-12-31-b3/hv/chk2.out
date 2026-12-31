@@ -1,0 +1,82 @@
+OK   206 fold D=31 -> (1,7,8) 
+OK   206 s=7/15 folds 7,4,4 /15 
+OK   206 14/31: speed7 5/31 
+OK   206 15/31: speed8 4/31 
+OK   206 table V solvable (Fraction(8, 31), Fraction(21, 31))
+OK   210 harmonic 56/465>1/12 
+OK   210 31/30 and 124/15 
+OK   210 family L=1 fold mod 31L 
+OK   210 family L=16 fold mod 31L 
+OK   210 family L=31 fold mod 31L 
+OK   210 family L=2 fold mod 31L 
+OK   211 max strict companion residue 
+OK   215 fold D=25 -> (3,10,11) 
+OK   215 listed safe intervals present [('1/15', '4/55'), ('3/25', '9/55'), ('11/50', '14/55'), ('21/50', '24/55'), ('26/55', '12/25'), ('13/25', '29/55'), ('31/55', '29/50'), ('41/55', '39/50'), ('46/55', '22/25'), ('51/55', '14/15')]
+OK   215 42*21/50 -> 9/25 
+OK   216 25K=110+10B: K=6,B=4 
+OK   216 ||14s|| on [1/15,4/55] <= 1/15 1/15
+OK   216 ||14s|| on [21/50,24/55] <= 3/25 3/25
+OK   215 table solvable at 1/4 
+OK   218 V8 D=18 intervals [('1/12', '5/54'), ('7/36', '11/54'), ('13/54', '11/42'), ('13/36', '17/42')]
+OK   218 1/5 in 2nd, 1/4 in 3rd; [13/54,7/27] len 1/54 
+OK   218 grid neighbours fail (1/5,1/4) and I inside one cell 
+OK   218 p/54<2/6 -> p<18 ; lcm=20 
+OK   219 [3/28,1/9] in safe(W,1/10) 
+OK   219 1/8 safe too 
+OK   219 grid 4/41,5/41 third heights 2/41,3/41 (Fraction(2, 41), Fraction(3, 41))
+OK   219 1/9-3/28=1/252; 252/5 
+OK   221 lemma exhaustive N<=9 cases=30531 bad=0
+OK   222 three times safe for U at 1/8 [Fraction(1, 5), Fraction(1, 7), Fraction(1, 7)]
+OK   222 window 1/5±3/640 safe for U 
+OK   222 v*3/320<2/8 -> v<80/3 ; 70>80/3 
+OK   222 (Astra rev) component [25/128,5/24] [(Fraction(25, 128), Fraction(5, 24))]
+OK   223 q=59 a=6 k=5 got 6,9
+OK   223 q=61 a=11 k=6 got 6,13
+OK   223 q=67 a=5 k=6 got 8,7
+OK   223 q=71 a=7 k=6 got 6,16
+OK   223 q=73 a=23 k=7 got 9,10
+OK   223 q=83 a=1 k=7 got 9,8
+OK   223 q=97 a=35 k=9 got 15,12
+OK   223 q=101 a=16 k=9 got 9,10
+OK   223 q=107 a=18 k=9 got 9,11
+OK   223 product = 108740878256770223 
+OK   223 H = 36B+235621 = 41588223233592421 
+OK   223 29/71 min 16/71 16/71
+OK   223 Q>H contradiction 
+OK   226 J safe for 1..N-3 (N=5..10) bad=0
+OK   230 47/128 and 13/32 min 1/8 
+OK   230 12*5/128 -> 15/32 > 2/8 
+OK   232 offsets<=1586971 ; others ||u tau||<1/132 
+OK   232 ||B tau||=1/12 
+OK   232 B value 
+OK   233 identities & L1<=3 & other rows only 
+OK   233 3/56<1/8 
+OK   239 only (7,9) lacks <=3-term reps [(7, 9)]
+OK   239 9/(112K)<1/(8K) 
+OK   240 V8\9 at 1/9 >= 1/7 2/9
+OK   240 ||7/9||=2/9<3/8 ; 2/9>1/7 
+OK   243 table [[Fraction(2, 7), Fraction(1, 7), Fraction(2, 7), Fraction(2, 7), Fraction(1, 7)], [Fraction(3, 7), Fraction(2, 7), Fraction(3, 7), Fraction(3, 7), Fraction(2, 7)]]
+OK   243 sides s±1/2 safe for U 
+OK   245 a=3/17,b=4/17 min 2/17 
+OK   245 3a+2b=1 
+OK   246 table 
+OK   249 max ||u tau||=1/56 
+OK   249 7,9 moves >2/8 
+OK   249 3*260/980<1 ; (160+160-260)/980>0 
+OK   250 1/16+1/16-1/8=0 
+OK   252 s=1/8 tau=7/20 [Fraction(1, 8), Fraction(1, 8), Fraction(3, 20)]
+OK   252 s=3/4 tau=1/8 [Fraction(1, 8), Fraction(1, 4), Fraction(1, 8)]
+OK   252 1/8+1/8+3/4=1 
+OK   253 mod41 11,40 (11, 40)
+OK   253 s=13/41 tau=14/41 got (Fraction(7, 1), Fraction(5, 1), Fraction(4, 1)) vw (Fraction(10, 1), Fraction(14, 1))
+OK   253 s=14/41 tau=13/41 got (Fraction(7, 1), Fraction(4, 1), Fraction(4, 1)) vw (Fraction(20, 1), Fraction(13, 1))
+OK   253 13+14+14=41 
+OK   255 9/40 numerators 
+OK   256 2*7/64+31/40=159/160 ; D=13440 
+OK   258 U at 10,15,20 /70 [Fraction(1, 7), Fraction(3, 14), Fraction(1, 7)]
+OK   258 7tau=35/70 5tau=25/70<3/8 
+OK   259 U at 6,30,54 /70 [Fraction(6, 35), Fraction(1, 7), Fraction(1, 7)]
+OK   259 7tau=28/70 tau=24/70 
+OK   259 s'=2s 
+OK   259 actual ||7*15/70||, ||7*30/70|| (Fraction(1, 2), Fraction(0, 1))
+SUMMARY chk2 81 / 81

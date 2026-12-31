@@ -1,0 +1,122 @@
+[
+  {
+    "m": 3,
+    "M": 24,
+    "tables": 2106,
+    "oldBound": 1102,
+    "newBound": 1738,
+    "edge": 26,
+    "cube": 1971,
+    "pair": 2071,
+    "extra": 100,
+    "example": {
+      "W": [
+        1,
+        2,
+        8
+      ],
+      "Q": 6,
+      "H": 36,
+      "S": 11,
+      "gap": 14,
+      "lhs": 36,
+      "rhs": 72,
+      "a": 1,
+      "d": 9,
+      "s": [
+        0,
+        0,
+        1
+      ],
+      "e": [
+        1,
+        2,
+        -1
+      ],
+      "r": 2,
+      "t": 1
+    },
+    "inBoxGain": {
+      "W": [
+        1,
+        4,
+        16
+      ],
+      "Q": 6,
+      "H": 36,
+      "S": 21,
+      "gap": 30,
+      "lhs": 72,
+      "rhs": 72,
+      "a": 1,
+      "d": 15,
+      "s": [
+        0,
+        0,
+        1
+      ],
+      "e": [
+        1,
+        4,
+        1
+      ],
+      "r": 4,
+      "t": 1
+    },
+    "other": {
+      "W": [
+        1,
+        2,
+        8
+      ],
+      "Q": 6,
+      "H": 36,
+      "S": 11,
+      "gap": 14,
+      "lhs": 36,
+      "rhs": 72,
+      "a": 1,
+      "d": 9,
+      "s": [
+        0,
+        0,
+        1
+      ],
+      "e": [
+        1,
+        2,
+        -1
+      ],
+      "r": 2,
+      "t": 1
+    }
+  },
+  {
+    "m": 4,
+    "M": 12,
+    "tables": 1203,
+    "oldBound": 0,
+    "newBound": 0,
+    "edge": 0,
+    "cube": 146,
+    "pair": 186,
+    "extra": 40,
+    "example": null,
+    "inBoxGain": null,
+    "other": null
+  },
+  {
+    "m": 5,
+    "M": 8,
+    "tables": 729,
+    "oldBound": 0,
+    "newBound": 0,
+    "edge": 0,
+    "cube": 4,
+    "pair": 7,
+    "extra": 3,
+    "example": null,
+    "inBoxGain": null,
+    "other": null
+  }
+]

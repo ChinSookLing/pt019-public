@@ -1,0 +1,18 @@
+R19.6.2 fixed7 s=4/7 t=36/827112078667 nodes,width,depth,gcd,blocks= 3 1 2 18 0
+R19.6.2 free s=5/14 t=15/518688761059 nodes,width,depth,gcd,blocks= 1 0 0 6 0
+R19.6.2 fixed6 empty nodes,width,depth,gcd,blocks= 1 0 0 0 0
+R19.6.2 fixed13 s=6/13 t=29/827112078667 nodes,width,depth,gcd,blocks= 14 2 6 47 0
+no-lift-4-None empty nodes,width,depth,gcd,blocks= 4 2 2 5 0
+no-lift-4-4 empty nodes,width,depth,gcd,blocks= 4 1 3 9 0
+no-lift-5-None empty nodes,width,depth,gcd,blocks= 7 2 3 11 0
+no-lift-5-5 empty nodes,width,depth,gcd,blocks= 7 2 4 16 0
+d6 reduced impossible although 2/6 works empty nodes,width,depth,gcd,blocks= 4 2 2 9 1
+d6 same unrestricted s=1/3 t=1/3 nodes,width,depth,gcd,blocks= 1 0 0 2 0
+odd snap s=1/2 t=5/52 nodes,width,depth,gcd,blocks= 1 0 0 3 0
+big4097 s bits=4097 t=5/52 nodes,width,depth,gcd,blocks= 1 0 0 4 1
+big1546 s bits=1546 t=5/52 nodes,width,depth,gcd,blocks= 1 0 0 4 1
+huge empty empty nodes,width,depth,gcd,blocks= 3 1 2 10 1
+wrap s=7/16 t=1/2 nodes,width,depth,gcd,blocks= 1 0 0 1 0
+double miss [1, 3, 4, 5] empty nodes,width,depth,gcd,blocks= 7 2 3 11 0
+double miss [1, 3, 5, 5] empty nodes,width,depth,gcd,blocks= 4 2 2 5 0
+records 17

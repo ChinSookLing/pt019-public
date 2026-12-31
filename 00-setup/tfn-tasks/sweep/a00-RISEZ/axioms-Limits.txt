@@ -1,0 +1,3 @@
+'Rise.shift_blocked' depends on axioms: [propext, Quot.sound]
+'Rise.table46' depends on axioms: [propext]
+'Rise.samples_miss' depends on axioms: [propext, Quot.sound]

@@ -1,0 +1,9 @@
+30 components 40 segments 0 B* 292 B*+ 827/5 4/11 retained 1/11 full 1/11
+31 components 46 segments 32 B* 4239/16 B*+ 4239/16 4/11 retained 2/11 full 2/11
+trapped 9/248 3/80 raw endpoints blocked by 31,50
+6 Astra cell 1 5 speeds PASS
+12 Astra cell 3 5 speeds PASS
+18 Astra cell 3 5 speeds PASS
+24 Astra cell 3 5 speeds PASS
+120 Astra cell 3 5 speeds PASS
+additional direct D3 tests 21420 PASS

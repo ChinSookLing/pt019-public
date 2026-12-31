@@ -1,0 +1,47 @@
+  knots 5 1 3/5 7/25 41/375 67/1875 421/46875
+ delay 5 end 421/46875 net 2057/1953125 jump constant 1000
+  knots 6 1 2/3 7/18 35/162 229/1944 1859/29160 3611/104976
+ delay 6 end 3611/104976 net 88057/3149280 jump constant 37
+  knots 10 1 4/5 31/50 359/750 1847/5000 35633/125000 2474791/11250000 66842089/393750000 2063257481/15750000000 71648872919/708750000000 921513142217/11812500000000
+ delay 10 end 921513142217/11812500000000 net 219487298696467/2953125000000000 jump constant 14
+ delay knots and comparison checked
+ two-coordinate endpoints checked
+list 1 [1, 2, 15, 28, 100, 198, 1001, 2048, 9000]
+ (1) c- 35999/360000 tail 121 690 K 274 min 1
+ (9) pairs H,G 263 L upper max 0
+ (16) last P 200 min 1 at 2
+ dual min y 1871957190563/23648625000000 s-b.y 123272338439/29560781250000 valid True
+ 1/10 positive 2122 isolated 0 mass 399713947/2882880000
+ witness 4/17 folds [4, 8, 8, 7, 8, 7, 8, 2, 6] min 2/17
+list 2 [3, 6, 64, 65, 67, 68, 70, 71, 567]
+ (1) c- 2267/22680 tail 121 690 K 153 min 1
+ (9) pairs H,G 256 L upper max 437/2769
+ (16) last P 134 min 1 at 2
+ minimum PINS slack 932
+ LP compatible with full coverage, unscaled total 212246532751/165579277500
+ dual min y -7831981229/99347566500 s-b.y -46667255251/165579277500 valid False
+ 1/10 positive 136 isolated 2 mass 43976041079/476868319200
+ witness 4951/51840 folds [14853, 22134, 5824, 10775, 20677, 25628, 16310, 11359, 7857] min 91/810
+ 1/9 positive 64 isolated 8 mass 35252617/441544740
+list 3 [1, 30, 130, 131, 133, 134, 136, 137, 1161]
+ (1) c- 4643/46440 tail 121 690 K 175 min 1
+ (9) pairs H,G 256 L upper max 14159/89735
+ (16) last P 266 min 1 at 2
+ minimum PINS slack 84
+ LP compatible with full coverage, unscaled total 19102174944561571/14247882081103125
+ dual min y -441062308661566/1221247035523125 s-b.y -4854292863458446/14247882081103125 valid False
+ 1/10 positive 302 isolated 0 mass 282000437706283/2735593359571800
+ dual min y 1 s-b.y 368408/258467625 valid True
+ witness 101/200 folds [99, 30, 70, 31, 33, 66, 64, 37, 61] min 3/20
+ 1/9 positive 140 isolated 6 mass 912609155327/9542767533390
+list 4 [1, 6, 14, 16, 17, 19, 20, 22, 117]
+ (1) c- 467/4680 tail 121 690 K 105 min 1
+ (9) pairs H,G 257 L upper max 83/525
+ (16) last P 34 min 1 at 2
+ minimum PINS slack 12
+ LP compatible with full coverage, unscaled total 293962082/202076875
+ dual min y -12847979/121246125 s-b.y -91885207/202076875 valid False
+ 1/10 positive 24 isolated 0 mass 59718541/1163962800
+ witness 5/18 folds [5, 6, 2, 8, 5, 5, 8, 2, 9] min 1/9
+ 1/9 positive 10 isolated 12 mass 487/11880
+ 1/10 positive 0 isolated 4 mass 0

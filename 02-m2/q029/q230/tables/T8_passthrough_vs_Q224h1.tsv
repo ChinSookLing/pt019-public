@@ -1,0 +1,15 @@
+file	vs q224/runs/h1/q (cmp211.norm)	sha16 / counts
+edge.fam.tsv	SAME	f75b7f1c678a1ba7
+edge.log	SAME	e3b0c44298fc1c14
+edge.out	SAME	f58392c0a57bb5bb
+edge.r7.tsv	SAME	09cacc0642065743
+edge.stats	SAME	2fe04518bfbd619a
+edge.tsv	SAME	81e9ebca5b19a30d
+replay45.fam.tsv	SAME	f75b7f1c678a1ba7
+replay45.log	SAME	304e9ad5235441d2
+replay45.out	SAME	a493ebd0ef6dbe42
+replay45.r7.tsv	SAME	6dceaa27eaf77ce3
+replay45.stats	SAME	df9dc713437e9c19
+replay45.tsv	SAME	691a8667cc3b9471
+edge.cnt.json	FP1 counters SAME; lr7ip.solve counts SAME	lr7ip.solve=1014 lr7ip.solve status OK=1014
+replay45.cnt.json	FP1 counters SAME; lr7ip.solve counts SAME	g2cl7_v4.rel_basis r=3=24 g2cl7_v4.rel_basis r=4=16 g2cl7_v4.rel_basis r=5=8 lr7ip.solve=14 lr7ip.solve status OK=14

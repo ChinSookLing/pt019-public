@@ -1,0 +1,57 @@
+'PT019Spec.T5R6.P_tgtOk' does not depend on any axioms
+'PT019Spec.T5R6.tgtOk_get' depends on axioms: [propext, Quot.sound]
+'PT019Spec.T5R6.step_pc_form' depends on axioms: [propext, Quot.sound]
+'PT019Spec.T5R6.step_pc_ge_26' depends on axioms: [propext, Quot.sound]
+'PT019Spec.T5R6.step_to_26' depends on axioms: [propext, Quot.sound]
+'PT019Spec.T5R6.g_expand' does not depend on any axioms
+'PT019Spec.T5R6.base_expand' does not depend on any axioms
+'PT019Spec.T5R6.size_expand' does not depend on any axioms
+'PT019Spec.T5R6.prologue_init' depends on axioms: [propext]
+'PT019Spec.T5R6.step_0' depends on axioms: [propext, Quot.sound]
+'PT019Spec.T5R6.step_1' depends on axioms: [propext, Quot.sound]
+'PT019Spec.T5R6.step_2' depends on axioms: [propext, Quot.sound]
+'PT019Spec.T5R6.step_3' depends on axioms: [propext, Quot.sound]
+'PT019Spec.T5R6.step_4' depends on axioms: [propext, Quot.sound]
+'PT019Spec.T5R6.step_5' depends on axioms: [propext, Quot.sound]
+'PT019Spec.T5R6.step_6' depends on axioms: [propext, Quot.sound]
+'PT019Spec.T5R6.step_7' depends on axioms: [propext, Quot.sound]
+'PT019Spec.T5R6.step_8' depends on axioms: [propext, Quot.sound]
+'PT019Spec.T5R6.step_9' depends on axioms: [propext, Quot.sound]
+'PT019Spec.T5R6.step_10' depends on axioms: [propext, Quot.sound]
+'PT019Spec.T5R6.step_11' depends on axioms: [propext, Quot.sound]
+'PT019Spec.T5R6.step_12' depends on axioms: [propext, Quot.sound]
+'PT019Spec.T5R6.step_13' depends on axioms: [propext, Quot.sound]
+'PT019Spec.T5R6.step_14' depends on axioms: [propext, Quot.sound]
+'PT019Spec.T5R6.step_15' depends on axioms: [propext, Quot.sound]
+'PT019Spec.T5R6.step_16' depends on axioms: [propext, Quot.sound]
+'PT019Spec.T5R6.step_17' depends on axioms: [propext, Quot.sound]
+'PT019Spec.T5R6.step_18' depends on axioms: [propext, Quot.sound]
+'PT019Spec.T5R6.step_19' depends on axioms: [propext, Quot.sound]
+'PT019Spec.T5R6.step_20' depends on axioms: [propext, Quot.sound]
+'PT019Spec.T5R6.step_21' depends on axioms: [propext, Quot.sound]
+'PT019Spec.T5R6.step_22' depends on axioms: [propext, Quot.sound]
+'PT019Spec.T5R6.step_23' depends on axioms: [propext, Quot.sound]
+'PT019Spec.T5R6.step_24' depends on axioms: [propext, Quot.sound]
+'PT019Spec.T5R6.step_25' depends on axioms: [propext, Quot.sound]
+'PT019Spec.T5R6.prologue_step' depends on axioms: [propext, Quot.sound]
+'PT019Spec.T5R6.walkLow_P' does not depend on any axioms
+'PT019Spec.T5R6.boolAnd' depends on axioms: [propext]
+'PT019Spec.T5R6.boolOr' depends on axioms: [propext]
+'PT019Spec.T5R6.walkLow_get' depends on axioms: [propext]
+'PT019Spec.T5R6.beq_or5' depends on axioms: [propext, Quot.sound]
+'PT019Spec.T5R6.low_src_jmp' depends on axioms: [propext, Quot.sound]
+'PT019Spec.T5R6.low_src_jlt' depends on axioms: [propext, Quot.sound]
+'PT019Spec.T5R6.step_shape_of' depends on axioms: [propext]
+'PT019Spec.T5R6.pred_in_abs' depends on axioms: [propext, Quot.sound]
+'PT019Spec.T5R6.no_reenter' depends on axioms: [propext, Quot.sound]
+'PT019Spec.T5R6.iv_get' does not depend on any axioms
+'PT019Spec.T5R6.lt_len' does not depend on any axioms
+'PT019Spec.T5R6.list_getD_get' does not depend on any axioms
+'PT019Spec.T5R6.absMem_zero' does not depend on any axioms
+'PT019Spec.T5R6.absMem_advance' depends on axioms: [propext]
+'PT019Spec.T5R6.absMem_write_neg' depends on axioms: [propext, Quot.sound]
+'PT019Spec.T5R6.ne_scratch' does not depend on any axioms
+'PT019Spec.T5R6.frozen_write' depends on axioms: [propext]
+'PT019Spec.T5R6.frozen_of_prologue' does not depend on any axioms
+'PT019Spec.T5R6.step_28' depends on axioms: [propext]
+'PT019Spec.T5R6.abs_pc_ge' does not depend on any axioms

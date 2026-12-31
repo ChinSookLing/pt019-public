@@ -1,0 +1,18 @@
+CL7PATH seed=46 per=8 wall=974s
+calls {'chain6.zr_readout': 48, 'd4.lr2sq': 6, 'd4.witness': 15, 'd4.witness.pair': 15, 'g1.relation_basis5': 8, 'g2.fail_bound': 45, 'g2.rel_basis': 48, 'g2.umn_r7': 48, 'g2.w6': 48, 'm2_first.int_kernel': 141, 'threef.certify': 21, 'umn.lrc_time': 69, 'zrd4.lagrange': 24, 'zrd4.lll': 24, 'zrd4.relation_basis': 40}
+max {'Z.lll.swaps.dim4': 8, 'Z.lll.swaps.dim5': 15, 'd4.witness.5sum-15': 283245, 'd4.witness.D': 12872, 'lrc_time.D': 16, 'lrc_time.trials': 120}
+WIT u=1482,2118,2901,3752,5029,5660 a=4 D=3600 phase=pair
+WIT u=2340,2546,3238,4545,4680,7112 a=5 D=4886 phase=pair
+WIT u=2057,4114,4635,5806,6625,9356 a=5 D=6171 phase=pair
+WIT u=3451,5062,5401,6684,7478,7719 a=2 D=8513 phase=pair
+WIT u=1498,2996,7213,7578,8623,8783 a=4 D=4494 phase=pair
+WIT u=3509,4153,6329,7662,8435,11370 a=2 D=9838 phase=pair
+WIT u=4097,4115,4632,5666,7639,9246 a=5 D=8212 phase=pair
+WIT u=1388,9466,10563,11642,11660,11933 a=6 D=10854 phase=pair
+WIT u=5249,7623,7860,7884,10498,11992 a=3 D=12872 phase=pair
+WIT u=3119,6377,9496,12241,12243,12483 a=15 D=12615 phase=pair
+WIT u=3027,5994,8754,10672,13699,14278 a=8 D=9021 phase=pair
+WIT u=5695,6589,8146,9032,10181,10249 a=1 D=12284 phase=pair
+WIT u=3515,4757,6296,7981,8510,12025 a=6 D=8272 phase=pair
+WIT u=4718,6046,6291,6897,9436,11287 a=4 D=10764 phase=pair
+WIT u=2826,4473,6923,9365,9749,9881 a=16 D=7299 phase=pair

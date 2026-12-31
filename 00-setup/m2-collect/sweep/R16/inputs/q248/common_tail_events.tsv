@@ -1,0 +1,21 @@
+dim	branch	event	actual_source	calls	owner	coeff_c0_c4	scope
+1	rank2	C01	threefcl7:57	1	T_d	742,350,42,0,0	once actual event; same-model price; a,D<=b+4 condition
+1	rank2	C02	g2cl7_v4:124	1	T_d	742,350,42,0,0	once actual event; same-model price; a,D<=b+4 condition
+1	rank2	C04	dispatch7:55	1	T_d	742,350,42,0,0	once actual event; same-model price; a,D<=b+4 condition
+1	rank2	C05	dispatch7:28,56-57	1	T_d	650,310,36,0,0	once actual event; same-model price; a,D<=b+4 condition
+2	rank2	C01	threefcl7:57	1	T_d	742,350,42,0,0	once actual event; same-model price; a,D<=b+4 condition
+2	rank2	C02	g2cl7_v4:124	1	T_d	742,350,42,0,0	once actual event; same-model price; a,D<=b+4 condition
+2	rank2	C04	dispatch7:55	1	T_d	742,350,42,0,0	once actual event; same-model price; a,D<=b+4 condition
+2	rank2	C05	dispatch7:28,56-57	1	T_d	650,310,36,0,0	once actual event; same-model price; a,D<=b+4 condition
+3	rank2	C01	threefcl7:57	1	T_d	742,350,42,0,0	once actual event; same-model price; a,D<=b+4 condition
+3	rank2	C02	g2cl7_v4:124	1	T_d	742,350,42,0,0	once actual event; same-model price; a,D<=b+4 condition
+3	rank2	C04	dispatch7:55	1	T_d	742,350,42,0,0	once actual event; same-model price; a,D<=b+4 condition
+3	rank2	C05	dispatch7:28,56-57	1	T_d	650,310,36,0,0	once actual event; same-model price; a,D<=b+4 condition
+4	rank2	C01	threefcl7:57	1	T_d	742,350,42,0,0	once actual event; same-model price; a,D<=b+4 condition
+4	rank2	C02	g2cl7_v4:124	0	T_d	0,0,0,0,0	once actual event; same-model price; a,D<=b+4 condition
+4	rank2	C04	dispatch7:55	1	T_d	742,350,42,0,0	once actual event; same-model price; a,D<=b+4 condition
+4	rank2	C05	dispatch7:28,56-57	1	T_d	650,310,36,0,0	once actual event; same-model price; a,D<=b+4 condition
+5	rank2	C01	threefcl7:57	1	T_d	742,350,42,0,0	once actual event; same-model price; a,D<=b+4 condition
+5	rank2	C02	g2cl7_v4:124	0	T_d	0,0,0,0,0	once actual event; same-model price; a,D<=b+4 condition
+5	rank2	C04	dispatch7:55	1	T_d	742,350,42,0,0	once actual event; same-model price; a,D<=b+4 condition
+5	rank2	C05	dispatch7:28,56-57	1	T_d	650,310,36,0,0	once actual event; same-model price; a,D<=b+4 condition

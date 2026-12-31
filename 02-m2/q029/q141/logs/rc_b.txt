@@ -1,0 +1,9 @@
+c6v7_chain6 rc=0 wall=85s stdout_vs_q137=SAME
+c6v7_chain6b rc=0 wall=106s stdout_vs_q137=SAME
+c6v7_chain6s rc=0 wall=79s stdout_vs_q137=SAME
+c6v7_edge rc=0 wall=2s stdout_vs_q137=SAME
+c6v7_e0 rc=0 wall=7s stdout_vs_q137=SAME
+c6v7_zr7 rc=0 wall=8s stdout_vs_q137=SAME
+c6v7_zr8 rc=0 wall=59s stdout_vs_q137=SAME
+DONE
+dir rc=0

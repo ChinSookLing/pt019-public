@@ -1,0 +1,13 @@
+--- a/run17.py
++++ b/run17.py
+@@ -10,7 +10,9 @@
+ 
+ def large_family(m,P):
+     N=19*m//12+5
+-    assert m>=24 and P>2*N and P%30==15
++    u=m//3
++    if m%3 or u<8 or (u & (u-1)) or P<3*N or P%30!=15:
++        raise ValueError("outside R17 section 6")
+     L=lcm(*range(1,m+1))
+     M=L*P
+     J=sorted(set(range(3,m+1))|{2*i for i in range(3,m+1,2)}|{2*m})

@@ -1,0 +1,32 @@
+== Part 1: G2 (weights 1 - cos, averages) against A00's (A) (weights sin^2, sums) ==
+
+== Part 2: A00's family V = (1,...,N-2,T), N = 16, T = lcm(1..1280), power h = 1 ==
+lattices tried: Q = 1281..3000 and four larger primes (1724 in all) ; Q still dividing T (weight zero everywhere): 1453 ; with a safe lattice point: 271 ; on which G2 = (A) holds: 0
+smallest value of lambda_Q (1 + sum(1/x_i - 1)) over all lattice points with W > 0: 1.683933  (A00's bound 323/320 = 1.009375)
+
+== Part 3: lemma G3 (lattice point k/Q for the rows not divisible by Q, then a shift of at most 1/(2 gcd) for the rows divisible by Q) ==
+A00's list (N = 16): G3 at lattice point 1/15, shifted by 1/(2T)
+every subset of 1..12 of size 3..8 [neither, by N: [(4, 8), (5, 12), (6, 19)]] lists 3718  safe reduced point with Q <= 2N: 3673  G3 with Q <= 2N: 6    neither: 39
+hard class, subsets of 1..24, N=10                       lists 150   safe reduced point with Q <= 2N: 150   G3 with Q <= 2N: 0    neither: 0
+hard class, subsets of 1..26, N=11                       lists 150   safe reduced point with Q <= 2N: 150   G3 with Q <= 2N: 0    neither: 0
+hard class, subsets of 1..28, N=12                       lists 150   safe reduced point with Q <= 2N: 150   G3 with Q <= 2N: 0    neither: 0
+hard class, subsets of 1..30, N=13                       lists 150   safe reduced point with Q <= 2N: 150   G3 with Q <= 2N: 0    neither: 0
+hard class, subsets of 1..32, N=14                       lists 150   safe reduced point with Q <= 2N: 150   G3 with Q <= 2N: 0    neither: 0
+one speed = lcm(1..2N), others random <= 60, N=8         lists 60    safe reduced point with Q <= 2N: 1     G3 with Q <= 2N: 59   neither: 0
+one speed = lcm(1..2N), others random <= 60, N=10        lists 60    safe reduced point with Q <= 2N: 0     G3 with Q <= 2N: 60   neither: 0
+one speed = lcm(1..2N), others random <= 60, N=12        lists 60    safe reduced point with Q <= 2N: 0     G3 with Q <= 2N: 60   neither: 0
+A00's list (1..N-2, lcm(1..5N^2)), N=16                  lists 1     safe reduced point with Q <= 2N: 0     G3 with Q <= 2N: 1    neither: 0
+A00's list (1..N-2, lcm(1..5N^2)), N=20                  lists 1     safe reduced point with Q <= 2N: 0     G3 with Q <= 2N: 1    neither: 0
+A00's list (1..N-2, lcm(1..5N^2)), N=24                  lists 1     safe reduced point with Q <= 2N: 0     G3 with Q <= 2N: 1    neither: 0
+
+== Summary of checks (passed / cases) ==
+OK        1 / 1       1: G2 margin = 2^(h(d+1))/Q times the (A) margin  (400 random cases)
+OK        1 / 1       1: G2 and (A) decide the same  (400 random cases)
+OK        1 / 1       2: every Q <= 5N^2 divides T, so the row T is at home on all those lattices (Z = 0)
+OK        1 / 1       2: t = (T+2)/(NT) is strictly safe for the whole list
+OK        1 / 1       2: G2 = (A) holds on none of these lattices, although many of them contain safe points
+OK        1 / 1       2: at every lattice point with W > 0 the right side of (A) exceeds the left by the factor >= 323/320
+OK      584 / 584     3: the time produced by G3 is safe for every row (exact arithmetic)
+OK        1 / 1       3: G3 certifies A00's list with a lattice point of denominator <= 2N and a shift of 1/(2T)
+OK        1 / 1       3: t = 1/N + 1/(2T) is also strictly safe for A00's list
+ALL OK

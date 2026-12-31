@@ -1,0 +1,3 @@
+HKZC m=2: domain [-5,5]^2 with gcd 1 (80 vectors): max egcd iterations of bezout(c) + kernel([w]) = 10; first maximiser c = (-5, -2) (bezout 3 + kernel 7, w = [1, -3])
+HKZC m=3: domain [-5,5]^3 with gcd 1 (1154 vectors): max egcd iterations of bezout(c) + kernel([w]) = 13; first maximiser c = (-5, -2, -5) (bezout 6 + kernel 7, w = [1, -3, 0])
+HKZC m=4: domain [-5,5]^4 with gcd 1 (13856 vectors): max egcd iterations of bezout(c) + kernel([w]) = 18; first maximiser c = (-5, -2, -2, -2) (bezout 7 + kernel 11, w = [1, -3, 1, -1])

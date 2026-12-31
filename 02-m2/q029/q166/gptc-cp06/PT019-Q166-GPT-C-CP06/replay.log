@@ -1,0 +1,10 @@
+Python 3.13.5
+command: python3 -I -S -B recalc.py
+All archived manifests and original byte pins checked.
+finite mask bits independently checked: 1429194
+CP04 primitive sums 2077/2077; 37 branch polynomials exact; CP05 180 outer rows, 103 compositions retained.
+integrated cost rows=2289; UMN rows=32; W6 rank2 per-exit bindings=35; new composition rows=54
+new successful UMN->W6 direct replays=14; CL6 construct-only=2
+negative angle tie: AssertionError: consecutive-lines lemma violated
+negative angle overflow: OverflowError: int too large to convert to float
+TEST/conditional candidates only. No loader/full chain or external team audit claimed. WEB OFF.

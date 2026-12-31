@@ -1,0 +1,14 @@
+Q111 CL7 BIND a49=v2 poly45 a9ce1a4c46adc9ac8a968fee28c8d4385eb313295dcc01eb093284d12a53e44e (zip a67b381d087f3cf3ea6fbede520390f6fdd0c45fff6e956de06cd4507ab7bff6) | c45 t7 da69f1048267c0ef599d2507e74465b9a84372d579a20ad78b9e2974dbc28f46 (zip 39e22f4e8f46d6a2186b6a61e9745329a42e88521cd8cbb783fc54d0dfa1bfdd) | cl7load 7272416bc0803fcafe5806f757817b9d84b4513d3858443b2739d9b4261ef4b0 | recursionlimit 1000
+TIME N c128fdf52f08a8a2 dispatch 0.7883 s
+TIME N 73e273bbc480e9b3 dispatch 0.8305 s
+TIME N b45e01a059633a81 dispatch 0.8107 s
+TIME N bf367de51485341d dispatch 0.7973 s
+TIME N 4077d3aa44a600f1 dispatch 0.8002 s
+TIME   [4077d3aa44a600f1#0] lr7 0.0002 s
+TIME   [4077d3aa44a600f1#0] old 0.4879 s
+TIME N 19a2dbb2a33a0bc4 dispatch 1.0443 s
+TIME N 8cdcc73f26933eb0 dispatch 0.8304 s
+TIME   [8cdcc73f26933eb0#0] lr7 0.0002 s
+TIME   [8cdcc73f26933eb0#0] old 5.2703 s
+TIME N be8e88e62e2a93de dispatch 0.8110 s
+FP224 acc_calls=2 acc_cmp=28 acc_mod=24 acc_mul=36 acc_sub=12 calls=2 gate_cmp=12 gate_k6=2 gate_mod=12 hit=2

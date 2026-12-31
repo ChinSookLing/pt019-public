@@ -1,0 +1,13 @@
+  lagrange_calls               464
+  lagrange_max_bits            157
+  lagrange_max_bits_ratio      0.9928
+  lagrange_max_ops_ratio       0.2586
+  lll_r4_calls                 511
+  lll_r4_max_bits              386
+  lll_r4_max_bits_ratio        0.4238
+  lll_r4_max_ops_ratio         0.0906
+  lll_r5_calls                 525
+  lll_r5_max_bits              396
+  lll_r5_max_bits_ratio        0.3605
+  lll_r5_max_ops_ratio         0.0634
+DIRECT: K2 kernel bits, Fraction op count and operand bits within bounds on every call: VIOLATIONS 0

@@ -1,0 +1,3 @@
+CTL196 seed=196: 400 families (entries up to 8), clip calls observed 384492 (incl. prefix re-runs); per clip: |out| <= n+1 <= 16, pops <= 1, length compares = 1 + pops, tuple compares = [l0 >= 2] + pops, exits = 1 -- held in all
+  max n 10, max |out| 10, max l0 10; pops total 5963 (clips with one pop 5963); length compares 390455; tuple compares 380697; exits 384492; l0 <= 1: 9758; empty input 0
+  full runs: clips 74562, sum_i N_i 85435, max clips/sum_i N_i 1.2143 (<= 2 asserted)

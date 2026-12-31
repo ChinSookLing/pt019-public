@@ -1,0 +1,8 @@
+'PT019.Cross.restore' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PT019.Cross.interval' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PT019.Cross.wrap' depends on axioms: [propext, Quot.sound]
+'PT019.Cross.other' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PT019.Cross.selected' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PT019.Cross.commonSign' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PT019.Cross.difference' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PT019.Cross.determinant' depends on axioms: [propext, Quot.sound]

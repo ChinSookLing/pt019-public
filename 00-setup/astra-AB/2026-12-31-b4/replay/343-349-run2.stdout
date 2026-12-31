@@ -1,0 +1,12 @@
+private3 cells 2 half-gap 1/18 components 2 split1,2 0 0
+joint8 cells 5 half-gap 5/624 components 1 split1,2 0 0
+V8 cells 8 half-gap 1511/40320 components 8 split1,2 1 1
+relay4 cells 3 half-gap 1/16 components 7 split1,2 3 3
+parity6 cells 6 half-gap 16848917/255940560 components 193 split1,2 0 4
+control4 cells 1 half-gap 0 components 0 split1,2 0 0
+extra8 cells 0 half-gap 0 components 0 split1,2 0 0
+explicit vs floor sums: 150 cell-direction-modulus comparisons
+point/endpoint/tie checks: 45
+symbolic family, compact counts only: 16 rows, no enumeration of large velocities
+ceiling and uniform estimates: 6 rows, analytical modulus bound
+PASS (author arithmetic tests, no Lean compilation or independent review)

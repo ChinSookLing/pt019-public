@@ -1,0 +1,61 @@
+PT019-K1-A02.md: OK
+build.sh: OK
+k1_test.py: OK
+lean/Block.lean: OK
+lean/Core.lean: OK
+lean/Endpoint.lean: OK
+lean/K1Arith.lean: OK
+lean/K1Bridge.lean: OK
+lean/Shift.lean: OK
+lean/TFN_Spec_v02.lean: OK
+lean/TightCharge.lean: OK
+lean/TightOwner.lean: OK
+out/k1_test.out: OK
+ref/PT019-K1-A00-DECISION.md: OK
+ref/TightCharge.log: OK
+ref/TightOwner.log: OK
+ref/bridge-axioms.txt: OK
+replay.sh: OK
+Lean (version 4.16.0, aarch64-unknown-linux-gnu, commit 128a1e6b0a82, Release)
+Building TFN_Spec_v02
+Building Endpoint
+Building Shift
+Building Block
+Building Core
+Building TightOwner
+Building TightCharge
+Building K1Bridge
+Building K1Arith
+K1Arith.lean:464:8: warning: 'push_cast' tactic does nothing
+note: this linter can be disabled with `set_option linter.unusedTactic false`
+K1Arith.lean:465:8: warning: '(simp only [Int.natCast_mul]; rfl)' tactic does nothing
+note: this linter can be disabled with `set_option linter.unusedTactic false`
+K1Arith.lean:470:8: warning: 'push_cast' tactic does nothing
+note: this linter can be disabled with `set_option linter.unusedTactic false`
+K1Arith.lean:471:8: warning: '(simp only [Int.natCast_add, Int.natCast_mul]; rfl)' tactic does nothing
+note: this linter can be disabled with `set_option linter.unusedTactic false`
+K1Arith.lean:475:8: warning: 'push_cast' tactic does nothing
+note: this linter can be disabled with `set_option linter.unusedTactic false`
+K1Arith.lean:476:8: warning: 'simp' tactic does nothing
+note: this linter can be disabled with `set_option linter.unusedTactic false`
+K1Arith.lean:464:8: warning: this tactic is never executed
+note: this linter can be disabled with `set_option linter.unreachableTactic false`
+K1Arith.lean:465:8: warning: this tactic is never executed
+note: this linter can be disabled with `set_option linter.unreachableTactic false`
+K1Arith.lean:470:8: warning: this tactic is never executed
+note: this linter can be disabled with `set_option linter.unreachableTactic false`
+K1Arith.lean:471:8: warning: this tactic is never executed
+note: this linter can be disabled with `set_option linter.unreachableTactic false`
+K1Arith.lean:475:8: warning: this tactic is never executed
+note: this linter can be disabled with `set_option linter.unreachableTactic false`
+K1Arith.lean:476:8: warning: this tactic is never executed
+note: this linter can be disabled with `set_option linter.unreachableTactic false`
+'PT019Spec.K1.k1_baseZ' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PT019Spec.K1.k1Base' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PT019Spec.K1.strictK1' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PT019Spec.K1.feasibleK1' depends on axioms: [propext, Classical.choice, Quot.sound]
+K1Arith built. K1Base discharged; check the axiom lines above.
+
+real	4m59.806s
+user	0m18.184s
+sys	0m2.560s

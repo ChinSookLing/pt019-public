@@ -1,0 +1,9 @@
+N=9 DOUBLE: 31/36,13/36 -> 2/9; X7 +/- X3 reaches only 4/9,5/9
+N=9 sharp gap: 9/64 + 175/576 = 4/9; changed pair: 29/36 + 11/36 = 1/9 mod 1
+N=6: blocked centres 155/286 and -181/1430; cost 8/143 -> 5/143 width 27/715
+N=6: safe ends 34/65 401/715
+AP 7..401: 395 inputs
+N=13 L= 26771144400 bad in order: [26771144400, 26771144406, 26771144404, 26771144402]
+N=13 T* = 8773736401/35094945600 min = 1/12 right width = 1/54291880843200
+DOUBLE family: 60 inputs, 780 front labels
+PAIR CHECKS OK

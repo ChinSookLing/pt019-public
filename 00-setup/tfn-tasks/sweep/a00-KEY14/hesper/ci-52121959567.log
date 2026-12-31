@@ -1,0 +1,204 @@
+﻿2026-12-27T14:21:17.6040825Z Current runner version: '2.338.2'
+2026-12-27T14:21:17.6065100Z ##[group]Runner Image Provisioner
+2026-12-27T14:21:17.6065790Z Hosted Compute Agent
+2026-12-27T14:21:17.6066396Z Version: 20261207.648
+2026-12-27T14:21:17.6066921Z Commit: 28fb6ac5947595b6550f32bd231881ac121b6eb5
+2026-12-27T14:21:17.6067556Z Build Date: 2026-12-07T12:11:09Z
+2026-12-27T14:21:17.6068167Z Worker ID: {08d3bc07-17f8-4e8d-82aa-035d0d884afc}
+2026-12-27T14:21:17.6068747Z Region: eastus
+2026-12-27T14:21:17.6069284Z Cloud: Azure
+2026-12-27T14:21:17.6069731Z ##[endgroup]
+2026-12-27T14:21:17.6070883Z ##[group]Operating System
+2026-12-27T14:21:17.6071671Z Ubuntu
+2026-12-27T14:21:17.6072149Z 26.04.1
+2026-12-27T14:21:17.6072660Z LTS
+2026-12-27T14:21:17.6073107Z ##[endgroup]
+2026-12-27T14:21:17.6073577Z ##[group]Runner Image
+2026-12-27T14:21:17.6074061Z Image: ubuntu-26.04
+2026-12-27T14:21:17.6074582Z Version: 20261214.36.1
+2026-12-27T14:21:17.6075744Z Included Software: https://github.com/actions/runner-images/blob/ubuntu26/20261214.36/images/ubuntu/Ubuntu2604-Readme.md
+2026-12-27T14:21:17.6077052Z Image Release: https://github.com/actions/runner-images/releases/tag/ubuntu26%2F20261214.36
+2026-12-27T14:21:17.6077938Z ##[endgroup]
+2026-12-27T14:21:17.6078964Z ##[group]GITHUB_TOKEN Permissions
+2026-12-27T14:21:17.6081494Z Contents: read
+2026-12-27T14:21:17.6081993Z Metadata: read
+2026-12-27T14:21:17.6082561Z Packages: read
+2026-12-27T14:21:17.6083019Z ##[endgroup]
+2026-12-27T14:21:17.6084930Z Secret source: Actions
+2026-12-27T14:21:17.6085757Z Cache mode: write
+2026-12-27T14:21:17.6086535Z Prepare workflow directory
+2026-12-27T14:21:17.6368346Z Prepare all required actions
+2026-12-27T14:21:17.6428338Z Getting action download info
+2026-12-27T14:21:17.8697978Z Download action repository 'actions/checkout@v4' (SHA:11d5960a326750d5838078e36cf38b85af677262)
+2026-12-27T14:21:18.0177159Z Complete job name: key14-modules
+2026-12-27T14:21:18.0797782Z ##[group]Run actions/checkout@v4
+2026-12-27T14:21:18.0798462Z with:
+2026-12-27T14:21:18.0798850Z   repository: ChinSookLing/pt019-archive
+2026-12-27T14:21:18.0802880Z   token: ***
+2026-12-27T14:21:18.0803254Z   ssh-strict: true
+2026-12-27T14:21:18.0803633Z   ssh-user: git
+2026-12-27T14:21:18.0804019Z   persist-credentials: true
+2026-12-27T14:21:18.0804434Z   clean: true
+2026-12-27T14:21:18.0804832Z   sparse-checkout-cone-mode: true
+2026-12-27T14:21:18.0805281Z   fetch-depth: 1
+2026-12-27T14:21:18.0805649Z   fetch-tags: false
+2026-12-27T14:21:18.0806079Z   show-progress: true
+2026-12-27T14:21:18.0806475Z   lfs: false
+2026-12-27T14:21:18.0806830Z   submodules: false
+2026-12-27T14:21:18.0807220Z   set-safe-directory: true
+2026-12-27T14:21:18.0807664Z   allow-unsafe-pr-checkout: false
+2026-12-27T14:21:18.0808388Z ##[endgroup]
+2026-12-27T14:21:18.1556445Z Syncing repository: ChinSookLing/pt019-archive
+2026-12-27T14:21:18.1558050Z ##[group]Getting Git version info
+2026-12-27T14:21:18.1558772Z Working directory is '/home/runner/work/pt019-archive/pt019-archive'
+2026-12-27T14:21:18.1593384Z [command]/usr/bin/git version
+2026-12-27T14:21:18.1594356Z git version 2.56.1
+2026-12-27T14:21:18.1607299Z ##[endgroup]
+2026-12-27T14:21:18.1620115Z Temporarily overriding HOME='/home/runner/work/_temp/11fed622-0703-43c6-84af-48367fa13b81' before making global git config changes
+2026-12-27T14:21:18.1623294Z Adding repository directory to the temporary git global config as a safe directory
+2026-12-27T14:21:18.1624812Z [command]/usr/bin/git config --global --add safe.directory /home/runner/work/pt019-archive/pt019-archive
+2026-12-27T14:21:18.1677645Z Deleting the contents of '/home/runner/work/pt019-archive/pt019-archive'
+2026-12-27T14:21:18.1680758Z ##[group]Initializing the repository
+2026-12-27T14:21:18.1684603Z [command]/usr/bin/git init /home/runner/work/pt019-archive/pt019-archive
+2026-12-27T14:21:18.1774001Z hint: Using 'master' as the name for the initial branch. This default branch name
+2026-12-27T14:21:18.1805289Z hint: will change to "main" in Git 3.0. To configure the initial branch name
+2026-12-27T14:21:18.1806360Z hint: to use in all of your new repositories, which will suppress this warning,
+2026-12-27T14:21:18.1807617Z hint: call:
+2026-12-27T14:21:18.1809582Z hint:
+2026-12-27T14:21:18.1810102Z hint: 	git config --global init.defaultBranch <name>
+2026-12-27T14:21:18.1810682Z hint:
+2026-12-27T14:21:18.1811295Z hint: Names commonly chosen instead of 'master' are 'main', 'trunk' and
+2026-12-27T14:21:18.1812073Z hint: 'development'. The just-created branch can be renamed via this command:
+2026-12-27T14:21:18.1812686Z hint:
+2026-12-27T14:21:18.1813030Z hint: 	git branch -m <name>
+2026-12-27T14:21:18.1813425Z hint:
+2026-12-27T14:21:18.1813939Z hint: Disable this message with "git config set advice.defaultBranchName false"
+2026-12-27T14:21:18.1814789Z Initialized empty Git repository in /home/runner/work/pt019-archive/pt019-archive/.git/
+2026-12-27T14:21:18.1816216Z [command]/usr/bin/git remote add origin https://github.com/ChinSookLing/pt019-archive
+2026-12-27T14:21:18.1839942Z ##[endgroup]
+2026-12-27T14:21:18.1840802Z ##[group]Disabling automatic garbage collection
+2026-12-27T14:21:18.1843150Z [command]/usr/bin/git config --local gc.auto 0
+2026-12-27T14:21:18.1870551Z ##[endgroup]
+2026-12-27T14:21:18.1871536Z ##[group]Setting up auth
+2026-12-27T14:21:18.1874803Z [command]/usr/bin/git config --local --name-only --get-regexp core\.sshCommand
+2026-12-27T14:21:18.1899571Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'core\.sshCommand' && git config --local --unset-all 'core.sshCommand' || :"
+2026-12-27T14:21:18.2215235Z [command]/usr/bin/git config --local --name-only --get-regexp http\.https\:\/\/github\.com\/\.extraheader
+2026-12-27T14:21:18.2241368Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'http\.https\:\/\/github\.com\/\.extraheader' && git config --local --unset-all 'http.https://github.com/.extraheader' || :"
+2026-12-27T14:21:18.2458440Z [command]/usr/bin/git config --local --name-only --get-regexp ^includeIf\.gitdir:
+2026-12-27T14:21:18.2485751Z [command]/usr/bin/git submodule foreach --recursive git config --local --show-origin --name-only --get-regexp remote.origin.url
+2026-12-27T14:21:18.2704374Z [command]/usr/bin/git config --local http.https://github.com/.extraheader AUTHORIZATION: basic ***
+2026-12-27T14:21:18.2738047Z ##[endgroup]
+2026-12-27T14:21:18.2739221Z ##[group]Fetching the repository
+2026-12-27T14:21:18.2744716Z [command]/usr/bin/git -c protocol.version=2 fetch --no-tags --prune --no-recurse-submodules --depth=1 origin +d4ed2131cb4babc85d7cbfcce945d6f4a4b294c8:refs/remotes/origin/ci-key14
+2026-12-27T14:21:18.4792336Z From https://github.com/ChinSookLing/pt019-archive
+2026-12-27T14:21:18.4793628Z  * [new ref]         d4ed2131cb4babc85d7cbfcce945d6f4a4b294c8 -> origin/ci-key14
+2026-12-27T14:21:18.4796216Z ##[endgroup]
+2026-12-27T14:21:18.4797262Z ##[group]Determining the checkout info
+2026-12-27T14:21:18.4798216Z ##[endgroup]
+2026-12-27T14:21:18.4798806Z [command]/usr/bin/git sparse-checkout disable
+2026-12-27T14:21:18.7079771Z [command]/usr/bin/git config --local --unset-all extensions.worktreeConfig
+2026-12-27T14:21:18.8047554Z ##[group]Checking out the ref
+2026-12-27T14:21:18.8053082Z [command]/usr/bin/git checkout --progress --force -B ci-key14 refs/remotes/origin/ci-key14
+2026-12-27T14:21:18.8055163Z Switched to a new branch 'ci-key14'
+2026-12-27T14:21:18.8062302Z branch 'ci-key14' set up to track 'origin/ci-key14'.
+2026-12-27T14:21:18.8083844Z ##[endgroup]
+2026-12-27T14:21:18.8086720Z [command]/usr/bin/git log -1 --format=%H
+2026-12-27T14:21:18.8087438Z d4ed2131cb4babc85d7cbfcce945d6f4a4b294c8
+2026-12-27T14:21:18.8252503Z ##[group]Run free -m; nproc
+2026-12-27T14:21:18.8253066Z [36;1mfree -m; nproc[0m
+2026-12-27T14:21:18.8254166Z [36;1mcurl -sSfL https://raw.githubusercontent.com/leanprover/elan/master/elan-init.sh -o /tmp/elan-init.sh[0m
+2026-12-27T14:21:18.8255580Z [36;1msh /tmp/elan-init.sh -y --default-toolchain leanprover/lean4:v4.16.0[0m
+2026-12-27T14:21:18.8256747Z [36;1mexport PATH="$HOME/.elan/bin:$PATH"[0m
+2026-12-27T14:21:18.8257617Z [36;1melan toolchain install leanprover/lean4:v4.16.0[0m
+2026-12-27T14:21:18.8258700Z [36;1mLEANBIN="$(elan which --toolchain leanprover/lean4:v4.16.0 lean 2>/dev/null || elan which lean)"[0m
+2026-12-27T14:21:18.8260005Z [36;1mmkdir w && cd w && unzip -q ../pkg/PT019-KEY-14-A00.zip && cd PT019-KEY-14-A00/lean[0m
+2026-12-27T14:21:18.8260853Z [36;1mfor m in $(cat modules.txt); do[0m
+2026-12-27T14:21:18.8262209Z [36;1m  /usr/bin/time -f "MODULE $m %e s %M kB" env LEAN_PATH=. $LEANBIN -o $m.olean $m.lean > $m.out 2> $m.time || { cat $m.out $m.time; exit 1; }[0m
+2026-12-27T14:21:18.8263417Z [36;1m  cmp $m.out axioms-$m.txt && tail -1 $m.time[0m
+2026-12-27T14:21:18.8263983Z [36;1mdone[0m
+2026-12-27T14:21:18.8295595Z shell: /usr/bin/bash -e {0}
+2026-12-27T14:21:18.8296036Z ##[endgroup]
+2026-12-27T14:21:18.8370435Z                total        used        free      shared  buff/cache   available
+2026-12-27T14:21:18.8371669Z Mem:            7931        1189        5426          41        1621        6741
+2026-12-27T14:21:18.8374427Z Swap:           3071           0        3071
+2026-12-27T14:21:18.8399633Z 2
+2026-12-27T14:21:18.8803003Z info: downloading installer
+2026-12-27T14:21:19.1350003Z info: default toolchain set to 'leanprover/lean4:v4.16.0'
+2026-12-27T14:21:19.4564570Z info: downloading https://releases.lean-lang.org/lean4/v4.16.0/lean-4.16.0-linux.tar.zst
+2026-12-27T14:21:23.8611044Z info: installing /home/runner/.elan/toolchains/leanprover--lean4---v4.16.0
+2026-12-27T14:21:30.9186969Z 
+2026-12-27T14:21:30.9451002Z leanprover/lean4:v4.16.0 installed - Lean (version 4.16.0, x86_64-unknown-linux-gnu, commit 128a1e6b0a82, Release)
+2026-12-27T14:21:30.9451965Z 
+2026-12-27T14:21:32.0055891Z MODULE Chain 1.02 s 265156 kB
+2026-12-27T14:21:33.4671506Z MODULE Z 1.45 s 262920 kB
+2026-12-27T14:21:33.7775494Z MODULE Capped11 0.30 s 227664 kB
+2026-12-27T14:21:34.0227184Z MODULE Tree11 0.24 s 228240 kB
+2026-12-27T14:21:34.1425719Z MODULE Table2 0.11 s 212160 kB
+2026-12-27T14:21:34.2597511Z MODULE Table3 0.11 s 213032 kB
+2026-12-27T14:21:36.2102287Z MODULE Table4 1.94 s 526200 kB
+2026-12-27T14:21:36.5178070Z MODULE Merge12 0.30 s 298192 kB
+2026-12-27T14:21:37.1347754Z MODULE DistanceB 0.61 s 310452 kB
+2026-12-27T14:21:37.6068000Z MODULE BoxesB 0.46 s 308296 kB
+2026-12-27T14:21:38.0534782Z MODULE SelectB 0.44 s 309588 kB
+2026-12-27T14:21:38.5742518Z MODULE ReturnB 0.51 s 303904 kB
+2026-12-27T14:21:39.0112160Z MODULE GateB 0.43 s 301328 kB
+2026-12-27T14:21:39.4703293Z MODULE InductB 0.45 s 307468 kB
+2026-12-27T14:21:40.0024286Z MODULE HeightB 0.52 s 308880 kB
+2026-12-27T14:21:40.3630350Z MODULE ReaderB 0.35 s 302068 kB
+2026-12-27T14:21:40.8451917Z MODULE FiniteB 0.47 s 308780 kB
+2026-12-27T14:21:41.3236067Z MODULE FinishB 0.47 s 301360 kB
+2026-12-27T14:21:43.4945759Z MODULE TiltC 2.16 s 373456 kB
+2026-12-27T14:21:45.9277108Z MODULE SlotsC 2.42 s 376232 kB
+2026-12-27T14:21:46.7978719Z MODULE QuotaC 0.86 s 318404 kB
+2026-12-27T14:21:47.3764252Z MODULE FifthC 0.57 s 310708 kB
+2026-12-27T14:21:49.4966924Z MODULE MasksC 2.11 s 360448 kB
+2026-12-27T14:21:50.5673658Z MODULE AlignC 1.06 s 329956 kB
+2026-12-27T14:21:51.9737474Z MODULE PairC 1.40 s 356492 kB
+2026-12-27T14:21:54.3935050Z MODULE FiveAllC 2.41 s 367852 kB
+2026-12-27T14:21:54.9922215Z MODULE BridgeC 0.59 s 314120 kB
+2026-12-27T14:21:55.8904504Z MODULE GuardC 0.89 s 367556 kB
+2026-12-27T14:21:56.8757721Z MODULE CoreD 0.98 s 337588 kB
+2026-12-27T14:21:58.3620201Z MODULE CubeD 1.47 s 688164 kB
+2026-12-27T14:22:16.4355475Z MODULE DialsD 18.06 s 3067880 kB
+2026-12-27T14:22:17.3056722Z MODULE SingleD 0.86 s 357504 kB
+2026-12-27T14:22:19.4750572Z MODULE LiftD 2.16 s 408604 kB
+2026-12-27T14:22:22.7254016Z MODULE OrbitD 3.24 s 394088 kB
+2026-12-27T14:22:25.6135347Z MODULE QuarterD 2.88 s 400468 kB
+2026-12-27T14:22:27.2778731Z MODULE SpacingD 1.65 s 354116 kB
+2026-12-27T14:22:28.2638500Z MODULE DoubleD 0.98 s 339544 kB
+2026-12-27T14:22:28.9985740Z MODULE CycleD 0.72 s 335964 kB
+2026-12-27T14:22:30.2072570Z MODULE SixAllD 1.20 s 341272 kB
+2026-12-27T14:22:30.4017365Z MODULE DeckE 0.18 s 290488 kB
+2026-12-27T14:22:30.8317509Z MODULE PackE 0.42 s 304736 kB
+2026-12-27T14:22:30.9772297Z MODULE SpeedE 0.14 s 288800 kB
+2026-12-27T14:22:31.3408472Z MODULE FastE 0.35 s 299124 kB
+2026-12-27T14:22:32.6646968Z MODULE ScaleE 1.31 s 353468 kB
+2026-12-27T14:22:33.0368216Z MODULE PayE 0.36 s 304108 kB
+2026-12-27T14:22:33.6743140Z MODULE RotateE 0.63 s 322236 kB
+2026-12-27T14:22:44.1858991Z MODULE SmallE 10.50 s 813916 kB
+2026-12-27T14:22:49.0283840Z MODULE A25E 4.83 s 1546508 kB
+2026-12-27T14:22:57.1344507Z MODULE A31E 8.10 s 3294512 kB
+2026-12-27T14:23:16.7217933Z MODULE A37E 19.56 s 7228288 kB
+2026-12-27T14:23:22.1387191Z MODULE B29E 5.41 s 2002808 kB
+2026-12-27T14:23:28.8038366Z MODULE B31E 6.66 s 2639992 kB
+2026-12-27T14:23:50.1954582Z MODULE B37E 21.38 s 3432552 kB
+2026-12-27T14:24:17.3601811Z MODULE B41E 27.15 s 5183520 kB
+2026-12-27T14:24:46.4390073Z MODULE B43E 29.06 s 5994044 kB
+2026-12-27T14:24:46.7781963Z MODULE CheckE 0.33 s 295028 kB
+2026-12-27T14:24:47.9638757Z MODULE SevenAllE 1.18 s 331524 kB
+2026-12-27T14:24:48.2089886Z Post job cleanup.
+2026-12-27T14:24:48.4210248Z [command]/usr/bin/git version
+2026-12-27T14:24:48.4272010Z git version 2.56.1
+2026-12-27T14:24:48.4289731Z Temporarily overriding HOME='/home/runner/work/_temp/0b67a033-384d-4b8e-9a60-bc0feb9c3dc3' before making global git config changes
+2026-12-27T14:24:48.4292066Z Adding repository directory to the temporary git global config as a safe directory
+2026-12-27T14:24:48.4294389Z [command]/usr/bin/git config --global --add safe.directory /home/runner/work/pt019-archive/pt019-archive
+2026-12-27T14:24:48.4363792Z [command]/usr/bin/git config --local --name-only --get-regexp core\.sshCommand
+2026-12-27T14:24:48.4397227Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'core\.sshCommand' && git config --local --unset-all 'core.sshCommand' || :"
+2026-12-27T14:24:48.4902076Z [command]/usr/bin/git config --local --name-only --get-regexp http\.https\:\/\/github\.com\/\.extraheader
+2026-12-27T14:24:48.4911843Z http.https://github.com/.extraheader
+2026-12-27T14:24:48.4922900Z [command]/usr/bin/git config --local --unset-all http.https://github.com/.extraheader
+2026-12-27T14:24:48.5058563Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'http\.https\:\/\/github\.com\/\.extraheader' && git config --local --unset-all 'http.https://github.com/.extraheader' || :"
+2026-12-27T14:24:48.5062381Z [command]/usr/bin/git config --local --name-only --get-regexp ^includeIf\.gitdir:
+2026-12-27T14:24:48.5086882Z [command]/usr/bin/git submodule foreach --recursive git config --local --show-origin --name-only --get-regexp remote.origin.url
+2026-12-27T14:24:48.5636771Z Cleaning up orphan processes
+2026-12-27T14:24:48.6453304Z ##[warning]Node.js 20 is deprecated. The following actions target Node.js 20 but are being forced to run on Node.js 24: actions/checkout@v4. For more information see: https://github.blog/changelog/2025-09-19-deprecation-of-node-20-on-github-actions-runners/

@@ -1,0 +1,25 @@
+Python 3.12.16
+Arithmetic21.lean: OK
+PT019-M6-A00-SOLO-R21.md: OK
+README.md: OK
+audit21.py: OK
+audit21.txt: OK
+check21.py: OK
+check21.txt: OK
+gate21.py: OK
+hard21.json: OK
+hard21.py: OK
+hard21.txt: OK
+layers21.py: OK
+layers21.txt: OK
+replay.sh: OK
+/tmp/tmp.jIWGyRNfrc
+audit21 identical
+hard21 identical
+check21 identical
+layers21 identical
+hard21.json identical
+
+real	0m6.835s
+user	0m6.234s
+sys	0m0.056s

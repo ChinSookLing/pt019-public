@@ -1,0 +1,40 @@
+./PT019-FAREY-A00-FO.md: OK
+./audit.py: OK
+./lean/Farey7.lean: OK
+./lean/TFN_Spec_v02.lean: OK
+./lean/expected.txt: OK
+./original/COMMON.md: OK
+./original/FABLE.md: OK
+./original/OPUS.md: OK
+./original/PT019-FAREY-FABLE.zip: OK
+./original/PT019-FAREY-OPUS-A02.zip: OK
+./original/PT019-WHY-A00-FAREY.zip: OK
+./original/opus.log: OK
+./original/original.log: OK
+./replay.sh: OK
+./sample54.txt: OK
+./test.out: OK
+N=7 (7, 9, 11, 13, 360360, 2522520) m {1: 7, 2: 180180, 3: 3, 4: 90090, 5: 72072, 6: 60060} front 4 strict 980983/5885880
+O_min odd N=7..105 | 50 lists, front windows: 5406
+54 distinct rows | min, max, max at x=a, eligible b=1, success b=1: [54, 53, 44, 52, 52]
+F census | inputs, restricted, no A, neither, reserve used: [20915, 50, 268, 0, 0]
+N=8 weak variant fails, A succeeds at 25/72
+N=13 shared 18=3*6=2*9; 23,25 forced; strict 1/15
+F local even triples N=3..500 | eligible, forced pairs: 10656 73
+O1 log mass | N=3..100, N<=y<=32N: 156555
+A00 TEST OK
+Lean (version 4.16.0, aarch64-unknown-linux-gnu, commit 128a1e6b0a82, Release)
+'PT019Spec.Farey7.back' depends on axioms: [propext, Quot.sound]
+'PT019Spec.Farey7.holes' depends on axioms: [propext, Quot.sound]
+'PT019Spec.Farey7.noSmall' depends on axioms: [propext, Quot.sound]
+'PT019Spec.Farey7.endpoints' depends on axioms: [propext, Quot.sound]
+'PT019Spec.Farey7.noFront' depends on axioms: [propext, Quot.sound]
+--- lean/expected.txt	2026-12-24 18:06:34.000000000 +0000
++++ /tmp/tmp.4y8UhEmVz4/lean.log	2026-12-24 10:23:02.956000000 +0000
+@@ -1,4 +1,4 @@
+-Lean (version 4.16.0, x86_64-unknown-linux-gnu, commit 128a1e6b0a82, Release)
++Lean (version 4.16.0, aarch64-unknown-linux-gnu, commit 128a1e6b0a82, Release)
+ 'PT019Spec.Farey7.back' depends on axioms: [propext, Quot.sound]
+ 'PT019Spec.Farey7.holes' depends on axioms: [propext, Quot.sound]
+ 'PT019Spec.Farey7.noSmall' depends on axioms: [propext, Quot.sound]
+Check Lean version and axiom list

@@ -1,0 +1,5 @@
+'PT019Spec.R6Run.runAux_of_seg' depends on axioms: [propext, Quot.sound]
+'PT019Spec.R6Run.run_of_seg' depends on axioms: [propext, Quot.sound]
+'PT019Spec.R6Run.seg_cost_le' depends on axioms: [propext, Quot.sound]
+'PT019Spec.R6Run.cost_le_of_bits' depends on axioms: [propext, Quot.sound]
+'PT019Spec.R6Run.getD_setD' depends on axioms: [propext, Quot.sound]

@@ -1,0 +1,9 @@
+exit	egcd_loops_bound	image_loops_bound	status
+rank4	55+24*b	0	Q076 L151-160 candidate branch-specific; Q084 signs aggregate, not each individual row
+rank3-Z14	93+24*b	1392+504*b	Q076 L151-160 candidate branch-specific; Q084 signs aggregate, not each individual row
+middle-babai	70+24*b	1392+504*b	Q076 L151-160 candidate branch-specific; Q084 signs aggregate, not each individual row
+rank3	93+24*b	1266+504*b	Q076 L151-160 candidate branch-specific; Q084 signs aggregate, not each individual row
+rank2	133+24*b	3162+1008*b	Q076 L151-160 candidate branch-specific; Q084 signs aggregate, not each individual row
+rank1	43119867061400+4207800490520*b	6444+1512*b	Q076 L151-160 candidate branch-specific; Q084 signs aggregate, not each individual row
+plane-middle-prefix	70+24*b	1392+504*b	Q076 L151-160 candidate branch-specific; Q084 signs aggregate, not each individual row
+plane-low-prefix	43119867061400+4207800490520*b	3162+1008*b	Q076 L151-160 candidate branch-specific; Q084 signs aggregate, not each individual row

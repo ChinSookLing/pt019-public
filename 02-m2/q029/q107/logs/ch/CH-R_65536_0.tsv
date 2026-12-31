@@ -1,0 +1,5 @@
+CH-R	65536		156565890923958	True	interp	2d	3	adjacent	False	False	False	eq	65536	0.9998	[]	3.548311471939087
+CH-R	65536		156565890923958	True	interp	2d	4	nonadjacent	False	True	False	eq	65543	0.9999	[]	3.7200400829315186
+CH-R	65536		156565890923958	True	interp	2d	3	adjacent	False	False	False	eq	65540	0.9999	[]	3.6112117767333984
+CH-R	65536		156565890923958	True	interp	2d	4	nonadjacent	False	True	False	eq	65541	0.9999	[]	3.7318222522735596
+#end CH-R 65536 0 seed=156565890923958 rows=4 fail=0 secs=15.0

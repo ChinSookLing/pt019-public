@@ -1,0 +1,9 @@
+floor_sum 31104
+N=2..8, abs speeds 1..8 with repetitions, alternating signs
+inputs 6434 hit 5330 gate_miss 1104 interval_checks 160160 boundary_conversions 143180
+(2, 3, 4, 5, 6, 7, 9) [2, 2, 6, 7, 10, 11, 14] (1, 1, 9, 24)
+(2, 3, 4, 5, 6, 7, 16) [3, 3, 5, 7, 12, 11, 24] None
+(-1,) (0, 0, 1, 2)
+(-5, -5, 5) (0, 0, 1, 20)
+(1, 2, 3, 4, 5, 6, 7) (0, 0, 1, 8)
+scaled example 2^4096: certified, anchor index (0-based) 1

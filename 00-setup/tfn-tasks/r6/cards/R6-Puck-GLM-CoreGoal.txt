@@ -1,0 +1,12 @@
+PT019-T5-R6-A08 / A09｜CoreGoal（T5 存在部分）
+
+来源：A00 BRIDGE zip 8a47a133（A03 全新解压重编 rc=0，44 条具名结果公理仅 propext、Quot.sound）；R3 原包 96adfe25。Handoff.lean 的 close：InBudget ∧ OutputBox ∧ FailureSound ∧ CoreGoal ⇒ TFN_Final_named（已编译）。四句本身 OPEN。
+
+任务：所有 Residual 输入都有盒解（coreEquiv：⇔ TFN_Exists）。Residual＝三种入口都没有：①速度全在 [c,(n−1)c]；②有 2≤q≤n 不整除任何行；③存在 §2 合法较小输入与平移计划（Block：mA≤B、2rC≤(n−2)B 即可整批接回）。
+可用工具：Pressure.lean forcedInside（n≥6）：删去任一行 v、任一有理 h，若其余 ‖wh‖≤1/(n(n−1))，则 ‖vh‖<1/n。找到一次违反（含取等 1/n）即排除该列为最小反例。
+注意（A00 §3）：v=Σc_i w_i 且 Σ|c_i|≤n−2 时此式自动成立，单行测试打不穿；要用多行组合。
+Puck：Box 攻击做完后接这题；用本机找“通过全部单行 forcedInside 测试、且不落入入口①②③”的列，报给 Astra 当研究样本。
+GLM：限时短交，找到第一张样本或跑完一批即交，不写长文。
+交付：样本列（v、N、检查结果）或 GAP＋搜索规模。状态词只用 TEST / GAP / COUNTEREXAMPLE / IDEA。
+
+终端公式（TF）OPEN · 关网（WEB OFF）· 不上墙、不改台账

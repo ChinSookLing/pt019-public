@@ -1,0 +1,64 @@
+E 20 hashes OK
+M 8 hashes OK
+O 10 hashes OK
+v14 prefix, source, A03 log verified; A00 no local Lean compilation
+cdist_le_abs_sub j_upper x_core x_fold x_bound_lt x_excludes j_meet j_pos j_sandwich j_strong radius_row radius_along
+D10 pairs 22
+Kimi Q5 (Fraction(1, 6), Fraction(1, 8)) also 1/5 1/4
+Kimi Q6 (Fraction(1, 5), Fraction(62, 315)) small b branch (Fraction(1, 10), Fraction(7, 72))
+graph [1, 3, 4, 5, 9]
+delete 1 G True H None
+  1/15 1/18 5/54 LR [3] [9]
+delete 3 G False H [4, 5, 9]
+  3/10 7/24 17/54 LR [4] [9]
+  16/45 19/54 11/30 LR [9] [5]
+delete 4 G False H [3, 9]
+  11/45 13/54 5/18 LR [9] [3]
+  7/15 25/54 29/54 LR [9] [9]
+delete 5 G True H None
+  2/5 7/18 23/54 LR [3] [9]
+delete 9 G False H [4, 5]
+  11/25 13/30 11/24 LR [5] [4]
+graph [1, 4, 5, 6, 7, 11]
+delete 1 G False H [4, 7, 11]
+  1/24 1/28 6/77 LR [4] [11]
+  7/66 8/77 6/49 LR [11] [7]
+delete 4 G False H [5, 6, 11]
+  7/30 8/35 20/77 LR [5] [11]
+  31/66 36/77 10/21 LR [11] [6]
+delete 5 G False H [4, 7, 11]
+  13/66 15/77 3/14 LR [11] [4]
+  25/66 29/77 20/49 LR [11] [7]
+delete 6 G True H None
+  1/6 8/49 13/77 LR [7] [11]
+delete 7 G True H None
+  13/30 3/7 34/77 LR [5] [11]
+delete 11 G False H [4, 5, 6, 7]
+  13/36 5/14 13/35 LR [6] [5]
+  19/42 22/49 13/28 LR [7] [4]
+graph [1, 5, 6, 11]
+delete 1 G True H None
+  1/20 1/25 4/55 LR [5] [11]
+  5/44 6/55 2/15 LR [11] [6]
+delete 5 G True H None
+  17/44 21/55 24/55 LR [11] [11]
+delete 6 G True H None
+  21/44 26/55 29/55 LR [11] [11]
+delete 11 G True H None
+  9/20 11/25 7/15 LR [5] [6]
+R41 masks and max over threshold 16 contact hits 5 below threshold raw 7
+below primitive [((1, 3, 4, 5, 9), 4), ((1, 4, 5, 6, 7, 11), 4)]
+independent signed positional check 1017 G true 1016 false 1
+counter k=0 threshold 50992656/12748169 s 101985355/178474373 t 14569337/25496340 both above
+finite table totals: inputs, anyFailure, twoCycle, closed, fastestFailure, belowNeonA 2123141 175 22 0 13 0
+R42 audit OK
+N M inputs anyFailure twoCycle closed maxRounds fastestFailure belowNeonA
+4 45 14190 26 0 0 1 0 0
+5 40 91390 48 0 0 1 0 0
+6 34 278256 38 9 0 2 3 0
+7 30 593775 28 5 0 1 2 0
+8 26 657800 22 3 0 1 8 0
+9 22 319770 8 2 0 1 0 0
+10 20 167960 5 3 0 1 0 0
+R42 final replay OK
+rc=0

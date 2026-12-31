@@ -1,0 +1,48 @@
+TFN_Spec_v02 ok
+GridAux ok
+Run2 ok
+ShortTrig ok
+ShortAvg ok
+ShortCoef ok
+ShortForb ok
+ShortRatio ok
+ShortTwo FAIL
+ShortTwo.lean:85:34: warning: 'exact abs_add_le _ _' tactic does nothing
+note: this linter can be disabled with `set_option linter.unusedTactic false`
+ShortTwo.lean:88:36: warning: 'exact abs_add_le _ _' tactic does nothing
+note: this linter can be disabled with `set_option linter.unusedTactic false`
+ShortTwo.lean:85:34: warning: this tactic is never executed
+note: this linter can be disabled with `set_option linter.unreachableTactic false`
+ShortTwo.lean:88:36: warning: this tactic is never executed
+note: this linter can be disabled with `set_option linter.unreachableTactic false`
+Try this: ring_nf
+ShortTwo.lean:144:101: error: unsolved goals
+case e_a
+I : Input
+Q : ℕ
+i : Fin I.v.length
+j : ℕ
+K : ℤ
+S : Finset (Fin I.v.length)
+x✝¹ : S ∈ (univ.erase i).powerset
+T : Finset (Fin I.v.length)
+x✝ : T ∈ (univ.erase i).powerset
+h1 :
+  e (2 * Real.pi * (↑(sig I S) * ↑j) / ↑Q) * e (-(2 * Real.pi * (↑(sig I T) * ↑j) / ↑Q)) * e (↑K * θg I Q i j) =
+    e (2 * Real.pi * (↑(sig I S - sig I T + K * I.v.get i) * ↑j) / ↑Q)
+⊢ ↑(sg T) * e (Real.pi * ↑(sig I T) * ↑j * (↑Q)⁻¹ * 2) * ↑(sg S) * e (-(Real.pi * ↑j * (↑Q)⁻¹ * ↑(sig I S) * 2)) *
+      e (↑K * θg I Q i j) =
+    ↑(sg T) * ↑(sg S) * e (↑K * θg I Q i j) * e (Real.pi * ↑j * (↑Q)⁻¹ * ↑(sig I S) * 2) *
+      e (-(Real.pi * ↑(sig I T) * ↑j * (↑Q)⁻¹ * 2))
+ShortTwo.lean:268:35: warning: 'simp' tactic does nothing
+note: this linter can be disabled with `set_option linter.unusedTactic false`
+ShortTwo.lean:268:42: warning: 'omega' tactic does nothing
+note: this linter can be disabled with `set_option linter.unusedTactic false`
+ShortTwo.lean:268:35: warning: this tactic is never executed
+note: this linter can be disabled with `set_option linter.unreachableTactic false`
+ShortTwo.lean:268:42: warning: this tactic is never executed
+note: this linter can be disabled with `set_option linter.unreachableTactic false`
+'PT019Spec.R8Short.bridge' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+'PT019Spec.R8Short.two_shift' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PT019Spec.R8Short.row_c2' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+'PT019Spec.R8Short.thmH2' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]

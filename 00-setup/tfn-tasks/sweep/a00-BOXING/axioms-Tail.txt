@@ -1,0 +1,5 @@
+'Boxing.exact_step' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Boxing.two_step' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Boxing.exact_back' depends on axioms: [propext, Quot.sound]
+'Boxing.arrive' depends on axioms: [propext, Quot.sound]
+'Boxing.arrive_two' depends on axioms: [propext, Classical.choice, Quot.sound]

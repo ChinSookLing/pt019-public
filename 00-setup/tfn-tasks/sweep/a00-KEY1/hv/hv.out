@@ -1,0 +1,13 @@
+§3 five pts in Y, tight both sides, not in X True
+b=26: 8/49 full ok True
+b=49: five blocked True
+b=49: 64/343 ok True
+isolated (±eps fail) True
+(2) equivalence N=5..9 m=1..3 b<=2GN cases 3060 bad 0
+Sol b=271703 3961/11880 True
+Sol procedure k in {1,2,3,7,924}, b<400 + multiples, bad 0
+§5 b=26 7/10 True
+§5 tight_any b<3000 bad 0
+§4.1 seven_short b<5000 bad 0
+§4.2 opus b<5000 bad 0 b=280 1121/1960 True
+1..N-1 only a/N (den<4N) N=3..11 bad 0

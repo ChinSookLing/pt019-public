@@ -1,0 +1,43 @@
+== DIRECT seed=152 N=20000 ==
+  finite_table_max_den                         876
+  finite_table_size                            9789
+  maxD0_over_V_x1000_finite                    6000
+  maxD0_over_V_x1000_middle-babai              732350769
+  maxD0_over_V_x1000_plane-low                 24852
+  maxD0_over_V_x1000_plane-middle              6000
+  maxD0_over_V_x1000_rank1                     1089719650
+  maxD0_over_V_x1000_rank2                     607107421
+  maxD0_over_V_x1000_rank3                     127549277
+  maxD0_over_V_x1000_rank3-Z14                 107747871
+  maxD0_over_V_x1000_rank4                     7785225731
+  maxD0_over_bound_x1e6_finite                 952054
+  maxD0_over_bound_x1e6_middle-babai           1000000
+  maxD0_over_bound_x1e6_plane-low              0
+  maxD0_over_bound_x1e6_plane-middle           0
+  maxD0_over_bound_x1e6_rank1                  500000
+  maxD0_over_bound_x1e6_rank2                  916666
+  maxD0_over_bound_x1e6_rank3                  600000
+  maxD0_over_bound_x1e6_rank3-Z14              1000000
+  maxD0_over_bound_x1e6_rank4                  1000000
+  max_m_middle-babai                           2
+  max_m_rank1                                  12
+  max_m_rank2                                  11
+  max_m_rank3                                  3
+  max_m_rank3-Z14                              2
+  max_m_rank4                                  2
+  n_finite                                     5647
+  n_middle-babai                               5657
+  n_plane-low                                  1
+  n_plane-middle                               7
+  n_rank1                                      986
+  n_rank2                                      1149
+  n_rank3                                      549
+  n_rank3-Z14                                  477
+  n_rank4                                      2498
+  plane_D_plane-low                            1083
+  plane_D_plane-middle                         305
+  plane_Lambda_plane-low                       276
+  plane_Lambda_plane-middle                    144
+  select_exceptions                            {}
+VIOLATIONS 0 (every asserted bound held on every record)
+rc=0

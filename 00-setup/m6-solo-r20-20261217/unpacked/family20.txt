@@ -1,0 +1,8 @@
+round-template obstructions 271 unit children excluded 5086 direct and odd lifts 271
+R19 old None, R20 round 15/518688761059
+integration 5 R19 51/100
+integration 2 R19 1/6
+integration 5 R19 1/400
+integration 4 R19 33/64
+integration 8 round 5/518688761059
+double miss direct 2/15

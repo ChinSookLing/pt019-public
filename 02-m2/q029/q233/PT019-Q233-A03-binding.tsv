@@ -1,0 +1,28 @@
+chain6_v10_line	source	op	Q231_A02_bound	zrd4_counterpart	deviation	status
+L401	def gso(Bs):	函数入口	—	zrd4 L25	形参名 Bs（zrd4 为 B），无运算差异	PROOF
+L402	docstring	无运算	—	—	zrd4 无文档串	PROOF
+L403	bs=[]; mu=[[F(0)]*len(Bs) for _ in Bs]; D2=[]	构造：k 次 F(0)（int→Fraction，type is int 分支，无 gcd）	§6 gso 内的构造行（F(0) 部分）；§5.4 无宽度影响	zrd4 L26	同构（变量名 bs/D2 对 Bs/D）	PROOF
+L404	for q, b in enumerate(Bs):	从头遍历全部行，每次调用都从零重算 GSO	§5 记号：from-scratch GSO；Q230 §A.1	zrd4 L27	无	PROOF
+L405	v=[F(c) for c in b]	构造：m 次 F(int)	§6 构造行（F(x) 部分）；G-A1 中 ‖b_i‖ 由整数行给出	zrd4 L28	无	PROOF
+L406	for j in range(q):	内层 j<q	§5.4 表头『第 i 行处理第 j 列，j<i≤k』	zrd4 L29	无	PROOF
+L407a	dot(b, bs[j])	内积：sum 从 int 0 起；int*Fraction→__rmul__，0+Fraction→__radd__，其后 Fraction+Fraction	§5.4 第 1 行（dot 部分和，从 int 0 起步，nb+⌈(e_k+e_{k−1})/2⌉+1）；G-A2	zrd4 L30（dot=C.dot=chain6.py L32，与 chain6_v10 L181 同文）	无	PROOF
+L407b	F(dot(...))	构造：Fraction(Fraction)，3.12 走 isinstance(Rational) 分支，只复制分子分母，无算术、无 gcd	无宽度影响；计数：每次调用多 C(k,2) 次构造	zrd4 L30 无此包装	偏差 D1：+C(k,2) 构造/次 gso（k233 T1 实测 1/3/6，k=2/3/4）	TEST
+L407c	if D2[j] else F(0)	零判定：Fraction.__bool__（bool(numerator)），每 (q,j) 一次；else 分支在线性无关基上不可达	无宽度影响；计数 +C(k,2) 次 bool	zrd4 L30 无守卫	偏差 D2：int_kernel 给出秩 r−1 的基，交换与尺寸约化保持线性无关，故 D2[j]>0（k233 T1：0 次命中）	PROOF
+L407d	... / D2[j]	μ=dot/D：Fraction._div，结果已约分	§5.4 第 2 行（μ，分母整除 d_j）；G-A2 μ 分子 ≤ e_j（入口）/ nb+⌈(e_k+e_{k−1})/2⌉（LLL 中）	zrd4 L30	无（值相同，k233 T1：600 组 0 处不一致）	PROOF
+L407e	v=[p - mu[q][j]*s_ for p,s_ in zip(v,bs[j])]	μ·c（_mul）与 v−μ·c（_sub）各 m 次	§5.4 第 3、4 行（nb+e_{k−1}+e_{k−2}+1）；G-A3（b_j* 分母整除 d_{j−1}）	zrd4 L31	无（变量名 p/s_ 对 a/c）	PROOF
+L408	bs.append(v); D2.append(sum(c*c for c in v))	D=Σc²：m 次 _mul，sum 从 int 0 起（0+Fraction 一次 __radd__，其后 m−1 次 _add）	§5.4 第 5 行（e_k+e_{k−1}+1）；G-A3（D_j=d_j/d_{j−1}）	zrd4 L32	无	PROOF
+L409	return mu, D2	返回	—	zrd4 L33	无	PROOF
+L421	def lll34(x):	函数入口	—	zrd4 L41（lll）/ L61（lagrange）	lll34 自建基（输入 x 而非 B）	PROOF
+L422–423	docstring	无运算	—	—	文档串自述『NOT the frozen zrd4.py』	PROOF
+L424	Bs=[list(e) for e in M.int_kernel([list(x)],len(x))]; k=1; swaps=0	基：饱和整数核（秩 r−1）；k=1	§5 记号（入口宽度 s）	zrd4 L74（relation_basis 的 E）+ L43	偏差 D4：无 gram_dets/phi0（zrd4 L44–45），少 1 次 gso，不影响约化（Q230：24 对 25）	PROOF
+L425	delta = F(1) if len(Bs)==2 else F(3,4)	δ 选择：k=3 取 3/4，k=2 取 1	G1（δ=3/4）；G-A5（k=2）	zrd4 L19 DELTA=F(3,4)；k=2 时 zrd4 用 lagrange L61–70	偏差 D5：k=2 以 LLL 形式（δ=1）代替 lagrange，见 §3	PROOF
+L426	while k < len(Bs):	主循环	G1 迭代数 ≤ 2·swaps+d−1（k=3）；k=2 迭代数 = swaps+1	zrd4 L46	无	PROOF
+L427	for j in range(k-1,-1,-1):	尺寸约化 j=k−1..0	G-A1（逐 j 约化，M+½ 每步至多 ×3/2）	zrd4 L47	无	PROOF
+L428	mu,D2=gso(Bs); q=floor(mu[k][j]+F(1,2))	每个 j 从头重算 GSO；q=⌊μ+½⌉：F(1,2) 构造、_add、__floor__（numerator//denominator）	§1『每次迭代 ≤ d 次 gso』；G-A1（q=round(μ)，|μ|≤½）	zrd4 L48	无	PROOF
+L429	if q: Bs[k]=[p - q*s_ for p,s_ in zip(Bs[k],Bs[j])]	整数行更新（int 运算，无 Fraction）	G-A1 s_during ≤ c_k+⌈kR₀/2⌉	zrd4 L49	无（变量名）	PROOF
+L430	mu,D2=gso(Bs)	Lovász 前重算 GSO	§1 gso 调用上界；Q230 §A.1	zrd4 L50	无	PROOF
+L431	if D2[k] >= (delta - mu[k][k-1]**2)*D2[k-1]: k += 1	Lovász：μ**2（_pow，int 指数，无 gcd）、_sub、_mul、比较	§5.4 Lovász 行（e_k+3e_{k−1}+e_{k−2}+6）；k=2 时等价于 n2(b2) ≥ n2(b1)	zrd4 L51	形式相同；仅 DELTA→delta	PROOF
+L432	else: Bs[k],Bs[k-1]=Bs[k-1],Bs[k]; k=max(k-1,1); swaps += 1	交换	G1（δ=3/4，k=3）；G-A5（k=2）	zrd4 L52	偏差 D6：swaps+=1 与 k 更新顺序互换，无影响	PROOF
+L433	return Bs, swaps	返回	—	zrd4 L53（多返回 phi0）	无	PROOF
+T-k3	k=3 整体	lll34 与 zrd4.lll 同输入	G1、G-A1…A4 全部适用	zrd4 L41–53	300 组基与交换数逐一相同	TEST
+T-k2	k=2 整体	lll34(δ=1) 与 zrd4.lagrange	G-A5 终止与宽度适用；步数 log 界仍 IDEA	zrd4 L61–70	1,199 组：范数对全同，基逐字相同 1,076；交换数 ≤ lagrange	TEST

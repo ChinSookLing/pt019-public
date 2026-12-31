@@ -1,0 +1,5 @@
+Rotation check: 30 moduli, 1021 rotations. Exceptional: [1, 2, 3, 4, 5, 6, 7, 10, 12, 14]
+V8: 1/2 > 7/24. Verified 2 closed segments and 1 endpoint. Uniform panel 41/112 <= 63/112 misses s=8.
+N=1000000: h > 192000000/17017 so h >= 11283
+Extra-runner control: true cover. Exact sum checks: 18
+PASS

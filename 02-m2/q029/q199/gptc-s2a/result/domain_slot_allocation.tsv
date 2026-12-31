@@ -1,0 +1,16 @@
+dim	stage	call	rank	need_gcd	A_bits	x_offset_from_w	allocated_domcost_coeff_w	assigned_cost_coeff_w	unused_slice_coeff_w	status
+1	entry	dispatch	u-only	1	17	73	65321057538073382,164340,2245,22,0	38,36,30,12,0	65321057538073344,164304,2215,10,0	one distinct domcost slice; full rank conditional; allocation NOT net savings
+1	entry	chain_zr	5	1	17	73	65321057538073382,164340,2245,22,0	65321057538063532,164153,2245,22,0	9850,187,0,0,0	one distinct domcost slice; full rank conditional; allocation NOT net savings
+1	rank2	certify	2	0	1391	1392	30363603570080694,23296762,16744,16,0	30363603569802772,23296550,16714,4,0	277922,212,30,12,0	one distinct domcost slice; full rank conditional; allocation NOT net savings
+2	entry	dispatch	u-only	1	77	233	62578938185667012,1314398,5642,20,0	38,36,30,12,0	62578938185666974,1314362,5612,8,0	one distinct domcost slice; full rank conditional; allocation NOT net savings
+2	entry	chain_zr	4	1	77	233	62578938185667012,1314398,5642,20,0	62578938185635294,1314211,5642,20,0	31718,187,0,0,0	one distinct domcost slice; full rank conditional; allocation NOT net savings
+2	rank2	certify	2	0	1123	1124	15980777264652310,15196730,13528,16,0	15980777264427720,15196518,13498,4,0	224590,212,30,12,0	one distinct domcost slice; full rank conditional; allocation NOT net savings
+3	entry	dispatch	u-only	1	289	581	32310525088287062,6099008,10503,18,0	38,36,30,12,0	32310525088287024,6098972,10473,6,0	one distinct domcost slice; full rank conditional; allocation NOT net savings
+3	entry	chain_zr	3	1	289	581	32310525088287062,6099008,10503,18,0	32310525088199664,6098821,10503,18,0	87398,187,0,0,0	one distinct domcost slice; full rank conditional; allocation NOT net savings
+3	rank2	certify	2	0	1062	1063	13516306403735496,13593894,12796,16,0	13516306403523045,13593682,12766,4,0	212451,212,30,12,0	one distinct domcost slice; full rank conditional; allocation NOT net savings
+4	entry	dispatch	u-only	1	20	21	95528910288,6214,292,16,0	38,36,30,12,0	95528910250,6178,262,4,0	one distinct domcost slice; full rank conditional; allocation NOT net savings
+4	rank2	certify	2	0	20	21	95528910288,6214,292,16,0	95528905195,6002,262,4,0	5093,212,30,12,0	one distinct domcost slice; full rank conditional; allocation NOT net savings
+5	entry	dispatch	u-only	1	20	21	95528910288,6214,292,16,0	38,36,30,12,0	95528910250,6178,262,4,0	one distinct domcost slice; full rank conditional; allocation NOT net savings
+5	entry	reduce12	u-only	1	20	21	95528910288,6214,292,16,0	38,36,30,12,0	95528910250,6178,262,4,0	one distinct domcost slice; full rank conditional; allocation NOT net savings
+5	entry	reduce12.out	2	1	20	21	95528910288,6214,292,16,0	95528905202,6027,292,16,0	5086,187,0,0,0	one distinct domcost slice; full rank conditional; allocation NOT net savings
+5	rank2	certify	2	0	20	21	95528910288,6214,292,16,0	95528905195,6002,262,4,0	5093,212,30,12,0	one distinct domcost slice; full rank conditional; allocation NOT net savings

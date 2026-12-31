@@ -1,0 +1,9 @@
+PT019-R57-PRE-FABLE.md: OK
+r57_check.py: OK
+r57_check.out: OK
+survey.py: OK
+survey.out: OK
+lists/nontrivial_q5to15.txt: OK
+replay.sh: OK
+SUMS OK
+r57_check.py OK (2 runs, byte-identical to r57_check.out)

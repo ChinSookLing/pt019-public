@@ -1,0 +1,18 @@
+{
+ "args": [
+  "nat",
+  "edge",
+  "3",
+  "20",
+  "edge"
+ ],
+ "cfg": "v6",
+ "cpus": 2,
+ "python": "3.12.16",
+ "ru_maxrss_kib": 23680,
+ "ru_stime_s": 0.067,
+ "ru_utime_s": 265.313,
+ "script": "q132/run132.py",
+ "wall_s_script": 265.67,
+ "wall_s_total": 265.882
+}

@@ -1,0 +1,6 @@
+# Q268 A04 Kimi (K3.1 Pro, Thinking Max, search off) — Hesper check 2026-12-16 21:50 +08
+Chat: https://www.kimi.ai/chat/1a27f115-dd62-8368-8000-09ce8aea7613
+Claims: (Q-C, PROOF draft) gcd lemma: if g=gcd(V∖{w}) ∤ w and N≥4, every legal sub-solution s re-admits w via t=s+k/g (old phases unchanged; w hits a full 1/d grid, d=g/gcd(w,g)≥2; legal arc 1−2/N ≥ 1/2 ≥ 1/d). Corollary: a (P)/Q-A counterexample, after dividing out gcd(V), must have gcd(V∖{w})=1 for every w (every prime divides ≤ q−2 speeds). (PROOF draft) ratio exclusion: if w≥(N−1)·max(V∖{w}), the same s re-admits w; so counterexample needs second-max/max < N−1. Self-check: N=3 boundary failure of the construction (not of (P)); V=(1..q) untouched by these reductions.
+Hesper check: hesper_check.py exhaustive N=4..7, speeds ≤15, all w with g∤w, every legal s on grid 1/(2N(N−1)max V): 76,492 (V,w,s) cases, 0 fails. Proof read: correct as written (old runners' fractional phases unchanged, both t and 2s−t). Ratio lemma: standard margin argument, OK.
+Status: Kimi single-seat PROOF draft + Hesper TEST/OK. Not A00 PROOF. Q-A (does some w always satisfy (P)) still OPEN; reduced to primitive, deletion-coprime, ratio-bounded inputs.
+终端公式（TF）OPEN · 关网（WEB OFF）· 不上墙、不改台账

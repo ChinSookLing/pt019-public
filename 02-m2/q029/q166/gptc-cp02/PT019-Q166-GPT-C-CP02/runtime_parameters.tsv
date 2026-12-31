@@ -1,0 +1,8 @@
+location	scope	parameter	needed_binding
+selector:184-192	per select	C_normalize_runtime(b,c)	actual tuple/set/hash/sort/type/iteration implementation; arithmetic comparison envelope already charged
+selector:45-52	per finite	C_cache+C_5dict+C_list	pinned lru_cache/dict/list implementation; no expected-O(1) claim
+selector:52,194	per finite	C_fraction_bind(c+10)	Q160 Phi remains submitted; bind actual Fraction constructor/division or substitute independently verified primitive cap
+selector:22-26,193-197; loader:373-377	per select	C_objects	Selection allocations, type checks, iteration and proxy overhead
+chain6_v8:143-144,250,542-549	per CL6 endpoint	C_log_counter(w,j)	counter size j from run history, list/string conversion and optional file I/O; not included in arithmetic polynomial
+selector:39-41;loader:94-110,113-331,363	once	C_parse+C_pinned_load	actual parser, crypto, zip, AST, memory costs; A49 only
+lattice:22-29,110-113	geometric only	lambda,L mapping or local width recurrence	Q084 signed counts refer to Q076 definitions not present; CP03 derives local bounds; not a finite dependency

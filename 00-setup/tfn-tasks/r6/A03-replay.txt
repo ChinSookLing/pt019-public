@@ -1,0 +1,3 @@
+'PT019Spec.R3Handoff.close' depends on axioms: [propext, Quot.sound]
+'PT019Spec.R3Handoff.iffCore' depends on axioms: [propext, Quot.sound]
+R3 supplement recompiled. 44 selected theorem axiom checks PASS.

@@ -1,0 +1,20 @@
+59c59
+< Q101 BASIS seed=49: zrd4.relation_basis calls rank4 12 rank3 23, rank-1 kernel (zr_stress rank 2) 0; diagnostic vs Q095 pairwise basis: same b1 30, same basis 19; chain calls 36
+---
+> Q101 BASIS seed=49: zrd4.relation_basis calls rank4 12 rank3 23, rank-1 kernel (zr_stress rank 2) 0; diagnostic vs Q095 pairwise basis: same b1 0, same basis 0; chain calls 36
+59c59
+< Q101 BASIS seed=50: zrd4.relation_basis calls rank4 12 rank3 19, rank-1 kernel (zr_stress rank 2) 0; diagnostic vs Q095 pairwise basis: same b1 27, same basis 18; chain calls 36
+---
+> Q101 BASIS seed=50: zrd4.relation_basis calls rank4 12 rank3 19, rank-1 kernel (zr_stress rank 2) 0; diagnostic vs Q095 pairwise basis: same b1 0, same basis 0; chain calls 36
+55c55
+< Q101 BASIS seed=49: zrd4.relation_basis calls rank4 12 rank3 24, rank-1 kernel (zr_stress rank 2) 0; diagnostic vs Q095 pairwise basis: same b1 31, same basis 20; chain calls 36
+---
+> Q101 BASIS seed=49: zrd4.relation_basis calls rank4 12 rank3 24, rank-1 kernel (zr_stress rank 2) 0; diagnostic vs Q095 pairwise basis: same b1 0, same basis 0; chain calls 36
+10c10
+< Q101 BASIS zr seed=7: zrd4.relation_basis calls rank4 400 rank3 400, rank-1 kernel (zr_stress rank 2) 400; diagnostic vs Q095 pairwise basis: same b1 729, same basis 412; chain calls 0
+---
+> Q101 BASIS zr seed=7: zrd4.relation_basis calls rank4 400 rank3 400, rank-1 kernel (zr_stress rank 2) 400; diagnostic vs Q095 pairwise basis: same b1 0, same basis 0; chain calls 0
+10c10
+< Q101 BASIS zr seed=8: zrd4.relation_basis calls rank4 3000 rank3 3000, rank-1 kernel (zr_stress rank 2) 3000; diagnostic vs Q095 pairwise basis: same b1 5414, same basis 3079; chain calls 0
+---
+> Q101 BASIS zr seed=8: zrd4.relation_basis calls rank4 3000 rank3 3000, rank-1 kernel (zr_stress rank 2) 3000; diagnostic vs Q095 pairwise basis: same b1 0, same basis 0; chain calls 0

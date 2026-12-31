@@ -1,0 +1,2 @@
+python	fractions_sha256	float_mant_dig	assertions_enabled	scope
+3.13.5	58f7750133f2e23999ba3f634d1b14edfec6dc48bf8bb00a9911262cd7198f63	53	True	local TEST only; no CPython C implementation or Q201 tight TR certification

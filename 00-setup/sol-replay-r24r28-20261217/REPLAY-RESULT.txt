@@ -1,0 +1,15 @@
+SOL independent replay R24-R28
+Python 3.13.5; assertions enabled by original replay scripts. WEB OFF. TEST ONLY.
+Outer SHA256SUMS: 5/5 PASS.
+Original run.sh timed out during R26-1 after R24 and R25 completed. R26-1 is incomplete; R27 and R28 then replayed in separate fresh directories. R26-2 and R26-3 completed and matched. No source files modified. No mathematical or Lean review performed.
+
+Round | manifest entries | successful runs | full log SHA256
+R24 | 13 | 1,2 PASS byte-identical | 5064e1a2b28480dc746b37112b7f9f04fcba842406bb6e63deb664d6f30b790f
+R25 | 14 | 1,2 PASS byte-identical | b581b8c2b3595c5bf990319bac8c337d5d4efada202da6124d942654c667e559
+R26 | 20 | 2,3 PASS byte-identical | bb81242f544814bed303623e9dc4f6dce9580c26a7921e4ca0f53c4fb968cc0e
+R27 | 22 | 1,2 PASS byte-identical | 55d2340cdbe6f15b41965f0799ec2801bbc6ed1025380a7511308912c27f7849
+R28 | 6 | 1,2 PASS byte-identical | 49811dbeccacc93e868ca2d78355924baf2372a8cd90ef0010b8bc824b724c31
+
+Initial R26-1 log ends at audit26 PASS; first difference from successful log is the missing final families26 PASS line. Execution timeout, not an observed mathematical or output assertion failure.
+R28 review.md is present and passes the original inner manifest.
+No PROOF decision; no external forwarding performed.

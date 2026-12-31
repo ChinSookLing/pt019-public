@@ -1,0 +1,3 @@
+'A00K28.normalized_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'A00K28.any_row_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'A00K28.small_times' does not depend on any axioms

@@ -1,0 +1,7 @@
+name = "tf8grid"
+version = "0.1.0"
+defaultTargets = ["TF8G"]
+
+[[lean_lib]]
+name = "TF8G"
+precompileModules = true

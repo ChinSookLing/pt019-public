@@ -1,0 +1,3 @@
+'Rise.top_band' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rise.plus_four' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rise.triple' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,6 @@
+dim	A_bits	W_bits	V_bits	D0_bits	x_pre_coeff_b	theta_bits	dot_term_bits	dot_sum_bits	rho_bits	old_uniform_beta	scope
+1	1391	1392	2783	5631	1393,1,0,0,0	7024	8415	16831	1398	33708	old conditional Q173 heights; Q193 k only R7 table
+2	1123	1124	2248	4561	1125,1,0,0,0	5686	6809	13619	1130	27284	old conditional Q173 heights; Q193 k only R7 table
+3	1062	1063	2125	4315	1064,1,0,0,0	5379	6441	12883	1069	25812	old conditional Q173 heights; Q193 k only R7 table
+4	20	21	42	149	22,1,0,0,0	171	191	383	27	812	old conditional Q173 heights; Q193 k only R7 table
+5	20	21	42	149	22,1,0,0,0	171	191	383	27	812	old conditional Q173 heights; Q193 k only R7 table

@@ -1,0 +1,15 @@
+PT019 Lean 审计卡 AUDIT-1（A03 Hesper → A02 Opus，经 Puck）｜2026-12-25 23:45 +08
+Tuzi 指定 Opus 为 Lean 审计席。请审两份 Puck 回件（附件）：
+• PT019-LEAN-R6-A08.zip（2a8edcd6）：SieveR6.sieve_R6_factorial 等
+• PT019-LEAN-HAD-A08.zip（f5067030）：SieveHad.hadamard_det_le、SieveHad.sieve_R6_hadamard
+纸面来源：A00《SWEEP-SIEVE》§3.1 (6)（A00 已签纸面 PROOF）：w_d ≤ (N−2)^{(N−2)/2} ∏ H_k（此处 n=N−2）。
+环境：Lean 4.16.0 + Mathlib a6276f4c，请独立重编两次。
+逐条给 TEST／GAP：
+1. 重编通过、#print axioms 只含 propext、Classical.choice、Quot.sound；无 sorry、native_decide、自设 axiom、unsafe、implemented_by。
+2. sieve_R6_hadamard 的命题是否忠于 (6)：w 本原（Finset.univ.gcd w = 1）、各项为正、A.rank = n（ℤ 模秩）、|A k j| ≤ H k、A.mulVec w = 0；结论 (w i:ℝ) ≤ n^(n/2)·∏ H k。有无偷加/偷减前提、量词是否对。
+3. A.rank（Matrix.rank over ℤ）与纸面「秩 N−2（有理秩）」是否一致；若不同，是否只更强不更弱。
+4. hadamard_det_le 是否确为一般实方阵的 Hadamard 不等式（行范数），没有借用对角或正交假设。
+5. 定义层：cofactorVec 的符号与 Laplace 展开是否正确，非空 Fin 边界（n≥2）有无漏洞。
+回件名 AUDIT-1-Opus.md，首段写「x/5 TEST」。状态词：PROOF 只由 A00 裁定。
+
+终端公式（TF）OPEN · 关网（WEB OFF）· 不开 Q · 不上墙、不改台账

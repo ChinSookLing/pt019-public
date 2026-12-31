@@ -1,0 +1,31 @@
+dim	source	calls	primitive_rows	old_cost	owner	status
+1	plane7.py:150	1	7	978929734	R7-only	MATCH old Q194; separate owner; no new fee
+1	d4cl7.py:23,32	1	7	978929734	shared separately	MATCH old Q194; separate owner; no new fee
+1	threefcl7.py:57	1	7	978929734	shared separately	MATCH old Q194; separate owner; no new fee
+1	g2cl7.py:118	1	7	978929734	shared separately	MATCH old Q194; separate owner; no new fee
+1	dispatch7.py:55	1	7	978929734	shared separately	MATCH old Q194; separate owner; no new fee
+1	dispatch7.py:28,56-57	1	7	978781637	shared separately	MATCH old Q194; separate owner; no new fee
+2	plane7.py:150	1	7	673046294	R7-only	MATCH old Q194; separate owner; no new fee
+2	d4cl7.py:23,32	1	7	673046294	shared separately	MATCH old Q194; separate owner; no new fee
+2	threefcl7.py:57	1	7	673046294	shared separately	MATCH old Q194; separate owner; no new fee
+2	g2cl7.py:118	1	7	673046294	shared separately	MATCH old Q194; separate owner; no new fee
+2	dispatch7.py:55	1	7	673046294	shared separately	MATCH old Q194; separate owner; no new fee
+2	dispatch7.py:28,56-57	1	7	672923497	shared separately	MATCH old Q194; separate owner; no new fee
+3	plane7.py:150	1	7	610659570	R7-only	MATCH old Q194; separate owner; no new fee
+3	d4cl7.py:23,32	1	7	610659570	shared separately	MATCH old Q194; separate owner; no new fee
+3	threefcl7.py:57	1	7	610659570	shared separately	MATCH old Q194; separate owner; no new fee
+3	g2cl7.py:118	1	7	610659570	shared separately	MATCH old Q194; separate owner; no new fee
+3	dispatch7.py:55	1	7	610659570	shared separately	MATCH old Q194; separate owner; no new fee
+3	dispatch7.py:28,56-57	1	7	610542603	shared separately	MATCH old Q194; separate owner; no new fee
+4	plane7.py:150	1	7	506754	R7-only	MATCH old Q194; separate owner; no new fee
+4	d4cl7.py:23,32	1	7	506754	shared separately	MATCH old Q194; separate owner; no new fee
+4	threefcl7.py:57	1	7	506754	shared separately	MATCH old Q194; separate owner; no new fee
+4	g2cl7.py:118	0	7	0	shared separately	MATCH old Q194; separate owner; no new fee
+4	dispatch7.py:55	1	7	506754	shared separately	MATCH old Q194; separate owner; no new fee
+4	dispatch7.py:28,56-57	1	7	503175	shared separately	MATCH old Q194; separate owner; no new fee
+5	plane7.py:150	1	7	506754	R7-only	MATCH old Q194; separate owner; no new fee
+5	d4cl7.py:23,32	1	7	506754	shared separately	MATCH old Q194; separate owner; no new fee
+5	threefcl7.py:57	1	7	506754	shared separately	MATCH old Q194; separate owner; no new fee
+5	g2cl7.py:118	0	7	0	shared separately	MATCH old Q194; separate owner; no new fee
+5	dispatch7.py:55	1	7	506754	shared separately	MATCH old Q194; separate owner; no new fee
+5	dispatch7.py:28,56-57	1	7	503175	shared separately	MATCH old Q194; separate owner; no new fee

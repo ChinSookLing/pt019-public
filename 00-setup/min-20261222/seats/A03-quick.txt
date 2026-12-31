@@ -1,0 +1,29 @@
+./PT019-MIN-A00.md: OK
+./check.py: OK
+./expected.txt: OK
+./g1.sh: OK
+./g1.txt: OK
+./inputs/PT019-MIN-FABLE.zip: OK
+./inputs/full.log: OK
+./replay.sh: OK
+PT019-MIN-FABLE.md: OK
+minfree.c: OK
+out/minfree.out: OK
+out/search_full.out: OK
+out/search_quick.out: OK
+out/verify_full.out: OK
+out/verify_quick.out: OK
+replay.sh: OK
+tightsearch.c: OK
+verify.py: OK
+exact open intervals + explicit witness: 780 tight: 83
+distinct Fable lists, exact peaks and ceiling bound: 34
+prime orbit disjointness grids: 92820 {2: 54988, 3: 26492, 5: 11340}
+n=6, p=2, tau=1/3: one row can hit both selected stages at equality
+A00 exact checks PASS
+MIN A00 quick PASS
+
+real	0m55.821s
+user	0m55.365s
+sys	0m0.061s
+rc=0

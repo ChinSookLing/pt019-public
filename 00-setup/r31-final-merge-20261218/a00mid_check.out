@@ -1,0 +1,10 @@
+records 602 bad 0
+source {'contact': 185, 'C01': 402, 'C14b': 9, 'base_norm': 4, 'prefix': 2}
+branch {'G3a': 199, 'G3b': 202, 'G4': 201}
+parent equality cases 28
+G3b-66 contact 47 / 96 -> 47 / 576
+G3b-93 prefix 19 / 1332 -> 4015 / 7992
+G4-196 prefix 1 / 30 -> 1 / 180
+R30-1 [12, 96, 138, 150, 35, 133, 139] 5 / 72 True
+R30-2 [40, 110, 160, 300, 37, 73, 42] 59 / 1800 True
+orig hit 411

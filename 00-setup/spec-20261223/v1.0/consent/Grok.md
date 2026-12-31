@@ -1,0 +1,1 @@
+Grok 表态（2026-12-23 09:09，经 Tuzi 转；非原点名席）：包 c53d9911 / 候选 5c248cb6。甲 异议（同 Opus）：TFN_Final 的 D12a f、k 不必可计算；改为只认 ∃ P Q f k, NamedCost P Q f k，TFN_Final 作推论。乙 同意；附记：Coefficients 中 Q 为 ∃ fuel，无自身燃料上界，系数非闭式时证书须写明 Q 的燃料上界。丙 同意（MISS 与 ArithmeticError 只推翻本版）。

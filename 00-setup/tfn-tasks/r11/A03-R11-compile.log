@@ -1,0 +1,46 @@
+TFN_Spec_v02 ok
+GridAux ok
+Run2 ok
+ShortTrig ok
+ShortAvg ok
+ShortCoef ok
+ShortForb ok
+ShortRatio ok
+ShortTwo ok
+ShortRank ok
+ShortDUp FAIL
+ShortDUp.lean:64:6: warning: 'exact Finset.card_inter_add_card_sdiff T L ▸ (add_comm _ _)' tactic does nothing
+note: this linter can be disabled with `set_option linter.unusedTactic false`
+ShortDUp.lean:64:6: warning: this tactic is never executed
+note: this linter can be disabled with `set_option linter.unreachableTactic false`
+ShortDUp.lean:114:34: warning: 'decide' tactic does nothing
+note: this linter can be disabled with `set_option linter.unusedTactic false`
+ShortDUp.lean:114:43: warning: 'simp' tactic does nothing
+note: this linter can be disabled with `set_option linter.unusedTactic false`
+ShortDUp.lean:114:34: warning: this tactic is never executed
+note: this linter can be disabled with `set_option linter.unreachableTactic false`
+ShortDUp.lean:114:43: warning: this tactic is never executed
+note: this linter can be disabled with `set_option linter.unreachableTactic false`
+ShortDUp.lean:250:16: error: typeclass instance problem is stuck, it is often due to metavariables
+  AddCommMonoid ?m.74534
+ShortDUp.lean:261:8: error: type mismatch
+  sum_powerset_apply_card
+has type
+  ∀ (f : ℕ → ?m.99303) {x : Finset ?m.99304}, ∑ m ∈ x.powerset, f #m = ∑ m ∈ range (#x + 1), (#x).choose m • f m : Prop
+but is expected to have type
+  ∑ A ∈ L.powerset, (fun a => ∑ b ∈ range (#(J \ L) + 1), ↑((#(J \ L)).choose b) * (2 ^ (a + b) * phiA a b)) #A =
+    ∑ a ∈ range (#L + 1),
+      (#L).choose a • (fun a => ∑ b ∈ range (#(J \ L) + 1), ↑((#(J \ L)).choose b) * (2 ^ (a + b) * phiA a b)) a : Prop
+ShortDUp.lean:370:6: error: tactic 'rewrite' failed, did not find instance of the pattern in the target expression
+  wt fun x => 0
+I : Input
+h0 : oddRank I = 0
+hev : ∀ ε ∈ Hit I (modulus I 0) univ fun x => 0, 0 ≤ wt ε
+h1 : ((fun ε => wt ε) fun x => 0) ≤ ∑ x ∈ Hit I (modulus I 0) univ fun x => 0, (fun ε => wt ε) x
+h2 : (wt fun x => 0) = 1
+⊢ (↑0 + 2) / 2 ^ (0 + 1) ≤ ∑ ε ∈ Hit I (modulus I 0) univ fun x => 0, wt ε
+'PT019Spec.R8Short.D_le_cert' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+'PT019Spec.R8Short.DUp_of_cert' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+'PT019Spec.R8Short.DUp_rank0' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PT019Spec.R8Short.thmA_rank0' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+'PT019Spec.R8Short.thmA_cert' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]

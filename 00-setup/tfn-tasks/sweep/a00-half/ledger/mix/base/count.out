@@ -1,0 +1,20 @@
+moment 8 starting at 3 upper (millionths) 34239747 cap 36
+moment 1 starting at 17 upper (millionths) 1017762 cap 51/50
+moment 4 starting at 17 upper (millionths) 1077147 cap 27/25
+moment 10 starting at 17 upper (millionths) 1231101 cap 31/25
+moment 16 starting at 17 upper (millionths) 1454350 cap 73/50
+moment 24 starting at 17 upper (millionths) 1941461 cap 2
+moment 32 starting at 17 upper (millionths) 2860235 cap 3
+moment 40 starting at 17 upper (millionths) 4772226 cap 5
+moment 48 starting at 17 upper (millionths) 9229059 cap 10
+small ratio: 36*(7/16)^8 < 1/16
+N >= 65536 cut 125 160 upper ppm by band [5333, 4436, 1, 1] total 9771 < 62500
+N >= 65536 cut 160 200 upper ppm by band [31684, 11388, 471, 2] total 43545 < 80000
+N >= 65536 cut 200 220 upper ppm by band [63161, 15249, 2331, 57] total 80798 < 100000
+N >= 65536 cut 220 240 upper ppm by band [70200, 18244, 6522, 905] total 95871 < 110000
+N >= 65536 cut 240 250 upper ppm by band [82093, 20369, 12556, 2192] total 117210 < 120000
+2 <= N < 65536 cut 125 160 blocks 707 max(upper-floor(lower)) 0
+2 <= N < 65536 cut 160 200 blocks 707 max(upper-floor(lower)) 0
+2 <= N < 65536 cut 200 220 blocks 707 max(upper-floor(lower)) 0
+2 <= N < 65536 cut 220 240 blocks 707 max(upper-floor(lower)) 0
+2 <= N < 65536 cut 240 250 blocks 707 max(upper-floor(lower)) 0

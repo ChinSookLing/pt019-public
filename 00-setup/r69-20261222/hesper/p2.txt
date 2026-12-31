@@ -1,0 +1,26 @@
+./PT019-R69-A00-PLAN.md: OK
+./audit.out: OK
+./audit.py: OK
+./cells.py: OK
+./focus.out: OK
+./focus.py: OK
+./grow17.txt: OK
+./hard4_1200.txt.gz: OK
+./hardall.txt: OK
+./replay.sh: OK
+old P68 test False 13/59 (0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1) 2 ['29/182', '47/56']
+old P68 arcs (start,width) [('1/154', '907/924'), ('1/84', '907/924'), ('73/182', '335/364'), ('19/28', '335/364')]
+folded 29/182 [29, 58, 87, 66, 37, 21, 50, 79, 74, 45, 16, 13, 60]
+folded 47/56 [9, 18, 27, 20, 11, 7, 16, 25, 22, 13, 4, 5, 22]
+tie (0, 1, 1, 1, 1, 2) 3/7 [('3/7', '4/7')] True
+tie (0, 1, 1, 2, 2, 3) 22/21 [] True
+local gap (1, 4, 5, 6, 7, 11, 13) 5/17 (0, 1, 1, 1, 1, 2, 2) [('32/35', '38/35', '39/40', '41/40')]
+AP endpoint and lap check n=3..150, minimum n=3..14 PASS
+Symmetry test, enumerated [((1, 1), 3301), ((2, 2), 59), ((2, 3), 4), ((3, 3), 17)]
+GROW-17 minimum arcs [(1, 11), (2, 6)]
+distinct 149549
+4 rows by height shortcut (0=enumerated) [(0, 94), (6, 287), (7, 145881)]
+enumerated (4 or 5+,best,worst) [((4, 2, 2), 3), ((4, 3, 3), 91), ((5, 2, 2), 77), ((5, 3, 1), 1), ((5, 3, 2), 2), ((5, 3, 3), 3207)]
+minimum number of projected arcs [(1, 149469), (2, 63), (3, 17)]
+R69 preflight replay PASS
+rc=0

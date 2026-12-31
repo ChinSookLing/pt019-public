@@ -1,0 +1,5 @@
+python	fractions_sha	method	method_text_sha	local_pattern	status
+3.12.16	d52d1ab9d5be26924e4914a5e40069c992bbfa68f773694c2e5ee8452d0766a0	_mul	dce1544dc3e5d4b64f839e86bd8c9455aed32c73dac41dd5d428d7732a8888f3	cross gcd before mul/div; denominator gcd before add/sub	local source-pattern TEST, not A00 pin for 3.13.5
+3.12.16	d52d1ab9d5be26924e4914a5e40069c992bbfa68f773694c2e5ee8452d0766a0	_div	9dd725cf675979f838cb31ae8a52d0e6d9c21ea861079047a790757a085709cd	cross gcd before mul/div; denominator gcd before add/sub	local source-pattern TEST, not A00 pin for 3.13.5
+3.12.16	d52d1ab9d5be26924e4914a5e40069c992bbfa68f773694c2e5ee8452d0766a0	_add	93dfc30b025b6321a49c3ec8f716420cc01ea1c6144c614ff2f76156c5b330fc	denominator gcd before add/sub	local source-pattern TEST, not A00 pin for 3.13.5
+3.12.16	d52d1ab9d5be26924e4914a5e40069c992bbfa68f773694c2e5ee8452d0766a0	_sub	47210f4fced655ccd429a93a8e53f4f299e18b01630da24919e7fbe341abcb8e	denominator gcd before add/sub	local source-pattern TEST, not A00 pin for 3.13.5

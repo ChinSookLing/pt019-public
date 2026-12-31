@@ -1,0 +1,3 @@
+'PT019WG.fold_shift' depends on axioms: [propext, Quot.sound]
+'PT019WG.grid_point' depends on axioms: [propext, Quot.sound]
+'PT019WG.wg' depends on axioms: [propext, Quot.sound]

@@ -1,0 +1,14 @@
+PT019-R57-PRE-A00.md: OK
+audit.py: OK
+nontrivial_q5to15.txt: OK
+certificates.tsv: OK
+audit.out: OK
+replay.sh: OK
+half_tie_up HIT 612 MISS 9
+both_tie_up HIT 613 MISS 8
+both_all_ties HIT 613 MISS 8
+tight rows (by parent speed) [4, 11] [4, 11] raw minimum 1/5 net minimum 1/15
+ell -1 parent_time 7/15 actual minimum 2/15
+ell 0 parent_time 14/15 actual minimum 1/15
+mirror corrected net 3/8 7/16 3/16 5/14 3/16
+PASS: exact threshold audit, two identical runs on the original lists.

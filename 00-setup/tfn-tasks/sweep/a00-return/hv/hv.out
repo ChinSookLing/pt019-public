@@ -1,0 +1,9 @@
+N64 (53, Fraction(40697, 53760), Fraction(7, 384), [])
+N1009 y27 (1399, Fraction(25408631, 36106056), Fraction(967, 6017676)) [6018]
+N1009 y29 (617, Fraction(11205947, 36106056), Fraction(17959, 18053028)) []
+N62 at 1/124 1/62
+N62 max over D<=4N 1/62
+9.4 d 12 rows True equality True strict found ≤6N 0
+9.4 d 18 rows True equality True strict found ≤6N 0
+9.4 d 24 rows True equality True strict found ≤6N 0
+9.4 d 30 rows True equality True strict found ≤6N 0

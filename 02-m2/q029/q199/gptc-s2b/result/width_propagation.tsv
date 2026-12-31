@@ -1,0 +1,19 @@
+entry	exit	s_bits	t0_bits	scaled_t_bits	reduced_product_bits	Phi_operand_beta	raw_temp_generic	basis
+w6	finite	8	10	10+1*w	10+1*w	11+1*w	23+2*w	g divides v, v/g integer; uniform stored q+margin; generic raw product <=2q+1, no Q204 tight TR imported
+w6	rank4	2+1*w	11+2*w	11+3*w	11+3*w	12+3*w	25+6*w	g divides v, v/g integer; uniform stored q+margin; generic raw product <=2q+1, no Q204 tight TR imported
+w6	rank3-Z14	2+1*w	11+2*w	11+3*w	11+3*w	12+3*w	25+6*w	g divides v, v/g integer; uniform stored q+margin; generic raw product <=2q+1, no Q204 tight TR imported
+w6	middle-babai	2+1*w	11+2*w	11+3*w	11+3*w	12+3*w	25+6*w	g divides v, v/g integer; uniform stored q+margin; generic raw product <=2q+1, no Q204 tight TR imported
+w6	rank3	2+1*w	11+2*w	11+3*w	11+3*w	12+3*w	25+6*w	g divides v, v/g integer; uniform stored q+margin; generic raw product <=2q+1, no Q204 tight TR imported
+w6	rank2	2+1*w	11+2*w	11+3*w	11+3*w	12+3*w	25+6*w	g divides v, v/g integer; uniform stored q+margin; generic raw product <=2q+1, no Q204 tight TR imported
+w6	rank1	2+1*w	11+2*w	11+3*w	11+3*w	12+3*w	25+6*w	g divides v, v/g integer; uniform stored q+margin; generic raw product <=2q+1, no Q204 tight TR imported
+w6	plane-middle	2+1*w	36+1*w	36+2*w	36+2*w	37+2*w	75+4*w	g divides v, v/g integer; uniform stored q+margin; generic raw product <=2q+1, no Q204 tight TR imported
+w6	plane-low	2+1*w	60+1*w	60+2*w	60+2*w	61+2*w	123+4*w	g divides v, v/g integer; uniform stored q+margin; generic raw product <=2q+1, no Q204 tight TR imported
+certify	finite	8	10	10+1*w	10+1*w	11+1*w	23+2*w	g divides v, v/g integer; uniform stored q+margin; generic raw product <=2q+1, no Q204 tight TR imported
+certify	rank4	2+1*w	11+2*w	11+3*w	11+3*w	12+3*w	25+6*w	g divides v, v/g integer; uniform stored q+margin; generic raw product <=2q+1, no Q204 tight TR imported
+certify	rank3-Z14	2+1*w	11+2*w	11+3*w	11+3*w	12+3*w	25+6*w	g divides v, v/g integer; uniform stored q+margin; generic raw product <=2q+1, no Q204 tight TR imported
+certify	middle-babai	2+1*w	11+2*w	11+3*w	11+3*w	12+3*w	25+6*w	g divides v, v/g integer; uniform stored q+margin; generic raw product <=2q+1, no Q204 tight TR imported
+certify	rank3	2+1*w	11+2*w	11+3*w	11+3*w	12+3*w	25+6*w	g divides v, v/g integer; uniform stored q+margin; generic raw product <=2q+1, no Q204 tight TR imported
+certify	rank2	2+1*w	11+2*w	11+3*w	11+3*w	12+3*w	25+6*w	g divides v, v/g integer; uniform stored q+margin; generic raw product <=2q+1, no Q204 tight TR imported
+certify	rank1	2+1*w	11+2*w	11+3*w	11+3*w	12+3*w	25+6*w	g divides v, v/g integer; uniform stored q+margin; generic raw product <=2q+1, no Q204 tight TR imported
+certify	plane-middle	2+1*w	36+1*w	36+2*w	36+2*w	37+2*w	75+4*w	g divides v, v/g integer; uniform stored q+margin; generic raw product <=2q+1, no Q204 tight TR imported
+certify	plane-low	2+1*w	60+1*w	60+2*w	60+2*w	61+2*w	123+4*w	g divides v, v/g integer; uniform stored q+margin; generic raw product <=2q+1, no Q204 tight TR imported

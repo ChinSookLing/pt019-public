@@ -1,0 +1,21 @@
+12th moment: primes = [5, 7, 11, 13, 17, 19, 23, 29, 31, 37, 41, 43, 47, 53, 59, 61, 67, 71, 73, 79, 83, 89, 97]
+product < 12, exact floor(1000*product) = 11084
+tail, small N, large N constants: OK
+boundary q=3N: 17/36 1/12
+Farey window: 37/120 9/29 71/228 covered by row 29
+named 12 [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11] (a,D,H,F,W) (0, 0, 0, 0, 0) M 1/12 at 11/12
+named 8 [1, 2, 3, 4, 5, 7, 12] (a,D,H,F,W) (0, 1, 1, 0, 0) M 1/8 at 7/8
+named 12 [1, 2, 3, 4, 5, 6, 7, 8, 9, 11, 20] (a,D,H,F,W) (0, 1, 1, 0, 0) M 2/23 at 16/23
+named 12 [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 22] (a,D,H,F,W) (0, 1, 1, 0, 0) M 2/23 at 21/23
+named 12 [1, 2, 3, 4, 5, 6, 14, 18, 20, 22, 24] (a,D,H,F,W) (0, 5, 5, 0, 0) M 3/23 at 20/23
+family 12 (a,D,H,F,W) (0, 5, 5, 0, 0) t 3/23 min 3/23
+family 14 (a,D,H,F,W) (0, 6, 6, 1, 1) t 3/23 min 2/23
+family 1024 (a,D,H,F,W) (1, 511, 512, 85, 2) t 3/1541 min 3/1541
+family 2048 (a,D,H,F,W) (2, 1023, 1025, 170, 2) t 3/3077 min 3/3077
+family 4096 (a,D,H,F,W) (4, 2047, 2051, 341, 4) t 3/6149 min 3/6149
+named checks: OK
+even hole 2048 t 5/10242 min 2/5121
+middle hole 1 t 5633/5635 min 2/5635
+tail hole 2047 t 1759/6155 min 2/6155
+outlier 1000000007 D0 L0 J delta 0 1 13 27 t 5633/5635 min 2/5635
+shifted 1024 L bits 4434 t 3/1541 min 3/1541

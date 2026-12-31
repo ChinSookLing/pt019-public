@@ -1,0 +1,36 @@
+SHA256 tfn_sr.py                 = 548ef3334b0fe64b7155723203fa24c74f096ae9375a5e82f10b8471af2997e2
+SHA256 b14_rank2_boundary_v12.py = 45e0ceb37e8bb23f59df43090e6e98ce3e8262c9b1392a04da1ab719602f8f53
+SHA256 verify_q010_a01.py        = 5fbe24c4c76e05579f98143cf756110b8347d641305535779da708ba5daa8478
+
+[1] BASIS & SEED PASS: u=(67, 101, 168, 235, 269), gcd=1, u5=269>32, pairwise_nonparallel=True, minors2=[1, 1, 1, 2, -1, -2, -1, -1, 1, 3]
+
+[2] E(u) & EXACT (d) (k_sharp=4, r6^4 ~= 0.0039063857):
+  pair=(1,2) d=168 rows=[0, 67] h=(1, 0) mu=0/1 (~0.000e+00) delta<0=True
+  pair=(1,3) d=235 rows=[0, 34, 67, 101] h=(1, 0, 0, 0) mu=0/1 (~0.000e+00) delta<0=True
+  pair=(1,4) d=302 rows=[33, 67, 101, 134] h=(-1, 0, -1, 1) mu=3941/134217728 (~2.936e-05) delta<0=True
+  pair=(1,5) d=336 rows=[67, 101, 168] h=(-1, -1, -1) mu=455/8388608 (~5.424e-05) delta<0=True
+  pair=(2,3) d=269 rows=[0, 34, 67, 101] h=(1, 0, 0, 0) mu=0/1 (~0.000e+00) delta<0=True
+  pair=(2,4) d=336 rows=[67, 101, 168] h=(-1, -1, -1) mu=455/8388608 (~5.424e-05) delta<0=True
+  pair=(2,5) d=370 rows=[67, 101, 135, 168] h=(-1, -1, 0, 1) mu=3941/134217728 (~2.936e-05) delta<0=True
+  pair=(3,4) d=403 rows=[67, 101, 134, 168] h=(-1, -1, 0, 1) mu=90113/2147483648 (~4.196e-05) delta<0=True
+  pair=(3,5) d=437 rows=[67, 101, 168, 202] h=(-1, -1, 1, 0) mu=90113/2147483648 (~4.196e-05) delta<0=True
+  pair=(4,5) d=504 rows=[67, 101, 168, 235] h=(-1, -1, 1, 0) mu=945/1073741824 (~8.801e-07) delta<0=True
+  ALL 10 PAIRS E(u)=PASS, ALL 10 PAIRS (d)=FAIL (exact analytical predictions MATCH)
+
+[3] DIM L & KEY PASS: per_pair=[(1, 5, 276), (2, 5, 144), (3, 5, 174), (4, 5, 182)] total_recs=776 unique=298 max_height=8 rank=3 key=(3, -1, -1, -1, 2, -1, -2, 1, -1, 1) (!= Q006)
+
+[4] MARGIN PASS: kind=LR2-SQ eta=1/12 theta=(Fraction(1, 4), Fraction(1, 4)) rho=1/36 T=18
+
+[5] READOUT PASS: k=8 tau=-1/336 theta*=(Fraction(83, 336), Fraction(85, 336)) m=51 t=257/336 margins=[162, 174, 672, 174, 162] min_margin=162
+
+[6] FINITE TABLE PASS (||x||_1 <= 18): total_prim=101 formal=100 (unique_sorted=50, u5<=32_formal=96, u5>32_formal=4) dup=1 witness_bad=0
+  U32-outside finite formal members:
+    x=(1,16) u=(1, 16, 17, 18, 33) t=5/19 min_margin=5 (pair(1,4))
+    x=(1,17) u=(1, 17, 18, 19, 35) t=5/20 min_margin=10 (pair(1,4))
+    x=(16,1) u=(1, 16, 17, 18, 33) t=5/19 min_margin=5 (pair(1,4))
+    x=(17,1) u=(1, 17, 18, 19, 35) t=5/20 min_margin=10 (pair(1,4))
+  Duplicate-speed record: x=(1,1) u=(1, 1, 2, 3, 3) t=1/4 min_margin=2
+
+[7] REACHABILITY TEST (62<=s<p<=120): 30/30 in B (E & neg(d) & dim L=3 & u5>32)
+
+ALL CHECKS PASSED.

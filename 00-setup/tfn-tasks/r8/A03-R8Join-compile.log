@@ -1,0 +1,43 @@
+TFN_Spec_v02 ok
+A00_Offer ok
+TFN_Final ok
+Box ok
+Budget ok
+Endpoint ok
+Shift ok
+Block ok
+Core ok
+Pressure ok
+Handoff ok
+Packing ok
+Relation ok
+Spine ok
+Family ok
+Anchor ok
+Divisors ok
+ExitGuard ok
+Exits ok
+Routing ok
+Pivot ok
+Slices ok
+Deliver ok
+Gate ok
+NodeImage ok
+LeafA06 ok
+R7_Euclid ok
+Join ok
+T55Mod ok
+T55Window ok
+T55Strict ok
+T55Box ok
+GridAux ok
+ShortTrig ok
+ShortAvg ok
+ShortCoef ok
+ShortForb ok
+ShortMain ok
+R8Join ok
+'PT019Spec.R8Join.shortBox' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PT019Spec.R8Join.after8Iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PT019Spec.R8Join.close8' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PT019Spec.R8Join.remaining' depends on axioms: [propext, Classical.choice, Quot.sound]

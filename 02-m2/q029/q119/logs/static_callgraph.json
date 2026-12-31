@@ -1,0 +1,788 @@
+{
+ "sha": {
+  "t7": "da69f1048267c0ef599d2507e74465b9a84372d579a20ad78b9e2974dbc28f46",
+  "q41_layers": "733b8e0f610e89d68df0113776cf08d6abbc1731907b28b56d5697c539bbdaef",
+  "q4": "e67b0aa45dd821503c2cc43fdc57feea1d7fb597784dd819272936f6c02db278",
+  "rank3": "f5667b0677f44103835ca7683a254bc7367949653a0e6bf3c0a7f8be63d40997",
+  "selector": "98b3f0ff273dfc2f8f5ad879fb78d0b40f3d0c6be6e88647be0193bf113cfcfa",
+  "selector7": "34586891d2dbc6bff341d7b780bde4b542ec9a5559d9be4930f49630cc101040",
+  "sub": "4e59fbf8a5b23fc5a1e9a7bf740c6268aa669237ba2abd032f6c3841ed31b07c",
+  "pairs": "671d332661497030f8763228031a60d10f094924ecc3acee3e9d5b7c99122174"
+ },
+ "functions": {
+  "t7.Result": {
+   "module": "t7",
+   "name": "Result",
+   "line": 15,
+   "kind": "ClassDef"
+  },
+  "t7.phase_mask": {
+   "module": "t7",
+   "name": "phase_mask",
+   "line": 22,
+   "kind": "FunctionDef"
+  },
+  "t7.grid_time": {
+   "module": "t7",
+   "name": "grid_time",
+   "line": 27,
+   "kind": "FunctionDef"
+  },
+  "t7.certified_anchors": {
+   "module": "t7",
+   "name": "certified_anchors",
+   "line": 37,
+   "kind": "FunctionDef"
+  },
+  "t7.exact_result": {
+   "module": "t7",
+   "name": "exact_result",
+   "line": 66,
+   "kind": "FunctionDef"
+  },
+  "t7.read": {
+   "module": "t7",
+   "name": "read",
+   "line": 73,
+   "kind": "FunctionDef"
+  },
+  "q41_layers.frac": {
+   "module": "q41_layers",
+   "name": "frac",
+   "line": 17,
+   "kind": "FunctionDef"
+  },
+  "q41_layers.strict": {
+   "module": "q41_layers",
+   "name": "strict",
+   "line": 18,
+   "kind": "FunctionDef"
+  },
+  "q41_layers.closed": {
+   "module": "q41_layers",
+   "name": "closed",
+   "line": 19,
+   "kind": "FunctionDef"
+  },
+  "q41_layers.box_range": {
+   "module": "q41_layers",
+   "name": "box_range",
+   "line": 20,
+   "kind": "FunctionDef"
+  },
+  "q41_layers.ints_open": {
+   "module": "q41_layers",
+   "name": "ints_open",
+   "line": 22,
+   "kind": "FunctionDef"
+  },
+  "q41_layers.ints_closed": {
+   "module": "q41_layers",
+   "name": "ints_closed",
+   "line": 23,
+   "kind": "FunctionDef"
+  },
+  "q41_layers.to_rank3": {
+   "module": "q41_layers",
+   "name": "to_rank3",
+   "line": 24,
+   "kind": "FunctionDef"
+  },
+  "q41_layers.layered": {
+   "module": "q41_layers",
+   "name": "layered",
+   "line": 39,
+   "kind": "FunctionDef"
+  },
+  "q41_layers.centre_layer": {
+   "module": "q41_layers",
+   "name": "centre_layer",
+   "line": 88,
+   "kind": "FunctionDef"
+  },
+  "q41_layers.pairsum": {
+   "module": "q41_layers",
+   "name": "pairsum",
+   "line": 91,
+   "kind": "FunctionDef"
+  },
+  "q4.dot": {
+   "module": "q4",
+   "name": "dot",
+   "line": 6,
+   "kind": "FunctionDef"
+  },
+  "q4.dist": {
+   "module": "q4",
+   "name": "dist",
+   "line": 7,
+   "kind": "FunctionDef"
+  },
+  "q4.complete_basis": {
+   "module": "q4",
+   "name": "complete_basis",
+   "line": 8,
+   "kind": "FunctionDef"
+  },
+  "q4.proj": {
+   "module": "q4",
+   "name": "proj",
+   "line": 30,
+   "kind": "FunctionDef"
+  },
+  "q4.gso": {
+   "module": "q4",
+   "name": "gso",
+   "line": 32,
+   "kind": "FunctionDef"
+  },
+  "q4.lll_pairs": {
+   "module": "q4",
+   "name": "lll_pairs",
+   "line": 40,
+   "kind": "FunctionDef"
+  },
+  "q4.window": {
+   "module": "q4",
+   "name": "window",
+   "line": 52,
+   "kind": "FunctionDef"
+  },
+  "q4.read": {
+   "module": "q4",
+   "name": "read",
+   "line": 56,
+   "kind": "FunctionDef"
+  },
+  "rank3.relation_basis": {
+   "module": "rank3",
+   "name": "relation_basis",
+   "line": 10,
+   "kind": "FunctionDef"
+  },
+  "rank3.gso": {
+   "module": "rank3",
+   "name": "gso",
+   "line": 21,
+   "kind": "FunctionDef"
+  },
+  "rank3.lll": {
+   "module": "rank3",
+   "name": "lll",
+   "line": 29,
+   "kind": "FunctionDef"
+  },
+  "rank3.solve": {
+   "module": "rank3",
+   "name": "solve",
+   "line": 39,
+   "kind": "FunctionDef"
+  },
+  "rank3.vertices": {
+   "module": "rank3",
+   "name": "vertices",
+   "line": 54,
+   "kind": "FunctionDef"
+  },
+  "rank3.section": {
+   "module": "rank3",
+   "name": "section",
+   "line": 71,
+   "kind": "FunctionDef"
+  },
+  "rank3.cross": {
+   "module": "rank3",
+   "name": "cross",
+   "line": 75,
+   "kind": "FunctionDef"
+  },
+  "rank3.znorm": {
+   "module": "rank3",
+   "name": "znorm",
+   "line": 76,
+   "kind": "FunctionDef"
+  },
+  "rank3.setup": {
+   "module": "rank3",
+   "name": "setup",
+   "line": 83,
+   "kind": "FunctionDef"
+  },
+  "rank3.layers": {
+   "module": "rank3",
+   "name": "layers",
+   "line": 89,
+   "kind": "FunctionDef"
+  },
+  "rank3.readout": {
+   "module": "rank3",
+   "name": "readout",
+   "line": 100,
+   "kind": "FunctionDef"
+  },
+  "selector.Selection": {
+   "module": "selector",
+   "name": "Selection",
+   "line": 21,
+   "kind": "ClassDef"
+  },
+  "selector.combination": {
+   "module": "selector",
+   "name": "combination",
+   "line": 27,
+   "kind": "FunctionDef"
+  },
+  "selector.safe": {
+   "module": "selector",
+   "name": "safe",
+   "line": 31,
+   "kind": "FunctionDef"
+  },
+  "selector.small_table": {
+   "module": "selector",
+   "name": "small_table",
+   "line": 38,
+   "kind": "FunctionDef"
+  },
+  "selector.safe_center": {
+   "module": "selector",
+   "name": "safe_center",
+   "line": 56,
+   "kind": "FunctionDef"
+  },
+  "selector.nearby_lattice_preimage": {
+   "module": "selector",
+   "name": "nearby_lattice_preimage",
+   "line": 99,
+   "kind": "FunctionDef"
+  },
+  "selector.nearby_lattice_preimage.error_squared": {
+   "module": "selector",
+   "name": "nearby_lattice_preimage.error_squared",
+   "line": 115,
+   "kind": "FunctionDef"
+  },
+  "selector.extend_relations": {
+   "module": "selector",
+   "name": "extend_relations",
+   "line": 122,
+   "kind": "FunctionDef"
+  },
+  "selector.select_large": {
+   "module": "selector",
+   "name": "select_large",
+   "line": 138,
+   "kind": "FunctionDef"
+  },
+  "selector.select": {
+   "module": "selector",
+   "name": "select",
+   "line": 167,
+   "kind": "FunctionDef"
+  },
+  "selector7.next_bound": {
+   "module": "selector7",
+   "name": "next_bound",
+   "line": 19,
+   "kind": "FunctionDef"
+  },
+  "selector7.determinant_bounds": {
+   "module": "selector7",
+   "name": "determinant_bounds",
+   "line": 23,
+   "kind": "FunctionDef"
+  },
+  "selector7.Selection": {
+   "module": "selector7",
+   "name": "Selection",
+   "line": 39,
+   "kind": "ClassDef"
+  },
+  "selector7.primitive_direction": {
+   "module": "selector7",
+   "name": "primitive_direction",
+   "line": 45,
+   "kind": "FunctionDef"
+  },
+  "selector7.small_runner_time": {
+   "module": "selector7",
+   "name": "small_runner_time",
+   "line": 63,
+   "kind": "FunctionDef"
+  },
+  "selector7.safe_center": {
+   "module": "selector7",
+   "name": "safe_center",
+   "line": 77,
+   "kind": "FunctionDef"
+  },
+  "selector7.select": {
+   "module": "selector7",
+   "name": "select",
+   "line": 99,
+   "kind": "FunctionDef"
+  },
+  "sub.det": {
+   "module": "sub",
+   "name": "det",
+   "line": 7,
+   "kind": "FunctionDef"
+  },
+  "sub.minors_gcd": {
+   "module": "sub",
+   "name": "minors_gcd",
+   "line": 8,
+   "kind": "FunctionDef"
+  },
+  "sub.gram": {
+   "module": "sub",
+   "name": "gram",
+   "line": 13,
+   "kind": "FunctionDef"
+  },
+  "sub.normals": {
+   "module": "sub",
+   "name": "normals",
+   "line": 14,
+   "kind": "FunctionDef"
+  },
+  "sub.znorm": {
+   "module": "sub",
+   "name": "znorm",
+   "line": 23,
+   "kind": "FunctionDef"
+  },
+  "sub.solve": {
+   "module": "sub",
+   "name": "solve",
+   "line": 28,
+   "kind": "FunctionDef"
+  },
+  "sub.feasible_point": {
+   "module": "sub",
+   "name": "feasible_point",
+   "line": 29,
+   "kind": "FunctionDef"
+  },
+  "sub.mother_layers": {
+   "module": "sub",
+   "name": "mother_layers",
+   "line": 43,
+   "kind": "FunctionDef"
+  },
+  "sub.col_hnf": {
+   "module": "sub",
+   "name": "col_hnf",
+   "line": 54,
+   "kind": "FunctionDef"
+  },
+  "sub.col_hnf.colop": {
+   "module": "sub",
+   "name": "col_hnf.colop",
+   "line": 57,
+   "kind": "FunctionDef"
+  },
+  "sub.col_hnf.swap": {
+   "module": "sub",
+   "name": "col_hnf.swap",
+   "line": 60,
+   "kind": "FunctionDef"
+  },
+  "sub.integer_lift": {
+   "module": "sub",
+   "name": "integer_lift",
+   "line": 71,
+   "kind": "FunctionDef"
+  },
+  "sub.sub_lattice": {
+   "module": "sub",
+   "name": "sub_lattice",
+   "line": 80,
+   "kind": "FunctionDef"
+  },
+  "sub.check": {
+   "module": "sub",
+   "name": "check",
+   "line": 92,
+   "kind": "FunctionDef"
+  },
+  "sub.q4inv": {
+   "module": "sub",
+   "name": "q4inv",
+   "line": 121,
+   "kind": "FunctionDef"
+  },
+  "pairs.det": {
+   "module": "pairs",
+   "name": "det",
+   "line": 8,
+   "kind": "FunctionDef"
+  },
+  "pairs.int_kernel": {
+   "module": "pairs",
+   "name": "int_kernel",
+   "line": 18,
+   "kind": "FunctionDef"
+  },
+  "pairs.int_kernel.colop": {
+   "module": "pairs",
+   "name": "int_kernel.colop",
+   "line": 21,
+   "kind": "FunctionDef"
+  },
+  "pairs.int_kernel.swap": {
+   "module": "pairs",
+   "name": "int_kernel.swap",
+   "line": 24,
+   "kind": "FunctionDef"
+  },
+  "pairs.prim": {
+   "module": "pairs",
+   "name": "prim",
+   "line": 39,
+   "kind": "FunctionDef"
+  },
+  "pairs.good": {
+   "module": "pairs",
+   "name": "good",
+   "line": 43,
+   "kind": "FunctionDef"
+  },
+  "pairs.fourth": {
+   "module": "pairs",
+   "name": "fourth",
+   "line": 44,
+   "kind": "FunctionDef"
+  }
+ },
+ "edges": {
+  "t7.Result": [],
+  "t7.phase_mask": [],
+  "t7.grid_time": [
+   "t7.phase_mask"
+  ],
+  "t7.certified_anchors": [],
+  "t7.exact_result": [
+   "t7.Result"
+  ],
+  "t7.read": [
+   "q41_layers.centre_layer",
+   "q41_layers.layered",
+   "q41_layers.to_rank3",
+   "t7.certified_anchors",
+   "t7.exact_result",
+   "t7.grid_time"
+  ],
+  "t7.<module>": [],
+  "q41_layers.frac": [],
+  "q41_layers.strict": [
+   "q41_layers.frac"
+  ],
+  "q41_layers.closed": [
+   "q41_layers.frac"
+  ],
+  "q41_layers.box_range": [],
+  "q41_layers.ints_open": [],
+  "q41_layers.ints_closed": [],
+  "q41_layers.to_rank3": [
+   "q4.complete_basis",
+   "q4.dot",
+   "q4.gso",
+   "q4.lll_pairs",
+   "q4.proj",
+   "q41_layers.strict",
+   "selector.extend_relations",
+   "selector.nearby_lattice_preimage",
+   "selector7.safe_center"
+  ],
+  "q41_layers.layered": [
+   "q4.dot",
+   "q41_layers.box_range",
+   "q41_layers.centre_layer",
+   "q41_layers.closed",
+   "q41_layers.ints_closed",
+   "q41_layers.ints_open",
+   "q41_layers.strict",
+   "rank3.solve"
+  ],
+  "q41_layers.centre_layer": [
+   "q4.dot",
+   "q41_layers.frac"
+  ],
+  "q41_layers.pairsum": [],
+  "q41_layers.<module>": [],
+  "q4.dot": [],
+  "q4.dist": [],
+  "q4.complete_basis": [],
+  "q4.proj": [
+   "q4.dot"
+  ],
+  "q4.gso": [
+   "q4.dot"
+  ],
+  "q4.lll_pairs": [
+   "q4.dot",
+   "q4.gso"
+  ],
+  "q4.window": [],
+  "q4.read": [
+   "q4.complete_basis",
+   "q4.dist",
+   "q4.dot",
+   "q4.gso",
+   "q4.lll_pairs",
+   "q4.proj",
+   "q4.window"
+  ],
+  "q4.<module>": [],
+  "rank3.relation_basis": [],
+  "rank3.gso": [
+   "q4.dot"
+  ],
+  "rank3.lll": [
+   "q4.dot",
+   "rank3.gso"
+  ],
+  "rank3.solve": [],
+  "rank3.vertices": [
+   "rank3.solve"
+  ],
+  "rank3.section": [
+   "q4.dot",
+   "rank3.vertices"
+  ],
+  "rank3.cross": [],
+  "rank3.znorm": [
+   "q4.dot",
+   "rank3.cross"
+  ],
+  "rank3.setup": [
+   "q4.dot",
+   "rank3.lll",
+   "rank3.relation_basis"
+  ],
+  "rank3.layers": [
+   "rank3.section",
+   "rank3.znorm"
+  ],
+  "rank3.readout": [
+   "q4.complete_basis",
+   "q4.dist",
+   "q4.dot",
+   "rank3.relation_basis",
+   "rank3.solve",
+   "rank3.vertices"
+  ],
+  "rank3.<module>": [],
+  "selector.Selection": [],
+  "selector.combination": [],
+  "selector.safe": [],
+  "selector.small_table": [
+   "selector.safe"
+  ],
+  "selector.safe_center": [
+   "q4.dot",
+   "rank3.solve",
+   "selector.combination",
+   "sub.feasible_point",
+   "sub.normals"
+  ],
+  "selector.nearby_lattice_preimage": [
+   "q4.dot",
+   "rank3.solve",
+   "selector.combination",
+   "selector.nearby_lattice_preimage.error_squared"
+  ],
+  "selector.nearby_lattice_preimage.error_squared": [
+   "q4.dot"
+  ],
+  "selector.extend_relations": [
+   "q4.dot",
+   "rank3.gso",
+   "rank3.solve"
+  ],
+  "selector.select_large": [
+   "q4.complete_basis",
+   "q4.dot",
+   "q4.gso",
+   "q4.lll_pairs",
+   "q4.proj",
+   "selector.Selection",
+   "selector.extend_relations",
+   "selector.nearby_lattice_preimage",
+   "selector.safe",
+   "selector.safe_center"
+  ],
+  "selector.select": [
+   "q4.dot",
+   "selector.Selection",
+   "selector.safe",
+   "selector.select_large"
+  ],
+  "selector.<module>": [
+   "selector.small_table"
+  ],
+  "selector7.next_bound": [],
+  "selector7.determinant_bounds": [
+   "selector7.next_bound"
+  ],
+  "selector7.Selection": [],
+  "selector7.primitive_direction": [
+   "rank3.solve"
+  ],
+  "selector7.small_runner_time": [
+   "selector.select"
+  ],
+  "selector7.safe_center": [
+   "q4.dot",
+   "selector7.primitive_direction",
+   "selector7.small_runner_time"
+  ],
+  "selector7.select": [
+   "q4.complete_basis",
+   "q4.dot",
+   "q4.gso",
+   "q4.lll_pairs",
+   "q4.proj",
+   "rank3.gso",
+   "selector.extend_relations",
+   "selector.nearby_lattice_preimage",
+   "selector7.Selection",
+   "selector7.safe_center"
+  ],
+  "selector7.<module>": [
+   "selector7.determinant_bounds"
+  ],
+  "sub.det": [
+   "pairs.det"
+  ],
+  "sub.minors_gcd": [
+   "sub.det"
+  ],
+  "sub.gram": [
+   "q4.dot",
+   "sub.det"
+  ],
+  "sub.normals": [
+   "sub.det"
+  ],
+  "sub.znorm": [
+   "q4.dot",
+   "sub.normals"
+  ],
+  "sub.solve": [
+   "rank3.solve"
+  ],
+  "sub.feasible_point": [
+   "sub.solve"
+  ],
+  "sub.mother_layers": [
+   "q4.dot",
+   "sub.feasible_point",
+   "sub.znorm"
+  ],
+  "sub.col_hnf": [
+   "sub.col_hnf.colop",
+   "sub.col_hnf.swap"
+  ],
+  "sub.col_hnf.colop": [],
+  "sub.col_hnf.swap": [],
+  "sub.integer_lift": [
+   "sub.col_hnf"
+  ],
+  "sub.sub_lattice": [
+   "pairs.int_kernel",
+   "q4.complete_basis",
+   "q4.lll_pairs",
+   "q4.proj",
+   "sub.solve"
+  ],
+  "sub.check": [
+   "q4.dist",
+   "q4.dot",
+   "q4.gso",
+   "q4.proj",
+   "q4.window",
+   "sub.gram",
+   "sub.integer_lift",
+   "sub.minors_gcd",
+   "sub.q4inv",
+   "sub.sub_lattice"
+  ],
+  "sub.q4inv": [],
+  "sub.<module>": [],
+  "pairs.det": [],
+  "pairs.int_kernel": [
+   "pairs.int_kernel.colop",
+   "pairs.int_kernel.swap"
+  ],
+  "pairs.int_kernel.colop": [],
+  "pairs.int_kernel.swap": [],
+  "pairs.prim": [],
+  "pairs.good": [
+   "pairs.prim"
+  ],
+  "pairs.fourth": [
+   "pairs.det",
+   "q4.dot",
+   "rank3.lll",
+   "rank3.relation_basis"
+  ],
+  "pairs.<module>": []
+ },
+ "reach_read": [
+  "pairs.det",
+  "q4.complete_basis",
+  "q4.dot",
+  "q4.gso",
+  "q4.lll_pairs",
+  "q4.proj",
+  "q41_layers.box_range",
+  "q41_layers.centre_layer",
+  "q41_layers.closed",
+  "q41_layers.frac",
+  "q41_layers.ints_closed",
+  "q41_layers.ints_open",
+  "q41_layers.layered",
+  "q41_layers.strict",
+  "q41_layers.to_rank3",
+  "rank3.gso",
+  "rank3.solve",
+  "selector.Selection",
+  "selector.combination",
+  "selector.extend_relations",
+  "selector.nearby_lattice_preimage",
+  "selector.nearby_lattice_preimage.error_squared",
+  "selector.safe",
+  "selector.safe_center",
+  "selector.select",
+  "selector.select_large",
+  "selector7.primitive_direction",
+  "selector7.safe_center",
+  "selector7.small_runner_time",
+  "sub.det",
+  "sub.feasible_point",
+  "sub.normals",
+  "sub.solve",
+  "t7.Result",
+  "t7.certified_anchors",
+  "t7.exact_result",
+  "t7.grid_time",
+  "t7.phase_mask",
+  "t7.read"
+ ],
+ "reach_load": [
+  "pairs.<module>",
+  "q4.<module>",
+  "q41_layers.<module>",
+  "rank3.<module>",
+  "selector.<module>",
+  "selector.safe",
+  "selector.small_table",
+  "selector7.<module>",
+  "selector7.determinant_bounds",
+  "selector7.next_bound",
+  "sub.<module>",
+  "t7.<module>"
+ ]
+}

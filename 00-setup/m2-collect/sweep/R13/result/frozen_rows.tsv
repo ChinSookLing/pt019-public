@@ -1,0 +1,8 @@
+id	row	item	status
+S059	M2 夜晚 12-11	C3 層表 29 行 · Q227 TEST	TEST·終點
+S060	M2 夜晚 12-11	FP1 邊界 264→144s · Q224 TEST	TEST·終點
+S061	M2 夜晚 12-11	等號出口合法 · Q227 已裁	TEST·終點
+S062	M2 夜晚 12-11	MISS 樁測 11/11 · Q229 TEST	TEST·終點
+S063	M2 夜晚 12-11	GSO 鎖 r・m・s · Q230 0 違例	TEST·終點
+S064	M2 夜晚 12-11	K5・K6 數表 · Q234 TEST	TEST·終點
+S065	M2 夜晚 12-11	gso 構造計數 · Q247 已裁 TEST	TEST·終點

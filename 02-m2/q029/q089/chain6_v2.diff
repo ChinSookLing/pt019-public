@@ -1,0 +1,138 @@
+--- q049/chain6.py	2026-12-08 20:19:18.000000000 +0000
++++ chain6_v2.py	2026-12-08 21:49:56.084672965 +0000
+@@ -1,4 +1,9 @@
+-"""PT019-Q049 (Opus, A02): N = 6 frozen residual R_6 = E_6 and not (d) on all 10 pairs -- composite chain, TEST harness.
++"""PT019-Q089 (Hesper, A03) chain6_v2.py = Q049 chain6.py (53a9bfe5...) with ONE entry changed (Q049 sec 4 regression,
++Q088-A00): certify2 rank-2 sub-threshold branch (|x|_1 <= 15L) calls the frozen A49-T01 selector.select (43310791...),
++loaded through cl7load v3.1 (7272416b...), instead of the stand-in m2_first.witness (pair denominators + D=2..10^6-1 scan).
++Every output additionally passes the closed integer check 6*min(r, D-r) >= D, r = a*v mod D (CHECK6). TEST harness.
++--- original Q049 docstring follows ---
++PT019-Q049 (Opus, A02): N = 6 frozen residual R_6 = E_6 and not (d) on all 10 pairs -- composite chain, TEST harness.
+ Frozen: tfn_sr.py v1.1 (548ef333...), b14_rank2_boundary_v12.py (45e0ceb3...) via m2_first.py (sha checked at import).
+ n = 5 speeds, H = k_sharp(6) = 4, L1 bounds |h_5| <= 15, |h|_inf <= 19.
+ 
+@@ -10,15 +15,35 @@
+  dim L = 3     G(6) (Q009) dispatch -> rank 2
+  dim L = 4     K1(6): ||g||_2 <= 634^2 checked; R12(6): drop one of 4 independent lifts -> rank-2 auxiliary key (in K_th(6))
+  rank 2        UMN centre (F5 stand-in), rho = 1/(30 L); LR2-SQ if |x|_1 > 15 L, else table witness via
+-               m2_first.witness (pair denominators, then D = 2, 3, ...: stands in for A49-T01)
++               [Q089: A49-T01 selector.select via cl7load v3.1; the Q049 stand-in m2_first.witness is no longer called]
+ Integer acceptance 6*min(a u mod D, D - a u mod D) >= D at the end of every path.
+ usage: chain6.py sample SEED PER_DIM | chain6.py sample-signed SEED PER_DIM (ZR off: signed C1-C3 path only) | chain6.py e0 SEED COUNT | chain6.py edge SEED FAMILIES"""
+-import sys, os, random, itertools, math
++import sys, os, random, itertools, math, hashlib
+ from fractions import Fraction as F
+ from math import gcd, floor, comb
+-sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+-import m2_first as M          # pins the frozen sources
++HERE = os.path.dirname(os.path.abspath(__file__))
++Q049 = os.path.join(HERE, 'q049')                     # Q049 ZIP 49aba8da... unpacked unchanged (SHA256SUMS -c)
++sys.path.insert(0, Q049)
++import m2_first as M          # pins the frozen sources (witness is NOT used here)
+ import umn
++CL7DIR = '/workspace/work/pt019/q029/g3/q067v3'
++CL7PIN = '7272416bc0803fcafe5806f757817b9d84b4513d3858443b2739d9b4261ef4b0'   # cl7load v3.1
++assert hashlib.sha256(open(os.path.join(CL7DIR, 'cl7load.py'), 'rb').read()).hexdigest() == CL7PIN, 'cl7load changed'
++sys.path.insert(0, CL7DIR)
++import cl7load
++CL = cl7load.CL7()            # CL7 loader rule: full SHA + zip-member check + AST gate + capability proxies, identity re-check
++A49TAB = []                   # (u, a, D, branch) for every sub-threshold call
++A49FAIL = []                  # (u, repr(exception))
++CHK = dict(ok=0, bad=0)
++
++def check6(u, a, D):
++    """closed integer acceptance, written out independently: 0<a<D and 6*min(r, D-r) >= D, r = a*v mod D"""
++    good = 0 < a < D and all(6 * min(a * v % D, D - a * v % D) >= D for v in u)
++    CHK['ok' if good else 'bad'] += 1
++    return good
++
++class A49Fail(Exception):
++    pass
+ 
+ N, n, H = 6, 5, 4
+ HN, HI = H * (n - 1) - 1, n * H - 1          # 15, 19
+@@ -83,8 +108,13 @@
+     if abs(x[0]) + abs(x[1]) > 15 * L:
+         tt = M.lr2sq_time(th, rho, x[0], x[1]); a_, D_ = tt.numerator, tt.denominator; how = 'LR2-SQ'
+     else:
+-        a_, D_, _ = M.witness(u); how = 'table'
+-    assert M.ok_closed(u, a_, D_)
++        try:
++            r = CL.a49_select(tuple(u))                    # wrapper: return type pinned + 6*min>=D on |u|
++        except Exception as e:
++            A49FAIL.append((tuple(u), repr(e))); raise A49Fail('A49 select failed/raised on u=%s: %r' % (u, e))
++        a_, D_ = r.time.numerator, r.time.denominator; how = 'table'
++        A49TAB.append((tuple(u), a_, D_, r.branch))
++    assert M.ok_closed(u, a_, D_) and check6(u, a_, D_)
+     return how, a_, D_, L
+ 
+ # ---------------- UMN-r centre (rank r >= 3) ----------------
+@@ -202,7 +232,7 @@
+         b1 = Mrel[0]; h1 = max(map(abs, b1))
+         if t is not None:
+             STATS['zr_fire'] += 1
+-            assert M.ok_closed(u, t.numerator, t.denominator)
++            assert M.ok_closed(u, t.numerator, t.denominator) and check6(u, t.numerator, t.denominator)
+             log.append('rank %d: ZR readout fired (dist %.3g < rho=1/%d), t=%d/%d' % (r, float(dist), rho.denominator, t.numerator, t.denominator))
+             return t.numerator, t.denominator, 'ZR'
+         STATS['zr_fail'] += 1; STATS['zr_fail_ratio'].append(float(rho * sum(map(abs, b1))))
+@@ -242,7 +272,7 @@
+     Bl = M.basis_rows(lv); r = n - d
+     Kk = M.int_kernel(Bl, n); A = [[Kk[q][i] for q in range(r)] for i in range(n)]; x = solve(A, u)
+     a_, D_, how = chain(u, A, x, log)
+-    assert M.ok_closed(u, a_, D_)
++    assert M.ok_closed(u, a_, D_) and check6(u, a_, D_)
+     return log, how
+ 
+ def sample(seed, per):
+@@ -268,7 +298,10 @@
+             if dl != target: continue
+             df, _ = M.d_all_fail(u)
+             if not df: continue
+-            log, how = handle(u, dict(lifts=lv, dimL=dl))
++            try:
++                log, how = handle(u, dict(lifts=lv, dimL=dl))
++            except A49Fail as e:
++                log, how = ['A49FAIL %s' % e], 'A49FAIL'
+             got += 1; out[(target, how)] = out.get((target, how), 0) + 1
+             print('u=%s dimL=%d | %s' % (','.join(map(str, u)), dl, ' ; '.join(log)), flush=True)
+     print('CHAIN6 seed=%d: R6 inputs certified, by (dim L, final route): %s' % (seed, dict(sorted(out.items()))))
+@@ -276,6 +309,18 @@
+     fr = STATS['zr_fail_ratio']
+     print('ZR (IDEA): tried %d, fired %d, failed %d; on failure rho*|b1|_1 max %.4g; descents %d'
+           % (STATS['zr_try'], STATS['zr_fire'], STATS['zr_fail'], max(fr) if fr else float('nan'), STATS['descents']))
++    a49_summary()
++
++def a49_summary():
++    br = {}
++    for _, _, _, b in A49TAB: br[b] = br.get(b, 0) + 1
++    print('Q089 A49: sub-threshold calls %d (distinct u %d), A49 branches %s, A49 fail/raise %d; CHECK6 pass %d fail %d'
++          % (len(A49TAB), len({t[0] for t in A49TAB}), dict(sorted(br.items())), len(A49FAIL), CHK['ok'], CHK['bad']))
++    for u, e in A49FAIL: print('Q089 A49FAIL u=%s %s' % (','.join(map(str, u)), e))
++    tsv = os.environ.get('Q089_TSV')
++    if tsv:
++        with open(tsv, 'w') as f:
++            for u, a_, D_, b in A49TAB: f.write('%s\t%d\t%d\t%s\n' % (','.join(map(str, u)), a_, D_, b))
+ 
+ def e0(seed, count):
+     """E0(6) on random E_6 inputs (not restricted to R_6): for every max-speed pair (i,5) the folded relation lifts"""
+@@ -305,12 +350,17 @@
+                     if gcd(s, p) != 1: continue
+                     u = [a * s + b * p for a, b in A]
+                     if min(u) <= 0 or len(set(u)) < 5: continue
+-                    u = sorted(u); how, a_, D_, _ = certify2(u, A_sorted(A, s, p), (s, p))
++                    u = sorted(u)
++                    try:
++                        how, a_, D_, _ = certify2(u, A_sorted(A, s, p), (s, p))
++                    except A49Fail:
++                        how = 'A49FAIL'
+                     tot[(X - T, how)] = tot.get((X - T, how), 0) + 1
+     for (dx, how), c in sorted(tot.items()):
+-        assert (how == 'LR2-SQ') == (dx > 0)
++        assert how == 'A49FAIL' or (how == 'LR2-SQ') == (dx > 0)
+     print('EDGE seed=%d families=%d: |x|_1 - 15L -> route counts %s (LR2-SQ only above, equality layer to table, all accepted)'
+           % (seed, fams, dict(sorted(tot.items()))))
++    a49_summary()
+ 
+ def A_sorted(A, s, p):
+     return sorted(A, key=lambda ab: ab[0] * s + ab[1] * p)

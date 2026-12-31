@@ -1,0 +1,235 @@
+module q132/cl7chain_v4/g2cl7.py 9c0c4d1b6487846772f5df5936d14fdffd059c5df365e1183c36f42b7a0f58fe
+module q210/g2cl7_v4.py e87706427e75f15974c24b83238ec016488927589e601eea8526751cf5eceebb
+== T1 counterexamples
+Q=2^55 frozen=AssertionError v4=ok m=[36028797018963970, 1, 0] rank[m,row]=[2, 2, 2, 2, 2, 2] cross-order=[0, 3, 2, 1] m=row0+row3 PASS | th=['f300736f3974e236', '9fcaf6cb2378e4f5', 'f300736f3974e236'] rho=1/1513209474796486740 L=36028797018963970
+Q=2^60 frozen=AssertionError v4=ok m=[1152921504606846978, 1, 0] rank[m,row]=[2, 2, 2, 2, 2, 2] cross-order=[0, 3, 2, 1] m=row0+row3 PASS | th=['b1c68afe1aed6b71', '5f96838e228eed46', 'b1c68afe1aed6b71'] rho=1/48422703193487573076 L=1152921504606846978
+Q=2^100 frozen=AssertionError v4=ok m=[2^100+2,1,0] rank[m,row]=[2, 2, 2, 2, 2, 2] cross-order=[0, 3, 2, 1] m=row0+row3 PASS | th=['2ac0c78463d48d1e', '51404811bf3d22b8', '2ac0c78463d48d1e'] rho=1/53241325209585634862861534625876 L=1267650600228229401496703205378
+T1 PASS
+module q132/cl7chain_v4/g2cl7.py 9c0c4d1b6487846772f5df5936d14fdffd059c5df365e1183c36f42b7a0f58fe
+module q210/g2cl7_v4.py e87706427e75f15974c24b83238ec016488927589e601eea8526751cf5eceebb
+== T2 small-Q controls
+Q=2^10 frozen=ok v4=ok identical=True out-sha=af5d509727380db9
+Q=2^20 frozen=ok v4=ok identical=True out-sha=d3f1874d8483d356
+Q=2^30 frozen=ok v4=ok identical=True out-sha=a52c5270a4f78723
+Q=2^40 frozen=ok v4=ok identical=True out-sha=8de04e58820fe028
+Q=2^50 frozen=ok v4=ok identical=True out-sha=e9e369d3d0b2239a
+T2 PASS
+module q132/cl7chain_v4/g2cl7.py 9c0c4d1b6487846772f5df5936d14fdffd059c5df365e1183c36f42b7a0f58fe
+module q210/g2cl7_v4.py e87706427e75f15974c24b83238ec016488927589e601eea8526751cf5eceebb
+== T3a direct umn_r7, random families
+rank 5 scale small: 150 families | both ok & identical 150, differ on same order 0, differ on frozen float mis-order 0 | frozen fails only 0 | v4 fails only 0 | both fail 0
+rank 5 scale 2^20: 150 families | both ok & identical 150, differ on same order 0, differ on frozen float mis-order 0 | frozen fails only 0 | v4 fails only 0 | both fail 0
+rank 5 scale 2^70: 150 families | both ok & identical 150, differ on same order 0, differ on frozen float mis-order 0 | frozen fails only 0 | v4 fails only 0 | both fail 0
+rank 4 scale small: 150 families | both ok & identical 150, differ on same order 0, differ on frozen float mis-order 0 | frozen fails only 0 | v4 fails only 0 | both fail 0
+rank 4 scale 2^20: 150 families | both ok & identical 150, differ on same order 0, differ on frozen float mis-order 0 | frozen fails only 0 | v4 fails only 0 | both fail 0
+rank 4 scale 2^70: 150 families | both ok & identical 150, differ on same order 0, differ on frozen float mis-order 0 | frozen fails only 0 | v4 fails only 0 | both fail 0
+rank 4 scale planted: 150 families | both ok & identical 76, differ on same order 0, differ on frozen float mis-order 0 | frozen fails only 74 | v4 fails only 0 | both fail 0
+rank 3 scale small: 150 families | both ok & identical 150, differ on same order 0, differ on frozen float mis-order 0 | frozen fails only 0 | v4 fails only 0 | both fail 0
+rank 3 scale 2^20: 150 families | both ok & identical 150, differ on same order 0, differ on frozen float mis-order 0 | frozen fails only 0 | v4 fails only 0 | both fail 0
+rank 3 scale 2^70: 150 families | both ok & identical 150, differ on same order 0, differ on frozen float mis-order 0 | frozen fails only 0 | v4 fails only 0 | both fail 0
+rank 3 scale planted: 150 families | both ok & identical 84, differ on same order 0, differ on frozen float mis-order 0 | frozen fails only 66 | v4 fails only 0 | both fail 0
+T3a PASS
+module q132/cl7chain_v4/g2cl7.py 9c0c4d1b6487846772f5df5936d14fdffd059c5df365e1183c36f42b7a0f58fe
+module q210/g2cl7_v4.py e87706427e75f15974c24b83238ec016488927589e601eea8526751cf5eceebb
+== T3c float MIS-order without a tie (found in a seed-210 random pass, rank 3, scale 2^70)
+frozen=ok v4=ok outputs identical=False | frozen float order [0, 1, 2, 5], exact cross order [0, 5, 1, 2] | v4 m = [-7019931329059782319653, -4679954219373188213104, 0] rank[m,row]=[2, 2, 2, 2, 2, 2]
+T3c PASS (frozen passed its own asserts but paired non-consecutive lines; v4 uses the exact consecutive pair)
+module q132/cl7chain_v4/g2cl7.py 9c0c4d1b6487846772f5df5936d14fdffd059c5df365e1183c36f42b7a0f58fe
+module q210/g2cl7_v4.py e87706427e75f15974c24b83238ec016488927589e601eea8526751cf5eceebb
+== T3b frozen mode, old vs new (separate processes)
+w6     seed=1 count=400: rc old/new 0/0, stdout 1 lines, sha 0e1adf8e4fd93c91, identical True
+T3b PASS
+module q132/cl7chain_v4/g2cl7.py 9c0c4d1b6487846772f5df5936d14fdffd059c5df365e1183c36f42b7a0f58fe
+module q210/g2cl7_v4.py e87706427e75f15974c24b83238ec016488927589e601eea8526751cf5eceebb
+== T3b frozen mode, old vs new (separate processes)
+w6     seed=2 count=400: rc old/new 0/0, stdout 1 lines, sha 4bb5bb33c2d7aa2f, identical True
+T3b PASS
+module q132/cl7chain_v4/g2cl7.py 9c0c4d1b6487846772f5df5936d14fdffd059c5df365e1183c36f42b7a0f58fe
+module q210/g2cl7_v4.py e87706427e75f15974c24b83238ec016488927589e601eea8526751cf5eceebb
+== T3b frozen mode, old vs new (separate processes)
+stress seed=1 count=300: rc old/new 0/0, stdout 3 lines, sha 5d3f3d862260f446, identical True
+T3b PASS
+module q132/cl7chain_v4/g2cl7.py 9c0c4d1b6487846772f5df5936d14fdffd059c5df365e1183c36f42b7a0f58fe
+module q210/g2cl7_v4.py e87706427e75f15974c24b83238ec016488927589e601eea8526751cf5eceebb
+== T3b frozen mode, old vs new (separate processes)
+stress seed=2 count=300: rc old/new 0/0, stdout 3 lines, sha 7b7a1f062ecf3f00, identical True
+T3b PASS
+module q132/cl7chain_v4/g2cl7.py 9c0c4d1b6487846772f5df5936d14fdffd059c5df365e1183c36f42b7a0f58fe
+module q210/g2cl7_v4.py e87706427e75f15974c24b83238ec016488927589e601eea8526751cf5eceebb
+== T3b frozen mode, old vs new (separate processes)
+stress seed=3 count=300: rc old/new 0/0, stdout 3 lines, sha 2e262cc4e8319667, identical True
+T3b PASS
+module q132/cl7chain_v4/g2cl7.py 9c0c4d1b6487846772f5df5936d14fdffd059c5df365e1183c36f42b7a0f58fe
+module q210/g2cl7_v4.py e87706427e75f15974c24b83238ec016488927589e601eea8526751cf5eceebb
+== T3b frozen mode, old vs new (separate processes)
+edge   seed=1 count=4: rc old/new 0/0, stdout 1 lines, sha 55743c1a68a0cbd4, identical True
+T3b PASS
+module q132/cl7chain_v4/g2cl7.py 9c0c4d1b6487846772f5df5936d14fdffd059c5df365e1183c36f42b7a0f58fe
+module q210/g2cl7_v4.py e87706427e75f15974c24b83238ec016488927589e601eea8526751cf5eceebb
+== T3b frozen mode, old vs new (separate processes)
+edge   seed=2 count=4: rc old/new 0/0, stdout 1 lines, sha 12eab9f2b07ea3d5, identical True
+T3b PASS
+module q132/cl7chain_v4/g2cl7.py 9c0c4d1b6487846772f5df5936d14fdffd059c5df365e1183c36f42b7a0f58fe
+module q210/g2cl7_v4.py e87706427e75f15974c24b83238ec016488927589e601eea8526751cf5eceebb
+== T3b frozen mode, old vs new (separate processes)
+edge   seed=3 count=4: rc old/new 0/0, stdout 1 lines, sha e0297fe7ff335024, identical True
+T3b PASS
+module q132/cl7chain_v4/g2cl7.py 9c0c4d1b6487846772f5df5936d14fdffd059c5df365e1183c36f42b7a0f58fe
+module q210/g2cl7_v4.py e87706427e75f15974c24b83238ec016488927589e601eea8526751cf5eceebb
+== T3b frozen mode, old vs new (separate processes)
+chain  seed=1 count=1: rc old/new 0/0, stdout 5 lines, sha 2f5565b594470c0e, identical True
+T3b PASS
+module q132/cl7chain_v4/g2cl7.py 9c0c4d1b6487846772f5df5936d14fdffd059c5df365e1183c36f42b7a0f58fe
+module q210/g2cl7_v4.py e87706427e75f15974c24b83238ec016488927589e601eea8526751cf5eceebb
+== T3b frozen mode, old vs new (separate processes)
+chain  seed=2 count=1: rc old/new 0/0, stdout 5 lines, sha 7b4b5fbe98b640ec, identical True
+T3b PASS
+module q132/cl7chain_v4/g2cl7.py 9c0c4d1b6487846772f5df5936d14fdffd059c5df365e1183c36f42b7a0f58fe
+module q210/g2cl7_v4.py e87706427e75f15974c24b83238ec016488927589e601eea8526751cf5eceebb
+== T3b frozen mode, old vs new (separate processes)
+chain  seed=3 count=1: rc old/new 0/0, stdout 5 lines, sha 2a4f6686133ff1bf, identical True
+T3b PASS
+module q132/cl7chain_v4/g2cl7.py 9c0c4d1b6487846772f5df5936d14fdffd059c5df365e1183c36f42b7a0f58fe
+module q210/g2cl7_v4.py e87706427e75f15974c24b83238ec016488927589e601eea8526751cf5eceebb
+== T4 downstream certificates, Q=2^55 x=XS[0] rank-2 tail=umn
+rank-3 centre (unsorted rows, stress-style): umn_r7 ok, ZR failed, frozen r=3 failure bound held True (ratio 1.62e-18)
+sorted u = A x: frozen umn_r7 on these rows: AssertionError
+log: rank 3: ZR failed, C3 along b1 (|b1|_inf=2, bound ratio 0.000)
+chain_zr not completed: AssertionError consecutive-lines lemma violated
+T4 NOT REACHED (tail)
+module q132/cl7chain_v4/g2cl7.py 9c0c4d1b6487846772f5df5936d14fdffd059c5df365e1183c36f42b7a0f58fe
+module q210/g2cl7_v4.py e87706427e75f15974c24b83238ec016488927589e601eea8526751cf5eceebb
+== T4 downstream certificates, Q=2^55 x=XS[0] rank-2 tail=v2
+rank-3 centre (unsorted rows, stress-style): umn_r7 ok, ZR failed, frozen r=3 failure bound held True (ratio 1.62e-18)
+sorted u = A x: frozen umn_r7 on these rows: AssertionError
+log: rank 3: ZR failed, C3 along b1 (|b1|_inf=2, bound ratio 0.000)
+chain_zr not completed: Slow table route (d4.witness -> plane7) not finished within 15 s
+T4 NOT REACHED (tail)
+module q132/cl7chain_v4/g2cl7.py 9c0c4d1b6487846772f5df5936d14fdffd059c5df365e1183c36f42b7a0f58fe
+module q210/g2cl7_v4.py e87706427e75f15974c24b83238ec016488927589e601eea8526751cf5eceebb
+== T4 downstream certificates, Q=2^55 x=XS[1] rank-2 tail=umn
+rank-3 centre (unsorted rows, stress-style): umn_r7 ok, ZR failed, frozen r=3 failure bound held True (ratio 1.62e-18)
+sorted u = A x: frozen umn_r7 on these rows: AssertionError
+log: rank 3: ZR failed, C3 along b1 (|b1|_inf=2, bound ratio 0.000)
+chain_zr not completed: AssertionError consecutive-lines lemma violated
+T4 NOT REACHED (tail)
+module q132/cl7chain_v4/g2cl7.py 9c0c4d1b6487846772f5df5936d14fdffd059c5df365e1183c36f42b7a0f58fe
+module q210/g2cl7_v4.py e87706427e75f15974c24b83238ec016488927589e601eea8526751cf5eceebb
+== T4 downstream certificates, Q=2^55 x=XS[1] rank-2 tail=v2
+rank-3 centre (unsorted rows, stress-style): umn_r7 ok, ZR failed, frozen r=3 failure bound held True (ratio 1.62e-18)
+sorted u = A x: frozen umn_r7 on these rows: AssertionError
+log: rank 3: ZR failed, C3 along b1 (|b1|_inf=2, bound ratio 0.000) ; rank 2: LR2-SQ 910/276701161105643274249 (|x|_1=184467440737095516166, 21L=756604737398243328)
+chain_zr certified: route LR2-SQ, a/D sha afdec8d2759b2425, accept (7 min >= D) True
+T4 PASS
+module q132/cl7chain_v4/g2cl7.py 9c0c4d1b6487846772f5df5936d14fdffd059c5df365e1183c36f42b7a0f58fe
+module q210/g2cl7_v4.py e87706427e75f15974c24b83238ec016488927589e601eea8526751cf5eceebb
+== T4 downstream certificates, Q=2^55 x=XS[2] rank-2 tail=umn
+rank-3 centre (unsorted rows, stress-style): umn_r7 ok, ZR failed, frozen r=3 failure bound held True (ratio 1.62e-18)
+sorted u = A x: frozen umn_r7 on these rows: AssertionError
+log: rank 3: ZR failed, C3 along b1 (|b1|_inf=2, bound ratio 0.000) ; rank 2: LR2-SQ 221360928884514613543/442721857769029238792 (|x|_1=442721857769029238792, 21L=2269814212194730068)
+chain_zr certified: route LR2-SQ, a/D sha cc59a871baccbec7, accept (7 min >= D) True
+T4 PASS
+module q132/cl7chain_v4/g2cl7.py 9c0c4d1b6487846772f5df5936d14fdffd059c5df365e1183c36f42b7a0f58fe
+module q210/g2cl7_v4.py e87706427e75f15974c24b83238ec016488927589e601eea8526751cf5eceebb
+== T4 downstream certificates, Q=2^55 x=XS[2] rank-2 tail=v2
+rank-3 centre (unsorted rows, stress-style): umn_r7 ok, ZR failed, frozen r=3 failure bound held True (ratio 1.62e-18)
+sorted u = A x: frozen umn_r7 on these rows: AssertionError
+log: rank 3: ZR failed, C3 along b1 (|b1|_inf=2, bound ratio 0.000) ; rank 2: LR2-SQ 221360928884514613543/442721857769029238792 (|x|_1=442721857769029238792, 21L=2269814212194730068)
+chain_zr certified: route LR2-SQ, a/D sha cc59a871baccbec7, accept (7 min >= D) True
+T4 PASS
+module q132/cl7chain_v4/g2cl7.py 9c0c4d1b6487846772f5df5936d14fdffd059c5df365e1183c36f42b7a0f58fe
+module q210/g2cl7_v4.py e87706427e75f15974c24b83238ec016488927589e601eea8526751cf5eceebb
+== T4 downstream certificates, Q=2^60 x=XS[0] rank-2 tail=umn
+rank-3 centre (unsorted rows, stress-style): umn_r7 ok, ZR failed, frozen r=3 failure bound held True (ratio 5.06e-20)
+sorted u = A x: frozen umn_r7 on these rows: AssertionError
+log: rank 3: ZR failed, C3 along b1 (|b1|_inf=2, bound ratio 0.000)
+chain_zr not completed: AssertionError consecutive-lines lemma violated
+T4 NOT REACHED (tail)
+module q132/cl7chain_v4/g2cl7.py 9c0c4d1b6487846772f5df5936d14fdffd059c5df365e1183c36f42b7a0f58fe
+module q210/g2cl7_v4.py e87706427e75f15974c24b83238ec016488927589e601eea8526751cf5eceebb
+== T4 downstream certificates, Q=2^60 x=XS[0] rank-2 tail=v2
+rank-3 centre (unsorted rows, stress-style): umn_r7 ok, ZR failed, frozen r=3 failure bound held True (ratio 5.06e-20)
+sorted u = A x: frozen umn_r7 on these rows: AssertionError
+log: rank 3: ZR failed, C3 along b1 (|b1|_inf=2, bound ratio 0.000)
+chain_zr not completed: Slow table route (d4.witness -> plane7) not finished within 15 s
+T4 NOT REACHED (tail)
+module q132/cl7chain_v4/g2cl7.py 9c0c4d1b6487846772f5df5936d14fdffd059c5df365e1183c36f42b7a0f58fe
+module q210/g2cl7_v4.py e87706427e75f15974c24b83238ec016488927589e601eea8526751cf5eceebb
+== T4 downstream certificates, Q=2^60 x=XS[1] rank-2 tail=umn
+rank-3 centre (unsorted rows, stress-style): umn_r7 ok, ZR failed, frozen r=3 failure bound held True (ratio 5.06e-20)
+sorted u = A x: frozen umn_r7 on these rows: AssertionError
+log: rank 3: ZR failed, C3 along b1 (|b1|_inf=2, bound ratio 0.000)
+chain_zr not completed: AssertionError consecutive-lines lemma violated
+T4 NOT REACHED (tail)
+module q132/cl7chain_v4/g2cl7.py 9c0c4d1b6487846772f5df5936d14fdffd059c5df365e1183c36f42b7a0f58fe
+module q210/g2cl7_v4.py e87706427e75f15974c24b83238ec016488927589e601eea8526751cf5eceebb
+== T4 downstream certificates, Q=2^60 x=XS[1] rank-2 tail=v2
+rank-3 centre (unsorted rows, stress-style): umn_r7 ok, ZR failed, frozen r=3 failure bound held True (ratio 5.06e-20)
+sorted u = A x: frozen umn_r7 on these rows: AssertionError
+log: rank 3: ZR failed, C3 along b1 (|b1|_inf=2, bound ratio 0.000) ; rank 2: LR2-SQ 1569275433846670190366377515281001110953123899791251576393/1569275433846670191867962074519361076244966789001450094596 (|x|_1=5902958103...
+chain_zr certified: route LR2-SQ, a/D sha c84c2b330405202c, accept (7 min >= D) True
+T4 PASS
+module q132/cl7chain_v4/g2cl7.py 9c0c4d1b6487846772f5df5936d14fdffd059c5df365e1183c36f42b7a0f58fe
+module q210/g2cl7_v4.py e87706427e75f15974c24b83238ec016488927589e601eea8526751cf5eceebb
+== T4 downstream certificates, Q=2^60 x=XS[2] rank-2 tail=umn
+rank-3 centre (unsorted rows, stress-style): umn_r7 ok, ZR failed, frozen r=3 failure bound held True (ratio 5.06e-20)
+sorted u = A x: frozen umn_r7 on these rows: AssertionError
+log: rank 3: ZR failed, C3 along b1 (|b1|_inf=2, bound ratio 0.000) ; rank 2: LR2-SQ 7083549724304467814695/14167099448608935641096 (|x|_1=14167099448608935641096, 21L=72634054790231359572)
+chain_zr certified: route LR2-SQ, a/D sha e2363e1a3d83464d, accept (7 min >= D) True
+T4 PASS
+module q132/cl7chain_v4/g2cl7.py 9c0c4d1b6487846772f5df5936d14fdffd059c5df365e1183c36f42b7a0f58fe
+module q210/g2cl7_v4.py e87706427e75f15974c24b83238ec016488927589e601eea8526751cf5eceebb
+== T4 downstream certificates, Q=2^60 x=XS[2] rank-2 tail=v2
+rank-3 centre (unsorted rows, stress-style): umn_r7 ok, ZR failed, frozen r=3 failure bound held True (ratio 5.06e-20)
+sorted u = A x: frozen umn_r7 on these rows: AssertionError
+log: rank 3: ZR failed, C3 along b1 (|b1|_inf=2, bound ratio 0.000) ; rank 2: LR2-SQ 7083549724304467814695/14167099448608935641096 (|x|_1=14167099448608935641096, 21L=72634054790231359572)
+chain_zr certified: route LR2-SQ, a/D sha e2363e1a3d83464d, accept (7 min >= D) True
+T4 PASS
+module q132/cl7chain_v4/g2cl7.py 9c0c4d1b6487846772f5df5936d14fdffd059c5df365e1183c36f42b7a0f58fe
+module q210/g2cl7_v4.py e87706427e75f15974c24b83238ec016488927589e601eea8526751cf5eceebb
+== T4 downstream certificates, Q=2^100 x=XS[0] rank-2 tail=umn
+rank-3 centre (unsorted rows, stress-style): umn_r7 ok, ZR failed, frozen r=3 failure bound held True (ratio 4.6e-32)
+sorted u = A x: frozen umn_r7 on these rows: AssertionError
+log: rank 3: ZR failed, C3 along b1 (|b1|_inf=2, bound ratio 0.000)
+chain_zr not completed: AssertionError consecutive-lines lemma violated
+T4 NOT REACHED (tail)
+module q132/cl7chain_v4/g2cl7.py 9c0c4d1b6487846772f5df5936d14fdffd059c5df365e1183c36f42b7a0f58fe
+module q210/g2cl7_v4.py e87706427e75f15974c24b83238ec016488927589e601eea8526751cf5eceebb
+== T4 downstream certificates, Q=2^100 x=XS[0] rank-2 tail=v2
+rank-3 centre (unsorted rows, stress-style): umn_r7 ok, ZR failed, frozen r=3 failure bound held True (ratio 4.6e-32)
+sorted u = A x: frozen umn_r7 on these rows: AssertionError
+log: rank 3: ZR failed, C3 along b1 (|b1|_inf=2, bound ratio 0.000)
+chain_zr not completed: Slow table route (d4.witness -> plane7) not finished within 15 s
+T4 NOT REACHED (tail)
+module q132/cl7chain_v4/g2cl7.py 9c0c4d1b6487846772f5df5936d14fdffd059c5df365e1183c36f42b7a0f58fe
+module q210/g2cl7_v4.py e87706427e75f15974c24b83238ec016488927589e601eea8526751cf5eceebb
+== T4 downstream certificates, Q=2^100 x=XS[1] rank-2 tail=umn
+rank-3 centre (unsorted rows, stress-style): umn_r7 ok, ZR failed, frozen r=3 failure bound held True (ratio 4.6e-32)
+sorted u = A x: frozen umn_r7 on these rows: AssertionError
+log: rank 3: ZR failed, C3 along b1 (|b1|_inf=2, bound ratio 0.000)
+chain_zr not completed: AssertionError consecutive-lines lemma violated
+T4 NOT REACHED (tail)
+module q132/cl7chain_v4/g2cl7.py 9c0c4d1b6487846772f5df5936d14fdffd059c5df365e1183c36f42b7a0f58fe
+module q210/g2cl7_v4.py e87706427e75f15974c24b83238ec016488927589e601eea8526751cf5eceebb
+== T4 downstream certificates, Q=2^100 x=XS[1] rank-2 tail=v2
+rank-3 centre (unsorted rows, stress-style): umn_r7 ok, ZR failed, frozen r=3 failure bound held True (ratio 4.6e-32)
+sorted u = A x: frozen umn_r7 on these rows: AssertionError
+log: rank 3: ZR failed, C3 along b1 (|b1|_inf=2, bound ratio 0.000) ; rank 2: LR2-SQ 6257774519299541257016665154791460591809718931747246341851936509629337980620473869604720919259/6257774519299541257016665154796906504841...
+chain_zr certified: route LR2-SQ, a/D sha 5993f263848e4382, accept (7 min >= D) True
+T4 PASS
+module q132/cl7chain_v4/g2cl7.py 9c0c4d1b6487846772f5df5936d14fdffd059c5df365e1183c36f42b7a0f58fe
+module q210/g2cl7_v4.py e87706427e75f15974c24b83238ec016488927589e601eea8526751cf5eceebb
+== T4 downstream certificates, Q=2^100 x=XS[2] rank-2 tail=umn
+rank-3 centre (unsorted rows, stress-style): umn_r7 ok, ZR failed, frozen r=3 failure bound held True (ratio 4.6e-32)
+sorted u = A x: frozen umn_r7 on these rows: AssertionError
+log: rank 3: ZR failed, C3 along b1 (|b1|_inf=2, bound ratio 0.000) ; rank 2: LR2-SQ 6435/15576890575604482885591488987660296 (|x|_1=15576890575604482885591488987660296, 21L=79861987814378452294292301938772)
+chain_zr certified: route LR2-SQ, a/D sha 072437bdbae56ce1, accept (7 min >= D) True
+T4 PASS
+module q132/cl7chain_v4/g2cl7.py 9c0c4d1b6487846772f5df5936d14fdffd059c5df365e1183c36f42b7a0f58fe
+module q210/g2cl7_v4.py e87706427e75f15974c24b83238ec016488927589e601eea8526751cf5eceebb
+== T4 downstream certificates, Q=2^100 x=XS[2] rank-2 tail=v2
+rank-3 centre (unsorted rows, stress-style): umn_r7 ok, ZR failed, frozen r=3 failure bound held True (ratio 4.6e-32)
+sorted u = A x: frozen umn_r7 on these rows: AssertionError
+log: rank 3: ZR failed, C3 along b1 (|b1|_inf=2, bound ratio 0.000) ; rank 2: LR2-SQ 6435/15576890575604482885591488987660296 (|x|_1=15576890575604482885591488987660296, 21L=79861987814378452294292301938772)
+chain_zr certified: route LR2-SQ, a/D sha 072437bdbae56ce1, accept (7 min >= D) True
+T4 PASS

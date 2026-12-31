@@ -1,0 +1,133 @@
+== cmp218: cl7chain_v6-lr7 (RUNDIR) vs cl7chain_v5-test (q211/reg/run1, q211/t1); wall fields removed
+== r/: RUN211R regression (run132.py jobs)
+ job replay45
+  replay45.out           lines 25 | identical (no table) 6 | table-route identical 0 | table-route cert differs, re-checked closed 19 | table-route differs, not parseable 0 | v5 stopped in table exit, v6 line names it 0 | MISMATCH 0 []
+  replay45.log           lines 25 | identical (no table) 6 | table-route identical 0 | table-route cert differs, re-checked closed 0 | table-route differs, not parseable 19 | v5 stopped in table exit, v6 line names it 0 | MISMATCH 0 []
+  replay45.tsv           rows 24 | identical (no table) 5 | table identical 0 | table cert differs, closed 19 | MISMATCH 0
+  replay45.r7.tsv        LR7-exit rows v6 19 / v5 19 | same (u, A, x) sequence True | same (a, D) 0 | v6 closed 19
+  replay45.fam.tsv       plane7 families built: v6 0, v5 19
+  replay45.stats         stats keys differing: calls.certify.eq 6->19, calls.r7.eq 6->19, eq 6->19, families 19->0, result.identical_lines 24->5
+ job replay46
+  replay46.out           lines 25 | identical (no table) 9 | table-route identical 0 | table-route cert differs, re-checked closed 16 | table-route differs, not parseable 0 | v5 stopped in table exit, v6 line names it 0 | MISMATCH 0 []
+  replay46.log           lines 25 | identical (no table) 9 | table-route identical 16 | table-route cert differs, re-checked closed 0 | table-route differs, not parseable 0 | v5 stopped in table exit, v6 line names it 0 | MISMATCH 0 []
+  replay46.tsv           rows 24 | identical (no table) 8 | table identical 0 | table cert differs, closed 16 | MISMATCH 0
+  replay46.r7.tsv        LR7-exit rows v6 16 / v5 16 | same (u, A, x) sequence True | same (a, D) 0 | v6 closed 16
+  replay46.fam.tsv       plane7 families built: v6 0, v5 16
+  replay46.stats         stats keys differing: calls.certify.eq 8->16, calls.r7.eq 8->16, eq 8->16, families 16->0
+ job edge
+  edge.out               lines 2 | identical (no table) 1 | table-route identical 1 | table-route cert differs, re-checked closed 0 | table-route differs, not parseable 0 | v5 stopped in table exit, v6 line names it 0 | MISMATCH 0 []
+  edge.log               lines 1 | identical (no table) 1 | table-route identical 0 | table-route cert differs, re-checked closed 0 | table-route differs, not parseable 0 | v5 stopped in table exit, v6 line names it 0 | MISMATCH 0 []
+  edge.tsv               rows 0 | identical (no table) 0 | table identical 0 | table cert differs, closed 0 | MISMATCH 0
+  edge.r7.tsv            LR7-exit rows v6 1852 / v5 1852 | same (u, A, x) sequence True | same (a, D) 2 | v6 closed 1852
+  edge.fam.tsv           plane7 families built: v6 0, v5 97
+  edge.stats             stats keys differing: calls.certify.eq 616->1791, calls.r7.eq 616->1791, families 97->0
+ job w6
+  w6.out                 lines 2 | identical (no table) 2 | table-route identical 0 | table-route cert differs, re-checked closed 0 | table-route differs, not parseable 0 | v5 stopped in table exit, v6 line names it 0 | MISMATCH 0 []
+  w6.log                 lines 1 | identical (no table) 1 | table-route identical 0 | table-route cert differs, re-checked closed 0 | table-route differs, not parseable 0 | v5 stopped in table exit, v6 line names it 0 | MISMATCH 0 []
+  w6.tsv                 rows 0 | identical (no table) 0 | table identical 0 | table cert differs, closed 0 | MISMATCH 0
+  w6.r7.tsv              LR7-exit rows v6 0 / v5 0 | same (u, A, x) sequence True | same (a, D) 0 | v6 closed 0
+  w6.fam.tsv             plane7 families built: v6 0, v5 0
+  w6.stats               stats keys differing: none
+ job stress
+  stress.out             lines 4 | identical (no table) 4 | table-route identical 0 | table-route cert differs, re-checked closed 0 | table-route differs, not parseable 0 | v5 stopped in table exit, v6 line names it 0 | MISMATCH 0 []
+  stress.log             lines 1 | identical (no table) 1 | table-route identical 0 | table-route cert differs, re-checked closed 0 | table-route differs, not parseable 0 | v5 stopped in table exit, v6 line names it 0 | MISMATCH 0 []
+  stress.tsv             rows 0 | identical (no table) 0 | table identical 0 | table cert differs, closed 0 | MISMATCH 0
+  stress.r7.tsv          LR7-exit rows v6 0 / v5 0 | same (u, A, x) sequence True | same (a, D) 0 | v6 closed 0
+  stress.fam.tsv         plane7 families built: v6 0, v5 0
+  stress.stats           stats keys differing: none
+ job dir4
+  dir4.log               lines 31 | identical (no table) 14 | table-route identical 12 | table-route cert differs, re-checked closed 0 | table-route differs, not parseable 5 | v5 stopped in table exit, v6 line names it 0 | MISMATCH 0 []
+  dir4.tsv               rows 30 | identical (no table) 13 | table identical 0 | table cert differs, closed 17 | MISMATCH 0
+  dir4.r7.tsv            LR7-exit rows v6 17 / v5 17 | same (u, A, x) sequence True | same (a, D) 0 | v6 closed 17
+  dir4.fam.tsv           plane7 families built: v6 0, v5 17
+  dir4.stats             stats keys differing: calls.certify.eq 12->17, calls.r7.eq 12->17, eq 12->17, families 17->0
+ job dir5
+  dir5.log               lines 31 | identical (no table) 1 | table-route identical 21 | table-route cert differs, re-checked closed 0 | table-route differs, not parseable 9 | v5 stopped in table exit, v6 line names it 0 | MISMATCH 0 []
+  dir5.tsv               rows 30 | identical (no table) 0 | table identical 2 | table cert differs, closed 28 | MISMATCH 0
+  dir5.r7.tsv            LR7-exit rows v6 30 / v5 30 | same (u, A, x) sequence True | same (a, D) 2 | v6 closed 30
+  dir5.fam.tsv           plane7 families built: v6 0, v5 30
+  dir5.stats             stats keys differing: calls.certify.eq 21->30, calls.r7.eq 21->30, eq 21->30, families 30->0
+ job chain46
+  chain46.out            lines 27 | identical (no table) 10 | table-route identical 1 | table-route cert differs, re-checked closed 16 | table-route differs, not parseable 0 | v5 stopped in table exit, v6 line names it 0 | MISMATCH 0 []
+  chain46.log            lines 1 | identical (no table) 1 | table-route identical 0 | table-route cert differs, re-checked closed 0 | table-route differs, not parseable 0 | v5 stopped in table exit, v6 line names it 0 | MISMATCH 0 []
+  chain46.tsv            rows 0 | identical (no table) 0 | table identical 0 | table cert differs, closed 0 | MISMATCH 0
+  chain46.r7.tsv         LR7-exit rows v6 16 / v5 16 | same (u, A, x) sequence True | same (a, D) 0 | v6 closed 16
+  chain46.fam.tsv        plane7 families built: v6 0, v5 16
+  chain46.stats          stats keys differing: calls.certify.eq 8->16, calls.r7.eq 8->16, families 16->0
+ job chain45
+  chain45.out            lines 27 | identical (no table) 7 | table-route identical 1 | table-route cert differs, re-checked closed 19 | table-route differs, not parseable 0 | v5 stopped in table exit, v6 line names it 0 | MISMATCH 0 []
+  chain45.log            lines 1 | identical (no table) 1 | table-route identical 0 | table-route cert differs, re-checked closed 0 | table-route differs, not parseable 0 | v5 stopped in table exit, v6 line names it 0 | MISMATCH 0 []
+  chain45.tsv            rows 0 | identical (no table) 0 | table identical 0 | table cert differs, closed 0 | MISMATCH 0
+  chain45.r7.tsv         LR7-exit rows v6 19 / v5 19 | same (u, A, x) sequence True | same (a, D) 0 | v6 closed 19
+  chain45.fam.tsv        plane7 families built: v6 0, v5 19
+  chain45.stats          stats keys differing: calls.certify.eq 6->19, calls.r7.eq 6->19, families 19->0, result.identical_to_ref True->False, result.same_lines 26->7
+== r/: g2cl7 mode jobs, v6 (mode218) vs archived v5 (m_v5_*)
+  chain_1                lines 6 | identical (no table) 4 | table-route identical 1 | table-route cert differs, re-checked closed 1 | table-route differs, not parseable 0 | v5 stopped in table exit, v6 line names it 0 | MISMATCH 0 []
+  chain_2                lines 6 | identical (no table) 3 | table-route identical 1 | table-route cert differs, re-checked closed 2 | table-route differs, not parseable 0 | v5 stopped in table exit, v6 line names it 0 | MISMATCH 0 []
+  chain_3                lines 6 | identical (no table) 3 | table-route identical 1 | table-route cert differs, re-checked closed 2 | table-route differs, not parseable 0 | v5 stopped in table exit, v6 line names it 0 | MISMATCH 0 []
+  edge_1                 lines 2 | identical (no table) 1 | table-route identical 1 | table-route cert differs, re-checked closed 0 | table-route differs, not parseable 0 | v5 stopped in table exit, v6 line names it 0 | MISMATCH 0 []
+  edge_2                 lines 2 | identical (no table) 1 | table-route identical 1 | table-route cert differs, re-checked closed 0 | table-route differs, not parseable 0 | v5 stopped in table exit, v6 line names it 0 | MISMATCH 0 []
+  edge_3                 lines 2 | identical (no table) 1 | table-route identical 1 | table-route cert differs, re-checked closed 0 | table-route differs, not parseable 0 | v5 stopped in table exit, v6 line names it 0 | MISMATCH 0 []
+  stress_1               lines 4 | identical (no table) 4 | table-route identical 0 | table-route cert differs, re-checked closed 0 | table-route differs, not parseable 0 | v5 stopped in table exit, v6 line names it 0 | MISMATCH 0 []
+  stress_2               lines 4 | identical (no table) 4 | table-route identical 0 | table-route cert differs, re-checked closed 0 | table-route differs, not parseable 0 | v5 stopped in table exit, v6 line names it 0 | MISMATCH 0 []
+  stress_3               lines 4 | identical (no table) 4 | table-route identical 0 | table-route cert differs, re-checked closed 0 | table-route differs, not parseable 0 | v5 stopped in table exit, v6 line names it 0 | MISMATCH 0 []
+  w6_1                   lines 2 | identical (no table) 2 | table-route identical 0 | table-route cert differs, re-checked closed 0 | table-route differs, not parseable 0 | v5 stopped in table exit, v6 line names it 0 | MISMATCH 0 []
+  w6_2                   lines 2 | identical (no table) 2 | table-route identical 0 | table-route cert differs, re-checked closed 0 | table-route differs, not parseable 0 | v5 stopped in table exit, v6 line names it 0 | MISMATCH 0 []
+== t/: Q211 T4/T5 jobs (test218t = test211 under swap218) vs q211/t1
+ 01.txt == T4 Q=2^55 x=XS[0] Q210-tag=umn config=cl7chain_v5-test budget=900s | v6 verdict T4 PASS | v5 verdict T4 NOT FINISHED (table route, memory cap)
+  t/01.txt               lines 9 | identical (no table) 4 | table-route identical 2 | table-route cert differs, re-checked closed 0 | table-route differs, not parseable 2 | v5 stopped in table exit, v6 line names it 1 | MISMATCH 0 []
+ 02.txt == T4 Q=2^55 x=XS[0] Q210-tag=v2 config=Q210 threef.umn=umn_v2 (cross- | v6 verdict T4 PASS | v5 verdict T4 NOT FINISHED (table route, memory cap)
+  t/02.txt               lines 9 | identical (no table) 3 | table-route identical 3 | table-route cert differs, re-checked closed 0 | table-route differs, not parseable 2 | v5 stopped in table exit, v6 line names it 1 | MISMATCH 0 []
+ 03.txt == T4 Q=2^55 x=XS[1] Q210-tag=umn config=cl7chain_v5-test budget=120s | v6 verdict T4 PASS | v5 verdict T4 PASS
+  t/03.txt               lines 8 | identical (no table) 8 | table-route identical 0 | table-route cert differs, re-checked closed 0 | table-route differs, not parseable 0 | v5 stopped in table exit, v6 line names it 0 | MISMATCH 0 []
+ 04.txt == T4 Q=2^55 x=XS[1] Q210-tag=v2 config=Q210 threef.umn=umn_v2 (cross- | v6 verdict T4 PASS | v5 verdict T4 PASS
+  t/04.txt               lines 8 | identical (no table) 8 | table-route identical 0 | table-route cert differs, re-checked closed 0 | table-route differs, not parseable 0 | v5 stopped in table exit, v6 line names it 0 | MISMATCH 0 []
+ 05.txt == T4 Q=2^55 x=XS[2] Q210-tag=umn config=cl7chain_v5-test budget=120s | v6 verdict T4 PASS | v5 verdict T4 PASS
+  t/05.txt               lines 8 | identical (no table) 8 | table-route identical 0 | table-route cert differs, re-checked closed 0 | table-route differs, not parseable 0 | v5 stopped in table exit, v6 line names it 0 | MISMATCH 0 []
+ 06.txt == T4 Q=2^55 x=XS[2] Q210-tag=v2 config=Q210 threef.umn=umn_v2 (cross- | v6 verdict T4 PASS | v5 verdict T4 PASS
+  t/06.txt               lines 8 | identical (no table) 8 | table-route identical 0 | table-route cert differs, re-checked closed 0 | table-route differs, not parseable 0 | v5 stopped in table exit, v6 line names it 0 | MISMATCH 0 []
+ 07.txt == T4 Q=2^60 x=XS[0] Q210-tag=umn config=cl7chain_v5-test budget=900s | v6 verdict T4 PASS | v5 verdict T4 NOT FINISHED (table route, memory cap)
+  t/07.txt               lines 9 | identical (no table) 4 | table-route identical 2 | table-route cert differs, re-checked closed 0 | table-route differs, not parseable 2 | v5 stopped in table exit, v6 line names it 1 | MISMATCH 0 []
+ 08.txt == T4 Q=2^60 x=XS[0] Q210-tag=v2 config=Q210 threef.umn=umn_v2 (cross- | v6 verdict T4 PASS | v5 verdict T4 NOT FINISHED (table route, memory cap)
+  t/08.txt               lines 9 | identical (no table) 3 | table-route identical 3 | table-route cert differs, re-checked closed 0 | table-route differs, not parseable 2 | v5 stopped in table exit, v6 line names it 1 | MISMATCH 0 []
+ 09.txt == T4 Q=2^60 x=XS[1] Q210-tag=umn config=cl7chain_v5-test budget=120s | v6 verdict T4 PASS | v5 verdict T4 PASS
+  t/09.txt               lines 8 | identical (no table) 8 | table-route identical 0 | table-route cert differs, re-checked closed 0 | table-route differs, not parseable 0 | v5 stopped in table exit, v6 line names it 0 | MISMATCH 0 []
+ 10.txt == T4 Q=2^60 x=XS[1] Q210-tag=v2 config=Q210 threef.umn=umn_v2 (cross- | v6 verdict T4 PASS | v5 verdict T4 PASS
+  t/10.txt               lines 8 | identical (no table) 8 | table-route identical 0 | table-route cert differs, re-checked closed 0 | table-route differs, not parseable 0 | v5 stopped in table exit, v6 line names it 0 | MISMATCH 0 []
+ 11.txt == T4 Q=2^60 x=XS[2] Q210-tag=umn config=cl7chain_v5-test budget=120s | v6 verdict T4 PASS | v5 verdict T4 PASS
+  t/11.txt               lines 8 | identical (no table) 8 | table-route identical 0 | table-route cert differs, re-checked closed 0 | table-route differs, not parseable 0 | v5 stopped in table exit, v6 line names it 0 | MISMATCH 0 []
+ 12.txt == T4 Q=2^60 x=XS[2] Q210-tag=v2 config=Q210 threef.umn=umn_v2 (cross- | v6 verdict T4 PASS | v5 verdict T4 PASS
+  t/12.txt               lines 8 | identical (no table) 8 | table-route identical 0 | table-route cert differs, re-checked closed 0 | table-route differs, not parseable 0 | v5 stopped in table exit, v6 line names it 0 | MISMATCH 0 []
+ 13.txt == T4 Q=2^100 x=XS[0] Q210-tag=umn config=cl7chain_v5-test budget=900s | v6 verdict T4 PASS | v5 verdict T4 NOT FINISHED (table route, memory cap)
+  t/13.txt               lines 9 | identical (no table) 4 | table-route identical 2 | table-route cert differs, re-checked closed 0 | table-route differs, not parseable 2 | v5 stopped in table exit, v6 line names it 1 | MISMATCH 0 []
+ 14.txt == T4 Q=2^100 x=XS[0] Q210-tag=v2 config=Q210 threef.umn=umn_v2 (cross | v6 verdict T4 PASS | v5 verdict T4 NOT FINISHED (table route, memory cap)
+  t/14.txt               lines 9 | identical (no table) 3 | table-route identical 3 | table-route cert differs, re-checked closed 0 | table-route differs, not parseable 2 | v5 stopped in table exit, v6 line names it 1 | MISMATCH 0 []
+ 15.txt == T4 Q=2^100 x=XS[1] Q210-tag=umn config=cl7chain_v5-test budget=120s | v6 verdict T4 PASS | v5 verdict T4 PASS
+  t/15.txt               lines 8 | identical (no table) 8 | table-route identical 0 | table-route cert differs, re-checked closed 0 | table-route differs, not parseable 0 | v5 stopped in table exit, v6 line names it 0 | MISMATCH 0 []
+ 16.txt == T4 Q=2^100 x=XS[1] Q210-tag=v2 config=Q210 threef.umn=umn_v2 (cross | v6 verdict T4 PASS | v5 verdict T4 PASS
+  t/16.txt               lines 8 | identical (no table) 8 | table-route identical 0 | table-route cert differs, re-checked closed 0 | table-route differs, not parseable 0 | v5 stopped in table exit, v6 line names it 0 | MISMATCH 0 []
+ 17.txt == T4 Q=2^100 x=XS[2] Q210-tag=umn config=cl7chain_v5-test budget=120s | v6 verdict T4 PASS | v5 verdict T4 PASS
+  t/17.txt               lines 8 | identical (no table) 8 | table-route identical 0 | table-route cert differs, re-checked closed 0 | table-route differs, not parseable 0 | v5 stopped in table exit, v6 line names it 0 | MISMATCH 0 []
+ 18.txt == T4 Q=2^100 x=XS[2] Q210-tag=v2 config=Q210 threef.umn=umn_v2 (cross | v6 verdict T4 PASS | v5 verdict T4 PASS
+  t/18.txt               lines 8 | identical (no table) 8 | table-route identical 0 | table-route cert differs, re-checked closed 0 | table-route differs, not parseable 0 | v5 stopped in table exit, v6 line names it 0 | MISMATCH 0 []
+ 19.txt == T5 directed near-parallel rank-2 tail, Q=2^30 kind=r3 budget=300s | v6 verdict T5 PASS | v5 verdict T5 PASS
+  t/19.txt               lines 8 | identical (no table) 8 | table-route identical 0 | table-route cert differs, re-checked closed 0 | table-route differs, not parseable 0 | v5 stopped in table exit, v6 line names it 0 | MISMATCH 0 []
+ 20.txt == T5 directed near-parallel rank-2 tail, Q=2^30 kind=r2 budget=300s | v6 verdict T5 PASS | v5 verdict T5 PASS
+  t/20.txt               lines 8 | identical (no table) 8 | table-route identical 0 | table-route cert differs, re-checked closed 0 | table-route differs, not parseable 0 | v5 stopped in table exit, v6 line names it 0 | MISMATCH 0 []
+ 21.txt == T5 directed near-parallel rank-2 tail, Q=2^53 kind=r3 budget=300s | v6 verdict T5 PASS | v5 verdict T5 PASS
+  t/21.txt               lines 8 | identical (no table) 8 | table-route identical 0 | table-route cert differs, re-checked closed 0 | table-route differs, not parseable 0 | v5 stopped in table exit, v6 line names it 0 | MISMATCH 0 []
+ 22.txt == T5 directed near-parallel rank-2 tail, Q=2^53 kind=r2 budget=300s | v6 verdict T5 PASS | v5 verdict T5 PASS
+  t/22.txt               lines 8 | identical (no table) 8 | table-route identical 0 | table-route cert differs, re-checked closed 0 | table-route differs, not parseable 0 | v5 stopped in table exit, v6 line names it 0 | MISMATCH 0 []
+ 23.txt == T5 directed near-parallel rank-2 tail, Q=2^55 kind=r3 budget=300s | v6 verdict T5 PASS | v5 verdict T5 PASS
+  t/23.txt               lines 8 | identical (no table) 8 | table-route identical 0 | table-route cert differs, re-checked closed 0 | table-route differs, not parseable 0 | v5 stopped in table exit, v6 line names it 0 | MISMATCH 0 []
+ 24.txt == T5 directed near-parallel rank-2 tail, Q=2^55 kind=r2 budget=300s | v6 verdict T5 PASS | v5 verdict T5 PASS
+  t/24.txt               lines 8 | identical (no table) 8 | table-route identical 0 | table-route cert differs, re-checked closed 0 | table-route differs, not parseable 0 | v5 stopped in table exit, v6 line names it 0 | MISMATCH 0 []
+ 25.txt == T5 directed near-parallel rank-2 tail, Q=2^60 kind=r3 budget=300s | v6 verdict T5 PASS | v5 verdict T5 PASS
+  t/25.txt               lines 8 | identical (no table) 8 | table-route identical 0 | table-route cert differs, re-checked closed 0 | table-route differs, not parseable 0 | v5 stopped in table exit, v6 line names it 0 | MISMATCH 0 []
+ 26.txt == T5 directed near-parallel rank-2 tail, Q=2^60 kind=r2 budget=300s | v6 verdict T5 PASS | v5 verdict T5 PASS
+  t/26.txt               lines 8 | identical (no table) 8 | table-route identical 0 | table-route cert differs, re-checked closed 0 | table-route differs, not parseable 0 | v5 stopped in table exit, v6 line names it 0 | MISMATCH 0 []
+ 27.txt == T5 directed near-parallel rank-2 tail, Q=2^100 kind=r3 budget=300s | v6 verdict T5 PASS | v5 verdict T5 PASS
+  t/27.txt               lines 8 | identical (no table) 8 | table-route identical 0 | table-route cert differs, re-checked closed 0 | table-route differs, not parseable 0 | v5 stopped in table exit, v6 line names it 0 | MISMATCH 0 []
+ 28.txt == T5 directed near-parallel rank-2 tail, Q=2^100 kind=r2 budget=300s | v6 verdict T5 PASS | v5 verdict T5 PASS
+  t/28.txt               lines 8 | identical (no table) 8 | table-route identical 0 | table-route cert differs, re-checked closed 0 | table-route differs, not parseable 0 | v5 stopped in table exit, v6 line names it 0 | MISMATCH 0 []
+== TOTAL units 2576 | identical outside the table exit 326 | table-exit identical 79 | table-exit certificate differs and re-checked closed 2120 | table-exit differs, not parseable here 45 | v5 stopped in the table exit (MemoryError), v6 line names it 6 | MISMATCH outside the table exit or failed re-check 0 | LR7-exit r7 rows 1969 (same (a,D) as old 4)

@@ -1,0 +1,29 @@
+table 10 15 (8, 10, 4, 6, 6) strict [2, 13]
+table 50 64 (32, 48, 22, 26, 26) strict [1, 13, 21, 43, 51, 63]
+table 10 17 (16, 18, 8, 10, 10) strict [4, 6, 7, 10, 11, 13]
+table 10 15 (8, 8, 4, 4, 4) strict [1, 7, 8, 14]
+table 10 22 (10, 18, 10, 8, 8) strict [7, 15]
+table 10 18 (6, 6, 4, 2, 2) strict [5, 7, 11, 13]
+ (9) pairs H,G 257 L upper max 83/525
+ (16) last P 34 min 1 at 2
+ARCS symbolic N 82 bounds 524523/551368 13449/137842
+ARCS symbolic N 122 bounds 1756383/1815848 29769/453962
+ARCS symbolic N 126 bounds 1936945/2000376 31753/500094
+local obstruction N 32 parents 4 floor 1363/1280 odd rank >= 3 bits Z 3207
+local obstruction N 55 parents 6 floor 3588/3025 odd rank >= 8 bits Z 3482
+local obstruction N 87 parents 10 floor 14924/12615 odd rank >= 20 bits Z 3918
+local obstruction N 100 parents 12 floor 291/250 odd rank >= 28 bits Z 4046
+local obstruction N 125 parents 15 floor 732/625 odd rank >= 43 bits Z 4345
+local obstruction N 500 parents 62 floor 29323/25000 odd rank >= 411 bits Z 7718
+profile 10 [3, 2, 2, 2] first integer 7 retained factor 9371/300125 uniform 15
+profile 20 [4, 5, 5, 5] first integer 24 retained factor 275/104448 uniform 56
+profile 100 [24, 25, 25, 25] first integer 121 retained factor 404969/343682834 uniform 289
+profile 100 [1, 49, 49] first integer 117700 retained factor 115301/34633225000000 uniform 475486
+inductive H 5 35
+inductive H 10 233
+inductive H 32 4783
+inductive H 100 85307
+kernel coefficients checked
+comparable N 32 max dyadic occupancy 10 min distance 1/4
+comparable N 50 max dyadic occupancy 15 min distance 1/4
+comparable N 100 max dyadic occupancy 30 min distance 1/4

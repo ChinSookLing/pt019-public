@@ -1,0 +1,7 @@
+OK checksums, inputs
+OK pass 1 (A, fan, structure, P68, two-direction witness)
+OK pass 2 (A, fan, structure, P68, two-direction witness)
+R68 PLAN OK
+PT019-GROW-A00 PASS
+PT019-R68-A00-E PASS
+rc=0

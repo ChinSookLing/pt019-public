@@ -1,0 +1,38 @@
+== DIRECT seed=152 N=20000 ==
+  maxD0_over_V_x1000_middle-babai              1201074217
+  maxD0_over_V_x1000_plane-low                 8579
+  maxD0_over_V_x1000_plane-middle              165153
+  maxD0_over_V_x1000_rank1                     1330398868
+  maxD0_over_V_x1000_rank2                     352928673
+  maxD0_over_V_x1000_rank3                     127549277
+  maxD0_over_V_x1000_rank3-Z14                 107747871
+  maxD0_over_V_x1000_rank4                     7959607781
+  maxD0_over_bound_x1e6_middle-babai           1000000
+  maxD0_over_bound_x1e6_plane-low              0
+  maxD0_over_bound_x1e6_plane-middle           0
+  maxD0_over_bound_x1e6_rank1                  500000
+  maxD0_over_bound_x1e6_rank2                  916666
+  maxD0_over_bound_x1e6_rank3                  600000
+  maxD0_over_bound_x1e6_rank3-Z14              1000000
+  maxD0_over_bound_x1e6_rank4                  1000000
+  max_m_middle-babai                           2
+  max_m_rank1                                  12
+  max_m_rank2                                  11
+  max_m_rank3                                  3
+  max_m_rank3-Z14                              2
+  max_m_rank4                                  2
+  n_middle-babai                               6944
+  n_plane-low                                  1
+  n_plane-middle                               22
+  n_rank1                                      1210
+  n_rank2                                      1346
+  n_rank3                                      686
+  n_rank3-Z14                                  572
+  n_rank4                                      2906
+  plane_D_plane-low                            291
+  plane_D_plane-middle                         357
+  plane_Lambda_plane-low                       156
+  plane_Lambda_plane-middle                    144
+  select_exceptions                            {}
+VIOLATIONS 0 (every asserted bound held on every record)
+rc=0

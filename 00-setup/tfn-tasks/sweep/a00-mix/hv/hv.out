@@ -1,0 +1,12 @@
+r 4 mix 0 rows True o True gcd1 True z^2=1 True M at z/s >1/N True all q| True
+r 4 mix 0.5 rows True o True gcd1 True z^2=1 True M at z/s >1/N True all q| True
+r 4 mix 1 rows True o True gcd1 True z^2=1 True M at z/s >1/N True all q| True
+r 5 mix 0 rows True o True gcd1 True z^2=1 True M at z/s >1/N True all q| True
+r 5 mix 0.5 rows True o True gcd1 True z^2=1 True M at z/s >1/N True all q| True
+r 5 mix 1 rows True o True gcd1 True z^2=1 True M at z/s >1/N True all q| True
+r 8 mix 0 rows True o True gcd1 True z^2=1 True M at z/s >1/N True all q| True
+r 8 mix 0.5 rows True o True gcd1 True z^2=1 True M at z/s >1/N True all q| True
+r 8 mix 1 rows True o True gcd1 True z^2=1 True M at z/s >1/N True all q| True
+10 [[9, 13, 17], [11, 15, 19]]
+11 [[13, 17, 21], [11, 15, 19]]
+random M1 tests 400 no-witness 0

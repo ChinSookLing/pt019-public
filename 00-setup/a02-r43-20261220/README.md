@@ -1,0 +1,2 @@
+Opus R43 report text (pasted by Tuzi 2026-12-20 01:32). Zip (TFN_R43_v15.lean etc.) not yet received; A03 compile pending.
+Content: neon_P_iff, same_row_length, neon_P_gcd (matches A03's independent proof of the strengthened (P)), ClosedSet, closed_three (abstract, external premise hdouble), syncStep/syncIter fixed-point lemmas. Mirror Z1–Z6 TEST: 18 known failing inputs, 53 failed positions, exit distance {1:48, 2:5}, 0 closed sets.

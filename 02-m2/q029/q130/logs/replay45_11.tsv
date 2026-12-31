@@ -1,0 +1,2 @@
+idx	site	u	status	dim	route	how	a	D	closed	eq	reduce12	same_line_as_q126	s	msg	log
+11		[4322, 5512, 7322, 10517, 11644, 13451]	ok	2	G2.chain_zr	table	4257692	5745831	True	False	0	True	27.39		rank 4: ZR failed, C3 along b1 (|b1|_inf=20, bound ratio 0.008) ; rank 3: ZR failed, C3 along b1 (|b1|_inf=65, bound ratio 0.008) ; rank 2: table 4257692/5745831 (|x|_1=2579, 21L=29169)

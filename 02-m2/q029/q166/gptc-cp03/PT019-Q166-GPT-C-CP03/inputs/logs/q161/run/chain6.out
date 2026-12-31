@@ -1,0 +1,59 @@
+u=111,166,238,277,336 dimL=4 | dim 4: K1 ok (|g|^2=286146 <= 634^4); R12 single drop (canonical order, drop=3 last): table witness 218909/858438
+u=69,102,104,183,254 dimL=4 | dim 4: K1 ok (|g|^2=123986 <= 634^4); R12 single drop (canonical order, drop=3 last): table witness 39148/61993
+u=122,125,206,233,247 dimL=4 | dim 4: K1 ok (|g|^2=188243 <= 634^4); R12 single drop (canonical order, drop=3 last): table witness 67321/188243
+u=52,58,111,129,350 dimL=4 | dim 4: K1 ok (|g|^2=157530 <= 634^4); R12 single drop (canonical order, drop=3 last): table witness 5329/15753
+u=43,86,90,189,298 dimL=4 | dim 4: K1 ok (|g|^2=141870 <= 634^4); R12 single drop (canonical order, drop=3 last): table witness 16686/23645
+u=47,93,252,284,345 dimL=4 | dim 4: K1 ok (|g|^2=274043 <= 634^4); R12 single drop (canonical order, drop=3 last): table witness 41359/822129
+u=116,144,225,282,317 dimL=4 | dim 4: K1 ok (|g|^2=264830 <= 634^4); R12 single drop (canonical order, drop=3 last): table witness 14366/132415
+u=89,179,202,237,291 dimL=4 | dim 4: K1 ok (|g|^2=221616 <= 634^4); R12 single drop (canonical order, drop=3 last): table witness 38411/332424
+u=88,241,259,292,296 dimL=4 | dim 4: K1 ok (|g|^2=305786 <= 634^4); R12 single drop (canonical order, drop=3 last): table witness 151483/305786
+u=103,136,138,186,291 dimL=4 | dim 4: K1 ok (|g|^2=167426 <= 634^4); R12 single drop (canonical order, drop=3 last): table witness 14039/167426
+u=86,93,127,207,259 dimL=4 | dim 4: K1 ok (|g|^2=142104 <= 634^4); R12 single drop (canonical order, drop=3 last): table witness 103375/142104
+u=53,61,95,122,211 dimL=4 | dim 4: K1 ok (|g|^2=74960 <= 634^4); R12 single drop (canonical order, drop=3 last): table witness 35271/149920
+u=326,652,978,1379,2507 dimL=3 | rank 2: LR2-SQ witness 13174/42625 (L=8 |x|_1=1705 15L=120)
+u=570,855,1852,2422,3348 dimL=3 | rank 2: LR2-SQ witness 38082/137125 (L=15 |x|_1=5485 15L=225)
+u=594,891,991,1585,3270 dimL=3 | rank 2: LR2-SQ witness 399/4261 (L=12 |x|_1=4261 15L=180)
+u=2703,2820,3054,3955,5757 dimL=3 | rank 2: LR2-SQ witness 1116/118475 (L=9 |x|_1=4739 15L=135)
+u=1193,2386,4942,5112,6305 dimL=3 | rank 2: LR2-SQ witness 21141/44305 (L=6 |x|_1=8861 15L=90)
+u=1299,1874,2016,3024,3890 dimL=3 | rank 2: LR2-SQ witness 26746/31695 (L=15 |x|_1=6339 15L=225)
+u=1141,1368,2282,2736,3650 dimL=3 | rank 2: LR2-SQ witness 449/1597 (L=6 |x|_1=4791 15L=90)
+u=319,638,818,1366,2184 dimL=3 | rank 2: LR2-SQ witness 112/1685 (L=9 |x|_1=1685 15L=135)
+u=371,1264,1896,2006,2377 dimL=3 | rank 2: LR2-SQ witness 387/676 (L=12 |x|_1=3380 15L=180)
+u=1302,2031,2604,3281,3906 dimL=3 | rank 2: LR2-SQ witness 2188/4583 (L=9 |x|_1=4583 15L=135)
+u=2932,5273,5667,6739,8205 dimL=3 | rank 2: LR2-SQ witness 6831/15790 (L=9 |x|_1=9474 15L=135)
+u=2562,2918,4626,5480,6085 dimL=3 | rank 2: LR2-SQ witness 12403/209950 (L=12 |x|_1=8398 15L=180)
+u=799,2151,2542,2950,4447 dimL=2 | rank 3: ZR readout fired (dist 0.00355 < rho=1/270), t=25343/32990
+u=618,2199,3769,3884,5968 dimL=2 | rank 3: ZR readout fired (dist 0.00275 < rho=1/270), t=3777/109675
+u=2413,4194,5209,6607,8045 dimL=2 | rank 3: ZR readout fired (dist 0.00235 < rho=1/180), t=5767/18315
+u=1535,2973,3191,3742,5277 dimL=2 | rank 3: ZR readout fired (dist 0.00298 < rho=1/210), t=162249/178700
+u=222,1769,3449,3671,3849 dimL=2 | rank 3: UMN-r rho=1/210 (tau=1); ZR failed (dist 0.00681); shortest reduced relation |b1|_inf=26, rho|b1|_1=0.248; FAILCHK rel=1 basis(signed cond)=1 bound(|b1|_inf<=30L)=1 ; rank 2: LR2-SQ witness 7763/17445 (L=180 |x|_1=6978 15L=2700)
+u=1431,2035,3466,3869,7314 dimL=2 | rank 3: ZR readout fired (dist 0.00247 < rho=1/270), t=24173/29520
+u=1159,3796,4293,5595,6257 dimL=2 | rank 3: UMN-r rho=1/570 (tau=0); ZR failed (dist 0.00416); shortest reduced relation |b1|_inf=54, rho|b1|_1=0.219; FAILCHK rel=1 basis(signed cond)=1 bound(|b1|_inf<=30L)=1 ; rank 2: LR2-SQ witness 2959/4175 (L=34 |x|_1=2505 15L=510)
+u=1805,2176,3314,4921,7864 dimL=2 | rank 3: ZR readout fired (dist 0 < rho=1/240), t=1/3
+u=1184,2428,3020,3612,5309 dimL=2 | rank 3: ZR readout fired (dist 0.00193 < rho=1/120), t=2729/3316
+u=1184,2713,3620,3897,4208 dimL=2 | rank 3: ZR readout fired (dist 0.00325 < rho=1/180), t=17587/202625
+u=2883,3997,4038,4191,8229 dimL=2 | rank 3: ZR readout fired (dist 0 < rho=1/210), t=1/5
+u=348,696,1044,3287,5913 dimL=2 | rank 3: ZR readout fired (dist 0.00358 < rho=1/90), t=562/3635
+u=2717,3590,3859,4757,5409 dimL=1 | rank 4: UMN-r rho=1/120 (tau=1); ZR failed (dist 0.0139); shortest reduced relation |b1|_inf=12, rho|b1|_1=0.183; FAILCHK rel=1 basis(signed cond)=1 bound(|b1|_inf<130L)=1 ; rank 3: UMN-r rho=1/600 (tau=1); ZR failed (dist 0.003); shortest reduced relation |b1|_inf=49, rho|b1|_1=0.162; FAILCHK rel=1 basis(signed cond)=1 bound(|b1|_inf<=30L)=1 ; rank 2: table witness 23631327/87048400 (L=157 |x|_1=2088 15L=2355)
+u=3953,4287,5291,5821,7710 dimL=1 | rank 4: UMN-r rho=1/120 (tau=1); ZR failed (dist 0.0198); shortest reduced relation |b1|_inf=8, rho|b1|_1=0.142; FAILCHK rel=1 basis(signed cond)=1 bound(|b1|_inf<130L)=1 ; rank 3: ZR readout fired (dist 0.00177 < rho=1/450), t=85718/101775
+u=1572,2528,4437,5026,6965 dimL=1 | rank 4: UMN-r rho=1/60 (tau=2); ZR failed (dist 0.0218); shortest reduced relation |b1|_inf=11, rho|b1|_1=0.517; FAILCHK rel=1 basis(signed cond)=1 bound(|b1|_inf<130L)=1 ; rank 3: UMN-r rho=1/900 (tau=0); ZR failed (dist 0.00262); shortest reduced relation |b1|_inf=57, rho|b1|_1=0.0844; FAILCHK rel=1 basis(signed cond)=1 bound(|b1|_inf<=30L)=1 ; rank 2: table witness 276567493/306962514 (L=354 |x|_1=3113 15L=5310)
+u=1451,3239,4149,4690,4932 dimL=1 | rank 4: UMN-r rho=1/60 (tau=1); ZR failed (dist 0.0167); shortest reduced relation |b1|_inf=11, rho|b1|_1=0.45; FAILCHK rel=1 basis(signed cond)=1 bound(|b1|_inf<130L)=1 ; rank 3: UMN-r rho=1/870 (tau=0); ZR failed (dist 0.00291); shortest reduced relation |b1|_inf=77, rho|b1|_1=0.169; FAILCHK rel=1 basis(signed cond)=1 bound(|b1|_inf<=30L)=1 ; rank 2: table witness 26740766/76131447 (L=473 |x|_1=3145 15L=7095)
+u=1426,2061,2717,4778,5439 dimL=1 | rank 4: UMN-r rho=1/60 (tau=2); ZR failed (dist 0.02); shortest reduced relation |b1|_inf=10, rho|b1|_1=0.383; FAILCHK rel=1 basis(signed cond)=1 bound(|b1|_inf<130L)=1 ; rank 3: UMN-r rho=1/360 (tau=0); ZR failed (dist 0.0056); shortest reduced relation |b1|_inf=41, rho|b1|_1=0.219; FAILCHK rel=1 basis(signed cond)=1 bound(|b1|_inf<=30L)=1 ; rank 2: LR2-SQ witness 5119/9245 (L=158 |x|_1=7396 15L=2370)
+u=2451,4244,4476,6576,8720 dimL=1 | rank 4: UMN-r rho=1/60 (tau=2); ZR failed (dist 0.0254); shortest reduced relation |b1|_inf=11, rho|b1|_1=0.383; FAILCHK rel=1 basis(signed cond)=1 bound(|b1|_inf<130L)=1 ; rank 3: UMN-r rho=1/780 (tau=0); ZR failed (dist 0.00145); shortest reduced relation |b1|_inf=80, rho|b1|_1=0.196; FAILCHK rel=1 basis(signed cond)=1 bound(|b1|_inf<=30L)=1 ; rank 2: table witness 116176714/163335689 (L=607 |x|_1=7921 15L=9105)
+u=1692,2783,4597,6664,7380 dimL=1 | rank 4: UMN-r rho=1/60 (tau=2); ZR failed (dist 0.0199); shortest reduced relation |b1|_inf=18, rho|b1|_1=0.517; FAILCHK rel=1 basis(signed cond)=1 bound(|b1|_inf<130L)=1 ; rank 3: UMN-r rho=1/840 (tau=0); ZR failed (dist 0.00327); shortest reduced relation |b1|_inf=62, rho|b1|_1=0.18; FAILCHK rel=1 basis(signed cond)=1 bound(|b1|_inf<=30L)=1 ; rank 2: table witness 146666161/391840974 (L=1423 |x|_1=8358 15L=21345)
+u=3049,3164,3959,6213,7545 dimL=1 | rank 4: ZR readout fired (dist 0.0146 < rho=1/60), t=38765/41274
+u=2223,2815,3723,4128,7851 dimL=1 | rank 4: UMN-r rho=1/60 (tau=2); ZR failed (dist 0.0214); shortest reduced relation |b1|_inf=15, rho|b1|_1=0.55; FAILCHK rel=1 basis(signed cond)=1 bound(|b1|_inf<130L)=1 ; rank 3: UMN-r rho=1/960 (tau=1); ZR failed (dist 0.00486); shortest reduced relation |b1|_inf=27, rho|b1|_1=0.0479; FAILCHK rel=1 basis(signed cond)=1 bound(|b1|_inf<=30L)=1 ; rank 2: table witness 66369997/79053951 (L=318 |x|_1=4593 15L=4770)
+u=532,3902,4434,5193,8263 dimL=1 | rank 4: UMN-r rho=1/60 (tau=1); ZR failed (dist 0.0196); shortest reduced relation |b1|_inf=12, rho|b1|_1=0.533; FAILCHK rel=1 basis(signed cond)=1 bound(|b1|_inf<130L)=1 ; rank 3: UMN-r rho=1/540 (tau=1); ZR failed (dist 0.00339); shortest reduced relation |b1|_inf=33, rho|b1|_1=0.115; FAILCHK rel=1 basis(signed cond)=1 bound(|b1|_inf<=30L)=1 ; rank 2: table witness 265973137/391240206 (L=402 |x|_1=5633 15L=6030)
+u=1038,3570,4241,4608,5884 dimL=1 | rank 4: UMN-r rho=1/60 (tau=1); ZR failed (dist 0.0178); shortest reduced relation |b1|_inf=9, rho|b1|_1=0.283; FAILCHK rel=1 basis(signed cond)=1 bound(|b1|_inf<130L)=1 ; rank 3: ZR readout fired (dist 0.00194 < rho=1/480), t=964/44245
+u=1592,2905,4497,5891,5974 dimL=1 | rank 4: UMN-r rho=1/60 (tau=1); ZR failed (dist 0.0235); shortest reduced relation |b1|_inf=10, rho|b1|_1=0.35; FAILCHK rel=1 basis(signed cond)=1 bound(|b1|_inf<130L)=1 ; rank 3: UMN-r rho=1/630 (tau=1); ZR failed (dist 0.00593); shortest reduced relation |b1|_inf=17, rho|b1|_1=0.0556; FAILCHK rel=1 basis(signed cond)=1 bound(|b1|_inf<=30L)=1 ; rank 2: LR2-SQ witness 113337/208675 (L=268 |x|_1=8347 15L=4020)
+CHAIN6 seed=49: R6 inputs certified, by (dim L, final route): {(1, 'LR2-SQ'): 2, (1, 'ZR'): 3, (1, 'table'): 7, (2, 'LR2-SQ'): 2, (2, 'ZR'): 10, (3, 'LR2-SQ'): 12, (4, 'table'): 12}
+E0(6) constructive lift checked on 1522 E_6 inputs (pair (1,5)), all nonzero and in L(u)
+ZR (IDEA): tried 35, fired 13, failed 22; on failure rho*|b1|_1 max 0.55; descents 22
+Q089 A49: sub-threshold calls 19 (distinct u 19), A49 branches {'rank2': 7, 'rank3': 12}, A49 fail/raise 0; CHECK6 pass 84 fail 0
+Q092 F5: F5-INT centre calls 70 (distinct v 54), by site {'certify2': 35, 'umn_r3': 23, 'umn_r4': 12}, branches {'F3': 25, 'U3-2+1': 12, 'U3-T2': 6, 'm0': 22, 'm2': 5}, #distinct|v| {2: 9, 3: 16, 4: 45}, strict 20, max d 1045; out-of-domain 0, fail/raise 0; CHECK5 pass 70 fail 0
+Q095 F5-adapter: calls 70, dedupe removed rows 70, sign normalised 67, idempotent 70; passed lengths {2: 9, 3: 16, 4: 45}
+Q095 FAILCHK seed=49 chain rank 4: ZR failures 11; relation valid 11; used basis meets signed cond 11 (S 11, Lv 11); rank-drop ok 11/11; |b1|_inf bound 11; l2 bound 11; worst h/bound 0.0692 | sandbox signed-type basis: valid+cond 11, same b1 11, same basis 11, ZR closes 0, bound 11
+Q095 FAILCHK seed=49 chain rank 3: ZR failures 11; relation valid 11; used basis meets signed cond 11 (S 11, Lagr 11); rank-drop ok 11/11; |b1|_inf bound 11; l2 bound 11; worst h/bound 0.1238 | sandbox signed-type basis: valid+cond 11, same b1 11, same basis 10, ZR closes 0, bound 11
+Q101 FROZEN-BASIS seed=49 chain rank 4: ZR failures 11; zrd4.failure_ok (L83) 11; worst L83 ratio 0.0062
+Q101 FROZEN-BASIS seed=49 chain rank 3: ZR failures 11; zrd4.failure_ok (L83) 11; worst L83 ratio 0.0259
+Q101 BASIS seed=49: zrd4.relation_basis calls rank4 12 rank3 23, rank-1 kernel (zr_stress rank 2) 0; diagnostic vs Q095 pairwise basis: same b1 30, same basis 19; chain calls 36

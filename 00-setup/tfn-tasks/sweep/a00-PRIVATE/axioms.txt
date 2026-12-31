@@ -1,0 +1,12 @@
+'PrivateAudit.retained' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PrivateAudit.two_centres' does not depend on any axioms
+'PrivateAudit.avoids' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PrivateAudit.fork' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PrivateAudit.fork_forbids' does not depend on any axioms
+'PrivateAudit.same_turn' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PrivateAudit.missed' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PrivateAudit.deficit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PrivateAudit.first_missing' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PrivateAudit.no_wrap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PrivateAudit.ratio' depends on axioms: [propext, Quot.sound]
+'PrivateAudit.gap' depends on axioms: [propext, Quot.sound]

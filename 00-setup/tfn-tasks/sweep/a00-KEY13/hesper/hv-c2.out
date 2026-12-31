@@ -1,0 +1,1 @@
+c2 two-3-multiple tables (heights to 1e+09): [('all-half-fail', 139), ('built:fastest', 19), ('built:near', 120), ('generic:half', 6911), ('generic:own-half-hit', 9476), ('generic:parity', 2566), ('half-not-failing', 28), ('inconsistent', 7977), ('own-fastest', 19), ('own-near', 120), ('skip-prim/parity', 808)] failures 0

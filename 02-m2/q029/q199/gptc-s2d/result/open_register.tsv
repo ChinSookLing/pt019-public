@@ -1,0 +1,10 @@
+item	source	disposition	remaining
+A10-01	g2cl7.py:61,62,67; 273/274/276/280/290	CONFIRMED LOCAL FAILURE	3 exact-source local counterexamples; natural dispatch reachability OPEN; separate from umn.py rank2
+A10-02	327/334; L91/101	EVENT OMISSION, CONDITIONAL OLD FEE COVER	old Q173 per-layer 4 closures; add events, no net new if ZR widths hold; G6/runtime OPEN
+A10-03	295/296/297/299	OLD SLOT CONDITIONAL	Q173 pre7 explicit tau search; pow implementation OPEN
+A10-04	L84-88,339	PARTIAL OUTER CHECK	rank4 four Fraction arithmetic + comparison; float sqrt diagnostic OPEN; exact fail guard budget checked
+A10-05	255/256/290/291/319/321/328/330/331/332/345/350/354/360	CALLEE BINDING CONDITIONAL	prior S1/Q201 and Q173 aggregate; solve/rank/IE/LLL/ZR G6 still OPEN; no duplicate fee
+A10-06	Q058 frozen module bytes	SOURCE RECEIVED AND PINNED	actual callee source present, not full primitive proof
+A10-07	272/284/286; Fraction internals	LOCAL BYTECODE VERIFIED	actual gcd/pow/Fraction C costs and TR implementation binding OPEN
+A10-08	all 101	SITE SET RECONCILED	72 Qwen detailed rows received; 29 local audits; 24 S2B retained; 77 S2D; global control OPEN
+OTHER	410 / 407 / T6	OPEN	Q201 410 separate candidate, sorting worst-case and rank2 FP order; no S3/S4/T6 performed

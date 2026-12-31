@@ -1,0 +1,20 @@
+./PT019-R70-A00-E.md: OK
+./PT019-R70-card.txt: OK
+./cells.py: OK
+./engine.py: OK
+./family.py: OK
+./hard.txt: OK
+./out/fam-full.txt: OK
+./out/fam-quick.txt: OK
+./out/full.txt: OK
+./out/quick.txt: OK
+./replay.sh: OK
+./scan.py: OK
+triple ('11/30', '-1/30', '14/15') ('11/31', '0', '30/31') ('11/32', '0', '1')
+tight check r m 30 3 high core cells 8 retained maximum 3/77 target 1/33 middle old points 16 direct 3963/126784 rescue 43583/126784
+tight check r m 210 3 high core cells 48 retained maximum 3/781 target 1/213 middle old points 104 direct 178923/37931464 rescue 12703463/37931464
+tight check r m 210 4 high core cells 48 retained maximum 4/781 target 1/213 middle old points 104 direct 223653/47414224 rescue 15879293/47414224
+branches [('first-two-miss', 1), ('second-hits', 8)]
+R70 family PASS
+count 32 classes [(3, 32)]
+R70 quick PASS

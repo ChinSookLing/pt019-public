@@ -1,0 +1,10 @@
+c6_chain6 rc=0
+c6_chain6b rc=0
+c6_chain6s rc=0
+c6_e0 rc=0
+c6_edge rc=0
+c6_zr7 rc=0
+c6_zr8 rc=0
+c7_chain45 rc=0
+c7_chain46 rc=0
+c7_edge rc=0

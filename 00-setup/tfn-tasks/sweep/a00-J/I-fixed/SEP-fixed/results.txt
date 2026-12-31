@@ -1,0 +1,65 @@
+D fails (1, 2, 3, 4, 5) P_B True
+D fails (1, 2, 3, 4, 5, 6, 7, 8, 9) P_B True
+D fails (1, 3, 4, 5) P_B True
+D fails (2, 5, 7, 12, 17, 19) P_B True
+D fails (7, 8, 15) P_B True
+D fails (7, 9, 16) P_B True
+D fails (9, 10, 19) P_B True
+P_B, descent [((False, True), 7), ((True, False), 7), ((True, True), 138)]
+all deletions, new components; trapped new; trapped H=1 [3264, 246, 36]
+Distinct retained inputs; all possible B failing P_B:
+(1, 2, 3, 4, 5, 7) (12,)
+(1, 3, 4, 5) (9,)
+(1, 3, 4, 5, 7, 11) (12, 18)
+(1, 4, 5, 6, 7) (11,)
+(1, 4, 5, 6, 7, 11) (13,)
+(2, 6, 7, 8, 10, 13) (14,)
+descent (1, 2, 3, 4, 5, 7, 12) v,b 12 1 K ([2, 5], [2, 5], [2], [])
+all reduced components in first half, 1 result each: [('1/8', '1/8', 'inside', '1/8'), ('9/56', '7/40', 'jump', '1/8'), ('3/8', '3/8', 'inside', '3/8')]
+without outer edge (12, 6, ([2, 5], [2, 5], [2], [2]))
+descent (1, 3, 4, 5, 7, 11, 12) v,b 12 1 K ([2, 5], [2, 5], [2], [])
+all reduced components in first half, 1 result each: [('1/8', '1/8', 'inside', '1/8'), ('9/56', '15/88', 'jump', '1/8'), ('3/8', '3/8', 'inside', '3/8'), ('41/88', '15/32', 'inside', '41/88')]
+without outer edge (12, 6, ([2, 5], [2, 5], [2], [2]))
+descent (1, 3, 4, 5, 7, 11, 18) v,b 18 1 K ([3, 4, 8], [3, 4, 8], [3], [])
+all reduced components in first half, 1 result each: [('1/8', '1/8', 'inside', '1/8'), ('9/56', '15/88', 'jump', '1/8'), ('3/8', '3/8', 'inside', '3/8'), ('41/88', '15/32', 'inside', '41/88')]
+without outer edge (18, 6, ([3, 4, 8], [3, 4, 8], [3], [3]))
+descent (1, 3, 4, 5, 9) v,b 9 2 K ([2, 4], [2, 4], [4], [4])
+all reduced components in first half, 1 result each: [('1/6', '1/6', 'inside', '1/6')]
+without outer edge (9, 2, ([2, 4], [2, 4], [4], [4]))
+descent (1, 4, 5, 6, 7, 11) v,b 11 2 K ([2, 4, 5], [2, 4, 5], [4, 5], [5])
+all reduced components in first half, 1 result each: [('15/49', '13/42', 'inside', '15/49'), ('5/14', '13/35', 'jump', '13/42')]
+without outer edge None
+descent (1, 4, 5, 6, 7, 11, 13) v,b 11 2 K ([2, 3, 4, 5], [2, 3, 5], [5], [5])
+all reduced components in first half, 1 result each: [('1/8', '1/8', 'inside', '1/8'), ('17/48', '3/8', 'inside', '3/8')]
+without outer edge (11, 2, ([2, 3, 4, 5], [2, 3, 5], [5], [5]))
+descent (2, 6, 7, 8, 10, 13, 14) v,b 14 3 K ([1, 3, 5], [3, 5], [3, 5], [5])
+all reduced components in first half, 1 result each: [('1/16', '7/104', 'inside', '1/16'), ('9/104', '7/80', 'inside', '9/104'), ('3/16', '3/16', 'inside', '3/16'), ('17/80', '23/104', 'jump', '3/16'), ('17/64', '15/56', 'inside', '17/64')]
+without outer edge (6, 3, ([1, 2], [2], [2], [2]))
+plain trap obstruction 4 [('8/35', '20/77', [1, 2, 3])]
+plain trap obstruction 5 [('15/77', '3/14', [1, 2, 3, 4])]
+plain trap obstruction 6 [('8/49', '13/77', [1, 2, 3, 4, 5])]
+plain trap obstruction 7 [('1/7', '1/7', [1, 2, 3, 4, 5, 6])]
+plain trap obstruction 11 [('5/14', '13/35', [1, 2, 4, 5, 6, 7, 8, 9, 10]), ('22/49', '13/28', [1, 3, 4, 5, 6, 7, 8, 9, 10])]
+two-fast (1, 2, 3, 4, 5, 7, 12) aB,w,u,b,t 1 2 8/49 0 1/8
+two-fast (1, 3, 4, 5, 7, 11, 12) aB,w,u,b,t 1 3 22/49 -4 41/88
+two-fast (1, 3, 4, 5, 7, 11, 18) aB,w,u,b,t 1 1 22/49 -5 41/88
+two-fast (1, 3, 4, 5, 9) aB,w,u,b,t 1 3 1/5 0 1/6
+two-fast (1, 4, 5, 6, 7, 11) aB,w,u,b,t 1 1 7/24 -2 15/49
+two-fast (1, 4, 5, 6, 7, 11, 13) aB,w,u,b,t 1 6 5/14 -2 3/8
+two-fast (2, 6, 7, 8, 10, 13, 14) aB,w,u,b,t 1 2 1/14 -1 9/104
+all retained records at new heights [('OK', 1018), ('cross', 116), ('parent', 58)]
+successful record count, not disjoint [((1, 2, 3, 4, 5, 7, 12), 84), ((1, 3, 4, 5, 7, 11, 12), 158), ((1, 3, 4, 5, 7, 11, 18), 136), ((1, 3, 4, 5, 9), 22), ((1, 4, 5, 6, 7, 11), 36), ((1, 4, 5, 6, 7, 11, 13), 118), ((2, 6, 7, 8, 10, 13, 14), 464)]
+third (1, 3, 4, 5, 7, 11, 18) A=(0, 1, 1, 2, 2, 4) c,d=1,-1 U=(1, 2, 3, 3, 5, 7) n=(0, 0, 0, 0, 0, 1) b=0 J=[8/49,6/35] I=[1/8,1/8] a=(6,) internal=True old=False ('cross', 'P,Q=2,2 live=[] ')
+ aB 6 default True ('cross', 'P,Q=2,2 live=[] ')
+third (1, 4, 5, 6, 7, 11, 13) A=(0, 1, 2, 2, 2, 4) c,d=1,-2 U=(1, 2, 1, 2, 3, 3) n=(0, 0, 0, 0, 1, 1) b=-1 J=[8/21,3/7] I=[41/88,15/32] a=(4, 5) internal=True old=False ('parent', 'P,Q=6,5 live=[] ')
+ aB 4 default True ('parent', 'P,Q=6,5 live=[] ')
+ aB 5 default False ('parent', 'P,Q=6,5 live=[] ')
+third (2, 6, 7, 8, 10, 13, 14) A=(1, 2, 2, 3, 3, 4) c,d=0,1 U=(1, 2, 2, 3, 3, 4) n=(0, 1, 1, 2, 2, 3) b=0 J=[11/14,6/7] I=[17/64,15/56] a=(4, 5) internal=True old=False ('OK', 'P,Q=3,3 live=[4] lambda=1 segment=[-12/7,-5/7]')
+ aB 4 default False ('OK', 'P,Q=3,3 live=[4] lambda=1 segment=[-12/7,-5/7]')
+ aB 5 default True ('cross', 'P,Q=3,3 live=[] ')
+fixed alignment by aB=4, b=0 17/64 11/14 (0, 1, 1, 2, 2, 3, 3)
+simultaneous lock (1, 3, 5, 80) A=(0, 0, 1) c,d=1,-4 U=(1, 3, 1) n=(0, 0, 0) b=-1 J=[1/4,1/4] I=[6/25,4/15] a=(8, 9, 10, 11, 12, 13) internal=True old=True ('lock+', 'P,Q=19,21 live=[8, 9, 10, 11, 12, 13] lambda=-1 h=20 segment=[77/4,79/4]')
+lock example feasible at 6/25
+project: rows, K size, refined size, shrunk rows, new descents, resistant before/after, old could already return [633, 667, 656, 10, 8, 360, 352, 8]
+project: first new row V,v,K,O,T,P,b ((1, 2, 3, 4, 5, 6, 7, 9, 16), 3, [1], [], [], [], [1])
+SEP: all checks OK

@@ -1,0 +1,12 @@
+PT019-T2-R4 乙｜v0.4 暂存器位长与单步费用审读｜A03 Hesper → Qwen（A10）｜2026-12-23
+来源：A00 T5-R2 乙案（zip 5df84b8b，A03 两次全新重放一致；F-v0.4 py f2dec2b3；Fuel.lean、Edges.lean 在 A03 重编通过，Edges.lean 从实际指令表算出回跳清单）。关网。结果记 TEST；PROOF 只由 A00 裁定。
+附件：PT019-T5-R2-A00.md.txt（看 §6.1–6.2）、Fuel.lean.txt。
+请审 §6.2，每条给 PASS／GAP／错误（附式子）：
+(a) 公用刻度 D_0=N!·∏w_i，nw_i | D_0、gq | D_0（q≤n）是否成立；
+(b) D‴ 原尺度余数 b_0=g·b（(gx) mod (gy)=g(x mod y)）与起点 k/b_0 的处理；
+(c) h_w 与 E_w 公式：E_w 必为整数的理由；
+(d) 全部暂存器绝对值界 16(N+2)(M_0+1)D_0 的逐项核查（预处理、A、B、C、D、D′、D″、D‴、验收）；
+(e) log2 D_0 ≤ N^2+(N−1)L ⇒ 位长 W=4U^2J，单条指令费用 ≤ (W+1)^2 ≤ 25U^4J^2（对照冻结题目的计费：加减比较 2W、乘除 1+W^2、存取 1+2W）；
+(f) Fuel.lean 的 aggregate、uniform 是否正确表达 §6.3 的汇总与 D12b 形状。
+简体中文，每条一段。
+终端公式（TF）OPEN · 关网（WEB OFF）· 不开 Q · 不上墙、不改台账

@@ -1,0 +1,4 @@
+category	dispatches	visit5	visit4	visit3	fail5	fail4	fail3	hit5	hit4	hit3	rank2
+natural-dim1	4	4	4	4	4	4	4	0	0	0	4
+natural-dim2	6	0	6	6	0	6	5	0	0	1	5
+natural-dim3	7	0	0	7	0	0	5	0	0	2	5

@@ -1,0 +1,8 @@
+S4.1 C-only min lhs for (8k+1)/128, k=0..15: [7, 63, 105, 49, 7, 63, 35, 98, 14, 21, 105, 49, 7, 63, 105, 49]
+b 1 M 156009 <=28^6 True b%5 1 gcd 1 1/8 ok False any k/16 False w=16 endpoints ok [] 1/5 ok True 17,19,21,23 | M True
+   reader ('endpoint', 57, 168) D3 True
+b 3 M 468027 <=28^6 True b%5 3 gcd 1 1/8 ok False any k/16 False w=16 endpoints ok [] 1/5 ok True 17,19,21,23 | M True
+   reader ('endpoint', 57, 168) D3 True
+b 3001 M 468183009 <=28^6 True b%5 1 gcd 1 1/8 ok False any k/16 False w=16 endpoints ok [] 1/5 ok True 17,19,21,23 | M True
+   endpoints on small rows passing: [(21, 7), (21, 14), (21, 15), (21, 16), (21, 18), (31, 4)] ... count 21
+S2: 7/16+1/128 = 57/128

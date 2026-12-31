@@ -1,0 +1,1 @@
+R60 FINAL c8b826be…: SUMS 8/8, replay x2 SAME; COUNTEREXAMPLE ruled; k±1∈G_b line added ([b(k±1)]≥b−[bk]≥b−H_b>H_b); 4763 records (N=12 2040 + N=13 2723) 0 failures, matches A03 independent counts. TF-N OPEN.

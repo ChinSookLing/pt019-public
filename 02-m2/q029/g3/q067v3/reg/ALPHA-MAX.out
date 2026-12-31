@@ -1,0 +1,1 @@
+inputs=10560 alpha-try histogram={1: 3360, 2: 2844, 3: 1989, 4: 1114, 5: 722, 6: 387, 7: 119, 8: 25} max=8 at (10, 11, 25, 40) -> (branch,d,a,strict,qs)=('m3', 125, 71, False, [85, 31, 25, 90]); code bound 2x5=10; RESULT TEST

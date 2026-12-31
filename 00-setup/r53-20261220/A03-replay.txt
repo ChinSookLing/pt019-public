@@ -1,0 +1,43 @@
+R53-E.md: OK
+README.md: OK
+SOURCES.tsv: OK
+audit53.out: OK
+audit53.py: OK
+ref/DIRECTED.md: OK
+ref/H3-RULING.md: OK
+ref/H3.md: OK
+ref/MAIN-A-RULING.md: OK
+ref/PT019-M6-R29-DEFS-v1.md: OK
+ref/R36-RULING.md: OK
+ref/R47-FULL-RANK.md: OK
+ref/R47-RULING.md: OK
+ref/R48-JOINT-RULING.md: OK
+ref/R48-OPUS.md: OK
+ref/R48-RULING.md: OK
+ref/R49-RULING.md: OK
+ref/R50-E.md: OK
+ref/R50-RULING.md: OK
+ref/R51-E-REVISED.md: OK
+ref/R51-RULING.md: OK
+ref/R52-E-REVISED.md: OK
+ref/R52-RULING.md: OK
+ref/R52-STOPLOSS.md: OK
+ref/S-RULING.md: OK
+ref/c16n.py: OK
+ref/v19a-extract.txt: OK
+ref/v19a-signatures.txt: OK
+replay.sh: OK
+synthesis.py: OK
+TEST  sources, DEFS v1 and C16N unchanged
+R49 simultaneous boundary excluded 2503/16128 beta 185/1344 R7 199/2304
+R49 old lap, narrow face lost [(1, 7, 1, 1, 2)]
+witness 7 u - s 1/7 t 1/8 D10 ([1, 2, 3, 4, 5, 7, 4], [0, 8, 16, 24, 16, 0, 24])
+old D(7) holds. QUICK False nodes 32
+old D(7) holds. QUICK True nodes 32
+witness 1 u 24611/225792 s 2/21 t 1/8 D10 ([1, 2, 3, 4, 5, 7, 4], [0, 8, 16, 24, 16, 0, 24])
+witness 1 u 201181/225792 s 43/49 t 7/8 D10 ([7, 6, 5, 4, 3, 1, 4], [0, 8, 16, 24, 16, 0, 24])
+old joint lap, speed 1 D violation and G False
+old joint lap, speed 4 D violation and G True
+witness 4 u 1409/3000 s 9/20 t 11/25 D10 ([11, 8, 19, 5], [30, 15, 5, 0])
+witness 4 u - s 9/20 t 11/25 D10 ([11, 8, 19, 5], [30, 15, 5, 0])
+TEST  arithmetic and exact box regressions OK. Neither global outcome asserted.

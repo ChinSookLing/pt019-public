@@ -1,0 +1,20 @@
+PT019-SWEEP-JUMP-A00.md: OK
+check.py: OK
+lean/Jump.lean: OK
+lean/axioms.txt: OK
+replay-lean.sh: OK
+replay.sh: OK
+test.out: OK
+Lean (version 4.16.0, x86_64-unknown-linux-gnu, commit 128a1e6b0a82, Release)
+'Jump.radius' depends on axioms: [propext, Quot.sound]
+'Jump.weakRadius' depends on axioms: [propext, Quot.sound]
+'Jump.wrap' depends on axioms: [propext, Quot.sound]
+'Jump.three' depends on axioms: [propext, Quot.sound]
+'Jump.edge' depends on axioms: [propext, Quot.sound]
+'Jump.label' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Jump.disjoint' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Jump.charge' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Jump.middle' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Jump.tail' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Jump.mix' depends on axioms: [propext, Quot.sound]
+Lean local TEST OK x2

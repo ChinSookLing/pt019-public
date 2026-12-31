@@ -1,0 +1,34 @@
+== A dir 5 per-site C_ok (a/dir5_cok.txt)
+== SUMMARY calls 30 | full receipts 30/30 | cert same as Q218 h1 30/30 | table-exit row (u, A, x, a, D) same as Q218 h1 30/30
+   total C_ok d4cl7.py:32 30
+   total C_ok dispatch7.py:55 30
+   total C_ok lr7bind6.py:37 30
+   total C_ok lr7ip.py:330 30
+   total C_ok threefcl7.py:57 30
+   total box cmp lr7ip.py:196 inP 74394
+   total box cmp lr7ip.py:203 d=1 zero row 6
+   total box cmp lr7ip.py:325 final box 360
+   total box lr7ip.py:196 inP 9195
+   total box lr7ip.py:203 d=1 zero row 3
+   total box lr7ip.py:325 final box 30
+   total cong lr7ip.py:159 lambda_basis closure 37
+   total cong lr7ip.py:325 congruence 30
+   total cong ops lr7ip.py:159 lambda_basis closure eq 259
+   total cong ops lr7ip.py:159 lambda_basis closure mod 37
+   total cong ops lr7ip.py:325 congruence eq 180
+   total cong ops lr7ip.py:325 congruence mod 180
+   total cong ops lr7ip.py:325 congruence mul 180
+   total cong ops lr7ip.py:325 congruence sub 180
+   total family_prep 0
+   total lr7 solve calls 30
+   total minsafe dispatch7.py:56 30
+== B runtime-reconciliation jobs: deterministic counts
+edge      v6 counts {'lr7bind6.lr7_read': 1852, 'lr7ip.solve': 1852, 'lr7ip.solve status OK': 1852} exit None | table-exit calls 1852 distinct u 1852 (calls sharing an earlier identical u 0, max repeats of one u 1) distinct (A,x,u) 1852 distinct A 97 | certs distinct (a,D) 1671 | vs archived v6 run (q218/runs/h1/r): .out same, .log same, .tsv same, .stats same, .r7.tsv same, .fam.tsv same
+edge      v5 counts {'plane7.family_prep': 1852, 'plane7.r7_read': 1852} exit None | table-exit calls 1852 distinct u 1852 (calls sharing an earlier identical u 0, max repeats of one u 1) distinct (A,x,u) 1852 distinct A 97 | certs distinct (a,D) 1537 | vs archived v5 run (q211/reg/run1): .out same, .log same, .tsv same, .stats same, .r7.tsv same, .fam.tsv same
+replay45  v6 counts {'lr7bind6.lr7_read': 19, 'lr7ip.solve': 19, 'lr7ip.solve status OK': 19} exit None | table-exit calls 19 distinct u 19 (calls sharing an earlier identical u 0, max repeats of one u 1) distinct (A,x,u) 19 distinct A 19 | certs distinct (a,D) 19 | vs archived v6 run (q218/runs/h1/r): .out same, .log same, .tsv same, .stats same, .r7.tsv same, .fam.tsv same
+replay45  v5 counts {'plane7.family_prep': 19, 'plane7.r7_read': 19} exit None | table-exit calls 19 distinct u 19 (calls sharing an earlier identical u 0, max repeats of one u 1) distinct (A,x,u) 19 distinct A 19 | certs distinct (a,D) 19 | vs archived v5 run (q211/reg/run1): .out same, .log same, .tsv same, .stats same, .r7.tsv same, .fam.tsv same
+xs0_55    v6 counts {'lr7bind6.lr7_read': 1, 'lr7ip.solve': 1, 'lr7ip.solve status OK': 1} exit None
+xs0_60    v6 counts {'lr7bind6.lr7_read': 1, 'lr7ip.solve': 1, 'lr7ip.solve status OK': 1} exit None
+xs0_100   v6 counts {'lr7bind6.lr7_read': 1, 'lr7ip.solve': 1, 'lr7ip.solve status OK': 1} exit None
+edge      table-exit (u, A, x) sequence v6 == v5: True (1852 / 1852 calls)
+replay45  table-exit (u, A, x) sequence v6 == v5: True (19 / 19 calls)

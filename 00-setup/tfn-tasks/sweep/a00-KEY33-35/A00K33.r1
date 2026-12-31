@@ -1,0 +1,7 @@
+'A00K33.window' depends on axioms: [propext, Quot.sound]
+'A00K33.cycle' depends on axioms: [propext, Classical.choice, Quot.sound]
+'A00K33.four_obstruction' depends on axioms: [propext, Quot.sound]
+'A00K33.four_eight' depends on axioms: [propext, Quot.sound]
+'A00K33.deletions' does not depend on any axioms
+'A00K33.eight_full' does not depend on any axioms
+'A00K33.kimi' does not depend on any axioms

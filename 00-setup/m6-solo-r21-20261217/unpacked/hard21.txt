@@ -1,0 +1,22 @@
+N K 5 500 lower 42 actual 52 first 293/1250
+N K 5 5000 lower 417 actual 502 first 1459/6250
+N K 5 50000 lower 4167 actual 5002 first 3646/15625
+N K 6 600 lower 43 actual 58 first 685/3594
+N K 6 6000 lower 428 actual 574 first 6859/35994
+N K 6 60000 lower 4286 actual 5718 first 68575/359994
+N K 9 900 lower 16 actual 21 first 937/8100
+N K 9 9000 lower 161 actual 181 first 373/3240
+N K 9 90000 lower 1607 actual 1791 first 93223/810000
+N K 12 1200 lower 12 actual 16 first 1225/14388
+N K 12 12000 lower 122 actual 149 first 12253/143988
+N K 12 120000 lower 1224 actual 1430 first 122449/1439988
+walk comparisons 150
+N 5 K bits 4099 step lower bits 4095 slabs 1
+N 6 K bits 4099 step lower bits 4095 slabs 1
+N 7 K bits 4099 step lower bits 4094 slabs 1
+N 8 K bits 4100 step lower bits 4094 slabs 1
+N 21 K bits 4101 step lower bits 4092 slabs 1
+N 40 K bits 4102 step lower bits 4091 slabs 1
+N 101 K bits 4103 step lower bits 4090 slabs 1
+N 200 K bits 4104 step lower bits 4089 slabs 1
+closed vs order 174

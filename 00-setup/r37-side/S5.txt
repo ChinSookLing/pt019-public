@@ -1,0 +1,15 @@
+PT019 · R37 旁线卡 S5｜Lean 4：模 p 相位引理（G1）形式化草稿 · Qwen（A03 Hesper，Tuzi 批准）
+请写一份 Lean 4 + Mathlib 文件（我方 Lean 4.16、Mathlib 2025 版；必须窄导入，不可 import Mathlib 整库），无 sorry、无自订 axiom。
+
+要证的引理（G1，整数版，避免实数）：
+设 p : ℕ，p ≥ 2；n r : ℕ；A : Fin r → Fin n → ℤ；v : Fin n → ℤ。
+假设 hA : ∀ i, (∑ j, A i j * v j) % p = 0，hv : ∀ j, v j % p ≠ 0。
+令 w j := v j % p（取值 0..p−1，Int.emod）。
+结论：
+ (1) ∀ j, 1 ≤ w j ∧ w j ≤ p − 1；
+ (2) ∀ i, (p:ℤ) ∣ ∑ j, A i j * w j。
+（解释：x_j = w_j/p 便满足 Ax∈ℤʳ 且每个 x_j 到最近整数距离 ≥ 1/p；请只证上面整数版两条。）
+
+建议窄导入：Mathlib.Algebra.BigOperators.Fin、Mathlib.Data.Int.GCD 或 Mathlib.Data.Int.ModEq、Mathlib.Algebra.Order.Group.Int 等，自行选最少的。
+交付：完整 .lean 文件文本（一段代码块）、用到的引理名列表、可能的编译风险点。不需要解释数学。
+终端公式（TF）OPEN · 关网（WEB OFF）· 不上墙、不改台账

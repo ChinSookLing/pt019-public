@@ -1,0 +1,1 @@
+Sol BS-GLOBAL round1 (spectral/Toeplitz trace) and round2 (C-LIFT lattice box cover, SOL-GEO-01) received via Puck 09:14.

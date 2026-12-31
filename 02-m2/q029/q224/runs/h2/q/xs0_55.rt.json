@@ -1,0 +1,26 @@
+{
+ "args": [
+  "D",
+  "xs0chain",
+  "55"
+ ],
+ "cfg": "v6+fp1",
+ "cpus": 2,
+ "loadavg_after": [
+  1.0576171875,
+  1.0439453125,
+  0.96826171875
+ ],
+ "loadavg_before": [
+  1.06298828125,
+  1.044921875,
+  0.9677734375
+ ],
+ "python": "3.12.16",
+ "ru_maxrss_kib": 22424,
+ "ru_stime_s": 0.012,
+ "ru_utime_s": 0.349,
+ "script": "q218/test218.py",
+ "wall_s_script": 0.198,
+ "wall_s_total": 0.355
+}

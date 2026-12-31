@@ -1,0 +1,42 @@
+input, PB, misses: 152 145 7
+two-tail crosscheck 97 [((False, False), 13), ((False, True), 1), ((True, False), 9), ((True, True), 74)]
+unbounded 2 (1, 2, 3, 4, 5) 15/28 node counts (1, 13, 15) misses [(7, 12)]
+unbounded 2 (1, 3, 4) 4/5 node counts (1, 11, 8) misses [(5, 9)]
+unbounded 2 (1, 3, 4, 5, 7) 15/28 node counts (1, 27, 49) misses [(11, 12), (11, 18)]
+unbounded 2 (1, 4, 5, 6) 13/21 node counts (1, 18, 13) misses [(7, 11)]
+unbounded 2 (1, 4, 5, 6, 7) 15/28 node counts (1, 27, 27) misses [(11, 13)]
+unbounded 2 (2, 6, 7, 8, 10) 15/28 node counts (1, 19, 24) misses [(13, 14)]
+unbounded 3 (1, 2, 3, 4) 19/14 node counts (1, 14, 26, 15) misses [(5, 7, 12)]
+special cut w<45 (1, 3)
+unbounded 3 (1, 3) None node counts (1, 41, 315, 9) misses [(4, 5, 9)]
+unbounded 3 (1, 3, 4, 5) 19/14 node counts (1, 32, 124, 63) misses [(7, 11, 12), (7, 11, 18)]
+unbounded 3 (1, 4, 5) 11/7 node counts (1, 15, 57, 16) misses [(6, 7, 11)]
+unbounded 3 (1, 4, 5, 6) 19/14 node counts (1, 31, 126, 31) misses [(7, 11, 13)]
+unbounded 3 (2, 6, 7, 8) 19/14 node counts (1, 24, 57, 25) misses [(10, 13, 14)]
+ray (1, 2, 3, 4, 5) 5 finite part 6 8 misses []
+V (1, 2, 3, 4, 5, 7, 12) tail 2 guards (7,) None cert (0, 0, 0, 0, 0) (0, 1) 2 8/49 1/8 0
+V (1, 2, 3, 4, 5, 7, 12) tail 3 guards (7,) (1, 7) cert (0, 0, 0, 0) (0, 0, 1) 1 1/7 1/8 0
+ray (1, 3, 4, 5, 7) 1 finite part 8 29 misses []
+V (1, 3, 4, 5, 7, 11, 12) tail 2 guards (6,) (6, 8) cert (0, 1, 1, 2, 3) (0, 0) 3 22/49 41/88 -4
+V (1, 3, 4, 5, 7, 11, 12) tail 3 guards (7,) (1, 7, 8) cert (0, 0, 0, 0) (0, 1, 1) 3 8/49 1/8 0
+ray (1, 3, 4, 5, 7) 7 finite part 8 17 misses []
+V (1, 3, 4, 5, 7, 11, 18) tail 2 guards (6,) (6, 8) cert (0, 1, 1, 2, 3) (0, 3) 1 22/49 41/88 -5
+V (1, 3, 4, 5, 7, 11, 18) tail 3 guards (7,) (1, 7, 8) cert (0, 0, 0, 0) (0, 1, 2) 3 8/49 1/8 0
+ray (1, 3, 4) 4 finite part 5 8 misses []
+V (1, 3, 4, 5, 9) tail 2 guards None (2, 5) cert (0, 0, 0) (0, 1) 3 1/5 1/6 0
+V (1, 3, 4, 5, 9) tail 3 guards (2, 5) (1, 2, 5) cert (0, 0) (0, 0, 1) 1 1/5 1/6 0
+ray (1, 4, 5, 6) 4 finite part 7 12 misses []
+V (1, 4, 5, 6, 7, 11) tail 2 guards None None cert (0, 1, 1, 1) (0, 1) 1 7/24 15/49 -2
+remaining [(Fraction(13, 36), Fraction(11, 30)), (Fraction(13, 30), Fraction(11, 24))] [(Fraction(1, 7), Fraction(1, 7)), (Fraction(5, 14), Fraction(13, 35)), (Fraction(3, 7), Fraction(13, 28))]
+V (1, 4, 5, 6, 7, 11) tail 3 guards (2, 6) (2, 6, 7) cert (0, 1, 1) (0, 1, 2) 5 13/36 15/49 0
+remaining [(Fraction(1, 6), Fraction(1, 6)), (Fraction(13, 30), Fraction(11, 24))] [(Fraction(1, 7), Fraction(6, 35)), (Fraction(3, 7), Fraction(13, 28))]
+ray (1, 4, 5, 6, 7) 2 finite part 8 14 misses []
+V (1, 4, 5, 6, 7, 11, 13) tail 2 guards None None cert (0, 1, 1, 2, 2) (0, 0) 6 5/14 3/8 -2
+V (1, 4, 5, 6, 7, 11, 13) tail 3 guards None (2, 3, 7) cert (0, 0, 0, 0) (0, 1, 1) 4 1/7 1/8 0
+ray (2, 6, 7, 8, 10) 1 finite part 11 13 misses []
+V (2, 6, 7, 8, 10, 13, 14) tail 2 guards None None cert (0, 0, 0, 0, 0) (0, 0) 2 1/14 1/16 0
+V (2, 6, 7, 8, 10, 13, 14) tail 3 guards (3, 5) (3, 4, 5) cert (0, 0, 0, 0) (0, 0, 0) 2 1/14 1/16 0
+extra beta cover (2, 7)
+accelerated 212 70/9917 1/212 minima 1/211 1/212
+accelerated 422 420/118301 1/422 minima 1/421 1/422
+TAIL TEST

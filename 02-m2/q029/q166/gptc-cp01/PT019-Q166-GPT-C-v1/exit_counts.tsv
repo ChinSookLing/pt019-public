@@ -1,0 +1,11 @@
+exit	hkz	lll	shortest_coeff	SVP visit nodes	kernel	affine_integer	bezout	egcd	image_basis	centre_grid	grid candidates	grid column visits	dual	time_at	nearest	lift_projection	closed_integer_check	plane_time HANDOFF
+finite	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	6	0
+rank4	4	4	3	476	4	4	8	38	0	0	0	0	1	1	1	1	6	0
+rank3-Z14	7	7	5	555	6	7	13	60	1	0	0	0	1	1	1	1	6	0
+middle-babai	4	5	3	476	4	5	9	47	1	0	0	0	1	1	1	1	6	0
+rank3	7	7	5	555	6	7	13	60	1	0	0	0	1	1	1	1	6	0
+rank2	9	10	6	568	8	9	17	81	2	1	6083	30415	1	1	1	1	6	0
+rank1	9	11	6	568	9	10	20	102	3	3	10982	54910	1	1	1	1	6	0
+plane-middle-prefix	4	6	3	476	4	5	9	47	1	0	0	0	1	0	0	1	0	1
+plane-low-prefix	9	11	6	568	9	10	20	102	2	3	10982	54910	0	0	0	0	0	1
+CL7-W6-outer	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	1	0

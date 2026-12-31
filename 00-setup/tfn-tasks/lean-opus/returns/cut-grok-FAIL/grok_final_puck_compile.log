@@ -1,0 +1,41 @@
+Puck A08 independent compile of Grok final PT019-LEAN-CUT-Grok-final.zip
+sha256 7df01baaafb0b573e4314cb83b68650452e522d82f6a158b4f727c30c7422f47
+Lean 4.16.0 + Mathlib a6276f4c, checked 2026-12-26 00:54:12 +0800
+=== original SieveCut.lean ===
+SieveCut.lean:1:0: error: object file '/workspace/lean/pt-check-v416/.lake/packages/mathlib/.lake/build/lib/Mathlib/Algebra/BigOperators/Basic.olean' of module Mathlib.Algebra.BigOperators.Basic does not exist
+exit=1
+=== diagnostic copy with missing import Mathlib.Algebra.BigOperators.Basic commented out (source otherwise unchanged) ===
+SieveCut_diag.lean:27:28: error: type mismatch
+  hyx
+has type
+  |y - x - ↑(round (y - x))| < Δ : Prop
+but is expected to have type
+  |x - y| < Δ : Prop
+SieveCut_diag.lean:52:33: error: type mismatch
+  ↑(w i)
+has type
+  ℚ : Type
+but is expected to have type
+  ℤ : Type
+SieveCut_diag.lean:75:2: error: linarith failed to find a contradiction
+case a
+d a : ℕ
+ha : 1 ≤ a
+had : a < d
+f : ℕ
+hf : f = d - a
+w : Fin d → ℤ
+hw_pos : ∀ (i : Fin d), 0 < w i
+hw_strict : StrictMono w
+H : Fin f → ℕ
+B : Matrix (Fin f) (Fin d) ℤ
+hB_row : ∀ (k : Fin f) (j : Fin d), |B k j| ≤ ↑(H k)
+hB_mul : (B *ᵥ fun i => sorry) = 0
+B2 : Matrix (Fin f) (Fin f) ℤ
+hB2 : IsUnit B2.det
+hpos : 0 < ↑(w ⟨a, ⋯⟩)
+a✝ : ↑(w ⟨d - 1, ⋯⟩) / ↑(w ⟨a, ⋯⟩) > ↑a * ↑f ^ (↑f / 2) * ∏ k : Fin f, ↑(H k)
+⊢ False failed
+'SieveCut.L_tri' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+'SieveCut.L_cut' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+diag_exit=1

@@ -1,0 +1,4 @@
+ordinal	source	python	bytecode	status
+272	g2cl7.py:60	3.13.5	LOAD_CONST -1	no dynamic negation at this source site
+284	g2cl7.py:64	3.13.5	LOAD_CONST -1	no dynamic negation at this source site
+286	g2cl7.py:64	3.13.5	LOAD_CONST -1	no dynamic negation at this source site

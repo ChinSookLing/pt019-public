@@ -1,0 +1,37 @@
+N 29 r 7 T 785 H1 3721 rank 27 exceptional height 28
+blocked +/- 1.. 3 first +/- 5 safe labels 16 of 29
+t 4581/127484 min 1/14
+t 4525/127484 min 1/14
+N 37 r 9 T 1297 H1 6370 rank 35 exceptional height 32
+blocked +/- 1.. 4 first +/- 5 safe labels 22 of 37
+t 48169/1727604 min 1/18
+t 47809/1727604 min 1/18
+N 53 r 13 T 2705 H1 13805 rank 51 exceptional height 32
+blocked +/- 1.. 6 first +/- 7 safe labels 32 of 53
+t 143729/7454980 min 1/26
+t 143001/7454980 min 1/26
+N 101 r 25 T 10001 H1 57444 rank 99 exceptional height 36
+blocked +/- 1.. 12 first +/- 13 safe labels 62 of 101
+t 1011401/101010100 min 1/50
+t 1008801/101010100 min 1/50
+hidden labels [58, 45, 90, 44, 37, 28, 16, 80, 75, 33, 50, 101, 99, 49, 66, 24, 19, 83, 71, 62, 55, 9, 54, 41]
+B 102010200 left 98019801 C exceptions 29293029 30302930
+low grid witness 12/103
+N 197 r 49 T 38417 H1 246736 rank 195 exceptional height 40
+blocked +/- 1.. 24 first +/- 25 safe labels 122 of 197
+t 7573049/1483357204 min 1/98
+t 7563249/1483357204 min 1/98
+HARD 101 T 16864679441646313231973288339742070371619719139257861711442351095861700903033869503349600000
+rows 100 C 74 left 1 right 24 odd 16
+rank 99 link 50000 H1,H41,H42,H50,H65,H99 57444 800 768 556 300 6
+cost/T < 1 /10 safe labels 62 out of 101
+first safe +/-13, all +/-1..12 blocked. B divisible by 2..202.
+sign 13 min 1/50
+sign -13 min 1/50
+kernel comparisons 90
+open-arc comparisons 72
+scales N 12 row phase 1/991 checked 2 exceptional 1
+scales N 20 row phase 2/5 checked 3 exceptional 0
+scales N 29 row phase 102/1019 checked 8 exceptional 0
+scales N 101 row phase 1/997 checked 26 exceptional 0
+TEST OK

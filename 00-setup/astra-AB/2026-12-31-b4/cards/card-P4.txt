@@ -1,0 +1,503 @@
+审稿卡 RV-AB349-P4（非作者审稿）｜A03 Hesper｜2026-12-31 +08
+来源：Astra（A00）把第 301–349 场合并成一条"分流线"（merged pack PT019-AB301-349-Hesper.zip，sha256 f40a605d…，与作者 SHA256 一致）。Hesper 已核：SHA256SUMS 全过；replay_sources 两次一致；test_route 两次与 audit/router 一致；Records 重生成一致；check_lean.py 在 Lean 4.16.0 全部 PASS（只用标准公理 propext/Classical.choice/Quot.sound，无 sorry）。本卡要审的是这条线本身与它的 Lean 边界。作者原文为繁体，照录不改。
+
+约定：陪伴＝‖vt‖<1/N（严格）；‖vt‖=1/N 算安全（孤独）。D3 验收：0<a<D，r=a·v mod D，N·min(r,D−r)≥D（等号通过）。
+
+Hesper 的读法（请核对，不要照抄）：
+· Lean 中 `decision` 的结论是二择一：(run 返回某 t 且 t 通过 D3) ∨ (run=none 且不存在任何通过 D3 的有理时刻)。`complete` 的前提是"已经存在一个 D3 解"。因此 Lean 证明的是：对任意合法输入，这个程序是一个正确的判定器（找到就给证书；找不到就等价于没有有理解），并且只需检查 Σv 个左端点 (Nk+1)/(Nv)。它没有证明 NO 分支对合法输入永不出现——那正是 TF-N／孤独跑者猜想本身。
+· 实数→有理的桥（若有实数解则有有理端点解）只在纸面，未在 Lean 中形式化。
+· R1–R4 只是优先候选，命不中不证明任何事；真正保证终止的是 R5 扫描。
+
+审稿要求（请简洁；不要写或运行任何暴力搜索程序；关网）：
+1. `decision`／`complete`／`none_iff_no_D3`／`endpoint`／`exit_count` 的陈述是否与作者说明及 Hesper 读法一致？有没有被说成比实际更强？
+2. 是否存在任何合法输入（N≥2、N−1 个非零整数）使 router 返回 NO？若你认为不存在，那等于孤独跑者猜想（WHY）本身——请明确说出这一点，不要把"测试 637 张都 YES"当证明。若你能指出 R5 的程序／证书逻辑在合法域可能误报 NO 或误报 YES（例如取等、端点相触、gcd 标准化、镜射、负速度），写出来。
+3. R5 的步数界"最多 Σ_{w∈U} w 个不同出场再加最终查验"是否正确？每一步的右端 y=(Nk+1)/(Nw) 是否严格递增、互不重复？在半圈 [0,1/2] 内每个 w 实际只有约 w/2+1 个出场，界是否偏松但正确？大速度时这只是数值界，不是位元复杂度——是否同意？
+4. R1–R4 各自的候选公式（R1 的 1/q；R2 的 (2N+1)/(4NM)；R3 的 c、e、c±1/(2Nq)；R4 的 (x+j)/p）只当候选，是否每个候选都经 D3 逐行验收后才报 YES？有无"未验收即宣布"的地方？
+5. "公式"核查：Tuzi 的理解是"给出一个公式、准确告诉何时、Lean 已证明公式永远成立"。请就本线判断哪一部分属实（给时刻＋证书、Lean 已证判定正确）、哪一部分不属实（未证每次都 YES）。
+6. 绕圈检查：若有人宣称"R5 永远找到安全时刻"，其证明是否就等于 WHY？
+7. G1（含 ±1 速度）：本线对 G1 有无任何特别保证？
+最后五行：(1) 绕圈检查结论；(2) G1 相关结论；(3) "公式"核查结论；(4) 值得单独送 Lean 的命题（如实数桥）；(5) 总计 TEST x / GAP y / COUNTEREXAMPLE z / IDEA w。
+
+—— 作者说明 PT019-AB301-349-Distribution.md（全文）——
+# PT-019｜第 301–349 場合併分流線
+
+2026-12-31　Tuzi 交 A03 Hesper 複核用　｜　A00 Astra 作者測試（TEST）  
+WHY OPEN ｜ TF-N OPEN ｜ D12a OPEN ｜ WEB OFF ｜ 不開 Q ｜ 不上牆 ｜ 不改台帳
+
+**結論**　原始 7 批、49 場研究稿合併為一條可執行的優先分流線。13 張具名合法舊表有 11 張在前四站首次通過，2 張由終端補回。第 349 場的 10 組不同大數參數全部在第二站直接命中。七批稿件是場次研究記錄，沒有將它們冒充逐字對話。這次是作者重跑，未送出或代簽。
+
+**Lean 的界線**　任意合法整數輸入和任意有限候選前綴，參考程式有且僅有兩種結果。交出通過 D3 的時刻，或證明沒有通過 D3 的有理時刻。要完成正向全稱存在性，仍須對全部合法輸入排除後者。程式能作判定，未證每次都回傳 YES。Tuzi 聲明的最後一句是條件句。
+
+## 一條線，第一個驗過的答案就停
+
+輸入 N 與 N−1 個非零整數相對速度。五條水平跑道示例中的絕對速度為 5、7、9、11、13，以 Tuzi 的 5 為基準，輸入 2、4、6、8。已是相對速度的資料不用再次相減。
+
+| 順序 | 根據輸入特徵做甚麼 | 主要出處 | 13 張舊表首次命中 | 還要往下走 |
+|---|---|---|---:|---:|
+| R1 | 由大到小找無任何行為其倍數的分母 q，驗 1/q | 336、344 | 3 | 10 |
+| R2 | 最小速度 M 大於 N 且表中有 2NM，驗 (2N+1)/(4NM) | 349 的例點 | 0 | 10 |
+| R3 | 檢查缺席速度的專屬閉段、鏡側點及第一次有效退出 | 332、335、337、343 | 8 | 2 |
+| R4 | 依整除性分組，在選中的基準段同查若干格 | 308、309、313 | 0 | 2 |
+| R5 | 從 0 起按實際開區間逐次跳到最遠退出點，精確檢查半圈 | 316、322、344、345 的區間觀念，本次整合 | 2 | 0 |
+
+這個優先序由 Astra 為重跑選定，沒有聲稱為最優。R2 在 10 組大數參數都是首次命中。另加的 R4 驗收例 N=4、V=(1,11,12) 得 19/48。沒有把補充例、額外同伴的控制例或重複重跑計入 13 張。
+
+先取原輸入絕對值最大公因數 g，令 U 為所有 |v|/g 的相異值，保留原 N。標準化時間 z 對應原時間 t=z/g。因標準化後仍是整數速度，週期 1 與鏡射足以保留全部存在性。候選折到半圈，重複者只驗一次。所有 YES 必須回到原始順序及正負號逐行核對。對 0<a<D，令 r=(av mod D)，要求
+
+$$
+N\min(r,D-r)-D\ge0.
+$$
+
+等於零即通過。各證書 D3 四欄依序為原速度、r、較短餘數、上述差額。第一次命中（FirstValid）按公式優先順序。時間順序的最早值可另跑 --terminal-only。V8 首次命中 33/160，獨立求得最早為 9/128，兩者均已驗算。
+
+### 兩個挑選步驟
+
+R3 對每個缺席的 $q\le N$ 取最小的 $s>N-q$ 使 $(q,s)=1$，取 $0\le a<q$ 使 $as=-1\bmod q$。$q=1$ 取 $a=0$。寫 $c=a/q$，右端 $e=c+(N-q)/(Nqs)$。若 $2q>N$，試 $c,e$。否則試 $c\pm1/(2Nq)$ 和 $e$。從右側閉段的左端看當時所有在場者，若他們中最晚的退出點不超過 $e$，再試該點。只取候選，不以局部判準定案。第 343 場的兩張反例都保留到 R5。
+
+R4 只取滿足 $2p\le N$ 的 $p=2,3$。對 $p$ 倍速除以 $p$ 作 A，其餘作 B。取最大 $2\le r\le N$ 使 A 沒有 r 的倍數，若不存在就跳過這個 p。在 $x=1/r$ 的同一個整數圈內，A 每行限制在 $[(k+1/N)/v,(k+1-1/N)/v]$，B 限在 $[k/v,(k+1)/v]$，其中 $k=\lfloor v/r\rfloor$。先取所有行的交集。對每個 $0\le j<p$，B 中若 $p\mid k+vj$，再要求 $x\ge(k+p/N)/v$。若 $p\mid k+1+vj$，要求 $x\le(k+1-p/N)/v$。取交集內的最左端，試 $(x+j)/p$。這是第 309 場的單格取樣，沒有假設一格足以代表全表。
+
+### 完整終端及證書
+
+R5 位於其他候選全部失手之後。由 $x=0$ 開始，求所有滿足 $|wx-k|<1/N$ 的 $w\in U$ 和整數 k。若無人，x 就是安全時刻。否則選擇其中最大的右端
+
+$$
+y=\frac{Nk+1}{Nw}.
+$$
+
+該同伴保證整段 $[x,y)$ 都不安全。嚴格有 $y>x$。下一步重驗 y，絕不略過取等。僅當 $y>1/2$ 才能斷定覆蓋。每一步用掉一個不能再用的右端，最多 $\sum_{w\in U} w$ 個不同出場，再加最終查驗。這是有限的數值界，大速度時可能耗時，不提供 D12a 要求的位元複雜度保證。程式中斷及無效輸入一律不能報 NO。
+
+若報 NO，每項鏈證書為 (w,k)。獨立核對器從 0 開始逐次驗當前點嚴格在該開區間內，重算右端，最後必須嚴格超過半圈。鏡射、週期及最大公因數接回原表。僅在多一位同伴的控制域實測到 NO。若在合法域出現 NO，先獨立核對全部輸入及證書，交回複審。
+
+## Lean 4.16.0 核對範圍
+
+原稿 301 的 simp_all 遇遞迴限制，改用分情況後的 contradiction。308 的兩個歸納分支多給了一個索引名，已更正。兩者只改證明腳本，見 lean/ 與 audit/lean/*.patch。其餘五份原樣通過。舊批次沒有因此升級為整份研究稿已形式化。
+
+lean/Distribution.lean 是獨立的整數參考實作。先查任意有限候選串，失手後枚舉原絕對速度的全部退出點 $((Nk+1),Nv)$，$0\le k<v$。exit_count 證明串長為原絕對速度和。Python 使用跳步加速，兩者只需在是否存在答案上一致，選中的時刻可以不同。未形式驗證 Python 或它與 Lean 的逐步等價。
+
+| Lean 名稱 | 已證內容 |
+|---|---|
+| exactRow、row_band | D3 與整數閉段判準的連接，保留等號 |
+| sound | 任何回傳值通過驗收 |
+| endpoint | 有共同閉段切分條件 Fits 時，其中一個左端可通過全表 |
+| none_iff_no_cut、none_iff_no_D3 | 回傳 none 等價於沒有相容切分，也等價於不存在 D3 有理解 |
+| decision | 量化所有 N 及 N−1 個非零有號整數和任意有限前綴，得到上述二擇一 |
+| complete | 已有 D3 有理解時，一定能交出一個合格解 |
+
+**實數橋樑的紙面說明**　若 $0<t<1$ 是實數解，每行取 $k=\lfloor vt\rfloor$，則 $0\le k<v$，且 $(Nk+1)/(Nv)\le t\le (N(k+1)-1)/(Nv)$。令 C 包含值不大於 t 的所有正分母有理端點，就滿足 Fits。最大的被選左端仍在各閉段中，故給出有理解。反向直接代入即可。這裡 Lean 驗了抽象切分及整數算術，沒有匯入實數庫形式化取整橋樑。
+
+lean/Records.lean 逐張驗 28 份具名 YES 證書和 3 個域外控制 NO。主要定理只列出 Lean 標準基礎公理 propext、Classical.choice、Quot.sound，沒有 sorry 或自加公理。編譯結果見 audit/lean/pass.txt。
+
+## Hesper 重跑
+
+~~~sh
+sha256sum -c SHA256SUMS
+python3 replay_sources.py > replay-new.csv
+diff audit/replays.csv replay-new.csv
+python3 test_route.py new-results
+diff -r audit/router new-results
+python3 route.py 8 2 6 7 9 12 16 20 | python3 certificate.py
+python3 route.py 5 2 4 6 8
+python3 route.py 4 1 3 4 7 --control | python3 certificate.py
+python3 build_lean_samples.py > Records-new.lean
+diff lean/Records.lean Records-new.lean
+python3 check_lean.py
+~~~
+
+使用 Python 3.9 以上標準庫，建議 Linux，new-results 需為新目錄。最後一步需 Lean 4.16.0 在 PATH。未綁入編譯器。check_lean.py 取兩份修正稿與五份原稿。可在 audit/lean/ 查兩份舊稿原始錯誤。audit/scene-index.csv 逐場列出 49 場在本線的角色。各批原檔從現有工作區依原清單重組，未重製對話逐字記錄。
+
+**核算摘要**　七批原清單共 62 項，七份文字紀錄和 34 份資料表重跑相符。audit/router/distribution.csv 列出首次命中與另算的最早時間，10 組大數未計最早。測試另用 N=2 至 6、速度在 1 至 10 間的嚴格遞增表，637 張合法表均找到見證，837 張額外同伴控制中 75 張 NO。與獨立閉段端點枚舉一致。這些數字是有限測試。第 349 場的界線仍然有效。對全部合法輸入排除 NO 的任務仍開放。
+
+
+—— lean/Distribution.lean（全文）——
+import Std
+/- PT-019 | rational decision kernel. Speeds are positive absolute values.
+   The mathematical transfer from real time to closed bands is in the note.
+   The optimized jumps and the browser/CLI are separate implementations.
+   Nothing here assumes that a witness exists for every input. -/
+namespace PT019.Distribution
+structure Stamp where
+  a : Nat
+  d : Nat
+  deriving Repr, DecidableEq
+
+def before (x y : Stamp) : Prop := x.a*y.d ≤ y.a*x.d
+def Valid (x : Stamp) : Prop := 0 < x.a ∧ x.a < x.d
+def lo (n v k : Nat) : Stamp := ⟨n*k+1,n*v⟩
+def hi (n v k : Nat) : Stamp := ⟨n*(k+1)-1,n*v⟩
+def row (n : Nat) (x : Stamp) (v : Nat) : Bool :=
+  let r := (x.a*v)%x.d
+  decide (x.d ≤ n*r ∧ x.d ≤ n*(x.d-r))
+def accept (n : Nat) (V : List Nat) (x : Stamp) : Bool :=
+  decide (0 < x.a ∧ x.a < x.d) && V.all (row n x)
+def exits (n : Nat) (V : List Nat) : List Stamp :=
+  V.flatMap (fun v => (List.range v).map (lo n v))
+def run (n : Nat) (V : List Nat) (fast : List Stamp) : Option Stamp :=
+  match fast.find? (accept n V) with
+  | some x => some x
+  | none => (exits n V).find? (accept n V)
+
+theorem exactRow (n v : Nat) (x : Stamp) :
+    row n x v = true ↔ x.d ≤ n * min ((x.a*v)%x.d) (x.d-(x.a*v)%x.d) := by
+  simp only [row, decide_eq_true_eq]
+  rw [Nat.min_def]
+  split
+  · have h := Nat.mul_le_mul_left n (by assumption : (x.a*v)%x.d ≤ x.d-(x.a*v)%x.d)
+    omega
+  · have h := Nat.mul_le_mul_left n (by omega : x.d-(x.a*v)%x.d ≤ (x.a*v)%x.d)
+    omega
+
+theorem accept_iff (n : Nat) (V : List Nat) (x : Stamp) :
+    accept n V x = true ↔ Valid x ∧ ∀ v ∈ V, row n x v = true := by
+  simp only [accept, Valid, Bool.and_eq_true, decide_eq_true_eq, List.all_eq_true]
+
+theorem trans {x y z : Stamp} (hy : 0 < y.d) (h : before x y) (j : before y z) :
+    before x z := by
+  unfold before at *
+  apply Nat.le_of_mul_le_mul_left _ hy
+  calc
+    y.d*(x.a*z.d) = (x.a*y.d)*z.d := by ac_rfl
+    _ ≤ (y.a*x.d)*z.d := Nat.mul_le_mul_right _ h
+    _ = (y.a*z.d)*x.d := by ac_rfl
+    _ ≤ (z.a*y.d)*x.d := Nat.mul_le_mul_right _ j
+    _ = y.d*(z.a*x.d) := by ac_rfl
+
+theorem lo_valid {n v k : Nat} (hn : 2 ≤ n) (hk : k < v) : Valid (lo n v k) := by
+  have h := Nat.mul_le_mul_left n (show k+1 ≤ v by omega)
+  rw [Nat.mul_succ] at h
+  simp only [Valid,lo]
+  omega
+
+theorem row_band {n v : Nat} {x : Stamp}
+    (hn : 2 ≤ n) (hd : 0 < x.d) (k : Nat) :
+    before (lo n v k) x ∧ before x (hi n v k) ↔
+      (x.a*v)/x.d = k ∧ row n x v = true := by
+  have hn0 : 0 < n := by omega
+  have h1 : (n*k+1)*x.d = n*(x.d*k)+x.d := by
+    rw [Nat.add_mul,Nat.one_mul,Nat.mul_assoc,Nat.mul_comm k x.d]
+  have h2 : (n*(k+1)-1)*x.d + x.d = n*(x.d*k)+n*x.d := by
+    have h : 1 ≤ n*(k+1) := by rw [Nat.mul_succ]; omega
+    calc
+      _ = (n*(k+1)-1+1)*x.d := by rw [Nat.add_mul _ 1,Nat.one_mul]
+      _ = n*(k+1)*x.d := by rw [Nat.sub_add_cancel h]
+      _ = _ := by rw [Nat.mul_succ, Nat.add_mul, Nat.mul_assoc, Nat.mul_comm k x.d]
+  have h3 : x.a*(n*v) = n*(x.a*v) := by ac_rfl
+  have h4 : (x.a*v)%x.d < x.d := Nat.mod_lt _ hd
+  have h5 := congrArg (fun w => n*w) (Nat.mod_add_div (x.a*v) x.d)
+  dsimp only at h5
+  rw [Nat.mul_add] at h5
+  have h6 : n*(x.d-(x.a*v)%x.d)+n*((x.a*v)%x.d)=n*x.d := by
+    rw [← Nat.mul_add, Nat.sub_add_cancel (by omega : (x.a*v)%x.d ≤ x.d)]
+  simp only [before, lo, hi, row, decide_eq_true_eq]
+  rw [h3,h1]
+  constructor
+  · rintro ⟨l,r⟩
+    have hl : x.d*k ≤ x.a*v := Nat.le_of_mul_le_mul_left (by omega) hn0
+    have hr : x.a*v < x.d*(k+1) := by
+      apply Nat.lt_of_mul_lt_mul_left (a:=n)
+      rw [Nat.mul_succ x.d, Nat.mul_add]; omega
+    have eq : x.a*v/x.d=k := Nat.div_eq_of_lt_le (by rw [Nat.mul_comm]; exact hl)
+      (by rw [Nat.mul_comm (k+1)]; exact hr)
+    rw [eq] at h5
+    exact ⟨eq,by omega⟩
+  · rintro ⟨eq,l,r⟩
+    rw [eq] at h5
+    omega
+
+theorem sound {n : Nat} {V : List Nat} {fast : List Stamp} {x : Stamp}
+    (h : run n V fast = some x) : accept n V x = true := by
+  unfold run at h
+  split at h
+  · rename_i y found
+    cases h
+    exact List.find?_some found
+  · exact List.find?_some h
+
+-- A cut C selects all endpoints on the left of a proposed common time.
+-- We only need C on lower endpoints, not a representation of the real numbers.
+def Fits (n : Nat) (V : List Nat) (C : Stamp → Prop) : Prop :=
+  ∀ v ∈ V, ∃ k, k < v ∧ C (lo n v k) ∧
+    ∀ z, Valid z → C z → before z (hi n v k)
+
+theorem below_realized {n : Nat} {V : List Nat} {x : Stamp} (hn : 2 ≤ n)
+    (pos : ∀ v ∈ V, 0 < v) (hx : accept n V x = true) :
+    Fits n V (fun z => before z x) := by
+  obtain ⟨⟨_,lt⟩,rows⟩ := (accept_iff ..).mp hx
+  have hd : 0 < x.d := by omega
+  intro v hv
+  let k := x.a*v/x.d
+  have hk : k < v := Nat.div_lt_of_lt_mul (Nat.mul_lt_mul_of_pos_right lt (pos v hv))
+  obtain ⟨l,r⟩ := (row_band (v:=v) hn hd k).mpr ⟨rfl,rows v hv⟩
+  exact ⟨k,hk,l,fun _ _ h => trans hd h r⟩
+
+theorem topOf (L : List Stamp) (C : Stamp → Prop)
+    (ne : ∃ z ∈ L, Valid z ∧ C z) :
+    ∃ z ∈ L, Valid z ∧ C z ∧ ∀ y ∈ L, Valid y → C y → before y z := by
+  classical
+  induction L with
+  | nil => simp at ne
+  | cons x xs ih =>
+    by_cases h : ∃ z ∈ xs, Valid z ∧ C z
+    · obtain ⟨u,hu,vu,cu,mx⟩ := ih h
+      by_cases pick : Valid x ∧ C x ∧ before u x
+      · refine ⟨x,by simp,pick.1,pick.2.1,?_⟩
+        intro y hy vy cy
+        rcases List.mem_cons.mp hy with rfl | h'
+        · exact Nat.le_refl _
+        · exact trans (Nat.lt_trans vu.1 vu.2) (mx y h' vy cy) pick.2.2
+      · refine ⟨u,List.mem_cons_of_mem _ hu,vu,cu,?_⟩
+        intro y hy vy cy
+        rcases List.mem_cons.mp hy with h' | h'
+        · subst y
+          exact (Nat.le_total _ _).resolve_right (fun hux => pick ⟨vy,cy,hux⟩)
+        · exact mx _ h' vy cy
+    · obtain ⟨u,hu,vu,cu⟩ := ne
+      rcases List.mem_cons.mp hu with h' | h'
+      · subst u
+        refine ⟨x,by simp,vu,cu,?_⟩
+        intro y hy vy cy
+        rcases List.mem_cons.mp hy with h' | h'
+        · subst y; exact Nat.le_refl _
+        · exact (h ⟨y,h',vy,cy⟩).elim
+      · exact (h ⟨u,h',vu,cu⟩).elim
+
+theorem exit_mem {n v k : Nat} {V : List Nat} (hv : v ∈ V) (hk : k < v) :
+    lo n v k ∈ exits n V :=
+  List.mem_flatMap.mpr ⟨v,hv,List.mem_map.mpr ⟨k,List.mem_range.mpr hk,rfl⟩⟩
+
+-- All compatible closed bands on any nonempty list have a joint rational endpoint.
+theorem endpoint {n : Nat} {V : List Nat} {C : Stamp → Prop}
+    (hn : 2 ≤ n) (ne : V ≠ []) (h : Fits n V C) :
+    ∃ z ∈ exits n V, C z ∧ accept n V z = true := by
+  obtain ⟨v,hv⟩ := List.exists_mem_of_ne_nil V ne
+  obtain ⟨k,hk,ck,_⟩ := h v hv
+  obtain ⟨z,hz,vz,cz,mx⟩ := topOf (exits n V) C
+    ⟨lo n v k,exit_mem hv hk,lo_valid hn hk,ck⟩
+  refine ⟨z,hz,cz,(accept_iff ..).mpr ⟨vz,?_⟩⟩
+  intro w hw
+  obtain ⟨j,hj,cj,above⟩ := h w hw
+  have left := mx _ (exit_mem hw hj) (lo_valid hn hj) cj
+  exact ((row_band hn (Nat.lt_trans vz.1 vz.2) j).mp ⟨left,above z vz cz⟩).2
+
+theorem none_iff_no_cut {n : Nat} {V : List Nat} (fast : List Stamp)
+    (hn : 2 ≤ n) (ne : V ≠ []) (pos : ∀ v ∈ V, 0 < v) :
+    run n V fast = none ↔ ¬ ∃ C, Fits n V C := by
+  constructor
+  · intro out sol
+    obtain ⟨C,h⟩ := sol
+    obtain ⟨z,hz,_,pass⟩ := endpoint hn ne h
+    unfold run at out
+    split at out
+    · contradiction
+    · exact List.find?_eq_none.mp out z hz pass
+  · intro no
+    cases out : run n V fast with
+    | none => rfl
+    | some t => exact (no ⟨_,below_realized hn pos (sound out)⟩).elim
+
+theorem none_iff_no_D3 {n : Nat} {V : List Nat} (fast : List Stamp)
+    (hn : 2 ≤ n) (ne : V ≠ []) (pos : ∀ v ∈ V, 0 < v) :
+    run n V fast = none ↔ ¬ ∃ x, accept n V x = true := by
+  constructor
+  · intro out sol
+    obtain ⟨x,hx⟩ := sol
+    exact (none_iff_no_cut fast hn ne pos).mp out ⟨_,below_realized hn pos hx⟩
+  · intro no
+    cases out : run n V fast with
+    | none => rfl
+    | some t => exact (no ⟨t,sound out⟩).elim
+
+theorem complete {n : Nat} {V : List Nat} (fast : List Stamp)
+    (hn : 2 ≤ n) (ne : V ≠ []) (pos : ∀ v ∈ V, 0 < v)
+    (sol : ∃ x, accept n V x = true) :
+    ∃ t, run n V fast = some t ∧ accept n V t = true := by
+  cases out : run n V fast with
+  | none => exact ((none_iff_no_D3 fast hn ne pos).mp out sol).elim
+  | some t => exact ⟨t,rfl,sound out⟩
+
+theorem exit_count (n : Nat) (V : List Nat) : (exits n V).length = V.sum := by
+  induction V with
+  | nil => rfl
+  | cons v vs ih =>
+    change ((List.range v).map (lo n v) ++ exits n vs).length = (v::vs).sum
+    simp [ih]
+
+
+-- Literal N-1 signed input wrapper. No speed sorting, deduplication, or rescaling.
+def absRows (vs : List Int) : List Nat := vs.map Int.natAbs
+def legal (n : Nat) (vs : List Int) : Prop :=
+  2 ≤ n ∧ vs.length + 1 = n ∧ ∀ v ∈ vs, v ≠ 0
+
+theorem decision {n : Nat} {vs : List Int} (hv : legal n vs) (fast : List Stamp) :
+    (∃ t, run n (absRows vs) fast = some t ∧ accept n (absRows vs) t = true) ∨
+    (run n (absRows vs) fast = none ∧ ¬ ∃ t, accept n (absRows vs) t = true) := by
+  obtain ⟨hn,hlen,nz⟩ := hv
+  have ne : absRows vs ≠ [] := by
+    intro h
+    have h0 := congrArg List.length h
+    simp only [absRows, List.length_map, List.length_nil] at h0
+    omega
+  have pos : ∀ v ∈ absRows vs, 0 < v := by
+    intro v hv'
+    obtain ⟨w,hw,eq⟩ := List.mem_map.mp hv'
+    have := nz w hw
+    omega
+  cases out : run n (absRows vs) fast with
+  | some t => exact Or.inl ⟨t,rfl,sound out⟩
+  | none => exact Or.inr ⟨rfl,(none_iff_no_D3 fast hn ne pos).mp out⟩
+
+#print axioms decision
+#print axioms exactRow
+
+theorem tuzi : run 5 [2,4,6,8] [⟨1,10⟩] = some ⟨1,10⟩ := by decide
+theorem v8 : run 8 [2,6,7,9,12,16,20] [⟨1,8⟩,⟨33,160⟩] = some ⟨33,160⟩ := by decide
+theorem private3 : run 3 [5,6] [] = some ⟨1,15⟩ := by decide
+theorem control4 : run 4 [1,3,4,7] [] = none := by decide
+
+#print axioms sound
+#print axioms endpoint
+#print axioms none_iff_no_cut
+#print axioms none_iff_no_D3
+#print axioms complete
+#print axioms exit_count
+end PT019.Distribution
+
+
+—— route.py（全文）——
+"""PT-019 | One FirstValid line, exact integer/rational arithmetic. Python 3.9+.
+python3 route.py 8 2 6 7 9 12 16 20
+No built-in table of answers. The optional --control is a disjoint test domain."""
+from fractions import Fraction as F
+from math import gcd
+from argparse import ArgumentParser
+import json,sys
+if hasattr(sys,'set_int_max_str_digits'):sys.set_int_max_str_digits(0)
+STAGES=('R1','R2','R3','R4','R5')
+HALF=F(1,2)
+
+def validate(n,V,control=False):
+    if type(n)!=int or n<2 or len(V)!=(n if control else n-1):
+        raise ValueError('N >= 2 and exactly N-1 inputs required (N only in control mode)')
+    if any(type(v)!=int or v==0 for v in V):
+        raise ValueError('only nonzero integers are allowed')
+
+def residues(n,V,t):
+    a,d=t.as_integer_ratio()
+    out=[]
+    for v in V:
+        r=(a*v)%d
+        z=min(r,d-r)
+        out.append([str(v),str(r),str(z),str(n*z-d)])
+    return out
+
+def furthest(n,U,x):
+    # An endpoint is excluded by both adjacent open intervals when they touch.
+    a,d=x.as_integer_ratio()
+    end=None;owner=None
+    for v in U:
+        k,r=divmod(a*v,d)
+        if n*min(r,d-r)>=d:continue
+        if 2*r>d:k+=1
+        right=F(n*k+1,n*v)
+        if end is None or right>end:
+            end,owner=right,(v,k)
+    return end,owner
+
+def private(n,U):
+    for q in range(n,0,-1):
+        if q in U:continue
+        s=next(s for s in range(n-q+1,n+1) if gcd(q,s)==1)
+        a=pow(-s,-1,q) if q>1 else 0
+        origin=F(a,q)
+        left=origin+(F(1,2*n*q) if 2*q<=n else 0)
+        right=origin+F(n-q,n*q*s)
+        yield left
+        if 2*q<=n:yield origin-F(1,2*n*q)
+        yield right
+        end,_=furthest(n,U,left)
+        if end is not None and end<=right:yield end
+
+def slots(n,U):
+    # Only one exact cell per eligible prime. Missing a cell proves nothing.
+    for p in (2,3):
+        if 2*p>n:continue
+        A=[v//p for v in U if v%p==0]
+        B=[v for v in U if v%p]
+        r=next((r for r in range(n,1,-1) if all(a%r for a in A)),None)
+        if not r:continue
+        L,R=F(0),F(1)
+        for a in A:
+            k=a//r
+            L=max(L,F(n*k+1,n*a));R=min(R,F(n*(k+1)-1,n*a))
+        for v in B:
+            k=v//r
+            L=max(L,F(k,v));R=min(R,F(k+1,v))
+        if not L<=F(1,r)<=R:raise ArithmeticError('base cell')
+        for j in range(p):
+            l,h=L,R
+            for v in B:
+                k=v//r
+                if (k+v*j)%p==0:l=max(l,F(n*k+p,n*v))
+                if (k+1+v*j)%p==0:h=min(h,F(n*(k+1)-p,n*v))
+            if l<=h:yield (l+j)/p
+
+def proposals(n,U,stage):
+    if stage=='R1':
+        for q in range(n,1,-1):
+            if all(v%q for v in U):
+                yield F(1,q)
+                return
+    if stage=='R2':
+        m=U[0]
+        if m>n and 2*n*m in U:yield F(2*n+1,4*n*m)
+    if stage=='R3' and n>=3:yield from private(n,U)
+    if stage=='R4':yield from slots(n,U)
+
+def solve(n,V,control=False,*,terminal_only=False):
+    V=tuple(V);validate(n,V,control)
+    g=gcd(*V);U=tuple(sorted({abs(v)//g for v in V}))
+    base=dict(domain='CONTROL' if control else 'OMEGA',N=n,V=list(map(str,V)),
+              gcd=str(g),normalized=list(map(str,U)))
+    counts={}
+    def yes(z,stage):
+        t=z/g
+        rows=residues(n,V,t)
+        if not 0<t<1 or any(int(row[3])<0 for row in rows):return None
+        return dict(base,status='YES',stage=stage,t=str(t),a=str(t.numerator),D=str(t.denominator),
+                    D3=rows,checks=counts.copy())
+    if not terminal_only:
+        seen=set()
+        for stage in STAGES[:-1]:
+            counts[stage]=0
+            for z in proposals(n,U,stage):
+                z=z%1;z=min(z,1-z)
+                if z in seen or z==0:continue
+                seen.add(z);counts[stage]+=1
+                ans=yes(z,stage)
+                if ans:return ans
+    # Exhaust the full closed half-period. No jump crosses an untested exit.
+    x=F(0);trace=[];counts['R5']=0
+    while x<=HALF:
+        counts['R5']+=1
+        end,owner=furthest(n,U,x)
+        if end is None:
+            ans=yes(x,'R5')
+            if not ans:raise ArithmeticError('inconsistent normalized witness')
+            return ans
+        if end<=x:raise ArithmeticError('non-increasing exit')
+        trace.append([str(owner[0]),str(owner[1])])
+        x=end
+    return dict(base,status='NO',stage='R5',chain=trace,checks=counts.copy())
+if __name__=='__main__':
+    ap=ArgumentParser(description=__doc__)
+    ap.add_argument('N',type=int)
+    ap.add_argument('V',nargs='+',type=int)
+    ap.add_argument('--control',action='store_true',help='N companions, for negative control tests ONLY')
+    ap.add_argument('--terminal-only',action='store_true',help='independently replay R5 on its own')
+    opt=ap.parse_args()
+    try:out=solve(opt.N,opt.V,opt.control,terminal_only=opt.terminal_only)
+    except ValueError as exc:ap.error(str(exc))
+    print(json.dumps(out,indent=2))
+
+
+——
+终端公式（TF）OPEN · 关网（WEB OFF）· 不上墙、不改台账

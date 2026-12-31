@@ -1,0 +1,7 @@
+t safe True b safe True [612076196658169, 611349192861960, 618242041929600, 1970001712340000, 611465919470000, 1909982537000000, 611348400000000]
+candidates 1336 any earlier safe False
+s 655778161/5239987200 0.12514880971464967
+§5 N 6 t=1/(N-2) safe True ineq True prefix-before-last earliest 1/N safe True last at 1/N integer phase True
+§5 N 7 t=1/(N-2) safe True ineq True prefix-before-last earliest 1/N safe True last at 1/N integer phase True
+§5 N 8 t=1/(N-2) safe True ineq True prefix-before-last earliest 1/N safe True last at 1/N integer phase True
+phase int True exit==s True

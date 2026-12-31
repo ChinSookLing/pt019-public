@@ -1,0 +1,7 @@
+edge rc=0 wall=8s
+zr7 rc=0 wall=13s
+e0 rc=0 wall=21s
+zr8 rc=0 wall=65s
+chain6s rc=0 wall=130s
+chain6 rc=0 wall=130s
+chain6b rc=0 wall=152s

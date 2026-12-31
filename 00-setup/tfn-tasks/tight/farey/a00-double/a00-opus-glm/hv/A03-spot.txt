@@ -1,0 +1,7 @@
+C=(2,5,15),B=16 at 3/10: [Fraction(2, 5), Fraction(1, 2), Fraction(1, 2)] B: 1/5
+13*||3v/4|| v= 1 13/4
+13*||3v/4|| v= 5 13/4
+13*||3v/4|| v= 9 13/4
+13*||3v/4|| v= 13 13/4
+6L margin identity ok
+min fold at 1/(a0+W) over [a0,W] = a0/(a0+W) ok

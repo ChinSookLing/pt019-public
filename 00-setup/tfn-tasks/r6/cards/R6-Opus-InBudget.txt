@@ -1,0 +1,10 @@
+PT019-T5-R6-A02｜InBudget（T2）
+
+来源：A00 BRIDGE zip 8a47a133（A03 全新解压重编 rc=0，44 条具名结果公理仅 propext、Quot.sound）；R3 原包 96adfe25。Handoff.lean 的 close：InBudget ∧ OutputBox ∧ FailureSound ∧ CoreGoal ⇒ TFN_Final_named（已编译）。四句本身 OPEN。
+
+任务：证明原始 P 用原始预算在冻结解释器停机，输出两个自然数。
+第一份交件：①每次固定坐标后维度下降；②回访父节点必消耗一个尚未试过的位置；③再把 §6.1 位长界接到 run。
+参考：DeepSeek R5 §6.1 审读 1–3 PASS、第 4 点 GAP（qAll 只给存在性预算），并列出 10 条 Lean 不变量（存档 e8969bb）。
+交付：Lean 陈述＋证明或骨架，标明哪步仍 sorry。状态词只用 TEST / GAP / IDEA。
+
+终端公式（TF）OPEN · 关网（WEB OFF）· 不上墙、不改台账

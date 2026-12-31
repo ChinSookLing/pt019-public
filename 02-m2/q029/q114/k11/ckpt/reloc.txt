@@ -1,0 +1,33 @@
+q111/cl7chain/cl7bind.py before d0d86517118ffd5e22557ae248a949c8d522725f5de0c44d8c5f2fe727f5a822 after f1609b37f82a2da7568b664d94b452f22ddf72c0553990291048cab29a858c11
+18,19c18,19
+< Q109 = '/workspace/work/pt019/q109/run'
+< FROZ = '/workspace/work/pt019/q029/q099/frozen/q058'
+---
+> Q109 = '/home/k11run/k11/work/k11-pt019-q114-rerun/run/tree/q109/run'
+> FROZ = '/home/k11run/k11/work/k11-pt019-q114-rerun/run/tree/q029/q099/frozen/q058'
+q111/cl7chain/d4cl7.py before efeb979aeeadf07dec3997ea6039b2c1eb5acc3b7dc624d453ee4ec18ca5a9b9 after 9e80aea3aa54f3eb885d95d789eb9694fd01940e61e5e6998a3e9436512b454b
+14c14
+< sys.path.insert(1, '/workspace/work/pt019/q029/q099/frozen/q058')   # Q111: frozen Q058 modules (read-only)
+---
+> sys.path.insert(1, '/home/k11run/k11/work/k11-pt019-q114-rerun/run/tree/q029/q099/frozen/q058')   # Q111: frozen Q058 modules (read-only)
+q111/cl7chain/g2cl7.py before 3bc20bcb080b5d3c8472efdd630a6c1fab2dc75a60a15da26b33ea7d967f2c9c after 45e611a8315651ddfd904cb9e0aa0be342aab9f1df79091b286b46d1042a9666
+18c18
+< sys.path.insert(1, '/workspace/work/pt019/q029/q099/frozen/q058')   # Q111: frozen Q058 modules (read-only)
+---
+> sys.path.insert(1, '/home/k11run/k11/work/k11-pt019-q114-rerun/run/tree/q029/q099/frozen/q058')   # Q111: frozen Q058 modules (read-only)
+q111/cl7chain/threefcl7.py before e3bded5fc09530957b6cd290b73ce99ae91d3453414bb436d01cb38f17e2bb42 after 66f262623c735656f0ee4a1655a960d43464e4c69fb67e87f3f65e58dfa3f5da
+14c14
+< sys.path.insert(1, '/workspace/work/pt019/q029/q099/frozen/q058')   # Q111: frozen Q058 modules (read-only)
+---
+> sys.path.insert(1, '/home/k11run/k11/work/k11-pt019-q114-rerun/run/tree/q029/q099/frozen/q058')   # Q111: frozen Q058 modules (read-only)
+q111/long111.py before a116a30150dfe296cba6e046743c59c2248744636db52ab40ac0cb1fc17c88ca after 1b1c82b879b52614c6faa3e4da31f9bc63ddcc96efef1558519571fadb567cd9
+41c41
+< PL = '/workspace/work/pt019/q109/work/plane_low_inputs.tsv'
+---
+> PL = '/home/k11run/k11/work/k11-pt019-q114-rerun/run/tree/q109/work/plane_low_inputs.tsv'
+remaining /workspace references in python files (cl7load.py MANIFEST defaults are overridden in memory by chain6_v6 / cl7bind):
+TREE/q109/run/cl7/cl7load.py:34:UP = '/workspace/projects/eb9f86bf-31b4-43ad-85ac-ebba36ae3ec3/files/uploads'
+TREE/q109/run/cl7/cl7load.py:37:        root='/workspace/work/pt008/close1413/a49',
+TREE/q109/run/cl7/cl7load.py:50:        root='/workspace/work/pt008/close1413/c45/reader',
+TREE/q109/run/cl7/cl7load.py:68:        root='/workspace/work/pt008/r003a/f5int/unz/PT008-TFN-F5-INT-v1.0/F5INT',
+TREE/q109/run/cl7/cl7load.py:69:        zip='/workspace/work/pt008/r003a/f5int/PT008-TFN-F5-INT-v1.0.zip', zip_prefix='PT008-TFN-F5-INT-v1.0/F5INT/',

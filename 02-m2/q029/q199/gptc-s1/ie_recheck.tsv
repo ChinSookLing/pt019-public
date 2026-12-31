@@ -1,0 +1,5 @@
+row	alpha	active_cap_bits	passes	U_bits	AU_bits	quotient_bits	max_div_per_row	update_scope
+1	58	6	12	17	23	6	60	updates <= div*(6+R); not div*(6+j) unless j=R
+2	58	23	46	77	82	23	184	updates <= div*(6+R); not div*(6+j) unless j=R
+3	58	82	164	289	295	82	492	updates <= div*(6+R); not div*(6+j) unless j=R
+4	58	295	590	1053	1059	295	1180	updates <= div*(6+R); not div*(6+j) unless j=R

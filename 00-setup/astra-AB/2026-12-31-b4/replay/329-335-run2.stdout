@@ -1,0 +1,4 @@
+N=3..13: 41 small-label cases, 13 single-helper incidences, 0 double roles
+V8: 8 forced contacts, 125/125 swap tests. Closed uncovered interval [33/160,5/24], length 1/480.
+Extra-runner control: 1,3,4,7 covers the half-circle strictly at 1/4. Speed 7 can take the two tests for label 2.
+PASS

@@ -1,0 +1,1 @@
+targeted r=2 heights<=4084101 N=20000 seed=142 tables 20000 failures 0 [('grid2-13', 4796), ('grid2-17', 1449), ('grid2-19', 897), ('grid2-29', 836), ('grid2-31', 821), ('grid2-37', 828), ('grid2-41', 838), ('grid2-43', 901), ('grid2-5', 8634)] max denominator 861 2s

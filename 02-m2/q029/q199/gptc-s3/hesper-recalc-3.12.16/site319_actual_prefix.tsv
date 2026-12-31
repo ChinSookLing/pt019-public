@@ -1,0 +1,5 @@
+case	B	x	actual_k	k_cramer_cap	actual_alpha	mu_bits_cap	LX	sw_cap	sw_observed	GSO_cap	GSO_observed	GSO_F_ops_cap	scope
+Q132-replay45-17	14	[4203, 6068, 6359, 7543, 9449]	14	87	33622	42	86	1244	10	9967	51	1654522	frozen initial lift/kernel/solve and G1 local; no full dispatch
+Q132-replay45-18	14	[9031, 10822, 11300, 12194, 6623]	14	87	49970	42	87	1258	13	10079	63	1673114	frozen initial lift/kernel/solve and G1 local; no full dispatch
+Q132-replay46-17	14	[7623, 7860, 7884, 5249, 11992]	14	87	40608	42	86	1244	8	9967	47	1654522	frozen initial lift/kernel/solve and G1 local; no full dispatch
+Q132-replay46-18	14	[6377, 9496, 12241, 12243, 12483]	14	87	52840	43	87	1258	11	10079	58	1673114	frozen initial lift/kernel/solve and G1 local; no full dispatch

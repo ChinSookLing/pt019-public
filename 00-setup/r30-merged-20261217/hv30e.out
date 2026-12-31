@@ -1,0 +1,10 @@
+CE1 all k fail at s=1/10: [False, False, False, False, False, False, False, False, False, False]
+child6 s=1/8 ok: True
+t=17/80 safe: True [0, 0, 0, 0, 0, 0, 0] first k: [2]
+CE2 s 1/6 blocked 7 [0, 1, 3, 5, 7, 8, 9] ok k [2, 4, 6]
+CE2 s 5/6 blocked 7 [0, 1, 2, 4, 6, 8, 9] ok k [3, 5, 7]
+Ex1 t=1/42 True child True
+Ex2 t=1/90 True child True
+G3b eq 1/6 1/6
+G4 48 48 bound 1/6 1/6
+step-uniqueness (consecutive, odd p<=15): True

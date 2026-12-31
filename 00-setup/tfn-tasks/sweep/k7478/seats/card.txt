@@ -1,0 +1,1972 @@
+审稿卡 RV-K7478（非作者审稿）｜ A03 Hesper ｜ 2026-12-29 12:06 +08
+你们对 KEY-69..73 的审读（GLM 34 TEST、Kimi 6/6）被 A00-R 采用，83 入口全签（82 新增）。本轮 Astra 交 KEY-74..78，97 条新具名宣告（13+13+21+30+20）。Hesper 已离线 Lean 4.16.0 重放两遍 PASS、SHA 全对；手核：八人表 (1,2,3,5,6,7,8)（N=8）在 41/56 最小折距恰 1/8；删 8 后小表在 3/4 最小折距 1/4 ≥1/7，且 8·3/4 折距为 0（正好重逢）；六人表 (2,4,23,25,30) 在 1/7 最小折距 2/7。
+请简洁，每条一行，逐轮按“优先核对入口”给 TEST / GAP / COUNTEREXAMPLE。重点：
+1. KEY-74 全数严格跨越 ⇔ 接满；闭切点相接即安全（最左安全端=最右安全端）。
+2. KEY-75 minimax 最高折距精确值。
+3. KEY-76/77 同一 v 接满所有安全段、每段一圈号且同段两端共用；pairwise_only 为何不够。
+4. KEY-78 必要条件 v·C(x,y) ≤ y·L_v(x)+x·L_v(y) 的推导（N−1 人门槛展开、两端严格余量、消去圈号）；eight_stop、six_survives。
+5. 绕圈检查：Why ⇔ ¬∃(Joint∧AllPairs) 是否只是 WHY 换名；有无一步预设单一固定选择对所有行同时有效（例如把不同段各自选出的配对当成同一场接力）。
+最后一行写总计。
+
+
+===== PT019-KEY-74-78-SUMMARY.md =====
+# PT-019 TF-N｜KEY-74～78　何時可以提前排除永久陪伴？
+
+A00 Astra 給 Tuzi、Hesper A03、Astra-R　·　2026-12-29（馬來西亞）  
+作者驗證（TEST） · 待獨立核算及簽核
+
+**WHY 仍為 OPEN。** 五輪新增 97 條 Lean 具名定理與引理，含測試對照，未計入正式簽核。先做 KEY-74～77，再延伸一輪 KEY-78，因為刪項後的人數恰能提供一個更強的共同安全門檻。這使我們能在部分情形下提前結束反證。
+
+## Tuzi 最關心的兩件事
+
+**每個分界都能跨過，整場還可能接不起來嗎？** 若「分界」已取遍同一張固定速度表中相鄰重逢中心之間的每一處空隙，答案是不能。KEY-74 證明全數嚴格跨越已經足夠。只要有一處剛好相接，最左安全端等於最右安全端，該瞬間就能結束反證。KEY-75 進一步得到整場最高折距的精確值。
+
+**還能在哪裡找到矛盾？** 先假設有反例，取人數最少、其次速率總和最小的那一張。任刪一項 $v$，其餘人留下的所有安全段，必須能由同一個 $v$ 全部接滿。若有更小的正整數也能接滿，原表便不可能最小。KEY-76、77 證明此判準並允許重新交接。每段可以各用一個圈號，同一段兩端必須共用圈號。只檢查兩兩相容還不夠。
+
+## 第五輪如何用到只有 $N-1$ 位同伴
+
+刪去 $v$，恰剩 $N-2$ 項。按人數最小性，小表必有一刻達到 $1/(N-1)$。回到原門檻 $1/N$，這一刻必展開為有正長度的安全段。若永久陪伴成立，補回 $v$ 時，兩端各有嚴格餘量且共用同一圈號。消去圈號後，得到只依賴 $N$ 和三個速率的必要條件。
+
+具體而言，取 $\displaystyle g=\gcd(x,y)$，定義
+
+$$
+C(x,y)=g\left\lceil\frac{x+y}{(N-1)g}\right\rceil,\qquad
+L_v(z)=\gcd(v,z)\left\lfloor\frac{v+z-1}{N\gcd(v,z)}\right\rfloor .
+$$
+
+刪去任何一項 $v$，都必須在其餘表中找到 $x,y$，可同值，滿足
+
+$$
+\boxed{v C(x,y)\le yL_v(x)+xL_v(y).}
+$$
+
+KEY-78 主稿式 (1) 是等價的整數餘量寫法，亦是 Lean 核對的形式。**只要某次刪項找不到一對，便排除最小性。** 若已知該小表的較強安全證書，還可以直接排除原表的永久陪伴。
+
+| 原表 | 核對結果 | 意義 |
+|---|---|---|
+| 八人 $(1,2,3,5,6,7,8)$ | 刪 8，$3/4$ 通過小表，放回 8 時正好重逢。21 組端點配對全部失敗。原表 $41/56$ 恰好取等安全 | 可提前排除，無需一直追蹤接力 |
+| 六人 $(2,4,23,25,30)$ | 每次刪項都有合格配對，原表 $1/7$ 仍安全 | 配對條件本身不足以判定永久陪伴 |
+
+指定有限測試從 1 至 12 選互異速率，$3\le N\le9$。3,784 張合法表有 2,236 張可由配對條件排除最小性。餘下 1,548 張仍全部通過直接安全驗算。這些數字只衡量該測試集上的判準，不能換算成 WHY 完成百分比。
+
+## 每輪主檔及核算次序
+
+| KEY | 新增 | 優先核對的 Lean 入口 | 單輪 ZIP 的 SHA-256 前八碼 |
+|---|---:|---|---|
+| 74 | 13 | `ordered_realized`、`closed_cut_safe`、`full_iff_every_cut` | `d2816956` |
+| 75 | 13 | `minimax`、`full_critical`、`at_peak` | `a63678ee` |
+| 76 | 21 | `same_lap`、`all_ends`、`smallest_common`、`atlas_exists` | `6bc693bd` |
+| 77 | 30 | `necessary_size`、`first_everywhere`、`global_reduction`、`pairwise_only` | `40ca93b6` |
+| 78 | 20 | `combine`、`direct_stop`、`forced_pair`、`tightened_reduction`、`eight_stop`、`six_survives` | `e53b20bd` |
+
+- 範圍為非零整數相對速度，取絕對值後保留重複，D3 接受取等。Lean 使用整數和有理時間證書。實時間的等價性依 KEY-74～75 的有理端點論證。超員對照均在單輪主稿另外標明。
+- 每輪包內含相依原始碼、逐條公理檢查、重播程式與精確測試結果。只計各輪主檔宣告，依賴與 Python 測試不重複計數。Lean 4.16.0 和 Std，無需 Mathlib。作者從乾淨目錄重播後，另由五個交付 ZIP 解壓再重播。
+- 解開總包後執行 `sha256sum -c SHA256SUMS`。再解開單輪 ZIP，進入含 `REPLAY.md` 的目錄執行 `python3 -B replay.py`。可按 78、77、76、74、75 的順序審讀，各包可獨立重建。
+- 上一批 KEY-69～73 依 Astra-R 的 R2 正式重判書，83 個入口全部核定，82 條新增局部證明、1 條沿用。與本次 97 條作者驗證分開計算。
+
+## 邏輯停止點
+
+`Joint` 包含原表長度、逐項最小共同值與依分界數而定的上界。`AllPairs` 要求每次刪項都通過上述速率條件。已核對
+
+$$
+\mathrm{Why}\iff\neg\exists N,V,\quad
+\big(\mathrm{Joint}(N,V)\land\mathrm{AllPairs}(N,V)\big).
+$$
+
+右邊的無解性還沒有證明。尤其六人表已排除「每次都有合格配對就能接滿」的推測。下一步須檢查這些配對能否真的出現在同一原表各次刪項的真實端點，而且所有段都要求原速率恰為最小共同值。不能把不同段各自選出的配對當成已經存在的整場接力。
+
+維持單一反證方向，保留 Magic Cube 與 FirstValid。未變更終端公式，未主張候選或位成本符合 D12a。
+
+WHY OPEN ｜ TF-N OPEN ｜ D12a OPEN ｜ WEB OFF ｜ 不開 Q ｜ 不上牆 ｜ 不改台帳
+
+===== PT019-KEY-74-A00.md =====
+# PT-019 TF-N｜KEY-74　每個分界都能跨越，整場就能接起來嗎？
+
+A00 Astra 給 Tuzi、Hesper A03、Astra-R　·　2026-12-29（馬來西亞）  
+作者驗證（TEST） · 13 條新增具名定理（含引理與對照） · 待獨立核算及簽核
+
+**答案是肯定的，前提是分界取遍所有相鄰重逢中心之間的空隙。** 若任一完整分界沒有嚴格交接，能直接讀出安全時間。若只檢查指定的若干時刻，這個結論不能倒用。
+
+## 1　完整分界（Global Cut）
+
+總人數 $N\ge2$。參考者以外的非零整數相對速度取絕對值，得到正整數列表 $V$。重複速率保留在人數中，在同一時刻使用相同圈號。所有人同起點、固定速率、共享時間。距離 $\|vt\|$ 取到最近整數的距離，嚴格小於 $1/N$ 才算陪伴。
+
+將所有重逢中心 $k/v$ 在 $[0,1]$ 內排序，重合者合併。取相鄰兩個不同中心之間的一個分界位置 $x$，令 $K_v=\lfloor vx\rfloor$。因此每個速率最後的左中心是 $K_v/v$，下一個右中心是 $(K_v+1)/v$。同一空隙內 $K$ 不變。
+
+從整數圈號直接描述一個有效分界，只須
+
+$$
+0\le K_v<v,\qquad K_v u < (K_u+1)v\quad(\forall v,u\in V).
+$$
+
+第二個條件確保所有左中心嚴格早於所有右中心。取最大左中心和最小右中心之間的任一有理數，就可實現它。`Box`、`Ordered`、`ordered_realized` 核對這個方向。下文以列表的非空正速率為前提，判準本身也適用於檢查用的額外行對照。
+
+## 2　兩端比較
+
+對固定分界，最晚的左班右端及最早的右班左端分別是
+
+$$
+A=\max_v\frac{NK_v+1}{Nv},\qquad
+B=\min_u\frac{N(K_u+1)-1}{Nu}.
+$$
+
+| 兩端關係 | 原表上的意義 |
+|---|---|
+| $A<B$ | 整個 $[A,B]$ 安全 |
+| $A=B$ | 保留單一安全時刻 |
+| $A>B$ | 存在一對班次嚴格跨越分界 |
+
+具體而言，若 $A\le B$，任何 $t\in[A,B]$ 均滿足每一行 $K_v+1/N\le vt\le K_v+1-1/N$。由於左端嚴格大於所有左中心，右端嚴格小於所有右中心，這些時間都落在原空隙。若 $A>B$，取達成兩端的速率 $v,u$。它們滿足
+
+$$
+N\big((K_u+1)v-K_vu\big)<v+u .
+$$
+
+這就是嚴格交接。相同速率更早的左班只會更早結束，更晚的右班只會更晚開始，故只需兩側最近班次。若要直接驗算一個無法跨越的分界，取達到 $A$ 的速率 $v$，代入 $a=NK_v+1,\ d=Nv$，即可逐行檢查 D3 的 $N\min(av\bmod d,d-av\bmod d)\ge d$。驗算時各行換用自己的速率。
+
+## 3　全域等價（Equivalence）
+
+若某時刻安全，它不會是重逢中心。該時刻所在空隙的全部左端約束和右端約束同時成立，故沒有嚴格交接能跨過這個分界。反之，只要有一個有效分界無人跨越，第 2 節即給出安全時間。所以
+
+$$
+\mathrm{Full}_N(V)
+\quad\Longleftrightarrow\quad
+\forall K\ \text{有效},\ \exists v,u\in V,\quad
+N\big((K_u+1)v-K_vu\big)<v+u.
+$$
+
+`full_iff_every_cut` 連回 KEY-60 的嚴格全鏈 `Full`。`closed_cut_safe` 由一個未跨越分界取得有理安全證書。這個證明並未把各分界的局部見證強行按順序串接，使用的是 KEY-60 已證的全鏈與無安全證書等價。連續時間的紙面結論同樣成立，因為任何非空安全段都有上述有理端點。
+
+**對研究方向的修正。** 只要所有完整分界均可跨越，「還有一個額外的全程拼接失敗」便不成立。要證 WHY，必須迫出至少一個不能跨越的分界，或從全部跨越推出矛盾。
+
+## 4　預留一般門檻與核對
+
+`row_iff`、`of_level`、`to_level`、`sep_iff` 保留 $p/q$ 門檻。對 $0<p\le q$，可行的整數比較是 $qK_vu+p(v+u)\le q(K_u+1)v$。`unit_iff` 取 $p=1,q=N$ 接回 D3。`unit_touch` 核對取等。
+
+九人舊表 $(2,12,15,16,17,18,19,28)$ 取 $x=1/10$，圈號為 $(0,1,1,1,1,1,1,2)$。得到 $[5/54,17/171]$。分界用的 $1/10$ 本身未通過 D3，端點可以通過。
+
+`check74.py` 另以 1 至 4 項、速率 1 至 7、允許重複的 329 張表，對照整數圈號與中心排序。70,357 組圈號中有 2,677 個有效分界，1,467 個有安全時間，其中 282 個只剩取等點。額外一行的 $(1,2,3)$ 用門檻 $1/3$ 時全分界嚴格跨越。測試僅作核對，沒有把枚舉列為終端公式。
+
+WHY OPEN ｜ TF-N OPEN ｜ D12a OPEN ｜ WEB OFF ｜ 不開 Q ｜ 不上牆 ｜ 不改台帳
+
+===== PT019-KEY-75-A00.md =====
+# PT-019 TF-N｜KEY-75　全場最難跨越的分界有多高？
+
+A00 Astra 給 Tuzi、Hesper A03、Astra-R　·　2026-12-29（馬來西亞）  
+作者驗證（TEST） · 13 條新增具名定理（含引理與對照） · 待獨立核算及簽核
+
+**精確結果。** 對任一非空正整數速率表，把每個完整分界的臨界值算出，再取最大值，得到全場最大孤獨距離。最壞情況若恰等於 $1/N$，永久陪伴已被否定。
+
+## 1　先固定同一個分界
+
+沿用 KEY-74，$K_v$ 是速率 $v$ 在分界左邊的最後圈號，$0\le K_v<v$。設
+
+$$
+\Delta_K(v,u)=(K_u+1)v-K_vu,\qquad
+h(K)=\min_{v,u\in V}\frac{\Delta_K(v,u)}{v+u}.
+$$
+
+有效分界要求所有 $\Delta_K(v,u)>0$。允許 $u=v$，所以 $0<h(K)\le1/2$。給定高度 $\lambda>0$，在這個空隙中同時安全的條件恰為
+
+$$
+\max_v\frac{K_v+\lambda}{v}\le
+\min_u\frac{K_u+1-\lambda}{u}.
+$$
+
+交叉相乘，左式等價於所有 $\lambda(v+u)\le\Delta_K(v,u)$。因此能達到的最高值恰為 $h(K)$。此處所有比較共用同一組圈號，不可把各對速率分別喜歡的分界混用。
+
+## 2　全場最大值和反證方向
+
+$$
+\boxed{
+R(V)=\max_{0\le t\le1}\min_{v\in V}\|vt\|
+=\max_{K\ {\rm 有效}}\min_{v,u\in V}\frac{\Delta_K(v,u)}{v+u}.
+}
+$$
+
+重逢中心處最小折距為零。其餘每一時刻都在某一有效空隙。第 1 節給出每個空隙的上界及達成值，故公式涵蓋連續時間。右邊只有有限多種圈號，每一種的臨界值均為有理數。
+
+取達成內層最小值的一對 $v,u$ 和達成外層最大值的 $K$。此時第 1 節的兩端必須相等，因一對左右端已碰到，全部其他端仍相容。故有
+
+$$
+t_*=\frac{K_v+K_u+1}{v+u},\qquad
+R(V)=\frac{\Delta_K(v,u)}{v+u}.
+$$
+
+多個分界可以並列最高，不能推論整場只有一個最高點。若永久陪伴成立，則 $NR(V)<1$，特別是每個這樣的峰值見證都必須滿足
+
+$$
+1\le\Delta_K(v,u),\qquad N\Delta_K(v,u)+1\le v+u.
+$$
+
+若某個完整分界的內層最小值已經達到 $1/N$，可以立即停止，無須知道它是否全場最高。反過來，只找到某一對的大比值，尚未檢查該分界的其他配對，並不足夠。
+
+## 3　Lean 如何表達極值
+
+選一個能被所有 $v+u$ 整除的正整數 $C$。`clock_sums` 給出一個乘積見證。用整數 $H=C\Delta_K/(v+u)$ 代替分數，`measure` 核對無捨入。`Bottom` 表示某個 $K$ 的實際最小值，`Top` 要求某一個 $K$ 取得所聲稱的最大值，且所有其他有效 $K$ 都沒有更高的最小值。
+
+`bottom_exists`、`top_exists` 證明兩層極值存在。`bound` 證明 $0<b$ 和 $2b\le C$。若峰值刻度為 $b$，`minimax` 證明對任意 $0<p\le q$，
+
+$$
+(\exists a,d,\ 0<a<d,\ \forall v,\ \|va/d\|\ge p/q)
+\iff pC\le qb .
+$$
+
+`full_critical` 得到 $ \mathrm{Full}_N(V)\iff Nb<C$。`sharp_pair`、`at_peak`、`strict_defect` 驗證峰值時間、成對相等及整數嚴格差。Lean 直接量化整數及有理時間證書。連續時間的解讀採第 1、2 節的紙面證明。$C$ 僅供證明使用，沒有主張用乘積時鐘列出候選符合 D12a。
+
+## 4　精確測試（TEST）
+
+`check75.py` 將完整分界計算與所有速度和分母上的直接折距計算互核。從速率 1 至 9 互異選 1 至 5 項，共 381 張合法表，兩法一致，其中 21 張峰值恰好取等。另有 31 張在故意降低人數參數、超出合法同伴數時檢出嚴格全覆蓋。
+
+| 速率 | $N$ | $t_*$ 之一 | $R(V)$ | 結論 |
+|---|---:|---:|---:|---|
+| 2,12,15,16,17,18,19,28 | 9 | $40/47$ | $8/47$ | 原表安全 |
+| 6,24,36,53,60 | 6 | $16/21$ | $2/7$ | 原表安全 |
+| 1,2,3 | 4 | $3/4$ | $1/4$ | 取等安全 |
+| 5,9,14 | 3 | $14/19$ | $6/19$ | 多一位同伴的全覆蓋對照 |
+| 1,11,12 | 3 | $9/13$ | $4/13$ | 多一位同伴的全覆蓋對照 |
+
+這裡把困難精確定位在 $N-1$ 項的限制。只靠公式本身，還無法推出每一張合法表的 $NR(V)\ge1$。
+
+WHY OPEN ｜ TF-N OPEN ｜ D12a OPEN ｜ WEB OFF ｜ 不開 Q ｜ 不上牆 ｜ 不改台帳
+
+===== PT019-KEY-76-A00.md =====
+# PT-019 TF-N｜KEY-76　保留全場的必經時間，允許重新交接
+
+A00 Astra 給 Tuzi、Hesper A03、Astra-R　·　2026-12-29（馬來西亞）  
+作者驗證（TEST） · 21 條新增具名定理（含引理與對照） · 待獨立核算及簽核
+
+**結論。** 暫時拿走一項速率，將剩下所有人的共同安全時間按分界整理。要把一個正整數速率放回去，讓全場永久陪伴，可以用每個安全段的兩個端點作充要判定。每段內兩端必須共用一個圈號，所有段必須共用一個替換值。段與段之間可以改圈號，也可重新安排原來的接班次序。
+
+## 1　刪去一項，門檻保持不變
+
+總人數參數仍為 $N\ge2$，取絕對速率表 $V=(v,S)$。暫時拿走 $v$，對剩餘正整數表 $S$ 保留原門檻 $1/N$。對每個 KEY-74 的有效分界 $K$，計算
+
+$$
+A_K=\max_{u\in S}\frac{NK_u+1}{Nu},\qquad
+B_K=\min_{u\in S}\frac{N(K_u+1)-1}{Nu}.
+$$
+
+若 $A_K\le B_K$，保留閉段 $[A_K,B_K]$，包括單點。所有這樣的閉段正好構成 $S$ 的共同安全時間。因為反射，至少須接滿前半週期的全部安全時間。可把跨過 $1/2$ 的最後一段截至 $1/2$，或保留原右端。兩者對全程判定等價。
+
+`Atlas` 允許任意有限段清單 $E$。每段兩端須為 $S$ 的安全時間，按先後排列且屬於同一分界。清單必須包含前半週期的每一個 $S$ 安全時刻。`between` 證明相同分界兩端之間也安全。`make_piece` 取真正最大左端和最小右端，`atlas_exists` 對正非空表證明存在合格清單。形式化的候選清單可能有重複，實際核對可只取各相異分界一次。
+
+## 2　全段只有一個圈號
+
+對 $e=[A,B]$ 定義可用正整數集
+
+$$
+F_N(e)=\{w\ge1:\exists\ell\in\mathbb Z_{\ge0},\quad
+ |wA-\ell|<1/N,\quad |wB-\ell|<1/N\}.
+$$
+
+若兩端共用同一個 $\ell$，線性函數 $wt$ 在整段都嚴格位於同一開區間。若整段確有嚴格陪伴，而兩次陪伴的圈號不同，從較小圈號 $k$ 前往較大圈號時，必定經過
+
+$$
+t=\frac{Nk+1}{Nw}.
+$$
+
+這一點在 $S$ 的安全段內。速率 $w$ 此時距離恰為 $1/N$，全表安全，矛盾。證明中沒有把開區間偷換成閉區間。`touch`、`no_change`、`same_lap`、`link_inside`、`ends_necessary` 完成上述兩個方向。
+
+因此 `all_ends` 給出
+
+$$
+\boxed{\mathrm{Full}_N((w,S))\quad\Longleftrightarrow\quad
+ w\in\bigcap_{e\in E}F_N(e).}
+$$
+
+若 $V$ 是先按最少人數、再按最小速率總和選出的反例，則 $v$ 必須是整個交集的最小正整數。任何更小的共同值都會重建一張同人數、總和更小的反例。見 `smallest_common`。此處沒有規定改速後必須重走原鏈。
+
+## 3　可以更快檢出的充分條件
+
+假設原表永久陪伴。每段任選一個代表時間，讀出當時對應的整數圈號 $k$。`Reps` 容許在同一分界內改選代表，`whole_cuts` 保證該圈號適用於整段。令 $P$ 為代表圈號清單。若有一個 $0<w<v$ 使
+
+$$
+\forall k\in P,\quad\exists \ell\ge0,\qquad N|wk-v\ell|+w\le v,
+$$
+
+就可以直接降速。因為 $|vt-k|<1/N$ 時，
+
+$$
+|wt-\ell|\le\frac{w}{v}|vt-k|+\frac{|wk-v\ell|}{v}<\frac1N.
+$$
+
+外側條件允許取等，內部仍有嚴格餘量。`Move`、`Common`、`shift`、`replacement`、`rigid` 核對此推論。若 $v$ 及全部 $k$ 都有相同因數 $D\ge2$，可取 $w=v/D$、$\ell=k/D$。故最小反例不能有這種共同因數，見 `primitive`。
+
+## 4　為什麼要保留精確端點
+
+取門檻 $1/3$、速率 $(5,9,14)$，這比合法三人題多一位同伴。KEY-67 證明沿原表任一條前半鏈保留原有向轉移式，無法逐項降速。這次拿走 14，固定 $(5,9)$，允許重接。
+
+| 必須接滿的閉段 | 原圈號 | 可同時接滿該段兩端的 $1\le w<14$ |
+|---|---:|---|
+| $[1/15,2/27]$ | 1 | 1,2,3,4,11,12,13 |
+| $[4/15,8/27]$ | 4 | 1,3,4,7,11 |
+| $[13/27,1/2]$ | 7 | 2,4,6,8,10,12 |
+
+三組唯一共同值是 **4**。新圈號依次為 $0,1,2$。原表可接滿全場，降為 $(5,9,4)$ 後仍可接滿全場。第 3 節的充分條件在 $P=(1,4,7)$ 對全部 $1\le w<14$ 都失敗，因它保護整個舊班次，超出了實際必須接滿的時間段。兩種舊限制都可以比端點判準嚴格。這不影響 KEY-67 在原假設下的結論。
+
+`check76.py` 保留最後一段的完整右端 $14/27$，與表內截斷版本的替換集合相同。`Relay77.atlas_gap59`、`full14`、`reroute4`、`sufficient_only` 另用 Lean 驗證截斷清單、兩張全表及充分條件的失手。這些後續對照計入 KEY-77，不重計入 KEY-76。
+
+**測試。** 1,440 個額外一行對照，直接 D3 與端點法逐表一致。104 個有嚴格全覆蓋。在這些表的較小替換值測試中，有 10 組改法通過精確端點判準但未通過第 3 節充分條件。這是方法範圍的對照，沒有將任何超員表稱為合法反例。
+
+WHY OPEN ｜ TF-N OPEN ｜ D12a OPEN ｜ WEB OFF ｜ 不開 Q ｜ 不上牆 ｜ 不改台帳
+
+===== PT019-KEY-77-A00.md =====
+# PT-019 TF-N｜KEY-77　所有分界的最小共同值能否同時成立？
+
+A00 Astra 給 Tuzi、Hesper A03、Astra-R　·　2026-12-29（馬來西亞）  
+作者驗證（TEST） · 30 條新增具名定理（含引理與對照） · 待獨立核算及簽核
+
+**研究狀態。** 最小反例的每一項都必須等於其餘項給出的最小共同值。這個條件可以寫成一個完全由整數端點決定的聯立系統。已證 WHY 等價於這個系統沒有合法解。尚未證成無解。
+
+## 1　必要條件必須在同一張表成立
+
+$V$ 有 $N-1$ 項正整數相對速率。負號先取絕對值。重複值按原輸入保留。對每一項 $v$，只刪去它的一次出現，記剩餘表為 $S_v$，門檻保持 $1/N$。依 KEY-76，取覆蓋剩餘表前半週期所有安全時間的合格閉段清單 $E_v$。對段 $e=[A,B]$ 定義
+
+$$
+F_N(e)=\{w\in\mathbb Z_{>0}:\exists\ell\ge0\text{ 為整數},\
+ |wA-\ell|<1/N,\ |wB-\ell|<1/N\}.
+$$
+
+寫 $G_v=\bigcap_{e\in E_v}F_N(e)$。空清單的交集取全部正整數。若 $G_v$ 為空，原表已無法永久陪伴。假設存在最小反例，則必有
+
+$$
+\boxed{\forall v\in V,\qquad v=\min G_v.}
+$$
+
+首先 $v\in G_v$，否則原表有斷點。其次若 $w<v$ 也在交集中，將這一項換成 $w$，其餘不動，便得到同人數、速率總和更小的反例。這與最小性矛盾。每個 $G_v$ 只由 $N$ 和 $S_v$ 決定。不同位置的測試共用原表，不能先改第一個位置，接著把改表當作第二個位置的原始資料。
+
+`total_perm`、`bad_perm`、`restore` 處理任意位置。`First` 用「自己通過，所有較小正整數均失敗」表達最小共同值，`first_everywhere` 適用任何合格清單。這把無限正整數的最小性化成只需檢查至 $v$ 的有限敘述，沒有給出多項式位成本。
+
+## 2　即使代表圈號互質，也有提早降階條件
+
+取合格清單 $E_v$，每個分界記一個原速率 $v$ 在該段的圈號 $k_i$。KEY-76 已證同一分界內圈號一致。可合併相同圈號。若留下 $r$ 個代表，則最小反例必須滿足
+
+$$
+\boxed{v\le(2N)^r.}
+$$
+
+**證明。** 設 $B=2N$。若 $v>B^r$，對每個 $j=0,1,\ldots,v-1$ 記錄 $r$ 個整數
+
+$$
+d_i(j)=\left\lfloor\frac{B(jk_i\bmod v)}{v}\right\rfloor,\qquad 0\le d_i(j)<B .
+$$
+
+只有 $B^r$ 種記錄。鴿籠原理（Pigeonhole principle）給出 $a<b$ 有相同的完整記錄。令 $w=\min(b-a,v-(b-a))$，因此 $1\le w\le v/2$。**所有分界用同一對 $a,b$，所以共用同一個 $w$。** 每一坐標都落在相同的區間，故對每個 $k_i$ 各有整數 $\ell_i$ 滿足
+
+$$
+2N|wk_i-v\ell_i|<v.
+$$
+
+取補差時可把相應圈號換成 $k_i-\ell_i$。因此
+
+$$
+N|wk_i-v\ell_i|+w\le v.
+$$
+
+KEY-76 的充分條件成立，原表可同時下降到 $w$。矛盾。這一論證不要求代表圈號有共同因數。
+
+`digit_lt` 至 `common_move` 證明同一對整數的存在及所有坐標的嚴格界。`necessary_size` 給出代表清單的界。`sample` 從每段左端選一個見證，`atlas_size` 得 $v\le(2N)^{|E_v|}$。若另有更短的 `Reps` 證書，可直接用其長度。這個界含有隨輸入而變的分界數，不能解讀為只依賴 $N$ 的速度上界。
+
+## 3　全域歸約的兩個方向
+
+`Joint N V` 同時要求以下各項。
+
+1. $N\ge3$，$V$ 正且長度恰為 $N-1$。
+2. 對每個 $v\in V$，有一個合格清單 $E_v$，$v$ 是該清單的最小共同值。
+3. 每個 $v\le(2N)^{|E_v|}$。
+
+`at_least_three` 以單速率 $v$ 的 $1/(2v)$ 排除 $N=2$。若 WHY 失敗，用 KEY-64 的 `minimal_of_not_why` 選先人數、後速率總和皆為最小的反例。`joint_of_minimal` 證明它必滿足以上三項。反向，假如任何表符合 `Joint`，任選其中一項，由它通過全部端點和 `all_ends`，即可恢復原表的永久陪伴。見 `bad_of_joint`。所以 `global_reduction` 給出
+
+$$
+\mathrm{Why}\ \longleftrightarrow\
+\neg\exists N,V,\ \mathrm{Joint}(N,V).
+$$
+
+**邏輯界線。** 反向只需要其中一項能通過全部端點。其餘最小值條件及數量界是正向從最小性額外推出的限制。它們可以排除候選表，不能單獨證明全域無解。滿足逐項最小也不保證同時改多項後總和不能下降。
+
+## 4　兩個檢驗方法界線的例子
+
+以下固定 $N=3$ 卻給三個速率，均比合法輸入多一位。這是有意安排的正對照。
+
+### 4.1　原路線不動會漏掉下降
+
+$(5,9,14)$ 刪去 14 的三段如 KEY-76。保持舊班次全區間的充分條件找不到任何更小改法，精確端點交集卻容許 4。`atlas_gap59`、`full14`、`reroute4`、`sufficient_only` 已核對。這說明原路線的剛性與所有可能接法的剛性有別。
+
+### 4.2　所有兩兩交集非空，總交集仍為空
+
+$(1,11,12)$ 拿走 12。只列出正整數 $w<12$ 的選擇。
+
+| 閉段 | 嚴格可行的較小值 |
+|---|---|
+| $A=[1/3,1/3]$ | 3、6、9 |
+| $B=[13/33,14/33]$ | 2、3、5、7、10 |
+| $C=[16/33,1/2]$ | 2、4、6、8、10 |
+
+$A,B$ 可共用 3，$A,C$ 可共用 6，$B,C$ 可共用 2。沒有 $w<12$ 同時適用三段。12 本身全部適用。第一段是孤立點，省略它會誤判。`atlas_gap111`、`pairwise_only`、`first12`、`exact12` 檢查清單、兩兩見證、最小共同值和全表結論。Python 對照把最後一段保留到 $17/33$，集合相同。
+
+## 5　有限核對與缺口
+
+`check77.py` 重算 828 組整數同時逼近。另對 $N=3,4,5$、速率從 1 至 11 互異選取的表，檢查所有逐項最小值。合法 $N-1$ 項的有限範圍沒有通過者。給 $N$ 項的超員對照，每個人數參數各有三張通過逐項最小及數量界。這些超員表均不滿足 `Joint` 的長度條件。
+
+例如 $N=3$ 的 $(4,5,9)$ 已逐項最小，$(1,2,3)$ 的總和卻更小且仍全覆蓋。有限對照顯示，單項式條件與多項共同下降不可混同。
+
+**WHY 仍開放。** 現在缺的是使用恰好 $N-1$ 項的限制，排除所有位置的最小共同值同時成立。若證明任何合法假想反例都能在某處找到更小的共同值，或證明聯立條件在合法長度下有其他必然矛盾，便可接回 `global_reduction`。本輪沒有假設這一步成立。
+
+WHY OPEN ｜ TF-N OPEN ｜ D12a OPEN ｜ WEB OFF ｜ 不開 Q ｜ 不上牆 ｜ 不改台帳
+
+===== PT019-KEY-78-A00.md =====
+# PT-019 TF-N｜KEY-78　利用恰好少一人，提前結束反證
+
+A00 Astra 給 Tuzi、Hesper A03、Astra-R　·　2026-12-29（馬來西亞）  
+作者驗證（TEST） · 20 條新增具名定理（含引理與對照） · 待獨立核算及簽核
+
+**結論。** 假設一張表是最小反例。刪去任意一個速率 $v$，餘表中必有一對速率 $x,y$ 通過下面的不等式。只要有一次刪項連一對都找不到，最小性就被排除。判準只讀取 $N,v,x,y$，無須列出整場交接。這裡容許 $x=y$。
+
+## 1　什麼時候可以停
+
+設 $N\ge3$。速率取正整數，保留重複值。定義
+
+$$
+g=\gcd(x,y),\quad
+C=g\left\lceil\frac{x+y}{(N-1)g}\right\rceil,\quad
+s(z)=1+\big((v+z-1)\bmod (N\gcd(v,z))\big).
+$$
+
+兩端速率必須滿足
+
+$$
+\boxed{v\big(NC-x-y\big)+y\,s(x)+x\,s(y)\le 2xy.}
+\tag{1}
+$$
+
+`Pair` 用兩側加上 $v(x+y)$ 的形式，避免自然數減法截斷。若
+
+$$
+L(z)=\gcd(v,z)\left\lfloor\frac{v+z-1}{N\gcd(v,z)}\right\rfloor,
+$$
+
+則 $s(z)=v+z-NL(z)$。所以紙面上也可寫成 $vC\le yL(x)+xL(y)$。這個版本的 $-1$ 不可省略，因為在陪伴邊界剛好取等已經安全。Lean 核對式 (1) 的加法版本，兩種寫法另由 Python 精確互核。
+
+## 2　為何最小反例一定提供這一對
+
+給定一張 $N-1$ 項的假想最小反例，先按人數、再按速率總和取最小。刪去 $v$ 得表 $S$，它恰有 $N-2$ 項。由人數最小性，$S$ 在門檻 $1/(N-1)$ 有安全時間 $t$。**這一步用到了原表恰有 $N-1$ 項。** 若沒有此前提，也可直接另給一個小表安全時間作為假設。
+
+回到原門檻 $1/N$，同一個 $t$ 落在 $S$ 的一個安全閉段 $[A,B]$ 中。取達到最左、最右端限制的速率 $x,y\in S$。沿用 KEY-74、76，
+
+$$
+A=\frac{Ni+1}{Nx},\qquad B=\frac{N(j+1)-1}{Ny},\qquad
+i=\lfloor xt\rfloor,\quad j=\lfloor yt\rfloor .
+$$
+
+令 $\Delta=(j+1)x-iy$。小表在較強門檻安全，故 $(N-1)\Delta\ge x+y$。又 $g\mid\Delta$，所以 $\Delta\ge C$。因此
+
+$$
+B-A=\frac{N\Delta-x-y}{Nxy}>0.
+$$
+
+這個特定分界一定有正長度。其他分界仍可能只剩孤立安全點，不可刪除。
+
+假設放回 $v$ 後整場嚴格陪伴。依 KEY-76，同一圈號 $k$ 必須接滿 $[A,B]$。左端 $vA>k-1/N$，右端 $vB<k+1/N$。把兩個嚴格餘量放大成正整數，
+
+$$
+r_L=v(Ni+1)+x-Nkx>0,\qquad
+r_R=Nky+y-v\big(N(j+1)-1\big)>0.
+$$
+
+$r_L$ 與 $v+x$ 模 $N\gcd(v,x)$ 同餘，$r_R$ 與 $v+y$ 模 $N\gcd(v,y)$ 同餘。故 $r_L\ge s(x)$，$r_R\ge s(y)$。兩端共用一個 $k$，消去它可得
+
+$$
+v(N\Delta-x-y)+yr_L+xr_R=2xy.
+$$
+
+把三項都代入下界即為式 (1)。單看段長會少算兩個必須為正的整數餘量。也不能把這兩端分別分配給不同圈號。
+
+## 3　直接排除和排除最小性要分開
+
+- 若已有 $S$ 的 $1/(N-1)$ 安全證書，而且所有配對都失敗，`direct_stop` 直接否定原表的永久陪伴。這裡無需最小性。
+- 只有配對全部失敗而未給小表證書時，`forced_pair` 的逆否命題排除這張表作為最小反例。`simultaneous` 要求原表每一次刪項都必須有合格配對。各次可以由不同配對見證。
+- `tightened_reduction` 給出 $\mathrm{Why}\iff\neg\exists N,V,\ \mathrm{Joint}(N,V)\land\mathrm{AllPairs}(N,V)$。依 KEY-77，任何 `Joint` 都已蘊含反例存在。證明另一方向時才用最小性取得 `AllPairs`。沒有宣稱配對存在即可永久陪伴。
+
+## 4　兩張合法表給出的界線
+
+**八人，能提前排除。** $V=(1,2,3,5,6,7,8)$。刪去 8 後，$t=3/4$ 的最小折距為 $1/4\ge1/7$。放回 8 便恰好重逢，故 $3/4$ 本身不能當原表答案。
+
+餘下六項，容許同一速率作兩端，共 21 組無序配對。式 (1) 的左邊減右邊，最小仍為 $16$。例如 $(x,y)=(1,5)$ 給出 $C=1$、$s(1)=1$、$s(5)=5$，左邊為 $26$，右邊為 $10$。沒有合格配對。`eight_subtime`、`eight_empty`、`eight_stop` 已核對。這段的實際端點為 $[41/56,31/40]$。取 $41/56$，速率 7 的折距恰為 $7/56=1/8$，全表通過。見 `eight_equal`。
+
+**六人，配對不足以決定全場。** $V=(2,4,23,25,30)$。依次刪去各項，合格配對可取 $(23,30),(23,30),(25,30),(23,30),(23,25)$。五項都通過，原表仍在 $1/7$ 安全。`six_survives` 和 `six_safe` 表明，不能只靠否定 `AllPairs` 完成 WHY。
+
+## 5　複驗範圍
+
+`check78.py` 互核式 (1) 與整除寫法 68,590 次。對 $3\le N\le9$，從 1 至 12 互異選 $N-1$ 項，共 3,784 張合法表。只刪最大項時 1,869 張能排除最小性，允許任一刪項後共 2,236 張能排除，仍有 1,548 張通過全部配對條件。所有表另用直接整數 D3 確認有解。這是指定有限集合的結果，不能外推為全域比例。
+
+另用 $N=3,4,5$ 且故意多一項的 1,507 張表做對照。其中 58 張有嚴格全覆蓋，113 次刪項有較強門檻時間，對應 257 個較強門檻分界。各自的真實兩端皆滿足式 (1)。超員對照僅用於核對 `required` 的假設與結論。
+
+**未完成。** 尚未證出 `Joint` 與 `AllPairs` 在合法長度下不能共存。通過本輪判準只代表這一輪沒有迫出矛盾。
+
+WHY OPEN ｜ TF-N OPEN ｜ D12a OPEN ｜ WEB OFF ｜ 不開 Q ｜ 不上牆 ｜ 不改台帳
+
+===== Relay74.lean =====
+import Relay60
+
+/- PT-019 KEY-74. Every cut is a separation of centre indices.
+   All endpoints, including touching ones, are kept. -/
+namespace Relay74
+open Relay60
+
+abbrev Laps := Nat → Nat
+def Box (V : List Nat) (K : Laps) := ∀ v ∈ V, K v < v
+def left (p q : Nat) (K : Laps) (v : Nat) := q*K v+p
+def right (p q : Nat) (K : Laps) (v : Nat) := q*(K v+1)-p
+def Sep (p q : Nat) (V : List Nat) (K : Laps) :=
+  ∀ v ∈ V, ∀ u ∈ V, left p q K v * u ≤ right p q K u * v
+def Row (p q k z d : Nat) :=
+  (q*k+p)*d ≤ q*z ∧ q*z ≤ (q*(k+1)-p)*d
+def Far (p q z d : Nat) := p*d ≤ q*min (z%d) (d-z%d)
+def Level (p q : Nat) (V : List Nat) (a d : Nat) :=
+  0<a ∧ a<d ∧ ∀ v∈V, Far p q (v*a) d
+def profile (a d : Nat) : Laps := fun v => v*a/d
+def Ordered (V : List Nat) (K : Laps) :=
+  ∀ v∈V, ∀ u∈V, K v*u < (K u+1)*v
+def Across (N : Nat) (V : List Nat) (K : Laps) :=
+  ∃ v∈V, ∃ u∈V, Join N ⟨v,K v⟩ ⟨u,K u+1⟩
+
+variable {N p q k z a d u v : Nat} {V : List Nat} {K : Laps}
+
+theorem row_iff (pp : 0<p) (pq : p≤q) (hd : 0<d) :
+    Row p q k z d ↔ z/d=k ∧ Far p q z d := by
+  have pd := Nat.mul_pos pp hd
+  have qp : 0<q := by omega
+  have eq : q*(k+1)*d = q*(k*d)+q*d := by
+    rw [Nat.mul_succ,Nat.add_mul,Nat.mul_assoc]
+  have de : z%d+z/d*d=z := by rw [Nat.mul_comm (z/d),Nat.mod_add_div]
+  have md := Nat.mod_lt z hd
+  have qp' := Nat.mul_le_mul_right d (Nat.le_trans pq (Nat.le_mul_of_pos_right q (Nat.succ_pos k)))
+  have red : z/d=k → (Row p q k z d ↔ Far p q z d) := by
+    intro h
+    rw [h] at de
+    have rel := congrArg (fun w => q*w) de
+    dsimp only at rel
+    rw [Nat.mul_add] at rel
+    unfold Row Far
+    rw [Nat.add_mul,Nat.mul_assoc q k d,Nat.mul_sub_right_distrib,eq,
+      ← Nat.mul_min_mul_left,Nat.mul_sub_left_distrib]
+    omega
+  constructor
+  · intro h
+    have data := h
+    unfold Row at data
+    rw [Nat.add_mul,Nat.mul_assoc q k d,Nat.mul_sub_right_distrib,
+      Nat.mul_assoc q (k+1) d] at data
+    have lo := Nat.le_of_mul_le_mul_left (show q*(k*d)≤q*z by omega) qp
+    have up := Nat.lt_of_mul_lt_mul_left (show q*z<q*((k+1)*d) by omega)
+    have hk := Nat.div_eq_of_lt_le lo up
+    exact ⟨hk,(red hk).mp h⟩
+  · rintro ⟨hk,f⟩
+    exact (red hk).mpr f
+
+theorem unit_iff : Level 1 N V a d ↔ Safe N V a d := by
+  simp only [Level,Far,Safe,Pass,Nat.one_mul]
+
+theorem boxed (hp : Positive V) (ha : a<d) : Box V (profile a d) := by
+  intro v hv
+  apply (Nat.div_lt_iff_lt_mul (by omega : 0<d)).mpr
+  exact Nat.mul_lt_mul_of_pos_left ha (hp _ hv)
+
+theorem best_left (pos : Positive V) (ne : ∃ v,v∈V) (A : Nat → Nat) :
+    ∃ v∈V, ∀ u∈V, A u*v ≤ A v*u := by
+  induction V with
+  | nil => simp at ne
+  | cons x xs ih =>
+    have px := pos x (by simp)
+    by_cases h : ∃ y,y∈xs
+    · have small : Positive xs := fun _ m => pos _ (List.mem_cons_of_mem _ m)
+      obtain ⟨y,hy,all⟩ := ih small h
+      rcases Nat.le_total (A x*y) (A y*x) with l|r
+      · refine ⟨y,List.mem_cons_of_mem _ hy,?_⟩
+        intro u hu
+        rcases List.mem_cons.mp hu with e|e
+        · subst u; exact l
+        · exact all _ e
+      · refine ⟨x,by simp,?_⟩
+        intro u hu
+        rcases List.mem_cons.mp hu with e|e
+        · subst u; exact Nat.le_refl _
+        · have h1 := Nat.mul_le_mul_left x (all u e)
+          have h2 := Nat.mul_le_mul_left u r
+          apply Nat.le_of_mul_le_mul_left _ (small _ hy)
+          simp only [Nat.mul_comm,Nat.mul_left_comm,Nat.mul_assoc] at h1 h2 ⊢
+          omega
+    · refine ⟨x,by simp,?_⟩
+      intro u hu
+      rcases List.mem_cons.mp hu with e|e
+      · subst u; exact Nat.le_refl _
+      · exact False.elim (h ⟨_,e⟩)
+
+theorem of_level (pp : 0<p) (pq : p≤q) (s : Level p q V a d) :
+    Sep p q V (profile a d) := by
+  have hd := Nat.lt_trans s.1 s.2.1
+  have r : ∀ v∈V, Row p q (profile a d v) (v*a) d :=
+    fun v hv => (row_iff pp pq hd).mpr ⟨rfl,s.2.2 v hv⟩
+  intro v hv u hu
+  have l := Nat.mul_le_mul_left u (r v hv).1
+  have h := Nat.mul_le_mul_left v (r u hu).2
+  apply Nat.le_of_mul_le_mul_left _ hd
+  unfold left right
+  simp only [Nat.mul_comm,Nat.mul_left_comm,Nat.mul_assoc] at l h ⊢
+  omega
+
+theorem to_level (pp : 0<p) (pq : p≤q) (hp : Positive V) (ne : ∃ v,v∈V)
+    (box : Box V K) (sep : Sep p q V K) :
+    ∃ a d, Level p q V a d ∧ ∀ v∈V, profile a d v=K v := by
+  obtain ⟨x,hx,mx⟩ := best_left hp ne (left p q K)
+  have px := hp x hx
+  have qx := Nat.mul_pos (show 0<q by omega) px
+  have b : left p q K x ≤ right p q K x := by
+    have l := sep _ hx _ hx
+    rw [Nat.mul_comm _ x,Nat.mul_comm (right _ _ _ _) x] at l
+    exact Nat.le_of_mul_le_mul_left l px
+  have bound := Nat.mul_le_mul_left q (show K x+1≤x from box x hx)
+  have pa : 0<left p q K x := by unfold left;omega
+  have ad : left p q K x<q*x := by unfold right at b; omega
+  have rows : ∀ v∈V, Row p q (K v) (v*left p q K x) (q*x) := by
+    intro v hv
+    have l := Nat.mul_le_mul_left q (mx v hv)
+    have h := Nat.mul_le_mul_left q (sep x hx v hv)
+    change left p q K v * (q*x) ≤ _ ∧ _ ≤ right p q K v * (q*x)
+    simp only [Nat.mul_comm,Nat.mul_left_comm,Nat.mul_assoc] at l h ⊢
+    omega
+  exact ⟨_,_,⟨pa,ad,fun _ hv => ((row_iff pp pq qx).mp (rows _ hv)).2⟩,
+    fun _ hv => ((row_iff pp pq qx).mp (rows _ hv)).1⟩
+
+
+theorem sep_iff (pq : p≤q) :
+    Sep p q V K ↔ ∀ v∈V, ∀ u∈V, q*(K v*u)+p*(v+u) ≤ q*((K u+1)*v) := by
+  have row : ∀ v u, left p q K v * u ≤ right p q K u * v ↔
+      q*(K v*u)+p*(v+u) ≤ q*((K u+1)*v) := by
+    intro v u
+    have h := Nat.mul_le_mul_right v (Nat.le_trans pq (Nat.le_mul_of_pos_right q ((show 0<K u+1 by omega))))
+    unfold left right
+    rw [Nat.add_mul,Nat.mul_sub_right_distrib,Nat.mul_add p v u,
+      ← Nat.mul_assoc q,← Nat.mul_assoc q (K u+1)]
+    omega
+  simp only [Sep,row]
+
+theorem ordered_of_sep (pp : 0<p) (pq : p≤q) (hp : Positive V) (h : Sep p q V K) :
+    Ordered V K := by
+  intro v hv u hu
+  have l := (sep_iff pq).mp h v hv u hu
+  have g := Nat.mul_pos pp (show 0<v+u by have := hp v hv;omega)
+  exact Nat.lt_of_mul_lt_mul_left (show q*(K v*u)<q*((K u+1)*v) by omega)
+
+theorem ordered_realized (hp : Positive V) (ne : ∃ v,v∈V)
+    (box : Box V K) (ord : Ordered V K) :
+    ∃ a d, 0<a ∧ a<d ∧ ∀ v∈V, K v*d<v*a ∧ v*a<(K v+1)*d := by
+  let q := 2*V.sum+1
+  have pq : 1≤q := by unfold q;omega
+  have sep : Sep 1 q V K := by
+    apply (sep_iff pq).mpr
+    intro v hv u hu
+    have b : ∀ l : List Nat, ∀ x∈l, x≤l.sum := by
+      intro l
+      induction l with
+      | nil => simp
+      | cons w l ih =>
+        intro x hx
+        rw [List.sum_cons]
+        rcases List.mem_cons.mp hx with rfl|m
+        · omega
+        · have := ih x m; omega
+    have a1 := b V v hv
+    have a2 := b V u hu
+    have l := Nat.mul_le_mul_left q (show K v*u+1 ≤ (K u+1)*v from ord v hv u hu)
+    rw [Nat.mul_succ] at l
+    unfold q at *
+    omega
+  obtain ⟨a,d,s,h⟩ := to_level (by decide) pq hp ne box sep
+  refine ⟨a,d,s.1,s.2.1,?_⟩
+  intro v hv
+  have hd := Nat.lt_trans s.1 s.2.1
+  have eq : v*a/d = K v := h v hv
+  have nz := s.2.2 v hv
+  have rem := Nat.mod_lt (v*a) hd
+  have e := Nat.mod_add_div (v*a) d
+  rw [eq,Nat.mul_comm d] at e
+  have pos : 0<v*a%d := by
+    by_cases z : v*a%d=0
+    · simp [Far,z] at nz;omega
+    · omega
+  rw [Nat.succ_mul];omega
+
+theorem no_across_iff (hn : 2≤N) (ord : Ordered V K) :
+    ¬ Across N V K ↔ Sep 1 N V K := by
+  rw [sep_iff (by omega : 1≤N)]
+  constructor
+  · intro no v hv u hu
+    rw [Nat.one_mul]
+    exact Nat.le_of_not_gt (fun l => no ⟨_,hv,_,hu,ord v hv u hu,l⟩)
+  · rintro all ⟨v,hv,u,hu,_,l⟩
+    have h := all v hv u hu
+    rw [Nat.one_mul] at h
+    exact Nat.not_lt_of_ge h l
+
+theorem full_iff_every_cut (hn : 2≤N) (hp : Positive V) (ne : ∃ v,v∈V) :
+    Full N V ↔ ∀ K, Box V K → Ordered V K → Across N V K := by
+  constructor
+  · intro full K box ord
+    apply Classical.byContradiction
+    intro no
+    obtain ⟨_,_,s,_⟩ := to_level (by decide) (by omega : 1≤N) hp ne box
+      ((no_across_iff hn ord).mp no)
+    exact full_excludes_safe hn hp full (unit_iff.mp s)
+  · intro every
+    apply (full_iff_no_safe hn hp ne).mpr
+    rintro ⟨a,d,s⟩
+    have sep := of_level (by decide) (by omega : 1≤N) (unit_iff.mpr s)
+    have ord := ordered_of_sep (by decide) (by omega : 1≤N) hp sep
+    exact (no_across_iff hn ord).mpr sep (every _ (boxed hp s.2.1) ord)
+
+theorem closed_cut_safe (hn : 2≤N) (hp : Positive V) (ne : ∃ v,v∈V)
+    (box : Box V K) (ord : Ordered V K) (closed : ¬Across N V K) :
+    ∃ a d, Safe N V a d ∧ ∀ v∈V, profile a d v=K v := by
+  obtain ⟨a,d,s,e⟩ := to_level (by decide) (by omega : 1≤N) hp ne box
+    ((no_across_iff hn ord).mp closed)
+  exact ⟨a,d,unit_iff.mp s,e⟩
+
+theorem unit_touch : Sep 1 3 [1,2] (fun _ => 0) ∧ Safe 3 [1,2] 1 3 := by
+  simp [Sep,left,right,Safe,Pass] <;> decide
+
+end Relay74
+
+===== Relay75.lean =====
+import Relay74
+import Relay64
+
+/- PT-019 KEY-75. Exact minimax over all cuts. C is a proof clock,
+   never a claimed bound on the search cost. -/
+namespace Relay75
+open Relay60 Relay64 Relay74
+
+def sums (V : List Nat) := V.flatMap (fun v => V.map (fun u => v+u))
+def Det (K : Laps) (v u : Nat) := (K u+1)*v-K v*u
+def H (C : Nat) (K : Laps) (v u : Nat) := Det K v u * (C/(v+u))
+def Bottom (V : List Nat) (C : Nat) (K : Laps) (b : Nat) :=
+  (∃ v∈V, ∃ u∈V, H C K v u=b) ∧ ∀ v∈V, ∀ u∈V, b ≤ H C K v u
+def Top (V : List Nat) (C b : Nat) :=
+  (∃ K, Box V K ∧ Ordered V K ∧ Bottom V C K b) ∧
+  ∀ K, Box V K → Ordered V K → ∀ m, Bottom V C K m → m≤b
+
+variable {C b p q N a d v u : Nat} {V : List Nat} {K : Laps}
+
+theorem sums_mem (hv : v∈V) (hu : u∈V) : v+u∈sums V :=
+  List.mem_flatMap.mpr ⟨v,hv,List.mem_map.mpr ⟨u,hu,rfl⟩⟩
+
+theorem clock_sums (hp : Positive V) : Clock (sums V) (period (sums V)) := by
+  apply clock_exists
+  intro z hz
+  obtain ⟨x,hx,h⟩ := List.mem_flatMap.mp hz
+  obtain ⟨y,hy,rfl⟩ := List.mem_map.mp h
+  have := hp x hx
+  omega
+
+theorem measure (hc : Clock (sums V) C) (hv : v∈V) (hu : u∈V) (K : Laps) :
+    H C K v u * (v+u) = C*Det K v u := by
+  unfold H
+  rw [Nat.mul_assoc,Nat.div_mul_cancel (hc.2 _ (sums_mem hv hu)),Nat.mul_comm]
+
+theorem gap_iff (pos : Positive V) (hc : Clock (sums V) C) (o : Ordered V K)
+    (hv : v∈V) (hu : u∈V) :
+    p*C ≤ q*H C K v u ↔ q*(K v*u)+p*(v+u) ≤ q*((K u+1)*v) := by
+  have pu := pos u hu
+  have pv := pos v hv
+  have eq : (K u+1)*v=K v*u+Det K v u := by unfold Det;have := o v hv u hu;omega
+  rw [eq,Nat.mul_add q]
+  have h := measure hc hv hu K
+  constructor
+  · intro le
+    have k := Nat.mul_le_mul_right (v+u) le
+    rw [Nat.mul_assoc p C,Nat.mul_assoc q,h,Nat.mul_left_comm p C,
+      Nat.mul_left_comm q C] at k
+    have := Nat.le_of_mul_le_mul_left k hc.1
+    omega
+  · intro le
+    have k := Nat.mul_le_mul_left C (show p*(v+u) ≤ q*Det K v u by omega)
+    rw [Nat.mul_left_comm C p,Nat.mul_left_comm C q,← h,← Nat.mul_assoc p,
+      ← Nat.mul_assoc q] at k
+    rw [Nat.mul_comm _ (v+u),Nat.mul_comm (q*_) (v+u)] at k
+    exact Nat.le_of_mul_le_mul_left k (by omega)
+
+theorem exact_cut (pos : Positive V) (hc : Clock (sums V) C) (o : Ordered V K)
+    (h : Bottom V C K b) (pq : p≤q) : Sep p q V K ↔ p*C≤q*b := by
+  rw [sep_iff pq]
+  constructor
+  · intro all
+    obtain ⟨v,hv,u,hu,e⟩ := h.1
+    rw [← e]
+    exact (gap_iff pos hc o hv hu).mpr (all v hv u hu)
+  · intro le v hv u hu
+    exact (gap_iff pos hc o hv hu).mp
+      (Nat.le_trans le (Nat.mul_le_mul_left q (h.2 v hv u hu)))
+
+theorem bottom_exists (ne : ∃ v,v∈V) (C : Nat) (K : Laps) : ∃ b, Bottom V C K b := by
+  obtain ⟨v,hv⟩ := ne
+  obtain ⟨b,w,le⟩ := least_of_nat (fun z => ∃ v∈V, ∃ u∈V, H C K v u=z)
+    ⟨_,v,hv,v,hv,rfl⟩
+  exact ⟨b,w,fun v hv u hu => le _ ⟨v,hv,u,hu,rfl⟩⟩
+
+theorem bound (pos : Positive V) (hc : Clock (sums V) C) (o : Ordered V K)
+    (h : Bottom V C K b) : 0<b ∧ 2*b≤C := by
+  obtain ⟨v,hv,u,hu,e⟩ := h.1
+  have pv := pos v hv
+  have d : 0 < Det K v u := Nat.sub_pos_of_lt (o v hv u hu)
+  have g := Nat.mul_pos hc.1 d
+  rw [← measure hc hv hu K,e] at g
+  have l := Nat.mul_le_mul_right (v+v) (h.2 v hv v hv)
+  have diag : Det K v v=v := by unfold Det; rw [Nat.succ_mul];omega
+  rw [measure hc hv hv,diag,Nat.mul_add,Nat.mul_comm C v,Nat.mul_comm b v] at l
+  have l' := Nat.le_of_mul_le_mul_left (show v*(2*b) ≤ v*C by
+    rw [Nat.mul_left_comm v 2];omega) pv
+  exact ⟨Nat.pos_of_ne_zero (fun z => by rw [z,Nat.zero_mul] at g;omega),l'⟩
+
+theorem top_exists (pos : Positive V) (ne : ∃ v,v∈V) (hc : Clock (sums V) C) :
+    ∃ b, Top V C b := by
+  let Z : Laps := fun _ => 0
+  have box : Box V Z := fun _ h => pos _ h
+  have ord : Ordered V Z := by
+    intro v hv u _
+    simpa [Z] using pos v hv
+  obtain ⟨b,bh⟩ := bottom_exists ne C Z
+  let P := fun r => ∃ K, Box V K ∧ Ordered V K ∧ Bottom V C K r
+  have le : ∀ r, P r → r≤C := by
+    rintro r ⟨K,_,o,h⟩
+    have := bound pos hc o h
+    omega
+  obtain ⟨m,x,h⟩ := max_bounded P C ⟨b,Z,box,ord,bh⟩ le
+  exact ⟨m,x,fun K bx o _ r => h _ ⟨K,bx,o,r⟩⟩
+
+theorem minimax (pos : Positive V) (ne : ∃ v,v∈V) (hc : Clock (sums V) C)
+    (peak : Top V C b) (pp : 0<p) (pq : p≤q) :
+    (∃ a d, Level p q V a d) ↔ p*C≤q*b := by
+  constructor
+  · rintro ⟨a,d,s⟩
+    have sep := of_level pp pq s
+    have ord := ordered_of_sep pp pq pos sep
+    obtain ⟨z,h⟩ := bottom_exists ne C (profile a d)
+    exact Nat.le_trans ((exact_cut pos hc ord h pq).mp sep)
+      (Nat.mul_le_mul_left q (peak.2 _ (boxed pos s.2.1) ord z h))
+  · intro h
+    obtain ⟨K,bx,o,g⟩ := peak.1
+    obtain ⟨a,d,s,_⟩ := to_level pp pq pos ne bx ((exact_cut pos hc o g pq).mpr h)
+    exact ⟨a,d,s⟩
+
+theorem full_critical (hn : 2≤N) (pos : Positive V) (ne : ∃ v,v∈V)
+    (hc : Clock (sums V) C) (peak : Top V C b) : Full N V ↔ N*b<C := by
+  rw [full_iff_no_safe hn pos ne]
+  have e := minimax pos ne hc peak (by decide : 0<1) (by omega : 1≤N)
+  simp only [unit_iff,Nat.one_mul] at e
+  rw [e]
+  omega
+
+theorem sharp_pair (pos : Positive V) (hc : Clock (sums V) C)
+    (o : Ordered V K) (bot : Bottom V C K b) (s : Level b C V a d)
+    (e : ∀ v∈V, profile a d v=K v) :
+    ∃ v∈V, ∃ u∈V, b*(v+u)=C*Det K v u ∧
+      a*(v+u)=(K v+K u+1)*d := by
+  obtain ⟨v,hv,u,hu,eq⟩ := bot.1
+  have hit := measure hc hv hu K
+  rw [eq] at hit
+  refine ⟨v,hv,u,hu,hit,?_⟩
+  have hb := bound pos hc o bot
+  have hd := Nat.lt_trans s.1 s.2.1
+  have row : ∀ w∈V, Row b C (K w) (w*a) d := by
+    intro w hw
+    apply (row_iff hb.1 (by omega) hd).mpr
+    exact ⟨e w hw,s.2.2 w hw⟩
+  have x := (row _ hv).1
+  have y := (row _ hu).2
+  rw [Nat.add_mul,Nat.mul_assoc] at x
+  rw [Nat.mul_sub_right_distrib,Nat.mul_assoc] at y
+  have big := Nat.mul_pos hc.1 (Nat.mul_pos (pos u hu) s.1)
+  have y' : C*(u*a)+b*d ≤ C*((K u+1)*d) := by omega
+  have e1 := Nat.mul_le_mul_right u x
+  have e2 := Nat.mul_le_mul_right v y'
+  have rel := congrArg (fun z => z*d) hit
+  dsimp only at rel
+  have delta : Det K v u+K v*u=(K u+1)*v := Nat.sub_add_cancel (Nat.le_of_lt (o v hv u hu))
+  have eq2 := congrArg (fun z => C*(z*d)) delta
+  dsimp only at eq2
+  have gx : C*(K v*d)+b*d=C*(v*a) := by
+    apply Nat.le_antisymm x
+    apply Nat.le_of_mul_le_mul_left _ (pos u hu)
+    simp only [Nat.add_mul,Nat.mul_add,Nat.mul_comm,Nat.mul_assoc,Nat.mul_left_comm] at e1 e2 rel eq2 ⊢
+    omega
+  have gy : C*(u*a)+b*d=C*((K u+1)*d) := by
+    apply Nat.le_antisymm y'
+    apply Nat.le_of_mul_le_mul_left _ (pos v hv)
+    simp only [Nat.add_mul,Nat.mul_add,Nat.mul_comm,Nat.mul_assoc,Nat.mul_left_comm] at e1 e2 rel eq2 ⊢
+    omega
+  apply Nat.eq_of_mul_eq_mul_left hc.1
+  simp only [Nat.add_mul,Nat.mul_add,Nat.mul_one,Nat.one_mul,Nat.mul_comm,Nat.mul_assoc,
+    Nat.mul_left_comm] at gx gy ⊢
+  omega
+
+theorem at_peak (pos : Positive V) (ne : ∃ v,v∈V) (hc : Clock (sums V) C)
+    (peak : Top V C b) :
+    ∃ K a d, Box V K ∧ Ordered V K ∧ Level b C V a d ∧
+      ∃ v∈V, ∃ u∈V, b*(v+u)=C*Det K v u ∧ a*(v+u)=(K v+K u+1)*d := by
+  obtain ⟨K,bx,o,bot⟩ := peak.1
+  have pb := bound pos hc o bot
+  have bc : b≤C := by omega
+  have sep := (exact_cut pos hc o bot bc).mpr (by rw [Nat.mul_comm];exact Nat.le_refl _)
+  obtain ⟨a,d,s,e⟩ := to_level pb.1 bc pos ne bx sep
+  exact ⟨K,a,d,bx,o,s,sharp_pair pos hc o bot s e⟩
+
+theorem strict_defect (hn : 2≤N) (pos : Positive V) (ne : ∃ v,v∈V)
+    (hc : Clock (sums V) C) (peak : Top V C b) (f : Full N V) :
+    ∃ K, Box V K ∧ Ordered V K ∧ ∃ v∈V, ∃ u∈V,
+      b*(v+u)=C*Det K v u ∧ 0<Det K v u ∧ N*Det K v u+1≤v+u := by
+  obtain ⟨K,_,_,bx,o,_,v,hv,u,hu,eq,_⟩ := at_peak pos ne hc peak
+  have small := (full_critical hn pos ne hc peak).mp f
+  have lt := Nat.mul_lt_mul_of_pos_right small (show 0<v+u by have := pos v hv;omega)
+  rw [Nat.mul_assoc N,eq,Nat.mul_left_comm N C] at lt
+  exact ⟨K,bx,o,_,hv,_,hu,eq,Nat.sub_pos_of_lt (o v hv u hu),Nat.lt_of_mul_lt_mul_left lt⟩
+
+end Relay75
+
+===== Relay76.lean =====
+import Relay75
+
+/- PT-019 KEY-76. If one row is restored, its lap is constant on
+   every safe cut of the remaining table. The replacement must work
+   for the union of all those cuts. -/
+namespace Relay76
+open Relay60 Relay64 Relay74 Relay75
+
+def Same (S : List Nat) (a d b q : Nat) :=
+  ∀ v∈S, profile a d v = profile b q v
+def Masks (N v : Nat) (S : List Nat) :=
+  ∀ a d, Safe N S a d → ¬ Pass N d (v*a)
+
+variable {N a b c d q r x y z u v k l w : Nat} {V S : List Nat}
+
+theorem masks_iff (hn : 2≤N) (pos : Positive S) (pv : 0<v) :
+    Full N (v::S) ↔ Masks N v S := by
+  have hp : Positive (v::S) := by
+    intro u hu
+    rcases List.mem_cons.mp hu with rfl|h
+    · exact pv
+    · exact pos u h
+  rw [full_iff_no_safe hn hp ⟨v,by simp⟩]
+  constructor
+  · intro no a d hs p
+    apply no
+    refine ⟨a,d,hs.1,hs.2.1,?_⟩
+    intro u hu
+    rcases List.mem_cons.mp hu with rfl|h
+    · exact p
+    · exact hs.2.2 _ h
+  · rintro all ⟨a,d,ha,hd,h⟩
+    exact all a d ⟨ha,hd,fun u hu => h u (List.mem_cons_of_mem v hu)⟩ (h _ (by simp))
+
+theorem between (hn : 2≤N) (sa : Safe N S a d) (sb : Safe N S b q)
+    (same : Same S a d b q) (pr : 0<r)
+    (lo : a*r≤c*d) (hi : c*q≤b*r) : Safe N S c r := by
+  have pd := Nat.lt_trans sa.1 sa.2.1
+  have pq := Nat.lt_trans sb.1 sb.2.1
+  have pc := Nat.mul_pos sa.1 pr
+  have cp : 0<c := by
+    by_cases hz : c=0
+    · rw [hz,Nat.zero_mul] at lo;omega
+    · omega
+  have cr := Nat.lt_of_mul_lt_mul_right
+    (Nat.lt_of_le_of_lt hi (by rw [Nat.mul_comm r q]; exact Nat.mul_lt_mul_of_pos_right sb.2.1 pr : b*r<r*q))
+  refine ⟨cp,cr,?_⟩
+  intro v hv
+  have m : 1≤N := by omega
+  have f : Row 1 N (profile a d v) (v*a) d :=
+    (row_iff (by decide) m pd).mpr ⟨rfl,(unit_iff.mpr sa).2.2 _ hv⟩
+  have g : Row 1 N (profile a d v) (v*b) q :=
+    (row_iff (by decide) m pq).mpr ⟨(same _ hv).symm,(unit_iff.mpr sb).2.2 _ hv⟩
+  have rc : Row 1 N (profile a d v) (v*c) r := by
+    constructor
+    · have e := Nat.mul_le_mul_left r f.1
+      have h := Nat.mul_le_mul_left (N*v) lo
+      apply Nat.le_of_mul_le_mul_left _ pd
+      simp only [Nat.mul_comm,Nat.mul_left_comm,Nat.mul_assoc] at e h ⊢
+      omega
+    · have e := Nat.mul_le_mul_left r g.2
+      have h := Nat.mul_le_mul_left (N*v) hi
+      apply Nat.le_of_mul_le_mul_left _ pq
+      simp only [Nat.mul_comm,Nat.mul_left_comm,Nat.mul_assoc] at e h ⊢
+      omega
+  simpa only [Far,Pass,Nat.one_mul] using ((row_iff (by decide) m pr).mp rc).2
+
+theorem near_unique (hn : 2≤N) (_hd : 0<d) (j : Near N d z k) (i : Near N d z l) : k=l := by
+  have ord : ∀ k l, Near N d z k → Near N d z l → k≤l := by
+    intro s t h g
+    apply Nat.le_of_not_gt
+    intro lt
+    have u := Nat.mul_le_mul_left N (Nat.mul_le_mul_right d (show t+1≤s from lt))
+    rw [Nat.succ_mul,Nat.mul_add] at u
+    have m := Nat.mul_le_mul_right d hn
+    unfold Near at *
+    omega
+  exact Nat.le_antisymm (ord k l j i) (ord l k i j)
+
+theorem forced_lap (h : Masks N v S) (s : Safe N S a d) :
+    ∃ k, k≤v ∧ Near N d (v*a) k := by
+  apply Classical.byContradiction
+  intro no
+  apply h _ _ s
+  apply (pass_iff (Nat.lt_trans s.1 s.2.1) (Nat.mul_le_mul_left v (Nat.le_of_lt s.2.1))).mpr
+  exact fun k hk j => no ⟨k,hk,j⟩
+
+theorem touch (hn : 2≤N) (pv : 0<v) (k : Nat) :
+    Pass N (N*v) (v*(N*k+1)) := by
+  have rd : Row 1 N k (v*(N*k+1)) (N*v) := by
+    have h : N*(v*(N*k+1))=(N*k+1)*(N*v) := by
+      simp only [Nat.mul_comm,Nat.mul_left_comm,Nat.mul_assoc]
+    rw [Row,h]
+    refine ⟨Nat.le_refl _,Nat.mul_le_mul_right _ ?_⟩
+    rw [Nat.mul_succ];omega
+  have ok := (row_iff (by decide) (by omega : 1≤N) (Nat.mul_pos (by omega) pv)).mp rd
+  simpa only [Far,Pass,Nat.one_mul] using ok.2
+
+theorem no_change (hn : 2≤N) (pv : 0<v) (h : Masks N v S)
+    (sa : Safe N S a d) (sb : Safe N S b q) (same : Same S a d b q)
+    (j : Near N d (v*a) k) (i : Near N q (v*b) l) : l≤k := by
+  apply Nat.le_of_not_gt
+  intro lt
+  have lo : a*(N*v) ≤ (N*k+1)*d := by
+    rw [Nat.add_mul,Nat.one_mul,Nat.mul_assoc N k,Nat.mul_comm a, Nat.mul_assoc N v]
+    exact Nat.le_of_lt j.1
+  have hi : (N*k+1)*q ≤ b*(N*v) := by
+    have u := Nat.mul_le_mul_left N (Nat.mul_le_mul_right q (show k+1≤l from lt))
+    rw [Nat.succ_mul,Nat.mul_add] at u
+    have m := Nat.mul_le_mul_right q hn
+    rw [Nat.add_mul,Nat.one_mul,Nat.mul_assoc N k,Nat.mul_comm b,Nat.mul_assoc N v]
+    unfold Near at i
+    omega
+  exact h _ _ (between hn sa sb same (Nat.mul_pos (by omega) pv) lo hi) (touch hn pv k)
+
+theorem same_lap (hn : 2≤N) (pv : 0<v) (h : Masks N v S)
+    (sa : Safe N S a d) (sb : Safe N S b q) (same : Same S a d b q)
+    (j : Near N d (v*a) k) (i : Near N q (v*b) l) : k=l :=
+  Nat.le_antisymm (no_change hn pv h sb sa (fun u hu => (same u hu).symm) i j)
+    (no_change hn pv h sa sb same j i)
+
+
+-- Representatives need only cover the first half. A separate time in
+-- the same cell suffices; no sample is extrapolated across a centre.
+def Reps (N v : Nat) (S P : List Nat) :=
+  ∀ a d, Safe N S a d → 2*a≤d →
+    ∃ k∈P, ∃ b q, Safe N S b q ∧ Same S a d b q ∧ Near N q (v*b) k
+
+def Move (N v w k l : Nat) :=
+  N*(w*k)+w ≤ N*(v*l)+v ∧ N*(v*l)+w ≤ N*(w*k)+v
+
+def Common (N v w : Nat) (P : List Nat) :=
+  ∀ k∈P, ∃ l, Move N v w k l
+
+variable {P : List Nat}
+
+theorem whole_cuts (hn : 2≤N) (pv : 0<v) (h : Masks N v S) (rps : Reps N v S P)
+    (sa : Safe N S a d) (half : 2*a≤d) :
+    ∃ k∈P, Near N d (v*a) k := by
+  obtain ⟨k,hk,b,q,sb,e,i⟩ := rps a d sa half
+  obtain ⟨l,_,j⟩ := forced_lap h sa
+  have eq := same_lap hn pv h sa sb e j i
+  exact ⟨l,eq.symm ▸ hk,j⟩
+
+theorem shift (pw : 0<w) (j : Near N d (v*a) k) (fit : Move N v w k l) :
+    Near N d (w*a) l := by
+  have x := Nat.mul_lt_mul_of_pos_left j.1 pw
+  have y := Nat.mul_lt_mul_of_pos_left j.2 pw
+  have u := Nat.mul_le_mul_right d fit.1
+  have z := Nat.mul_le_mul_right d fit.2
+  constructor
+  · apply Nat.lt_of_mul_lt_mul_left (a:=v)
+    simp only [Nat.mul_add,Nat.add_mul,Nat.mul_assoc,Nat.mul_comm,Nat.mul_left_comm] at x u ⊢
+    omega
+  · apply Nat.lt_of_mul_lt_mul_left (a:=v)
+    simp only [Nat.mul_add,Nat.add_mul,Nat.mul_assoc,Nat.mul_comm,Nat.mul_left_comm] at y z ⊢
+    omega
+
+theorem impossible_near (hn : 2≤N) (hd : 0<d) (ha : a<d)
+    (p : Pass N d (w*a)) (j : Near N d (w*a) l) : False := by
+  have le : l≤w := by
+    apply Nat.le_of_not_gt
+    intro gt
+    have l1 := Nat.mul_le_mul_left N (Nat.mul_le_mul_right d (show w+1≤l from gt))
+    rw [Nat.succ_mul,Nat.mul_add] at l1
+    have l2 := Nat.mul_le_mul_right d hn
+    have l3 := Nat.mul_le_mul_left N (Nat.mul_le_mul_left w (Nat.le_of_lt ha))
+    unfold Near at j
+    omega
+  exact (pass_iff hd (Nat.mul_le_mul_left w (Nat.le_of_lt ha))).mp p l le j
+
+theorem replacement (hn : 2≤N) (pos : Positive S) (pv : 0<v)
+    (full : Full N (v::S)) (rps : Reps N v S P)
+    (pw : 0<w) (cm : Common N v w P) : Full N (w::S) := by
+  have hp : Positive (w::S) := by
+    intro u hu
+    rcases List.mem_cons.mp hu with rfl|h
+    · exact pw
+    · exact pos u h
+  apply (full_iff_no_safe hn hp ⟨w,by simp⟩).mpr
+  rintro ⟨a,d,s⟩
+  obtain ⟨b,sb,hb⟩ := safe_half s
+  have sa : Safe N S b d := ⟨sb.1,sb.2.1,fun u hu => sb.2.2 _ (List.mem_cons_of_mem w hu)⟩
+  obtain ⟨k,hk,j⟩ := whole_cuts hn pv ((masks_iff hn pos pv).mp full) rps sa hb
+  obtain ⟨l,h⟩ := cm k hk
+  exact impossible_near hn (Nat.lt_trans sb.1 sb.2.1) sb.2.1
+    (sb.2.2 w (by simp)) (shift pw j h)
+
+theorem rigid (m : Minimal N (v::S)) (rps : Reps N v S P) (pw : 0<w)
+    (cm : Common N v w P) : v≤w := by
+  have pos : Positive S := fun _ h => m.1.2.1 _ (List.mem_cons_of_mem v h)
+  have full := replacement m.1.1 pos (m.1.2.1 v (by simp)) m.1.2.2.2 rps pw cm
+  have hp : Positive (w::S) := by
+    intro u hu
+    rcases List.mem_cons.mp hu with rfl|h
+    · exact pw
+    · exact pos _ h
+  have le := m.2.2 _ ⟨m.1.1,hp,m.1.2.2.1,full⟩
+  simp only [List.sum_cons] at le
+  omega
+
+theorem primitive (m : Minimal N (v::S)) (rps : Reps N v S P)
+    (div : 2≤x) (dv : x ∣ v) (all : ∀ k∈P, x ∣ k) : False := by
+  obtain ⟨w,eq⟩ := dv
+  have pv := m.1.2.1 v (by simp)
+  have pw : 0<w := Nat.pos_of_ne_zero (by intro e;rw [e,Nat.mul_zero] at eq;omega)
+  have lt : w<v := by have := Nat.mul_le_mul_right w div;omega
+  apply Nat.not_le_of_gt lt
+  apply rigid m rps pw
+  intro k hk
+  obtain ⟨l,f⟩ := all k hk
+  have e : w*k=v*l := by rw [eq,f,Nat.mul_left_comm,← Nat.mul_assoc]
+  exact ⟨l,by unfold Move;rw [e];omega⟩
+
+
+structure Segment where
+  a : Nat
+  d : Nat
+  b : Nat
+  q : Nat
+  deriving DecidableEq, Repr
+
+def Certified (N : Nat) (S : List Nat) (e : Segment) :=
+  Safe N S e.a e.d ∧ Safe N S e.b e.q ∧ Same S e.a e.d e.b e.q ∧ e.a*e.q≤e.b*e.d
+
+def Inside (e : Segment) (c r : Nat) := e.a*r≤c*e.d ∧ c*e.q≤e.b*r
+
+def Atlas (N : Nat) (S : List Nat) (E : List Segment) :=
+  (∀ e∈E, Certified N S e) ∧
+  ∀ c r, Safe N S c r → 2*c≤r → ∃ e∈E, Inside e c r
+
+def LinkBoth (N w : Nat) (e : Segment) :=
+  ∃ k, Near N e.d (w*e.a) k ∧ Near N e.q (w*e.b) k
+
+variable {E : List Segment} {e : Segment}
+
+theorem inside_profile (_hn : 2≤N) (g : Certified N S e)
+    (s : Safe N S c r) (i : Inside e c r) : Same S c r e.a e.d := by
+  intro u hu
+  have mono : ∀ a d b q, 0<d → 0<q → a*q≤b*d → profile a d u ≤ profile b q u := by
+    intro a d b q pd pq le
+    have x := Nat.mul_le_mul_right q (Nat.div_mul_le_self (u*a) d)
+    have y := Nat.mul_le_mul_left u le
+    apply (Nat.le_div_iff_mul_le pq).mpr
+    apply Nat.le_of_mul_le_mul_left _ pd
+    unfold profile
+    simp only [Nat.mul_comm,Nat.mul_left_comm,Nat.mul_assoc] at x y ⊢
+    omega
+  have d1 := Nat.lt_trans g.1.1 g.1.2.1
+  have d2 := Nat.lt_trans g.2.1.1 g.2.1.2.1
+  have d3 := Nat.lt_trans s.1 s.2.1
+  have l := mono _ _ _ _ d1 d3 i.1
+  have h := mono _ _ _ _ d3 d2 i.2
+  exact Nat.le_antisymm (Nat.le_trans h (Nat.le_of_eq (g.2.2.1 u hu).symm)) l
+
+theorem link_inside (g : Certified N S e) (i : Inside e c r) (pr : 0<r)
+    (a1 : Near N e.d (w*e.a) k) (a2 : Near N e.q (w*e.b) k) :
+    Near N r (w*c) k := by
+  have pd := Nat.lt_trans g.1.1 g.1.2.1
+  have pq := Nat.lt_trans g.2.1.1 g.2.1.2.1
+  constructor
+  · have x := Nat.mul_lt_mul_of_pos_left a2.1 pr
+    have y := Nat.mul_le_mul_left (N*w) i.2
+    apply Nat.lt_of_mul_lt_mul_left (a:=e.q)
+    simp only [Nat.mul_add,Nat.mul_assoc,Nat.mul_comm,Nat.mul_left_comm] at x y ⊢
+    omega
+  · have x := Nat.mul_lt_mul_of_pos_left a1.2 pr
+    have y := Nat.mul_le_mul_left (N*w) i.1
+    apply Nat.lt_of_mul_lt_mul_left (a:=e.d)
+    simp only [Nat.mul_add,Nat.mul_assoc,Nat.mul_comm,Nat.mul_left_comm] at x y ⊢
+    omega
+
+theorem ends_necessary (hn : 2≤N) (pw : 0<w) (h : Masks N w S)
+    (g : Certified N S e) : LinkBoth N w e := by
+  obtain ⟨k,_,a1⟩ := forced_lap h g.1
+  obtain ⟨l,_,a2⟩ := forced_lap h g.2.1
+  have eq := same_lap hn pw h g.1 g.2.1 g.2.2.1 a1 a2
+  exact ⟨_,a1,eq.symm ▸ a2⟩
+
+theorem all_ends (hn : 2≤N) (pos : Positive S) (pw : 0<w) (atlas : Atlas N S E) :
+    Full N (w::S) ↔ ∀ e∈E, LinkBoth N w e := by
+  constructor
+  · intro full e he
+    exact ends_necessary hn pw ((masks_iff hn pos pw).mp full) (atlas.1 e he)
+  · intro h
+    have hp : Positive (w::S) := by
+      intro u hu
+      rcases List.mem_cons.mp hu with rfl|m
+      · exact pw
+      · exact pos u m
+    apply (full_iff_no_safe hn hp ⟨w,by simp⟩).mpr
+    rintro ⟨a,d,sa⟩
+    obtain ⟨b,sb,hb⟩ := safe_half sa
+    have s : Safe N S b d := ⟨sb.1,sb.2.1,fun _ hy => sb.2.2 _ (List.mem_cons_of_mem w hy)⟩
+    obtain ⟨e,he,i⟩ := atlas.2 b d s hb
+    obtain ⟨k,a1,a2⟩ := h e he
+    have hd := Nat.lt_trans s.1 s.2.1
+    exact impossible_near hn hd s.2.1 (sb.2.2 w (by simp)) (link_inside (atlas.1 e he) i hd a1 a2)
+
+theorem smallest_common (m : Minimal N (v::S)) (atlas : Atlas N S E) :
+    (∀ e∈E, LinkBoth N v e) ∧ ∀ w, 0<w → (∀ e∈E, LinkBoth N w e) → v≤w := by
+  have pos : Positive S := fun _ h => m.1.2.1 _ (List.mem_cons_of_mem v h)
+  have pv := m.1.2.1 v (by simp)
+  refine ⟨(all_ends m.1.1 pos pv atlas).mp m.1.2.2.2,?_⟩
+  intro w pw all
+  have hp : Positive (w::S) := by
+    intro u hu
+    rcases List.mem_cons.mp hu with rfl|h
+    · exact pw
+    · exact pos _ h
+  have le := m.2.2 _ ⟨m.1.1,hp,m.1.2.2.1,(all_ends m.1.1 pos pw atlas).mpr all⟩
+  simp only [List.sum_cons] at le
+  omega
+
+
+theorem best_right (pos : Positive V) (ne : ∃ v,v∈V) (A : Nat → Nat) :
+    ∃ v∈V, ∀ u∈V, A v*u ≤ A u*v := by
+  induction V with
+  | nil => simp at ne
+  | cons x xs ih =>
+    have px := pos x (by simp)
+    by_cases h : ∃ y,y∈xs
+    · have small : Positive xs := fun _ m => pos _ (List.mem_cons_of_mem _ m)
+      obtain ⟨y,hy,all⟩ := ih small h
+      rcases Nat.le_total (A y*x) (A x*y) with l|r
+      · refine ⟨y,List.mem_cons_of_mem _ hy,?_⟩
+        intro u hu
+        rcases List.mem_cons.mp hu with e|e
+        · subst u; exact l
+        · exact all _ e
+      · refine ⟨x,by simp,?_⟩
+        intro u hu
+        rcases List.mem_cons.mp hu with e|e
+        · subst u; exact Nat.le_refl _
+        · have h1 := Nat.mul_le_mul_left x (all u e)
+          have h2 := Nat.mul_le_mul_left u r
+          apply Nat.le_of_mul_le_mul_left _ (small _ hy)
+          simp only [Nat.mul_comm,Nat.mul_left_comm,Nat.mul_assoc] at h1 h2 ⊢
+          omega
+    · refine ⟨x,by simp,?_⟩
+      intro u hu
+      rcases List.mem_cons.mp hu with e|e
+      · subst u; exact Nat.le_refl _
+      · exact False.elim (h ⟨_,e⟩)
+
+
+def pieces (N : Nat) (S : List Nat) : List Segment :=
+  S.flatMap fun u => S.flatMap fun v =>
+    (List.range u).flatMap fun i => (List.range v).map fun j =>
+      ⟨N*i+1,N*u,N*(j+1)-1,N*v⟩
+
+theorem make_piece (hn : 2≤N) (pos : Positive S) (ne : ∃ v,v∈S)
+    (s : Safe N S a d) :
+    ∃ e∈pieces N S, Certified N S e ∧ Inside e a d := by
+  let K := profile a d
+  let A := left 1 N K
+  let B := right 1 N K
+  have box : Box S K := boxed pos s.2.1
+  have sep : Sep 1 N S K := of_level (by decide) (by omega) (unit_iff.mpr s)
+  obtain ⟨x,hx,mx⟩ := best_left pos ne A
+  obtain ⟨y,hy,my⟩ := best_right pos ne B
+  have pp : 1≤N := by omega
+  have pc : ∀ v∈S, 0<A v ∧ A v≤B v ∧ B v<N*v := by
+    intro v hv
+    have le := sep v hv v hv
+    rw [Nat.mul_comm _ v,Nat.mul_comm (right _ _ _ _) v] at le
+    have e : A v≤B v := Nat.le_of_mul_le_mul_left le (pos v hv)
+    have u := Nat.mul_le_mul_left N (show K v+1≤v from box v hv)
+    refine ⟨?_,e,?_⟩
+    · unfold A left;omega
+    · unfold A B left right at *;omega
+  have endpt : ∀ z∈S, ∀ t, A z≤t → t≤B z →
+      (∀ w∈S, A w*z ≤ t*w ∧ t*w ≤ B w*z) →
+      Safe N S t (N*z) ∧ ∀ w∈S, profile t (N*z) w=K w := by
+    intro z hz t l h all
+    have u := pc z hz
+    have hp : 0<N*z := by omega
+    have f : ∀ w∈S, profile t (N*z) w = K w ∧ Far 1 N (w*t) (N*z) := by
+      intro w hw
+      apply (row_iff (by decide) pp hp).mp
+      have l1 := Nat.mul_le_mul_left N (all w hw).1
+      have h1 := Nat.mul_le_mul_left N (all w hw).2
+      change A w*(N*z) ≤ N*(w*t) ∧ N*(w*t) ≤ B w*(N*z)
+      simp only [Nat.mul_comm,Nat.mul_left_comm,Nat.mul_assoc] at l1 h1 ⊢
+      omega
+    exact ⟨unit_iff.mp ⟨by omega,by omega,fun w hw => (f w hw).2⟩,fun w hw => (f w hw).1⟩
+  have l := endpt x hx (A x) (Nat.le_refl _) (pc x hx).2.1
+    (fun w hw => ⟨mx w hw,sep x hx w hw⟩)
+  have h := endpt y hy (B y) (pc y hy).2.1 (Nat.le_refl _)
+    (fun w hw => ⟨sep w hw y hy,my w hw⟩)
+  refine ⟨⟨A x,N*x,B y,N*y⟩,?_,⟨l.1,h.1,fun w hw => (l.2 w hw).trans (h.2 w hw).symm,?_⟩,?_⟩
+  · exact List.mem_flatMap.mpr ⟨x,hx,List.mem_flatMap.mpr ⟨y,hy,
+      List.mem_flatMap.mpr ⟨K x,List.mem_range.mpr (box x hx),
+      List.mem_map.mpr ⟨K y,List.mem_range.mpr (box y hy),rfl⟩⟩⟩⟩
+  · have le := Nat.mul_le_mul_left N (show A x*y ≤ B y*x from sep x hx y hy)
+    change A x*(N*y) ≤ B y*(N*x)
+    simpa only [Nat.mul_comm,Nat.mul_left_comm,Nat.mul_assoc] using le
+  · have row : ∀ v∈S, Row 1 N (K v) (v*a) d := fun v hv =>
+      (row_iff (by decide) pp (Nat.lt_trans s.1 s.2.1)).mpr ⟨rfl,(unit_iff.mpr s).2.2 v hv⟩
+    have lo : A x*d≤N*(x*a) := (row x hx).1
+    have hi : N*(y*a)≤B y*d := (row y hy).2
+    rw [← Nat.mul_assoc,Nat.mul_comm (N*x)] at lo
+    rw [← Nat.mul_assoc,Nat.mul_comm (N*y)] at hi
+    exact ⟨lo,hi⟩
+
+theorem atlas_exists (hn : 2≤N) (pos : Positive S) (ne : ∃ v,v∈S) :
+    ∃ E, Atlas N S E := by
+  classical
+  let E := (pieces N S).filter fun e => decide (Certified N S e ∧ 2*e.a≤e.d)
+  refine ⟨E,?_,?_⟩
+  · intro e he
+    have h := of_decide_eq_true (List.mem_filter.mp he).2
+    exact h.1
+  · intro c r s half
+    obtain ⟨e,m,g,i⟩ := make_piece hn pos ne s
+    have le := Nat.mul_le_mul_left 2 i.1
+    have h := Nat.mul_le_mul_right e.d half
+    have z : 2*e.a≤e.d := by
+      apply Nat.le_of_mul_le_mul_left _ (Nat.lt_trans s.1 s.2.1)
+      simp only [Nat.mul_comm,Nat.mul_left_comm,Nat.mul_assoc] at le h ⊢
+      omega
+    exact ⟨e,List.mem_filter.mpr ⟨m,decide_eq_true ⟨g,z⟩⟩,i⟩
+
+end Relay76
+
+===== Relay77.lean =====
+import Relay76
+
+/- PT-019 KEY-77. A simultaneous comparison of all surviving cuts.
+   Every digit in the argument uses the SAME pair of integers i,j. -/
+namespace Relay77
+open Relay60 Relay64 Relay74 Relay75 Relay76
+
+def digit (B v i k : Nat) := B*(i*k%v)/v
+def code (B v i : Nat) : List Nat → Nat
+  | [] => 0
+  | k::P => digit B v i k + B*code B v i P
+
+variable {N B v k i j w l a d : Nat} {P S : List Nat}
+
+theorem digit_lt (pb : 0<B) (pv : 0<v) (i k : Nat) : digit B v i k<B :=
+  (Nat.div_lt_iff_lt_mul pv).mpr (Nat.mul_lt_mul_of_pos_left (Nat.mod_lt _ pv) pb)
+
+theorem code_lt (pb : 0<B) (pv : 0<v) (i : Nat) (P : List Nat) :
+    code B v i P < B^P.length := by
+  induction P with
+  | nil => simp [code]
+  | cons k P ih =>
+    have e := Nat.mul_le_mul_left B (show code B v i P+1≤B^P.length from ih)
+    rw [Nat.mul_succ] at e
+    rw [code,List.length_cons,Nat.pow_succ,Nat.mul_comm (B^P.length)]
+    have := digit_lt pb pv i k
+    omega
+
+theorem same_digit (pb : 0<B) (pv : 0<v) (e : code B v i P=code B v j P) :
+    ∀ k∈P, digit B v i k=digit B v j k := by
+  induction P with
+  | nil => simp
+  | cons x P ih =>
+    rw [code,code] at e
+    have f := congrArg (fun y => y%B) e
+    dsimp only at f
+    rw [Nat.add_mul_mod_self_left,Nat.add_mul_mod_self_left,
+      Nat.mod_eq_of_lt (digit_lt pb pv i x),Nat.mod_eq_of_lt (digit_lt pb pv j x)] at f
+    have t := Nat.eq_of_mul_eq_mul_left pb
+      (show B*code B v i P=B*code B v j P by omega)
+    intro k hk
+    rcases List.mem_cons.mp hk with z|z
+    · subst k;exact f
+    · exact ih t _ z
+
+theorem slots (f : Nat → Nat) (X Y : List Nat) (nd : X.Nodup)
+    (mem : ∀ i∈X, f i∈Y) (inj : ∀ i∈X, ∀ j∈X, f i=f j → i=j) : X.length≤Y.length := by
+  induction X generalizing Y with
+  | nil => simp
+  | cons x X ih =>
+    obtain ⟨nx,tail⟩ := List.nodup_cons.mp nd
+    have y := mem x (by simp)
+    have m : ∀ i∈X, f i∈Y.erase (f x) := by
+      intro i hi
+      have ne : f i ≠ f x := by
+        intro h
+        have e := inj i (by simp [hi]) x (by simp) h
+        exact nx (e ▸ hi)
+      exact (List.mem_erase_of_ne ne).mpr (mem i (by simp [hi]))
+    have b := ih _ tail m (fun i hi j hj =>
+      inj i (List.mem_cons_of_mem _ hi) j (List.mem_cons_of_mem _ hj))
+    rw [List.length_erase_of_mem y] at b
+    have := List.length_pos_of_mem y
+    simp only [List.length_cons]
+    omega
+
+theorem repeat_code (pb : 0<B) (large : B^P.length < v) :
+    ∃ i j, i<j ∧ j<v ∧ code B v i P = code B v j P := by
+  apply Classical.byContradiction
+  intro no
+  have hp : 0<v := by omega
+  let f := fun z => code B v z P
+  have mem : ∀ i∈List.range v, f i ∈ List.range (B^P.length) :=
+    fun i _ => List.mem_range.mpr (code_lt pb hp i P)
+  have inj : ∀ i∈List.range v, ∀ j∈List.range v, f i=f j → i=j := by
+    intro i hi j hj eq
+    have ll : ¬i<j := fun h => no ⟨i,j,h,List.mem_range.mp hj,eq⟩
+    have rr : ¬j<i := fun h => no ⟨j,i,h,List.mem_range.mp hi,eq.symm⟩
+    omega
+  have := slots f _ _ (List.nodup_range v) mem inj
+  simp only [List.length_range] at this
+  omega
+
+theorem bin_gap (pv : 0<v) {x y : Nat} (eq : B*x/v = B*y/v) : B*x<B*y+v := by
+  have e := Nat.mod_add_div (B*x) v
+  have f := Nat.mod_add_div (B*y) v
+  rw [eq] at e
+  have := Nat.mod_lt (B*x) pv
+  omega
+
+theorem code_gap (pv : 0<v) (lt : i<j) (e : digit B v i k = digit B v j k) :
+    ∃ l, Near B v ((j-i)*k) l := by
+  have u := Nat.mod_add_div (i*k) v
+  have y := Nat.mod_add_div (j*k) v
+  have b := Nat.mod_lt (i*k) pv
+  have c := Nat.mod_lt (j*k) pv
+  have z := Nat.mul_le_mul_right k (Nat.le_of_lt lt)
+  have le : i*k/v ≤ j*k/v := by
+    apply Nat.le_of_not_gt
+    intro g
+    have h := Nat.mul_le_mul_left v (show j*k/v+1 ≤ i*k/v from g)
+    rw [Nat.mul_succ] at h
+    omega
+  let l := j*k/v - i*k/v
+  have al : v*l + v*(i*k/v) = v*(j*k/v) := by
+    rw [← Nat.mul_add, Nat.sub_add_cancel le]
+  have rem : (j-i)*k + i*k%v = l*v + j*k%v := by
+    rw [Nat.mul_sub_right_distrib,Nat.mul_comm l v]
+    omega
+  unfold digit at e
+  have e1 := bin_gap pv e
+  have e2 := bin_gap pv e.symm
+  have r := congrArg (fun t => B*t) rem
+  dsimp only at r
+  rw [Nat.mul_add,Nat.mul_add] at r
+  exact ⟨l,by unfold Near;omega⟩
+
+theorem flip_gap (pb : 0<B) (_pv : 0<v) (lt : w<v) (h : Near B v (w*k) l) :
+    Near B v ((v-w)*k) (k-l) := by
+  have le : l≤k := by
+    apply Nat.le_of_not_gt
+    intro g
+    have l1 := Nat.mul_le_mul_left B (Nat.mul_le_mul_right v (show k+1≤l from g))
+    rw [Nat.succ_mul,Nat.mul_add] at l1
+    have l2 := Nat.le_mul_of_pos_left v pb
+    have l3 := Nat.mul_le_mul_left B (Nat.mul_le_mul_right k (Nat.le_of_lt lt))
+    rw [Nat.mul_comm v k] at l3
+    unfold Near at h
+    omega
+  have x := congrArg (fun t => B*(t*k)) (Nat.sub_add_cancel (Nat.le_of_lt lt))
+  have y := congrArg (fun t => B*(t*v)) (Nat.sub_add_cancel le)
+  dsimp only at x y
+  rw [Nat.add_mul,Nat.mul_add,Nat.mul_comm v k] at x
+  rw [Nat.add_mul,Nat.mul_add] at y
+  unfold Near at *
+  omega
+
+theorem fit_gap (half : 2*w≤v) (h : Near (2*N) v (w*k) l) :
+    Move N v w k l := by
+  unfold Near at h
+  rw [Nat.mul_assoc,Nat.mul_assoc] at h
+  unfold Move
+  rw [Nat.mul_comm l v] at h
+  omega
+
+theorem common_move (hn : 2≤N) (large : (2*N)^P.length < v) :
+    ∃ w, 0<w ∧ 2*w≤v ∧ Common N v w P := by
+  have pb : 0<2*N := by omega
+  have pv : 0<v := by omega
+  obtain ⟨i,j,ij,jv,e⟩ := repeat_code pb large
+  have all := same_digit pb pv e
+  by_cases half : 2*(j-i)≤v
+  · refine ⟨j-i,by omega,half,?_⟩
+    intro k hk
+    obtain ⟨l,h⟩ := code_gap pv ij (all k hk)
+    exact ⟨_,fit_gap half h⟩
+  · refine ⟨v-(j-i),by omega,by omega,?_⟩
+    intro k hk
+    obtain ⟨l,h⟩ := code_gap pv ij (all k hk)
+    exact ⟨_,fit_gap (by omega) (flip_gap pb pv (by omega) h)⟩
+
+theorem necessary_size (m : Minimal N (v::S)) (rps : Reps N v S P) :
+    v ≤ (2*N)^P.length := by
+  apply Nat.le_of_not_gt
+  intro large
+  obtain ⟨w,pw,h,all⟩ := common_move m.1.1 large
+  have := rigid m rps pw all
+  omega
+
+
+variable {V W : List Nat} {E : List Segment}
+
+theorem total_perm (p : V.Perm W) : V.sum=W.sum := by
+  induction p with
+  | nil => rfl
+  | cons _ _ ih => simp [ih]
+  | swap => simp only [List.sum_cons];omega
+  | trans _ _ i j => exact i.trans j
+
+theorem bad_perm (p : V.Perm W) (b : Bad N V) : Bad N W := by
+  obtain ⟨hn,hp,hl,full⟩ := b
+  have pos : Positive W := fun _ h => hp _ (p.mem_iff.mpr h)
+  have len : W.length+1=N := by rw [← p.length_eq,hl]
+  refine ⟨hn,pos,len,?_⟩
+  apply (full_iff_no_safe hn pos (nonempty_of_size hn len)).mpr
+  rintro ⟨a,d,s⟩
+  exact full_excludes_safe hn hp full
+    (show Safe N V a d from ⟨s.1,s.2.1,fun _ h => s.2.2 _ (p.mem_iff.mp h)⟩)
+
+theorem restore (m : Minimal N V) (hv : v∈V) : Minimal N (v::V.erase v) := by
+  have p := List.perm_cons_erase hv
+  exact ⟨bad_perm p m.1,m.2.1,fun W b => (total_perm p).symm ▸ m.2.2 W b⟩
+
+theorem sample (hn : 2≤N) (atlas : Atlas N S E)
+    (h : ∀ e∈E, LinkBoth N v e) : ∃ P, P.length=E.length ∧ Reps N v S P := by
+  classical
+  have ex : ∀ e, ∃ k, e∈E → Near N e.d (v*e.a) k := by
+    intro e
+    by_cases he : e∈E
+    · obtain ⟨k,l,_⟩ := h e he
+      exact ⟨k,fun _ => l⟩
+    · exact ⟨0,fun ha => False.elim (he ha)⟩
+  let f := fun e => Classical.choose (ex e)
+  refine ⟨E.map f,List.length_map _ _,?_⟩
+  intro a d s half
+  obtain ⟨e,he,i⟩ := atlas.2 a d s half
+  exact ⟨f e,List.mem_map_of_mem f he,_,_,(atlas.1 e he).1,
+    inside_profile hn (atlas.1 e he) s i, Classical.choose_spec (ex e) he⟩
+
+theorem atlas_size (m : Minimal N V) (hv : v∈V)
+    (atlas : Atlas N (V.erase v) E) : v≤(2*N)^E.length := by
+  have r := restore m hv
+  obtain ⟨P,eq,rps⟩ := sample m.1.1 atlas (smallest_common r atlas).1
+  rw [← eq]
+  exact necessary_size r rps
+
+-- A finite conjunction for each row: all cuts at once.
+def First (N v : Nat) (E : List Segment) :=
+  (∀ e∈E, LinkBoth N v e) ∧
+    ∀ w, 0<w → w<v → ¬ (∀ e∈E, LinkBoth N w e)
+
+def Joint (N : Nat) (V : List Nat) :=
+  3≤N ∧ Positive V ∧ V.length+1=N ∧
+    ∀ v∈V, ∃ E, Atlas N (V.erase v) E ∧ First N v E ∧ v≤(2*N)^E.length
+
+theorem first_everywhere (m : Minimal N V) (hv : v∈V) (atlas : Atlas N (V.erase v) E) :
+    First N v E := by
+  obtain ⟨all,le⟩ := smallest_common (restore m hv) atlas
+  exact ⟨all,fun w pw lt e => Nat.not_le_of_gt lt (le w pw e)⟩
+
+theorem at_least_three (m : Minimal N V) : 3≤N := by
+  have h := m.1.1
+  have len := m.1.2.2.1
+  have pos := m.1.2.1
+  have f := m.1.2.2.2
+  by_cases n : N=2
+  · rw [n] at h len f
+    cases V with
+    | nil => simp at len
+    | cons v S =>
+      cases S with
+      | cons u T => simp at len
+      | nil =>
+        have p := pos v (by simp)
+        apply False.elim
+        apply full_excludes_safe h pos f (a:=1) (d:=2*v)
+        refine ⟨by decide,by omega,?_⟩
+        intro w hw
+        have eq : w=v := by simpa using hw
+        subst w
+        simpa using touch (N:=2) (by decide) p 0
+  · omega
+
+theorem joint_of_minimal (m : Minimal N V) : Joint N V := by
+  have hn := at_least_three m
+  refine ⟨hn,m.1.2.1,m.1.2.2.1,?_⟩
+  intro v hv
+  have s := restore m hv
+  have l := s.1.2.2.1
+  simp only [List.length_cons] at l
+  have ne := List.length_pos_iff_exists_mem.mp (show 0<(V.erase v).length by omega)
+  have pos : Positive (V.erase v) := fun _ h => s.1.2.1 _ (List.mem_cons_of_mem v h)
+  obtain ⟨E,g⟩ := atlas_exists m.1.1 pos ne
+  exact ⟨E,g,first_everywhere m hv g,atlas_size m hv g⟩
+
+theorem bad_of_joint (h : Joint N V) : Bad N V := by
+  obtain ⟨hn,hp,hl,all⟩ := h
+  obtain ⟨v,hv⟩ := nonempty_of_size (by omega) hl
+  obtain ⟨E,g,k,_⟩ := all _ hv
+  have p := List.perm_cons_erase hv
+  have pos : Positive (v::V.erase v) := fun _ hm => hp _ (p.mem_iff.mpr hm)
+  have ps : Positive (V.erase v) := fun _ hh => pos _ (List.mem_cons_of_mem v hh)
+  have full := (all_ends (by omega) ps (hp v hv) g).mpr k.1
+  exact bad_perm p.symm ⟨by omega,pos,by rw [← p.length_eq,hl],full⟩
+
+theorem global_reduction : Why ↔ ¬∃ N V, Joint N V := by
+  constructor
+  · rintro why ⟨N,V,h⟩
+    obtain ⟨hn,hp,hl,full⟩ := bad_of_joint h
+    exact global_iff.mp why _ _ hn hp hl full
+  · intro no
+    apply Classical.byContradiction
+    intro neg
+    obtain ⟨_,_,m⟩ := minimal_of_not_why neg
+    exact no ⟨_,_,joint_of_minimal m⟩
+
+-- Two intentionally overfull controls, outside N-1 input length.
+def gap59 : List Segment := [⟨1,15,2,27⟩,⟨4,15,8,27⟩,⟨13,27,1,2⟩]
+def gap111 : List Segment := [⟨1,3,1,3⟩,⟨13,33,14,33⟩,⟨16,33,1,2⟩]
+
+theorem concrete_slot (s : Safe 3 S a d) (half : 2*a≤d) (hv : v∈S) :
+    ∃ k, 2*k<v ∧ (3*k+1)*d≤3*(v*a) ∧ 3*(v*a)≤(3*k+2)*d := by
+  have hd := Nat.lt_trans s.1 s.2.1
+  let k := profile a d v
+  have g : Row 1 3 k (v*a) d :=
+    (row_iff (by decide) (by decide) hd).mpr ⟨rfl,(unit_iff.mpr s).2.2 v hv⟩
+  have h := Nat.mul_le_mul_left v half
+  rw [Nat.mul_left_comm v 2] at h
+  unfold Row at g
+  rw [show 3*(k+1)-1=3*k+2 by omega] at g
+  refine ⟨k,?_,g⟩
+  apply Nat.lt_of_mul_lt_mul_right (a:=d)
+  rw [Nat.add_mul,Nat.one_mul,Nat.mul_assoc] at g
+  rw [Nat.mul_assoc]
+  omega
+
+theorem atlas_gap59 : Atlas 3 [5,9] gap59 := by
+  constructor
+  · intro e he
+    simp only [gap59,List.mem_cons,List.not_mem_nil,or_false] at he
+    rcases he with rfl|rfl|rfl <;>
+      simp [Certified,Safe,Pass,Same,profile] <;> decide
+  · intro a d h half
+    obtain ⟨k,hk,l,p⟩ := concrete_slot h half (v:=5) (by simp)
+    obtain ⟨j,hj,r,q⟩ := concrete_slot h half (v:=9) (by simp)
+    have pa := h.1
+    have ad := h.2.1
+    simp [gap59,Inside]
+    have ks : k=0 ∨ k=1 ∨ k=2 := by omega
+    have js : j=0 ∨ j=1 ∨ j=2 ∨ j=3 ∨ j=4 := by omega
+    rcases ks with rfl|rfl|rfl <;> rcases js with rfl|rfl|rfl|rfl|rfl <;>
+      simp only [Nat.reduceMul,Nat.reduceAdd] at * <;> omega
+
+theorem atlas_gap111 : Atlas 3 [1,11] gap111 := by
+  constructor
+  · intro e he
+    simp only [gap111,List.mem_cons,List.not_mem_nil,or_false] at he
+    rcases he with rfl|rfl|rfl <;>
+      simp [Certified,Safe,Pass,Same,profile] <;> decide
+  · intro a d h half
+    obtain ⟨k,hk,l,p⟩ := concrete_slot h half (v:=1) (by simp)
+    obtain ⟨j,hj,r,q⟩ := concrete_slot h half (v:=11) (by simp)
+    have pa := h.1
+    have ad := h.2.1
+    simp [gap111,Inside]
+    have ks : k=0 := by omega
+    have js : j=0 ∨ j=1 ∨ j=2 ∨ j=3 ∨ j=4 ∨ j=5 := by omega
+    rcases ks with rfl <;> rcases js with rfl|rfl|rfl|rfl|rfl|rfl <;>
+      simp only [Nat.reduceMul,Nat.reduceAdd] at * <;> omega
+
+
+theorem full14 : Full 3 [14,5,9] := by
+  apply (all_ends (by decide) (by simp [Positive]) (by decide) atlas_gap59).mpr
+  simp [gap59]
+  exact ⟨⟨1,by simp [Near]⟩,⟨4,by simp [Near]⟩,⟨7,by simp [Near]⟩⟩
+
+theorem reroute4 : Full 3 [4,5,9] := by
+  apply (all_ends (by decide) (by simp [Positive]) (by decide) atlas_gap59).mpr
+  simp [gap59]
+  exact ⟨⟨0,by simp [Near]⟩,⟨1,by simp [Near]⟩,⟨2,by simp [Near]⟩⟩
+
+theorem sufficient_only (pw : 0<w) (lt : w<14) : ¬ Common 3 14 w [1,4,7] := by
+  intro h
+  obtain ⟨a,ha⟩ := h 1 (by simp)
+  obtain ⟨b,hb⟩ := h 4 (by simp)
+  obtain ⟨c,hc⟩ := h 7 (by simp)
+  unfold Move at *
+  have casesW : w=1 ∨ w=2 ∨ w=3 ∨ w=4 ∨ w=5 ∨ w=6 ∨ w=7 ∨ w=8 ∨ w=9 ∨ w=10 ∨ w=11 ∨ w=12 ∨ w=13 := by omega
+  rcases casesW with rfl|rfl|rfl|rfl|rfl|rfl|rfl|rfl|rfl|rfl|rfl|rfl|rfl <;> omega
+
+theorem pairwise_only :
+    (LinkBoth 3 3 ⟨1,3,1,3⟩ ∧ LinkBoth 3 3 ⟨13,33,14,33⟩) ∧
+    (LinkBoth 3 6 ⟨1,3,1,3⟩ ∧ LinkBoth 3 6 ⟨16,33,1,2⟩) ∧
+    (LinkBoth 3 2 ⟨13,33,14,33⟩ ∧ LinkBoth 3 2 ⟨16,33,1,2⟩) :=
+  ⟨⟨⟨1,by simp [Near]⟩,⟨1,by simp [Near]⟩⟩,
+   ⟨⟨2,by simp [Near]⟩,⟨3,by simp [Near]⟩⟩,
+   ⟨⟨1,by simp [Near]⟩,⟨1,by simp [Near]⟩⟩⟩
+
+theorem first12 : First 3 12 gap111 := by
+  constructor
+  · simp [gap111]
+    exact ⟨⟨4,by simp [Near]⟩,⟨5,by simp [Near]⟩,⟨6,by simp [Near]⟩⟩
+  · intro w pw lt all
+    simp [gap111,LinkBoth,Near] at all
+    obtain ⟨⟨k,hk⟩,⟨j,hj⟩,⟨i,hi⟩⟩ := all
+    omega
+
+theorem exact12 : Full 3 [12,1,11] ∧ ∀ w, 0<w → w<12 → ¬ Full 3 [w,1,11] := by
+  refine ⟨(all_ends (by decide) (by simp [Positive]) (by decide) atlas_gap111).mpr first12.1,?_⟩
+  intro w pw lt full
+  exact first12.2 w pw lt ((all_ends (by decide) (by simp [Positive]) pw atlas_gap111).mp full)
+
+end Relay77
+
+===== Relay78.lean =====
+import Relay77
+
+/- KEY-78. Necessary endpoint inequalities for the deletion of any one
+   speed. The pair test needs only the three speeds and N. -/
+namespace Relay78
+open Relay60 Relay64 Relay74 Relay76 Relay77
+variable {N x y v a b c d i j k m : Nat} {S V : List Nat}
+
+def leastPos (M a : Nat) := (a-1)%M+1
+def slack (N v x : Nat) := leastPos (N*Nat.gcd v x) (v+x)
+def leastDet (N x y : Nat) :=
+  let g := Nat.gcd x y
+  let D := (N-1)*g
+  g*((x+y+D-1)/D)
+def Pair (N v x y : Nat) :=
+  v*(N*leastDet N x y) + y*slack N v x + x*slack N v y ≤
+    v*(x+y)+2*x*y
+
+theorem tighten (pa : 0<a) (h : m*b < a+m*c) :
+    leastPos m a + m*b ≤ a + m*c := by
+  have eq : (a+m*c-1-m*b)+m*b=(a-1)+m*c := by omega
+  have t := congrArg (fun z => z%m) eq
+  simp only [Nat.add_mul_mod_self_left] at t
+  have := Nat.mod_le (a+m*c-1-m*b) m
+  unfold leastPos
+  omega
+
+theorem refine_slack (pv : 0<v) (du : Nat.gcd v x ∣ b) (dw : Nat.gcd v x ∣ c)
+    (h : N*b < v+x+N*c) :
+    slack N v x + N*b ≤ v+x+N*c := by
+  obtain ⟨p,rfl⟩ := du
+  obtain ⟨q,rfl⟩ := dw
+  rw [← Nat.mul_assoc,← Nat.mul_assoc] at h ⊢
+  exact tighten (by omega) h
+
+theorem dvd_left (h : a ∣ b) (m : Nat) : a ∣ m*b := by
+  obtain ⟨k,rfl⟩ := h
+  exact ⟨m*k,Nat.mul_left_comm _ _ _⟩
+
+theorem dvd_right (h : a ∣ b) (m : Nat) : a ∣ b*m := by
+  rw [Nat.mul_comm]; exact dvd_left h _
+
+theorem least_det_bound (hn : 2≤N) (px : 0<x)
+    (h : (N-1)*(i*y)+(x+y) ≤ (N-1)*((j+1)*x)) :
+    leastDet N x y + i*y ≤ (j+1)*x := by
+  let g := Nat.gcd x y
+  have pg : 0<g := Nat.gcd_pos_of_pos_left y px
+  have pd := Nat.mul_pos (by omega : 0<N-1) pg
+  obtain ⟨p,u⟩ := dvd_left (Nat.gcd_dvd_right x y) i
+  obtain ⟨q,w⟩ := dvd_left (Nat.gcd_dvd_left x y) (j+1)
+  change i*y=g*p at u
+  change (j+1)*x=g*q at w
+  rw [u,w,← Nat.mul_assoc,← Nat.mul_assoc] at h
+  have ord : p≤q := Nat.le_of_mul_le_mul_left (by omega) pd
+  have le : (x+y+(N-1)*g-1)/((N-1)*g) < q-p+1 := by
+    apply (Nat.div_lt_iff_lt_mul pd).mpr
+    rw [Nat.mul_comm (q-p+1),Nat.mul_add,Nat.mul_sub_left_distrib,Nat.mul_one]
+    omega
+  rw [u,w]
+  unfold leastDet
+  change g*((x+y+(N-1)*g-1)/((N-1)*g))+g*p ≤ g*q
+  rw [← Nat.mul_add]
+  exact Nat.mul_le_mul_left _ (by omega)
+
+theorem margins (hn : 2≤N) (pv : 0<v)
+    (le : Near N (N*x) (v*(N*i+1)) k)
+    (ri : Near N (N*y) (v*(N*(j+1)-1)) k) :
+    slack N v x + N*(k*x) ≤ v+x+N*(v*i) ∧
+    slack N v y + N*(v*(j+1)) ≤ v+y+N*(k*y) := by
+  constructor
+  · apply refine_slack pv (dvd_left (Nat.gcd_dvd_right _ _) k)
+      (dvd_right (Nat.gcd_dvd_left _ _) i)
+    apply Nat.lt_of_mul_lt_mul_left (a:=N)
+    have t := le.2
+    simp only [Nat.mul_add,Nat.mul_one,Nat.mul_assoc,Nat.mul_comm,Nat.mul_left_comm] at t ⊢
+    omega
+  · apply refine_slack pv (dvd_right (Nat.gcd_dvd_left _ _) (j+1))
+      (dvd_left (Nat.gcd_dvd_right _ _) k)
+    have h : 1≤N*(j+1) := by rw [Nat.mul_succ]; omega
+    have t := Nat.add_lt_add_right ri.1 (N*v)
+    have eq : N*(v*(N*(j+1)-1)) + N*v = N*(v*(N*(j+1))) := by
+      rw [← Nat.mul_add,← Nat.mul_succ,Nat.succ_eq_add_one,Nat.sub_add_cancel h]
+    rw [eq] at t
+    apply Nat.lt_of_mul_lt_mul_left (a:=N)
+    simp only [Nat.mul_add,Nat.mul_one,Nat.mul_assoc,Nat.mul_comm,Nat.mul_left_comm] at t ⊢
+    omega
+
+theorem combine (hn : 2≤N) (pv : 0<v) (px : 0<x)
+    (sep : (N-1)*(i*y)+(x+y) ≤ (N-1)*((j+1)*x))
+    (le : Near N (N*x) (v*(N*i+1)) k)
+    (ri : Near N (N*y) (v*(N*(j+1)-1)) k) : Pair N v x y := by
+  have h := Nat.mul_le_mul_left (N*v) (least_det_bound hn px sep)
+  obtain ⟨l,r⟩ := margins hn pv le ri
+  have u := Nat.mul_le_mul_left y l
+  have w := Nat.mul_le_mul_left x r
+  unfold Pair
+  rw [Nat.two_mul,Nat.add_mul]
+  simp only [Nat.mul_add,Nat.add_mul,Nat.mul_assoc,Nat.mul_comm,Nat.mul_left_comm,
+    Nat.one_mul,Nat.mul_one] at h u w ⊢
+  omega
+
+theorem end_profile (hn : 2≤N) (px : 0<x) (lo : N*i≤a) (hi : a<N*(i+1)) :
+    profile a (N*x) x=i := by
+  have pd : 0<N*x := Nat.mul_pos (by omega) px
+  apply Nat.div_eq_of_lt_le (k:=i) (m:=x*a) (n:=N*x)
+  · have t := Nat.mul_le_mul_left x lo
+    simpa only [Nat.mul_comm,Nat.mul_left_comm,Nat.mul_assoc] using t
+  · have t := Nat.mul_lt_mul_of_pos_left hi px
+    simpa only [Nat.mul_comm,Nat.mul_left_comm,Nat.mul_assoc] using t
+
+theorem from_cut (hn : 3≤N) (pv : 0<v) (pos : Positive S)
+    (st : Safe (N-1) S a d) (full : Full N (v::S))
+    (hx : x∈S) (hy : y∈S)
+    (good : Certified N S ⟨N*i+1,N*x,N*(j+1)-1,N*y⟩)
+    (atT : Inside ⟨N*i+1,N*x,N*(j+1)-1,N*y⟩ a d) : Pair N v x y := by
+  have hn2 : 2≤N := by omega
+  have weak : Safe N S a d := by
+    refine ⟨st.1,st.2.1,?_⟩
+    intro u hu
+    exact Nat.le_trans (st.2.2 u hu) (Nat.mul_le_mul_right _ (by omega : N-1≤N))
+  have sam := inside_profile hn2 good weak atT
+  have tx := sam x hx
+  have ty := (sam y hy).trans (good.2.2.1 y hy)
+  change profile a d x = profile (N*i+1) (N*x) x at tx
+  change profile a d y = profile (N*(j+1)-1) (N*y) y at ty
+  have li := end_profile (i:=i) hn2 (pos x hx) (Nat.le_add_right (N*i) 1)
+    (by rw [Nat.mul_succ];omega)
+  have rj := end_profile (i:=j) (a:=N*(j+1)-1) hn2 (pos y hy)
+    (by rw [Nat.mul_succ];omega) (by rw [Nat.mul_succ];omega)
+  have hp : 1≤N-1 := by omega
+  have sep := (sep_iff hp).mp (of_level (by decide) hp (unit_iff.mpr st)) x hx y hy
+  rw [tx,ty,li,rj,Nat.one_mul] at sep
+  obtain ⟨k,l,r⟩ := ends_necessary hn2 pv ((masks_iff hn2 pos pv).mp full) good
+  exact combine hn2 pv (pos x hx) sep l r
+
+theorem required (hn : 3≤N) (pv : 0<v) (pos : Positive S) (ne : ∃ x,x∈S)
+    (st : Safe (N-1) S a d) (full : Full N (v::S)) :
+    ∃ x∈S, ∃ y∈S, Pair N v x y := by
+  have weak : Safe N S a d := by
+    refine ⟨st.1,st.2.1,?_⟩
+    intro u hu
+    exact Nat.le_trans (st.2.2 u hu) (Nat.mul_le_mul_right _ (by omega : N-1≤N))
+  obtain ⟨e,member,good,atT⟩ := make_piece (by omega) pos ne weak
+  obtain ⟨x,hx,g⟩ := List.mem_flatMap.mp member
+  obtain ⟨y,hy,t⟩ := List.mem_flatMap.mp g
+  obtain ⟨i,_,f⟩ := List.mem_flatMap.mp t
+  obtain ⟨j,_,rfl⟩ := List.mem_map.mp f
+  exact ⟨x,hx,y,hy,from_cut hn pv pos st full hx hy good atT⟩
+
+def Possible (N v : Nat) (S : List Nat) := ∃ x∈S, ∃ y∈S, Pair N v x y
+def AllPairs (N : Nat) (V : List Nat) := ∀ v∈V, Possible N v (V.erase v)
+
+theorem direct_stop (hn : 3≤N) (pv : 0<v) (pos : Positive S) (ne : ∃ x,x∈S)
+    (st : Safe (N-1) S a d) (no : ¬Possible N v S) :
+    ¬ Full N (v::S) := fun f => no (required hn pv pos ne st f)
+
+theorem forced_pair (f : Minimal N (v::S)) : Possible N v S := by
+  have hn := at_least_three f
+  have len := f.1.2.2.1
+  rw [List.length_cons] at len
+  have pos : Positive S := fun _ hu => f.1.2.1 _ (List.mem_cons_of_mem _ hu)
+  have ne := List.length_pos_iff_exists_mem.mp (show 0<S.length by omega)
+  obtain ⟨a,d,st⟩ := smaller_safe f (M:=N-1) (by omega) (by omega) pos (by omega)
+  exact required hn (f.1.2.1 v (by simp)) pos ne st f.1.2.2.2
+
+theorem simultaneous (f : Minimal N V) : AllPairs N V :=
+  fun _ hv => forced_pair (restore f hv)
+
+theorem tightened_reduction : Why ↔ ¬∃ N V, Joint N V ∧ AllPairs N V := by
+  constructor
+  · rintro why ⟨n,t,h,_⟩
+    exact global_reduction.mp why ⟨n,t,h⟩
+  · intro cut
+    apply Classical.byContradiction
+    intro neg
+    obtain ⟨n,t,mn⟩ := minimal_of_not_why neg
+    exact cut ⟨n,t,joint_of_minimal mn,simultaneous mn⟩
+
+-- A legal eight-runner instance: the stronger time is itself covered.
+theorem eight_subtime : Safe 7 [1,2,3,5,6,7] 3 4 ∧ ¬Pass 8 4 (8*3) := by
+  simp only [Safe,List.mem_cons,List.not_mem_nil,or_false]
+  refine ⟨⟨by decide,by decide,?_⟩,by unfold Pass; decide⟩
+  intro u hu
+  rcases hu with rfl|rfl|rfl|rfl|rfl|rfl <;> unfold Pass <;> decide
+
+theorem eight_empty : ¬Possible 8 8 [1,2,3,5,6,7] := by
+  rintro ⟨x,hx,y,hy,g⟩
+  simp only [List.mem_cons,List.not_mem_nil,or_false] at hx hy
+  rcases hx with rfl|rfl|rfl|rfl|rfl|rfl <;>
+    rcases hy with rfl|rfl|rfl|rfl|rfl|rfl <;>
+    apply absurd g <;> unfold Pair <;> decide
+
+theorem eight_stop : ¬Full 8 [8,1,2,3,5,6,7] := by
+  apply direct_stop (by decide) (by decide) _ ⟨1,by simp⟩ eight_subtime.1 eight_empty
+  intro u hu
+  simp only [List.mem_cons,List.not_mem_nil,or_false] at hu
+  omega
+
+theorem eight_equal : Safe 8 [8,1,2,3,5,6,7] 41 56 ∧
+    8*min (7*41%56) (56-7*41%56) = 56 := by
+  refine ⟨⟨by decide,by decide,?_⟩,by decide⟩
+  intro u hu
+  simp only [List.mem_cons,List.not_mem_nil,or_false] at hu
+  rcases hu with rfl|rfl|rfl|rfl|rfl|rfl|rfl <;> unfold Pass <;> decide
+
+-- All pairs are only a necessary condition, even with legal length.
+theorem six_survives : AllPairs 6 [2,4,23,25,30] := by
+  intro u hu
+  simp only [List.mem_cons,List.not_mem_nil,or_false] at hu
+  rcases hu with rfl|rfl|rfl|rfl|rfl
+  · exact ⟨23,by decide,30,by decide,by unfold Pair;decide⟩
+  · exact ⟨23,by decide,30,by decide,by unfold Pair;decide⟩
+  · exact ⟨25,by decide,30,by decide,by unfold Pair;decide⟩
+  · exact ⟨23,by decide,30,by decide,by unfold Pair;decide⟩
+  · exact ⟨23,by decide,25,by decide,by unfold Pair;decide⟩
+
+theorem six_safe : Safe 6 [2,4,23,25,30] 1 7 := by
+  refine ⟨by decide,by decide,?_⟩
+  intro u hu
+  simp only [List.mem_cons,List.not_mem_nil,or_false] at hu
+  rcases hu with rfl|rfl|rfl|rfl|rfl <;> unfold Pass <;> decide
+
+end Relay78
+
+终端公式（TF）OPEN · 关网（WEB OFF）· 不上墙、不改台账

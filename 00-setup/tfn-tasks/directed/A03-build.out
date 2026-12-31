@@ -1,0 +1,46 @@
+PT019-A00-DIRECTED.md: OK
+lean/Cases.lean: OK
+lean/Directed.lean: OK
+lean/Endpoint.lean: OK
+lean/PrimeLift.lean: OK
+lean/TFN_Spec_v02.lean: OK
+check.py: OK
+experiment.py: OK
+gen.py: OK
+probe.py: OK
+search.py: OK
+expected.txt: OK
+sample.txt: OK
+sample.out: OK
+build.sh: OK
+replay.sh: OK
+axioms.txt: OK
+Lean (version 4.16.0, aarch64-unknown-linux-gnu, commit 128a1e6b0a82, Release)
+Building TFN_Spec_v02
+Building Endpoint
+Building Directed
+Building Cases
+Building PrimeLift
+'PT019Spec.Directed.readOverlap' depends on axioms: [propext, Quot.sound]
+'PT019Spec.Directed.pair_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PT019Spec.Directed.transport' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PT019Spec.Directed.accept_of_pass' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PT019Spec.Directed.feasible_of_pass' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PT019Spec.Directed.twoCuts' depends on axioms: [propext, Quot.sound]
+'PT019Spec.Directed.twoCuts_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PT019Spec.Directed.twoCuts_read' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PT019Spec.Directed.gapPairs' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PT019Spec.Directed.wide_read' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PT019Spec.DirectedCases.signedMerge7' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PT019Spec.DirectedCases.directed9' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PT019Spec.DirectedCases.witness7' depends on axioms: [propext, Quot.sound]
+'PT019Spec.DirectedCases.witness9' depends on axioms: [propext, Quot.sound]
+'PT019Spec.PrimeLift.choose' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PT019Spec.PrimeLift.selectBase' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PT019Spec.PrimeLift.selectSecond' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PT019Spec.PrimeLift.safePerturb' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PT019Spec.PrimeLift.pinRead' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PT019Spec.PrimeLift.pinBox' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PT019Spec.PrimeLift.cancel_of_prime' depends on axioms: [propext, Quot.sound]
+'PT019Spec.PrimeLift.primePin' depends on axioms: [propext, Classical.choice, Quot.sound]
+Directed Lean PASS

@@ -1,0 +1,7 @@
+PASS GLM 320: speed 9 lap 2 alone covers I1 (base model p=2,N=8)
+PASS GLM 320: speed 7 lap 2 alone covers I2
+PASS GLM 313: nine table safe at 5/54
+PASS GLM 318: nine table safe at 25/36
+PASS GLM 313: 17 (k=3) covers left part, 15 (k=3) covers right part, overlap
+PASS GLM 318: 15 (k=6) and 17 (k=7) one handover cover I=[7/18,113/270]
+6 / 6

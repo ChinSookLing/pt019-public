@@ -1,0 +1,16 @@
+N,p,K,positions,final 6 2 2 3 7/10
+N,p,K,positions,final 10 2 3 4 13/18
+N,p,K,positions,final 18 2 4 5 25/34
+N,p,K,positions,final 34 2 5 6 49/66
+N,p,K,positions,final 12 3 2 5 25/33
+(3, 6, 9, 12, 15, 21, 24, 1, 110, 23, 26)
+early simple denominators not vetoed []
+0 0 1/33 vetoes [1]
+0 1 4/11 vetoes [110]
+0 2 23/33 vetoes [23]
+1 1 14/33 vetoes [26]
+1 2 25/33 vetoes []
+N,p,K,positions,final 30 3 3 7 67/87
+N,p,K,positions,final 30 5 2 9 121/145
+N,p,K,positions,final 56 7 2 13 337/385
+big replacement final 25/33

@@ -1,0 +1,9 @@
+PASS manifest 71
+PASS regenerate Case10
+PASS 15 cuts, standard & extra row N=2..22
+PASS {'arc': 138000, 'prefix': 69000, 'small': 20240, 'far': 7990, 'reflected': 2570, 'odd': 3424}
+PASS unbounded samples
+PASS 13+8 regressions
+PASS Lean 29 modules
+PASS K10 44 declarations
+ELAPSED 31 s

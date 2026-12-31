@@ -1,0 +1,34 @@
+SHA256 d0d86517118ffd5e22557ae248a949c8d522725f5de0c44d8c5f2fe727f5a822 cl7bind.py
+SHA256 91d2f18acf1fb00a98635155b594c1a1ab9343d6cb65c18a15bef57e5ca07807 d4cl7.py
+SHA256 8b43b6158c88bd0d599988394f62202f3aea2920b162acceb5be9c4be0b166d4 dispatch7.py
+SHA256 b61348c49d1e221cbb6d320a4a94e8f0df30ee6ea150834a49941170492e1936 dom7.py
+SHA256 9c0c4d1b6487846772f5df5936d14fdffd059c5df365e1183c36f42b7a0f58fe g2cl7.py
+SHA256 6f9d792d68e634c9c48a4bc64dbd31316f45a1d3fef5342e4cbe4b6011034c1c plane7.py
+SHA256 9f7f23c557045704824a3fce0c9b2bdc2d87d685a8f770f0dc6aa36a9dca5802 threefcl7.py
+OK  dispatch7.py:30  def dispatch7(u, log=None):        | entry from u (Q130 dispatch, dim L 0-5)
+OK  dispatch7.py:42  G.chain_zr(u, A, x, log)           | d=1..3 route -> g2cl7.chain_zr
+OK  dispatch7.py:46  T.certify(u, A, x)                 | d=4 route: g7.dispatch -> threefcl7.certify
+OK  dispatch7.py:50  T.certify(u, A, x)                 | d=5 route: K1 + reduce12 -> threefcl7.certify
+OK  g2cl7.py:93  def chain_zr(u, A, x, log):        | d=1..3 ZR/C3 chain
+OK  g2cl7.py:117  threef.certify(u,                  | d=1..3 chain_zr rank-2 end -> threefcl7.certify
+OK  g2cl7.py:187  threef.certify(sorted(u)           | edge mode -> threefcl7.certify
+OK  threefcl7.py:21  import d4cl7 as d4                 | binding: module d4 = cl7chain_v4/d4cl7.py
+OK  threefcl7.py:48  def certify(u, A, x):              | certify definition
+OK  threefcl7.py:56  d4.witness(u, A, x)                | below 21L: table branch -> d4cl7.witness
+OK  d4cl7.py:17  sys.path.insert(0, os.path.dirname | binding: plane7 resolved from the d4cl7 directory first
+OK  d4cl7.py:20  import plane7 as P7                | binding: P7 = cl7chain_v4/plane7.py (v3)
+OK  d4cl7.py:26  def witness(u, A, x):              | witness definition
+OK  d4cl7.py:28  P7.r7_read(A, x, u)                | witness -> plane7.r7_read
+OK  d4cl7.py:32  assert ok(u, a, D)                 | 7.14 closed acceptance recomputed
+OK  plane7.py:136  def r7_read(A, x, u=None):         | r7_read definition
+OK  plane7.py:138  table = family_prep(A)             | r7_read -> family_prep (family stage, cached per A)
+OK  plane7.py:109  def family_prep(A):                | family_prep definition
+OK  plane7.py:113  check_family(A)                    | family_prep -> check_family
+OK  plane7.py:114  _CACHE[key] = polygons(key)        | family_prep -> polygons (v3 change: windows W, identity clip skip I)
+OK  plane7.py:79  def polygons(rows, tau=TAU):       | polygons definition
+OK  plane7.py:146  t = read_prepared(table, x)        | r7_read -> read_prepared (per-x stage)
+OK  plane7.py:118  def read_prepared(table, x):       | read_prepared definition
+OK  plane7.py:150  assert 0 < a < D and all(7 * min(  | R7-EX closed check on uu
+witness_scan_reference call sites in cl7chain_v4: 0
+runtime SHA assertion of plane7 in cl7chain_v4: NO (binding = directory byte copy + this receipt)
+RESULT links 24/24 OK

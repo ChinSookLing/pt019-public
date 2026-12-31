@@ -1,0 +1,24 @@
+PT019-Q100 poly45 v2 stress summary (TEST only; nothing here is PROOF). python 3.12.16
+tasks 34, rows 833, failing rows 0
+E0 rows=16 noexc=16 ref_ok=16 iter<=bound=16/16 max_bits=8193 max_iters/bound=0.0213 max_secs=0.037
+ER rows=666 noexc=666 ref_ok=666 iter<=bound=666/666 max_bits=8192 max_iters/bound=0.0280 max_secs=0.046
+EF rows=30 noexc=30 ref_ok=30 iter<=bound=30/30 max_bits=8331 max_iters/bound=0.0600 max_secs=0.095
+RR rows=84 noexc=84 ref_ok=84 iter<=bound=84/84 max_bits=8192 max_iters/bound=0.0286 max_secs=1.698
+RF rows=6 noexc=6 ref_ok=6 iter<=bound=6/6 max_bits=8330 max_iters/bound=0.0600 max_secs=0.133
+SV rows=2 noexc=2 ref_ok=2 iter<=bound=2/2 max_bits=2084 max_iters/bound=0.1799 max_secs=5.415
+CR rows=8 noexc=8 ref_ok=8 iter<=bound=0/0 max_bits=1384 max_iters/bound=- max_secs=0.591
+CS rows=21 noexc=21 ref_ok=21 iter<=bound=21/21 max_bits=697 max_iters/bound=0.0594 max_secs=0.000
+frozen v1 crash records (CR: first n with RecursionError for (F_n, F_(n-1)); stack-frame dependent):
+  CR:2000:0:egcd  py=3.12.16;lim=2000;pad=0;entry=egcd;frozen_first_RecursionError_n=1995;frozen_ok_n=1994;v2_on_n*=returned
+  CR:2000:0:rule  py=3.12.16;lim=2000;pad=0;entry=rule;frozen_first_RecursionError_n=1995;frozen_ok_n=1994;v2_on_n*=returned
+  CR:2000:100:egcd  py=3.12.16;lim=2000;pad=100;entry=egcd;frozen_first_RecursionError_n=1895;frozen_ok_n=1894;v2_on_n*=returned
+  CR:2000:100:rule  py=3.12.16;lim=2000;pad=100;entry=rule;frozen_first_RecursionError_n=1895;frozen_ok_n=1894;v2_on_n*=returned
+  CR:1000:0:egcd  py=3.12.16;lim=1000;pad=0;entry=egcd;frozen_first_RecursionError_n=995;frozen_ok_n=994;v2_on_n*=returned
+  CR:1000:0:rule  py=3.12.16;lim=1000;pad=0;entry=rule;frozen_first_RecursionError_n=995;frozen_ok_n=994;v2_on_n*=returned
+  CR:1000:100:egcd  py=3.12.16;lim=1000;pad=100;entry=egcd;frozen_first_RecursionError_n=895;frozen_ok_n=894;v2_on_n*=returned
+  CR:1000:100:rule  py=3.12.16;lim=1000;pad=100;entry=rule;frozen_first_RecursionError_n=895;frozen_ok_n=894;v2_on_n*=returned
+CS default-limit scan: frozen raises at 7 of 21 n values; first n=999; v2 returned on all, ref_ok 21/21
+VERDICT ALL-PASS (TEST)
+plan 34 tasks; finished 34
+gate: q093 eq rc=0 sha=995cd08d5a48cee1438e2241a6f1e75bfa4a00a1eb514325502d17b3afbc0f9c q093 long rc=0 sha=c0be56f6dbffaffc4d629c304d6f32033ba0b4fbf31556133f00ef3f4a1a0ba3 (Opus long.out c0be56f6...) long: byte-identical to Opus long.out E0 rc=0 #end E0:edge rows=16 fail=0 CS rc=0 #end CS:pilot rows=21 fail=0 
+label TEST; nothing here is PROOF

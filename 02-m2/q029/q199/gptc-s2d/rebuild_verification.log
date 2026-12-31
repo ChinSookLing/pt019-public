@@ -1,0 +1,23 @@
+Python 3.13.5, stdlib, WEB OFF, assertions enabled
+Initial + two reruns: all result TSV files byte-identical; stdout identical.
+A268_total: 268
+prior_A: 191
+S2D_new: 77
+A_remaining: 0
+Qwen_summary: 101
+Qwen_detail: 72
+Qwen_missing: 29
+Qwen_previous: 24
+input_checks: 376
+full_old_component_checks: 24
+subpool_checks: 54
+event_cap_checks: 231
+early_hit_replay: 3
+local_centres: 12
+FP_local_failure: 3
+full_dispatch_replay: 0
+S2D_DIAGNOSTIC_RESIDUAL: 7
+S2D_EDGE_CONDITIONAL: 8
+S2D_LITERAL_MODEL_RESIDUAL: 3
+S2D_OLD_SLOT_CONDITIONAL: 49
+S2D_RESERVE_CONDITIONAL: 10

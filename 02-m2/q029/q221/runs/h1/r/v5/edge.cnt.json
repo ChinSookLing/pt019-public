@@ -1,0 +1,16 @@
+{
+ "args": [
+  "nat",
+  "edge",
+  "3",
+  "20",
+  "edge"
+ ],
+ "cfg": "v5",
+ "counts": {
+  "plane7.family_prep": 1852,
+  "plane7.r7_read": 1852
+ },
+ "exit": null,
+ "script": "q132/run132.py"
+}

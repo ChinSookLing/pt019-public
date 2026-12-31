@@ -1,0 +1,3 @@
+{"label": "forced at 2nd prime 379 (row0 divisible by 367)", "N": 8, "n": 5000, "secs": 1.6, "stats": {"shift": 5000, "primes": {"379": 5000}}, "fails": [], "nfail": 0}
+{"label": "forced at 2nd prime 389 (row0 divisible by 383)", "N": 9, "n": 5000, "secs": 1.6, "stats": {"shift": 5000, "primes": {"389": 5000}}, "fails": [], "nfail": 0}
+{"label": "forced at 2nd prime 367 (row0 divisible by 269)", "N": 10, "n": 5000, "secs": 1.7, "stats": {"shift": 5000, "primes": {"367": 5000}}, "fails": [], "nfail": 0}

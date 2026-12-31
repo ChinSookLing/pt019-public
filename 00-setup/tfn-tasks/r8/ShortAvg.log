@@ -1,0 +1,8 @@
+R8o/ShortAvg.lean:91:41: error: ambiguous, possible interpretations 
+  _root_.not_imp : ¬(?m.8755 → ?m.8756) ↔ ?m.8755 ∧ ¬?m.8756
+  
+  Classical.not_imp : ¬(?m.8757 → ?m.8758) ↔ ?m.8757 ∧ ¬?m.8758
+'PT019Spec.R8Short.avg_exists' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PT019Spec.R8Short.grid_accept' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PT019Spec.R8Short.row_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PT019Spec.R8Short.short_accept' depends on axioms: [propext, Classical.choice, Quot.sound]

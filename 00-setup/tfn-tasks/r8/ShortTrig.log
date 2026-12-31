@@ -1,0 +1,3 @@
+'PT019Spec.R8Short.fejer' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PT019Spec.R8Short.T_id' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PT019Spec.R8Short.WT_point' depends on axioms: [propext, Classical.choice, Quot.sound]

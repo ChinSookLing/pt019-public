@@ -1,0 +1,6 @@
+PT019/TFN_R30_v3.lean:187:9: error: function expected at
+  Prod.Lex.lt_iff
+term has type
+  ?m.11588 < ?m.11589 ↔
+    (ofLex ?m.11588).1 < (ofLex ?m.11589).1 ∨
+      (ofLex ?m.11588).1 = (ofLex ?m.11589).1 ∧ (ofLex ?m.11588).2 < (ofLex ?m.11589).2

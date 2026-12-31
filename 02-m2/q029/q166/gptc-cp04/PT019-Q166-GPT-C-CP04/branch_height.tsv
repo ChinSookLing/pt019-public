@@ -1,0 +1,10 @@
+exit	normalized_time_bits_or_handoff	L142_lift_width_ell	domain
+finite	10	none	b<=8; fixed table
+rank4	7+2*b	not reached	b=max bit_length(normalized U)
+rank3-Z14	7+2*b	not reached	b=max bit_length(normalized U)
+middle-babai	7+2*b	not reached	b=max bit_length(normalized U)
+rank3	7+2*b	not reached	b=max bit_length(normalized U)
+rank2	7+2*b	not reached	b=max bit_length(normalized U)
+rank1	7+2*b	5389983382646+525975061312*b	b=max bit_length(normalized U)
+plane-middle-prefix	handoff	not reached	b=max bit_length(normalized U)
+plane-low-prefix	handoff	5389983382646+525975061312*b	b=max bit_length(normalized U)

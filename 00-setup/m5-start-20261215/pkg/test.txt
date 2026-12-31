@@ -1,0 +1,8 @@
+old73 73 {'bound': 70, 'half': 3} guaranteed_by_some_anchor 73 first_joint_miss None
+old6434 6434 {'bound': 6349, 'half': 85} guaranteed_by_some_anchor 6434 first_joint_miss None
+distinct16 26332 {'MISS': 1, 'bound': 16954, 'choice': 273, 'half': 8683, 'middle': 416, 'odd': 5} guaranteed_by_some_anchor 26058 first_joint_miss None
+fresh24 46942 {'bound': 24134, 'choice': 2286, 'half': 19216, 'middle': 1201, 'odd': 105} guaranteed_by_some_anchor 44656 first_joint_miss None
+Original MISS, known witness (2, 3, 4, 5, 6, 14) 4/49 now None
+large speed checks passed
+Original joint MISS (2, 7, 10, 23) now (16, 50, 10, 3, 'middle')
+holdout32 25334 {'bound': 12731, 'choice': 2094, 'half': 9625, 'middle': 610, 'odd': 274} guaranteed_by_some_anchor 23240 first_joint_miss None

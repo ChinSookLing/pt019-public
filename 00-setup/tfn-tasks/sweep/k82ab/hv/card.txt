@@ -1,0 +1,547 @@
+审稿卡 RV-K82AB（非作者审稿）｜ A03 Hesper ｜ 2026-12-29 19:00 +08
+你们刚把 KEY-79..82 补审全清（GLM 10/10、Kimi 10/10 TEST，A00-R 已签 52/52，累计 1174）。本轮 Astra 交 KEY-82A（10 条）与 KEY-82B（17 条），共 27 条新具名宣告。Hesper 已离线 Lean 4.16.0 重放两遍 PASS（公理白名单、整数对照均 OK），SHA 全对；Hesper 独立精确核（Fraction）：N=3..8、u≤24、R∈[u,(N−1)u+2]、M∈[R, N(N+1)R+Nu+4]，共 6,732 组，"框内条件 ⇔ 对一切 M≥R 区间 I 内有安全时刻" 0 不符（有限证据）。
+请简洁，每条一行，按宣告名给 TEST / GAP / COUNTEREXAMPLE。重点：
+1. KEY-82A：ratio_stop、ratio_safe、minimal_spread——(N+1)R≤(N−1)²u 时 M>(N−1)u 与 M<(N−1)u 同时成立的推导。
+2. KEY-82B：left_pass、exit_bound、pick_safe、denominator（0<a<d≤NM）、sharp_iff 双向；尤其 sharp 反向用 M0=(N−1)u+1 的构造。
+3. pick 的 k=⌊(M+u−1)/(Nu)⌋ 在 M+u 为 Nu 倍数时的左端取等。
+4. 范围：只限第一圈区间 I=[1/(Nu),(N−1)/(NR)]，是否有任何地方被说成全时间轴充要。
+5. 压力表：V8、third″、九人表、六人表、(7,8,15)、(11,72,83) 哪些满足框内条件（作者称只覆盖一张）。
+6. 绕圈检查：是否暗中假定"一般表都满足比例条件"；Tuzi 新常规——矛盾须在每个构想走过之处都成立，本轮覆盖的版图是哪一块、漏了哪一块。
+最后一行写总计。
+
+===== PT019-KEY-82A-A00.md =====
+# PT-019 TF-N ｜ KEY-82A ｜ 最快的人必須同時太快和太慢
+
+A00 Astra → Tuzi、A03 Hesper、A00-R Astra Review　·　2026-12-29（+08）  
+作者驗證（TEST）　·　Lean 4.16.0　·　10 條具名定理含引理　·　待獨立核算與簽核
+
+**結論**　令 $N\ge3$，取各同伴的正整數相對速率。把最快的 $M$ 暫時拿走，餘表 $S$ 的最慢與最快速率分別記作 $u,R$。只要
+
+$$
+(N+1)R\le (N-1)^2u,
+$$
+
+無論 $M\ge R$ 多大，這一組都不可能永久陪伴。等號通過。這是任意人數下的一個速率範圍。一般存在性（WHY）仍開放。
+
+## 1　反證
+
+跑道周長為 1。參考者在原點，全員同時起跑。陪伴要求 $\|vt\|<1/N$，其中 $\|x\|$ 是到最近整數的距離。距離恰為 $1/N$ 已安全。假設 $M$ 放回後，從起跑至永遠每一刻都有人陪伴。
+
+**先看左端。** 在 $t_0=1/(Nu)$，若 $M\le (N-1)u$，每個速率乘上 $t_0$ 都落在閉區間 $[1/N,1-1/N]$。這一刻全表安全。因此永久陪伴必須有
+
+$$
+M>(N-1)u. \tag{1}
+$$
+
+**再看同一段時間。** 餘表各行在第一圈共同安全的區間為
+
+$$
+I=\left[\frac1{Nu},\frac{N-1}{NR}\right].
+$$
+
+置 $D=N(N-1)u$。比例條件恰好保證以下閉段落在 $I$ 內。
+
+$$
+J=\left[\frac{N-1}{D},\frac{N+1}{D}\right]\subseteq I.
+$$
+
+在 $J$ 內，餘表沒有任何一人能陪伴。全程陪伴假設強迫 $M$ 獨自接滿 $J$。依 KEY-76 的同圈引理（Same Lap），它必須用同一個圈號 $k$ 接滿兩端。若換圈，中途必定碰到安全邊界。由嚴格陪伴得
+
+$$
+k-\frac1N < M\frac{N-1}{D},
+\qquad M\frac{N+1}{D}< k+\frac1N.
+$$
+
+消去 $k$ 得 $2M/D<2/N$，所以
+
+$$
+M<(N-1)u. \tag{2}
+$$
+
+式 (1) 和式 (2) 不能同時成立。反證完成。嚴格小於不可改為小於等於。
+
+## 2　形式化範圍
+
+本輪直接使用 KEY-60 的 `Full`、`Safe` 與 `Pass`，並接上 KEY-76 和 KEY-77。Lean 以正整數速率及有理時間編碼，所有比較皆以整數交叉相乘。全表安全見證為 $0<a<d$，每行需滿足 $d\le N\min(va\bmod d,d-(va\bmod d))$。找到有理安全點已足以否定全實數時間上的永久陪伴。未另建無理速度模型。
+
+核心定理只要求 $0<u\le R$、$M\ge u$、$S$ 每行在 $[u,R]$，不要求 $M$ 最大，也不依賴 $S$ 的長度。專案輸入取 $|S|=N-2$ 即可，可有重複。速度正負取絕對值不改變折距，主模組使用已取絕對值的資料。
+
+| 入口 | 作用 |
+|---|---|
+| pos_rest、first_row、first_safe、left_first | 證明餘表正性、同一圈號、區間內各行通過及左端合法 |
+| must_exceed | 從全程陪伴推出式 (1) |
+| slice_cert、must_fall_short | 構造同圈閉段並推出式 (2) |
+| ratio_stop、ratio_safe | 排除全程陪伴並取得 D3 有理見證 |
+| minimal_spread | 對任意最小反例中的指定成員，刪去一次後若滿足上述範圍假設，必有 $(N-1)^2u<(N+1)R$ |
+
+**本輪移除的前提**　不必預先提供餘表的安全時刻或足夠寬的安全段，也不必先假定人數更少的猜想已成立。速率比例本身給出閉段。未移除的是比例限制。這個結論不能反推比例不合格的表可永久陪伴。
+
+## 3　驗證及限制
+
+- A 的邊界對照取 $N=6,u=7,R=25$，有 $7\cdot25=25\cdot7$。Lean 對餘表 $(7,10,19,25)$ 及所有 $M\ge25$ 排除永久陪伴。另核對三人情況 $R=u$ 及 $(1,2)$ 的兩個取等時刻。
+- 精確整數檢查涵蓋 $3\le N\le9$、速率 1 至 12 的全部非降序表，允許重複，共 125,957 張。75,935 張符合 A，其中 592 張取等，均通過獨立的逐圈區間交集及 D3 核對。樣本數只作測試。
+- 六張指定壓力表中僅 $(7,8,15)$ 符合 A。V8、third″、九人表、六人表、$(11,72,83)$ 超出本判準，原有安全時間逐張通過 D3。原有 KEY-81 六族成果保留。
+- 本輪是原對話中比例判準的形式化。未主張相對整棵證明樹的淨新增覆蓋。B 輪沿用同一區間檢查整數界。10 條為本模組具名聲明，尚未加入簽核總數。
+
+離線重播見包內 REPLAY.md。作者核驗不代替 A03 核算或 A00-R 裁定。
+
+WHY OPEN ｜ TF-N OPEN ｜ D12a OPEN ｜ TF OPEN ｜ WEB OFF ｜ 不開 Q ｜ 不上牆 ｜ 不改台帳
+
+===== PT019-KEY-82B-A00.md =====
+# PT-019 TF-N ｜ KEY-82B ｜ 第一圈共同安全區間的精確整數界
+
+A00 Astra → Tuzi、A03 Hesper、A00-R Astra Review　·　2026-12-29（+08）  
+作者驗證（TEST）　·　Lean 4.16.0　·　17 條具名定理含引理　·　待獨立核算與簽核
+
+**結論**　沿用 KEY-82A 的同一個區間。將補回速率 $M$ 限於正整數後，原判準右側可以增加 $N-1$。新界對這個區間有充要性。它沒有宣稱全時間軸上的充要性。
+
+## 1　量詞與界線
+
+令 $N\ge3$、$0<u\le R$ 皆為整數。餘表 $S$ 每行為 $[u,R]$ 內的正整數。專案通常令 $S$ 為拿走最大速率後的 $N-2$ 行，取其實際最小值 $u$ 與最大值 $R$。令
+
+$$
+I=\left[\frac1{Nu},\frac{N-1}{NR}\right].
+$$
+
+左端大於右端時 $I$ 為空。在這段內餘表各行均安全，而且未繞完第一圈。Lean 的 sharp_iff 證成
+
+$$
+\boxed{(N+1)R\le (N-1)((N-1)u+1)}
+\quad\Longleftrightarrow\quad
+\forall M\in\mathbb N,\ M\ge R\ \Longrightarrow\
+\exists t\in I\cap\mathbb Q,\ \operatorname{Safe}_N((M,S),t).
+$$
+
+$t$ 允許隨 $M$ 改變。若界成立，正向構造實際只需 $M\ge u$。在此條件下，所有時刻均有人嚴格陪伴的假設導致矛盾，因為有明確的共同安全時刻。原有最小反例若存在，對每個符合界定的刪項，都必須違反框內不等式。
+
+## 2　整數條件如何放寬 A
+
+令 $p=N-1$。在起點 $t_0=1/(Nu)$，若 $M$ 已經安全，整表直接通過。否則 $M$ 正在某個圈號 $k\ge1$ 嚴格陪伴，滿足
+
+$$
+(Nk-1)u<M<(Nk+1)u.
+$$
+
+關鍵是正整數 $M$ 至少為 $(Nk-1)u+1$。在
+
+$$
+t_k=\frac{Nk+1}{NM}
+$$
+
+這名跑者與原點的距離恰為 $1/N$，已經安全。由 $M<(Nk+1)u$ 得 $t_k>t_0$。要使 $t_k$ 不超過 $I$ 的右端，只需 $(Nk+1)R\le pM$。
+
+框內條件給出 $(N+1)R\le p(pu+1)$，並推出 $R\le pu$。置 $z=Nk-N\ge0$，便有
+
+$$
+(Nk+1)R=(N+1)R+zR
+\le p(pu+1)+pzu
+\le pM.
+$$
+
+因此整個表在 $t_k$ 同時安全。該時刻允許恰好落在區間右端，並允許數人同時取等。這裡沒有預設猜想成立。
+
+## 3　直接取得時間及防誤用條件
+
+取 $k=\lfloor(M+u-1)/(Nu)\rfloor$。這個減一保留 $M+u$ 恰為 $Nu$ 倍數時的左端取等。Lean 的 pick 直接回傳分子、分母，無須約分。
+
+$$
+(a,d)=
+\begin{cases}
+(1,Nu), & (Nk+1)u\le M,\\
+(Nk+1,NM), & (Nk+1)u>M.
+\end{cases}
+$$
+
+框內條件成立時，已證 $0<a<d\le NM$，且每行 $v$ 滿足 $N\min(va\bmod d,d-(va\bmod d))\ge d$。這是輸入相關的局部分母界。未推導一般成本或終端公式的全域覆蓋。
+
+**框內條件不成立時**，仍可對具體 $M$ 計算同一候選，但必須驗證區間與 D3。pick_complete 證成「本區間存在全表安全時刻」等價於「候選在本區間內且 D3 通過」。證明用到 $Nku<M+u$。若左端未通過，且出口又超過右端，則 $(N-1)M<(Nk+1)R$。兩個嚴格式保證同一圈號 $k$ 在整個 $I$ 都嚴格陪伴。即使候選在區間外，也不可據此宣告全表失敗。
+
+## 4　為何這條局部界線已經精確
+
+假設框內條件不成立。若 $R>pu$，區間本身為空。否則取
+
+$$
+M_0=pu+1>R.
+$$
+
+這時 $Nu<M_0+u$ 且 $pM_0<(N+1)R$。於是每個 $t\in I$ 都有
+
+$$
+1-\frac1N<M_0t<1+\frac1N.
+$$
+
+同伴 $M_0$ 在這段內始終嚴格陪伴。這給出了對「所有 $M\ge R$ 都可在這段解決」的確切反例。它對這段以外沒有結論。反方向的紙面論證也適用於該段內的實數時間，主模組使用原專案整數 D3。
+
+| 六人表 | A | B | 實際結果 |
+|---|---|---|---|
+| $(4,7,11,15,20)$ | 未達 | 取等 | 左端 $1/24$ 通過 |
+| $(4,7,11,15,21)$ | 未達 | 取等 | 出口 $7/126=1/18$ 通過，15 和 21 同時取等 |
+| $(4,7,11,16,21)$ | 未達 | 未達 | $I$ 全段失手，區間外 $1/6$ 仍通過 |
+
+第二張的 $7R=105=5(5u+1)$，A 的右側只有 100。第三張將 $R$ 加一，$7R=112>105$。三張對照均由 Control.lean 核驗，第三張同時驗證局部失手與全表安全。
+
+## 5　Lean 對接與測試
+
+| 主模組入口 | 內容 |
+|---|---|
+| extends_ratio、sharp_nonempty | A 推出 B，且 B 保證區間非空 |
+| lap_bounds、left_pass、exit_bound、exit_first | 整數圈號、左端通過、右端上界、出口屬於區間 |
+| picked、pick_safe、denominator、pick_original | 候選的區間與 D3 證書、分母界、任意原表順序，刪去一次指定成員 |
+| sharp_stop、minimal_sharp | 排除永久陪伴、最小反例必須滿足的反向嚴格不等式 |
+| first_feasible、trapped、pick_complete | 區間非空的必要條件、同一圈號全段陪伴、固定輸入的區間內完備性 |
+| beyond_window、sharp_iff | 擊破過寬的局部保證，證明對所有 $M\ge R$ 的局部充要條件 |
+
+主模組採正整數速率，可重複。原有相對速度取絕對值不改變折距。A 的相依模組原樣附入，不重計。17 條具名聲明為本輪作者測試，尚未加入正式數字。
+
+逐圈閉段交集作為獨立對照。枚舉 $3\le N\le9$、速率 1 至 12 的非降序表共 125,957 張，其中 A 涵蓋 75,935 張，B 涵蓋 81,589 張。兩者差 5,654 張，僅表示 B 相對 A 的樣本差額。另有 7,351 張不滿足對所有 $M$ 的保證，但對其具體 $M$ 在 $I$ 有解。第一段共 88,940 張有解。其餘 37,017 張只判定這段沒有解。另核 42 組大整數邊界輸入。
+
+六張舊壓力表中僅 $(7,8,15)$ 落在此區間方法，回傳 $1/28$。V8、third″、九人表、六人表和 $(11,72,83)$ 的 $I$ 都為空。六張先前給定的全表時間另以 D3 全數通過。原有 KEY-81 六族結論保留。
+
+**本輪移除的前提**　用整數下界取代 A 的較強比例限制，並對給定速率的區間內判定移除統一比例前提。界外仍可能有空段或整段受陪伴。沒有證明假想最小反例必有一個刪項滿足 B。只憑這個單一區間不能關閉 WHY。
+
+離線重播見包內 REPLAY.md。作者核驗不代替 A03 核算或 A00-R 裁定。
+
+WHY OPEN ｜ TF-N OPEN ｜ D12a OPEN ｜ TF OPEN ｜ WEB OFF ｜ 不開 Q ｜ 不上牆 ｜ 不改台帳
+
+===== Relay82A.lean =====
+import Relay77
+
+/- PT-019 KEY-82A. A uniform obstruction on the first common interval.
+   Speeds are absolute values. The speed M is restored once, at the head.
+   All tests use the unchanged Relay60 notion of a safe rational time. -/
+namespace Relay82A
+open Relay60 Relay64 Relay74 Relay76 Relay77
+variable {N u R M a d v : Nat} {S V : List Nat}
+
+def Bounds (u R : Nat) (S : List Nat) : Prop :=
+  ∀ v ∈ S, u ≤ v ∧ v ≤ R
+
+-- [1/(Nu), (N-1)/(NR)] in exact integer coordinates.
+def First (N u R a d : Nat) : Prop :=
+  0 < d ∧ d ≤ N*(u*a) ∧ N*(R*a) ≤ (N-1)*d
+
+def Ratio (N u R : Nat) : Prop :=
+  (N+1)*R ≤ (N-1)*((N-1)*u)
+
+theorem pos_rest (pu : 0<u) (s : Bounds u R S) : Positive S :=
+  fun v h => Nat.lt_of_lt_of_le pu (s v h).1
+
+theorem first_row (hn : 3≤N) (b : First N u R a d)
+    (l : u≤v) (h : v≤R) : profile a d v = 0 ∧ Pass N d (v*a) := by
+  have row : Row 1 N 0 (v*a) d := by
+    simp only [Row,Nat.mul_zero,Nat.zero_add,Nat.one_mul,Nat.mul_one]
+    exact ⟨Nat.le_trans b.2.1 (Nat.mul_le_mul_left N (Nat.mul_le_mul_right a l)),
+      Nat.le_trans (Nat.mul_le_mul_left N (Nat.mul_le_mul_right a h)) b.2.2⟩
+  simpa only [profile,Far,Pass,Nat.one_mul] using
+    (row_iff (by decide) (by omega : 1≤N) b.1).mp row
+
+theorem first_safe (hn : 3≤N) (pr : 0<R) (s : Bounds u R S)
+    (b : First N u R a d) : Safe N S a d := by
+  obtain ⟨hd,l,h⟩ := b
+  have pa : 0<a := by
+    by_cases z : a=0
+    · simp [z] at l; omega
+    · omega
+  have m := Nat.mul_le_mul_left N (Nat.le_mul_of_pos_left a pr)
+  have r := Nat.mul_lt_mul_of_pos_right (show N-1<N by omega) hd
+  refine ⟨pa,Nat.lt_of_mul_lt_mul_left (Nat.lt_of_le_of_lt (Nat.le_trans m h) r),?_⟩
+  exact fun v hv => (first_row hn ⟨hd,l,h⟩ (s v hv).1 (s v hv).2).2
+
+theorem left_first (hn : 3≤N) (pu : 0<u) (h : R≤(N-1)*u) :
+    First N u R 1 (N*u) := by
+  refine ⟨Nat.mul_pos (by omega) pu,by simp,?_⟩
+  rw [Nat.mul_one,Nat.mul_left_comm (N-1) N]
+  exact Nat.mul_le_mul_left _ h
+
+-- At the left endpoint even M is safe unless M > (N-1)u.
+theorem must_exceed (hn : 3≤N) (pu : 0<u) (um : u≤M)
+    (s : Bounds u R S) (r : R≤(N-1)*u) (f : Full N (M::S)) :
+    (N-1)*u < M := by
+  apply Nat.lt_of_not_ge
+  intro le
+  have h : Bounds u ((N-1)*u) (M::S) := by
+    intro v hv
+    rcases List.mem_cons.mp hv with rfl | z
+    · exact ⟨um,le⟩
+    · exact ⟨(s v z).1,Nat.le_trans (s v z).2 r⟩
+  exact full_excludes_safe (by omega) (pos_rest pu h) f
+    (first_safe hn (by omega) h (left_first hn pu (Nat.le_refl _)))
+
+def slice (N u : Nat) : Segment :=
+  ⟨N-1,N*((N-1)*u),N+1,N*((N-1)*u)⟩
+
+theorem slice_cert (hn : 3≤N) (pu : 0<u) (ur : u≤R)
+    (s : Bounds u R S) (r : Ratio N u R) : Certified N S (slice N u) := by
+  let d := N*((N-1)*u)
+  have pd : 0<d := Nat.mul_pos (by omega) (Nat.mul_pos (by omega) pu)
+  have ab : N-1≤N+1 := by omega
+  have hi : N*(R*(N+1)) ≤ (N-1)*d := by
+    unfold d
+    rw [Nat.mul_comm R (N+1),Nat.mul_left_comm (N-1) N]
+    exact Nat.mul_le_mul_left _ r
+  have lo : d ≤ N*(u*(N-1)) := by unfold d; rw [Nat.mul_comm u]; exact Nat.le_refl _
+  have b : First N u R (N+1) d :=
+    ⟨pd,Nat.le_trans lo (Nat.mul_le_mul_left _ (Nat.mul_le_mul_left _ ab)),hi⟩
+  have a : First N u R (N-1) d :=
+    ⟨pd,lo,Nat.le_trans (Nat.mul_le_mul_left _ (Nat.mul_le_mul_left _ ab)) hi⟩
+  refine ⟨first_safe hn (by omega) s a,first_safe hn (by omega) s b,?_,
+    Nat.mul_le_mul_right d ab⟩
+  exact fun v hv => (first_row hn a (s v hv).1 (s v hv).2).1.trans
+    (first_row hn b (s v hv).1 (s v hv).2).1.symm
+
+-- The same lap must strictly cover the two endpoints two numerator units apart.
+theorem must_fall_short (hn : 3≤N) (l : LinkBoth N M (slice N u)) :
+    M < (N-1)*u := by
+  obtain ⟨k,h,g⟩ := l
+  have a := h.2
+  have b := g.1
+  simp only [slice] at a b
+  rw [show N+1=N-1+2 by omega,Nat.mul_add M,Nat.mul_add N,Nat.mul_two,
+      Nat.mul_add] at b
+  apply Nat.lt_of_mul_lt_mul_left (a:=N)
+  omega
+
+theorem ratio_stop (hn : 3≤N) (pu : 0<u) (ur : u≤R) (um : u≤M)
+    (s : Bounds u R S) (r : Ratio N u R) : ¬ Full N (M::S) := by
+  intro f
+  have pr : R ≤ (N-1)*u := by
+    apply Nat.le_of_mul_le_mul_left _ (show 0<N+1 by omega)
+    exact Nat.le_trans r (Nat.mul_le_mul_right _ (by omega : N-1≤N+1))
+  have pm : 0<M := by omega
+  have l := must_exceed hn pu um s pr f
+  have g := (masks_iff (by omega) (pos_rest pu s) pm).mp f
+  have h := ends_necessary (by omega) pm g (slice_cert hn pu ur s r)
+  exact Nat.lt_asymm l (must_fall_short hn h)
+
+theorem ratio_safe (hn : 3≤N) (pu : 0<u) (ur : u≤R) (um : u≤M)
+    (s : Bounds u R S) (r : Ratio N u R) : ∃ a d, Safe N (M::S) a d := by
+  have hp : Positive (M::S) := by
+    intro v hv
+    rcases List.mem_cons.mp hv with rfl | z
+    · omega
+    · exact pos_rest pu s v z
+  exact (no_full_iff_safe (by omega) hp ⟨M,by simp⟩).mp (ratio_stop hn pu ur um s r)
+
+theorem minimal_spread (hn : 3≤N) (pu : 0<u) (ur : u≤R) (um : u≤M)
+    (m : Minimal N V) (mem : M∈V) (s : Bounds u R (V.erase M)) :
+    (N-1)*((N-1)*u) < (N+1)*R := by
+  apply Nat.lt_of_not_ge
+  exact fun r => ratio_stop hn pu ur um s r (restore m mem).1.2.2.2
+
+end Relay82A
+
+===== Relay82B.lean =====
+import Relay82A
+
+/- PT-019 KEY-82B. The exact integral threshold for the SAME first interval.
+   All positive integer speeds. No inference from a failed local test to Full. -/
+namespace Relay82B
+open Relay60 Relay64 Relay74 Relay76 Relay77 Relay82A
+variable {N u R M a d k : Nat} {S V : List Nat}
+
+def Sharp (N u R : Nat) : Prop :=
+  (N+1)*R ≤ (N-1)*((N-1)*u+1)
+
+def lap (N u M : Nat) := (M+u-1)/(N*u)
+
+def pick (N u M : Nat) : Nat × Nat :=
+  let k := lap N u M
+  if (N*k+1)*u ≤ M then (1,N*u) else (N*k+1,N*M)
+
+def InWindow (N u R M : Nat) (S : List Nat) : Prop :=
+  ∃ a d, First N u R a d ∧ Safe N (M::S) a d
+
+theorem extends_ratio (r : Ratio N u R) : Sharp N u R :=
+  Nat.le_trans r (Nat.mul_le_mul_left _ (Nat.le_succ _))
+
+theorem sharp_nonempty (hn : 3≤N) (pu : 0<u) (b : Sharp N u R) :
+    R ≤ (N-1)*u := by
+  have x := Nat.le_mul_of_pos_right (N-1) pu
+  apply Nat.le_of_mul_le_mul_left _ (show 0<N+1 by omega)
+  apply Nat.le_trans b
+  rw [show N+1=N-1+2 by omega,Nat.add_mul,Nat.two_mul,Nat.mul_succ]
+  omega
+
+-- Strictly left of M+u. At equality with the next lap we stay on the safe side.
+theorem lap_bounds (hn : 3≤N) (pu : 0<u) :
+    N*lap N u M*u < M+u ∧ M+u ≤ N*(lap N u M+1)*u := by
+  have h := Nat.div_add_mod (M+u-1) (N*u)
+  have z := Nat.mod_lt (M+u-1) (Nat.mul_pos (by omega : 0<N) pu)
+  change N*u*lap N u M + (M+u-1)%(N*u) = M+u-1 at h
+  rw [Nat.mul_right_comm N u] at h
+  rw [Nat.mul_succ,Nat.add_mul]
+  omega
+
+theorem left_pass (hn : 3≤N) (pu : 0<u) (l : (N*k+1)*u ≤ M)
+    (h : M+u ≤ N*(k+1)*u) : Pass N (N*u) (M*1) := by
+  have m : M ≤ (N*(k+1)-1)*u := by
+    rw [Nat.mul_sub_right_distrib,Nat.one_mul]; omega
+  have r : Row 1 N k (M*1) (N*u) := by
+    unfold Row
+    rw [Nat.mul_one,Nat.mul_left_comm (N*k+1) N,Nat.mul_left_comm (N*(k+1)-1) N]
+    exact ⟨Nat.mul_le_mul_left N l,Nat.mul_le_mul_left N m⟩
+  simpa only [Far,Pass,Nat.one_mul] using
+    ((row_iff (by decide) (by omega : 1≤N) (Nat.mul_pos (by omega) pu)).mp r).2
+
+theorem exit_bound (hn : 3≤N) (pu : 0<u) (b : Sharp N u R)
+    (pk : 0<k) (l : N*k*u < M+u) : (N*k+1)*R ≤ (N-1)*M := by
+  have kn := Nat.le_mul_of_pos_right N pk
+  obtain ⟨z,hz⟩ := Nat.exists_eq_add_of_le kn
+  have e : N*k = (N-1+z)+1 := by omega
+  rw [e,Nat.succ_mul,Nat.add_mul] at l
+  have ml : ((N-1)*u+1)+z*u ≤ M := by omega
+  have t := Nat.mul_le_mul_left z (sharp_nonempty hn pu b)
+  rw [Nat.mul_left_comm z (N-1)] at t
+  rw [show N*k+1=(N+1)+z by omega,Nat.add_mul]
+  apply Nat.le_trans _ (Nat.mul_le_mul_left (N-1) ml)
+  rw [Nat.mul_add]
+  exact Nat.add_le_add b t
+
+theorem exit_first (hn : 3≤N) (pm : 0<M) (lo : M<(N*k+1)*u)
+    (hi : (N*k+1)*R ≤ (N-1)*M) : First N u R (N*k+1) (N*M) := by
+  refine ⟨Nat.mul_pos (by omega) pm,?_,?_⟩
+  · rw [Nat.mul_comm u]
+    exact Nat.mul_le_mul_left N (Nat.le_of_lt lo)
+  · rw [Nat.mul_comm R,Nat.mul_left_comm (N-1) N]
+    exact Nat.mul_le_mul_left N hi
+
+theorem picked (hn : 3≤N) (pu : 0<u) (um : u≤M)
+    (b : Sharp N u R) :
+    First N u R (pick N u M).1 (pick N u M).2 ∧
+      Pass N (pick N u M).2 (M*(pick N u M).1) := by
+  obtain ⟨l,h⟩ := lap_bounds (M:=M) hn pu
+  by_cases ok : (N*lap N u M+1)*u ≤ M
+  · simp only [pick,if_pos ok]
+    exact ⟨left_first hn pu (sharp_nonempty hn pu b),left_pass hn pu ok h⟩
+  · have pk : 0<lap N u M := by
+      by_cases z : lap N u M = 0
+      · simp [z] at ok; omega
+      · omega
+    simp only [pick,if_neg ok]
+    exact ⟨exit_first hn (by omega) (Nat.lt_of_not_ge ok) (exit_bound hn pu b pk l),
+      touch (by omega) (by omega) _⟩
+
+theorem pick_safe (hn : 3≤N) (pu : 0<u) (ur : u≤R) (um : u≤M)
+    (s : Bounds u R S) (b : Sharp N u R) :
+    Safe N (M::S) (pick N u M).1 (pick N u M).2 := by
+  obtain ⟨f,p⟩ := picked hn pu um b
+  have h := first_safe hn (by omega) s f
+  refine ⟨h.1,h.2.1,?_⟩
+  intro v hv
+  rcases List.mem_cons.mp hv with rfl | e
+  · exact p
+  · exact h.2.2 v e
+
+theorem denominator (hn : 3≤N) (pu : 0<u) (um : u≤M) :
+    0 < (pick N u M).2 ∧ (pick N u M).2 ≤ N*M := by
+  have h := Nat.mul_le_mul_left N um
+  have m := Nat.mul_pos (by omega : 0<N) pu
+  unfold pick
+  dsimp only
+  split <;> simp only <;> omega
+
+theorem sharp_stop (hn : 3≤N) (pu : 0<u) (ur : u≤R) (um : u≤M)
+    (s : Bounds u R S) (b : Sharp N u R) : ¬Full N (M::S) := by
+  intro f
+  have hp : Positive (M::S) := by
+    intro v hv
+    rcases List.mem_cons.mp hv with rfl | e
+    · omega
+    · exact pos_rest pu s v e
+  exact full_excludes_safe (by omega) hp f (pick_safe hn pu ur um s b)
+
+theorem minimal_sharp (hn : 3≤N) (pu : 0<u) (ur : u≤R) (um : u≤M)
+    (m : Minimal N V) (mem : M∈V) (s : Bounds u R (V.erase M)) :
+    (N-1)*((N-1)*u+1) < (N+1)*R := by
+  apply Nat.lt_of_not_ge
+  exact fun b => sharp_stop hn pu ur um s b (restore m mem).1.2.2.2
+
+
+-- Conversely a point in the window implies that the window is nonempty.
+theorem first_feasible (f : First N u R a d) : R ≤ (N-1)*u := by
+  have h := Nat.mul_le_mul_left R f.2.1
+  have g := Nat.mul_le_mul_right u f.2.2
+  apply Nat.le_of_mul_le_mul_left _ f.1
+  simp only [Nat.mul_comm,Nat.mul_left_comm,Nat.mul_assoc] at h g ⊢
+  omega
+
+-- An open lap covers the ENTIRE first window. No global conclusion follows.
+theorem trapped
+    (l : N*k*u < M+u) (r : (N-1)*M < (N*k+1)*R)
+    (f : First N u R a d) : Near N d (M*a) k := by
+  constructor
+  · have e := Nat.mul_le_mul_left M f.2.2
+    have t := Nat.mul_lt_mul_of_pos_right r f.1
+    apply Nat.lt_of_mul_lt_mul_left (a:=R)
+    simp only [Nat.add_mul,Nat.mul_add,Nat.one_mul,Nat.mul_one,Nat.mul_comm,
+      Nat.mul_left_comm,Nat.mul_assoc] at e t ⊢
+    omega
+  · have e := Nat.mul_le_mul_left M f.2.1
+    have t := Nat.mul_lt_mul_of_pos_right l f.1
+    apply Nat.lt_of_mul_lt_mul_left (a:=u)
+    simp only [Nat.add_mul,Nat.mul_add,Nat.mul_comm,Nat.mul_left_comm,
+      Nat.mul_assoc] at e t ⊢
+    omega
+
+-- Even outside the uniform bound, pick is complete for this window only.
+theorem pick_complete (hn : 3≤N) (pu : 0<u) (ur : u≤R) (um : u≤M)
+    (s : Bounds u R S) :
+    InWindow N u R M S ↔
+      First N u R (pick N u M).1 (pick N u M).2 ∧
+      Safe N (M::S) (pick N u M).1 (pick N u M).2 := by
+  refine ⟨?_,fun h => ⟨_,_,h⟩⟩
+  rintro ⟨a,d,f,ok⟩
+  obtain ⟨l,h⟩ := lap_bounds (M:=M) hn pu
+  have ans : First N u R (pick N u M).1 (pick N u M).2 ∧
+      Pass N (pick N u M).2 (M*(pick N u M).1) := by
+    by_cases yes : (N*lap N u M+1)*u ≤ M
+    · simp only [pick,if_pos yes]
+      exact ⟨left_first hn pu (first_feasible f),left_pass hn pu yes h⟩
+    · have r : (N*lap N u M+1)*R ≤ (N-1)*M := by
+        apply Nat.le_of_not_gt
+        intro g
+        exact impossible_near (by omega) f.1 ok.2.1 (ok.2.2 M (by simp))
+          (trapped l g f)
+      simp only [pick,if_neg yes]
+      exact ⟨exit_first hn (by omega) (Nat.lt_of_not_ge yes) r,touch (by omega) (by omega) _⟩
+  have hs := first_safe hn (by omega) s ans.1
+  refine ⟨ans.1,hs.1,hs.2.1,?_⟩
+  intro v hv
+  rcases List.mem_cons.mp hv with rfl | e
+  · exact ans.2
+  · exact hs.2.2 v e
+
+theorem beyond_window (hn : 3≤N)
+    (fail : (N-1)*((N-1)*u+1)<(N+1)*R) :
+    ¬ InWindow N u R ((N-1)*u+1) S := by
+  rintro ⟨a,d,f,ok⟩
+  have l : N*1*u < ((N-1)*u+1)+u := by
+    rw [Nat.mul_one,Nat.mul_sub_right_distrib,Nat.one_mul]
+    have := Nat.le_mul_of_pos_left u (by omega : 0<N)
+    omega
+  have r : (N-1)*((N-1)*u+1)<(N*1+1)*R := by simpa only [Nat.mul_one] using fail
+  exact impossible_near (by omega) f.1 ok.2.1 (ok.2.2 _ (List.mem_cons_self ..))
+    (trapped l r f)
+
+-- M may tie R. Only the bound for every M in this window is sharp.
+theorem sharp_iff (hn : 3≤N) (pu : 0<u) (ur : u≤R) (s : Bounds u R S) :
+    Sharp N u R ↔ ∀ M, R≤M → InWindow N u R M S := by
+  constructor
+  · intro b M mr
+    have um := Nat.le_trans ur mr
+    exact ⟨_,_,(picked hn pu um b).1,pick_safe hn pu ur um s b⟩
+  · intro all
+    obtain ⟨_,_,f,_⟩ := all R (Nat.le_refl R)
+    have lo := first_feasible f
+    apply Nat.le_of_not_gt
+    intro fail
+    exact beyond_window hn fail (all _ (by omega))
+
+-- The restored entry can occur in any position in the original list.
+theorem pick_original (hn : 3≤N) (pu : 0<u) (ur : u≤R) (um : u≤M)
+    (mem : M∈V) (s : Bounds u R (V.erase M)) (b : Sharp N u R) :
+    Safe N V (pick N u M).1 (pick N u M).2 := by
+  have h := pick_safe hn pu ur um s b
+  exact ⟨h.1,h.2.1,fun v hv => h.2.2 v ((List.perm_cons_erase mem).mem_iff.mp hv)⟩
+
+end Relay82B

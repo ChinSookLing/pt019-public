@@ -1,0 +1,1 @@
+LS312 3.12.3 seed=207: 3000 inputs (n up to 20000; random / runs / ties / gallop-interleave / monotone / sawtooth): model comparison sequence == CPython sorted() comparison sequence in all; gallop cost <= 2*bitlen(k+1)+1 all (max ratio 0.963); merge comparisons <= 3m+6 all (max c/m 1.062); phase-1 comparisons <= 6n all

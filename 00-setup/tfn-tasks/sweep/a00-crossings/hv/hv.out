@@ -1,0 +1,6 @@
+T,c 942556 1865964
+j 800249
+t matches True
+ext strict [True, True, True, True]
+C sample min fold*N True
+full C min fold > 1/N True

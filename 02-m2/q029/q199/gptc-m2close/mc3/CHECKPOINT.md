@@ -1,0 +1,2 @@
+# MC3 CHECKPOINT
+TEST · WEB OFF · TF OPEN. 8 archives, 347 manifest items (including nested Q248 source), 7 minimal admission checks. No full-chain rerun, no new pricing polynomial, no ledger mutation. Q254 summary authorizes M3 reuse with complete worst-case cost OPEN. MC2 final runner digit-limit confirmation received via Tuzi; repaired runner SHA and one boundary replay still GAP. MC4 next only on Tuzi Next. Preserve all frozen sources and original OPEN cards.

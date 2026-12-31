@@ -1,0 +1,43 @@
+# PT019-Q122 A49 call graph (poly45 v2 package zip a67b381d..., selector 43310791..., lattice da729a71..., poly45 a9ce1a4c...). static = AST closure from selector.select (static122.py); dynamic = sys.monitoring PY_START counts (q122prof.py natural; q122loops.py replay/long/directed). nested defs as outer.inner
+function	line	kind	static_from_select	static_load	nat6_edge	nat6_chain49	nat6_chain49s	nat7_edge	nat7_chain45	nat7_stress	loop_natural	loop_long	loop_search	class	static_callees
+lattice.<module>	1	module	0	1	1	1	1	1	1	1	0	0	0	LOAD-TIME (module/class body)	
+lattice.affine_integer	41	FunctionDef	1	0	958	411	417	0	153	0	1357	1225	2816	REACHED(natural)	lattice.bezout;lattice.combo;lattice.dot;lattice.egcd;lattice.identity;lattice.sub
+lattice.bezout	32	FunctionDef	1	0	1948	797	809	0	307	0	2733	2499	5526	REACHED(natural)	lattice.egcd
+lattice.combo	14	FunctionDef	1	0	10133	4218	4281	0	1583	0	14251	12803	31430	REACHED(natural)	lattice.dot
+lattice.coordinates	191	FunctionDef	1	0	0	0	0	0	0	0	0	91	0	REACHED(directed/long only)	lattice.dot;lattice.dual
+lattice.dot	6	FunctionDef	1	0	906806	285692	286504	3173	127938	900	1186384	1688680	805395	REACHED(natural)	
+lattice.dual	195	FunctionDef	1	0	126	55	56	0	21	0	181	217	646	REACHED(natural)	lattice.combo;lattice.dot;lattice.identity;lattice.sub
+lattice.egcd	22	FunctionDef	1	0	8044	3035	3077	0	1164	0	11011	10130	22357	REACHED(natural)	
+lattice.gso	76	FunctionDef	1	0	6256	3413	3475	0	1163	0	9539	91984	49118	REACHED(natural)	lattice.dot;lattice.sub
+lattice.hkz	169	FunctionDef	1	0	909	441	448	0	165	0	1340	1169	2737	REACHED(natural)	lattice.bezout;lattice.combo;lattice.dot;lattice.hkz;lattice.identity;lattice.kernel;lattice.lll;lattice.project;lattice.shortest_coeff;lattice.sub
+lattice.identity	18	FunctionDef	1	0	1705	769	781	0	287	0	2456	2240	5495	REACHED(natural)	
+lattice.image_basis	95	FunctionDef	1	0	288	83	84	0	37	0	373	336	154	REACHED(natural)	lattice.gso;lattice.project;lattice.sub
+lattice.kernel	72	FunctionDef	1	0	909	386	392	0	150	0	1291	1169	2705	REACHED(natural)	lattice.affine_integer
+lattice.lift_projection	216	FunctionDef	1	0	126	55	56	0	21	0	181	126	646	REACHED(natural)	lattice.dot;lattice.sub
+lattice.lll	118	FunctionDef	1	0	1116	469	476	0	183	0	1579	1491	2854	REACHED(natural)	lattice.gso;lattice.sub
+lattice.nearest	208	FunctionDef	1	0	126	55	56	0	21	0	181	70	646	REACHED(natural)	lattice.dot;lattice.gso;lattice.sub
+lattice.project	89	FunctionDef	1	0	2358	910	924	0	364	0	3268	2800	5270	REACHED(natural)	lattice.dot;lattice.sub
+lattice.shortest_coeff	140	FunctionDef	1	0	621	303	308	0	113	0	918	798	2033	REACHED(natural)	lattice.gso;lattice.shortest_coeff.visit
+lattice.shortest_coeff.visit	147	FunctionDef	1	0	3936	1930	1961	0	683	0	5784	5187	13572	REACHED(natural)	lattice.shortest_coeff.visit
+lattice.sub	10	FunctionDef	1	0	43044	23072	23481	0	7820	0	65169	223794	355325	REACHED(natural)	
+poly45.<module>	1	module	0	1	1	1	1	1	1	1	0	0	0	LOAD-TIME (module/class body)	
+poly45.area2	57	FunctionDef	1	0	0	0	0	0	0	0	0	35	0	REACHED(directed/long only)	
+poly45.clip	10	FunctionDef	1	0	0	0	0	0	0	0	0	35547	0	REACHED(directed/long only)	
+poly45.egcd	6	FunctionDef	1	0	0	0	0	0	0	0	0	91	0	REACHED(directed/long only)	
+poly45.polygons	27	FunctionDef	1	0	0	0	0	0	0	0	0	91	0	REACHED(directed/long only)	poly45.clip
+poly45.rule	42	FunctionDef	1	0	0	0	0	0	0	0	0	91	0	REACHED(directed/long only)	poly45.area2;poly45.egcd;poly45.polygons
+selector.<module>	1	module	0	1	1	1	1	1	1	1	0	0	0	LOAD-TIME (module/class body)	
+selector.Selection	22	ClassDef	1	0	1	1	1	1	1	1	0	0	0	CLASS (instantiated via generated __init__)	
+selector.centre_grid	85	FunctionDef	1	0	162	28	28	0	16	0	192	210	26	REACHED(natural)	lattice.combo;lattice.dot
+selector.centred	55	FunctionDef	1	0	4	25	25	0	1	0	19	0	20	REACHED(natural)	lattice.affine_integer;lattice.dot;lattice.sub
+selector.finite_table	39	FunctionDef	1	0	1	1	1	1	1	1	0	0	0	REACHED(natural)	
+selector.first_center	71	FunctionDef	1	0	81	55	56	0	19	0	134	105	27	REACHED(natural)	lattice.dot;selector.centred
+selector.geometric	153	FunctionDef	1	0	126	55	56	0	21	0	181	161	646	REACHED(natural)	lattice.affine_integer;lattice.bezout;lattice.dot;lattice.dual;lattice.gso;lattice.hkz;lattice.image_basis;lattice.kernel;lattice.lift_projection;lattice.lll;lattice.sub;selector.Selection;selector.centred;selector.low_relation;selector.plane_time;selector.reduced_plane;selector.time_at
+selector.low_relation	122	FunctionDef	1	0	81	55	56	0	19	0	134	105	27	REACHED(natural)	lattice.dot;lattice.dual;lattice.hkz;lattice.image_basis;lattice.kernel;lattice.lll;lattice.sub;selector.Selection;selector.centre_grid;selector.first_center;selector.plane_time;selector.reduced_plane;selector.time_at
+selector.main	200	FunctionDef	0	0	0	0	0	0	0	0	0	0	0	UNREACHABLE (static)	selector.select
+selector.plane_time	106	FunctionDef	1	0	0	0	0	0	0	0	0	91	0	REACHED(directed/long only)	lattice.coordinates;poly45.rule
+selector.reduced_plane	115	FunctionDef	1	0	81	0	0	0	4	0	85	161	5	REACHED(natural)	lattice.dot;lattice.lll
+selector.safe	29	FunctionDef	1	0	144	55	56	3173	70	900	670	161	754	REACHED(natural)	
+selector.select	182	FunctionDef	1	0	144	55	56	3173	70	900	670	161	754	REACHED(natural)	lattice.dot;selector.Selection;selector.geometric;selector.safe;selector.short_input
+selector.short_input	44	FunctionDef	1	0	18	0	0	3173	49	900	489	0	108	REACHED(natural)	selector.finite_table
+selector.time_at	63	FunctionDef	1	0	126	55	56	0	21	0	181	70	646	REACHED(natural)	lattice.dot;lattice.gso;lattice.lift_projection;lattice.nearest;lattice.project;lattice.sub

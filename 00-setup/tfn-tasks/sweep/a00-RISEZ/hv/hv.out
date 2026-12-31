@@ -1,0 +1,9 @@
+random: tried 3446 {'prime': 670, 'diff': 3127, 'fail': 0}
+sec2 all-shift-fail tables 0, residue-miss 0
+7.1 len 45 max 94 bound 98 cands 270 anygood False 5/48 True minres 2
+7.1 farey nbrs det 1 mid in seg True
+7.2 len 45 gcd 1 Smult False mains False mids False half-time True
+sec8 n=7 15/56 ok True slack 0
+sec8 n=46 2071/2116 ok True slack 0
+sec4 interval arithmetic N=44..5000 bad 0
+sec5 seed N=60..20000 bad 0

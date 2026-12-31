@@ -1,0 +1,7 @@
+PT019/TFN_R38_v10.lean:722:14: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+note: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+PT019/TFN_R38_v10.lean:860:4: error: omega could not prove the goal:
+a possible counterexample may satisfy the constraints
+  a ≤ -1
+where
+ a := z PUnit.unit

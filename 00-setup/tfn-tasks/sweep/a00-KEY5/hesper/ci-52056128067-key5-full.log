@@ -1,0 +1,327 @@
+﻿2026-12-27T04:21:45.3952721Z Current runner version: '2.338.2'
+2026-12-27T04:21:45.4003763Z ##[group]Runner Image Provisioner
+2026-12-27T04:21:45.4005044Z Hosted Compute Agent
+2026-12-27T04:21:45.4005969Z Version: 20261207.648
+2026-12-27T04:21:45.4007024Z Commit: 28fb6ac5947595b6550f32bd231881ac121b6eb5
+2026-12-27T04:21:45.4008223Z Build Date: 2026-12-07T12:11:09Z
+2026-12-27T04:21:45.4009279Z Worker ID: {9f8ab551-e9cc-4bbc-ae6c-721fbd18139f}
+2026-12-27T04:21:45.4010822Z Region: westcentralus
+2026-12-27T04:21:45.4011793Z Cloud: Azure
+2026-12-27T04:21:45.4012691Z ##[endgroup]
+2026-12-27T04:21:45.4014762Z ##[group]Operating System
+2026-12-27T04:21:45.4015731Z Ubuntu
+2026-12-27T04:21:45.4016658Z 26.04.1
+2026-12-27T04:21:45.4017479Z LTS
+2026-12-27T04:21:45.4018239Z ##[endgroup]
+2026-12-27T04:21:45.4019053Z ##[group]Runner Image
+2026-12-27T04:21:45.4020149Z Image: ubuntu-26.04
+2026-12-27T04:21:45.4021046Z Version: 20261214.36.1
+2026-12-27T04:21:45.4022944Z Included Software: https://github.com/actions/runner-images/blob/ubuntu26/20261214.36/images/ubuntu/Ubuntu2604-Readme.md
+2026-12-27T04:21:45.4025284Z Image Release: https://github.com/actions/runner-images/releases/tag/ubuntu26%2F20261214.36
+2026-12-27T04:21:45.4026792Z ##[endgroup]
+2026-12-27T04:21:45.4028648Z ##[group]GITHUB_TOKEN Permissions
+2026-12-27T04:21:45.4031781Z Contents: read
+2026-12-27T04:21:45.4032803Z Metadata: read
+2026-12-27T04:21:45.4033710Z Packages: read
+2026-12-27T04:21:45.4034609Z ##[endgroup]
+2026-12-27T04:21:45.4038207Z Secret source: Actions
+2026-12-27T04:21:45.4039720Z Cache mode: write
+2026-12-27T04:21:45.4041125Z Prepare workflow directory
+2026-12-27T04:21:45.4531135Z Prepare all required actions
+2026-12-27T04:21:45.4715304Z Getting action download info
+2026-12-27T04:21:45.8941506Z Download action repository 'actions/checkout@v4' (SHA:11d5960a326750d5838078e36cf38b85af677262)
+2026-12-27T04:21:46.0797813Z Complete job name: key5-full
+2026-12-27T04:21:46.1767347Z ##[group]Run actions/checkout@v4
+2026-12-27T04:21:46.1768210Z with:
+2026-12-27T04:21:46.1768724Z   repository: ChinSookLing/pt019-archive
+2026-12-27T04:21:46.1772938Z   token: ***
+2026-12-27T04:21:46.1773414Z   ssh-strict: true
+2026-12-27T04:21:46.1773885Z   ssh-user: git
+2026-12-27T04:21:46.1774363Z   persist-credentials: true
+2026-12-27T04:21:46.1774875Z   clean: true
+2026-12-27T04:21:46.1775348Z   sparse-checkout-cone-mode: true
+2026-12-27T04:21:46.1775891Z   fetch-depth: 1
+2026-12-27T04:21:46.1776343Z   fetch-tags: false
+2026-12-27T04:21:46.1776809Z   show-progress: true
+2026-12-27T04:21:46.1777277Z   lfs: false
+2026-12-27T04:21:46.1777708Z   submodules: false
+2026-12-27T04:21:46.1778187Z   set-safe-directory: true
+2026-12-27T04:21:46.1778729Z   allow-unsafe-pr-checkout: false
+2026-12-27T04:21:46.1779485Z ##[endgroup]
+2026-12-27T04:21:46.3017213Z Syncing repository: ChinSookLing/pt019-archive
+2026-12-27T04:21:46.3027107Z ##[group]Getting Git version info
+2026-12-27T04:21:46.3028937Z Working directory is '/home/runner/work/pt019-archive/pt019-archive'
+2026-12-27T04:21:46.3034458Z [command]/usr/bin/git version
+2026-12-27T04:21:46.3035555Z git version 2.56.1
+2026-12-27T04:21:46.3038680Z ##[endgroup]
+2026-12-27T04:21:46.3045630Z Temporarily overriding HOME='/home/runner/work/_temp/16194ef8-2265-4149-b376-79e5e627ccb4' before making global git config changes
+2026-12-27T04:21:46.3047485Z Adding repository directory to the temporary git global config as a safe directory
+2026-12-27T04:21:46.3049322Z [command]/usr/bin/git config --global --add safe.directory /home/runner/work/pt019-archive/pt019-archive
+2026-12-27T04:21:46.3078366Z Deleting the contents of '/home/runner/work/pt019-archive/pt019-archive'
+2026-12-27T04:21:46.3083185Z ##[group]Initializing the repository
+2026-12-27T04:21:46.3088725Z [command]/usr/bin/git init /home/runner/work/pt019-archive/pt019-archive
+2026-12-27T04:21:46.3201784Z hint: Using 'master' as the name for the initial branch. This default branch name
+2026-12-27T04:21:46.3203097Z hint: will change to "main" in Git 3.0. To configure the initial branch name
+2026-12-27T04:21:46.3204222Z hint: to use in all of your new repositories, which will suppress this warning,
+2026-12-27T04:21:46.3205671Z hint: call:
+2026-12-27T04:21:46.3206301Z hint:
+2026-12-27T04:21:46.3207072Z hint: 	git config --global init.defaultBranch <name>
+2026-12-27T04:21:46.3208009Z hint:
+2026-12-27T04:21:46.3208961Z hint: Names commonly chosen instead of 'master' are 'main', 'trunk' and
+2026-12-27T04:21:46.3211025Z hint: 'development'. The just-created branch can be renamed via this command:
+2026-12-27T04:21:46.3212226Z hint:
+2026-12-27T04:21:46.3212907Z hint: 	git branch -m <name>
+2026-12-27T04:21:46.3213651Z hint:
+2026-12-27T04:21:46.3214623Z hint: Disable this message with "git config set advice.defaultBranchName false"
+2026-12-27T04:21:46.3216568Z Initialized empty Git repository in /home/runner/work/pt019-archive/pt019-archive/.git/
+2026-12-27T04:21:46.3223756Z [command]/usr/bin/git remote add origin https://github.com/ChinSookLing/pt019-archive
+2026-12-27T04:21:46.3277847Z ##[endgroup]
+2026-12-27T04:21:46.3279187Z ##[group]Disabling automatic garbage collection
+2026-12-27T04:21:46.3282538Z [command]/usr/bin/git config --local gc.auto 0
+2026-12-27T04:21:46.3321612Z ##[endgroup]
+2026-12-27T04:21:46.3322985Z ##[group]Setting up auth
+2026-12-27T04:21:46.3463203Z [command]/usr/bin/git config --local --name-only --get-regexp core\.sshCommand
+2026-12-27T04:21:46.3588652Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'core\.sshCommand' && git config --local --unset-all 'core.sshCommand' || :"
+2026-12-27T04:21:46.3880604Z [command]/usr/bin/git config --local --name-only --get-regexp http\.https\:\/\/github\.com\/\.extraheader
+2026-12-27T04:21:46.3921943Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'http\.https\:\/\/github\.com\/\.extraheader' && git config --local --unset-all 'http.https://github.com/.extraheader' || :"
+2026-12-27T04:21:46.4354427Z [command]/usr/bin/git config --local --name-only --get-regexp ^includeIf\.gitdir:
+2026-12-27T04:21:46.4412804Z [command]/usr/bin/git submodule foreach --recursive git config --local --show-origin --name-only --get-regexp remote.origin.url
+2026-12-27T04:21:46.4985003Z [command]/usr/bin/git config --local http.https://github.com/.extraheader AUTHORIZATION: basic ***
+2026-12-27T04:21:46.4988211Z ##[endgroup]
+2026-12-27T04:21:46.4989495Z ##[group]Fetching the repository
+2026-12-27T04:21:46.4992068Z [command]/usr/bin/git -c protocol.version=2 fetch --no-tags --prune --no-recurse-submodules --depth=1 origin +082298ae5d35f0f48a78a31061737ac0b64fc3d1:refs/remotes/origin/ci-cpp-verify
+2026-12-27T04:21:56.6023244Z From https://github.com/ChinSookLing/pt019-archive
+2026-12-27T04:21:56.6025550Z  * [new ref]         082298ae5d35f0f48a78a31061737ac0b64fc3d1 -> origin/ci-cpp-verify
+2026-12-27T04:21:56.6029991Z ##[endgroup]
+2026-12-27T04:21:56.6031689Z ##[group]Determining the checkout info
+2026-12-27T04:21:56.6033450Z ##[endgroup]
+2026-12-27T04:21:56.6037542Z [command]/usr/bin/git sparse-checkout disable
+2026-12-27T04:21:56.6093972Z [command]/usr/bin/git config --local --unset-all extensions.worktreeConfig
+2026-12-27T04:21:56.6130071Z ##[group]Checking out the ref
+2026-12-27T04:21:56.6133727Z [command]/usr/bin/git checkout --progress --force -B ci-cpp-verify refs/remotes/origin/ci-cpp-verify
+2026-12-27T04:21:57.6409320Z Updating files:  26% (3011/11488)
+2026-12-27T04:21:57.6476979Z Updating files:  27% (3102/11488)
+2026-12-27T04:21:57.6538768Z Updating files:  28% (3217/11488)
+2026-12-27T04:21:57.6623024Z Updating files:  29% (3332/11488)
+2026-12-27T04:21:57.6703803Z Updating files:  30% (3447/11488)
+2026-12-27T04:21:57.6757916Z Updating files:  31% (3562/11488)
+2026-12-27T04:21:57.6935970Z Updating files:  32% (3677/11488)
+2026-12-27T04:21:57.7009065Z Updating files:  33% (3792/11488)
+2026-12-27T04:21:57.7100516Z Updating files:  34% (3906/11488)
+2026-12-27T04:21:57.7187445Z Updating files:  35% (4021/11488)
+2026-12-27T04:21:57.7260534Z Updating files:  36% (4136/11488)
+2026-12-27T04:21:57.7334736Z Updating files:  37% (4251/11488)
+2026-12-27T04:21:57.7428751Z Updating files:  38% (4366/11488)
+2026-12-27T04:21:57.7521862Z Updating files:  39% (4481/11488)
+2026-12-27T04:21:57.7615840Z Updating files:  40% (4596/11488)
+2026-12-27T04:21:57.7776623Z Updating files:  41% (4711/11488)
+2026-12-27T04:21:57.7897380Z Updating files:  42% (4825/11488)
+2026-12-27T04:21:57.7975068Z Updating files:  43% (4940/11488)
+2026-12-27T04:21:57.8062831Z Updating files:  44% (5055/11488)
+2026-12-27T04:21:57.8809327Z Updating files:  45% (5170/11488)
+2026-12-27T04:21:57.8928026Z Updating files:  46% (5285/11488)
+2026-12-27T04:21:57.9004358Z Updating files:  47% (5400/11488)
+2026-12-27T04:21:57.9088766Z Updating files:  48% (5515/11488)
+2026-12-27T04:21:57.9187447Z Updating files:  49% (5630/11488)
+2026-12-27T04:21:57.9267098Z Updating files:  50% (5744/11488)
+2026-12-27T04:21:57.9382175Z Updating files:  51% (5859/11488)
+2026-12-27T04:21:57.9445930Z Updating files:  52% (5974/11488)
+2026-12-27T04:21:57.9530630Z Updating files:  53% (6089/11488)
+2026-12-27T04:21:57.9608706Z Updating files:  54% (6204/11488)
+2026-12-27T04:21:57.9694186Z Updating files:  55% (6319/11488)
+2026-12-27T04:21:57.9830775Z Updating files:  56% (6434/11488)
+2026-12-27T04:21:57.9920607Z Updating files:  57% (6549/11488)
+2026-12-27T04:21:58.0010671Z Updating files:  58% (6664/11488)
+2026-12-27T04:21:58.0130734Z Updating files:  59% (6778/11488)
+2026-12-27T04:21:58.0285624Z Updating files:  60% (6893/11488)
+2026-12-27T04:21:58.0380593Z Updating files:  61% (7008/11488)
+2026-12-27T04:21:58.0470357Z Updating files:  62% (7123/11488)
+2026-12-27T04:21:58.0549949Z Updating files:  63% (7238/11488)
+2026-12-27T04:21:58.0777572Z Updating files:  64% (7353/11488)
+2026-12-27T04:21:58.0950570Z Updating files:  65% (7468/11488)
+2026-12-27T04:21:58.1035003Z Updating files:  66% (7583/11488)
+2026-12-27T04:21:58.1147858Z Updating files:  67% (7697/11488)
+2026-12-27T04:21:58.1267321Z Updating files:  68% (7812/11488)
+2026-12-27T04:21:58.1381143Z Updating files:  69% (7927/11488)
+2026-12-27T04:21:58.1490104Z Updating files:  70% (8042/11488)
+2026-12-27T04:21:58.1582252Z Updating files:  71% (8157/11488)
+2026-12-27T04:21:58.1664935Z Updating files:  72% (8272/11488)
+2026-12-27T04:21:58.2193613Z Updating files:  73% (8387/11488)
+2026-12-27T04:21:58.2469127Z Updating files:  74% (8502/11488)
+2026-12-27T04:21:58.2883978Z Updating files:  75% (8616/11488)
+2026-12-27T04:21:58.3821171Z Updating files:  76% (8731/11488)
+2026-12-27T04:21:58.4784497Z Updating files:  77% (8846/11488)
+2026-12-27T04:21:58.4863290Z Updating files:  78% (8961/11488)
+2026-12-27T04:21:58.4917507Z Updating files:  79% (9076/11488)
+2026-12-27T04:21:58.4958132Z Updating files:  80% (9191/11488)
+2026-12-27T04:21:58.5001595Z Updating files:  81% (9306/11488)
+2026-12-27T04:21:58.5041180Z Updating files:  82% (9421/11488)
+2026-12-27T04:21:58.5126370Z Updating files:  83% (9536/11488)
+2026-12-27T04:21:58.5203430Z Updating files:  84% (9650/11488)
+2026-12-27T04:21:58.5241595Z Updating files:  85% (9765/11488)
+2026-12-27T04:21:58.5289003Z Updating files:  86% (9880/11488)
+2026-12-27T04:21:58.5353383Z Updating files:  87% (9995/11488)
+2026-12-27T04:21:58.5461513Z Updating files:  88% (10110/11488)
+2026-12-27T04:21:58.5523926Z Updating files:  89% (10225/11488)
+2026-12-27T04:21:58.5570369Z Updating files:  90% (10340/11488)
+2026-12-27T04:21:58.5650445Z Updating files:  91% (10455/11488)
+2026-12-27T04:21:58.5690325Z Updating files:  92% (10569/11488)
+2026-12-27T04:21:58.5750296Z Updating files:  93% (10684/11488)
+2026-12-27T04:21:58.5859356Z Updating files:  94% (10799/11488)
+2026-12-27T04:21:58.5993298Z Updating files:  95% (10914/11488)
+2026-12-27T04:21:58.6733456Z Updating files:  96% (11029/11488)
+2026-12-27T04:21:58.6812926Z Updating files:  96% (11090/11488)
+2026-12-27T04:21:58.6896399Z Updating files:  97% (11144/11488)
+2026-12-27T04:21:58.7178948Z Updating files:  98% (11259/11488)
+2026-12-27T04:21:58.7963606Z Updating files:  99% (11374/11488)
+2026-12-27T04:21:58.7970506Z Updating files: 100% (11488/11488)
+2026-12-27T04:21:58.7972440Z Updating files: 100% (11488/11488), done.
+2026-12-27T04:21:58.9383972Z Switched to a new branch 'ci-cpp-verify'
+2026-12-27T04:21:58.9385878Z branch 'ci-cpp-verify' set up to track 'origin/ci-cpp-verify'.
+2026-12-27T04:21:58.9615128Z ##[endgroup]
+2026-12-27T04:21:59.1467976Z [command]/usr/bin/git log -1 --format=%H
+2026-12-27T04:21:59.1487775Z 082298ae5d35f0f48a78a31061737ac0b64fc3d1
+2026-12-27T04:21:59.3492607Z ##[group]Run curl -sSfL https://raw.githubusercontent.com/leanprover/elan/master/elan-init.sh -o /tmp/elan-init.sh
+2026-12-27T04:21:59.3493573Z [36;1mcurl -sSfL https://raw.githubusercontent.com/leanprover/elan/master/elan-init.sh -o /tmp/elan-init.sh[0m
+2026-12-27T04:21:59.3494235Z [36;1msh /tmp/elan-init.sh -y --default-toolchain leanprover/lean4:v4.16.0[0m
+2026-12-27T04:21:59.3494667Z [36;1mexport PATH="$HOME/.elan/bin:$PATH"[0m
+2026-12-27T04:21:59.3495014Z [36;1melan toolchain install leanprover/lean4:v4.16.0[0m
+2026-12-27T04:21:59.3495546Z [36;1mLEANBIN="$(elan which --toolchain leanprover/lean4:v4.16.0 lean 2>/dev/null || elan which lean)"[0m
+2026-12-27T04:21:59.3496049Z [36;1m$LEANBIN --version[0m
+2026-12-27T04:21:59.3496311Z [36;1mg++ --version | head -1[0m
+2026-12-27T04:21:59.3496844Z [36;1mmkdir w && cd w && unzip -q ../00-setup/tfn-tasks/sweep/a00-KEY5/PT019-KEY-5-A00.zip && cd PT019-KEY-5-A00[0m
+2026-12-27T04:21:59.3497420Z [36;1msha256sum -c --quiet SHA256SUMS[0m
+2026-12-27T04:21:59.3497713Z [36;1mset -o pipefail[0m
+2026-12-27T04:21:59.3498015Z [36;1mLEAN=$LEANBIN sh replay.sh 2>&1 | tee /tmp/run1.txt[0m
+2026-12-27T04:21:59.3498457Z [36;1mLEAN=$LEANBIN sh replay.sh 2>&1 | tee /tmp/run2.txt[0m
+2026-12-27T04:21:59.3498859Z [36;1mdiff /tmp/run1.txt /tmp/run2.txt && echo "SAME OUTPUT x2"[0m
+2026-12-27T04:21:59.3499272Z [36;1mtail -1 /tmp/run1.txt | grep -x "PASS KEY-5 full replay"[0m
+2026-12-27T04:21:59.3546325Z shell: /usr/bin/bash -e {0}
+2026-12-27T04:21:59.3546601Z ##[endgroup]
+2026-12-27T04:21:59.7482895Z info: downloading installer
+2026-12-27T04:22:00.2249003Z info: default toolchain set to 'leanprover/lean4:v4.16.0'
+2026-12-27T04:22:00.7305335Z info: downloading https://releases.lean-lang.org/lean4/v4.16.0/lean-4.16.0-linux.tar.zst
+2026-12-27T04:22:03.8904198Z info: installing /home/runner/.elan/toolchains/leanprover--lean4---v4.16.0
+2026-12-27T04:22:07.6395584Z 
+2026-12-27T04:22:07.6783749Z leanprover/lean4:v4.16.0 installed - Lean (version 4.16.0, x86_64-unknown-linux-gnu, commit 128a1e6b0a82, Release)
+2026-12-27T04:22:07.6784764Z 
+2026-12-27T04:22:07.7198178Z Lean (version 4.16.0, x86_64-unknown-linux-gnu, commit 128a1e6b0a82, Release)
+2026-12-27T04:22:08.3900358Z g++ (Ubuntu 15.2.0-16ubuntu1) 15.2.0
+2026-12-27T04:22:10.4911217Z PASS benchmark and example sources
+2026-12-27T04:22:10.5308123Z Lean (version 4.16.0, x86_64-unknown-linux-gnu, commit 128a1e6b0a82, Release)
+2026-12-27T04:22:12.1848944Z PASS Chain
+2026-12-27T04:22:14.6230544Z PASS Z
+2026-12-27T04:22:16.4144925Z PASS Force
+2026-12-27T04:22:17.1208244Z PASS Relation
+2026-12-27T04:22:18.0604255Z PASS Restore
+2026-12-27T04:22:18.7847628Z PASS Peak
+2026-12-27T04:22:19.4355472Z PASS Grow
+2026-12-27T04:22:20.8548638Z PASS Unit
+2026-12-27T04:22:21.3862343Z PASS Count
+2026-12-27T04:22:22.5667935Z PASS Door
+2026-12-27T04:22:23.2248735Z PASS Cell
+2026-12-27T04:22:23.6936388Z PASS Rooms
+2026-12-27T04:22:24.0995647Z PASS Packing
+2026-12-27T04:22:24.8988806Z PASS Ledger5
+2026-12-27T04:22:25.3211309Z PASS Exact5
+2026-12-27T04:22:25.7283863Z PASS Finite5
+2026-12-27T04:22:26.0232732Z PASS AllRows
+2026-12-27T04:22:26.3058500Z PASS Template
+2026-12-27T04:22:26.6271427Z PASS Projection
+2026-12-27T04:22:27.2886067Z PASS Prices
+2026-12-27T04:22:28.1271916Z PASS PrimeGrid
+2026-12-27T04:22:28.4791435Z PASS TernaryJ
+2026-12-27T04:22:29.5883336Z PASS Tail5
+2026-12-27T04:22:30.6505684Z PASS Sample5
+2026-12-27T04:22:31.3775576Z PASS Bench5
+2026-12-27T04:22:34.3978670Z tails finished 5-60
+2026-12-27T04:22:35.9981870Z tails finished 6-50
+2026-12-27T04:22:39.6769999Z tails finished 7-39
+2026-12-27T04:22:47.5241365Z tails finished 8-33
+2026-12-27T04:22:57.9326554Z tails finished 9-28
+2026-12-27T04:23:11.0411357Z tails finished 10-25
+2026-12-27T04:23:24.9219726Z tails finished 11-23
+2026-12-27T04:23:41.0427114Z tails finished 12-22
+2026-12-27T04:23:54.4335626Z tails finished 13-21
+2026-12-27T04:24:01.8316072Z tails finished 14-20
+2026-12-27T04:24:01.8330662Z PASS tails
+2026-12-27T04:24:03.3364628Z verify finished 5-60
+2026-12-27T04:24:04.0266991Z verify finished 6-50
+2026-12-27T04:24:05.2544326Z verify finished 7-39
+2026-12-27T04:24:07.4906399Z verify finished 8-33
+2026-12-27T04:24:10.2501753Z verify finished 9-28
+2026-12-27T04:24:13.4458341Z verify finished 10-25
+2026-12-27T04:24:16.6298365Z verify finished 11-23
+2026-12-27T04:24:20.2206562Z verify finished 12-22
+2026-12-27T04:24:23.1012023Z verify finished 13-21
+2026-12-27T04:24:24.7245893Z verify finished 14-20
+2026-12-27T04:24:24.7259045Z PASS verify
+2026-12-27T04:24:24.7259689Z PASS KEY-5 full replay
+2026-12-27T04:24:26.4958914Z PASS benchmark and example sources
+2026-12-27T04:24:26.5349277Z Lean (version 4.16.0, x86_64-unknown-linux-gnu, commit 128a1e6b0a82, Release)
+2026-12-27T04:24:28.1734958Z PASS Chain
+2026-12-27T04:24:30.6101394Z PASS Z
+2026-12-27T04:24:32.3850911Z PASS Force
+2026-12-27T04:24:33.0618621Z PASS Relation
+2026-12-27T04:24:33.9904985Z PASS Restore
+2026-12-27T04:24:34.7095453Z PASS Peak
+2026-12-27T04:24:35.3537461Z PASS Grow
+2026-12-27T04:24:36.7794728Z PASS Unit
+2026-12-27T04:24:37.3210960Z PASS Count
+2026-12-27T04:24:38.4858417Z PASS Door
+2026-12-27T04:24:39.1394482Z PASS Cell
+2026-12-27T04:24:39.5964864Z PASS Rooms
+2026-12-27T04:24:39.9910757Z PASS Packing
+2026-12-27T04:24:40.7894136Z PASS Ledger5
+2026-12-27T04:24:41.2022987Z PASS Exact5
+2026-12-27T04:24:41.6786481Z PASS Finite5
+2026-12-27T04:24:41.9956317Z PASS AllRows
+2026-12-27T04:24:42.2819014Z PASS Template
+2026-12-27T04:24:42.6055767Z PASS Projection
+2026-12-27T04:24:43.2691007Z PASS Prices
+2026-12-27T04:24:44.1000952Z PASS PrimeGrid
+2026-12-27T04:24:44.4576325Z PASS TernaryJ
+2026-12-27T04:24:45.5776342Z PASS Tail5
+2026-12-27T04:24:46.6404750Z PASS Sample5
+2026-12-27T04:24:47.3418244Z PASS Bench5
+2026-12-27T04:24:48.6421699Z tails finished 5-60
+2026-12-27T04:24:50.2440765Z tails finished 6-50
+2026-12-27T04:24:53.8952397Z tails finished 7-39
+2026-12-27T04:25:01.6797259Z tails finished 8-33
+2026-12-27T04:25:12.0931239Z tails finished 9-28
+2026-12-27T04:25:25.2090391Z tails finished 10-25
+2026-12-27T04:25:39.0536830Z tails finished 11-23
+2026-12-27T04:25:55.3152936Z tails finished 12-22
+2026-12-27T04:26:08.5713995Z tails finished 13-21
+2026-12-27T04:26:15.9574450Z tails finished 14-20
+2026-12-27T04:26:15.9589194Z PASS tails
+2026-12-27T04:26:17.4540164Z verify finished 5-60
+2026-12-27T04:26:18.1458502Z verify finished 6-50
+2026-12-27T04:26:19.3653743Z verify finished 7-39
+2026-12-27T04:26:21.6223031Z verify finished 8-33
+2026-12-27T04:26:24.3792159Z verify finished 9-28
+2026-12-27T04:26:27.5756037Z verify finished 10-25
+2026-12-27T04:26:30.7713100Z verify finished 11-23
+2026-12-27T04:26:34.4483401Z verify finished 12-22
+2026-12-27T04:26:37.3258617Z verify finished 13-21
+2026-12-27T04:26:38.9615949Z verify finished 14-20
+2026-12-27T04:26:38.9630302Z PASS verify
+2026-12-27T04:26:38.9630993Z PASS KEY-5 full replay
+2026-12-27T04:26:38.9710919Z SAME OUTPUT x2
+2026-12-27T04:26:38.9733124Z PASS KEY-5 full replay
+2026-12-27T04:26:38.9863744Z Post job cleanup.
+2026-12-27T04:26:39.0795240Z [command]/usr/bin/git version
+2026-12-27T04:26:39.0842369Z git version 2.56.1
+2026-12-27T04:26:39.0884240Z Temporarily overriding HOME='/home/runner/work/_temp/30c97c5d-7ebb-4c53-9bbe-e95e5880a236' before making global git config changes
+2026-12-27T04:26:39.0885900Z Adding repository directory to the temporary git global config as a safe directory
+2026-12-27T04:26:39.0889335Z [command]/usr/bin/git config --global --add safe.directory /home/runner/work/pt019-archive/pt019-archive
+2026-12-27T04:26:39.0935164Z [command]/usr/bin/git config --local --name-only --get-regexp core\.sshCommand
+2026-12-27T04:26:39.0985195Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'core\.sshCommand' && git config --local --unset-all 'core.sshCommand' || :"
+2026-12-27T04:26:39.1313654Z [command]/usr/bin/git config --local --name-only --get-regexp http\.https\:\/\/github\.com\/\.extraheader
+2026-12-27T04:26:39.1343124Z http.https://github.com/.extraheader
+2026-12-27T04:26:39.1354645Z [command]/usr/bin/git config --local --unset-all http.https://github.com/.extraheader
+2026-12-27T04:26:39.1393975Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'http\.https\:\/\/github\.com\/\.extraheader' && git config --local --unset-all 'http.https://github.com/.extraheader' || :"
+2026-12-27T04:26:39.1730863Z [command]/usr/bin/git config --local --name-only --get-regexp ^includeIf\.gitdir:
+2026-12-27T04:26:39.1963127Z [command]/usr/bin/git submodule foreach --recursive git config --local --show-origin --name-only --get-regexp remote.origin.url
+2026-12-27T04:26:39.2450551Z Cleaning up orphan processes
+2026-12-27T04:26:39.2842889Z ##[warning]Node.js 20 is deprecated. The following actions target Node.js 20 but are being forced to run on Node.js 24: actions/checkout@v4. For more information see: https://github.blog/changelog/2025-09-19-deprecation-of-node-20-on-github-actions-runners/

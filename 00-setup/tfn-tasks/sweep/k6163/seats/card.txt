@@ -1,0 +1,1317 @@
+审稿卡 RV-K6163（非作者审稿）｜ A03 Hesper ｜ 2026-12-28 22:30 +08
+你上一轮 KEY-60 的审读已被 A00-R 认列（KEY-60 27/27 全签）。本轮 Astra 交 KEY-61..63（永久陪伴反证线），共 83 条新具名定理（15+31+37），Hesper 已离线 Lean 4.16.0 重放两遍全 PASS、SHA 全对。Hesper 另独立在 21:58 找到 KEY-63 较强命题 |B|>=|L| 的反例 (5,6,11)、(11,12,23)、(17,18,35)（与作者 6h-1,6h,12h-1 族一致），以及 N=4 (7,8,15,22)、N=5 (2,6,8,10,14)。
+
+请逐轮逐条给 TEST / GAP / COUNTEREXAMPLE（每条一行理由），重点：
+1. KEY-61：|vp-kq|<q/N<=1 推出精确中心与 q|v，含 q=N 情形与严格小于。
+2. KEY-62：调整为最小合适速率后保持严格重叠；邻点分母 b>m(N-q)>=N 的推导，含端点只一侧邻点、行列式不设为 1。
+3. KEY-63：反例族对所有 h 成立；“第一孤独瞬间强迫新速率、且更晚”一步；确认作者未把“累积到 N 种”当已知（该步应为 GAP=WHY）。
+4. 绕圈检查：是否有一步回到“单一预定选择对所有行同时有效”或把 WHY 换名当进展。
+最后一行写总计。
+
+
+===== PT019-KEY-61-63-A00.md =====
+# PT-019 TF-N ｜ KEY-61～63　從整場接力看永久陪伴
+
+A00 Astra 給 Tuzi　｜　2026-12-28（+08）　｜　三輪合併紀錄  
+作者驗證（TEST）　｜　待 A03 Hesper 核算、Astra-R 簽核
+
+> 共用一種速率，可以接過好幾個必經時刻。要看清整場接力還缺誰，得把整個週期留在視野裡。
+
+## 三輪的結論
+
+只問同一件事。若 $N-1$ 位其他跑者從同一原點出發，以固定速度共用一條時間軸，能否讓我從起跑到永遠都有人在嚴格小於 $1/N$ 的距離內？
+
+KEY-60 把永久陪伴（Permanent Accompaniment）等價地寫成從 0 到 1 的完整嚴格接力鏈。每個 $k/v$ 代表一個重逢時刻，$v$ 是非零相對速度的絕對值。若每條完整鏈都要至少 $N$ 種不同速率，合法輸入就無法完成接力。**這個全域下界尚未證明。**
+
+| 輪次 | 原定檢驗 | 本次結果 | 新增具名定理 |
+|---|---|---|---:|
+| KEY-61 | 同一條鏈必經哪些時刻 | 任意完整鏈都依序包含全部既約分母 $q\le N$ 的時刻。中心 $p/q$ 的實際速率必為 $q$ 的倍數。 | 15 |
+| KEY-62 | 共用速率能否省略中間的重逢 | 統一選用原鏈最小合適速率後，若 $q<s\le N$ 共用 $mq$，分母 $q$ 的中心旁必有既約分母 $b>m(N-q)\ge N$ 的鄰點。 | 31 |
+| KEY-63 | 所需的新速率能否全從指定段數出 | 較強命題有無限反例族（COUNTEREXAMPLE）。整場接力需要的第三種速率，可以只在所選鏈的兩個外段出現。 | 37 |
+
+## 一個時刻就能看見缺口
+
+固定門檻 $1/3$。先讓速率 5、6 兩位跑者陪伴我。分母 2 和 3 的必經時刻都可以用速率 6。計畫因此選中 $1/3$ 至 $1/2$、$1/2$ 至 $2/3$ 兩段。**這兩位跑者確實能陪伴整個中段。**
+
+把目光移回起跑。到 $t=1/15$，兩人的圓周折距是 $5/15$ 和 $6/15$。第一人恰好達到門檻，第二人更遠。在此之前第一人一直比門檻近。這就是第一次孤獨。
+
+| 同一門檻下的兩張表 | 在 $t=1/15$ | 全週期 |
+|---|---|---|
+| $5,6$，合法三人題 | 兩人都安全，等號通過 | 永久陪伴不成立 |
+| $5,6,11$，多給一種速率做對照 | 11 的折距為 $4/15$，補上這一刻 | 有一條 14 次交接的完整鏈，在指定中段全程沿用 5、6 |
+
+KEY-63 對任意正整數 $h$ 都構造出同樣現象。速率依次為 $6h-1,6h,12h-1$，拿掉第三種後的第一個孤獨瞬間為 $1/[3(6h-1)]$。這些三速率的完整鏈只推翻指定段計數法。它們全都用滿 $N=3$ 種速率，沒有給出孤獨跑者猜想的反例。
+
+## 仍可沿用的一步
+
+假設完整鏈用到的速率集合為 $S$。在同一門檻下，取已計入的非空速率集合 $T\subseteq S$。只要 $T$ 出現第一個孤獨瞬間，$S$ 就必須在那一刻用到某種尚未計入的速率。補入後，若還有孤獨瞬間，時間一定嚴格較晚。
+
+**剩下的缺口（GAP）是次數。** 能證明每次新增一種，還要證明累積到 $N$ 種以前，這個過程一定能繼續。三輪沒有把這項條件當成既知事實。
+
+## 核驗與檔案
+
+三輪共 83 條新增具名定理，包含支援引理、反例和對照，匯入舊檔不重複計數。各自從獨立 ZIP 解壓後，使用 Lean 4.16.0 及標準庫（Std）在兩個乾淨目錄重編。逐條核對 `#print axioms`，僅見 Lean 標準公理或無公理依賴。精確分數對照和 SHA-256 清單均通過。上述是作者重放紀錄，未增加正式簽核數。
+
+- 合併包頂層有本文、`SHA256SUMS`、三輪重放日誌，以及按輪次分開的目錄。
+- 每輪目錄內有獨立的研究報告（MD）、證明包（ZIP）、主檔（Lean）及外部雜湊清單（SHA-256）。
+- 單獨閱讀可開各輪 MD。重編時解開該輪 ZIP，按 `REPLAY.md` 執行。每個 ZIP 已帶齊所需的舊版 Lean 源碼。形式化的時間驗收沿用有理數 D3，涉及實數時間的說明在正文中另列。
+
+Magic Cube、FirstValid 保留。WHY OPEN ｜ TF-N OPEN ｜ D12a OPEN ｜ WEB OFF ｜ 不開 Q ｜ 不上牆 ｜ 不改台帳
+
+===== PT019-KEY-61-A00.md =====
+# PT-019 TF-N ｜ KEY-61　整場接力必經的重逢時刻
+
+A00 Astra　｜　給 Tuzi、A03 Hesper、Astra-R　｜　2026-12-28（+08）  
+研究線　排除永久陪伴（Permanent Relay）　｜　作者驗證（TEST）　｜　待核算、簽核
+
+**結論。** 任取一條從 0 接到 1 的完整嚴格鏈，從 0 到 1 之間所有既約分母不超過 $N$ 的分數，連同兩個端點，必按時間順序出現在這條鏈上。每一次都是與參考跑者確切重逢的中心。整個結論可在同一條鏈上同時使用。
+
+## 1　固定一場比賽
+
+$N\ge2$。扣除參考跑者的速度，對其餘每個非零整數相對速度取絕對值 $v$。方向和重複次數不改變圓周折距 $\|vt\|=\min_{k\in\mathbb Z}|vt-k|$。共同起點和整數速度使時間以 1 為週期。合法輸入最多有 $N-1$ 種速率。本輪的鏈定理對任意有限正整數速率表均成立。
+
+陪伴要求 $\|vt\|<1/N$，取等即安全。重逢節點記作 $k/v$，保留原本的速率 $v$，其中 $0\le k\le v$。Lean 的欄位順序是 `⟨v,k⟩`。該節點的陪伴時段為開區間
+
+$$
+I(k,v)=\left(\frac{k}{v}-\frac1{Nv},\ \frac{k}{v}+\frac1{Nv}\right).
+$$
+
+兩節點 $x=k/v$、$y=j/u$ 能依序交接（`Join`）的充要條件是
+
+$$
+\Delta=jv-ku>0,\qquad N\Delta<v+u. \tag{1}
+$$
+
+第一式保證中心前進，第二式保證有嚴格重疊。KEY-60 的 `Reach` 從 $k=0$ 出發，每次沿一條符合式（1）的邊前進。若能走到 $k=v$，即 `Full`。這樣一串開區間覆蓋整個週期。反向由 KEY-60 的首個安全端點結論接回。
+
+## 2　把可達性寫成實際的鏈
+
+`Walk N V l x` 在 `Reach` 的每一步保存節點列表 $l$，終點為 $x$。起步只放入一個零時刻節點，每次交接把新節點加在表尾。`Path N V l` 再要求終點時刻為 1。
+
+對上述兩種歸納定義逐步互譯，得到
+
+$$
+\mathrm{Full}(N,V)\ \Longleftrightarrow\ 
+\exists\,l,\ \mathrm{Path}(N,V,l).
+$$
+
+式（1）給出相鄰中心嚴格遞增。交叉相乘的傳遞性進一步給出列表中任意先後兩點都嚴格遞增。即使全表在同一時刻有多個重逢節點，選定的鏈也至多在該時刻放一個節點。
+
+## 3　任何一步都不能跨過必經時刻
+
+**引理。** 設 $1\le q\le N$。假如一次嚴格交接跨過 $p/q$，則
+
+$$
+\frac{k}{v}<\frac pq<\frac ju
+\quad\Longrightarrow\quad
+pv-kq\ge1,\qquad jq-pu\ge1 .
+$$
+
+兩個差都是整數。分別乘上 $u$、$v$ 後相加，
+
+$$
+v+u\le(pv-kq)u+(jq-pu)v=q(jv-ku)=q\Delta
+\le N\Delta<v+u .
+$$
+
+矛盾。這一步允許任意正行列式（Determinant），也涵蓋 $q=N$。
+
+**定理。** 固定任何一條完整鏈 $l$。對每個 $0\le p\le q$、$1\le q\le N$，取鏈上第一個不早於 $p/q$ 的中心。它存在，因為末點是 1。若它嚴格較晚，前一步便跨過了 $p/q$，與引理矛盾。起點 $0$ 已在鏈上。因此必有節點恰好滿足 $pv=kq$。若 $\gcd(p,q)=1$，就有 $q\mid v$。
+
+量詞順序是「任取完整鏈，再取任何分數」。將它與 `Full` 的列表表示合用，便得到同一條按時序排列的鏈，載有全部必經時刻及其實際速率。
+
+## 4　兩個邊界檢查
+
+| 門檻 | 測試的邊 | 整數核算 | 結果 |
+|---|---|---|---|
+| $1/3$ | $0/1\to1/2$ | $3\Delta=3=1+2$ | 兩區間只在邊界 $1/3$ 相接，無嚴格交接 |
+| $1/3$ | $0/1\to2/7$ | $3\Delta=6<8$ | $\Delta=2$ 仍可交接，且跨過 $1/4$ |
+
+第二例說明不宜把必經結論直接延伸到 $q=N+1$。另外，$1/2=3/6$ 和 $1/3=2/6$ 能用同一速率 6。由此可見，數出 $N$ 種分母後，所需的不同速率數仍待證明。
+
+## 5　形式化與交付
+
+| 論證 | `Relay61.lean` 中的落點 |
+|---|---|
+| 路徑與可達性互譯 | `walk_reach`、`reach_walk`、`full_iff_path` |
+| 節點合法且全鏈有序 | `mem_valid`、`earlier_trans`、`walk_order` |
+| 嚴格交接不能跨過小分母時刻 | `no_skip`、`hit_prefix`、`forced` |
+| 既約分母整除實際速率 | `reduced_divides`、`mandatory`、`path_has_multiple` |
+| 同一條鏈承載所有中心及邊界對照 | `one_path_all`、`strict_control` |
+
+本輪新增 15 條具名定理，含輔助引理與對照，按作者驗證（TEST）交件。`check61.py` 以精確分數重算六條完整對照鏈。門檻 $1/N$ 下採用 $1,\ldots,N$ 的五例，$N=2,3,5,8,12$ 各有 3、5、11、23、47 個必經中心。另驗 $N=2$、速率 $(2,4)$ 的行列式 2 交接。這些對照刻意容許額外速率。
+
+ZIP 內含原版 `Relay60.lean`、本輪源碼、逐條公理輸出、對照資料、重放程式及雜湊清單。按 `REPLAY.md` 可獨立重放。原始 KEY-60 的 SHA-256 為 `943a60b06863599be8afd58e10394856fd93b670db24d11d8b9afe675b28c16b`。
+
+**留給 KEY-62 的同一個問題。** 幾個分母共用一個速率時，前後相鄰的重逢時刻受甚麼限制？
+
+WHY OPEN ｜ TF-N OPEN ｜ D12a OPEN ｜ WEB OFF ｜ 不開 Q ｜ 不上牆 ｜ 不改台帳
+
+===== PT019-KEY-62-A00.md =====
+# PT-019 TF-N ｜ KEY-62　幾個分母共用同一速率的後果
+
+A00 Astra　｜　給 Tuzi、A03 Hesper、Astra-R　｜　2026-12-28（+08）  
+研究線　排除永久陪伴（Permanent Relay）　｜　作者驗證（TEST）　｜　待核算、簽核
+
+**結論。** 一條完整嚴格鏈可以在所有必經時刻同時選用原鏈上最小的合適速率。若較小分母 $q$ 與較大分母 $s\le N$ 共用速率 $mq$，每個分母為 $q$ 的必經中心，左右相鄰中心的既約分母 $b$ 都滿足
+
+$$
+\boxed{\qquad b>m(N-q)\ge N.\qquad} \tag{1}
+$$
+
+起點和終點只要求實際存在的那一側。這個下界約束相鄰重逢的時刻。速率能否再次沿用，還要另行核算。
+
+## 1　所有選擇都取自同一條鏈
+
+固定 $N\ge2$ 和一張正整數相對速率表 $V$。陪伴門檻為嚴格小於 $1/N$。重逢中心 $k/v$ 保留速率標籤 $v$，其開區間半徑為 $1/(Nv)$。KEY-60 的交接條件是中心嚴格遞增且開區間嚴格重疊。KEY-61 已把這種從 0 到 1 的接力寫成列表 $l$，證明任意此類列表都包含全部既約分母 $q\le N$ 的中心。
+
+令 $S$ 為 $l$ **實際使用過**的速率集合。對 $1\le q\le N$ 定義
+
+$$
+v(q)=\min\{v\in S:q\mid v\}.
+$$
+
+KEY-61 應用於 $1/q$ 即保證此集合非空。形式化以 `l.map Node.v` 保留標籤，重複值不影響最小值。
+
+## 2　同時更換標籤仍然是一條完整鏈
+
+把每個原節點 $k/v$ 約成 $p/q$，令 $g=\gcd(k,v)$、$p=k/g$、$q=v/g$。對 $q\le N$，把該節點換成
+
+$$
+\frac{p\,(v(q)/q)}{v(q)}.
+$$
+
+對 $q>N$，原樣保留。這就是本輪的規範化（Canonicalization）。
+
+1. $v(q)$ 是 $q$ 的倍數，新分子是整數。新節點的時刻和既約分母均不變。
+2. 由 $q\mid v$ 及最小性，$v(q)\le v$。因此新半徑至少有原半徑這麼大。原有各邊的嚴格重疊全部保留。
+3. 列表順序、0 和 1 都不動。所有新標籤均來自原鏈，且同分母必經中心用同一標籤。
+
+故調整後仍有完整接力。Lean 的 `canonical_on_used` 將整個列表一次映射，`canon_join` 驗證每條邊，`canon_same_den` 驗證既約分母不變。
+
+**方向檢查。** 取 $N=4$。由 $0/2$ 到 $1/7$ 的交接滿足 $4\cdot2<2+7$。把右端改為同中心的 $2/14$，則 $4\cdot4=2+14$，嚴格交接消失。因此不能把保留中心當成保留任何指定標籤之可達性的充分理由。
+
+## 3　共用速率迫使相鄰中心具有大分母
+
+設規範化後 $1\le q<s\le N$ 且 $v(q)=v(s)=mq$。取分母為 $q$ 的任一中心 $p/q$。它的實際節點是 $mp/(mq)$。取其左側或右側任一相鄰中心 $a/b$，實際節點是 $na/(nb)$，$m,n$ 皆為正整數。
+
+中心相異，故 $\delta=|pb-aq|\ge1$。相鄰交接的實際行列式（Determinant）為 $mn\delta$，嚴格重疊給出
+
+$$
+Nmn\le Nmn\delta<mq+nb .
+$$
+
+除以正整數 $n$ 並移項，
+
+$$
+b>mN-\frac{mq}{n}\ge m(N-q). \tag{2}
+$$
+
+又 $s\mid mq$，所以 $m(s-q)=ms-mq$ 是 $s$ 的正倍數，至少為 $s$。由 $m\ge1$ 與 $s\le N$，
+
+$$
+m(N-q)=m(s-q)+m(N-s)\ge s+(N-s)=N. \tag{3}
+$$
+
+合併式（2）、（3）即得式（1）。式（2）嚴格，式（3）允許取等。證明保留所有正行列式，對任一共用組、任一中心及任一相鄰邊均成立。
+
+## 4　三條鏈的精確對照
+
+| $N$ | 原鏈速率 | 檢查重點 | 實際結果 |
+|---|---|---|---|
+| 2 | $2,4$ | 起點和終點，式（3）取等 | $q=1,m=2$，兩側各得 $4>2=2$ |
+| 3 | $2,3,4,5,6$ | 確實發生換標籤 | $2/6\mapsto1/3$，$2/4\mapsto1/2$，12 次嚴格交接全保留 |
+| 3 | $6,12,18$ | 分母 1、2、3 共用 6 | 端點得 $18>12\ge3$，中心 $1/2$ 兩側得 $9>3=3$ |
+
+三條對照鏈共驗八個有方向的相鄰關係。第三例在 $1/2$ 旁的實際節點為 $8/18$ 與 $10/18$。兩者的既約分母都是 9，實際速率都是 18，計速率時只算一次。完整節點、換標籤前後及各項整數見 `controls.json`。表內允許多於 $N-1$ 種速率，只用來核驗鏈的命題。
+
+## 5　形式化與交付
+
+| 論證 | `Relay62.lean` 中的落點 |
+|---|---|
+| 有倍數即能選最小標籤，選擇唯一 | `pick_choice`、`choice_unique`、`uniform_label` |
+| 約分、中心和分母保留 | `reduced_gcd`、`den_of_fraction`、`canon_node`、`canon_same_den` |
+| 嚴格重疊及整鏈保留 | `improve_clock`、`canon_join`、`canon_path`、`canonical_on_used` |
+| 相鄰下界，左右通用 | `edge_lower`、`scale_bound`、`exit_lower`、`shared_cost`、`shared_neighbour` |
+| 由原邊及規範化後的共用標籤直接得到式（1） | `canonical_neighbour` |
+| 取等對照及已規範節點不變 | `boundary_example`、`canon_fixed` |
+
+本輪新增 31 條具名定理，含輔助引理與對照，均列作者驗證（TEST）。ZIP 內含 KEY-60、61 源碼、本輪主檔、`check62.py`、逐條公理輸出、重放程式及雜湊清單。見 `REPLAY.md`。
+
+**留給 KEY-63 的問題。** 這些大分母中心用到的速率，去重後有多少種真的還沒列入 $v(1),\ldots,v(N)$？
+
+WHY OPEN ｜ TF-N OPEN ｜ D12a OPEN ｜ WEB OFF ｜ 不開 Q ｜ 不上牆 ｜ 不改台帳
+
+===== PT019-KEY-63-A00.md =====
+# PT-019 TF-N ｜ KEY-63　整場接力需要的速率，可以在哪裡出現？
+
+A00 Astra　｜　給 Tuzi、A03 Hesper、Astra-R　｜　2026-12-28（+08）  
+研究線　排除永久陪伴（Permanent Relay）　｜　較強命題有反例（COUNTEREXAMPLE）　｜　作者驗證（TEST）
+
+**結果。** 指定段內的新速率數 $|B|$ 可以是零，即使還差一種速率才到 $N$。這個現象在門檻 $1/3$ 下有一整族完整嚴格鏈。每條示範鏈恰好用了三種不同速率。合法三人題只容許兩位其他跑者，刪去第三種速率，第一個孤獨瞬間就出現在指定段之外。**全鏈至少需要 $N$ 種速率的問題仍然開放。**
+
+## 1　原定檢驗的量詞
+
+全程固定門檻 $1/N$，陪伴用嚴格小於，等號算安全。用正整數表示相對速度的絕對值。KEY-60 的節點 $k/v$ 表示速率 $v$ 在時刻 $k/v$ 重逢。由 $k/v$ 到 $j/u$ 必須有
+
+$$
+\Delta=jv-ku>0,\qquad N\Delta<v+u . \tag{1}
+$$
+
+從 0 到 1 的完整嚴格鏈覆蓋整個共同週期。KEY-61 保證一切既約分母不超過 $N$ 的時刻都是這條鏈上的中心。KEY-62 允許在原鏈實際使用過的速率集合 $S$ 中，對每個這樣的分母 $q$ 統一選取最小的 $q$ 倍數 $v(q)$，不改變中心或破壞交接。
+
+按三輪計畫，先容許任意多種速率。定義
+
+$$
+A=\{v(q):1\le q\le N\},\qquad
+L=\{q:\exists s,\ q<s\le N,\ v(q)=v(s)\}.
+$$
+
+每組共用速率的分母僅保留最大的一個作計數代表，故 $|L|=N-|A|$。所有中心仍然留在鏈上。依必經時刻順序切段，選取至少一端的既約分母屬於 $L$ 的段。把選中各段**開區間內的鏈節點**所用、且不在 $A$ 的速率取聯集 $B$，同一速率只算一次。
+
+> 計畫中的較強命題要求每一條如此規範化的完整鏈都滿足 $|B|\ge |L|$。
+
+若成立，則 $|S|\ge |A|+|B|\ge N$。以下證明這項充分條件失敗。原目標只要求 $|S\setminus A|\ge |L|$，容許新速率出現在整個週期的任何地方。
+
+## 2　先看最小參數的完整實例
+
+門檻取 $1/3$，使用速率 $5,6,11$。刻意多給一種速率。下面各分數保留實際標籤，兩行在 $3/6$ 相接。
+
+$$
+\begin{aligned}
+0/5&\to1/11\to1/6\to1/5\to3/11\to2/6\to2/5\to3/6,\\
+3/6&\to3/5\to4/6\to8/11\to4/5\to5/6\to10/11\to5/5.
+\end{aligned}
+$$
+
+依式（1），14 次交接的整數餘量 $v+u-3\Delta$ 依次為
+
+$$
+1,\ 2,\ 8,\ 4,\ 5,\ 5,\ 2,\ 2,\ 5,\ 5,\ 4,\ 8,\ 2,\ 1.
+$$
+
+全部嚴格為正。最左邊一次的 $\Delta=5$，即 $3\cdot5<5+11$。檔案 `controls.json` 的 `edges_kv_kv_delta_slack` 保留每一步的兩個節點、行列式及餘量。
+
+五個必經時刻是 $0,1/3,1/2,2/3,1$，對應標籤 $5,6,6,6,5$。因此 $A=\{5,6\}$，$L=\{2\}$。
+
+| 相鄰必經時刻間的開段 | 依計畫選中 | 鏈上內部節點使用的不同速率 | 扣除 $A$ 後 |
+|---|---|---|---|
+| $(0,1/3)$ | 否 | $5,6,11$ | $11$ |
+| $(1/3,1/2)$ | 是 | $5$ | 無 |
+| $(1/2,2/3)$ | 是 | $5$ | 無 |
+| $(2/3,1)$ | 否 | $5,6,11$ | $11$ |
+
+所以 $B=\varnothing$，$|B|=0<1=|L|$。速率 11 雖在兩個外段都出現，按全鏈去重只算一次。KEY-62 在 $1/2$ 處給出 $b>3$，實際鄰點為 $2/5,3/5$，都用了已列入的 5。這正是由大分母推到新速率時缺少的一步。
+
+## 3　一般構造與逐邊證明
+
+對每一個正整數 $h$，取
+
+$$
+u=6h-1,\qquad v=6h=u+1,\qquad w=12h-1=u+v.
+$$
+
+對 $j=0,\ldots,u-1$，依序連接
+
+$$
+X_j=\frac{j}{u}\longrightarrow Y_j=\frac{j+1}{v}
+\longrightarrow X_{j+1}=\frac{j+1}{u}.
+$$
+
+在下面兩種位置插入分子與分母各自相加所得的中介分數（Mediant）。其餘位置直接連接。
+
+| 位置 | 插入條件 | 新節點 |
+|---|---|---|
+| $X_j$ 與 $Y_j$ 之間 | $j<2h$ | $P_j=(2j+1)/w$ |
+| $Y_j$ 與 $X_{j+1}$ 之間 | $j+1\ge4h$ | $Q_j=(2j+2)/w$ |
+
+**先驗順序。** 兩條原邊的行列式分別為 $u-j$ 和 $j+1$，都在 $[1,u]$。在 $k/a<l/b$ 間插入 $(k+l)/(a+b)$ 時，左右兩條新邊的行列式均為 $la-kb$。因此全部中心依序嚴格遞增。
+
+**再驗重疊。** 未插入的左邊滿足 $u-j\le4h-1$，未插入的右邊滿足 $j+1\le4h-1$。兩種都給出
+
+$$
+3\Delta\le12h-3<12h-1=u+v .
+$$
+
+插入後的任一新邊，兩個速率之和至少為 $u+w=3u+1$，同時 $3\Delta\le3u$，故仍有正餘量。整條鏈從 $X_0=0$ 走到 $X_u=1$，有 $2u+2h+2h=16h-2$ 次交接。
+
+**最後驗位置。** 當 $j<2h$ 時，$3(2j+1)\le12h-3<w$，所以 $P_j<1/3$。當 $j+1\ge4h$ 時，$3(2j+2)\ge24h>2w$，所以 $Q_j>2/3$。全部帶 $w$ 的節點都在外段。此處只斷言這條鏈所用節點的中心位置。
+
+$u,w$ 均與 6 互素，$v$ 為 6 的倍數，且 $u<v<w$。兩端已採用 $u$，分母 2、3 的必經時刻只能用 $v$。故 $v(1)=u$、$v(2)=v(3)=v$。KEY-62 的實際規範化映射作用於此鏈後，整張節點列表保持原樣。每個 $h$ 都給出
+
+$$
+S=\{u,v,w\},\qquad A=\{u,v\},\qquad L=\{2\},\qquad B=\varnothing .
+$$
+
+這說明強命題在固定 $N=3$ 下已有無限多組反例。每例的全鏈仍滿足 $|S|=3=N$。
+
+## 4　拿掉第三種速率，合法輸入發生甚麼事？
+
+只保留 $u,v$。在三人題中，兩位其他跑者完全合法。令
+
+$$
+t_*=\frac{1}{3u}\ \in (0,1/3).
+$$
+
+對 $0\le t<t_*$，$ut<1/3$，仍有人陪伴。到 $t_*$ 正好有
+
+$$
+ut_*=\frac13,\qquad vt_*=\frac13+\frac{1}{3u}\le\frac23.
+$$
+
+兩者同時安全，**這就是第一個孤獨瞬間**。原先的第三種速率在這一刻滿足 $wt_*=2/3+1/(3u)$，其折距嚴格小於 $1/3$。所以任一以這三個速率完成的鏈都需要用到 $w$。
+
+取 $h=1$，$t_*=1/15$。按整數驗收（D3），$r=(v_i\cdot1)\bmod15$，以 $3\min(r,15-r)\ge15$ 為安全。
+
+| 速率 | 折距 | 整數驗收 | 在 $1/15$ |
+|---|---|---|---|
+| 5 | $5/15$ | $3\cdot5=15$ | 取等安全 |
+| 6 | $6/15$ | $3\cdot6=18>15$ | 安全 |
+| 11 | $4/15$ | $3\cdot4=12<15$ | 嚴格陪伴 |
+
+還能說得更精確。若兩個速率同時安全，則 $\{ut\},\{vt\}$ 都在 $[1/3,2/3]$ 內，這裡的大括號表示小數部分。兩者之差的絕對值至多為 $1/3$。由 $v-u=1$，此差與 $t$ 模 1 同餘，故 $\|t\|\le1/3$。而 $t=1/3,2/3$ 時 $vt$ 是整數，仍然有人陪伴。故兩速率表在整個閉中段 $[1/3,2/3]$ 都沒有孤獨瞬間。
+
+上述時段論證適用於實數時間。Lean 的 `pair_middle` 直接證明 D3 有理數版本。第一個孤獨時刻恰在計畫未選中的左外段，這解釋了指定段計數為何會漏掉真正需要的速率。
+
+## 5　同一條逆向推理還能保留甚麼？
+
+**全週期的一步。** 設 $S$ 能完成接力，$T\subseteq S$ 是已計入的一組非空速率，仍用原門檻 $1/N$。若 $T$ 不能完成接力，KEY-60 的 `first_exit` 給出最早安全時間
+
+$$
+E(T)=\frac{Nk+1}{Nv}
+$$
+
+及可達節點 $k/v$。由於 $S$ 全程都有人陪伴，在 $E(T)$ 必有某一速率 $z\in S$ 嚴格陪伴。$T$ 內每一種速率都已安全，因此 $z\notin T$。
+
+令 $T'=T\cup\{z\}$。任何 $T'$ 的安全時刻也都是 $T$ 的安全時刻，故不能早於 $E(T)$。因 $z$ 恰在 $E(T)$ 陪伴，取等也排除。若 $T'$ 還有安全時刻，便都嚴格晚於 $E(T)$。分數即使未約分，`pass_transport` 也保證同一時刻的驗收一致。
+
+**缺口（GAP）。** 從 $T=A$ 開始，每次能執行這一步，就能確認一種從未計入的速率。要推到 $N$ 種，尚須證明至少能執行 $N-|A|$ 次。上面的嚴格遞增只在下一個安全時刻存在時成立。若直接假定所有 $|T|<N$ 的表都不能完成接力，便把待證的 WHY 當成前提。此處停在明確的條件結論，不據此宣稱全域存在性。
+
+## 6　形式化、對照與審讀位置
+
+`Relay63.lean` 使用 $r=h-1$，因此 $r$ 走遍自然數即包含所有 $h\ge1$。`Proposed3` 精確表達指定段不等式在 $N=3$ 的版本。否定這個特例已足以否定原來對所有 $N$ 的強命題。
+
+| 論證 | Lean 定義或定理 |
+|---|---|
+| 實際速率、指定段和去重 | `Canonical3`、`Lost3`、`Selected`、`Extra3`、`Proposed3` |
+| 全部交接與外段限制 | `xy`、`xpy`、`yx`、`yqx`、`cell`、`guarded_path` |
+| 三標籤確實用到，規範化不改動 | `third_needed`、`canonical_path`、`counterfamily`、`unchanged` |
+| 較強命題失敗，守住人數限制 | `proposed3_false`、`normalized_failure`、`size_guard` |
+| 合法兩速率表的首個孤獨瞬間及中段 | `pair_safe`、`pair_first`、`pair_no_full`、`pair_middle`、`outer_witness` |
+| 全週期新增速率，下一個安全時刻嚴格較晚 | `new_speed`、`first_requires_new`、`pass_transport`、`strictly_later` |
+
+`check63.py` 另用精確分數核對 $h=1,2,3,5,8,13,21,50$。對每個實例，切開中段內所有陪伴區間的端點，再測端點和各開段中點。另重算計畫的 $(6,12,18)$ 對照鏈，24 次交接均通過，得到 $A=\{6\},L=\{1,2\},B=\{12,18\}$。同一計數規則能辨別兩種結果。
+
+本輪新增 37 條具名定理，含輔助引理與對照，均列作者驗證（TEST）。ZIP 內含 KEY-60 至 KEY-63 的 Lean 源碼、逐條公理輸出、精確對照、重放程式與雜湊清單。見 `REPLAY.md`。待 A03 Hesper 核算、Astra-R 簽核。
+
+WHY OPEN ｜ TF-N OPEN ｜ D12a OPEN ｜ WEB OFF ｜ 不開 Q ｜ 不上牆 ｜ 不改台帳
+
+===== Relay61.lean =====
+import Relay60
+
+/- PT-019 KEY-61. A path carries its actual chronological list.
+   Relay60.Node is written ⟨speed, lap⟩. No number-of-runners premise. -/
+namespace Relay61
+open Relay60
+
+inductive Walk (N : Nat) (V : List Nat) : List Node → Node → Prop where
+  | start {x : Node} : Valid V x → x.k = 0 → Walk N V [x] x
+  | step {l : List Node} {x y : Node} :
+      Walk N V l x → Valid V y → Join N x y → Walk N V (l ++ [y]) y
+
+def Path (N : Nat) (V : List Nat) (l : List Node) : Prop :=
+  ∃ x, Walk N V l x ∧ x.k = x.v
+
+def Earlier (x y : Node) := x.k * y.v < y.k * x.v
+def AtFrac (x : Node) (p q : Nat) := p*x.v = x.k*q
+
+variable {N p q : Nat} {V : List Nat} {l : List Node} {x y z : Node}
+
+theorem walk_reach (h : Walk N V l x) : Reach N V x := by
+  induction h with
+  | start v h0 => exact .start v h0
+  | step _ v hj ih => exact .step ih v hj
+
+theorem reach_walk (h : Reach N V x) : ∃ l, Walk N V l x := by
+  induction h with
+  | start v h0 => exact ⟨_, .start v h0⟩
+  | step _ v hj ih =>
+    obtain ⟨_,ha⟩ := ih
+    exact ⟨_,.step ha v hj⟩
+
+theorem full_iff_path : Full N V ↔ ∃ l, Path N V l := by
+  constructor
+  · rintro ⟨x,r,hx⟩
+    obtain ⟨l,h⟩ := reach_walk r
+    exact ⟨l,x,h,hx⟩
+  · rintro ⟨l,x,h,hx⟩
+    exact ⟨x,walk_reach h,hx⟩
+
+theorem last_mem (h : Walk N V l x) : x ∈ l := by
+  cases h <;> simp
+
+theorem mem_valid (h : Walk N V l x) {z : Node} (hm : z ∈ l) : Valid V z := by
+  induction h with
+  | start v _ => simp at hm; exact hm.symm ▸ v
+  | step _ v _ ih =>
+    rcases List.mem_append.mp hm with a|a
+    · exact ih a
+    · simp at a; exact a.symm ▸ v
+
+theorem earlier_trans (hxy : Earlier x y) (hyz : Earlier y z) :
+    Earlier x z := by
+  unfold Earlier at *
+  have a := Nat.mul_le_mul_right z.v (Nat.le_of_lt hxy)
+  have hx : 0 < x.v := by
+    by_cases h : x.v = 0
+    · rw [h,Nat.mul_zero] at hxy; omega
+    · omega
+  have b := Nat.mul_lt_mul_of_pos_right hyz hx
+  apply Nat.lt_of_mul_lt_mul_right (a := y.v)
+  simp only [Nat.mul_assoc,Nat.mul_comm,Nat.mul_left_comm] at a b ⊢
+  omega
+
+theorem walk_order (h : Walk N V l x) :
+    l.Pairwise Earlier ∧ ∀ t ∈ l, t = x ∨ Earlier t x := by
+  induction h with
+  | start _ _ => simp
+  | @step l x y w _ hj ih =>
+    have link : ∀ t ∈ l, Earlier t y := by
+      intro t ht
+      rcases ih.2 t ht with rfl|hs
+      · exact hj.1
+      · exact earlier_trans hs hj.1
+    constructor
+    · apply List.pairwise_append.mpr
+      exact ⟨ih.1,by simp,by simpa using link⟩
+    · intro t ht
+      rcases List.mem_append.mp ht with h1|h1
+      · exact Or.inr (link t h1)
+      · exact Or.inl (by simpa using h1)
+
+-- A strict edge cannot skip any p/q with 1 ≤ q ≤ N.
+theorem no_skip (hj : Join N x y) (hq : q ≤ N)
+    (a : x.k*q < p*x.v) (b : p*y.v < y.k*q) : False := by
+  obtain ⟨h1,h2⟩ := hj
+  obtain ⟨r,hr⟩ := Nat.exists_eq_add_of_le hq
+  rw [hr,Nat.add_mul,Nat.add_mul] at h2
+  have hl := Nat.mul_le_mul_left r (Nat.le_of_lt h1)
+  have ha := Nat.mul_le_mul_right y.v (show x.k*q + 1 ≤ p*x.v from a)
+  have hb := Nat.mul_le_mul_right x.v (show p*y.v + 1 ≤ y.k*q from b)
+  rw [Nat.succ_mul] at ha hb
+  simp only [Nat.mul_comm,Nat.mul_left_comm,Nat.mul_assoc] at ha hb hl h2
+  omega
+
+theorem hit_prefix (h : Walk N V l x) (hq : q ≤ N)
+    (ht : p*x.v ≤ x.k*q) : ∃ z ∈ l, AtFrac z p q := by
+  induction h with
+  | @start x _ h0 =>
+    rw [h0,Nat.zero_mul] at ht
+    exact ⟨x,by simp,by unfold AtFrac; rw [h0,Nat.zero_mul]; omega⟩
+  | @step l x y w _ hj ih =>
+    by_cases hh : p*x.v ≤ x.k*q
+    · obtain ⟨z,hz,he⟩ := ih hh
+      exact ⟨z,List.mem_append.mpr (Or.inl hz),he⟩
+    · have he : AtFrac y p q := by
+        unfold AtFrac
+        exact Nat.le_antisymm ht (Nat.le_of_not_gt (fun b =>
+          no_skip hj hq (Nat.lt_of_not_ge hh) b))
+      exact ⟨y,by simp,he⟩
+
+theorem forced (h : Path N V l) (hp : p ≤ q) (hq : q ≤ N) :
+    ∃ z ∈ l, AtFrac z p q := by
+  obtain ⟨x,w,hx⟩ := h
+  apply hit_prefix w hq
+  rw [hx,Nat.mul_comm p]
+  exact Nat.mul_le_mul_left _ hp
+
+theorem reduced_divides (hg : Nat.gcd p q = 1) (h : AtFrac x p q) : q ∣ x.v := by
+  have h1 : q ∣ p*x.v := ⟨x.k,h.trans (Nat.mul_comm _ _)⟩
+  have h2 : q ∣ q*x.v := ⟨x.v,rfl⟩
+  have hgcd := Nat.dvd_gcd h1 h2
+  rw [Nat.gcd_mul_right,hg,Nat.one_mul] at hgcd
+  exact hgcd
+
+theorem mandatory (h : Path N V l) (hp : p ≤ q) (hq : q ≤ N)
+    (hg : Nat.gcd p q = 1) : ∃ z ∈ l, AtFrac z p q ∧ q ∣ z.v := by
+  obtain ⟨z,hz,he⟩ := forced h hp hq
+  exact ⟨z,hz,he,reduced_divides hg he⟩
+
+theorem one_path_all (hf : Full N V) :
+    ∃ l, Path N V l ∧ l.Pairwise Earlier ∧
+      ∀ p q : Nat, 0 < q → p ≤ q → q ≤ N → Nat.gcd p q = 1 →
+        ∃ z ∈ l, AtFrac z p q ∧ q ∣ z.v := by
+  obtain ⟨l,x,w,hx⟩ := full_iff_path.mp hf
+  have h : Path N V l := ⟨x,w,hx⟩
+  exact ⟨l,h,(walk_order w).1,fun _ _ _ hp hq hg => mandatory h hp hq hg⟩
+
+theorem path_has_multiple (h : Path N V l) (hq0 : 0 < q) (hq : q ≤ N) :
+    ∃ z ∈ l, q ∣ z.v := by
+  obtain ⟨z,hz,_,hd⟩ := mandatory h (show 1 ≤ q from hq0) hq (by simp)
+  exact ⟨z,hz,hd⟩
+
+-- A genuine determinant-2 jump is allowed above the mandatory cutoff.
+theorem strict_control :
+    Join 3 ⟨1,0⟩ ⟨7,2⟩ ∧ 1*7 < 2*4 ∧ ¬ Join 3 ⟨1,0⟩ ⟨2,1⟩ := by
+  unfold Join; decide
+
+end Relay61
+
+===== Relay62.lean =====
+import Relay61
+
+/- PT-019 KEY-62. Choose minimum original speed only at mandatory centres.
+   All replacements are computed from the very same original list. -/
+namespace Relay62
+open Relay60 Relay61
+
+def den (x : Node) := x.v / Nat.gcd x.k x.v
+def num (x : Node) := x.k / Nat.gcd x.k x.v
+def Choice (S : List Nat) (q v : Nat) : Prop :=
+  v ∈ S ∧ q ∣ v ∧ ∀ u ∈ S, q ∣ u → v ≤ u
+
+def pick : List Nat → Nat → Nat → Nat
+  | [], _, a => a
+  | v :: vs, q, a => pick vs q (if q ∣ v ∧ v < a then v else a)
+
+def canon (N : Nat) (S : List Nat) (x : Node) : Node :=
+  let q := den x
+  let u := pick S q x.v
+  if q ≤ N then ⟨u, num x * (u/q)⟩ else x
+
+def Improves (x y : Node) : Prop :=
+  y.k*x.v = x.k*y.v ∧ y.v ≤ x.v
+
+variable {N q v p a b m n s : Nat} {S V : List Nat} {l : List Node} {x y z : Node}
+
+theorem choose_aux (S : List Nat) (hq : q ∣ a) :
+    (pick S q a = a ∨ pick S q a ∈ S) ∧ q ∣ pick S q a ∧
+    pick S q a ≤ a ∧ ∀ u ∈ S, q ∣ u → pick S q a ≤ u := by
+  induction S generalizing a with
+  | nil => simp [pick,hq]
+  | cons v vs ih =>
+    by_cases h : q ∣ v ∧ v < a
+    · rw [pick,if_pos h]
+      obtain ⟨hm,hd,hle,hall⟩ := ih h.1
+      refine ⟨Or.inr (List.mem_cons.mpr hm),hd,Nat.le_trans hle (Nat.le_of_lt h.2),?_⟩
+      intro u hu huq
+      rcases List.mem_cons.mp hu with rfl|hv
+      · exact hle
+      · exact hall u hv huq
+    · rw [pick,if_neg h]
+      obtain ⟨hm,hd,hle,hall⟩ := ih hq
+      refine ⟨hm.imp_right (List.mem_cons_of_mem _),hd,hle,?_⟩
+      intro u hu huq
+      rcases List.mem_cons.mp hu with rfl|hv
+      · exact Nat.le_trans hle (Nat.le_of_not_gt (fun hlt => h ⟨huq,hlt⟩))
+      · exact hall u hv huq
+
+theorem pick_choice (ha : a ∈ S) (hq : q ∣ a) : Choice S q (pick S q a) := by
+  obtain ⟨h,hd,_,hb⟩ := choose_aux S hq
+  exact ⟨h.elim (fun he => he.symm ▸ ha) id,hd,hb⟩
+
+theorem choice_unique {u : Nat} (h : Choice S q v) (g : Choice S q u) : v = u :=
+  Nat.le_antisymm (h.2.2 _ g.1 g.2.1) (g.2.2 _ h.1 h.2.1)
+
+theorem den_dvd (x : Node) : den x ∣ x.v :=
+  ⟨Nat.gcd x.k x.v,(Nat.div_mul_cancel (Nat.gcd_dvd_right _ _)).symm⟩
+
+theorem den_pos (hx : 0 < x.v) : 0 < den x := by
+  obtain ⟨d,hd⟩ := den_dvd x
+  by_cases h : den x = 0
+  · rw [h,Nat.zero_mul] at hd; omega
+  · omega
+
+theorem reduced_eq (x : Node) : num x * x.v = x.k * den x := by
+  have h1 : num x * Nat.gcd x.k x.v = x.k := Nat.div_mul_cancel (Nat.gcd_dvd_left _ _)
+  have h2 : den x * Nat.gcd x.k x.v = x.v := Nat.div_mul_cancel (Nat.gcd_dvd_right _ _)
+  calc
+    _ = num x * (den x * Nat.gcd x.k x.v) := by rw [h2]
+    _ = (num x * Nat.gcd x.k x.v) * den x := by
+      simp only [Nat.mul_comm,Nat.mul_left_comm,Nat.mul_assoc]
+    _ = _ := by rw [h1]
+
+theorem reduced_gcd (hx : 0 < x.v) : Nat.gcd (num x) (den x) = 1 :=
+  (Nat.gcd_div (Nat.gcd_dvd_left _ _) (Nat.gcd_dvd_right _ _)).trans
+    (Nat.div_self (Nat.gcd_pos_of_pos_right _ hx))
+
+theorem den_of_fraction (hx : 0 < x.v) (hp : Nat.gcd p q = 1)
+    (hq : 0 < q) (he : AtFrac x p q) : den x = q := by
+  obtain ⟨d,hd⟩ := reduced_divides hp he
+  have hd0 : 0 < d := by
+    by_cases h : d = 0
+    · rw [h,Nat.mul_zero] at hd; omega
+    · omega
+  have hk : x.k = p*d := by
+    apply Nat.eq_of_mul_eq_mul_right hq
+    rw [← he,hd]
+    simp only [Nat.mul_comm,Nat.mul_left_comm,Nat.mul_assoc]
+  unfold den
+  rw [hd,hk,Nat.gcd_mul_right,hp,Nat.one_mul,Nat.mul_div_cancel _ hd0]
+
+theorem canon_choice (hx : x.v ∈ S) (hd : den x ≤ N) :
+    Choice S (den x) (canon N S x).v := by
+  simpa [canon,hd] using pick_choice hx (den_dvd x)
+
+theorem uniform_label (hx : x.v ∈ S) (hy : y.v ∈ S) (hd : den x ≤ N)
+    (he : den x = den y) : (canon N S x).v = (canon N S y).v := by
+  apply choice_unique (canon_choice hx hd)
+  rw [he]
+  exact canon_choice hy (he ▸ hd)
+
+theorem canon_node (N : Nat) (hx : Valid S x) (hp : Positive S) :
+    Valid S (canon N S x) ∧ Improves x (canon N S x) := by
+  by_cases hd : den x ≤ N
+  · have h := pick_choice hx.1 (den_dvd x)
+    have hv := hp _ hx.1
+    let u := pick S (den x) x.v
+    have he : num x * (u / den x) * x.v = x.k * u := by
+      calc
+        _ = (num x*x.v) * (u / den x) := by
+          simp only [Nat.mul_assoc,Nat.mul_comm,Nat.mul_left_comm]
+        _ = _ := by rw [reduced_eq,Nat.mul_assoc,Nat.mul_div_cancel' h.2.1]
+    have hb : num x * (u / den x) ≤ u := by
+      apply Nat.le_of_mul_le_mul_left (c := x.v) _ hv
+      rw [Nat.mul_comm x.v, he]
+      exact Nat.mul_le_mul_right u hx.2
+    simp only [canon,if_pos hd]
+    exact ⟨⟨h.1,hb⟩,he,h.2.2 _ hx.1 (den_dvd x)⟩
+  · simp only [canon,if_neg hd]
+    exact ⟨hx,rfl,Nat.le_refl _⟩
+
+theorem clock_product (hc : Clock S a) (hx : Valid S x) :
+    x.v * c N a x = (N*a)*x.k := by
+  calc
+    _ = (N*(x.v*w a x))*x.k := by
+      simp only [c,Nat.mul_comm,Nat.mul_left_comm,Nat.mul_assoc]
+    _ = _ := by rw [weight_eq hc hx]
+
+theorem improve_clock (N : Nat) (hc : Clock S a) (hp : Positive S)
+    (hx : Valid S x) (hy : Valid S y) (h : Improves x y) :
+    c N a y = c N a x ∧ w a x ≤ w a y := by
+  constructor
+  · apply Nat.eq_of_mul_eq_mul_left (Nat.mul_pos (hp _ hx.1) (hp _ hy.1))
+    calc
+      _ = x.v * (y.v*c N a y) := Nat.mul_assoc _ _ _
+      _ = (N*a) * (y.k*x.v) := by
+        rw [clock_product hc hy]
+        simp only [Nat.mul_comm,Nat.mul_left_comm,Nat.mul_assoc]
+      _ = y.v * (x.v*c N a x) := by
+        rw [h.1,clock_product hc hx]
+        simp only [Nat.mul_comm,Nat.mul_left_comm,Nat.mul_assoc]
+      _ = _ := by simp only [Nat.mul_comm,Nat.mul_left_comm,Nat.mul_assoc]
+  · apply Nat.le_of_mul_le_mul_left (c := y.v) _ (hp _ hy.1)
+    rw [weight_eq hc hy]
+    exact Nat.le_trans (Nat.mul_le_mul_right _ h.2) (Nat.le_of_eq (weight_eq hc hx))
+
+theorem canon_join (hn : 2 ≤ N) (hp : Positive S)
+    (hx : Valid S x) (hy : Valid S y) (hj : Join N x y) :
+    Join N (canon N S x) (canon N S y) := by
+  have hc := clock_exists hp
+  obtain ⟨vx,ix⟩ := canon_node N hx hp
+  obtain ⟨vy,iy⟩ := canon_node N hy hp
+  obtain ⟨xc,xw⟩ := improve_clock N hc hp hx vx ix
+  obtain ⟨yc,yw⟩ := improve_clock N hc hp hy vy iy
+  have h := (join_iff hn hc hx hy).mp hj
+  apply (join_iff hn hc vx vy).mpr
+  unfold e at *
+  rw [xc,yc]
+  omega
+
+theorem canon_walk (hn : 2 ≤ N) (hp : Positive S) (h : Walk N S l x) :
+    Walk N S (l.map (canon N S)) (canon N S x) := by
+  induction h with
+  | @start x hx h0 =>
+    obtain ⟨hy,hi⟩ := canon_node N hx hp
+    apply Walk.start hy
+    have he := hi.1
+    rw [h0,Nat.zero_mul] at he
+    exact Nat.eq_of_mul_eq_mul_right (hp _ hx.1) (by rw [he,Nat.zero_mul])
+  | @step l x y wt vy hj ih =>
+    rw [List.map_append,List.map_singleton]
+    exact .step ih (canon_node N vy hp).1
+      (canon_join hn hp (mem_valid wt (last_mem wt)) vy hj)
+
+theorem canon_path (hn : 2 ≤ N) (hp : Positive S) (h : Path N S l) :
+    Path N S (l.map (canon N S)) := by
+  obtain ⟨x,wt,hx⟩ := h
+  have vx := mem_valid wt (last_mem wt)
+  have hi := (canon_node N vx hp).2.1
+  rw [hx, Nat.mul_comm x.v] at hi
+  exact ⟨_,canon_walk hn hp wt,Nat.eq_of_mul_eq_mul_right (hp _ vx.1) hi⟩
+
+-- Restrict the source speeds to those actually appearing on this path.
+theorem restrict_walk (h : Walk N V l x)
+    (hs : ∀ z ∈ l, z.v ∈ S) : Walk N S l x := by
+  induction h with
+  | @start x hv h0 => exact .start ⟨hs x (by simp),hv.2⟩ h0
+  | @step l x y wt vy hj ih =>
+    exact .step (ih (fun t ht => hs t (List.mem_append.mpr (Or.inl ht))))
+      ⟨hs y (by simp),vy.2⟩ hj
+
+theorem canonical_on_used (hn : 2 ≤ N) (hp : Positive V) (h : Path N V l) :
+    Path N (l.map Node.v) (l.map (canon N (l.map Node.v))) := by
+  obtain ⟨x,wt,hx⟩ := h
+  have hpos : Positive (l.map Node.v) := by
+    intro v hv
+    obtain ⟨y,hy,rfl⟩ := List.mem_map.mp hv
+    exact hp _ (mem_valid wt hy).1
+  exact canon_path hn hpos ⟨x,restrict_walk wt (fun z hz =>
+    List.mem_map.mpr ⟨z,hz,rfl⟩),hx⟩
+
+theorem canon_same_den (N : Nat) (hp : Positive S) (hx : Valid S x) :
+    den (canon N S x) = den x := by
+  obtain ⟨hy,hi⟩ := canon_node N hx hp
+  have hv := hp _ hx.1
+  apply den_of_fraction (hp _ hy.1) (reduced_gcd hv) (den_pos hv)
+  unfold AtFrac
+  apply Nat.eq_of_mul_eq_mul_left hv
+  calc
+    _ = (num x*x.v)*(canon N S x).v := by
+      simp only [Nat.mul_comm,Nat.mul_left_comm,Nat.mul_assoc]
+    _ = ((canon N S x).k*x.v)*den x := by
+      rw [reduced_eq,hi.1]
+      simp only [Nat.mul_comm,Nat.mul_left_comm,Nat.mul_assoc]
+    _ = _ := by simp only [Nat.mul_comm,Nat.mul_left_comm,Nat.mul_assoc]
+
+def scale (x : Node) := Nat.gcd x.k x.v
+
+theorem scale_v (x : Node) : scale x * den x = x.v :=
+  Nat.mul_div_cancel' (Nat.gcd_dvd_right _ _)
+
+theorem scale_k (x : Node) : scale x * num x = x.k :=
+  Nat.mul_div_cancel' (Nat.gcd_dvd_left _ _)
+
+-- No determinant-one restriction. Each cross product is a multiple
+-- of the product of the unreduced scale factors.
+theorem edge_lower (hj : Join N x y) :
+    scale x * scale y + x.k*y.v ≤ y.k*x.v := by
+  have hs := hj.1
+  have eq1 : x.k*y.v = (scale x*scale y)*(num x*den y) := by
+    calc
+      _ = (scale x*num x)*(scale y*den y) := by rw [scale_k,scale_v]
+      _ = _ := by simp only [Nat.mul_assoc,Nat.mul_comm,Nat.mul_left_comm]
+  have eq2 : y.k*x.v = (scale x*scale y)*(num y*den x) := by
+    calc
+      _ = (scale y*num y)*(scale x*den x) := by rw [scale_k,scale_v]
+      _ = _ := by simp only [Nat.mul_assoc,Nat.mul_comm,Nat.mul_left_comm]
+  rw [eq1,eq2] at hs ⊢
+  have hh := Nat.mul_le_mul_left (scale x*scale y)
+    (show num x*den y + 1 ≤ num y*den x from Nat.lt_of_mul_lt_mul_left hs)
+  rw [Nat.mul_succ] at hh
+  omega
+
+theorem scale_bound (hj : Join N x y ∨ Join N y x) :
+    N*(scale x*scale y) < x.v+y.v := by
+  rcases hj with h|h
+  · have hm := Nat.mul_le_mul_left N (edge_lower h)
+    rw [Nat.mul_add] at hm
+    have := h.2
+    omega
+  · have hm := Nat.mul_le_mul_left N (edge_lower h)
+    rw [Nat.mul_add,Nat.mul_comm (scale y) (scale x)] at hm
+    have := h.2
+    omega
+
+theorem exit_lower (hy : 0 < y.v) (hj : Join N x y ∨ Join N y x) :
+    scale x * (N - den x) < den y := by
+  have h := scale_bound hj
+  have hpos : 0 < scale y := Nat.gcd_pos_of_pos_right _ hy
+  have hi := Nat.mul_le_mul_right x.v (show 1 ≤ scale y from hpos)
+  rw [Nat.one_mul] at hi
+  have hb : scale x*N < x.v + den y := by
+    apply Nat.lt_of_mul_lt_mul_left (a := scale y)
+    rw [Nat.mul_add,scale_v y,show scale y*(scale x*N) = N*(scale x*scale y) by
+      simp only [Nat.mul_comm,Nat.mul_assoc,Nat.mul_left_comm]]
+    omega
+  rw [Nat.mul_sub_left_distrib,scale_v]
+  have hb0 := den_pos hy
+  omega
+
+theorem shared_cost (hx : 0 < x.v) (hs : den x < s) (hsN : s ≤ N)
+    (hd : s ∣ x.v) : N ≤ scale x * (N-den x) := by
+  have hp : 0 < scale x := Nat.gcd_pos_of_pos_right _ hx
+  have hm := Nat.mul_lt_mul_of_pos_left hs hp
+  rw [scale_v] at hm
+  have hd' : s ∣ scale x*s-x.v :=
+    Nat.dvd_sub (Nat.le_of_lt hm) (Nat.dvd_mul_left _ _) hd
+  have ha := Nat.le_of_dvd (by omega : 0 < scale x*s-x.v) hd'
+  have hb := Nat.mul_le_mul_right (N-s) (show 1 ≤ scale x from hp)
+  rw [Nat.one_mul] at hb
+  have hsx : s+x.v ≤ scale x*s := (Nat.le_sub_iff_add_le (Nat.le_of_lt hm)).mp ha
+  have add : (N-s)+(s+x.v) ≤ scale x*(N-s)+scale x*s := Nat.add_le_add hb hsx
+  rw [← Nat.mul_add, Nat.sub_add_cancel hsN, ← Nat.add_assoc, Nat.sub_add_cancel hsN] at add
+  rw [Nat.mul_sub_left_distrib,scale_v]
+  exact Nat.le_sub_of_add_le add
+
+theorem shared_neighbour (hx : 0 < x.v) (hy : 0 < y.v)
+    (hs : den x < s) (hsN : s ≤ N) (hd : s ∣ x.v)
+    (hj : Join N x y ∨ Join N y x) :
+    N ≤ scale x*(N-den x) ∧ scale x*(N-den x) < den y :=
+  ⟨shared_cost hx hs hsN hd,exit_lower hy hj⟩
+
+theorem common_label_forces_large (hp : Positive S) (hx : Valid S x) (hy : Valid S y)
+    (hs : den x < s) (hsN : s ≤ N) (hc : Choice S s x.v)
+    (hj : Join N x y ∨ Join N y x) : N < den y :=
+  Nat.lt_of_le_of_lt (shared_cost (hp _ hx.1) hs hsN hc.2.1) (exit_lower (hp _ hy.1) hj)
+
+theorem boundary_example :
+    Join 2 ⟨2,0⟩ ⟨4,1⟩ ∧ den ⟨2,0⟩ = 1 ∧ scale ⟨2,0⟩*(2-den ⟨2,0⟩) = 2 ∧
+    den ⟨4,1⟩ = 4 := by
+  unfold Join den scale
+  decide
+
+-- A direct link from the original edge and two equal chosen labels.
+theorem canonical_neighbour (hn : 2 ≤ N) (hp : Positive S)
+    (hx : Valid S x) (hy : Valid S y) (hz : Valid S z)
+    (hd : den x < den z) (hzN : den z ≤ N)
+    (he : (canon N S x).v = (canon N S z).v)
+    (hj : Join N x y ∨ Join N y x) :
+    N ≤ scale (canon N S x)*(N-den x) ∧
+    scale (canon N S x)*(N-den x) < den y := by
+  have hc : den z ∣ (canon N S x).v := by
+    rw [he]; exact (canon_choice hz.1 hzN).2.1
+  have join : Join N (canon N S x) (canon N S y) ∨ Join N (canon N S y) (canon N S x) :=
+    hj.imp (canon_join hn hp hx hy) (canon_join hn hp hy hx)
+  have hm := shared_neighbour (hp _ (canon_node N hx hp).1.1) (hp _ (canon_node N hy hp).1.1)
+    (by rw [canon_same_den N hp hx]; exact hd : den (canon N S x) < den z) hzN hc join
+  rwa [canon_same_den N hp hx,canon_same_den N hp hy] at hm
+
+theorem node_ext (hv : x.v = y.v) (hk : x.k = y.k) : x = y := by
+  cases x; cases y; simp_all
+
+theorem canon_fixed (hp : Positive S) (hx : Valid S x)
+    (h : den x ≤ N → Choice S (den x) x.v) : canon N S x = x := by
+  by_cases hd : den x ≤ N
+  · have hv := choice_unique (canon_choice hx.1 hd) (h hd)
+    have hi := (canon_node N hx hp).2.1
+    rw [hv] at hi
+    have hk := Nat.eq_of_mul_eq_mul_right (hp _ hx.1) hi
+    exact node_ext hv hk
+  · simp [canon,hd]
+
+end Relay62
+
+===== Relay63.lean =====
+import Relay62
+
+/- PT-019 KEY-63. The selected-section bound fails in a parametric
+   family. At threshold 1/3 these tables deliberately have THREE
+   actual speeds. The underlying two-speed tables have a D3 exit. -/
+namespace Relay63
+open Relay60 Relay61 Relay62
+
+-- The four successive intervals of the order-3 list have endpoints
+-- 0,1/3,1/2,2/3,1. Denominator 3 is never a lost denominator.
+def Lost3 (a b c : Nat) : List Nat :=
+  (if a=b ∨ a=c then [1] else []) ++ (if b=c then [2] else [])
+
+def Selected (a b c : Nat) (x : Node) : Bool :=
+  decide (x.v ≠ a ∧ x.v ≠ b ∧ x.v ≠ c ∧
+    ((1 ∈ Lost3 a b c ∧
+       ((0 < x.k ∧ 3*x.k < x.v) ∨ (2*x.v < 3*x.k ∧ x.k < x.v))) ∨
+     (2 ∈ Lost3 a b c ∧ x.v < 3*x.k ∧ 3*x.k < 2*x.v ∧ 2*x.k ≠ x.v)))
+
+def Extra3 (l : List Node) (a b c : Nat) :=
+  ((l.filter (Selected a b c)).map Node.v).eraseDups
+
+-- Read the minimum labels from the ORIGINAL used speeds, not the
+-- ambient list. Check all the anchor nodes on the very same path.
+def Canonical3 (l : List Node) (a b c : Nat) : Prop :=
+  Choice (l.map Node.v) 1 a ∧ Choice (l.map Node.v) 2 b ∧ Choice (l.map Node.v) 3 c ∧
+  ∀ x ∈ l, (den x = 1 → x.v=a) ∧ (den x = 2 → x.v=b) ∧ (den x = 3 → x.v=c)
+
+def Proposed3 : Prop :=
+  ∀ (S : List Nat) (l : List Node) (a b c : Nat),
+   Positive S → Path 3 S l → Canonical3 l a b c →
+    (Lost3 a b c).length ≤ (Extra3 l a b c).length
+
+-- r = h-1, so h is any positive integer.
+def U (r : Nat) := 6*r+5
+def V (r : Nat) := U r+1
+def W (r : Nat) := U r + V r
+def speeds (r : Nat) := [U r,V r,W r]
+def X (r j : Nat) : Node := ⟨U r,j⟩
+def Y (r j : Nat) : Node := ⟨V r,j+1⟩
+def P (r j : Nat) : Node := ⟨W r,j+(j+1)⟩
+def Q (r j : Nat) : Node := ⟨W r,j+1+(j+1)⟩
+
+def Guard (r : Nat) (x : Node) : Prop :=
+  ((x.k=0 ∨ x.k=x.v) → x.v=U r) ∧
+  (x.v=W r → 3*x.k < x.v ∨ 2*x.v < 3*x.k)
+
+def To (r : Nat) (x : Node) : Prop :=
+  ∃ l, Walk 3 (speeds r) l x ∧ ∀ z ∈ l, Guard r z
+
+variable {r j : Nat} {l : List Node} {x y : Node}
+
+theorem speed_pos (r : Nat) : Positive (speeds r) := by
+  intro v hv
+  simp [speeds,W,V,U] at hv
+  omega
+
+theorem extend (h : To r x) (hy : Valid (speeds r) y)
+    (gy : Guard r y) (e : Join 3 x y) : To r y := by
+  obtain ⟨l,h,g⟩ := h
+  refine ⟨_,.step h hy e,?_⟩
+  intro z hz
+  rcases List.mem_append.mp hz with a|a
+  · exact g z a
+  · simp at a; exact a.symm ▸ gy
+
+theorem x_ok (hj : j ≤ U r) : Valid (speeds r) (X r j) ∧ Guard r (X r j) := by
+  unfold U at hj
+  simp [Valid,speeds,X,Guard,W,V,U]
+  <;> omega
+
+theorem y_ok (hj : j < U r) : Valid (speeds r) (Y r j) ∧ Guard r (Y r j) := by
+  simp [Valid,speeds,Y,Guard,W,V]
+  <;> omega
+
+theorem p_ok (hl : j < 2*(r+1)) :
+    Valid (speeds r) (P r j) ∧ Guard r (P r j) := by
+  simp [Valid,speeds,P,Guard,W,V,U]
+  <;> omega
+
+theorem q_ok (hj : j < U r) (hr : 4*(r+1) ≤ j+1) :
+    Valid (speeds r) (Q r j) ∧ Guard r (Q r j) := by
+  unfold U at hj
+  simp [Valid,speeds,Q,Guard,W,V,U]
+  <;> omega
+
+-- In the first half of a cell the determinant is U-j. In the
+-- second half it is j+1. A mediant insertion preserves it on both edges.
+theorem xy (hj : j < U r) (hl : 2*(r+1) ≤ j) : Join 3 (X r j) (Y r j) := by
+  have hu : U r = 6*r+5 := rfl
+  simp only [Join,X,Y,V,Nat.add_mul,Nat.mul_add,Nat.one_mul,Nat.mul_one]
+  omega
+
+theorem xpy (hj : j < U r) :
+    Join 3 (X r j) (P r j) ∧ Join 3 (P r j) (Y r j) := by
+  have hu : U r = 6*r+5 := rfl
+  simp only [Join,X,P,Y,W,V,Nat.add_mul,Nat.mul_add,Nat.one_mul,Nat.mul_one]
+  omega
+
+theorem yx (hr : j+1 < 4*(r+1)) : Join 3 (Y r j) (X r (j+1)) := by
+  have hu : U r = 6*r+5 := rfl
+  simp only [Join,Y,X,V,Nat.add_mul,Nat.mul_add,Nat.one_mul,Nat.mul_one]
+  omega
+
+theorem yqx (hj : j < U r) :
+    Join 3 (Y r j) (Q r j) ∧ Join 3 (Q r j) (X r (j+1)) := by
+  have hu : U r = 6*r+5 := rfl
+  simp only [Join,Y,Q,X,W,V,Nat.add_mul,Nat.mul_add,Nat.one_mul,Nat.mul_one]
+  omega
+
+theorem cell (hj : j < U r) (h : To r (X r j)) : To r (X r (j+1)) := by
+  obtain ⟨vy,gy⟩ := y_ok hj
+  have hmid : To r (Y r j) := by
+    rcases Nat.lt_or_ge j (2*(r+1)) with hleft|hleft
+    · obtain ⟨vp,gp⟩ := p_ok (r:=r) hleft
+      obtain ⟨h1,h2⟩ := xpy hj
+      exact extend (extend h vp gp h1) vy gy h2
+    · exact extend h vy gy (xy hj hleft)
+  obtain ⟨vx,gx⟩ := x_ok (show j+1 ≤ U r from hj)
+  rcases Nat.lt_or_ge (j+1) (4*(r+1)) with hright|hright
+  · exact extend hmid vx gx (yx hright)
+  · obtain ⟨vq,gq⟩ := q_ok hj hright
+    obtain ⟨h1,h2⟩ := yqx hj
+    exact extend (extend hmid vq gq h1) vx gx h2
+
+theorem reach_x (hj : j ≤ U r) : To r (X r j) := by
+  induction j with
+  | zero =>
+    obtain ⟨vx,gx⟩ := x_ok hj
+    exact ⟨_,.start vx rfl,by simpa using gx⟩
+  | succ j ih => exact cell hj (ih (by omega))
+
+theorem guarded_path (r : Nat) : ∃ l, Path 3 (speeds r) l ∧ ∀ z ∈ l, Guard r z := by
+  obtain ⟨l,wt,g⟩ := reach_x (r:=r) (Nat.le_refl _)
+  exact ⟨l,⟨_,wt,rfl⟩,g⟩
+
+-- At h≥1 the two original speeds give a legal N=3 instance. Its first
+-- lonely time is exactly 1/(3*U), which lies outside the two selected arcs.
+theorem pair_safe (r : Nat) : Safe 3 [U r,V r] 1 (3*U r) := by
+  have hu : U r = 6*r+5 := rfl
+  refine ⟨by decide,by omega,?_⟩
+  intro v hv
+  simp [V] at hv
+  unfold Pass
+  rw [Nat.mul_one,Nat.mod_eq_of_lt (by omega : v < 3 * U r)]
+  rcases Nat.le_total v (3*U r-v) with h|h
+  · rw [Nat.min_eq_left h]; omega
+  · rw [Nat.min_eq_right h]; omega
+
+theorem pair_first (r b q : Nat) (h : Safe 3 [U r,V r] b q) :
+    q ≤ b*(3*U r) := by
+  have hp : Positive [U r,V r] := by
+    intro v hv
+    simp [V,U] at hv
+    omega
+  have h0 : Reach 3 [U r,V r] (X r 0) := .start (by simp [Valid,X]) rfl
+  simpa [X] using prefix_bound (by decide) hp h0 h
+
+theorem pair_no_full (r : Nat) : ¬ Full 3 [U r,V r] := by
+  intro hf
+  refine full_excludes_safe (by decide) ?_ hf (pair_safe r)
+  intro v hv
+  simp [V,U] at hv
+  omega
+
+theorem member_speed (h : Path 3 (speeds r) l) {v : Nat} (hv : v ∈ l.map Node.v) :
+    v=U r ∨ v=V r ∨ v=W r := by
+  obtain ⟨x,wt,_⟩ := h
+  obtain ⟨y,hy,rfl⟩ := List.mem_map.mp hv
+  simpa [speeds] using (mem_valid wt hy).1
+
+theorem third_needed (h : Path 3 (speeds r) l) : W r ∈ l.map Node.v := by
+  apply Classical.byContradiction
+  intro hn
+  have hs : ∀ y ∈ l, y.v ∈ [U r,V r] := by
+    intro y hy
+    have hm : y.v ∈ l.map Node.v := List.mem_map.mpr ⟨y,hy,rfl⟩
+    rcases member_speed h hm with a|a|a
+    · simp [a]
+    · simp [a]
+    · exact False.elim (hn (a ▸ hm))
+  obtain ⟨x,wt,hx⟩ := h
+  exact pair_no_full r ⟨x,walk_reach (restrict_walk wt hs),hx⟩
+
+theorem only_even (h : Path 3 (speeds r) l) {v : Nat}
+    (hv : v ∈ l.map Node.v) (hd : 2 ∣ v) : v=V r := by
+  have hs := member_speed h hv
+  simp only [V,W,U] at hs ⊢
+  omega
+
+theorem only_third (h : Path 3 (speeds r) l) {v : Nat}
+    (hv : v ∈ l.map Node.v) (hd : 3 ∣ v) : v=V r := by
+  have hs := member_speed h hv
+  simp only [V,W,U] at hs ⊢
+  omega
+
+theorem first_speed (h : Path 3 (speeds r) l) (hg : ∀ z ∈ l, Guard r z) :
+    U r ∈ l.map Node.v := by
+  obtain ⟨x,wt,hx⟩ := h
+  have hxmem := last_mem wt
+  exact List.mem_map.mpr ⟨x,hxmem,(hg x hxmem).1 (.inr hx)⟩
+
+theorem second_speed (h : Path 3 (speeds r) l) : V r ∈ l.map Node.v := by
+  obtain ⟨x,hx,hd⟩ := path_has_multiple h (q:=2) (by decide) (by decide)
+  have hm : x.v ∈ l.map Node.v := List.mem_map.mpr ⟨x,hx,rfl⟩
+  exact List.mem_map.mpr ⟨x,hx,only_even h hm hd⟩
+
+theorem anchor_one (h : Path 3 (speeds r) l) (hg : ∀ z ∈ l, Guard r z)
+    (hx : x ∈ l) (hd : den x = 1) : x.v=U r := by
+  obtain ⟨z,wt,_⟩ := h
+  have hle := (mem_valid wt hx).2
+  have he := reduced_eq x
+  rw [hd,Nat.mul_one] at he
+  apply (hg x hx).1
+  by_cases hn : num x = 0
+  · rw [hn,Nat.zero_mul] at he; omega
+  · have hb := Nat.mul_le_mul_right x.v (show 1 ≤ num x by omega)
+    rw [Nat.one_mul,he] at hb
+    omega
+
+theorem canonical_path (h : Path 3 (speeds r) l) (hg : ∀ z ∈ l, Guard r z) :
+    Canonical3 l (U r) (V r) (V r) := by
+  have h2 : 2 ∣ V r := by unfold V U; omega
+  have h3 : 3 ∣ V r := by unfold V U; omega
+  refine ⟨⟨first_speed h hg,Nat.one_dvd _,?_⟩,
+    ⟨second_speed h,h2,fun _ hv hd => Nat.le_of_eq (only_even h hv hd).symm⟩,
+    ⟨second_speed h,h3,fun _ hv hd => Nat.le_of_eq (only_third h hv hd).symm⟩,?_⟩
+  · intro u hu _
+    have hi := member_speed h hu
+    simp only [V,W,U] at hi ⊢
+    omega
+  · intro z hz
+    have hm : z.v ∈ l.map Node.v := List.mem_map.mpr ⟨z,hz,rfl⟩
+    exact ⟨anchor_one h hg hz,fun hd => only_even h hm (hd ▸ den_dvd z),
+      fun hd => only_third h hm (hd ▸ den_dvd z)⟩
+
+theorem lost_two (r : Nat) : Lost3 (U r) (V r) (V r) = [2] := by
+  simp [Lost3,V]
+
+theorem no_selected (h : Path 3 (speeds r) l) (hg : ∀ z ∈ l, Guard r z) :
+    Extra3 l (U r) (V r) (V r) = [] := by
+  have hh : ∀ z ∈ l, Selected (U r) (V r) (V r) z = false := by
+    intro z hz
+    have hs := member_speed h (v:=z.v) (List.mem_map.mpr ⟨z,hz,rfl⟩)
+    have hg' := (hg z hz).2
+    simp [Selected,lost_two]
+    <;> omega
+  have hf : l.filter (Selected (U r) (V r) (V r)) = [] :=
+    List.filter_eq_nil_iff.mpr (fun x hx => by simp [hh x hx])
+  rw [Extra3,hf]; rfl
+
+theorem counterfamily (r : Nat) :
+    ∃ l, Path 3 (speeds r) l ∧ Canonical3 l (U r) (V r) (V r) ∧
+      (∀ v, v ∈ l.map Node.v ↔ v ∈ speeds r) ∧
+      Lost3 (U r) (V r) (V r) = [2] ∧ Extra3 l (U r) (V r) (V r) = [] := by
+  obtain ⟨l,h,hg⟩ := guarded_path r
+  refine ⟨l,h,canonical_path h hg,?_,lost_two r,no_selected h hg⟩
+  intro v
+  constructor
+  · intro hv
+    simpa [speeds] using member_speed h hv
+  · intro hv
+    simp only [speeds,List.mem_cons,List.not_mem_nil,or_false] at hv
+    rcases hv with rfl|rfl|rfl
+    · exact first_speed h hg
+    · exact second_speed h
+    · exact third_needed h
+
+theorem proposed3_false : ¬ Proposed3 := by
+  intro h
+  obtain ⟨l,hp,hc,_,hl,hb⟩ := counterfamily 0
+  have bad := h _ _ _ _ _ (speed_pos 0) hp hc
+  rw [hl,hb] at bad
+  exact absurd bad (by decide)
+
+theorem size_guard (r : Nat) :
+    (speeds r).length + 1 ≠ 3 ∧ [U r,V r].length + 1 = 3 := by
+  simp [speeds]
+
+-- Verify the witness is a fixed point of the actual KEY-62 mapping.
+theorem unchanged (h : Path 3 (speeds r) l) (hc : Canonical3 l (U r) (V r) (V r)) :
+    l.map (canon 3 (l.map Node.v)) = l := by
+  have hp : Positive (l.map Node.v) := by
+    intro v hv
+    have hh := member_speed h hv
+    simp only [W,V,U] at hh
+    omega
+  apply Eq.trans _ (List.map_id l)
+  apply List.map_congr_left
+  intro x hx
+  obtain ⟨z,wt,_⟩ := h
+  have hv := mem_valid wt hx
+  have hm : Valid (l.map Node.v) x := ⟨List.mem_map.mpr ⟨x,hx,rfl⟩,hv.2⟩
+  apply canon_fixed hp hm
+  intro hd
+  have hd0 := den_pos (hp _ hm.1)
+  obtain ⟨h1,h2,h3⟩ := hc.2.2.2 x hx
+  have disj : den x=1 ∨ den x=2 ∨ den x=3 := by omega
+  rcases disj with he|he|he
+  · rw [he,h1 he]; exact hc.1
+  · rw [he,h2 he]; exact hc.2.1
+  · rw [he,h3 he]; exact hc.2.2.1
+
+theorem normalized_failure (r : Nat) :
+    ∃ l, Path 3 (speeds r) l ∧ l.map (canon 3 (l.map Node.v)) = l ∧
+      Canonical3 l (U r) (V r) (V r) ∧
+      (Extra3 l (U r) (V r) (V r)).length < (Lost3 (U r) (V r) (V r)).length := by
+  obtain ⟨l,h,hc,_,ha,hb⟩ := counterfamily r
+  exact ⟨l,h,unchanged h hc,hc,by rw [ha,hb]; decide⟩
+
+-- Any safe rational time of the legal pair is outside the entire middle third.
+theorem pair_middle (r a d : Nat) (hs : Safe 3 [U r,V r] a d) :
+    3*a < d ∨ 2*d < 3*a := by
+  have h1 := hs.2.2 (U r) (by simp)
+  have h2 := hs.2.2 (V r) (by simp)
+  have hd : 0 < d := Nat.lt_trans hs.1 hs.2.1
+  have hb : ∀ k : Nat, 3*a = k*d → False := by
+    intro k he
+    have hv : V r = (2*r+2)*3 := by unfold V U; omega
+    have hdiv : d ∣ V r*a := by
+      refine ⟨(2*r+2)*k,?_⟩
+      rw [hv,Nat.mul_assoc,he]
+      simp only [Nat.mul_comm,Nat.mul_assoc,Nat.mul_left_comm]
+    unfold Pass at h2
+    rw [Nat.mod_eq_zero_of_dvd hdiv] at h2
+    simp at h2
+    omega
+  have b1 := hb 1
+  rw [Nat.one_mul] at b1
+  have b2 := hb 2
+  let u := U r*a
+  let v := V r*a
+  have he : v = u+a := by simp [v,u,V,Nat.add_mul]
+  have ha := Nat.mod_add_div u d
+  have hb' := Nat.mod_add_div v d
+  change d ≤ 3 * min (u%d) (d-u%d) at h1
+  change d ≤ 3 * min (v%d) (d-v%d) at h2
+  have hu0 := Nat.mod_lt u hd
+  have hv0 := Nat.mod_lt v hd
+  have uz := Nat.sub_add_cancel (Nat.le_of_lt hu0)
+  have vz := Nat.sub_add_cancel (Nat.le_of_lt hv0)
+  have u1 := Nat.le_trans h1 (Nat.mul_le_mul_left 3 (Nat.min_le_left _ _))
+  have u2 := Nat.le_trans h1 (Nat.mul_le_mul_left 3 (Nat.min_le_right _ _))
+  have v1 := Nat.le_trans h2 (Nat.mul_le_mul_left 3 (Nat.min_le_left _ _))
+  have v2 := Nat.le_trans h2 (Nat.mul_le_mul_left 3 (Nat.min_le_right _ _))
+  clear h1 h2
+  apply Classical.byContradiction
+  intro bad
+  have lower : d < 3*a := Nat.lt_of_le_of_ne (Nat.le_of_not_gt (fun h => bad (Or.inl h))) (Ne.symm b1)
+  have upper : 3*a < 2*d := Nat.lt_of_le_of_ne (Nat.le_of_not_gt (fun h => bad (Or.inr h))) b2
+  rcases Nat.lt_or_ge (u/d) (v/d) with h|h
+  · have hi := Nat.mul_le_mul_left d (show u/d+1 ≤ v/d from h)
+    rw [Nat.mul_succ] at hi
+    omega
+  · have hi := Nat.mul_le_mul_left d h
+    omega
+
+-- A correct global step: start at an actual safe time of the current
+-- speed list A, without restricting where this time may lie.
+theorem new_speed {N a d : Nat} {S A : List Nat} (hn : 2 ≤ N)
+    (hp : Positive S) (hf : Full N S) (h : Safe N A a d) :
+    ∃ v ∈ S, v ∉ A ∧ ¬ Pass N d (v*a) := by
+  apply Classical.byContradiction
+  intro bad
+  apply full_excludes_safe hn hp hf (a:=a) (d:=d)
+  refine ⟨h.1,h.2.1,?_⟩
+  intro v hv
+  exact Classical.byContradiction (fun hfail =>
+    bad ⟨v,hv,fun hm => hfail (h.2.2 v hm),hfail⟩)
+
+theorem first_requires_new {N : Nat} {S A : List Nat} (hn : 2 ≤ N)
+    (hp : Positive S) (hf : Full N S) (ha : Positive A)
+    (he : ∃ v, v ∈ A) (hnf : ¬ Full N A) :
+    ∃ x, Reach N A x ∧ Safe N A (N*x.k+1) (N*x.v) ∧
+      (∀ b q, Safe N A b q → (N*x.k+1)*q ≤ b*(N*x.v)) ∧
+      ∃ v ∈ S, v ∉ A ∧ ¬ Pass N (N*x.v) (v*(N*x.k+1)) := by
+  obtain ⟨x,rx,_,hs,hm⟩ := first_exit hn ha he hnf
+  exact ⟨x,rx,hs,hm,new_speed hn hp hf hs⟩
+
+theorem outer_witness (r : Nat) : 3 < 3*U r ∧ ¬ Pass 3 (3*U r) (W r * 1) := by
+  obtain ⟨l,h,_⟩ := guarded_path r
+  have hf := full_iff_path.mpr ⟨l,h⟩
+  obtain ⟨v,hv,hn,hf1⟩ := new_speed (by decide) (speed_pos r) hf (pair_safe r)
+  have he : v=W r := by
+    simp [speeds] at hv
+    simp at hn
+    rcases hv with he|he|he
+    · exact False.elim (hn.1 he)
+    · exact False.elim (hn.2 he)
+    · exact he
+  rw [he] at hf1
+  exact ⟨by unfold U; omega,hf1⟩
+
+-- Equal rational times give the same comparison, without reducing either fraction.
+theorem pass_transport {a b d q N v : Nat} (hd : 0 < d) (hq : 0 < q)
+    (ha : a ≤ d) (hb : b ≤ q) (he : a*q = b*d) (hp : Pass N q (v*b)) :
+    Pass N d (v*a) := by
+  apply (pass_iff hd (Nat.mul_le_mul_left v ha)).mpr
+  intro k hk hn
+  apply (pass_iff hq (Nat.mul_le_mul_left v hb)).mp hp k hk
+  have h1 := Nat.mul_lt_mul_of_pos_right hn.1 hq
+  have h2 := Nat.mul_lt_mul_of_pos_right hn.2 hq
+  have e1 : N*(v*a)*q = N*(v*b)*d := by
+    simp only [Nat.mul_assoc,he]
+  have e2 : N*(k*d)*q = N*(k*q)*d := by
+    simp only [Nat.mul_assoc,Nat.mul_comm,Nat.mul_left_comm]
+  rw [Nat.add_mul,e1,e2,Nat.mul_comm d q,← Nat.add_mul] at h1 h2
+  exact ⟨Nat.lt_of_mul_lt_mul_right h1,Nat.lt_of_mul_lt_mul_right h2⟩
+
+theorem strictly_later {N a d b q v : Nat} {A : List Nat}
+    (ha : Safe N A a d) (first : ∀ i j, Safe N A i j → a*j ≤ i*d)
+    (hit : ¬ Pass N d (v*a)) (hb : Safe N (v::A) b q) : a*q < b*d := by
+  have hb' : Safe N A b q :=
+    ⟨hb.1,hb.2.1,fun w hw => hb.2.2 w (List.mem_cons_of_mem _ hw)⟩
+  apply Nat.lt_of_le_of_ne (first b q hb')
+  intro he
+  exact hit (pass_transport (Nat.lt_trans ha.1 ha.2.1) (Nat.lt_trans hb.1 hb.2.1)
+    (Nat.le_of_lt ha.2.1) (Nat.le_of_lt hb.2.1) he (hb.2.2 v (by simp)))
+
+end Relay63
+
+终端公式（TF）OPEN · 关网（WEB OFF）· 不上墙、不改台账

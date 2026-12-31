@@ -1,0 +1,1 @@
+Opus R7 cross-check (2026-12-23 16:26 via Tuzi): independent vm.py on original P reproduces Puck R7 witnesses N=6..10 widths 3,4,4,7,5, (a,D) identical, all accepted. Corrects R6 "W<=2". Width flat in L; framework (Wp+2)^(D+1) unchanged. Remaining: explicit W(N) from reduction loop pc774-1072 + R3 sec6 (GAP). pc1333 0 hits consistent (TEST).

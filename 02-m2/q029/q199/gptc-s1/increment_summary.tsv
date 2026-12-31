@@ -1,0 +1,46 @@
+dim	increment	stations	calls_or_slots	width	cost_candidate	accounting_decision
+1	Delta_rank_four	410	0	beta=1365; rank slots=220; guard width3	0	NEW candidate; old greedy rank does not explicitly include separate check; add once if A00 accepts
+1	Delta_UMN_rank_guards	255,256,290	51	A(2)=3	153	RESERVE; existing 100*A(V) may cover; no net debit before reconcile
+1	Delta_dom7_rank	185,186,189,190,191,192,188,193	2	see dom7_rank_contract	0 arithmetic extra under Q173 same-scope contract	REPLACEMENT; index/control and allocation separate
+1	Fraction_object_slots	185+190+191+192	367	logical ctor/result count	runtime F_alloc(beta) parameter	not 2487 extra Phi calls; arithmetic result allocation not extra arithmetic
+1	Delta_reduce12_den_int	425-428	0	w+21 Cramer before threshold	0	RESERVE: denominator compare 2 each; int divide by1 M(w+21,1); old solve reserve
+1	Delta_dom7_check_u_and_Ax	151,207 plus A204,216,220,221	3 check_u; 2 Ax	u w, x k, A a	see domain_family_counts and domain_contract.tsv	existing Q173 domcost includes gcd and dots; same model counts, retain A owner for S2
+1	Delta_LR2_inverse	139	<=1	k_pre, H=4(k_pre+1)+16	0 extra in abstract model; invcost(k_pre+1) existing	actual pow implementation OPEN; LR2 only
+1	Delta_diag	48,50,53,55,69,184,335,340	per-site count in increment_65	p=bitlen(4N_proc+1), V_hist	sum site counts * A(width)	OPEN process/runtime
+1	Delta_G6_callee	319,321,332,339,345,350,354	per-site count in increment_65	source-specific width conditional	symbolic replacement minus old allocated slot, nonnegative part only	OPEN continuous temporary/slot/entry validation, no fabricated net delta
+2	Delta_rank_four	410	0	beta=1365; rank slots=220; guard width3	0	NEW candidate; old greedy rank does not explicitly include separate check; add once if A00 accepts
+2	Delta_UMN_rank_guards	255,256,290	34	A(2)=3	102	RESERVE; existing 100*A(V) may cover; no net debit before reconcile
+2	Delta_dom7_rank	185,186,189,190,191,192,188,193	2	see dom7_rank_contract	0 arithmetic extra under Q173 same-scope contract	REPLACEMENT; index/control and allocation separate
+2	Fraction_object_slots	185+190+191+192	266	logical ctor/result count	runtime F_alloc(beta) parameter	not 2487 extra Phi calls; arithmetic result allocation not extra arithmetic
+2	Delta_reduce12_den_int	425-428	0	w+21 Cramer before threshold	0	RESERVE: denominator compare 2 each; int divide by1 M(w+21,1); old solve reserve
+2	Delta_dom7_check_u_and_Ax	151,207 plus A204,216,220,221	3 check_u; 2 Ax	u w, x k, A a	see domain_family_counts and domain_contract.tsv	existing Q173 domcost includes gcd and dots; same model counts, retain A owner for S2
+2	Delta_LR2_inverse	139	<=1	k_pre, H=4(k_pre+1)+16	0 extra in abstract model; invcost(k_pre+1) existing	actual pow implementation OPEN; LR2 only
+2	Delta_diag	48,50,53,55,69,184,335,340	per-site count in increment_65	p=bitlen(4N_proc+1), V_hist	sum site counts * A(width)	OPEN process/runtime
+2	Delta_G6_callee	319,321,332,339,345,350,354	per-site count in increment_65	source-specific width conditional	symbolic replacement minus old allocated slot, nonnegative part only	OPEN continuous temporary/slot/entry validation, no fabricated net delta
+3	Delta_rank_four	410	0	beta=1365; rank slots=220; guard width3	0	NEW candidate; old greedy rank does not explicitly include separate check; add once if A00 accepts
+3	Delta_UMN_rank_guards	255,256,290	17	A(2)=3	51	RESERVE; existing 100*A(V) may cover; no net debit before reconcile
+3	Delta_dom7_rank	185,186,189,190,191,192,188,193	2	see dom7_rank_contract	0 arithmetic extra under Q173 same-scope contract	REPLACEMENT; index/control and allocation separate
+3	Fraction_object_slots	185+190+191+192	185	logical ctor/result count	runtime F_alloc(beta) parameter	not 2487 extra Phi calls; arithmetic result allocation not extra arithmetic
+3	Delta_reduce12_den_int	425-428	0	w+21 Cramer before threshold	0	RESERVE: denominator compare 2 each; int divide by1 M(w+21,1); old solve reserve
+3	Delta_dom7_check_u_and_Ax	151,207 plus A204,216,220,221	3 check_u; 2 Ax	u w, x k, A a	see domain_family_counts and domain_contract.tsv	existing Q173 domcost includes gcd and dots; same model counts, retain A owner for S2
+3	Delta_LR2_inverse	139	<=1	k_pre, H=4(k_pre+1)+16	0 extra in abstract model; invcost(k_pre+1) existing	actual pow implementation OPEN; LR2 only
+3	Delta_diag	48,50,53,55,69,184,335,340	per-site count in increment_65	p=bitlen(4N_proc+1), V_hist	sum site counts * A(width)	OPEN process/runtime
+3	Delta_G6_callee	319,321,332,339,345,350,354	per-site count in increment_65	source-specific width conditional	symbolic replacement minus old allocated slot, nonnegative part only	OPEN continuous temporary/slot/entry validation, no fabricated net delta
+4	Delta_rank_four	410	0	beta=1365; rank slots=220; guard width3	0	NEW candidate; old greedy rank does not explicitly include separate check; add once if A00 accepts
+4	Delta_UMN_rank_guards	255,256,290	0	A(2)=3	0	RESERVE; existing 100*A(V) may cover; no net debit before reconcile
+4	Delta_dom7_rank	185,186,189,190,191,192,188,193	1	see dom7_rank_contract	0 arithmetic extra under Q173 same-scope contract	REPLACEMENT; index/control and allocation separate
+4	Fraction_object_slots	185+190+191+192	62	logical ctor/result count	runtime F_alloc(beta) parameter	not 2487 extra Phi calls; arithmetic result allocation not extra arithmetic
+4	Delta_reduce12_den_int	425-428	0	w+21 Cramer before threshold	0	RESERVE: denominator compare 2 each; int divide by1 M(w+21,1); old solve reserve
+4	Delta_dom7_check_u_and_Ax	151,207 plus A204,216,220,221	2 check_u; 1 Ax	u w, x k, A a	see domain_family_counts and domain_contract.tsv	existing Q173 domcost includes gcd and dots; same model counts, retain A owner for S2
+4	Delta_LR2_inverse	139	<=1	k_pre, H=4(k_pre+1)+16	0 extra in abstract model; invcost(k_pre+1) existing	actual pow implementation OPEN; LR2 only
+4	Delta_diag	48,50,53,55,69,184,335,340	per-site count in increment_65	p=bitlen(4N_proc+1), V_hist	sum site counts * A(width)	OPEN process/runtime
+4	Delta_G6_callee	319,321,332,339,345,350,354	per-site count in increment_65	source-specific width conditional	symbolic replacement minus old allocated slot, nonnegative part only	OPEN continuous temporary/slot/entry validation, no fabricated net delta
+5	Delta_rank_four	410	1	beta=1365; rank slots=220; guard width3	17952440920484	NEW candidate; old greedy rank does not explicitly include separate check; add once if A00 accepts
+5	Delta_UMN_rank_guards	255,256,290	0	A(2)=3	0	RESERVE; existing 100*A(V) may cover; no net debit before reconcile
+5	Delta_dom7_rank	185,186,189,190,191,192,188,193	2	see dom7_rank_contract	0 arithmetic extra under Q173 same-scope contract	REPLACEMENT; index/control and allocation separate
+5	Fraction_object_slots	185+190+191+192	124	logical ctor/result count	runtime F_alloc(beta) parameter	not 2487 extra Phi calls; arithmetic result allocation not extra arithmetic
+5	Delta_reduce12_den_int	425-428	4	w+21 Cramer before threshold	4+4*(w+22)	RESERVE: denominator compare 2 each; int divide by1 M(w+21,1); old solve reserve
+5	Delta_dom7_check_u_and_Ax	151,207 plus A204,216,220,221	4 check_u; 2 Ax	u w, x k, A a	see domain_family_counts and domain_contract.tsv	existing Q173 domcost includes gcd and dots; same model counts, retain A owner for S2
+5	Delta_LR2_inverse	139	<=1	k_pre, H=4(k_pre+1)+16	0 extra in abstract model; invcost(k_pre+1) existing	actual pow implementation OPEN; LR2 only
+5	Delta_diag	48,50,53,55,69,184,335,340	per-site count in increment_65	p=bitlen(4N_proc+1), V_hist	sum site counts * A(width)	OPEN process/runtime
+5	Delta_G6_callee	319,321,332,339,345,350,354	per-site count in increment_65	source-specific width conditional	symbolic replacement minus old allocated slot, nonnegative part only	OPEN continuous temporary/slot/entry validation, no fabricated net delta

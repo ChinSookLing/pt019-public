@@ -1,0 +1,10 @@
+N	dim_L	top_rank	max_ZR_layers	max_W6_ZR_calls	max_A49_or_W6_rank2_calls	rank2_LA_log_bound	rank2_Lx_log_bound	note
+6	1	4	2	0	1	4825045711797/800000000+82134969521/800000000*b	5168193171797/800000000+88280749521/800000000*b	A49 endpoint L246 only if rank2 threshold; pre L238-241 excluded
+6	2	3	1	0	1	43995189/40000+267289/40000*b	47035189/40000+307289/40000*b	A49 endpoint L246 only if rank2 threshold; pre L238-241 excluded
+6	3	2	0	0	1	not priced	not priced	direct rank2; d=4 fixed single-delete; upstream separate
+6	4	2	0	0	1	not priced	not priced	direct rank2; d=4 fixed single-delete; upstream separate
+7	1	5	3	3	1	1348975740641442633/8000000000000+69360551585735707/32000000000000*b	1445252975851382633/8000000000000+74320649756995707/32000000000000*b	rank2 may be reached; separate W6 certify(w2); w2<=L_A_final+omega+2 conditional on actual umn.construct w width omega
+7	2	4	2	2	1	19657340225577/800000000+82134969521/800000000*b	21058728085577/800000000+88280749521/800000000*b	rank2 may be reached; separate W6 certify(w2); w2<=L_A_final+omega+2 conditional on actual umn.construct w width omega
+7	3	3	1	1	1	167529459/40000+267289/40000*b	179169459/40000+307289/40000*b	rank2 may be reached; separate W6 certify(w2); w2<=L_A_final+omega+2 conditional on actual umn.construct w width omega
+7	4	2	0	0	1	not priced	not priced	dispatch7:43-50 -> certify; one W6 on actual v, w2 independent; upstream rank2 costs missing
+7	5	2	0	0	1	not priced	not priced	dispatch7:43-50 -> certify; one W6 on actual v, w2 independent; upstream rank2 costs missing

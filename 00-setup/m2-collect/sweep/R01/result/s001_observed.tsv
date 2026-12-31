@@ -1,0 +1,20 @@
+metric	value	scope
+outer_SHA	05cb18cd35445c6fd622f03b5bd5e0bc8018991a1d4d6869a4ce76b5c8dbec7f	received archive
+outer_manifest_rows	11	verified
+inner_manifest_rows	9	verified; overlaps outer
+uncompressed_sha	605a97746974b98fc5d1f11e4bad4e4c99539734d77e5b109ade3a20bbe8a20a	streamed gzip
+stored_rows	983235	sequential indices 0..983234
+distinct_serialized_key_strings	983235	byte uniqueness only; not canonical mathematical target keys
+duplicate_serialized_key_strings	0	observed rows only
+LR2-SQ	983235	recorded kind, not individual proof
+zero_recorded_rho	0	exact numerator sign only
+reachable_TEST	71377	non-dash reachable_u
+members_tried_6	983235	recorded
+T_min	5	recorded
+T_median	32	recorded
+T_max	158	recorded
+shard_log_intervals	492	continuous record indices; not target-key proof
+shard_rc_0	492	archived exit status
+replay_rows	100	historical receipt only; script absent
+target_key_set_difference	NOT RUN	Q188 #7 requires target definition and independent checker
+l2full.py	NOT INCLUDED	hash listed in historical receipt only

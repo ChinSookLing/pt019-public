@@ -1,0 +1,5 @@
+id	recommendation	source	finding	open_obligation
+S052	K	Q216-A00 §§1–2; result/S052_bounds.tsv	dim4/5 max u<=34789067605152<2^45; dim1–3 existing huge bounds cannot exclude 2^55	Need practical tighter high-rank natural height/resource bound
+S053	T	Q226-A05 §§overview and details; Q217 §3; result/S053_*	K scale and node count verified; Q226 partial arithmetic review only	Q225-A02/k225.py/k225.out absent; K2,E2,Z,Phi_C2 gaps; no full K1–K6 replay or signed explicit K
+S054	T	Q218 and Q220-A00 §1; result/q218_*	11 rebuilt files; 115 deterministic files each round; comparison report exact; 68 natural receipt routes, 28/24 table hits; raw 1969 new+old pairs each round; 10 local adapter checks	v6-lr7 candidate TEST; v4 production reference; no full rerun of dispatch; dim5 per-site and runtime separate
+S055	K	Q219-A02 §4; Q220-A00 §§2–3; result/S055_old_Ld.tsv	old Q173 L_d five rows retrieved; coeffmax structure accepted; current aligned L_d and B_d/C_d^LR7 not complete	Need matched common/exclusive ledgers, explicit LR7 and L_d model coefficients; Delta7 remains outside

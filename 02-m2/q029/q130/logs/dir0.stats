@@ -1,0 +1,39 @@
+{
+ "kind": "dir",
+ "argv": [
+  "dir",
+  "0",
+  "130",
+  "30",
+  "dir0",
+  "400"
+ ],
+ "wall_s": 11.8,
+ "result": {
+  "dim": 0,
+  "seed": 130,
+  "got": 30,
+  "tried": {
+   "gen": 51,
+   "dim3": 3,
+   "dim2": 6,
+   "dim5": 5,
+   "dim1": 4,
+   "dim4": 3
+  },
+  "capped": false
+ },
+ "status": {
+  "DomainError7": 30
+ },
+ "closed": 0,
+ "eq": 0,
+ "by_dim_how": {},
+ "reduce12_per_input": {},
+ "calls": {},
+ "exc": {},
+ "dom_checks": {
+  "dispatch7": 30
+ },
+ "R12CALLS_drop": {}
+}

@@ -1,0 +1,4 @@
+Q111 CL7 BIND a49=v2 poly45 a9ce1a4c46adc9ac8a968fee28c8d4385eb313295dcc01eb093284d12a53e44e (zip a67b381d087f3cf3ea6fbede520390f6fdd0c45fff6e956de06cd4507ab7bff6) | c45 t7 da69f1048267c0ef599d2507e74465b9a84372d579a20ad78b9e2974dbc28f46 (zip 39e22f4e8f46d6a2186b6a61e9745329a42e88521cd8cbb783fc54d0dfa1bfdd) | cl7load 7272416bc0803fcafe5806f757817b9d84b4513d3858443b2739d9b4261ef4b0 | recursionlimit 1000
+done nat wall 146s {"res": {"identical_to_q126": true}, "status": {}, "eq": 0}
+Q218 V6 BIND d4cl7=v6-lr7 g2cl7=g2cl7_v4 e87706427e75f159 umn.construct=umn_v2 60cd0040e8d1a97d | construct=3173 construct_frozen_fail=0 construct_frozen_differs=0 umn_r7=0 umn_r7_float_misorder=0
+FP224 acc_calls=838 acc_cmp=11732 acc_mod=10056 acc_mul=15084 acc_sub=5028 calls=1852 gate_cmp=8194 gate_k1=213 gate_k2=193 gate_k3=165 gate_k4=210 gate_k5=166 gate_k6=905 gate_mod=8194 hit=838 miss=1014 miss_gate=1014

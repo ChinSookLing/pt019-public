@@ -1,0 +1,3 @@
+CPython 3.13.5; assertions enabled; python3 -I -S -B verify.py result and ../r16_repeat
+R16 manifests 109 PASS; k251 6/6; 12322 local kernel records; Q215 5/5 cross version; Q252 items 1-4 TEST, 5 OPEN
+Second run rc=0; diff -rq result ../r16_repeat rc=0; 21 files exact.

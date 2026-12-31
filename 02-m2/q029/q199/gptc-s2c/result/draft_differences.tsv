@@ -1,0 +1,77 @@
+ordinal	file_line	draft_category	our_category	draft_count	draft_primitive	difference
+103	d4cl7.py:22	OLD_SLOT_CONDITIONAL	OLD_SLOT_CONDITIONAL	每 nrm 调用 1 次；nrm 在 certify 断言与 LR2 路径各若干	1 减	Fraction proper remainder storage retains denominator width; floor exact integer division.
+104	d4cl7.py:22	EDGE_CONDITIONAL	OLD_SLOT_CONDITIONAL	每 nrm 1 次	1 调用 floor	math.floor(Fraction) exact __floor__ integer //; numeric cost allocated; C runtime still OPEN.
+105	d4cl7.py:22	OLD_SLOT_CONDITIONAL	OLD_SLOT_CONDITIONAL	每 nrm 1 次	1 次 min（1 比较）	min result magnitude <=1/2 does not imply 1-bit numerator/denominator.
+106	d4cl7.py:22	OLD_SLOT_CONDITIONAL	OLD_SLOT_CONDITIONAL	每 nrm 1 次	1 减	1-x proper Fraction numerator/denominator <=Q0, not 1 bit.
+107	d4cl7.py:28	EDGE_CONDITIONAL	CALL_EDGE_CONDITIONAL	dim4/5 certify 路径每 witness 1 次	1 调用	witness also reached from dims1-3 after C3 descent.
+109	d4cl7.py:32	EDGE_CONDITIONAL	CALL_EDGE_CONDITIONAL	每 witness 1 次	1 调用	witness L32 adds one d4.ok, separate from plane7 internal check
+110	d4cl7.py:41	OLD_SLOT_CONDITIONAL	OLD_SLOT_CONDITIONAL	每 sgn 1 次；lr2sq 中 sgn(p)、sgn(s) 各 1	1 减（bool 减 bool）	bool subtraction, magnitude <=1; compare children priced separately.
+114	d4cl7.py:43	OLD_SLOT_CONDITIONAL	OLD_SLOT_CONDITIONAL	每 lr2sq 1 次	1 加	integer L1 width max(s,p)+1 (k_pre+1).
+116	d4cl7.py:43	OLD_SLOT_CONDITIONAL	OLD_SLOT_CONDITIONAL	每 lr2sq 1 次	1 乘	Use Q173 full numerator/denominator width recurrence (not magnitude-only), per-site operands and raw temp separate.
+117	d4cl7.py:43	OLD_SLOT_CONDITIONAL	OLD_SLOT_CONDITIONAL	每 lr2sq 1 次	1 减	Use Q173 full numerator/denominator width recurrence (not magnitude-only), per-site operands and raw temp separate.
+118	d4cl7.py:43	OLD_SLOT_CONDITIONAL	OLD_SLOT_CONDITIONAL	每 lr2sq 1 次	1 乘	Use Q173 full numerator/denominator width recurrence (not magnitude-only), per-site operands and raw temp separate.
+119	d4cl7.py:43	EDGE_CONDITIONAL	OLD_SLOT_CONDITIONAL	每 lr2sq 1 次	1 调用 ceil	math.ceil(Fraction) exact -(-num//den); one division + two signs, not float.
+120	d4cl7.py:43	OLD_SLOT_CONDITIONAL	OLD_SLOT_CONDITIONAL	每 lr2sq 1 次	1 减	Use Q173 full numerator/denominator width recurrence (not magnitude-only), per-site operands and raw temp separate.
+121	d4cl7.py:43	OLD_SLOT_CONDITIONAL	OLD_SLOT_CONDITIONAL	每 lr2sq 1 次	1 乘	Use Q173 full numerator/denominator width recurrence (not magnitude-only), per-site operands and raw temp separate.
+122	d4cl7.py:43	OLD_SLOT_CONDITIONAL	OLD_SLOT_CONDITIONAL	每 lr2sq 1 次	1 比较	Use Q173 full numerator/denominator width recurrence (not magnitude-only), per-site operands and raw temp separate.
+123	d4cl7.py:43	OLD_SLOT_CONDITIONAL	OLD_SLOT_CONDITIONAL	每 lr2sq 1 次	1 加	Use Q173 full numerator/denominator width recurrence (not magnitude-only), per-site operands and raw temp separate.
+124	d4cl7.py:43	OLD_SLOT_CONDITIONAL	OLD_SLOT_CONDITIONAL	每 lr2sq 1 次	1 乘	Use Q173 full numerator/denominator width recurrence (not magnitude-only), per-site operands and raw temp separate.
+125	d4cl7.py:44	OLD_SLOT_CONDITIONAL	OLD_SLOT_CONDITIONAL	每 lr2sq 1 次	1 除（Fraction/整数）	Use Q173 full numerator/denominator width recurrence (not magnitude-only), per-site operands and raw temp separate.
+126	d4cl7.py:44	OLD_SLOT_CONDITIONAL	OLD_SLOT_CONDITIONAL	每 lr2sq 1 次	1 减	Use Q173 full numerator/denominator width recurrence (not magnitude-only), per-site operands and raw temp separate.
+127	d4cl7.py:44	OLD_SLOT_CONDITIONAL	OLD_SLOT_CONDITIONAL	每 lr2sq 1 次	1 加	Use Q173 full numerator/denominator width recurrence (not magnitude-only), per-site operands and raw temp separate.
+128	d4cl7.py:44	OLD_SLOT_CONDITIONAL	OLD_SLOT_CONDITIONAL	每 lr2sq 1 次	1 乘	Use Q173 full numerator/denominator width recurrence (not magnitude-only), per-site operands and raw temp separate.
+129	d4cl7.py:44	OLD_SLOT_CONDITIONAL	CALL_EDGE_CONDITIONAL	每 lr2sq 1 次	1 调用 sgn（内部 1 减 1 比较×2）	sgn call edge; body at 110-112 once, no double charge.
+130	d4cl7.py:44	OLD_SLOT_CONDITIONAL	OLD_SLOT_CONDITIONAL	每 lr2sq 1 次	1 减	Use Q173 full numerator/denominator width recurrence (not magnitude-only), per-site operands and raw temp separate.
+131	d4cl7.py:44	OLD_SLOT_CONDITIONAL	OLD_SLOT_CONDITIONAL	每 lr2sq 1 次	1 乘	Use Q173 full numerator/denominator width recurrence (not magnitude-only), per-site operands and raw temp separate.
+132	d4cl7.py:44	OLD_SLOT_CONDITIONAL	CALL_EDGE_CONDITIONAL	每 lr2sq 1 次	1 调用 sgn	same sgn call edge.
+136	d4cl7.py:46	OLD_SLOT_CONDITIONAL	OLD_SLOT_CONDITIONAL	仅 s≠0 且 S>1	1 乘、1 模、1 模逆（pow）	site136 is modulo only; 137 product, 139 pow inverse, 140 inner mod; no triple-charge.
+137	d4cl7.py:46	OLD_SLOT_CONDITIONAL	OLD_SLOT_CONDITIONAL	同上	1 乘	Use Q173 full numerator/denominator width recurrence (not magnitude-only), per-site operands and raw temp separate.
+138	d4cl7.py:46	OLD_SLOT_CONDITIONAL	OLD_SLOT_CONDITIONAL	同上	1 unary -	negation does not increase absolute bit length.
+140	d4cl7.py:46	OLD_SLOT_CONDITIONAL	OLD_SLOT_CONDITIONAL	同上	1 模	Use Q173 full numerator/denominator width recurrence (not magnitude-only), per-site operands and raw temp separate.
+141	d4cl7.py:46	LITERAL_MODEL_RESIDUAL	LITERAL_MODEL_RESIDUAL	同上	1 常量 -1	literal -1 compiled constant, no dynamic unary arithmetic.
+142	d4cl7.py:46	OLD_SLOT_CONDITIONAL	OLD_SLOT_CONDITIONAL	每 lr2sq 1 次（s≠0 或 else）	1 除	s!=0 only; s=0 separate L48 site144 (GAP_UNOBSERVED); primitive x gives |p|=1, cannot meet strict |x|_1>21L for integer L>=1.
+143	d4cl7.py:46	OLD_SLOT_CONDITIONAL	OLD_SLOT_CONDITIONAL	同上	1 加	Use Q173 full numerator/denominator width recurrence (not magnitude-only), per-site operands and raw temp separate.
+145	d4cl7.py:49	OLD_SLOT_CONDITIONAL	OLD_SLOT_CONDITIONAL	每 lr2sq 1 次	1 减	Use Q173 full numerator/denominator width recurrence (not magnitude-only), per-site operands and raw temp separate.
+146	d4cl7.py:49	EDGE_CONDITIONAL	OLD_SLOT_CONDITIONAL	同上	1 调用 floor	math.floor exact division in LR2; separate runtime.
+392	threefcl7.py:24	OLD_SLOT_CONDITIONAL	ONE_TIME_ARITHMETIC	模块导入 1 次，不按分派	1 乘	Fixed module constants, not per-dispatch old route coefficient. Separate one-time ledger.
+393	threefcl7.py:24	OLD_SLOT_CONDITIONAL	ONE_TIME_ARITHMETIC	同上	1 加	same one-time scope
+394	threefcl7.py:24	OLD_SLOT_CONDITIONAL	ONE_TIME_ARITHMETIC	同上	1 加	same one-time scope
+395	threefcl7.py:24	OLD_SLOT_CONDITIONAL	ONE_TIME_ARITHMETIC	同上	1 幂	same one-time scope
+396	threefcl7.py:24	OLD_SLOT_CONDITIONAL	ONE_TIME_ARITHMETIC	同上	1 幂	same one-time scope
+397	threefcl7.py:24	OLD_SLOT_CONDITIONAL	ONE_TIME_ARITHMETIC	同上	1 幂	same one-time scope
+398	threefcl7.py:25	DIAGNOSTIC_RESIDUAL	ONE_TIME_ARITHMETIC	模块导入 1 次	1 等值比较	Module assertion executes once with assertions enabled; move arithmetic compare to one-time ledger, not optional diagnostics.
+401	threefcl7.py:32	OLD_SLOT_CONDITIONAL	RESERVE_CONDITIONAL	dim5 1 次；dim1–4 0	6 次 gcd（for v in u，u 长 6）	sum charges additions only; nested // and ** separate; full u width retained before K1
+402	threefcl7.py:33	OLD_SLOT_CONDITIONAL	RESERVE_CONDITIONAL	dim5 1 次	6 次 //、6 次平方、6 次加（sum 含初 0）	Parent sum counts only six adds; // and ** separate AST sites (405/404).
+403	threefcl7.py:33	OLD_SLOT_CONDITIONAL	RESERVE_CONDITIONAL	dim5 1 次	1 比较	sum charges additions only; nested // and ** separate; full u width retained before K1
+404	threefcl7.py:33	OLD_SLOT_CONDITIONAL	RESERVE_CONDITIONAL	dim5 1 次	6 次平方	sum charges additions only; nested // and ** separate; full u width retained before K1
+405	threefcl7.py:33	OLD_SLOT_CONDITIONAL	RESERVE_CONDITIONAL	dim5 1 次	6 次整除	sum charges additions only; nested // and ** separate; full u width retained before K1
+406	threefcl7.py:33	OLD_SLOT_CONDITIONAL	RESERVE_CONDITIONAL	dim5 1 次	1 常量幂	Fixed exponent 5 call; abstract <=4 products, 50-bit maximum; no C pow implementation claim.
+417	threefcl7.py:42	OLD_SLOT_CONDITIONAL	OLD_SLOT_CONDITIONAL	dim5 1 次	1 次 F 构造（含 1 减、分母 D）	Constructor once after first nonzero D; numerator width w+a+1, denominator 2a+1; not 2a+w.
+418	threefcl7.py:42	OLD_SLOT_CONDITIONAL	OLD_SLOT_CONDITIONAL	同上	≤15 乘	After if D: break block executes once, not <=15; first nonzero determinant scan only L40.
+419	threefcl7.py:42	OLD_SLOT_CONDITIONAL	OLD_SLOT_CONDITIONAL	同上	≤15 减	After if D: break block executes once, not <=15; first nonzero determinant scan only L40.
+420	threefcl7.py:42	OLD_SLOT_CONDITIONAL	OLD_SLOT_CONDITIONAL	同上	≤15 乘	After if D: break block executes once, not <=15; first nonzero determinant scan only L40.
+421	threefcl7.py:42	OLD_SLOT_CONDITIONAL	OLD_SLOT_CONDITIONAL	dim5 1 次	1 次 F 构造	same once per successful pivot; constructor not division.
+422	threefcl7.py:42	OLD_SLOT_CONDITIONAL	OLD_SLOT_CONDITIONAL	同上	≤15 乘	After if D: break block executes once, not <=15; first nonzero determinant scan only L40.
+423	threefcl7.py:42	OLD_SLOT_CONDITIONAL	OLD_SLOT_CONDITIONAL	同上	≤15 减	After if D: break block executes once, not <=15; first nonzero determinant scan only L40.
+424	threefcl7.py:42	OLD_SLOT_CONDITIONAL	OLD_SLOT_CONDITIONAL	同上	≤15 乘	After if D: break block executes once, not <=15; first nonzero determinant scan only L40.
+429	threefcl7.py:44	OLD_SLOT_CONDITIONAL	OLD_SLOT_CONDITIONAL	dim5 1 次	6 等值比较（列表逐元素）	one list equality with <=6 integer comparisons; width uses k_pre=w+a+1, not R7 table bound.
+430	threefcl7.py:44	OLD_SLOT_CONDITIONAL	OLD_SLOT_CONDITIONAL	同上	6 乘	Use exact prethreshold Cramer k_pre; Ax integer multiplications/addition. Do not use table k.
+431	threefcl7.py:44	OLD_SLOT_CONDITIONAL	OLD_SLOT_CONDITIONAL	同上	6 加	Use exact prethreshold Cramer k_pre; Ax integer multiplications/addition. Do not use table k.
+432	threefcl7.py:44	OLD_SLOT_CONDITIONAL	OLD_SLOT_CONDITIONAL	同上	6 乘	Use exact prethreshold Cramer k_pre; Ax integer multiplications/addition. Do not use table k.
+440	threefcl7.py:51	OLD_SLOT_CONDITIONAL	OLD_SLOT_CONDITIONAL	同 438	6 行：12 abs、6 加、5 max 比较	max is 5 comparisons on completed six rows; child abs/add separate.
+444	threefcl7.py:51	OLD_SLOT_CONDITIONAL	OLD_SLOT_CONDITIONAL	同 438	1 次 F 构造	rho denominator a+7 across all families; 27 only dim4/5.
+445	threefcl7.py:51	OLD_SLOT_CONDITIONAL	OLD_SLOT_CONDITIONAL	同上	1 乘	42*L width a+7; not universal 27.
+446	threefcl7.py:52	OLD_SLOT_CONDITIONAL	OLD_SLOT_CONDITIONAL	同 438	每行 1 乘	rho*(row sum) stored numerator/denominator <=a+7 by same L; generic raw wider.
+447	threefcl7.py:52	OLD_SLOT_CONDITIONAL	OLD_SLOT_CONDITIONAL	同上	6 比较	Fraction comparison uses numerator and denominator width, not just magnitude; lhs/rhs distinct.
+451	threefcl7.py:52	EDGE_CONDITIONAL	CALL_EDGE_CONDITIONAL	同上	1 调用/行	one call per row; no additional full Phi for call edge
+452	threefcl7.py:52	OLD_SLOT_CONDITIONAL	OLD_SLOT_CONDITIONAL	同上	6 减	rhs nrm minus 1/7 has Q0+4 width, not a+29.
+454	threefcl7.py:52	OLD_SLOT_CONDITIONAL	OLD_SLOT_CONDITIONAL	同上	6 加	addition width sum of both Fraction operand widths +1, not integer-only max+1.
+456	threefcl7.py:52	OLD_SLOT_CONDITIONAL	OLD_SLOT_CONDITIONAL	同上	1 次 F 构造	F(1,7) occurs inside six-row generator (6T, not 1T).
+457	threefcl7.py:53	OLD_SLOT_CONDITIONAL	RESERVE_CONDITIONAL	同 438	1 abs	prethreshold x width; preserve variable k_pre.
+458	threefcl7.py:53	OLD_SLOT_CONDITIONAL	RESERVE_CONDITIONAL	同上	1 加	prethreshold x width; preserve variable k_pre.
+459	threefcl7.py:53	OLD_SLOT_CONDITIONAL	RESERVE_CONDITIONAL	同上	1 比较	21L uses a+6, x_pre before guard; 26 only dim4/5.
+460	threefcl7.py:53	OLD_SLOT_CONDITIONAL	RESERVE_CONDITIONAL	同上	1 abs	prethreshold x width; preserve variable k_pre.
+461	threefcl7.py:53	OLD_SLOT_CONDITIONAL	RESERVE_CONDITIONAL	同上	1 乘	21L uses a+6, not universal 26.
+462	threefcl7.py:54	EDGE_CONDITIONAL	CALL_EDGE_CONDITIONAL	同上	1 调用	LR2 formula callee charged; edge free only in arithmetic accounting
+463	threefcl7.py:56	EDGE_CONDITIONAL	CALL_EDGE_CONDITIONAL	同上	1 调用	witness wraps R7; no second R7 fee
+464	threefcl7.py:57	EDGE_CONDITIONAL	CALL_EDGE_CONDITIONAL	同上	1 调用	d4.ok called for both LR2 and table; separate certificate widths.

@@ -1,0 +1,8 @@
+scope	count
+Q215 receipt h1	5
+Q215 receipt h2	5
+Q251 directory	20
+Q251 inner zip	20
+Q252 A05	1
+R15 supply outer; q253-255 hash only	56
+frozen v2	2

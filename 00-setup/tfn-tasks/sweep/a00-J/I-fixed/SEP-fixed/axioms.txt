@@ -1,0 +1,14 @@
+'Sep.transfer' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Sep.jump' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Sep.intersect' depends on axioms: [propext, Quot.sound]
+'Sep.shear_overlap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Sep.new_height' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Sep.height_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Sep.lock_width' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Sep.one_turn' does not depend on any axioms
+'Sep.lower_in' does not depend on any axioms
+'Sep.old_out' does not depend on any axioms
+'Sep.across' does not depend on any axioms
+'Sep.third_repaired_child' does not depend on any axioms
+'Sep.third_repaired_mother' does not depend on any axioms
+'Sep.same_record' does not depend on any axioms

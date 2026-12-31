@@ -1,0 +1,125 @@
+Attach.lean: OK
+Back.lean: OK
+Band.lean: OK
+Capacity.lean: OK
+Cascade.lean: OK
+Chain.lean: OK
+Combine.lean: OK
+Count.lean: OK
+Cover.lean: OK
+Credit.lean: OK
+Density.lean: OK
+Dyad.lean: OK
+Forest.lean: OK
+Ledger.lean: OK
+Lift.lean: OK
+Limits.lean: OK
+Main.lean: OK
+Margin.lean: OK
+Meter.lean: OK
+Middle.lean: OK
+Orbit.lean: OK
+Origin.lean: OK
+Owners.lean: OK
+Pair.lean: OK
+Rank.lean: OK
+Readout.lean: OK
+Residue.lean: OK
+Sample.lean: OK
+Shift.lean: OK
+Slot.lean: OK
+Small.lean: OK
+Steps.lean: OK
+Tick.lean: OK
+Triple.lean: OK
+Wide.lean: OK
+Window.lean: OK
+Witness.lean: OK
+Z.lean: OK
+axioms-Attach.txt: OK
+axioms-Back.txt: OK
+axioms-Band.txt: OK
+axioms-Capacity.txt: OK
+axioms-Cascade.txt: OK
+axioms-Chain.txt: OK
+axioms-Combine.txt: OK
+axioms-Count.txt: OK
+axioms-Cover.txt: OK
+axioms-Credit.txt: OK
+axioms-Density.txt: OK
+axioms-Dyad.txt: OK
+axioms-Forest.txt: OK
+axioms-Ledger.txt: OK
+axioms-Lift.txt: OK
+axioms-Limits.txt: OK
+axioms-Main.txt: OK
+axioms-Margin.txt: OK
+axioms-Meter.txt: OK
+axioms-Middle.txt: OK
+axioms-Orbit.txt: OK
+axioms-Origin.txt: OK
+axioms-Owners.txt: OK
+axioms-Pair.txt: OK
+axioms-Rank.txt: OK
+axioms-Readout.txt: OK
+axioms-Residue.txt: OK
+axioms-Sample.txt: OK
+axioms-Shift.txt: OK
+axioms-Slot.txt: OK
+axioms-Small.txt: OK
+axioms-Steps.txt: OK
+axioms-Tick.txt: OK
+axioms-Triple.txt: OK
+axioms-Wide.txt: OK
+axioms-Window.txt: OK
+axioms-Witness.txt: OK
+axioms-Z.txt: OK
+PT019-FREEZ-A00.md: OK
+solve.py: OK
+free.py: OK
+retained.py: OK
+audit.py: OK
+replay.sh: OK
+trace.txt: OK
+TEST 1 PASS
+TEST 2 PASS
+Lean (version 4.16.0, aarch64-unknown-linux-gnu, commit 128a1e6b0a82, Release)
+TEST Lean Chain 11
+TEST Lean Z 16
+TEST Lean Rank 4
+TEST Lean Slot 4
+TEST Lean Tick 1
+TEST Lean Count 6
+TEST Lean Capacity 6
+TEST Lean Window 5
+TEST Lean Ledger 5
+TEST Lean Back 5
+TEST Lean Owners 5
+TEST Lean Pair 8
+TEST Lean Origin 5
+TEST Lean Residue 3
+TEST Lean Sample 3
+TEST Lean Cover 5
+TEST Lean Steps 3
+TEST Lean Cascade 1
+TEST Lean Small 2
+TEST Lean Main 3
+TEST Lean Orbit 4
+TEST Lean Triple 3
+TEST Lean Wide 5
+TEST Lean Lift 4
+TEST Lean Middle 3
+TEST Lean Limits 3
+TEST Lean Meter 6
+TEST Lean Forest 3
+TEST Lean Readout 3
+TEST Lean Band 6
+TEST Lean Density 4
+TEST Lean Margin 3
+TEST Lean Attach 5
+TEST Lean Credit 4
+TEST Lean Combine 3
+TEST Lean Dyad 2
+TEST Lean Shift 2
+TEST Lean Witness 3
+PASS. 123 inherited and 44 new public theorems. FREEZ (conditional D3) verified. The unrestricted statement remains open.

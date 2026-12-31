@@ -1,0 +1,4 @@
+- Qwen read all 5 attachments (g2cl7 206 lines). 101 sites: OLD66/EDGE9/RES12/DIAG7/LIT3/NEW4 (295/296/297/299 = Δ_W7_tau, g2cl7 L69–71).
+- Hesper rechecked: tau range(0,6(r−2)+1) → 19/13/7 iters; tau**q per column r(r−1) per tau → 578/198/42 ✓; inP ≤5 argument (rank r≥3) sound as draft.
+- Gaps: A10-01 g2cl7:61 float atan2 order (likely same family as known GAP 290, check); A10-02 ZR early-exit accept_strict L101 not in Q183 closure_ledger (feeds Q207 item 2); A10-03 Δ_W7_tau slot; A10-04 fail_bound L85–88; A10-05/06 off-table nodes, missing zrd4/g1/chain6/g7 src.
+- 24 g2cl7 sites overlap S2B; 77 are first-pass drafts for GPT-C S2C to confirm. TEST draft only.

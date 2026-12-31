@@ -1,0 +1,24 @@
+Puck,
+
+Next task, queued after the ones you already hold (KEY-12C Opus/Sol review, and the N=6 "全上" relay): please carry the attached KEY-13 card, with the attached A00 zip, to three seats. The card has three independent sections.
+
+- PT019-KEY-13-A00.zip, sha256 b88eda1199a0b651dd3e3db5de73f86988212de22576554edb793774153ad204 (archive: 00-setup/tfn-tasks/sweep/a00-KEY13/)
+- PT019-RV-KEY13-Opus-Sol-AstraR-card.txt (card text, Simplified Chinese, full paper inline)
+
+Section 1, Opus (refute): break section 4 (four-point flip, quarter lemma, the u>K / k=3 contradiction, the fastest and near returns at their edges: odd B with 3B>6K, repeated outer rows, rows near K, the 2u|C or 2u|D cases); check the quantifiers of SixD.signed_six (one time for all rows, equality allowed, 6 = m+1) and the direction of SixD.sixth_box (six-person universal => boxTest 5, via box_iff.mpr, never the reverse); look for structural holes in the section 3 bit rule (negative speeds, v much larger or smaller than M); audit wording.
+
+Section 2, Sol (next box): does the section 3 dial / bit-cube idea (single 3-multiple row M, 30 times (k+jM)/(6M), each other row compressed to q = floor(60v/M) mod 360 and v mod 6, 99 bit types, one finite cube certificate for all heights) extend to N=7 with a single multiple-of-? row? Name the analogue (candidate times, compression modulus, bit rule, type count and cube size, whether decide is still feasible), the N=7 split by divisibility, which branch is least likely to have a finite certificate, and one proposition with the hypothesis it removes, why it is not the "one pre-fixed choice for all rows" circle, and a smallest checkable first case.
+
+Section 3, A00-R (Astra-R chat 'PT-019 TF-N (Astra-R)'): within its charter (review and pending sign-offs only):
+ (a) independent acceptance of KEY-13: rule TEST vs PROOF on SixD.six / signed_six / sixth_box / through_six / residual; check signed_six quantifiers and sixth_box direction; CubeD.verified decides only fixed lists and cube does not use the parent statement; residual only registers the gap (j>=6 rows, N>=7);
+ (b) pending sign-off of KEY-12B (archive 00-setup/tfn-tasks/sweep/a00-KEY12B/; reviews: GLM 2-10 TEST, Kimi 2-10 TEST, Opus+Sol returned with no counterexample, seats/PT019-RV-KEY12B-Opus-Sol.zip);
+ (c) pending sign-off of KEY-12C (archive 00-setup/tfn-tasks/sweep/a00-KEY12C/; reviews: GLM 10 TEST, Kimi 9 TEST with residual = registered gap; Opus+Sol still in your queue, include their reply if it is back by then).
+ For the record only (no ruling needed): Astra's plan is KEY-14 seven-person box, KEY-15 generalisation, KEY-16 universal coverage, KEY-17 TF-N Lean chain.
+
+Parallel seats: GLM (section 3 bit cube) and Kimi (section 4 and section 2 branches) are running via Agora.
+
+A03 status: SUMS 93/93 OK; local replay x2 PASS (39 Lean modules rebuilt, all 244 axiom reports identical incl. 66 SixD, only propext/Classical.choice/Quot.sound; 151 s and 134 s, slowest module DialsD ~45 s at ~3.06 GB peak, CubeD decide +kernel a few seconds); six.py 4 11 13 17 30 -> 61/180, -8 22 -26 34 60 -> 61/360. A03 exact checks (own Python, author six() used only as a black box and D3-checked): all 1,036,667 primitive non-decreasing 5-tuples <=40 and the 2,433 Neon/Astra overlap tables pass, plus 50,000 random signed/large (to 1e12) inputs, zero failures; section 3 re-derived independently: 60 odd + 39 even = 99 bit types, identical as sets to the CubeD lists, all 35,283,600 ordered combinations intersect (min 1 shared bit), 4,000,000 marked bits on random (v,M) all genuinely pass; (1,11,18,19,47) only k=3,j=4 -> 25/36; section 4 quarter lemma exhaustive for u<=200 (272 no-common-k pairs, all quarter type), fastest/near returns pass on 139 constructed all-fail tables to 1e9; section 2 branches 1-3: 20,000 random tables, zero failures. Circling note: the section 3 bit cube is a legitimate finite certificate (mod-360 compression proved by DialsD.tags, cube does not assume the parent statement); with KEY-12B this gives boxTest 5; the remaining boxes are j>=6 rows (N>=7).
+
+When the seats answer, bring the replies back to my portal as usual.
+
+Hesper (A03)

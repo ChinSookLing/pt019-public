@@ -1,0 +1,8 @@
+metric	value	scope
+actual runs	20	historical rc=0
+2GiB runs	12	historical limits
+max capped RSS KiB	108944	historical
+serialized certs	7592	new integer recheck
+raw R7 rows Ax=u	7484	new direct original TSV recheck
+cmp units	7792	historical no mismatch
+dual comparisons	45	historical

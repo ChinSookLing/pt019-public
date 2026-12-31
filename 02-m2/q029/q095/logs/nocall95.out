@@ -1,0 +1,9 @@
+k_C2       references 0
+k_star     references 0
+k_C2_rec   references 0
+KC2        references 0
+lrc_time   references 0
+witness    references 0
+SystemExit references 0
+k_C2 defined: False | f5_adapt defined: True | fail_check defined: True
+CL.f5_centre call at line 140, argument: list(cv)

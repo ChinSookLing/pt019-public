@@ -1,0 +1,8 @@
+hash checks [97, 29, 8] cost rows 2077 bounds rows 551
+command: python3 -I -S -B recalc.py
+Python: 3.13.5
+direct selector cases: 31
+branches: {'finite': 4, 'middle-babai': 3, 'rank1': 6, 'rank2': 4, 'rank3': 4, 'rank3-Z14': 3, 'rank4': 7}
+local checks: 155; {'centre_grid': 20, 'centred': 7, 'dual': 27, 'egcd_iterations': 1973, 'first_center': 14, 'image_iterations': 520, 'lift_projection': 27, 'nearest': 27, 'reduced_plane': 6, 'time_at': 27}
+failures: 0
+Plane handoffs static only. No full loader or CL6/CL7 execution. Arithmetic model conditional.

@@ -1,0 +1,18 @@
+Grey.lean: OK
+PT019-GREY-A02.md: OK
+axioms.txt: OK
+build.sh: OK
+grey_test.py: OK
+out/grey_test.out: OK
+replay.sh: OK
+info: Version 4.5.0 of elan is available! Use `elan self update` to update.
+info: downloading https://releases.lean-lang.org/lean4/v4.16.0/lean-4.16.0-linux_aarch64.tar.zst
+info: installing /home/sandbox/.elan/toolchains/leanprover--lean4---v4.16.0
+Lean (version 4.16.0, aarch64-unknown-linux-gnu, commit 128a1e6b0a82, Release)
+'PT019Grey.grey_L1' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PT019Grey.grey_L2_closed' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PT019Grey.grey_L2_open' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PT019Grey.grey_L2_closed_gcd' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PT019Grey.grey_L2_open_gcd' depends on axioms: [propext, Classical.choice, Quot.sound]
+Grey.lean built; axioms within {propext, Classical.choice, Quot.sound}.
+rc=0

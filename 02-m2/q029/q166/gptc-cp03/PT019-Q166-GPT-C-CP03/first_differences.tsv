@@ -1,0 +1,6 @@
+reference	new	domain	old	new_value	interpretation
+CP01 recalc.py affine W=2*max(b,2)+5	CP03 affine weights=b+1+ceil(log2 5)+2	b=8; identity starting basis	21	14	Both upward bounds. CP03 separates row and basis widths; input U actual weight <=b. First geometry-width difference after common normalization.
+CP01 lll T and proper-prefix potential	CP03 lll includes full invariant prefix	r=4, local b=8	3*T*r*(r-1)/2	3*X*r*(r+1)/2	CP03 different conservative potential; full determinant cancels in exact swap ratio.
+CP01 svp C=G+10	CP03 fixed abs coefficient bounds	r=4	depends on GSO height	4	CP03 uses reduced-basis Lovasz geometry; maximum integer coefficient bit length 4.
+Q070 signed node caps	CP02/CP03 inclusive root	r=2,3,4	12,65,396	13,66,397	Same nonroot counts, +1 explicit root. No observed excess.
+Q084-A00 section 1	CP03 independent signed Euclid and image bounds	lambda/L mapping	24lambda+8L+200;1512lambda+7956	local input-width recurrences	Q076 definitions absent from frozen package; do not identify lambda or L with b without binding.

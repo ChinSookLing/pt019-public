@@ -1,0 +1,8 @@
+'GateB.charge' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GateB.collision' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GateB.digit_lt' depends on axioms: [propext]
+'GateB.encode_lt' depends on axioms: [propext, Quot.sound]
+'GateB.same' depends on axioms: [propext, Quot.sound]
+'GateB.tiny' depends on axioms: [propext, Quot.sound]
+'GateB.repr' depends on axioms: [propext, Quot.sound]
+'GateB.zero_forces' depends on axioms: [propext, Quot.sound]

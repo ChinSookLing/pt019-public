@@ -1,0 +1,13 @@
+Q=5: 308 inputs, lr7ip cert == maxleft(R7 cert) in 58
+Q=6: 308 inputs, lr7ip cert == maxleft(R7 cert) in 59
+Q=7: 308 inputs, lr7ip cert == maxleft(R7 cert) in 65
+Q=8: 308 inputs, lr7ip cert == maxleft(R7 cert) in 47
+Q=9: 308 inputs, lr7ip cert == maxleft(R7 cert) in 46
+Q=10: 308 inputs, lr7ip cert == maxleft(R7 cert) in 34
+Q=11: 308 inputs, lr7ip cert == maxleft(R7 cert) in 51
+Q=12: 308 inputs, lr7ip cert == maxleft(R7 cert) in 58
+Q=13: 308 inputs, lr7ip cert == maxleft(R7 cert) in 39
+Q=14: 308 inputs, lr7ip cert == maxleft(R7 cert) in 58
+Q=15: 308 inputs, lr7ip cert == maxleft(R7 cert) in 43
+Q=16: 308 inputs, lr7ip cert == maxleft(R7 cert) in 43
+TABLE: frozen plane7.r7_read vs lr7ip on A_Q, Q = 5..16, primitive |x|_1 <= 16: 3696 inputs, same feasibility in all (no None from either), both certificates pass 7 min >= D in all; identical canonical certificate in 601 / 3696, the rest are equally legal certificates from another component

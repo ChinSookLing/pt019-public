@@ -1,0 +1,8 @@
+== T4 Q=2^55 x=XS[0] Q210-tag=v2 config=Q210 threef.umn=umn_v2 (cross-check) budget=900s
+rank-3 centre (unsorted rows): umn_r7 (v4) ok, ZR failed, frozen r=3 failure bound held True (ratio 1.62e-18)
+log: rank 3: ZR failed, C3 along b1 (|b1|_inf=2, bound ratio 0.000) ; rank 2: table 360287970189639696/756604737398243363 (|x|_1=14, 21L=756604737398243328)
+rank-2 tail: A=[(1, 0), (-2, 1), (0, 1), (1, 1), (36028797018963966, 1), (36028797018963967, 1)] x=(3, 11) | |x|_1=14 21L=756604737398243328 -> route table | frozen umn.construct: AssertionError | umn_v2.construct: ok w=(-1, 36028797018963968)
+table route work: plane7 family table after row 4 (36028797018963966, 1) (prefix 6 polygons) has exactly 42891425022576156 polygons (log2 55.25)
+chain_zr certified: route table, a/D sha 274252134d32a7ac, accept (7 min >= D) True
+Q210 same job: chain_zr not completed: Slow table route (d4.witness -> plane7) not finished within 15 s
+T4 PASS

@@ -1,0 +1,902 @@
+exit	frozen_location	callee_or_loop	rank_or_width	max_count	note	status
+finite	selector:182-193	select	5	1		TEST/static candidate
+finite	selector:193	short_input	5	1		TEST/static candidate
+finite	selector:45	finite_table cache hit	0	1		TEST/static candidate
+finite	selector:195,29-35	closed_integer_check	5	1		TEST/static candidate
+finite	loader:377,334-340	closed_integer_check	5	1		TEST/static candidate
+finite	chain6_v8:251; supplemental m2_first:197-198; chain6_v8:141-145	closed_integer_check	5	2	certify2	TEST/static candidate
+finite	chain6_v8:554	closed_integer_check	5	2	dimL=1..3; dimL=4 L541 only 1	TEST/static candidate
+rank4	selector:182-193	select	5	1		TEST/static candidate
+rank4	selector:193	geometric	5	1		TEST/static candidate
+rank4	selector:154	kernel	5	1	1 independent rows	TEST/static candidate
+rank4	selector:154	affine_integer	5	1	1 independent rows	TEST/static candidate
+rank4	lattice:48	bezout	5	1		TEST/static candidate
+rank4	lattice:36	egcd	5	5	one per coordinate, including zero	TEST/static candidate
+rank4	lattice:64	egcd	5	4	only nonzero weights, upper bound	TEST/static candidate
+rank4	selector:155	bezout	5	1		TEST/static candidate
+rank4	lattice:36	egcd	5	5	one per coordinate, including zero	TEST/static candidate
+rank4	selector:156	hkz	4	1		TEST/static candidate
+rank4	lattice:170	lll	4	1		TEST/static candidate
+rank4	lattice:173	shortest_coeff	4	1		TEST/static candidate
+rank4	lattice:147-165	SVP visit nodes	4	397	Q070 node cap + one root allowance	TEST/static candidate
+rank4	lattice:142	gso_fixed	4	1		TEST/static candidate
+rank4	lattice:174	bezout	4	1		TEST/static candidate
+rank4	lattice:36	egcd	4	4	one per coordinate, including zero	TEST/static candidate
+rank4	lattice:176	kernel	4	1	1 independent rows	TEST/static candidate
+rank4	lattice:176	affine_integer	4	1	1 independent rows	TEST/static candidate
+rank4	lattice:48	bezout	4	1		TEST/static candidate
+rank4	lattice:36	egcd	4	4	one per coordinate, including zero	TEST/static candidate
+rank4	lattice:64	egcd	4	3	only nonzero weights, upper bound	TEST/static candidate
+rank4	lattice:176-178	completion/change basis	4	1	one construction; not the reference operation cap of 16	TEST/static candidate
+rank4	lattice:179	project	1	3		TEST/static candidate
+rank4	lattice:182-187	alignment rows	4	3		TEST/static candidate
+rank4	lattice:179	hkz	3	1		TEST/static candidate
+rank4	lattice:170	lll	3	1		TEST/static candidate
+rank4	lattice:173	shortest_coeff	3	1		TEST/static candidate
+rank4	lattice:147-165	SVP visit nodes	3	66	Q070 node cap + one root allowance	TEST/static candidate
+rank4	lattice:142	gso_fixed	3	1		TEST/static candidate
+rank4	lattice:174	bezout	3	1		TEST/static candidate
+rank4	lattice:36	egcd	3	3	one per coordinate, including zero	TEST/static candidate
+rank4	lattice:176	kernel	3	1	1 independent rows	TEST/static candidate
+rank4	lattice:176	affine_integer	3	1	1 independent rows	TEST/static candidate
+rank4	lattice:48	bezout	3	1		TEST/static candidate
+rank4	lattice:36	egcd	3	3	one per coordinate, including zero	TEST/static candidate
+rank4	lattice:64	egcd	3	2	only nonzero weights, upper bound	TEST/static candidate
+rank4	lattice:176-178	completion/change basis	3	1	one construction; not the reference operation cap of 16	TEST/static candidate
+rank4	lattice:179	project	1	2		TEST/static candidate
+rank4	lattice:182-187	alignment rows	3	2		TEST/static candidate
+rank4	lattice:179	hkz	2	1		TEST/static candidate
+rank4	lattice:170	lll	2	1		TEST/static candidate
+rank4	lattice:173	shortest_coeff	2	1		TEST/static candidate
+rank4	lattice:147-165	SVP visit nodes	2	13	Q070 node cap + one root allowance	TEST/static candidate
+rank4	lattice:142	gso_fixed	2	1		TEST/static candidate
+rank4	lattice:174	bezout	2	1		TEST/static candidate
+rank4	lattice:36	egcd	2	2	one per coordinate, including zero	TEST/static candidate
+rank4	lattice:176	kernel	2	1	1 independent rows	TEST/static candidate
+rank4	lattice:176	affine_integer	2	1	1 independent rows	TEST/static candidate
+rank4	lattice:48	bezout	2	1		TEST/static candidate
+rank4	lattice:36	egcd	2	2	one per coordinate, including zero	TEST/static candidate
+rank4	lattice:64	egcd	2	1	only nonzero weights, upper bound	TEST/static candidate
+rank4	lattice:176-178	completion/change basis	2	1	one construction; not the reference operation cap of 16	TEST/static candidate
+rank4	lattice:179	project	1	1		TEST/static candidate
+rank4	lattice:182-187	alignment rows	2	1		TEST/static candidate
+rank4	lattice:179	hkz	1	1		TEST/static candidate
+rank4	lattice:170	lll	1	1		TEST/static candidate
+rank4	selector:160	dual	4	1		TEST/static candidate
+rank4	selector:160	time_at	4	1	0 normals	TEST/static candidate
+rank4	selector:64	gso_fixed	1	1		TEST/static candidate
+rank4	selector:65	project	1	1		TEST/static candidate
+rank4	selector:66	nearest	4	1		TEST/static candidate
+rank4	lattice:209	gso_fixed	4	1		TEST/static candidate
+rank4	selector:67	lift_projection	5	1		TEST/static candidate
+rank4	selector:195,29-35	closed_integer_check	5	1		TEST/static candidate
+rank4	loader:377,334-340	closed_integer_check	5	1		TEST/static candidate
+rank4	chain6_v8:251; supplemental m2_first:197-198; chain6_v8:141-145	closed_integer_check	5	2	certify2	TEST/static candidate
+rank4	chain6_v8:554	closed_integer_check	5	2	dimL=1..3; dimL=4 L541 only 1	TEST/static candidate
+rank3-Z14	selector:182-193	select	5	1		TEST/static candidate
+rank3-Z14	selector:193	geometric	5	1		TEST/static candidate
+rank3-Z14	selector:154	kernel	5	1	1 independent rows	TEST/static candidate
+rank3-Z14	selector:154	affine_integer	5	1	1 independent rows	TEST/static candidate
+rank3-Z14	lattice:48	bezout	5	1		TEST/static candidate
+rank3-Z14	lattice:36	egcd	5	5	one per coordinate, including zero	TEST/static candidate
+rank3-Z14	lattice:64	egcd	5	4	only nonzero weights, upper bound	TEST/static candidate
+rank3-Z14	selector:155	bezout	5	1		TEST/static candidate
+rank3-Z14	lattice:36	egcd	5	5	one per coordinate, including zero	TEST/static candidate
+rank3-Z14	selector:156	hkz	4	1		TEST/static candidate
+rank3-Z14	lattice:170	lll	4	1		TEST/static candidate
+rank3-Z14	lattice:173	shortest_coeff	4	1		TEST/static candidate
+rank3-Z14	lattice:147-165	SVP visit nodes	4	397	Q070 node cap + one root allowance	TEST/static candidate
+rank3-Z14	lattice:142	gso_fixed	4	1		TEST/static candidate
+rank3-Z14	lattice:174	bezout	4	1		TEST/static candidate
+rank3-Z14	lattice:36	egcd	4	4	one per coordinate, including zero	TEST/static candidate
+rank3-Z14	lattice:176	kernel	4	1	1 independent rows	TEST/static candidate
+rank3-Z14	lattice:176	affine_integer	4	1	1 independent rows	TEST/static candidate
+rank3-Z14	lattice:48	bezout	4	1		TEST/static candidate
+rank3-Z14	lattice:36	egcd	4	4	one per coordinate, including zero	TEST/static candidate
+rank3-Z14	lattice:64	egcd	4	3	only nonzero weights, upper bound	TEST/static candidate
+rank3-Z14	lattice:176-178	completion/change basis	4	1	one construction; not the reference operation cap of 16	TEST/static candidate
+rank3-Z14	lattice:179	project	1	3		TEST/static candidate
+rank3-Z14	lattice:182-187	alignment rows	4	3		TEST/static candidate
+rank3-Z14	lattice:179	hkz	3	1		TEST/static candidate
+rank3-Z14	lattice:170	lll	3	1		TEST/static candidate
+rank3-Z14	lattice:173	shortest_coeff	3	1		TEST/static candidate
+rank3-Z14	lattice:147-165	SVP visit nodes	3	66	Q070 node cap + one root allowance	TEST/static candidate
+rank3-Z14	lattice:142	gso_fixed	3	1		TEST/static candidate
+rank3-Z14	lattice:174	bezout	3	1		TEST/static candidate
+rank3-Z14	lattice:36	egcd	3	3	one per coordinate, including zero	TEST/static candidate
+rank3-Z14	lattice:176	kernel	3	1	1 independent rows	TEST/static candidate
+rank3-Z14	lattice:176	affine_integer	3	1	1 independent rows	TEST/static candidate
+rank3-Z14	lattice:48	bezout	3	1		TEST/static candidate
+rank3-Z14	lattice:36	egcd	3	3	one per coordinate, including zero	TEST/static candidate
+rank3-Z14	lattice:64	egcd	3	2	only nonzero weights, upper bound	TEST/static candidate
+rank3-Z14	lattice:176-178	completion/change basis	3	1	one construction; not the reference operation cap of 16	TEST/static candidate
+rank3-Z14	lattice:179	project	1	2		TEST/static candidate
+rank3-Z14	lattice:182-187	alignment rows	3	2		TEST/static candidate
+rank3-Z14	lattice:179	hkz	2	1		TEST/static candidate
+rank3-Z14	lattice:170	lll	2	1		TEST/static candidate
+rank3-Z14	lattice:173	shortest_coeff	2	1		TEST/static candidate
+rank3-Z14	lattice:147-165	SVP visit nodes	2	13	Q070 node cap + one root allowance	TEST/static candidate
+rank3-Z14	lattice:142	gso_fixed	2	1		TEST/static candidate
+rank3-Z14	lattice:174	bezout	2	1		TEST/static candidate
+rank3-Z14	lattice:36	egcd	2	2	one per coordinate, including zero	TEST/static candidate
+rank3-Z14	lattice:176	kernel	2	1	1 independent rows	TEST/static candidate
+rank3-Z14	lattice:176	affine_integer	2	1	1 independent rows	TEST/static candidate
+rank3-Z14	lattice:48	bezout	2	1		TEST/static candidate
+rank3-Z14	lattice:36	egcd	2	2	one per coordinate, including zero	TEST/static candidate
+rank3-Z14	lattice:64	egcd	2	1	only nonzero weights, upper bound	TEST/static candidate
+rank3-Z14	lattice:176-178	completion/change basis	2	1	one construction; not the reference operation cap of 16	TEST/static candidate
+rank3-Z14	lattice:179	project	1	1		TEST/static candidate
+rank3-Z14	lattice:182-187	alignment rows	2	1		TEST/static candidate
+rank3-Z14	lattice:179	hkz	1	1		TEST/static candidate
+rank3-Z14	lattice:170	lll	1	1		TEST/static candidate
+rank3-Z14	selector:164	image_basis	4	1	1 normals -> rank 3	TEST/static candidate
+rank3-Z14	lattice:97	gso_fixed	1	1		TEST/static candidate
+rank3-Z14	lattice:98	project	1	4		TEST/static candidate
+rank3-Z14	lattice:109-113	elimination pivot pairs	4	6	up to 4*3/2; each has local Euclid loop; Q084 total signed in lambda,L	TEST/static candidate
+rank3-Z14	selector:165	hkz	3	1		TEST/static candidate
+rank3-Z14	lattice:170	lll	3	1		TEST/static candidate
+rank3-Z14	lattice:173	shortest_coeff	3	1		TEST/static candidate
+rank3-Z14	lattice:147-165	SVP visit nodes	3	66	Q070 node cap + one root allowance	TEST/static candidate
+rank3-Z14	lattice:142	gso_fixed	3	1		TEST/static candidate
+rank3-Z14	lattice:174	bezout	3	1		TEST/static candidate
+rank3-Z14	lattice:36	egcd	3	3	one per coordinate, including zero	TEST/static candidate
+rank3-Z14	lattice:176	kernel	3	1	1 independent rows	TEST/static candidate
+rank3-Z14	lattice:176	affine_integer	3	1	1 independent rows	TEST/static candidate
+rank3-Z14	lattice:48	bezout	3	1		TEST/static candidate
+rank3-Z14	lattice:36	egcd	3	3	one per coordinate, including zero	TEST/static candidate
+rank3-Z14	lattice:64	egcd	3	2	only nonzero weights, upper bound	TEST/static candidate
+rank3-Z14	lattice:176-178	completion/change basis	3	1	one construction; not the reference operation cap of 16	TEST/static candidate
+rank3-Z14	lattice:179	project	1	2		TEST/static candidate
+rank3-Z14	lattice:182-187	alignment rows	3	2		TEST/static candidate
+rank3-Z14	lattice:179	hkz	2	1		TEST/static candidate
+rank3-Z14	lattice:170	lll	2	1		TEST/static candidate
+rank3-Z14	lattice:173	shortest_coeff	2	1		TEST/static candidate
+rank3-Z14	lattice:147-165	SVP visit nodes	2	13	Q070 node cap + one root allowance	TEST/static candidate
+rank3-Z14	lattice:142	gso_fixed	2	1		TEST/static candidate
+rank3-Z14	lattice:174	bezout	2	1		TEST/static candidate
+rank3-Z14	lattice:36	egcd	2	2	one per coordinate, including zero	TEST/static candidate
+rank3-Z14	lattice:176	kernel	2	1	1 independent rows	TEST/static candidate
+rank3-Z14	lattice:176	affine_integer	2	1	1 independent rows	TEST/static candidate
+rank3-Z14	lattice:48	bezout	2	1		TEST/static candidate
+rank3-Z14	lattice:36	egcd	2	2	one per coordinate, including zero	TEST/static candidate
+rank3-Z14	lattice:64	egcd	2	1	only nonzero weights, upper bound	TEST/static candidate
+rank3-Z14	lattice:176-178	completion/change basis	2	1	one construction; not the reference operation cap of 16	TEST/static candidate
+rank3-Z14	lattice:179	project	1	1		TEST/static candidate
+rank3-Z14	lattice:182-187	alignment rows	2	1		TEST/static candidate
+rank3-Z14	lattice:179	hkz	1	1		TEST/static candidate
+rank3-Z14	lattice:170	lll	1	1		TEST/static candidate
+rank3-Z14	selector:167	centred	1	1		TEST/static candidate
+rank3-Z14	selector:59	affine_integer	5	1	1 independent rows	TEST/static candidate
+rank3-Z14	lattice:48	bezout	5	1		TEST/static candidate
+rank3-Z14	lattice:36	egcd	5	5	one per coordinate, including zero	TEST/static candidate
+rank3-Z14	lattice:64	egcd	5	4	only nonzero weights, upper bound	TEST/static candidate
+rank3-Z14	selector:167	dual	3	1		TEST/static candidate
+rank3-Z14	selector:167	time_at	3	1	1 normals	TEST/static candidate
+rank3-Z14	selector:64	gso_fixed	2	1		TEST/static candidate
+rank3-Z14	selector:65	project	2	1		TEST/static candidate
+rank3-Z14	selector:66	nearest	3	1		TEST/static candidate
+rank3-Z14	lattice:209	gso_fixed	3	1		TEST/static candidate
+rank3-Z14	selector:67	lift_projection	5	1		TEST/static candidate
+rank3-Z14	selector:195,29-35	closed_integer_check	5	1		TEST/static candidate
+rank3-Z14	loader:377,334-340	closed_integer_check	5	1		TEST/static candidate
+rank3-Z14	chain6_v8:251; supplemental m2_first:197-198; chain6_v8:141-145	closed_integer_check	5	2	certify2	TEST/static candidate
+rank3-Z14	chain6_v8:554	closed_integer_check	5	2	dimL=1..3; dimL=4 L541 only 1	TEST/static candidate
+middle-babai	selector:182-193	select	5	1		TEST/static candidate
+middle-babai	selector:193	geometric	5	1		TEST/static candidate
+middle-babai	selector:154	kernel	5	1	1 independent rows	TEST/static candidate
+middle-babai	selector:154	affine_integer	5	1	1 independent rows	TEST/static candidate
+middle-babai	lattice:48	bezout	5	1		TEST/static candidate
+middle-babai	lattice:36	egcd	5	5	one per coordinate, including zero	TEST/static candidate
+middle-babai	lattice:64	egcd	5	4	only nonzero weights, upper bound	TEST/static candidate
+middle-babai	selector:155	bezout	5	1		TEST/static candidate
+middle-babai	lattice:36	egcd	5	5	one per coordinate, including zero	TEST/static candidate
+middle-babai	selector:156	hkz	4	1		TEST/static candidate
+middle-babai	lattice:170	lll	4	1		TEST/static candidate
+middle-babai	lattice:173	shortest_coeff	4	1		TEST/static candidate
+middle-babai	lattice:147-165	SVP visit nodes	4	397	Q070 node cap + one root allowance	TEST/static candidate
+middle-babai	lattice:142	gso_fixed	4	1		TEST/static candidate
+middle-babai	lattice:174	bezout	4	1		TEST/static candidate
+middle-babai	lattice:36	egcd	4	4	one per coordinate, including zero	TEST/static candidate
+middle-babai	lattice:176	kernel	4	1	1 independent rows	TEST/static candidate
+middle-babai	lattice:176	affine_integer	4	1	1 independent rows	TEST/static candidate
+middle-babai	lattice:48	bezout	4	1		TEST/static candidate
+middle-babai	lattice:36	egcd	4	4	one per coordinate, including zero	TEST/static candidate
+middle-babai	lattice:64	egcd	4	3	only nonzero weights, upper bound	TEST/static candidate
+middle-babai	lattice:176-178	completion/change basis	4	1	one construction; not the reference operation cap of 16	TEST/static candidate
+middle-babai	lattice:179	project	1	3		TEST/static candidate
+middle-babai	lattice:182-187	alignment rows	4	3		TEST/static candidate
+middle-babai	lattice:179	hkz	3	1		TEST/static candidate
+middle-babai	lattice:170	lll	3	1		TEST/static candidate
+middle-babai	lattice:173	shortest_coeff	3	1		TEST/static candidate
+middle-babai	lattice:147-165	SVP visit nodes	3	66	Q070 node cap + one root allowance	TEST/static candidate
+middle-babai	lattice:142	gso_fixed	3	1		TEST/static candidate
+middle-babai	lattice:174	bezout	3	1		TEST/static candidate
+middle-babai	lattice:36	egcd	3	3	one per coordinate, including zero	TEST/static candidate
+middle-babai	lattice:176	kernel	3	1	1 independent rows	TEST/static candidate
+middle-babai	lattice:176	affine_integer	3	1	1 independent rows	TEST/static candidate
+middle-babai	lattice:48	bezout	3	1		TEST/static candidate
+middle-babai	lattice:36	egcd	3	3	one per coordinate, including zero	TEST/static candidate
+middle-babai	lattice:64	egcd	3	2	only nonzero weights, upper bound	TEST/static candidate
+middle-babai	lattice:176-178	completion/change basis	3	1	one construction; not the reference operation cap of 16	TEST/static candidate
+middle-babai	lattice:179	project	1	2		TEST/static candidate
+middle-babai	lattice:182-187	alignment rows	3	2		TEST/static candidate
+middle-babai	lattice:179	hkz	2	1		TEST/static candidate
+middle-babai	lattice:170	lll	2	1		TEST/static candidate
+middle-babai	lattice:173	shortest_coeff	2	1		TEST/static candidate
+middle-babai	lattice:147-165	SVP visit nodes	2	13	Q070 node cap + one root allowance	TEST/static candidate
+middle-babai	lattice:142	gso_fixed	2	1		TEST/static candidate
+middle-babai	lattice:174	bezout	2	1		TEST/static candidate
+middle-babai	lattice:36	egcd	2	2	one per coordinate, including zero	TEST/static candidate
+middle-babai	lattice:176	kernel	2	1	1 independent rows	TEST/static candidate
+middle-babai	lattice:176	affine_integer	2	1	1 independent rows	TEST/static candidate
+middle-babai	lattice:48	bezout	2	1		TEST/static candidate
+middle-babai	lattice:36	egcd	2	2	one per coordinate, including zero	TEST/static candidate
+middle-babai	lattice:64	egcd	2	1	only nonzero weights, upper bound	TEST/static candidate
+middle-babai	lattice:176-178	completion/change basis	2	1	one construction; not the reference operation cap of 16	TEST/static candidate
+middle-babai	lattice:179	project	1	1		TEST/static candidate
+middle-babai	lattice:182-187	alignment rows	2	1		TEST/static candidate
+middle-babai	lattice:179	hkz	1	1		TEST/static candidate
+middle-babai	lattice:170	lll	1	1		TEST/static candidate
+middle-babai	selector:168	affine_integer	5	1	1 independent rows	TEST/static candidate
+middle-babai	lattice:48	bezout	5	1		TEST/static candidate
+middle-babai	lattice:36	egcd	5	5	one per coordinate, including zero	TEST/static candidate
+middle-babai	lattice:64	egcd	5	4	only nonzero weights, upper bound	TEST/static candidate
+middle-babai	selector:170	image_basis	4	1	1 normals -> rank 3	TEST/static candidate
+middle-babai	lattice:97	gso_fixed	1	1		TEST/static candidate
+middle-babai	lattice:98	project	1	4		TEST/static candidate
+middle-babai	lattice:109-113	elimination pivot pairs	4	6	up to 4*3/2; each has local Euclid loop; Q084 total signed in lambda,L	TEST/static candidate
+middle-babai	selector:171	lll	3	1		TEST/static candidate
+middle-babai	selector:172	dual	3	1		TEST/static candidate
+middle-babai	selector:173	gso_fixed	3	1		TEST/static candidate
+middle-babai	selector:175	time_at	3	1	1 normals	TEST/static candidate
+middle-babai	selector:64	gso_fixed	2	1		TEST/static candidate
+middle-babai	selector:65	project	2	1		TEST/static candidate
+middle-babai	selector:66	nearest	3	1		TEST/static candidate
+middle-babai	lattice:209	gso_fixed	3	1		TEST/static candidate
+middle-babai	selector:67	lift_projection	5	1		TEST/static candidate
+middle-babai	selector:195,29-35	closed_integer_check	5	1		TEST/static candidate
+middle-babai	loader:377,334-340	closed_integer_check	5	1		TEST/static candidate
+middle-babai	chain6_v8:251; supplemental m2_first:197-198; chain6_v8:141-145	closed_integer_check	5	2	certify2	TEST/static candidate
+middle-babai	chain6_v8:554	closed_integer_check	5	2	dimL=1..3; dimL=4 L541 only 1	TEST/static candidate
+rank3	selector:182-193	select	5	1		TEST/static candidate
+rank3	selector:193	geometric	5	1		TEST/static candidate
+rank3	selector:154	kernel	5	1	1 independent rows	TEST/static candidate
+rank3	selector:154	affine_integer	5	1	1 independent rows	TEST/static candidate
+rank3	lattice:48	bezout	5	1		TEST/static candidate
+rank3	lattice:36	egcd	5	5	one per coordinate, including zero	TEST/static candidate
+rank3	lattice:64	egcd	5	4	only nonzero weights, upper bound	TEST/static candidate
+rank3	selector:155	bezout	5	1		TEST/static candidate
+rank3	lattice:36	egcd	5	5	one per coordinate, including zero	TEST/static candidate
+rank3	selector:156	hkz	4	1		TEST/static candidate
+rank3	lattice:170	lll	4	1		TEST/static candidate
+rank3	lattice:173	shortest_coeff	4	1		TEST/static candidate
+rank3	lattice:147-165	SVP visit nodes	4	397	Q070 node cap + one root allowance	TEST/static candidate
+rank3	lattice:142	gso_fixed	4	1		TEST/static candidate
+rank3	lattice:174	bezout	4	1		TEST/static candidate
+rank3	lattice:36	egcd	4	4	one per coordinate, including zero	TEST/static candidate
+rank3	lattice:176	kernel	4	1	1 independent rows	TEST/static candidate
+rank3	lattice:176	affine_integer	4	1	1 independent rows	TEST/static candidate
+rank3	lattice:48	bezout	4	1		TEST/static candidate
+rank3	lattice:36	egcd	4	4	one per coordinate, including zero	TEST/static candidate
+rank3	lattice:64	egcd	4	3	only nonzero weights, upper bound	TEST/static candidate
+rank3	lattice:176-178	completion/change basis	4	1	one construction; not the reference operation cap of 16	TEST/static candidate
+rank3	lattice:179	project	1	3		TEST/static candidate
+rank3	lattice:182-187	alignment rows	4	3		TEST/static candidate
+rank3	lattice:179	hkz	3	1		TEST/static candidate
+rank3	lattice:170	lll	3	1		TEST/static candidate
+rank3	lattice:173	shortest_coeff	3	1		TEST/static candidate
+rank3	lattice:147-165	SVP visit nodes	3	66	Q070 node cap + one root allowance	TEST/static candidate
+rank3	lattice:142	gso_fixed	3	1		TEST/static candidate
+rank3	lattice:174	bezout	3	1		TEST/static candidate
+rank3	lattice:36	egcd	3	3	one per coordinate, including zero	TEST/static candidate
+rank3	lattice:176	kernel	3	1	1 independent rows	TEST/static candidate
+rank3	lattice:176	affine_integer	3	1	1 independent rows	TEST/static candidate
+rank3	lattice:48	bezout	3	1		TEST/static candidate
+rank3	lattice:36	egcd	3	3	one per coordinate, including zero	TEST/static candidate
+rank3	lattice:64	egcd	3	2	only nonzero weights, upper bound	TEST/static candidate
+rank3	lattice:176-178	completion/change basis	3	1	one construction; not the reference operation cap of 16	TEST/static candidate
+rank3	lattice:179	project	1	2		TEST/static candidate
+rank3	lattice:182-187	alignment rows	3	2		TEST/static candidate
+rank3	lattice:179	hkz	2	1		TEST/static candidate
+rank3	lattice:170	lll	2	1		TEST/static candidate
+rank3	lattice:173	shortest_coeff	2	1		TEST/static candidate
+rank3	lattice:147-165	SVP visit nodes	2	13	Q070 node cap + one root allowance	TEST/static candidate
+rank3	lattice:142	gso_fixed	2	1		TEST/static candidate
+rank3	lattice:174	bezout	2	1		TEST/static candidate
+rank3	lattice:36	egcd	2	2	one per coordinate, including zero	TEST/static candidate
+rank3	lattice:176	kernel	2	1	1 independent rows	TEST/static candidate
+rank3	lattice:176	affine_integer	2	1	1 independent rows	TEST/static candidate
+rank3	lattice:48	bezout	2	1		TEST/static candidate
+rank3	lattice:36	egcd	2	2	one per coordinate, including zero	TEST/static candidate
+rank3	lattice:64	egcd	2	1	only nonzero weights, upper bound	TEST/static candidate
+rank3	lattice:176-178	completion/change basis	2	1	one construction; not the reference operation cap of 16	TEST/static candidate
+rank3	lattice:179	project	1	1		TEST/static candidate
+rank3	lattice:182-187	alignment rows	2	1		TEST/static candidate
+rank3	lattice:179	hkz	1	1		TEST/static candidate
+rank3	lattice:170	lll	1	1		TEST/static candidate
+rank3	selector:162	low_relation	4	1		TEST/static candidate
+rank3	selector:123	first_center	5	1		TEST/static candidate
+rank3	selector:73 or 75 (optional)	centred	1	1		TEST/static candidate
+rank3	selector:59	affine_integer	5	1	1 independent rows	TEST/static candidate
+rank3	lattice:48	bezout	5	1		TEST/static candidate
+rank3	lattice:36	egcd	5	5	one per coordinate, including zero	TEST/static candidate
+rank3	lattice:64	egcd	5	4	only nonzero weights, upper bound	TEST/static candidate
+rank3	selector:124	image_basis	4	1	1 normals -> rank 3	TEST/static candidate
+rank3	lattice:97	gso_fixed	1	1		TEST/static candidate
+rank3	lattice:98	project	1	4		TEST/static candidate
+rank3	lattice:109-113	elimination pivot pairs	4	6	up to 4*3/2; each has local Euclid loop; Q084 total signed in lambda,L	TEST/static candidate
+rank3	selector:125	hkz	3	1		TEST/static candidate
+rank3	lattice:170	lll	3	1		TEST/static candidate
+rank3	lattice:173	shortest_coeff	3	1		TEST/static candidate
+rank3	lattice:147-165	SVP visit nodes	3	66	Q070 node cap + one root allowance	TEST/static candidate
+rank3	lattice:142	gso_fixed	3	1		TEST/static candidate
+rank3	lattice:174	bezout	3	1		TEST/static candidate
+rank3	lattice:36	egcd	3	3	one per coordinate, including zero	TEST/static candidate
+rank3	lattice:176	kernel	3	1	1 independent rows	TEST/static candidate
+rank3	lattice:176	affine_integer	3	1	1 independent rows	TEST/static candidate
+rank3	lattice:48	bezout	3	1		TEST/static candidate
+rank3	lattice:36	egcd	3	3	one per coordinate, including zero	TEST/static candidate
+rank3	lattice:64	egcd	3	2	only nonzero weights, upper bound	TEST/static candidate
+rank3	lattice:176-178	completion/change basis	3	1	one construction; not the reference operation cap of 16	TEST/static candidate
+rank3	lattice:179	project	1	2		TEST/static candidate
+rank3	lattice:182-187	alignment rows	3	2		TEST/static candidate
+rank3	lattice:179	hkz	2	1		TEST/static candidate
+rank3	lattice:170	lll	2	1		TEST/static candidate
+rank3	lattice:173	shortest_coeff	2	1		TEST/static candidate
+rank3	lattice:147-165	SVP visit nodes	2	13	Q070 node cap + one root allowance	TEST/static candidate
+rank3	lattice:142	gso_fixed	2	1		TEST/static candidate
+rank3	lattice:174	bezout	2	1		TEST/static candidate
+rank3	lattice:36	egcd	2	2	one per coordinate, including zero	TEST/static candidate
+rank3	lattice:176	kernel	2	1	1 independent rows	TEST/static candidate
+rank3	lattice:176	affine_integer	2	1	1 independent rows	TEST/static candidate
+rank3	lattice:48	bezout	2	1		TEST/static candidate
+rank3	lattice:36	egcd	2	2	one per coordinate, including zero	TEST/static candidate
+rank3	lattice:64	egcd	2	1	only nonzero weights, upper bound	TEST/static candidate
+rank3	lattice:176-178	completion/change basis	2	1	one construction; not the reference operation cap of 16	TEST/static candidate
+rank3	lattice:179	project	1	1		TEST/static candidate
+rank3	lattice:182-187	alignment rows	2	1		TEST/static candidate
+rank3	lattice:179	hkz	1	1		TEST/static candidate
+rank3	lattice:170	lll	1	1		TEST/static candidate
+rank3	selector:128	dual	3	1		TEST/static candidate
+rank3	selector:128	time_at	3	1	1 normals	TEST/static candidate
+rank3	selector:64	gso_fixed	2	1		TEST/static candidate
+rank3	selector:65	project	2	1		TEST/static candidate
+rank3	selector:66	nearest	3	1		TEST/static candidate
+rank3	lattice:209	gso_fixed	3	1		TEST/static candidate
+rank3	selector:67	lift_projection	5	1		TEST/static candidate
+rank3	selector:195,29-35	closed_integer_check	5	1		TEST/static candidate
+rank3	loader:377,334-340	closed_integer_check	5	1		TEST/static candidate
+rank3	chain6_v8:251; supplemental m2_first:197-198; chain6_v8:141-145	closed_integer_check	5	2	certify2	TEST/static candidate
+rank3	chain6_v8:554	closed_integer_check	5	2	dimL=1..3; dimL=4 L541 only 1	TEST/static candidate
+rank2	selector:182-193	select	5	1		TEST/static candidate
+rank2	selector:193	geometric	5	1		TEST/static candidate
+rank2	selector:154	kernel	5	1	1 independent rows	TEST/static candidate
+rank2	selector:154	affine_integer	5	1	1 independent rows	TEST/static candidate
+rank2	lattice:48	bezout	5	1		TEST/static candidate
+rank2	lattice:36	egcd	5	5	one per coordinate, including zero	TEST/static candidate
+rank2	lattice:64	egcd	5	4	only nonzero weights, upper bound	TEST/static candidate
+rank2	selector:155	bezout	5	1		TEST/static candidate
+rank2	lattice:36	egcd	5	5	one per coordinate, including zero	TEST/static candidate
+rank2	selector:156	hkz	4	1		TEST/static candidate
+rank2	lattice:170	lll	4	1		TEST/static candidate
+rank2	lattice:173	shortest_coeff	4	1		TEST/static candidate
+rank2	lattice:147-165	SVP visit nodes	4	397	Q070 node cap + one root allowance	TEST/static candidate
+rank2	lattice:142	gso_fixed	4	1		TEST/static candidate
+rank2	lattice:174	bezout	4	1		TEST/static candidate
+rank2	lattice:36	egcd	4	4	one per coordinate, including zero	TEST/static candidate
+rank2	lattice:176	kernel	4	1	1 independent rows	TEST/static candidate
+rank2	lattice:176	affine_integer	4	1	1 independent rows	TEST/static candidate
+rank2	lattice:48	bezout	4	1		TEST/static candidate
+rank2	lattice:36	egcd	4	4	one per coordinate, including zero	TEST/static candidate
+rank2	lattice:64	egcd	4	3	only nonzero weights, upper bound	TEST/static candidate
+rank2	lattice:176-178	completion/change basis	4	1	one construction; not the reference operation cap of 16	TEST/static candidate
+rank2	lattice:179	project	1	3		TEST/static candidate
+rank2	lattice:182-187	alignment rows	4	3		TEST/static candidate
+rank2	lattice:179	hkz	3	1		TEST/static candidate
+rank2	lattice:170	lll	3	1		TEST/static candidate
+rank2	lattice:173	shortest_coeff	3	1		TEST/static candidate
+rank2	lattice:147-165	SVP visit nodes	3	66	Q070 node cap + one root allowance	TEST/static candidate
+rank2	lattice:142	gso_fixed	3	1		TEST/static candidate
+rank2	lattice:174	bezout	3	1		TEST/static candidate
+rank2	lattice:36	egcd	3	3	one per coordinate, including zero	TEST/static candidate
+rank2	lattice:176	kernel	3	1	1 independent rows	TEST/static candidate
+rank2	lattice:176	affine_integer	3	1	1 independent rows	TEST/static candidate
+rank2	lattice:48	bezout	3	1		TEST/static candidate
+rank2	lattice:36	egcd	3	3	one per coordinate, including zero	TEST/static candidate
+rank2	lattice:64	egcd	3	2	only nonzero weights, upper bound	TEST/static candidate
+rank2	lattice:176-178	completion/change basis	3	1	one construction; not the reference operation cap of 16	TEST/static candidate
+rank2	lattice:179	project	1	2		TEST/static candidate
+rank2	lattice:182-187	alignment rows	3	2		TEST/static candidate
+rank2	lattice:179	hkz	2	1		TEST/static candidate
+rank2	lattice:170	lll	2	1		TEST/static candidate
+rank2	lattice:173	shortest_coeff	2	1		TEST/static candidate
+rank2	lattice:147-165	SVP visit nodes	2	13	Q070 node cap + one root allowance	TEST/static candidate
+rank2	lattice:142	gso_fixed	2	1		TEST/static candidate
+rank2	lattice:174	bezout	2	1		TEST/static candidate
+rank2	lattice:36	egcd	2	2	one per coordinate, including zero	TEST/static candidate
+rank2	lattice:176	kernel	2	1	1 independent rows	TEST/static candidate
+rank2	lattice:176	affine_integer	2	1	1 independent rows	TEST/static candidate
+rank2	lattice:48	bezout	2	1		TEST/static candidate
+rank2	lattice:36	egcd	2	2	one per coordinate, including zero	TEST/static candidate
+rank2	lattice:64	egcd	2	1	only nonzero weights, upper bound	TEST/static candidate
+rank2	lattice:176-178	completion/change basis	2	1	one construction; not the reference operation cap of 16	TEST/static candidate
+rank2	lattice:179	project	1	1		TEST/static candidate
+rank2	lattice:182-187	alignment rows	2	1		TEST/static candidate
+rank2	lattice:179	hkz	1	1		TEST/static candidate
+rank2	lattice:170	lll	1	1		TEST/static candidate
+rank2	selector:162	low_relation	4	1		TEST/static candidate
+rank2	selector:123	first_center	5	1		TEST/static candidate
+rank2	selector:73 or 75 (optional)	centred	1	1		TEST/static candidate
+rank2	selector:59	affine_integer	5	1	1 independent rows	TEST/static candidate
+rank2	lattice:48	bezout	5	1		TEST/static candidate
+rank2	lattice:36	egcd	5	5	one per coordinate, including zero	TEST/static candidate
+rank2	lattice:64	egcd	5	4	only nonzero weights, upper bound	TEST/static candidate
+rank2	selector:124	image_basis	4	1	1 normals -> rank 3	TEST/static candidate
+rank2	lattice:97	gso_fixed	1	1		TEST/static candidate
+rank2	lattice:98	project	1	4		TEST/static candidate
+rank2	lattice:109-113	elimination pivot pairs	4	6	up to 4*3/2; each has local Euclid loop; Q084 total signed in lambda,L	TEST/static candidate
+rank2	selector:125	hkz	3	1		TEST/static candidate
+rank2	lattice:170	lll	3	1		TEST/static candidate
+rank2	lattice:173	shortest_coeff	3	1		TEST/static candidate
+rank2	lattice:147-165	SVP visit nodes	3	66	Q070 node cap + one root allowance	TEST/static candidate
+rank2	lattice:142	gso_fixed	3	1		TEST/static candidate
+rank2	lattice:174	bezout	3	1		TEST/static candidate
+rank2	lattice:36	egcd	3	3	one per coordinate, including zero	TEST/static candidate
+rank2	lattice:176	kernel	3	1	1 independent rows	TEST/static candidate
+rank2	lattice:176	affine_integer	3	1	1 independent rows	TEST/static candidate
+rank2	lattice:48	bezout	3	1		TEST/static candidate
+rank2	lattice:36	egcd	3	3	one per coordinate, including zero	TEST/static candidate
+rank2	lattice:64	egcd	3	2	only nonzero weights, upper bound	TEST/static candidate
+rank2	lattice:176-178	completion/change basis	3	1	one construction; not the reference operation cap of 16	TEST/static candidate
+rank2	lattice:179	project	1	2		TEST/static candidate
+rank2	lattice:182-187	alignment rows	3	2		TEST/static candidate
+rank2	lattice:179	hkz	2	1		TEST/static candidate
+rank2	lattice:170	lll	2	1		TEST/static candidate
+rank2	lattice:173	shortest_coeff	2	1		TEST/static candidate
+rank2	lattice:147-165	SVP visit nodes	2	13	Q070 node cap + one root allowance	TEST/static candidate
+rank2	lattice:142	gso_fixed	2	1		TEST/static candidate
+rank2	lattice:174	bezout	2	1		TEST/static candidate
+rank2	lattice:36	egcd	2	2	one per coordinate, including zero	TEST/static candidate
+rank2	lattice:176	kernel	2	1	1 independent rows	TEST/static candidate
+rank2	lattice:176	affine_integer	2	1	1 independent rows	TEST/static candidate
+rank2	lattice:48	bezout	2	1		TEST/static candidate
+rank2	lattice:36	egcd	2	2	one per coordinate, including zero	TEST/static candidate
+rank2	lattice:64	egcd	2	1	only nonzero weights, upper bound	TEST/static candidate
+rank2	lattice:176-178	completion/change basis	2	1	one construction; not the reference operation cap of 16	TEST/static candidate
+rank2	lattice:179	project	1	1		TEST/static candidate
+rank2	lattice:182-187	alignment rows	2	1		TEST/static candidate
+rank2	lattice:179	hkz	1	1		TEST/static candidate
+rank2	lattice:170	lll	1	1		TEST/static candidate
+rank2	selector:133	kernel	5	1	2 independent rows	TEST/static candidate
+rank2	selector:133	affine_integer	5	1	2 independent rows	TEST/static candidate
+rank2	lattice:48	bezout	5	1		TEST/static candidate
+rank2	lattice:36	egcd	5	5	one per coordinate, including zero	TEST/static candidate
+rank2	lattice:64	egcd	5	4	only nonzero weights, upper bound	TEST/static candidate
+rank2	lattice:48	bezout	4	1		TEST/static candidate
+rank2	lattice:36	egcd	4	4	one per coordinate, including zero	TEST/static candidate
+rank2	lattice:64	egcd	4	3	only nonzero weights, upper bound	TEST/static candidate
+rank2	selector:134	lll	3	1		TEST/static candidate
+rank2	selector:135	centre_grid	3	1		TEST/static candidate
+rank2	selector:92-93	grid candidates	3	6083	L135	TEST/static candidate
+rank2	selector:94-95	grid column visits	3	30415	L135	TEST/static candidate
+rank2	selector:138	image_basis	4	1	2 normals -> rank 2	TEST/static candidate
+rank2	lattice:97	gso_fixed	2	1		TEST/static candidate
+rank2	lattice:98	project	2	4		TEST/static candidate
+rank2	lattice:109-113	elimination pivot pairs	4	6	up to 4*3/2; each has local Euclid loop; Q084 total signed in lambda,L	TEST/static candidate
+rank2	selector:139	hkz	2	1		TEST/static candidate
+rank2	lattice:170	lll	2	1		TEST/static candidate
+rank2	lattice:173	shortest_coeff	2	1		TEST/static candidate
+rank2	lattice:147-165	SVP visit nodes	2	13	Q070 node cap + one root allowance	TEST/static candidate
+rank2	lattice:142	gso_fixed	2	1		TEST/static candidate
+rank2	lattice:174	bezout	2	1		TEST/static candidate
+rank2	lattice:36	egcd	2	2	one per coordinate, including zero	TEST/static candidate
+rank2	lattice:176	kernel	2	1	1 independent rows	TEST/static candidate
+rank2	lattice:176	affine_integer	2	1	1 independent rows	TEST/static candidate
+rank2	lattice:48	bezout	2	1		TEST/static candidate
+rank2	lattice:36	egcd	2	2	one per coordinate, including zero	TEST/static candidate
+rank2	lattice:64	egcd	2	1	only nonzero weights, upper bound	TEST/static candidate
+rank2	lattice:176-178	completion/change basis	2	1	one construction; not the reference operation cap of 16	TEST/static candidate
+rank2	lattice:179	project	1	1		TEST/static candidate
+rank2	lattice:182-187	alignment rows	2	1		TEST/static candidate
+rank2	lattice:179	hkz	1	1		TEST/static candidate
+rank2	lattice:170	lll	1	1		TEST/static candidate
+rank2	selector:141	dual	2	1		TEST/static candidate
+rank2	selector:141	time_at	2	1	2 normals	TEST/static candidate
+rank2	selector:64	gso_fixed	3	1		TEST/static candidate
+rank2	selector:65	project	3	1		TEST/static candidate
+rank2	selector:66	nearest	2	1		TEST/static candidate
+rank2	lattice:209	gso_fixed	2	1		TEST/static candidate
+rank2	selector:67	lift_projection	5	1		TEST/static candidate
+rank2	selector:195,29-35	closed_integer_check	5	1		TEST/static candidate
+rank2	loader:377,334-340	closed_integer_check	5	1		TEST/static candidate
+rank2	chain6_v8:251; supplemental m2_first:197-198; chain6_v8:141-145	closed_integer_check	5	2	certify2	TEST/static candidate
+rank2	chain6_v8:554	closed_integer_check	5	2	dimL=1..3; dimL=4 L541 only 1	TEST/static candidate
+rank1	selector:182-193	select	5	1		TEST/static candidate
+rank1	selector:193	geometric	5	1		TEST/static candidate
+rank1	selector:154	kernel	5	1	1 independent rows	TEST/static candidate
+rank1	selector:154	affine_integer	5	1	1 independent rows	TEST/static candidate
+rank1	lattice:48	bezout	5	1		TEST/static candidate
+rank1	lattice:36	egcd	5	5	one per coordinate, including zero	TEST/static candidate
+rank1	lattice:64	egcd	5	4	only nonzero weights, upper bound	TEST/static candidate
+rank1	selector:155	bezout	5	1		TEST/static candidate
+rank1	lattice:36	egcd	5	5	one per coordinate, including zero	TEST/static candidate
+rank1	selector:156	hkz	4	1		TEST/static candidate
+rank1	lattice:170	lll	4	1		TEST/static candidate
+rank1	lattice:173	shortest_coeff	4	1		TEST/static candidate
+rank1	lattice:147-165	SVP visit nodes	4	397	Q070 node cap + one root allowance	TEST/static candidate
+rank1	lattice:142	gso_fixed	4	1		TEST/static candidate
+rank1	lattice:174	bezout	4	1		TEST/static candidate
+rank1	lattice:36	egcd	4	4	one per coordinate, including zero	TEST/static candidate
+rank1	lattice:176	kernel	4	1	1 independent rows	TEST/static candidate
+rank1	lattice:176	affine_integer	4	1	1 independent rows	TEST/static candidate
+rank1	lattice:48	bezout	4	1		TEST/static candidate
+rank1	lattice:36	egcd	4	4	one per coordinate, including zero	TEST/static candidate
+rank1	lattice:64	egcd	4	3	only nonzero weights, upper bound	TEST/static candidate
+rank1	lattice:176-178	completion/change basis	4	1	one construction; not the reference operation cap of 16	TEST/static candidate
+rank1	lattice:179	project	1	3		TEST/static candidate
+rank1	lattice:182-187	alignment rows	4	3		TEST/static candidate
+rank1	lattice:179	hkz	3	1		TEST/static candidate
+rank1	lattice:170	lll	3	1		TEST/static candidate
+rank1	lattice:173	shortest_coeff	3	1		TEST/static candidate
+rank1	lattice:147-165	SVP visit nodes	3	66	Q070 node cap + one root allowance	TEST/static candidate
+rank1	lattice:142	gso_fixed	3	1		TEST/static candidate
+rank1	lattice:174	bezout	3	1		TEST/static candidate
+rank1	lattice:36	egcd	3	3	one per coordinate, including zero	TEST/static candidate
+rank1	lattice:176	kernel	3	1	1 independent rows	TEST/static candidate
+rank1	lattice:176	affine_integer	3	1	1 independent rows	TEST/static candidate
+rank1	lattice:48	bezout	3	1		TEST/static candidate
+rank1	lattice:36	egcd	3	3	one per coordinate, including zero	TEST/static candidate
+rank1	lattice:64	egcd	3	2	only nonzero weights, upper bound	TEST/static candidate
+rank1	lattice:176-178	completion/change basis	3	1	one construction; not the reference operation cap of 16	TEST/static candidate
+rank1	lattice:179	project	1	2		TEST/static candidate
+rank1	lattice:182-187	alignment rows	3	2		TEST/static candidate
+rank1	lattice:179	hkz	2	1		TEST/static candidate
+rank1	lattice:170	lll	2	1		TEST/static candidate
+rank1	lattice:173	shortest_coeff	2	1		TEST/static candidate
+rank1	lattice:147-165	SVP visit nodes	2	13	Q070 node cap + one root allowance	TEST/static candidate
+rank1	lattice:142	gso_fixed	2	1		TEST/static candidate
+rank1	lattice:174	bezout	2	1		TEST/static candidate
+rank1	lattice:36	egcd	2	2	one per coordinate, including zero	TEST/static candidate
+rank1	lattice:176	kernel	2	1	1 independent rows	TEST/static candidate
+rank1	lattice:176	affine_integer	2	1	1 independent rows	TEST/static candidate
+rank1	lattice:48	bezout	2	1		TEST/static candidate
+rank1	lattice:36	egcd	2	2	one per coordinate, including zero	TEST/static candidate
+rank1	lattice:64	egcd	2	1	only nonzero weights, upper bound	TEST/static candidate
+rank1	lattice:176-178	completion/change basis	2	1	one construction; not the reference operation cap of 16	TEST/static candidate
+rank1	lattice:179	project	1	1		TEST/static candidate
+rank1	lattice:182-187	alignment rows	2	1		TEST/static candidate
+rank1	lattice:179	hkz	1	1		TEST/static candidate
+rank1	lattice:170	lll	1	1		TEST/static candidate
+rank1	selector:162	low_relation	4	1		TEST/static candidate
+rank1	selector:123	first_center	5	1		TEST/static candidate
+rank1	selector:73 or 75 (optional)	centred	1	1		TEST/static candidate
+rank1	selector:59	affine_integer	5	1	1 independent rows	TEST/static candidate
+rank1	lattice:48	bezout	5	1		TEST/static candidate
+rank1	lattice:36	egcd	5	5	one per coordinate, including zero	TEST/static candidate
+rank1	lattice:64	egcd	5	4	only nonzero weights, upper bound	TEST/static candidate
+rank1	selector:124	image_basis	4	1	1 normals -> rank 3	TEST/static candidate
+rank1	lattice:97	gso_fixed	1	1		TEST/static candidate
+rank1	lattice:98	project	1	4		TEST/static candidate
+rank1	lattice:109-113	elimination pivot pairs	4	6	up to 4*3/2; each has local Euclid loop; Q084 total signed in lambda,L	TEST/static candidate
+rank1	selector:125	hkz	3	1		TEST/static candidate
+rank1	lattice:170	lll	3	1		TEST/static candidate
+rank1	lattice:173	shortest_coeff	3	1		TEST/static candidate
+rank1	lattice:147-165	SVP visit nodes	3	66	Q070 node cap + one root allowance	TEST/static candidate
+rank1	lattice:142	gso_fixed	3	1		TEST/static candidate
+rank1	lattice:174	bezout	3	1		TEST/static candidate
+rank1	lattice:36	egcd	3	3	one per coordinate, including zero	TEST/static candidate
+rank1	lattice:176	kernel	3	1	1 independent rows	TEST/static candidate
+rank1	lattice:176	affine_integer	3	1	1 independent rows	TEST/static candidate
+rank1	lattice:48	bezout	3	1		TEST/static candidate
+rank1	lattice:36	egcd	3	3	one per coordinate, including zero	TEST/static candidate
+rank1	lattice:64	egcd	3	2	only nonzero weights, upper bound	TEST/static candidate
+rank1	lattice:176-178	completion/change basis	3	1	one construction; not the reference operation cap of 16	TEST/static candidate
+rank1	lattice:179	project	1	2		TEST/static candidate
+rank1	lattice:182-187	alignment rows	3	2		TEST/static candidate
+rank1	lattice:179	hkz	2	1		TEST/static candidate
+rank1	lattice:170	lll	2	1		TEST/static candidate
+rank1	lattice:173	shortest_coeff	2	1		TEST/static candidate
+rank1	lattice:147-165	SVP visit nodes	2	13	Q070 node cap + one root allowance	TEST/static candidate
+rank1	lattice:142	gso_fixed	2	1		TEST/static candidate
+rank1	lattice:174	bezout	2	1		TEST/static candidate
+rank1	lattice:36	egcd	2	2	one per coordinate, including zero	TEST/static candidate
+rank1	lattice:176	kernel	2	1	1 independent rows	TEST/static candidate
+rank1	lattice:176	affine_integer	2	1	1 independent rows	TEST/static candidate
+rank1	lattice:48	bezout	2	1		TEST/static candidate
+rank1	lattice:36	egcd	2	2	one per coordinate, including zero	TEST/static candidate
+rank1	lattice:64	egcd	2	1	only nonzero weights, upper bound	TEST/static candidate
+rank1	lattice:176-178	completion/change basis	2	1	one construction; not the reference operation cap of 16	TEST/static candidate
+rank1	lattice:179	project	1	1		TEST/static candidate
+rank1	lattice:182-187	alignment rows	2	1		TEST/static candidate
+rank1	lattice:179	hkz	1	1		TEST/static candidate
+rank1	lattice:170	lll	1	1		TEST/static candidate
+rank1	selector:133	kernel	5	1	2 independent rows	TEST/static candidate
+rank1	selector:133	affine_integer	5	1	2 independent rows	TEST/static candidate
+rank1	lattice:48	bezout	5	1		TEST/static candidate
+rank1	lattice:36	egcd	5	5	one per coordinate, including zero	TEST/static candidate
+rank1	lattice:64	egcd	5	4	only nonzero weights, upper bound	TEST/static candidate
+rank1	lattice:48	bezout	4	1		TEST/static candidate
+rank1	lattice:36	egcd	4	4	one per coordinate, including zero	TEST/static candidate
+rank1	lattice:64	egcd	4	3	only nonzero weights, upper bound	TEST/static candidate
+rank1	selector:134	lll	3	1		TEST/static candidate
+rank1	selector:135	centre_grid	3	1		TEST/static candidate
+rank1	selector:92-93	grid candidates	3	6083	L135	TEST/static candidate
+rank1	selector:94-95	grid column visits	3	30415	L135	TEST/static candidate
+rank1	selector:138	image_basis	4	1	2 normals -> rank 2	TEST/static candidate
+rank1	lattice:97	gso_fixed	2	1		TEST/static candidate
+rank1	lattice:98	project	2	4		TEST/static candidate
+rank1	lattice:109-113	elimination pivot pairs	4	6	up to 4*3/2; each has local Euclid loop; Q084 total signed in lambda,L	TEST/static candidate
+rank1	selector:139	hkz	2	1		TEST/static candidate
+rank1	lattice:170	lll	2	1		TEST/static candidate
+rank1	lattice:173	shortest_coeff	2	1		TEST/static candidate
+rank1	lattice:147-165	SVP visit nodes	2	13	Q070 node cap + one root allowance	TEST/static candidate
+rank1	lattice:142	gso_fixed	2	1		TEST/static candidate
+rank1	lattice:174	bezout	2	1		TEST/static candidate
+rank1	lattice:36	egcd	2	2	one per coordinate, including zero	TEST/static candidate
+rank1	lattice:176	kernel	2	1	1 independent rows	TEST/static candidate
+rank1	lattice:176	affine_integer	2	1	1 independent rows	TEST/static candidate
+rank1	lattice:48	bezout	2	1		TEST/static candidate
+rank1	lattice:36	egcd	2	2	one per coordinate, including zero	TEST/static candidate
+rank1	lattice:64	egcd	2	1	only nonzero weights, upper bound	TEST/static candidate
+rank1	lattice:176-178	completion/change basis	2	1	one construction; not the reference operation cap of 16	TEST/static candidate
+rank1	lattice:179	project	1	1		TEST/static candidate
+rank1	lattice:182-187	alignment rows	2	1		TEST/static candidate
+rank1	lattice:179	hkz	1	1		TEST/static candidate
+rank1	lattice:170	lll	1	1		TEST/static candidate
+rank1	selector:143	kernel	5	1	3 independent rows	TEST/static candidate
+rank1	selector:143	affine_integer	5	1	3 independent rows	TEST/static candidate
+rank1	lattice:48	bezout	5	1		TEST/static candidate
+rank1	lattice:36	egcd	5	5	one per coordinate, including zero	TEST/static candidate
+rank1	lattice:64	egcd	5	4	only nonzero weights, upper bound	TEST/static candidate
+rank1	lattice:48	bezout	4	1		TEST/static candidate
+rank1	lattice:36	egcd	4	4	one per coordinate, including zero	TEST/static candidate
+rank1	lattice:64	egcd	4	3	only nonzero weights, upper bound	TEST/static candidate
+rank1	lattice:48	bezout	3	1		TEST/static candidate
+rank1	lattice:36	egcd	3	3	one per coordinate, including zero	TEST/static candidate
+rank1	lattice:64	egcd	3	2	only nonzero weights, upper bound	TEST/static candidate
+rank1	selector:143	reduced_plane	2	1		TEST/static candidate
+rank1	selector:116	lll	2	1		TEST/static candidate
+rank1	selector:144	centre_grid	2	1		TEST/static candidate
+rank1	selector:92-93	grid candidates	2	649	L144	TEST/static candidate
+rank1	selector:94-95	grid column visits	2	3245	L144	TEST/static candidate
+rank1	selector:146	centre_grid	2	1		TEST/static candidate
+rank1	selector:92-93	grid candidates	2	4250	L146	TEST/static candidate
+rank1	selector:94-95	grid column visits	2	21250	L146	TEST/static candidate
+rank1	selector:148	image_basis	4	1	3 normals -> rank 1	TEST/static candidate
+rank1	lattice:97	gso_fixed	3	1		TEST/static candidate
+rank1	lattice:98	project	3	4		TEST/static candidate
+rank1	lattice:109-113	elimination pivot pairs	4	6	up to 4*3/2; each has local Euclid loop; Q084 total signed in lambda,L	TEST/static candidate
+rank1	selector:149	dual	1	1		TEST/static candidate
+rank1	selector:149	time_at	1	1	3 normals	TEST/static candidate
+rank1	selector:64	gso_fixed	4	1		TEST/static candidate
+rank1	selector:65	project	4	1		TEST/static candidate
+rank1	selector:66	nearest	1	1		TEST/static candidate
+rank1	lattice:209	gso_fixed	1	1		TEST/static candidate
+rank1	selector:67	lift_projection	5	1		TEST/static candidate
+rank1	selector:195,29-35	closed_integer_check	5	1		TEST/static candidate
+rank1	loader:377,334-340	closed_integer_check	5	1		TEST/static candidate
+rank1	chain6_v8:251; supplemental m2_first:197-198; chain6_v8:141-145	closed_integer_check	5	2	certify2	TEST/static candidate
+rank1	chain6_v8:554	closed_integer_check	5	2	dimL=1..3; dimL=4 L541 only 1	TEST/static candidate
+plane-middle-prefix	selector:182-193	select	5	1		TEST/static candidate
+plane-middle-prefix	selector:193	geometric	5	1		TEST/static candidate
+plane-middle-prefix	selector:154	kernel	5	1	1 independent rows	TEST/static candidate
+plane-middle-prefix	selector:154	affine_integer	5	1	1 independent rows	TEST/static candidate
+plane-middle-prefix	lattice:48	bezout	5	1		TEST/static candidate
+plane-middle-prefix	lattice:36	egcd	5	5	one per coordinate, including zero	TEST/static candidate
+plane-middle-prefix	lattice:64	egcd	5	4	only nonzero weights, upper bound	TEST/static candidate
+plane-middle-prefix	selector:155	bezout	5	1		TEST/static candidate
+plane-middle-prefix	lattice:36	egcd	5	5	one per coordinate, including zero	TEST/static candidate
+plane-middle-prefix	selector:156	hkz	4	1		TEST/static candidate
+plane-middle-prefix	lattice:170	lll	4	1		TEST/static candidate
+plane-middle-prefix	lattice:173	shortest_coeff	4	1		TEST/static candidate
+plane-middle-prefix	lattice:147-165	SVP visit nodes	4	397	Q070 node cap + one root allowance	TEST/static candidate
+plane-middle-prefix	lattice:142	gso_fixed	4	1		TEST/static candidate
+plane-middle-prefix	lattice:174	bezout	4	1		TEST/static candidate
+plane-middle-prefix	lattice:36	egcd	4	4	one per coordinate, including zero	TEST/static candidate
+plane-middle-prefix	lattice:176	kernel	4	1	1 independent rows	TEST/static candidate
+plane-middle-prefix	lattice:176	affine_integer	4	1	1 independent rows	TEST/static candidate
+plane-middle-prefix	lattice:48	bezout	4	1		TEST/static candidate
+plane-middle-prefix	lattice:36	egcd	4	4	one per coordinate, including zero	TEST/static candidate
+plane-middle-prefix	lattice:64	egcd	4	3	only nonzero weights, upper bound	TEST/static candidate
+plane-middle-prefix	lattice:176-178	completion/change basis	4	1	one construction; not the reference operation cap of 16	TEST/static candidate
+plane-middle-prefix	lattice:179	project	1	3		TEST/static candidate
+plane-middle-prefix	lattice:182-187	alignment rows	4	3		TEST/static candidate
+plane-middle-prefix	lattice:179	hkz	3	1		TEST/static candidate
+plane-middle-prefix	lattice:170	lll	3	1		TEST/static candidate
+plane-middle-prefix	lattice:173	shortest_coeff	3	1		TEST/static candidate
+plane-middle-prefix	lattice:147-165	SVP visit nodes	3	66	Q070 node cap + one root allowance	TEST/static candidate
+plane-middle-prefix	lattice:142	gso_fixed	3	1		TEST/static candidate
+plane-middle-prefix	lattice:174	bezout	3	1		TEST/static candidate
+plane-middle-prefix	lattice:36	egcd	3	3	one per coordinate, including zero	TEST/static candidate
+plane-middle-prefix	lattice:176	kernel	3	1	1 independent rows	TEST/static candidate
+plane-middle-prefix	lattice:176	affine_integer	3	1	1 independent rows	TEST/static candidate
+plane-middle-prefix	lattice:48	bezout	3	1		TEST/static candidate
+plane-middle-prefix	lattice:36	egcd	3	3	one per coordinate, including zero	TEST/static candidate
+plane-middle-prefix	lattice:64	egcd	3	2	only nonzero weights, upper bound	TEST/static candidate
+plane-middle-prefix	lattice:176-178	completion/change basis	3	1	one construction; not the reference operation cap of 16	TEST/static candidate
+plane-middle-prefix	lattice:179	project	1	2		TEST/static candidate
+plane-middle-prefix	lattice:182-187	alignment rows	3	2		TEST/static candidate
+plane-middle-prefix	lattice:179	hkz	2	1		TEST/static candidate
+plane-middle-prefix	lattice:170	lll	2	1		TEST/static candidate
+plane-middle-prefix	lattice:173	shortest_coeff	2	1		TEST/static candidate
+plane-middle-prefix	lattice:147-165	SVP visit nodes	2	13	Q070 node cap + one root allowance	TEST/static candidate
+plane-middle-prefix	lattice:142	gso_fixed	2	1		TEST/static candidate
+plane-middle-prefix	lattice:174	bezout	2	1		TEST/static candidate
+plane-middle-prefix	lattice:36	egcd	2	2	one per coordinate, including zero	TEST/static candidate
+plane-middle-prefix	lattice:176	kernel	2	1	1 independent rows	TEST/static candidate
+plane-middle-prefix	lattice:176	affine_integer	2	1	1 independent rows	TEST/static candidate
+plane-middle-prefix	lattice:48	bezout	2	1		TEST/static candidate
+plane-middle-prefix	lattice:36	egcd	2	2	one per coordinate, including zero	TEST/static candidate
+plane-middle-prefix	lattice:64	egcd	2	1	only nonzero weights, upper bound	TEST/static candidate
+plane-middle-prefix	lattice:176-178	completion/change basis	2	1	one construction; not the reference operation cap of 16	TEST/static candidate
+plane-middle-prefix	lattice:179	project	1	1		TEST/static candidate
+plane-middle-prefix	lattice:182-187	alignment rows	2	1		TEST/static candidate
+plane-middle-prefix	lattice:179	hkz	1	1		TEST/static candidate
+plane-middle-prefix	lattice:170	lll	1	1		TEST/static candidate
+plane-middle-prefix	selector:168	affine_integer	5	1	1 independent rows	TEST/static candidate
+plane-middle-prefix	lattice:48	bezout	5	1		TEST/static candidate
+plane-middle-prefix	lattice:36	egcd	5	5	one per coordinate, including zero	TEST/static candidate
+plane-middle-prefix	lattice:64	egcd	5	4	only nonzero weights, upper bound	TEST/static candidate
+plane-middle-prefix	selector:170	image_basis	4	1	1 normals -> rank 3	TEST/static candidate
+plane-middle-prefix	lattice:97	gso_fixed	1	1		TEST/static candidate
+plane-middle-prefix	lattice:98	project	1	4		TEST/static candidate
+plane-middle-prefix	lattice:109-113	elimination pivot pairs	4	6	up to 4*3/2; each has local Euclid loop; Q084 total signed in lambda,L	TEST/static candidate
+plane-middle-prefix	selector:171	lll	3	1		TEST/static candidate
+plane-middle-prefix	selector:172	dual	3	1		TEST/static candidate
+plane-middle-prefix	selector:173	gso_fixed	3	1		TEST/static candidate
+plane-middle-prefix	selector:176	lift_projection	5	1		TEST/static candidate
+plane-middle-prefix	selector:177	reduced_plane	2	1		TEST/static candidate
+plane-middle-prefix	selector:116	lll	2	1		TEST/static candidate
+plane-middle-prefix	selector:179	plane_time HANDOFF	2	1		TEST/static candidate
+plane-low-prefix	selector:182-193	select	5	1		TEST/static candidate
+plane-low-prefix	selector:193	geometric	5	1		TEST/static candidate
+plane-low-prefix	selector:154	kernel	5	1	1 independent rows	TEST/static candidate
+plane-low-prefix	selector:154	affine_integer	5	1	1 independent rows	TEST/static candidate
+plane-low-prefix	lattice:48	bezout	5	1		TEST/static candidate
+plane-low-prefix	lattice:36	egcd	5	5	one per coordinate, including zero	TEST/static candidate
+plane-low-prefix	lattice:64	egcd	5	4	only nonzero weights, upper bound	TEST/static candidate
+plane-low-prefix	selector:155	bezout	5	1		TEST/static candidate
+plane-low-prefix	lattice:36	egcd	5	5	one per coordinate, including zero	TEST/static candidate
+plane-low-prefix	selector:156	hkz	4	1		TEST/static candidate
+plane-low-prefix	lattice:170	lll	4	1		TEST/static candidate
+plane-low-prefix	lattice:173	shortest_coeff	4	1		TEST/static candidate
+plane-low-prefix	lattice:147-165	SVP visit nodes	4	397	Q070 node cap + one root allowance	TEST/static candidate
+plane-low-prefix	lattice:142	gso_fixed	4	1		TEST/static candidate
+plane-low-prefix	lattice:174	bezout	4	1		TEST/static candidate
+plane-low-prefix	lattice:36	egcd	4	4	one per coordinate, including zero	TEST/static candidate
+plane-low-prefix	lattice:176	kernel	4	1	1 independent rows	TEST/static candidate
+plane-low-prefix	lattice:176	affine_integer	4	1	1 independent rows	TEST/static candidate
+plane-low-prefix	lattice:48	bezout	4	1		TEST/static candidate
+plane-low-prefix	lattice:36	egcd	4	4	one per coordinate, including zero	TEST/static candidate
+plane-low-prefix	lattice:64	egcd	4	3	only nonzero weights, upper bound	TEST/static candidate
+plane-low-prefix	lattice:176-178	completion/change basis	4	1	one construction; not the reference operation cap of 16	TEST/static candidate
+plane-low-prefix	lattice:179	project	1	3		TEST/static candidate
+plane-low-prefix	lattice:182-187	alignment rows	4	3		TEST/static candidate
+plane-low-prefix	lattice:179	hkz	3	1		TEST/static candidate
+plane-low-prefix	lattice:170	lll	3	1		TEST/static candidate
+plane-low-prefix	lattice:173	shortest_coeff	3	1		TEST/static candidate
+plane-low-prefix	lattice:147-165	SVP visit nodes	3	66	Q070 node cap + one root allowance	TEST/static candidate
+plane-low-prefix	lattice:142	gso_fixed	3	1		TEST/static candidate
+plane-low-prefix	lattice:174	bezout	3	1		TEST/static candidate
+plane-low-prefix	lattice:36	egcd	3	3	one per coordinate, including zero	TEST/static candidate
+plane-low-prefix	lattice:176	kernel	3	1	1 independent rows	TEST/static candidate
+plane-low-prefix	lattice:176	affine_integer	3	1	1 independent rows	TEST/static candidate
+plane-low-prefix	lattice:48	bezout	3	1		TEST/static candidate
+plane-low-prefix	lattice:36	egcd	3	3	one per coordinate, including zero	TEST/static candidate
+plane-low-prefix	lattice:64	egcd	3	2	only nonzero weights, upper bound	TEST/static candidate
+plane-low-prefix	lattice:176-178	completion/change basis	3	1	one construction; not the reference operation cap of 16	TEST/static candidate
+plane-low-prefix	lattice:179	project	1	2		TEST/static candidate
+plane-low-prefix	lattice:182-187	alignment rows	3	2		TEST/static candidate
+plane-low-prefix	lattice:179	hkz	2	1		TEST/static candidate
+plane-low-prefix	lattice:170	lll	2	1		TEST/static candidate
+plane-low-prefix	lattice:173	shortest_coeff	2	1		TEST/static candidate
+plane-low-prefix	lattice:147-165	SVP visit nodes	2	13	Q070 node cap + one root allowance	TEST/static candidate
+plane-low-prefix	lattice:142	gso_fixed	2	1		TEST/static candidate
+plane-low-prefix	lattice:174	bezout	2	1		TEST/static candidate
+plane-low-prefix	lattice:36	egcd	2	2	one per coordinate, including zero	TEST/static candidate
+plane-low-prefix	lattice:176	kernel	2	1	1 independent rows	TEST/static candidate
+plane-low-prefix	lattice:176	affine_integer	2	1	1 independent rows	TEST/static candidate
+plane-low-prefix	lattice:48	bezout	2	1		TEST/static candidate
+plane-low-prefix	lattice:36	egcd	2	2	one per coordinate, including zero	TEST/static candidate
+plane-low-prefix	lattice:64	egcd	2	1	only nonzero weights, upper bound	TEST/static candidate
+plane-low-prefix	lattice:176-178	completion/change basis	2	1	one construction; not the reference operation cap of 16	TEST/static candidate
+plane-low-prefix	lattice:179	project	1	1		TEST/static candidate
+plane-low-prefix	lattice:182-187	alignment rows	2	1		TEST/static candidate
+plane-low-prefix	lattice:179	hkz	1	1		TEST/static candidate
+plane-low-prefix	lattice:170	lll	1	1		TEST/static candidate
+plane-low-prefix	selector:162	low_relation	4	1		TEST/static candidate
+plane-low-prefix	selector:123	first_center	5	1		TEST/static candidate
+plane-low-prefix	selector:73 or 75 (optional)	centred	1	1		TEST/static candidate
+plane-low-prefix	selector:59	affine_integer	5	1	1 independent rows	TEST/static candidate
+plane-low-prefix	lattice:48	bezout	5	1		TEST/static candidate
+plane-low-prefix	lattice:36	egcd	5	5	one per coordinate, including zero	TEST/static candidate
+plane-low-prefix	lattice:64	egcd	5	4	only nonzero weights, upper bound	TEST/static candidate
+plane-low-prefix	selector:124	image_basis	4	1	1 normals -> rank 3	TEST/static candidate
+plane-low-prefix	lattice:97	gso_fixed	1	1		TEST/static candidate
+plane-low-prefix	lattice:98	project	1	4		TEST/static candidate
+plane-low-prefix	lattice:109-113	elimination pivot pairs	4	6	up to 4*3/2; each has local Euclid loop; Q084 total signed in lambda,L	TEST/static candidate
+plane-low-prefix	selector:125	hkz	3	1		TEST/static candidate
+plane-low-prefix	lattice:170	lll	3	1		TEST/static candidate
+plane-low-prefix	lattice:173	shortest_coeff	3	1		TEST/static candidate
+plane-low-prefix	lattice:147-165	SVP visit nodes	3	66	Q070 node cap + one root allowance	TEST/static candidate
+plane-low-prefix	lattice:142	gso_fixed	3	1		TEST/static candidate
+plane-low-prefix	lattice:174	bezout	3	1		TEST/static candidate
+plane-low-prefix	lattice:36	egcd	3	3	one per coordinate, including zero	TEST/static candidate
+plane-low-prefix	lattice:176	kernel	3	1	1 independent rows	TEST/static candidate
+plane-low-prefix	lattice:176	affine_integer	3	1	1 independent rows	TEST/static candidate
+plane-low-prefix	lattice:48	bezout	3	1		TEST/static candidate
+plane-low-prefix	lattice:36	egcd	3	3	one per coordinate, including zero	TEST/static candidate
+plane-low-prefix	lattice:64	egcd	3	2	only nonzero weights, upper bound	TEST/static candidate
+plane-low-prefix	lattice:176-178	completion/change basis	3	1	one construction; not the reference operation cap of 16	TEST/static candidate
+plane-low-prefix	lattice:179	project	1	2		TEST/static candidate
+plane-low-prefix	lattice:182-187	alignment rows	3	2		TEST/static candidate
+plane-low-prefix	lattice:179	hkz	2	1		TEST/static candidate
+plane-low-prefix	lattice:170	lll	2	1		TEST/static candidate
+plane-low-prefix	lattice:173	shortest_coeff	2	1		TEST/static candidate
+plane-low-prefix	lattice:147-165	SVP visit nodes	2	13	Q070 node cap + one root allowance	TEST/static candidate
+plane-low-prefix	lattice:142	gso_fixed	2	1		TEST/static candidate
+plane-low-prefix	lattice:174	bezout	2	1		TEST/static candidate
+plane-low-prefix	lattice:36	egcd	2	2	one per coordinate, including zero	TEST/static candidate
+plane-low-prefix	lattice:176	kernel	2	1	1 independent rows	TEST/static candidate
+plane-low-prefix	lattice:176	affine_integer	2	1	1 independent rows	TEST/static candidate
+plane-low-prefix	lattice:48	bezout	2	1		TEST/static candidate
+plane-low-prefix	lattice:36	egcd	2	2	one per coordinate, including zero	TEST/static candidate
+plane-low-prefix	lattice:64	egcd	2	1	only nonzero weights, upper bound	TEST/static candidate
+plane-low-prefix	lattice:176-178	completion/change basis	2	1	one construction; not the reference operation cap of 16	TEST/static candidate
+plane-low-prefix	lattice:179	project	1	1		TEST/static candidate
+plane-low-prefix	lattice:182-187	alignment rows	2	1		TEST/static candidate
+plane-low-prefix	lattice:179	hkz	1	1		TEST/static candidate
+plane-low-prefix	lattice:170	lll	1	1		TEST/static candidate
+plane-low-prefix	selector:133	kernel	5	1	2 independent rows	TEST/static candidate
+plane-low-prefix	selector:133	affine_integer	5	1	2 independent rows	TEST/static candidate
+plane-low-prefix	lattice:48	bezout	5	1		TEST/static candidate
+plane-low-prefix	lattice:36	egcd	5	5	one per coordinate, including zero	TEST/static candidate
+plane-low-prefix	lattice:64	egcd	5	4	only nonzero weights, upper bound	TEST/static candidate
+plane-low-prefix	lattice:48	bezout	4	1		TEST/static candidate
+plane-low-prefix	lattice:36	egcd	4	4	one per coordinate, including zero	TEST/static candidate
+plane-low-prefix	lattice:64	egcd	4	3	only nonzero weights, upper bound	TEST/static candidate
+plane-low-prefix	selector:134	lll	3	1		TEST/static candidate
+plane-low-prefix	selector:135	centre_grid	3	1		TEST/static candidate
+plane-low-prefix	selector:92-93	grid candidates	3	6083	L135	TEST/static candidate
+plane-low-prefix	selector:94-95	grid column visits	3	30415	L135	TEST/static candidate
+plane-low-prefix	selector:138	image_basis	4	1	2 normals -> rank 2	TEST/static candidate
+plane-low-prefix	lattice:97	gso_fixed	2	1		TEST/static candidate
+plane-low-prefix	lattice:98	project	2	4		TEST/static candidate
+plane-low-prefix	lattice:109-113	elimination pivot pairs	4	6	up to 4*3/2; each has local Euclid loop; Q084 total signed in lambda,L	TEST/static candidate
+plane-low-prefix	selector:139	hkz	2	1		TEST/static candidate
+plane-low-prefix	lattice:170	lll	2	1		TEST/static candidate
+plane-low-prefix	lattice:173	shortest_coeff	2	1		TEST/static candidate
+plane-low-prefix	lattice:147-165	SVP visit nodes	2	13	Q070 node cap + one root allowance	TEST/static candidate
+plane-low-prefix	lattice:142	gso_fixed	2	1		TEST/static candidate
+plane-low-prefix	lattice:174	bezout	2	1		TEST/static candidate
+plane-low-prefix	lattice:36	egcd	2	2	one per coordinate, including zero	TEST/static candidate
+plane-low-prefix	lattice:176	kernel	2	1	1 independent rows	TEST/static candidate
+plane-low-prefix	lattice:176	affine_integer	2	1	1 independent rows	TEST/static candidate
+plane-low-prefix	lattice:48	bezout	2	1		TEST/static candidate
+plane-low-prefix	lattice:36	egcd	2	2	one per coordinate, including zero	TEST/static candidate
+plane-low-prefix	lattice:64	egcd	2	1	only nonzero weights, upper bound	TEST/static candidate
+plane-low-prefix	lattice:176-178	completion/change basis	2	1	one construction; not the reference operation cap of 16	TEST/static candidate
+plane-low-prefix	lattice:179	project	1	1		TEST/static candidate
+plane-low-prefix	lattice:182-187	alignment rows	2	1		TEST/static candidate
+plane-low-prefix	lattice:179	hkz	1	1		TEST/static candidate
+plane-low-prefix	lattice:170	lll	1	1		TEST/static candidate
+plane-low-prefix	selector:143	kernel	5	1	3 independent rows	TEST/static candidate
+plane-low-prefix	selector:143	affine_integer	5	1	3 independent rows	TEST/static candidate
+plane-low-prefix	lattice:48	bezout	5	1		TEST/static candidate
+plane-low-prefix	lattice:36	egcd	5	5	one per coordinate, including zero	TEST/static candidate
+plane-low-prefix	lattice:64	egcd	5	4	only nonzero weights, upper bound	TEST/static candidate
+plane-low-prefix	lattice:48	bezout	4	1		TEST/static candidate
+plane-low-prefix	lattice:36	egcd	4	4	one per coordinate, including zero	TEST/static candidate
+plane-low-prefix	lattice:64	egcd	4	3	only nonzero weights, upper bound	TEST/static candidate
+plane-low-prefix	lattice:48	bezout	3	1		TEST/static candidate
+plane-low-prefix	lattice:36	egcd	3	3	one per coordinate, including zero	TEST/static candidate
+plane-low-prefix	lattice:64	egcd	3	2	only nonzero weights, upper bound	TEST/static candidate
+plane-low-prefix	selector:143	reduced_plane	2	1		TEST/static candidate
+plane-low-prefix	selector:116	lll	2	1		TEST/static candidate
+plane-low-prefix	selector:144	centre_grid	2	1		TEST/static candidate
+plane-low-prefix	selector:92-93	grid candidates	2	649	L144	TEST/static candidate
+plane-low-prefix	selector:94-95	grid column visits	2	3245	L144	TEST/static candidate
+plane-low-prefix	selector:146	centre_grid	2	1		TEST/static candidate
+plane-low-prefix	selector:92-93	grid candidates	2	4250	L146	TEST/static candidate
+plane-low-prefix	selector:94-95	grid column visits	2	21250	L146	TEST/static candidate
+plane-low-prefix	selector:150	plane_time HANDOFF	2	1		TEST/static candidate

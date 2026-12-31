@@ -1,0 +1,25 @@
+dim	rank_call	r	pivot	input_a	stored_before	factor_bits	product_bits	stored_after_and_raw_sub	search_cmp	filter_cmp	div	mul	sub	cost_per_pivot	scope
+1	1	5	1	17	17	34	51	69	6	5	5	25	25	151870120	full rank path; per-pivot row updates independent
+1	1	5	2	17	69	138	207	277	5	5	5	25	25	9545144000	full rank path; per-pivot row updates independent
+1	1	5	3	17	277	554	831	1109	4	5	5	25	25	607654879720	full rank path; per-pivot row updates independent
+1	1	5	4	17	1109	2218	3327	4437	3	5	5	25	25	38805906860560	full rank path; per-pivot row updates independent
+1	1	5	5	17	4437	8874	13311	17749	2	5	5	25	25	2480142788922680	full rank path; per-pivot row updates independent
+1	2	2	1	1391	1391	2782	4173	5565	6	5	5	10	10	31554687578560	full rank path; per-pivot row updates independent
+1	2	2	2	1391	5565	11130	16695	22261	5	5	5	10	10	2013495805522040	full rank path; per-pivot row updates independent
+2	1	4	1	77	77	154	231	309	6	5	5	20	20	10651232480	full rank path; per-pivot row updates independent
+2	1	4	2	77	309	618	927	1237	5	5	5	20	20	678094138120	full rank path; per-pivot row updates independent
+2	1	4	3	77	1237	2474	3711	4949	4	5	5	20	20	43295785488560	full rank path; per-pivot row updates independent
+2	1	4	4	77	4949	9898	14847	19797	3	5	5	20	20	2766391654133720	full rank path; per-pivot row updates independent
+2	2	2	1	1123	1123	2246	3369	4493	6	5	5	10	10	16608464470816	full rank path; per-pivot row updates independent
+2	2	2	2	1123	4493	8986	13479	17973	5	5	5	10	10	1059720391702840	full rank path; per-pivot row updates independent
+3	1	3	1	289	289	578	867	1157	6	5	5	15	15	419917749720	full rank path; per-pivot row updates independent
+3	1	3	2	289	1157	2314	3471	4629	5	5	5	15	15	26796180814800	full rank path; per-pivot row updates independent
+3	1	3	3	289	4629	9258	13887	18517	4	5	5	15	15	1711323666364280	full rank path; per-pivot row updates independent
+3	2	2	1	1062	1062	2124	3186	4249	6	5	5	10	10	14047397623440	full rank path; per-pivot row updates independent
+3	2	2	2	1062	4249	8498	12747	16997	5	5	5	10	10	896293448082760	full rank path; per-pivot row updates independent
+4	1	2	1	20	20	40	60	81	6	5	5	10	10	100668064	full rank path; per-pivot row updates independent
+4	1	2	2	20	81	162	243	325	5	5	5	10	10	6318368360	full rank path; per-pivot row updates independent
+5	1	2	1	20	20	40	60	81	6	5	5	10	10	100668064	full rank path; per-pivot row updates independent
+5	1	2	2	20	81	162	243	325	5	5	5	10	10	6318368360	full rank path; per-pivot row updates independent
+5	2	2	1	20	20	40	60	81	6	5	5	10	10	100668064	full rank path; per-pivot row updates independent
+5	2	2	2	20	81	162	243	325	5	5	5	10	10	6318368360	full rank path; per-pivot row updates independent

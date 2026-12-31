@@ -1,0 +1,16 @@
+{
+ "args": [
+  "D",
+  "xs0chain",
+  "100"
+ ],
+ "cfg": "v6",
+ "cpus": 2,
+ "python": "3.12.16",
+ "ru_maxrss_kib": 22404,
+ "ru_stime_s": 0.008,
+ "ru_utime_s": 0.372,
+ "script": "q218/test218.py",
+ "wall_s_script": 0.204,
+ "wall_s_total": 0.375
+}

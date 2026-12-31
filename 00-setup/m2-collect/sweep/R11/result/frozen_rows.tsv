@@ -1,0 +1,5 @@
+id	row	item	original_status
+S052	M2 下午 12-11	緊界・2^55 排除 · OPEN	OPEN/GAP
+S053	M2 下午 12-11	顯式 K≈2^61.1 · Q226 一致 待裁	TEST·待升	紅框
+S054	M2 下午 12-11	v6-lr7 聯合回歸 · Q218 TEST	TEST·待升
+S055	M2 下午 12-11	P7 acc・LR7 · OPEN 缺 L_d 基	OPEN/GAP

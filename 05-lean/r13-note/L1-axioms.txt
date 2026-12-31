@@ -1,0 +1,2 @@
+'PT019.L1_coprime' depends on axioms: [propext, Quot.sound]
+'PT019.L1_avoid' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,3 @@
+chain6: ZR-failure lines 22, sup-norm failure bound holds 22; worst h/bound rank4 0.0692 rank3 0.1238
+chain6b: ZR-failure lines 16, sup-norm failure bound holds 16; worst h/bound rank4 0.0385 rank3 0.2303
+chain6s: ZR-failure lines 36, sup-norm failure bound holds 36; worst h/bound rank4 0.0692 rank3 0.6667

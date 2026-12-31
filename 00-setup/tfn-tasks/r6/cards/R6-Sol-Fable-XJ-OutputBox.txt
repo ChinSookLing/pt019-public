@@ -1,0 +1,9 @@
+PT019-T5-R6-Sol / Fable / 小吉｜OutputBox（T3、T4）
+
+来源：A00 BRIDGE zip 8a47a133（A03 全新解压重编 rc=0，44 条具名结果公理仅 propext、Quot.sound）；R3 原包 96adfe25。Handoff.lean 的 close：InBudget ∧ OutputBox ∧ FailureSound ∧ CoreGoal ⇒ TFN_Final_named（已编译）。四句本身 OPEN。
+
+任务：每个非 (0,0) 输出都能还原为原始盒见证及指定读时式 (n·x_p+1)/(n·v_p)。盒见证 ⇒ Accept 已由 toAccepted 证毕。
+分工：Sol 从两个成功出口反推盒见证，先零维出口，再中心取整出口；Fable 独立审 Sol 的推导；小吉只做机械重算（五张历史列 Q288、X、Y、R、Z 的输出 → 盒见证逐项核）。
+交付：每个出口 PASS / GAP＋理由；不一致处给具体数字。状态词只用 TEST / GAP / COUNTEREXAMPLE / IDEA。
+
+终端公式（TF）OPEN · 关网（WEB OFF）· 不上墙、不改台账

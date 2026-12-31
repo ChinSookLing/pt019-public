@@ -1,0 +1,4 @@
+id	previous	new	receipt	residual
+S023	T*	T	Q185 and Q222 section 5; 42 model checks	actual pow/inverse/count/width/model binding
+S028	T*	T	Q186 original 14 rows; Q222 section 6 all mapped	14 dispositions not 14 closures; six Q217/Q221 files absent
+S029	T*	T	Q185 16/16 pins, 9/9 entries; Q222 section 5	GAP-0/3, actual implementation GAP-1; GAP-4 field clarified

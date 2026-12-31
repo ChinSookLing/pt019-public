@@ -1,0 +1,33 @@
+./PT019-R69-A00-ASYM.md: OK
+./batch.py: OK
+./bridge.py: OK
+./data/PT019-R69-A00-E.md: OK
+./data/cells.py: OK
+./data/grow17.txt: OK
+./data/hard4_1200.txt.gz: OK
+./data/hardall.txt: OK
+./data/old.out: OK
+./examples.py: OK
+./expected/batch.txt: OK
+./expected/bridge.txt: OK
+./expected/examples.txt: OK
+./expected/family.txt: OK
+./expected/family5.log: OK
+./expected/family5.txt: OK
+./expected/family7.log: OK
+./expected/family7.txt: OK
+./expected/fresh.txt: OK
+./expected/summary.txt: OK
+./expected/switch.txt: OK
+./family.py: OK
+./fresh.py: OK
+./geo.py: OK
+./grow.cpp: OK
+./replay.sh: OK
+./summary.py: OK
+./switch.py: OK
+Examples PASS
+Independent arithmetic PASS
+Summary PASS
+Bridge PASS
+R69 ASYM quick PASS

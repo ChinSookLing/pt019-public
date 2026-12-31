@@ -1,0 +1,3 @@
+N 16 h 1 Q <= 1280 all divide T; bits 1835 Q=NT strict gap (numerator) 2 analytic factor >= 323/320
+N 128 h 2 Q <= 81920 all divide T; bits 118234 Q=NT strict gap (numerator) 2 analytic factor >= 5159/5120
+Arithmetic TEST only; no enumeration over every grid.

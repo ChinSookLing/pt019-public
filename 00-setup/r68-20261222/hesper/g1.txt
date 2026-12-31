@@ -1,0 +1,12 @@
+OK checksums
+OK inputs
+OK six-row C++
+OK six-row Python
+OK strips, peaks, planes and bounds
+OK 149549, exceptions, fixed starts, P68 and reader
+PT019-GROW-A00 PASS
+
+real	0m45.705s
+user	0m43.790s
+sys	0m0.536s
+rc=0

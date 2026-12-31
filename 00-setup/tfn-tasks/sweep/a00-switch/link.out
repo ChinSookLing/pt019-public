@@ -1,0 +1,4 @@
+example (1, 3, 4, 5, 9) first (Fraction(-8, 5), Fraction(4, 5), (0, 0, 1, 0, 2), 1, -2, Fraction(4, 5)) second (Fraction(-4, 5), Fraction(2, 5), (0, 0, 0, 0, 1), 1, -2, Fraction(2, 5)) b -1 T (Fraction(25, 54), Fraction(17, 30)) path [(4, 1), (9, 2)]
+indexed tests, overlaps NOT charged separately [('checked', 83922), ('cross occurrences', 104456), ('free', 50985), ('inputs', 62), ('multi', 29078), ('printed', 1), ('single', 3859)]
+same E, geometric example only -1 2
+same E, geometric example only 0 1

@@ -1,0 +1,47 @@
+{
+ "4": {
+  "tables": 23000,
+  "lifts": 498820,
+  "lift_fail": 0,
+  "collision_fail": 0,
+  "equality": 32,
+  "maxleH": 19271,
+  "child_eq": 93170
+ },
+ "5": {
+  "tables": 14000,
+  "lifts": 386428,
+  "lift_fail": 0,
+  "collision_fail": 0,
+  "equality": 9,
+  "maxleH": 12464,
+  "child_eq": 235073
+ },
+ "6": {
+  "tables": 9242,
+  "lifts": 276656,
+  "lift_fail": 0,
+  "collision_fail": 0,
+  "equality": 0,
+  "maxleH": 8211,
+  "child_eq": 159804
+ },
+ "7": {
+  "tables": 4434,
+  "lifts": 132968,
+  "lift_fail": 0,
+  "collision_fail": 0,
+  "equality": 0,
+  "maxleH": 3944,
+  "child_eq": 69282
+ },
+ "8": {
+  "tables": 1663,
+  "lifts": 49890,
+  "lift_fail": 0,
+  "collision_fail": 0,
+  "equality": 0,
+  "maxleH": 1492,
+  "child_eq": 26057
+ }
+}

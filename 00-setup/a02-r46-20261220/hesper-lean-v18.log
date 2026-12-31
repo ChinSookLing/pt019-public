@@ -1,0 +1,42 @@
+PT019/TFN_R46_v18.lean:752:14: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+note: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+PT019/TFN_R46_v18.lean:1071:14: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+note: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+PT019/TFN_R46_v18.lean:1095:16: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+note: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+PT019/TFN_R46_v18.lean:1561:95: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+note: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+PT019/TFN_R46_v18.lean:2058:24: warning: unused variable `hN`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+PT019/TFN_R46_v18.lean:2058:62: warning: unused variable `hu0`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+PT019/TFN_R46_v18.lean:2058:76: warning: unused variable `hv0`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+PT019/TFN_R46_v18.lean:2226:72: warning: unused variable `hu`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+PT019/TFN_R46_v18.lean:2226:85: warning: unused variable `hv`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+PT019/TFN_R46_v18.lean:2286:16: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+note: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+PT019/TFN_R46_v18.lean:2479:7: warning: unused variable `F`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+PT019/TFN_R46_v18.lean:2618:20: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+note: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+PT019/TFN_R46_v18.lean:3659:68: error: unsolved goals
+x y : ℤ
+hlen : [x, y].length = 3 - 1
+hnz : ∀ x_1 ∈ [x, y], x_1 ≠ 0
+h2 : [x, y].length = 2
+hx : x ≠ 0
+hy : y ≠ 0
+hxa : 0 < x.natAbs
+hya : 0 < y.natAbs
+t : ℝ
+h0 : 0 < t
+h1 : t < 1
+ha : 1 / 3 ≤ cdist (↑x.natAbs * t)
+hb : 1 / 3 ≤ cdist (↑y.natAbs * t)
+z : ℤ
+hz : 1 / 3 ≤ cdist (↑z.natAbs * t)
+⊢ ↑|z| = ↑z.natAbs
+rc=1

@@ -1,0 +1,23 @@
+R8b/ShortCoef.lean:141:8: warning: 'simp [Finset.prod_ite_mem]' tactic does nothing
+note: this linter can be disabled with `set_option linter.unusedTactic false`
+R8b/ShortCoef.lean:141:8: warning: this tactic is never executed
+note: this linter can be disabled with `set_option linter.unreachableTactic false`
+R8b/ShortCoef.lean:166:6: warning: 'simp [List.sum_ofFn]' tactic does nothing
+note: this linter can be disabled with `set_option linter.unusedTactic false`
+R8b/ShortCoef.lean:166:6: warning: this tactic is never executed
+note: this linter can be disabled with `set_option linter.unreachableTactic false`
+R8b/ShortCoef.lean:172:6: warning: 'simp [List.sum_ofFn]' tactic does nothing
+note: this linter can be disabled with `set_option linter.unusedTactic false`
+R8b/ShortCoef.lean:172:6: warning: this tactic is never executed
+note: this linter can be disabled with `set_option linter.unreachableTactic false`
+R8b/ShortCoef.lean:515:8: warning: 'exact Finset.sum_powerset_apply_card (f := G)' tactic does nothing
+note: this linter can be disabled with `set_option linter.unusedTactic false`
+R8b/ShortCoef.lean:516:8: warning: 'exact Finset.sum_powerset_apply_card G _' tactic does nothing
+note: this linter can be disabled with `set_option linter.unusedTactic false`
+R8b/ShortCoef.lean:515:8: warning: this tactic is never executed
+note: this linter can be disabled with `set_option linter.unreachableTactic false`
+R8b/ShortCoef.lean:516:8: warning: this tactic is never executed
+note: this linter can be disabled with `set_option linter.unreachableTactic false`
+'PT019Spec.R8Short.grid_sum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PT019Spec.R8Short.coefLayer' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PT019Spec.R8Short.coefLayerT' depends on axioms: [propext, Classical.choice, Quot.sound]

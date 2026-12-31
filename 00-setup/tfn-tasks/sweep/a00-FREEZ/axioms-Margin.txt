@@ -1,0 +1,3 @@
+'Free.tilt' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Free.extend' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Free.widen' depends on axioms: [propext, Classical.choice, Quot.sound]

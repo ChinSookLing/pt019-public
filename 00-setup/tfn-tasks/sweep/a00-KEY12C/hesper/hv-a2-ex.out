@@ -1,0 +1,2 @@
+ex {'tables': 595665, 'branch_counts': {'free': 250620, 'near': 104242, 'core2': 91893, 'draw2': 6920, 'align': 121838, 'draw1': 24400, 'core3': 17512, 'repeat': 13296}, 'failures': [], 'nfail': 0}
+elapsed 13.1 s

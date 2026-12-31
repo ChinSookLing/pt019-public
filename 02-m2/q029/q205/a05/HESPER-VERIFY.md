@@ -1,0 +1,2 @@
+- DeepSeek read all 7 attachments. 127 sites: OLD 108 / EDGE 10 / RESERVE 6 / DIAG 1 (398) / LITERAL 2 (56, 141) / NEW 0. Reply-1 summary count (21/6/3/11/3/11) was wrong, self-corrected to 50/4/1 for threefcl7; final table used.
+- threefcl7 55 + d4cl7 41 = 96 sites are first-pass drafts for GPT-C S2C+ to confirm; cl7bind 31 overlaps S2B (see q199/gptc-s2b/HESPER-VERIFY.md).

@@ -1,0 +1,176 @@
+=================================================================
+PART 1 (5E-1): Single-Row Corollary vs Two-End Blocking
+=================================================================
+[Minimality check for N=3, primitive V with sum(V) <= 7]
+  V=[1, 2] (sum=3): 1->2 (3<3: False), 2->1 (3<3: False)
+  V=[1, 3] (sum=4): 1->3 (3<4: True), 3->1 (6<4: False)
+  V=[1, 4] (sum=5): 1->4 (3<5: True), 4->1 (6<5: False)
+  V=[2, 3] (sum=5): 2->3 (3<5: True), 3->2 (6<5: False)
+  V=[1, 5] (sum=6): 1->5 (3<6: True), 5->1 (9<6: False)
+  V=[1, 6] (sum=7): 1->6 (3<7: True), 6->1 (9<7: False)
+  V=[2, 5] (sum=7): 2->5 (3<7: True), 5->2 (9<7: False)
+  V=[3, 4] (sum=7): 3->4 (6<7: True), 4->3 (6<7: True)
+--- Strictly smallest P1 input: N=3, V=[3, 4], sum(V)=7, gcd(V)=1 ---
+  COMMON §1 checks: gcd=1 -> True, B > (N-1)*min(V) (4 > 6) -> False, all 1..3 divide some v -> True
+  Single-row corollary directed graph G(V) [N*g*ceil(w/((N-1)*g)) < w+u]:
+    3 -> 4: g=1, ceil(3/2)=2, LHS=6, RHS=7 (6 < 7: PASS)
+    4 -> 3: g=1, ceil(4/2)=2, LHS=6, RHS=7 (6 < 7: PASS)
+  Adjacency list: {3: [4], 4: [3]} (min out-degree = 1 >= 1)
+  2-cycles in G(V): [(3, 4)]; forced 2-cycles with max(V)=4: [(3, 4)]
+  Two-end check for w=4 on 1/3-safe component [1/9, 2/9] of V\{4}=[3]:
+    Left end  L = (3*0+1)/(3*3) = 1/9  (u=3, a=0; edge 4->3: True)
+    Right end R = (3*1-1)/(3*3) = 2/9  (v=3, b=1; edge 4->3: True)
+    1/2-safe witness in [L, R] for V\{4}: t = 1/6 (min ||x*t|| = 1/2 >= 1/2)
+    Ineq (3): v*A + u*B = w*(u*b - v*a) = 4*(3*1 - 3*0) = 12; (N-1)*(v*A+u*B) = 24 >= 24 = w*(u+v) [HOLDS]
+    Ineq (1) |3*A - 4| < 3 (A=3*ell - 4*0) satisfied by ell in []
+    Ineq (2) |3*B - 4| < 3 (B=4*1 - 3*ell) satisfied by ell in [1]
+    Common ell satisfying (1) & (2) & (3): [] [NONE EXISTS]
+      ell=0: A=  0, |3*A-4|= 4 < 3 (NO); B=  4, |3*B-4|= 8 < 3 (NO)
+      ell=1: A=  3, |3*A-4|= 5 < 3 (NO); B=  1, |3*B-4|= 1 < 3 (OK)
+      ell=2: A=  6, |3*A-4|=14 < 3 (NO); B= -2, |3*B-4|=10 < 3 (NO)
+  Two-end check for w=3 on 1/3-safe component [1/12, 1/6] of V\{3}=[4]:
+    Left end  L = (3*0+1)/(3*4) = 1/12  (u=4, a=0; edge 3->4: True)
+    Right end R = (3*1-1)/(3*4) = 1/6  (v=4, b=1; edge 3->4: True)
+    1/2-safe witness in [L, R] for V\{3}: t = 1/8 (min ||x*t|| = 1/2 >= 1/2)
+    Ineq (3): v*A + u*B = w*(u*b - v*a) = 3*(4*1 - 4*0) = 12; (N-1)*(v*A+u*B) = 24 >= 24 = w*(u+v) [HOLDS]
+    Ineq (1) |3*A - 3| < 4 (A=4*ell - 3*0) satisfied by ell in [0]
+    Ineq (2) |3*B - 3| < 4 (B=3*1 - 4*ell) satisfied by ell in []
+    Common ell satisfying (1) & (2) & (3): [] [NONE EXISTS]
+      ell=0: A=  0, |3*A-3|= 3 < 4 (OK); B=  3, |3*B-3|= 6 < 4 (NO)
+      ell=1: A=  4, |3*A-3|= 9 < 4 (NO); B= -1, |3*B-3|= 6 < 4 (NO)
+      ell=2: A=  8, |3*A-3|=21 < 4 (NO); B= -5, |3*B-3|=18 < 4 (NO)
+
+[Minimality check for N=4 COMMON §1-admissible V with sum(V) <= 11]
+  V=[1, 3, 4] (sum=8): out-degrees=[1, 1, 0]
+  V=[1, 4, 6] (sum=11): out-degrees=[2, 1, 1]
+--- Smallest COMMON §1-admissible P1 input: N=4, V=[1, 4, 6], sum(V)=11, gcd(V)=1 ---
+  COMMON §1 checks: gcd=1 -> True, B > (N-1)*min(V) (6 > 3) -> True, all 1..4 divide some v -> True
+  Single-row corollary directed graph G(V) [N*g*ceil(w/((N-1)*g)) < w+u]:
+    1 -> 4: g=1, ceil(1/3)=1, LHS=4, RHS=5 (4 < 5: PASS)
+    1 -> 6: g=1, ceil(1/3)=1, LHS=4, RHS=7 (4 < 7: PASS)
+    4 -> 1: g=1, ceil(4/3)=2, LHS=8, RHS=5 (8 < 5: FAIL)
+    4 -> 6: g=2, ceil(4/6)=1, LHS=8, RHS=10 (8 < 10: PASS)
+    6 -> 1: g=1, ceil(6/3)=2, LHS=8, RHS=7 (8 < 7: FAIL)
+    6 -> 4: g=2, ceil(6/6)=1, LHS=8, RHS=10 (8 < 10: PASS)
+  Adjacency list: {1: [4, 6], 4: [6], 6: [4]} (min out-degree = 1 >= 1)
+  2-cycles in G(V): [(4, 6)]; forced 2-cycles with max(V)=6: [(4, 6)]
+  Two-end check for w=1 on 1/4-safe component [3/8, 7/16] of V\{1}=[4, 6]:
+    Left end  L = (4*2+1)/(4*6) = 3/8  (u=6, a=2; edge 1->6: True)
+    Right end R = (4*2-1)/(4*4) = 7/16  (v=4, b=2; edge 1->4: True)
+    1/3-safe witness in [L, R] for V\{1}: t = 7/18 (min ||x*t|| = 1/3 >= 1/3)
+    Ineq (3): v*A + u*B = w*(u*b - v*a) = 1*(6*2 - 4*2) = 4; (N-1)*(v*A+u*B) = 12 >= 10 = w*(u+v) [HOLDS]
+    Ineq (1) |4*A - 1| < 6 (A=6*ell - 1*2) satisfied by ell in []
+    Ineq (2) |4*B - 1| < 4 (B=1*2 - 4*ell) satisfied by ell in []
+    Common ell satisfying (1) & (2) & (3): [] [NONE EXISTS]
+      ell=0: A= -2, |4*A-1|= 9 < 6 (NO); B=  2, |4*B-1|= 7 < 4 (NO)
+      ell=1: A=  4, |4*A-1|=15 < 6 (NO); B= -2, |4*B-1|= 9 < 4 (NO)
+      ell=2: A= 10, |4*A-1|=39 < 6 (NO); B= -6, |4*B-1|=25 < 4 (NO)
+  Two-end check for w=4 on 1/4-safe component [3/8, 11/24] of V\{4}=[1, 6]:
+    Left end  L = (4*2+1)/(4*6) = 3/8  (u=6, a=2; edge 4->6: True)
+    Right end R = (4*3-1)/(4*6) = 11/24  (v=6, b=3; edge 4->6: True)
+    1/3-safe witness in [L, R] for V\{4}: t = 7/18 (min ||x*t|| = 1/3 >= 1/3)
+    Ineq (3): v*A + u*B = w*(u*b - v*a) = 4*(6*3 - 6*2) = 24; (N-1)*(v*A+u*B) = 72 >= 48 = w*(u+v) [HOLDS]
+    Ineq (1) |4*A - 4| < 6 (A=6*ell - 4*2) satisfied by ell in []
+    Ineq (2) |4*B - 4| < 6 (B=4*3 - 6*ell) satisfied by ell in [2]
+    Common ell satisfying (1) & (2) & (3): [] [NONE EXISTS]
+      ell=0: A= -8, |4*A-4|=36 < 6 (NO); B= 12, |4*B-4|=44 < 6 (NO)
+      ell=1: A= -2, |4*A-4|=12 < 6 (NO); B=  6, |4*B-4|=20 < 6 (NO)
+      ell=2: A=  4, |4*A-4|=12 < 6 (NO); B=  0, |4*B-4|= 4 < 6 (OK)
+      ell=3: A= 10, |4*A-4|=36 < 6 (NO); B= -6, |4*B-4|=28 < 6 (NO)
+--- Bonus §1-admissible input (each end has an ell, yet ell_L != ell_R): N=4, V=[1, 4, 9], sum(V)=14, gcd(V)=1 ---
+  COMMON §1 checks: gcd=1 -> True, B > (N-1)*min(V) (9 > 3) -> True, all 1..4 divide some v -> True
+  Single-row corollary directed graph G(V) [N*g*ceil(w/((N-1)*g)) < w+u]:
+    1 -> 4: g=1, ceil(1/3)=1, LHS=4, RHS=5 (4 < 5: PASS)
+    1 -> 9: g=1, ceil(1/3)=1, LHS=4, RHS=10 (4 < 10: PASS)
+    4 -> 1: g=1, ceil(4/3)=2, LHS=8, RHS=5 (8 < 5: FAIL)
+    4 -> 9: g=1, ceil(4/3)=2, LHS=8, RHS=13 (8 < 13: PASS)
+    9 -> 1: g=1, ceil(9/3)=3, LHS=12, RHS=10 (12 < 10: FAIL)
+    9 -> 4: g=1, ceil(9/3)=3, LHS=12, RHS=13 (12 < 13: PASS)
+  Adjacency list: {1: [4, 9], 4: [9], 9: [4]} (min out-degree = 1 >= 1)
+  2-cycles in G(V): [(4, 9)]; forced 2-cycles with max(V)=9: [(4, 9)]
+  Two-end check for w=9 on 1/4-safe component [5/16, 7/16] of V\{9}=[1, 4]:
+    Left end  L = (4*1+1)/(4*4) = 5/16  (u=4, a=1; edge 9->4: True)
+    Right end R = (4*2-1)/(4*4) = 7/16  (v=4, b=2; edge 9->4: True)
+    1/3-safe witness in [L, R] for V\{9}: t = 1/3 (min ||x*t|| = 1/3 >= 1/3)
+    Ineq (3): v*A + u*B = w*(u*b - v*a) = 9*(4*2 - 4*1) = 36; (N-1)*(v*A+u*B) = 108 >= 72 = w*(u+v) [HOLDS]
+    Ineq (1) |4*A - 9| < 4 (A=4*ell - 9*1) satisfied by ell in [3]
+    Ineq (2) |4*B - 9| < 4 (B=9*2 - 4*ell) satisfied by ell in [4]
+    Common ell satisfying (1) & (2) & (3): [] [NONE EXISTS]
+      ell=1: A= -5, |4*A-9|=29 < 4 (NO); B= 14, |4*B-9|=47 < 4 (NO)
+      ell=2: A= -1, |4*A-9|=13 < 4 (NO); B= 10, |4*B-9|=31 < 4 (NO)
+      ell=3: A=  3, |4*A-9|= 3 < 4 (OK); B=  6, |4*B-9|=15 < 4 (NO)
+      ell=4: A=  7, |4*A-9|=19 < 4 (NO); B=  2, |4*B-9|= 1 < 4 (OK)
+      ell=5: A= 11, |4*A-9|=35 < 4 (NO); B= -2, |4*B-9|=17 < 4 (NO)
+
+=================================================================
+PART 2 (5D-2, k >= 2): Multi-Tangent Structure, Bound & Guardrail
+=================================================================
+--- Multi-tangent Case A/B demo (k=2, prime q=7, M>=1/4): N=4, V=[1, 2, 6] (N-1=3) ---
+  Global max M = 2/7 (>= 1/4), maximizers in (0, 1/2]: ['2/7']
+  Using t* = 2/7 (irreducible): q=7, k=2, phi(q)=6, primes(q)=[7], p>k: [7], p>k & q/p>k: []
+  Counting bound: ceil((phi(q)+2)/(2k)) + omega_{>k,disj}(q) = ceil(8/4) + 0 = 2 <= 3 [HOLDS]
+  Naive phi(q)/2 check: phi(q) = 6, 2*(N-1) = 6 -> phi(q)/2 <= N-1 is True
+    v= 1: gcd(v,q)=1, C(v;7,2) = 4 <= 2k=4
+    v= 2: gcd(v,q)=1, C(v;7,2) = 4 <= 2k=4
+    v= 6: gcd(v,q)=1, C(v;7,2) = 4 <= 2k=4
+  Sum of C(v; q, k) = 12 >= phi(q)+2 = 8
+  Unit residue table for all j in (Z/7Z)^*:
+    j= 1: min_dist=1/7, #rows_at_k=1 (rows=[2], asc=[2], desc=[]) -> Case B (sub-maximal)
+    j= 2: min_dist=2/7, #rows_at_k=2 (rows=[1, 6], asc=[1], desc=[6]) -> Case A (active peak, paired)
+    j= 3: min_dist=1/7, #rows_at_k=0 (rows=[], asc=[], desc=[]) -> Case B (sub-maximal)
+    j= 4: min_dist=1/7, #rows_at_k=0 (rows=[], asc=[], desc=[]) -> Case B (sub-maximal)
+    j= 5: min_dist=2/7, #rows_at_k=2 (rows=[1, 6], asc=[6], desc=[1]) -> Case A (active peak, paired)
+    j= 6: min_dist=1/7, #rows_at_k=1 (rows=[2], asc=[], desc=[2]) -> Case B (sub-maximal)
+--- Composite q demo with omega_{>k,disj}(q)=1 (k=2, q=9, M>=1/5): N=5, V=[1, 3, 4, 5] (N-1=4) ---
+  Global max M = 2/9 (>= 1/5), maximizers in (0, 1/2]: ['4/9']
+  Using t* = 4/9 (irreducible): q=9, k=2, phi(q)=6, primes(q)=[3], p>k: [3], p>k & q/p>k: [3]
+  Counting bound: ceil((phi(q)+2)/(2k)) + omega_{>k,disj}(q) = ceil(8/4) + 1 = 3 <= 4 [HOLDS]
+  Naive phi(q)/2 check: phi(q) = 6, 2*(N-1) = 8 -> phi(q)/2 <= N-1 is True
+    v= 1: gcd(v,q)=1, C(v;9,2) = 4 <= 2k=4
+    v= 3: gcd(v,q)=3, C(v;9,2) = 0 <= 2k=4
+    v= 4: gcd(v,q)=1, C(v;9,2) = 4 <= 2k=4
+    v= 5: gcd(v,q)=1, C(v;9,2) = 4 <= 2k=4
+  Sum of C(v; q, k) = 12 >= phi(q)+2 = 8
+  Unit residue table for all j in (Z/9Z)^*:
+    j= 1: min_dist=1/9, #rows_at_k=0 (rows=[], asc=[], desc=[]) -> Case B (sub-maximal)
+    j= 2: min_dist=1/9, #rows_at_k=1 (rows=[1], asc=[1], desc=[]) -> Case B (sub-maximal)
+    j= 4: min_dist=2/9, #rows_at_k=2 (rows=[4, 5], asc=[5], desc=[4]) -> Case A (active peak, paired)
+    j= 5: min_dist=2/9, #rows_at_k=2 (rows=[4, 5], asc=[4], desc=[5]) -> Case A (active peak, paired)
+    j= 7: min_dist=1/9, #rows_at_k=1 (rows=[1], asc=[], desc=[1]) -> Case B (sub-maximal)
+    j= 8: min_dist=1/9, #rows_at_k=0 (rows=[], asc=[], desc=[]) -> Case B (sub-maximal)
+--- Counterexample to naive phi(q)/2 <= N-1 (k=4, q=11, M>=1/4): N=4, V=[1, 3, 8] (N-1=3) ---
+  Global max M = 4/11 (>= 1/4), maximizers in (0, 1/2]: ['5/11']
+  Using t* = 5/11 (irreducible): q=11, k=4, phi(q)=10, primes(q)=[11], p>k: [11], p>k & q/p>k: []
+  Counting bound: ceil((phi(q)+2)/(2k)) + omega_{>k,disj}(q) = ceil(12/8) + 0 = 2 <= 3 [HOLDS]
+  Naive phi(q)/2 check: phi(q) = 10, 2*(N-1) = 6 -> phi(q)/2 <= N-1 is False
+    v= 1: gcd(v,q)=1, C(v;11,4) = 8 <= 2k=8
+    v= 3: gcd(v,q)=1, C(v;11,4) = 8 <= 2k=8
+    v= 8: gcd(v,q)=1, C(v;11,4) = 8 <= 2k=8
+  Sum of C(v; q, k) = 24 >= phi(q)+2 = 12
+  Unit residue table for all j in (Z/11Z)^*:
+    j= 1: min_dist=1/11, #rows_at_k=0 (rows=[], asc=[], desc=[]) -> Case B (sub-maximal)
+    j= 2: min_dist=2/11, #rows_at_k=0 (rows=[], asc=[], desc=[]) -> Case B (sub-maximal)
+    j= 3: min_dist=2/11, #rows_at_k=0 (rows=[], asc=[], desc=[]) -> Case B (sub-maximal)
+    j= 4: min_dist=1/11, #rows_at_k=1 (rows=[1], asc=[1], desc=[]) -> Case B (sub-maximal)
+    j= 5: min_dist=4/11, #rows_at_k=2 (rows=[3, 8], asc=[3], desc=[8]) -> Case A (active peak, paired)
+    j= 6: min_dist=4/11, #rows_at_k=2 (rows=[3, 8], asc=[8], desc=[3]) -> Case A (active peak, paired)
+    j= 7: min_dist=1/11, #rows_at_k=1 (rows=[1], asc=[], desc=[1]) -> Case B (sub-maximal)
+    j= 8: min_dist=2/11, #rows_at_k=0 (rows=[], asc=[], desc=[]) -> Case B (sub-maximal)
+    j= 9: min_dist=2/11, #rows_at_k=0 (rows=[], asc=[], desc=[]) -> Case B (sub-maximal)
+    j=10: min_dist=1/11, #rows_at_k=0 (rows=[], asc=[], desc=[]) -> Case B (sub-maximal)
+
+--- Systematic TEST of counting bound on small-N k>=2 examples ---
+  N=4, B<=12: k>=2 (2k<q) primitive lists = 157, bound holds = 157/157, naive phi(q)/2>N-1 cases = 83
+  N=5, B<=10: k>=2 (2k<q) primitive lists = 151, bound holds = 151/151, naive phi(q)/2>N-1 cases = 56
+
+--- Exact Finite Guardrail Search for M < 1/N (TEST, NOT universal proof) ---
+  [A] Unfiltered primitive V in [1, B_max] (no §1 assumptions):
+    N=3, B<=40: checked=  489 primitive lists, M < 1/3 found = 0
+    N=4, B<=30: checked= 3472 primitive lists, M < 1/4 found = 0
+    N=5, B<=20: checked= 4619 primitive lists, M < 1/5 found = 0
+    N=6, B<=15: checked= 2981 primitive lists, M < 1/6 found = 0
+  [B] COMMON §1-admissible primitive V (B > (N-1)*min(V), all 2..N divide some v):
+    N=6, B<=20: checked= 2102 §1-admissible lists, M < 1/6 found = 0
+    N=7, B<=18: checked= 1340 §1-admissible lists, M < 1/7 found = 0
+
+ALL EXACT INTEGER/RATIONAL ASSERTIONS PASSED.

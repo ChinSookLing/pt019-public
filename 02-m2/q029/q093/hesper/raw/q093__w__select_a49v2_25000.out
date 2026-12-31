@@ -1,0 +1,1 @@
+SELECT a49v2 n=25000 (U = F_25000 p - F_24999 q, up to 17358 bits): branch=plane-middle Z=7 D=301, closed certificate OK

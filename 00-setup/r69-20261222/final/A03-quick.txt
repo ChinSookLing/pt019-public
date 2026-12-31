@@ -1,0 +1,28 @@
+./PT019-R69-A00-FINAL.md: OK
+./chair.py: OK
+./expected/chair.txt: OK
+./expected/full.txt: OK
+./inputs/PT019-R69-A00-E.zip: OK
+./inputs/seats/SUMMARY.md: OK
+./inputs/seats/f1.txt: OK
+./inputs/seats/f2.txt: OK
+./inputs/seats/kimi-K1-K4.md: OK
+./inputs/seats/kimi.txt: OK
+./inputs/seats/qwen-S1-S4.md: OK
+./inputs/seats/qwen.txt: OK
+./replay.sh: OK
+seat logs versus A00 (excluding compiler/times) PASS
+S1/S3/S4 endpoints PASS
+S2 endpoint inequalities PASS
+R 11/24 1 1 11/16 1 1 seams 11/24 11/16 1 11/16 11/24 time 53/77 margin 3
+R 1 1 23/32 23/40 23/40 1 seams 23/40 23/40 7/16 23/40 23/40 time 43/161 margin 7
+R 67/96 1 1 1 67/72 1 seams 181/288 1 1 1 181/288 time 439/469 margin 11
+K4 PASS
+search.cpp:4:14: warning: unused parameter 'argc' [-Wunused-parameter]
+    4 | int main(int argc,char **argv){
+      |              ^
+1 warning generated.
+Cross-check PASS, 612 failures, minimum 3: 372 minimum 4: 240
+R69 preflight replay PASS
+R69 quick PASS
+R69 FINAL quick PASS

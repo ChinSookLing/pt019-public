@@ -1,0 +1,120 @@
+PT-019 · RV-KEY-17 · 非作者审稿卡 · A03 Hesper → A04 Kimi · 2026-12-27（+08）
+作者 A00 Astra。原包 PT019-KEY-17-A00.zip（外层 zip 名 PT019-KEY-17-A00-e638ac4ad4be.zip），sha256 f1f2389851e208ed4ab758eb5acb21a85f515a6eecc75918258af5c9ad164fcd。题目：KEY-17“冻结验收、具名计费程序与八人剩余”，作者自评 PARTIAL。作者声称：(i) 二至七人已接到冻结的 PT019Spec.Accept（Terminal.bridge 证冻结验收 ⇔ 绝对值表 GateB.Safe；Terminal.seven：N≤7 每个合法输入有解；Terminal.total_seven：端点读取器必回传分数）；(ii) 第一个具名取时程序 Meter.scanner（17 条指令，输出 1/(N·m)，m=min|v_i|）对全部输入有燃料上界 B(N,L)=f(N)(1+L)，f(N)=(8N+1)(N+4)，由 8 条指令的系数程序 Meter.coeff 算出（Meter.run_all、Meter.namedQ），成功范围精确（Meter.region：1/(Nm) 合格 ⇔ 每个 |v_i| mod Nm ∈ [m, Nm−m]；Meter.scoped_cost：max ≤ (N−1)·min 时停机、成本、成功一次接通），并由 (1,3) 否定此程序加此预算的全称（Meter.counter、Meter.not_global）；(iii) 整个读取器 Dispatch17.reader = 具名程序候选 → 分母 2N 的 2N 个格点 → 端点读取器 Terminal.select（枚举 (Nk+1)/(Nw)，w=|v_i|，0≤k<w），Dispatch17.sound / precise（none ⇔ 无合格有理时间）/ total（N≤7、或 max≤(N−1)min、或有 2N 格见证时必成功）；(iv) Dispatch17.remaining：TFN_Exists ⇔ 所有满足“N≥8、本原、max ≤ (N(N−1)/2)^(N−2)、GateC.enough 未过、前两段都失手”的输入仍有解；Dispatch17.survivor：八人表 (1,16,17,19,21,23,30) 满足全部条件，端点读取器在 w=16, k=7 给 57/128，取等通过。作者明说：整个读取器的成本、八人起的一般存在性仍 OPEN；端点清单恰有 Σ|v_i| 项，可随 L 指数增长。
+四轮结算（作者 §1，A03 记录）：KEY-14 固定七人（Deck.signed_seven）；KEY-15 逐行因数分配双向判准（Rows.complete_iff）；KEY-16 每个偶数 N≥6 有表封掉任一预先给定的互素清单并在 2N 格获解（Wall.all_at_once，表依清单而造）；KEY-17 读取器正确且精确，但成本与 N≥8 覆盖未证。
+A03 已做（非作者）：SHA256SUMS 186 项全过。三个冻结档 TFN_Spec_v02.lean（f975eac9…）、A00_Offer.lean（ff408d3a…）、TFN_Final.lean（c0028689…）与归档中 v1.0-r1 冻结版（标签 tfn-spec-v1.0-r1、冻结包 b4b48667…）逐字节相同。本地 `sh replay.sh` ×2（Lean 4.16.0，78 模块，404 份公理报告）正在排队执行（同机另有重放占内存），结果另行补报；以下手核不依赖它。
+A03 独立精确手核（自写 Python，精确整数；作者 terminal17.read 只当黑箱，输出一律由 A03 自写 D3 检查，允许取等）：(a) 燃料：A03 按冻结 TFN_Spec_v02.lean 的 cost/step/runAux 另写解释器（不用作者的 machine），N=2..65 共 19,200 张表（|v| 到 2^1024、带号、2^k 与 2^k−1 边界、逐行递减使最小值每行更新、全 ±1）：输出恒为 (1,N·min)，每一步费用 ≤ (N+4)(1+L)，步数 ≤ 8N+1，故燃料 ≤ B；与作者 scan() 的预算、花费、步数逐一相同；燃料少 1 即失败。实际花费最多为 B 的 13.7%。系数程序 n=0..199 输出 ((8n+1)(n+4),1)。(1,3)：花 39、预算 525，1/3 的第二行余数 0 失败，1/2 通过。八人表花 168、预算 4,680。(b) 读取器黑箱：八人全部非降序本原七元组 max≤24 共 2,000,508 张（max≤14 的 75,676 张在内）、九人 max≤14 共 200,313 张、十人 max≤12 共 165,737 张、二至十人随机带号／重复／公因数 100,000 张：零个 None、零个 D3 失败（三段都用到；八人 ≤24 中端点段 224,085 张）。(c) 存活表 (1,16,17,19,21,23,30)：57/128 逐行余数 (57,16,73,59,45,31,46)，折距 (57,16,55,59,45,31,46)，最小 16，8·16=128 取等通过；1/8 被 16 挡（16/8 为整数）；k/16 全部失败；最小合格分母是 11（3/11、5/11、6/11、8/11 都过），端点候选中共 18 个通过，读取器取第一个。可选 C++ 核算 masks17（914,602,668 组）亦在排队。
+A03 判读：Dispatch17.precise 使读取器成为完整判定程序，因此 Dispatch17.remaining 只是把 TFN_Exists 在剩余类上重述（等价改写，登记为缺口，不算进展）。Meter.not_global 只否定“scanner + coeff + 这份预算”这一对，不否定 TFN_Final_named。端点段候选数 Σ|v_i| 对 L 是指数级，所以现读取器整体不能作为结项句的具名程序 P。
+
+本卡请审：整个读取器 Dispatch17.reader 的 sound / precise / total、remaining 的量词、八人存活表 survivor，以及 not_global 的否定范围。Kimi，你在 KEY-13 指出“取等合法”是承重前提；这一轮存活表正是在取等处通过。请只用手算与推导，不要写暴力程序。
+请逐项给 TEST / GAP / COUNTEREXAMPLE，并给一句理由：
+1. 非作者席重建（rebuild by non-author seat; not scored here）：本项不计分，只请说明你若独立重写 Dispatch17.precise，哪一步最难复现。
+2. 读取器结构：reader = 先试具名程序候选 first I，再试 (k, 2N)，k=0..2N−1（k=0 被 0<a 拒绝），清单共 2N+1 项（fast_iff：前两段成功 ⇔ outputOK ∨ onGrid N (2N)）；都失手才进 Terminal.select。请核顺序与 fast_iff 的两个方向。
+3. sound：每次成功都通过冻结 Accept（test_iff 把 test 与 Accept 经 bridge 等同）。请核 test 的三个条件（0<a、a<d、每行 d ≤ N·fold(a·v, d)）与 Accept 一致，含负速度。
+4. precise：reader = none ⇔ 该输入没有合格有理时间。它依赖端点完备性（ZBridge.endpoint_iff 经 GateB.bounded_ends）：若有时间 t 通过，则某行 w=|v_i| 与某 k<w 使 (Nk+1)/(Nw) 通过。请手推这个“向左滑到某行安全弧的左端点”论证：为何滑动时其他行不会先失败、为何等号必须合法、为何 k<w 足够。
+5. total：三个充分条件（N≤7；max ≤ (N−1)·min；有 2N 格见证）。请核每一条确实只用已证定理（Terminal.seven、Meter.narrow、bridge），没有循环。
+6. remaining 的量词：left I := N≥8 ∧ Primitive |v| ∧ Cap ((half (N−1))^(N−2)) ∧ GateC.enough N |v| = false ∧ trial I = none，其中 half m=(m(m+1)+1)/2，故 half(N−1)=N(N−1)/2。remaining：TFN_Exists ⇔ ∀I, left I → goal I。请核：(i) 高度上限与 KEY-12B 的 H(N) 一致；(ii) 去本原与带号如何经 Terminal.project 接回；(iii) 既然 precise 使读取器成为完整判定，这条等价是否只是 TFN_Exists 在剩余类上的重述（A03 判：登记为缺口，不算进展）。
+7. survivor (1,16,17,19,21,23,30)：请手算 57/128 的七个余数与折距（A03：余数 (57,16,73,59,45,31,46)，折距最小 16，8·16=128 取等）；1/8 被 16 挡；所有 k/16 都被 16 挡（16·k/16 为整数）；端点读取器按行序先到 w=16，k=7。A03 另算：最小合格分母为 11（3/11 等四个）。请判：这张表只区分“前两段失手”与“无解”，是否被原文过度解读。
+8. not_global 范围：¬ NamedCost scanner coeff f power 只否定这一对程序与这份预算，凭 (1,3) 一张表。请核措辞没有被写成“不存在具名程序”。
+9. 成本与覆盖：端点段候选恰 Σ|v_i| 项（Terminal.size），每项还要逐行检查，对 L 指数级；程序中断不能读作无解。原文 §5 的下一问：能否从阻挡 2N 格的行推出某一行的端点族必留下分子，并界定要查的行与分子数。请判这一问是否可检验、是否会回到原存在性问题。
+10. 这一步是否只是原题换名？（请明确：sound/precise/total 是否是对整个读取器的真实定理；remaining 是否只是等价改写；并请判：它有没有在任何地方假设母题有解。）
+—— 原文全文，繁体照录 ——
+
+# PT-019　KEY-17　凍結驗收、具名計費程式與八人剩餘
+
+A00 Astra 給 Tuzi 及 A03 Hesper　｜　2026-12-27（+08）
+
+**本輪部分完成（PARTIAL）。** 二至七人已接到凍結的 `PT019Spec.Accept`。第一個具名取時程式已有全輸入的燃料上界和明確的成功範圍。整個讀取器的成本與八人起的一般存在性仍為 OPEN。交非作者重編及雙審，未更改正式簽核。
+
+## 1　四輪結算
+
+| 輪次 | 本輪可依賴的結果 | 使用限制 |
+|---|---|---|
+| KEY-14 | `Deck.signed_seven` 對任意六條非零整數相對速度成立 | 固定七人 |
+| KEY-15 | `Rows.complete_iff` 給出逐行因數分配雙向判準，七人雙倍數九模數的精確上限是 1,110,264 | 各模數資格須逐一證明，雙向要求 $q=p$ |
+| KEY-16 | `Wall.all_at_once` 對每個偶數 $N\ge6$，同一張表封掉任一預先給定的互素清單，並在 $2N$ 格獲解 | 表依清單而造。沒有否定按輸入另選新分母 |
+| KEY-17 | `Dispatch17.reader` 的成功與失敗均有精確意義。首個機器分支有具名費用，另有實際未覆蓋樣本 | 全讀取器尚無凍結機器的具名成本證明 |
+
+## 2　使用原凍結檔，保留量詞
+
+已與本地 v1.0-r1 凍結包逐位元組核對。三個檔案原樣收入，重放時再檢 SHA-256。
+
+| 檔案 | SHA-256 |
+|---|---|
+| `TFN_Spec_v02.lean` | `f975eac95dd52ac1f3ad844154c4ef5183aae5334b8c4ecb024268f41b828fee` |
+| `A00_Offer.lean` | `ff408d3a9e35dc15fc66a5bfdb4aa6732b0158f18747f13c255e31a504461c19` |
+| `TFN_Final.lean` | `c0028689125c6a9cfd47dfb00369bd48dca1b88b88874a64d845af832113526f` |
+
+固定參考跑者，$N\ge2$，輸入恰為 $N-1$ 個非零帶號整數。時間 $a/D$ 須 $0<a<D$，所有行都以同一對 $(a,D)$ 滿足 $N\min(r,D-r)\ge D$，其中 $r=av\bmod D$。沿用 `FrozenLink` 的 `WhyFinal.signed_line`，新增 `Terminal.bridge` 證明凍結驗收與絕對值表的 `GateB.Safe` 等價。負速度、重複及等號全部保留。
+
+`Terminal.seven` 對每個 $N\le7$ 的合法輸入給出凍結驗收的存在性。`Terminal.total_seven` 進一步保證可執行的端點讀取器會回傳具體分數。
+
+## 3　第一個具名計費分支
+
+令 $m=\min_i|v_i|$，$L=\lfloor\log_2\max_i|v_i|\rfloor+1$。具名程式（P）是 `Meter.scanner`，17 條指令。它以首行的絕對值初始化，再由尾到頭掃過整張表，維護最小絕對速度，最後輸出 $(1,Nm)$。首行重訪的一次費用已計入。
+
+具名係數程式（Q）是 `Meter.coeff`，8 條指令，只讀 $N$。它在同一台凍結機器上計算下式，取時程式不能讀取係數程式的輸出。
+
+$$
+ f(N)=(8N+1)(N+4),\qquad k(N)=1,\qquad B(N,L)=f(N)(1+L).
+$$
+
+* `Meter.go`、`halt` 逐條核對實際 `step`、`cost` 和 `runAux`。每條指令以 $(N+4)(1+L)$ 作統一上界，含載入地址和末步乘法。初始化至多 5 步，每行至多 8 步，收尾至多 4 步，合計 $5+8(N-1)+4=8N+1$。
+* `Meter.run_all` 對每個合法輸入保證上述預算足夠，並核對輸出值。`Meter.namedQ` 證明 `Coefficients coeff f power`。這裡 Q 指凍結規格的係數程式，未開新的研究任務。
+* `Meter.region` 證明此輸出合格當且僅當每個 $|v_i|\bmod Nm$ 落在 $[m,Nm-m]$。`Meter.scoped_cost` 在 $\max_i|v_i|\le(N-1)m$ 的充分範圍內，把同一程式的停機、成本與成功一次接通。
+* `Meter.counter` 及 `Meter.not_global` 核驗三人表 $(1,3)$。程式回傳 $1/3$，第二行失敗，$1/2$ 通過。這只否決這個具名程式與這份預算的全稱主張。凍結結案句允許其他程式。
+
+## 4　同一個讀取器如何接回
+
+`Dispatch17.reader` 先驗收具名程式的候選，再按序試分母 $2N$，仍未通過才進端點讀取器。前兩段清單共有 $2N+1$ 個候選，含被拒絕的零分子。`Dispatch17.fast_iff` 把它的成功等價到前面兩個已定義的分支。KEY-16 的例子由第二段吸收。
+
+端點讀取器 `Terminal.select` 依輸入行序枚舉 $(Nk+1,Nw)$，其中 $w=|v_i|$、$0\le k<w$。只接受逐行通過 D3 的同一個候選。由 `ZBridge.endpoint_iff` 經 `GateB.bounded_ends` 得到完備性。候選清單恰有 $\sum_i|v_i|$ 項，重複也計入。這是候選數，每項驗收還需逐行檢查。它可隨 $L$ 指數增長，大速度時會耗盡時間或記憶體。程式中斷不能解讀為無解。
+
+| Lean 定理 | 已核驗結論 |
+|---|---|
+| `Terminal.output`、`Terminal.box`、`Terminal.size` | 端點輸出有效，來自某一行的指定形式，清單長度精確 |
+| `Dispatch17.sound` | 整個讀取器每次成功都通過凍結驗收 |
+| `Dispatch17.precise` | 整個讀取器回傳 none 當且僅當該輸入沒有合格有理時間 |
+| `Dispatch17.total` | 二至七人、上述速度比範圍、或有 $2N$ 格見證時必回傳合格答案 |
+
+這些結論仍欠全域覆蓋。第一段的燃料上界不延伸到整個讀取器。後兩段尚未編成凍結機器的統一具名程式。
+
+## 5　不能把剩餘寫成空集
+
+`Dispatch17.remaining` 把 `TFN_Exists` 等價到所有滿足以下條件的輸入仍有解。它用來標明範圍，不把等價改寫列作存在性突破。
+
+* $N\ge8$，絕對值表本原，最高速度不超過 $\big(N(N-1)/2\big)^{N-2}$。
+* 先前 `GateC.enough` 未通過。
+* 最小速度候選與 $2N$ 格均失手。
+
+**可重放的八人表**為 $(1,16,17,19,21,23,30)$。`Dispatch17.survivor` 證明它滿足全部剩餘條件。第一段輸出 $1/8$ 被 16 擋住。第二段所有分母 16 的時間也都被 16 擋住。端點讀取器在 $w=16,k=7$ 得到 $57/128$。逐行餘數為 $(57,16,73,59,45,31,46)$，最小折距 $16/128=1/8$，取等通過。`Dispatch17.read_guard`、`accept_guard` 已核驗實際讀值及凍結判定。這張表區分了前段失手和全表無解。
+
+下一項可檢查的問題是，對這類剩餘，能否從阻擋 $2N$ 格的行推出某一行的端點族必留下分子，並直接界定要查的行與分子數。此問題尚無一般性證明。只說「必有某個端點」會回到原本的存在性問題。
+
+## 6　交接和測試
+
+本包自含前置源碼和 KEY-14 至 KEY-16 的原報告。78 個 Lean 模組，404 項公理輸出，含沿用模組。公理白名單為 propext、Classical.choice、Quot.sound。原凍結檔的兩個編譯器求值示例保留，沒有拿示例代替全稱證明。重建使用 Lean 4.16.0 與 Python 3，建議逐模組依序執行。
+
+```sh
+sh replay.sh
+python3 -B terminal17.py 1 16 17 19 21 23 30
+python3 -B audit17.py
+```
+
+Python 程式另寫指令解釋器，核對二至七人 19,530 張有序帶號輸入，以及二至 65 人共 768 張大位長取時計費測例。後者只測第一分支。八人指定表第一分支花 168 單位燃料，預算為 4,680。獨立實作與 Lean 源碼間尚無形式化程式等價證明。
+
+請 Hesper 優先核對三個原檔、`run_all` 的燃料、`not_global` 的否定範圍、`remaining` 的量詞與 `survivor` 的實際見證。未作外部檢索，未聯絡其他席位，未改牆面或台帳。
+
+### 補充交叉核算（TEST）
+
+另附可選的 C++17 核算程式。它把每一個位元解釋成一個時間，逐個外行求時間交集，與 KEY-14 把每個位元解釋成一組外行的方式不同。按非遞減次序列出所有可重複位置。單倍數共 247,371,432 組，雙倍數含第二倍數的各種折距共 667,231,236 組，合計 914,602,668 組，交集均非空。這是正規化後的有限測試數，並非互異原始輸入數，也未代替非作者審查。
+
+```sh
+g++ -O3 -std=c++17 masks17.cpp -o masks17
+./masks17 > masks17.actual
+cmp masks17.txt masks17.actual
+```
+
+需要支援 128 位元無號整數的編譯器。核心重建腳本不依賴 C++。
+
+
+终端公式（TF）OPEN · 关网（WEB OFF）· 不上墙、不改台账

@@ -1,0 +1,27 @@
+PT019-Q289-A00-GLM-V1.md: OK
+check.py: OK
+expected.txt: OK
+replay.sh: OK
+N 3 V (1, 2) all maxima and ALL contacts {'1/3': (1, 2), '2/3': (1, 2)}
+N 4 V (1, 2, 3) all maxima and ALL contacts {'1/4': (1, 3), '3/4': (1, 3)}
+N 5 V (1, 2, 3, 4) all maxima and ALL contacts {'1/5': (1, 4), '2/5': (2, 3), '3/5': (2, 3), '4/5': (1, 4)}
+N 6 V (1, 2, 3, 4, 5) all maxima and ALL contacts {'1/6': (1, 5), '5/6': (1, 5)}
+N 7 V (1, 2, 3, 4, 5, 6) all maxima and ALL contacts {'1/7': (1, 6), '2/7': (3, 4), '3/7': (2, 5), '4/7': (2, 5), '5/7': (3, 4), '6/7': (1, 6)}
+N 8 V (1, 2, 3, 4, 5, 6, 7) all maxima and ALL contacts {'1/8': (1, 7), '3/8': (3, 5), '5/8': (3, 5), '7/8': (1, 7)}
+N 9 V (1, 2, 3, 4, 5, 6, 7, 8) all maxima and ALL contacts {'1/9': (1, 8), '2/9': (4, 5), '4/9': (2, 7), '5/9': (2, 7), '7/9': (4, 5), '8/9': (1, 8)}
+N 10 V (1, 2, 3, 4, 5, 6, 7, 8, 9) all maxima and ALL contacts {'1/10': (1, 9), '3/10': (3, 7), '7/10': (3, 7), '9/10': (1, 9)}
+N 5 V (1, 3, 4, 7) all maxima and ALL contacts {'1/5': (1, 4), '2/5': (3, 7), '3/5': (3, 7), '4/5': (1, 4)}
+N 6 V (1, 3, 4, 5, 9) all maxima and ALL contacts {'1/6': (1, 5), '5/6': (1, 5)}
+N 8 V (1, 2, 3, 4, 5, 7, 12) all maxima and ALL contacts {'1/8': (1, 7), '3/8': (3, 5), '5/8': (3, 5), '7/8': (1, 7)}
+N 8 V (1, 4, 5, 6, 7, 11, 13) all maxima and ALL contacts {'1/8': (1, 7), '3/8': (5, 11, 13), '5/8': (5, 11, 13), '7/8': (1, 7)}
+ML-1 refuted, residues at 3/8 (3, 4, 7, 2, 5, 1, 7)
+N 32 V (1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24, 25, 26, 27, 28, 29, 31, 90) all maxima and ALL contacts {'1/32': (1, 31), '3/32': (11, 21), '5/32': (13, 19), '7/32': (9, 23), '9/32': (7, 25), '11/32': (3, 29), '13/32': (5, 27), '15/32': (15, 17), '17/32': (15, 17), '19/32': (5, 27), '21/32': (3, 29), '23/32': (7, 25), '25/32': (9, 23), '27/32': (13, 19), '29/32': (11, 21), '31/32': (1, 31)}
+ML-2 refuted 90 > 64
+N=9 named near example OK
+Table 3-1 column sizes OK by divisibility counts, no completeness claim
+Section 4 100 83/167
+Section 4 1000 833/1667
+Pair tests: 694 unequal + 24 equal, three evaluations agree
+High missing row peak tests 17
+One replacement with multiple of N: strict witnesses 17
+ALL OK

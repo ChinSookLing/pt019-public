@@ -1,0 +1,33 @@
+T1
+T2
+T3a
+T3c
+T3b w6 1 400
+T3b w6 2 400
+T3b stress 1 300
+T3b stress 2 300
+T3b stress 3 300
+T3b edge 1 4
+T3b edge 2 4
+T3b edge 3 4
+T3b chain 1 1
+T3b chain 2 1
+T3b chain 3 1
+T4 55 0 umn
+T4 55 0 v2
+T4 55 1 umn
+T4 55 1 v2
+T4 55 2 umn
+T4 55 2 v2
+T4 60 0 umn
+T4 60 0 v2
+T4 60 1 umn
+T4 60 1 v2
+T4 60 2 umn
+T4 60 2 v2
+T4 100 0 umn
+T4 100 0 v2
+T4 100 1 umn
+T4 100 1 v2
+T4 100 2 umn
+T4 100 2 v2

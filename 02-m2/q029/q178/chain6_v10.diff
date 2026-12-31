@@ -1,0 +1,23 @@
+--- /workspace/work/pt019/q170/run1/chain6_v9.py	2026-12-09 14:53:57.100811990 +0000
++++ chain6_v10.py	2026-12-09 16:00:34.366050419 +0000
+@@ -1,4 +1,7 @@
+-"""PT019-Q170 (Opus, A02) chain6_v9.py = Q161 chain6_v8.py (c54ee376...) with the v9 batch approved in PT019-Q169-A00 sec 2.
++"""PT019-Q178 (Hesper, A03) chain6_v10.py = Q170 chain6_v9.py (38cfa06a...) with one change (D1): the diagnostic
++reduced_relations comparison runs only under env PT019_DIAG_PW=1 (default off); result path unchanged.
++--- Q170 docstring follows ---
++PT019-Q170 (Opus, A02) chain6_v9.py = Q161 chain6_v8.py (c54ee376...) with the v9 batch approved in PT019-Q169-A00 sec 2.
+ TEST harness. Changes (no other logic changed; every change is listed in PT019-Q170-A02 sec 1 with its reason):
+  (V1) umn_r: the in-plane line order uses the exact rational key (0, 0) if s*b == 0 else (1, -(s*a)/(s*b)) (angle order on
+       [0, pi)) instead of math.atan2 on floats (Q165-A02 sec 3.6 FP-ORDER: float ties/misorder can make m parallel to a row).
+@@ -340,8 +343,9 @@
+     r = len(x)
+     if r in (3, 4):
+         R = [list(b) for b in Z.relation_basis(list(x))]; BASIS['r%d' % r] += 1
+-        P = reduced_relations(x)                               # diagnostic comparison only (Q095 basis)
+-        BASIS['pw_same_b1'] += int(P[0] == R[0] or [-c for c in P[0]] == R[0]); BASIS['pw_same_basis'] += int(P == R)
++        if os.environ.get('PT019_DIAG_PW') == '1':              # Q178 (D1): diagnostic only, off the priced path by default
++            P = reduced_relations(x)                           # diagnostic comparison only (Q095 basis)
++            BASIS['pw_same_b1'] += int(P[0] == R[0] or [-c for c in P[0]] == R[0]); BASIS['pw_same_basis'] += int(P == R)
+         return R
+     if r == 2:
+         BASIS['r2'] += 1; return [list(e) for e in M.int_kernel([list(x)], 2)]

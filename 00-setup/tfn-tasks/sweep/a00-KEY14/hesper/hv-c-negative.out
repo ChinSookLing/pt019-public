@@ -1,0 +1,6 @@
+single q=7 classes=21 positions k=1..24: every 5-multiset of outer classes keeps a common k: False  distinct sizes [21, 231, 1561, 5950]  min common bits 5  0.1s
+single q=9 classes=27 positions k=1..31: every 5-multiset of outer classes keeps a common k: False  distinct sizes [25, 325, 2591, 10736]  min common bits 5  0.1s
+single q=11 classes=33 positions k=1..38: every 5-multiset of outer classes keeps a common k: False  distinct sizes [31, 496, 4991, 33996]  min common bits 5  0.3s
+two q=3 classes=9 y=1..1: every 4-multiset keeps a common k: False  fails [(1, 4)]  min common bits 1000000000  0.0s
+two q=11 classes=33 y=1..5: every 4-multiset keeps a common k: False  fails [(2, 4), (5, 4)]  min common bits 1  0.2s
+two q=23 classes=69 y=1..11: every 4-multiset keeps a common k: False  fails [(5, 4), (9, 4)]  min common bits 1  5.1s

@@ -1,0 +1,13 @@
+TFN_Spec_v02 ok
+GridAux ok
+Run2 ok
+ShortTrig ok
+ShortAvg ok
+ShortCoef ok
+ShortForb ok
+ShortRatio ok
+ShortTwo ok
+'PT019Spec.R8Short.bridge' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PT019Spec.R8Short.two_shift' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PT019Spec.R8Short.row_c2' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PT019Spec.R8Short.thmH2' depends on axioms: [propext, Classical.choice, Quot.sound]

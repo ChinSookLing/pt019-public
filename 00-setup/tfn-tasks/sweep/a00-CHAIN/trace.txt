@@ -1,0 +1,9 @@
+Farey 5 stages 6 least [1, 2, 3, 4, 5] greatest [1, 2, 3, 4, 5] proper_prefixes 4 merged_one_pass 1 merged_walk [2, 5, 1, 2, 0]
+Reuse 5 L 60 orientations 18 depth 2 last_closed 16 strict_time 121/240 min 1/4
+Farey 9 stages 15 least [1, 2, 3, 4, 5, 6, 7, 8, 9] greatest [1, 2, 3, 4, 5, 6, 7, 8, 9] proper_prefixes 13 merged_one_pass 1 merged_walk [2, 9, 1, 4, 0]
+Reuse 9 L 2520 orientations 54 depth 6 last_closed 52 strict_time 10081/20160 min 1/8
+Farey 15 stages 37 least [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15] greatest [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15] proper_prefixes 35 merged_one_pass 1 merged_walk [2, 15, 1, 7, 0]
+Reuse 15 L 360360 orientations 142 depth 12 last_closed 140 strict_time 2522521/5045040 min 1/14
+Finite N=5 control solutions 1 simultaneous cuts 15
+N=4 L [1, 4, 3, 3, 5, 5, 5, 7, 7, 7, 9, 9, 9, 11, 11, 11, 13, 13, 12] U [12, 38, 23, 14, 20, 16, 13, 16, 14, 12, 14, 13, 12, 14, 13, 12, 14, 13, 12] linked [12, 13, 14, 4, 4, 4, 1, 1, 1, 0]
+TEST

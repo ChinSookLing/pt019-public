@@ -1,0 +1,6 @@
+RUN chain6  {'rows': 55, 'sameD': 0, 'old_scan': 0}
+RUN chain6b {'rows': 51, 'sameD': 0, 'old_scan': 0}
+RUN chain6s {'rows': 57, 'sameD': 0, 'old_scan': 0}
+RUN edge    {'rows': 144, 'sameD': 0, 'old_scan': 0}
+ALL {'rows': 307, 'distinct': 180, 'a49_ok': 307, 'old_ok': 307, 'sameD': 0, 'sameT': 0, 'old_scan': 0, 'a49D_pairsum': 0}
+Q049 log table-witness lines 19, reproduced by stand-in 19

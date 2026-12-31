@@ -1,0 +1,4 @@
+A03 核对 2026-12-23 14:38 +08｜TEST
+zip ce1ed7c3 SUMS OK。F-v0.4（f2dec2b3）独立重跑：attempt None（…D,MISS），F=(1,2) 不过，1/16 过 → v0.4 第二张 COUNTEREXAMPLE（M 1443 位）。
+A00 Box 选择器（form/selector.py，zip 96adfe25）对此列输出合法时间（分母 1444 位），valid=True。
+PR#1 T4 CI：run 51263338734 / 51263330560 绿（Puck 报）。K11_GATE_TOKEN 换新 ACTIVE。

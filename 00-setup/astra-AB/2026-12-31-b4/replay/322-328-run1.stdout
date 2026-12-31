@@ -1,0 +1,12 @@
+V8 8 36 35 0 0 0 0 0
+standard8 8 14 11 0 0 0 0 0
+AB255 8 18 16 0 0 0 0 0
+double5 5 2 1 0 0 0 0 0
+KEY78 6 38 16 0 0 0 0 0
+S215 6 38 22 0 0 0 0 0
+H1 4 20 15 0 0 0 0 0
+H2 4 92 16 0 0 0 0 0
+nine 9 100 95 30 45 72 64 0
+control8plus 8 22 22 22 22 22 22 22
+Long paths: [(1, 200, 6, Fraction(3, 2)), (5, 600, 18, Fraction(11, 2)), (20, 2100, 63, Fraction(41, 2)), (100, 10100, 303, Fraction(201, 2))]
+PASS. Original nine cases excluded. The extra-runner control retains a real cycle.

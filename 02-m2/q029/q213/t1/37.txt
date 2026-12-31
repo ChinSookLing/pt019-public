@@ -1,0 +1,26 @@
+== W large-Q natural reach kind=low Q=2^30 config=v5 seed=1 n=20
+module tmp/pt019a/02-m2/q029/q132/cl7chain_v4/dispatch7.py 8b43b6158c88bd0d599988394f62202f3aea2920b162acceb5be9c4be0b166d4
+module tmp/pt019a/02-m2/q029/q132/cl7chain_v4/plane7.py 6f9d792d68e634c9c48a4bc64dbd31316f45a1d3fef5342e4cbe4b6011034c1c
+module workspace/work/pt019/q029/q099/frozen/q058/g7.py da32a0a335ac85c0a1edcb359d5aa8f790ea88025c9e4086da124216fd2730fa
+module tmp/pt019a/02-m2/q029/q210/g2cl7_v4.py e87706427e75f15974c24b83238ec016488927589e601eea8526751cf5eceebb
+u=37cf15ee54c67f88 log2(max u)=30.36 dim 3 -> ok ZR3 | tail L=None (log2 0.00) |x|_1=None 21L=None
+u=5c2f186e7841dd6d log2(max u)=30.62 dim 1 -> ok ZR4 | tail L=None (log2 0.00) |x|_1=None 21L=None
+u=2a5faf10a5f2ddb2 log2(max u)=30.73 dim 3 -> ok ZR3 | tail L=None (log2 0.00) |x|_1=None 21L=None
+u=1fc63a7f106ce413 log2(max u)=30.79 dim 2 -> ok ZR3 | tail L=None (log2 0.00) |x|_1=None 21L=None
+u=8e73a61ef6c44f24 log2(max u)=30.76 dim 3 -> ok ZR3 | tail L=None (log2 0.00) |x|_1=None 21L=None
+u=e64110e6b3e010e0 log2(max u)=29.98 dim 3 -> ok ZR3 | tail L=None (log2 0.00) |x|_1=None 21L=None
+u=991679bb1ddb0833 log2(max u)=30.32 dim 2 -> ok ZR4 | tail L=None (log2 0.00) |x|_1=None 21L=None
+u=00340b2b2621ce6e log2(max u)=29.97 dim 3 -> ok ZR3 | tail L=None (log2 0.00) |x|_1=None 21L=None
+u=82abda1633b34341 log2(max u)=30.63 dim 3 -> ok ZR3 | tail L=None (log2 0.00) |x|_1=None 21L=None
+u=ae22720861f9c58e log2(max u)=30.05 dim 2 -> ok ZR4 | tail L=None (log2 0.00) |x|_1=None 21L=None
+u=50faff39c78be428 log2(max u)=30.02 dim 3 -> ok ZR3 | tail L=None (log2 0.00) |x|_1=None 21L=None
+u=ab3f0c0b7ddd5aec log2(max u)=30.29 dim 3 -> ok ZR3 | tail L=None (log2 0.00) |x|_1=None 21L=None
+u=0c00a74edcfd04a1 log2(max u)=30.02 dim 3 -> ok ZR3 | tail L=None (log2 0.00) |x|_1=None 21L=None
+u=22ac6d0474ffd264 log2(max u)=30.15 dim 3 -> ok ZR3 | tail L=None (log2 0.00) |x|_1=None 21L=None
+u=3d8b44560ee4020c log2(max u)=30.41 dim 1 -> ok ZR5 | tail L=None (log2 0.00) |x|_1=None 21L=None
+u=f0548810e1a0b82d log2(max u)=30.49 dim 3 -> ok ZR3 | tail L=None (log2 0.00) |x|_1=None 21L=None
+u=a2aedd6d173e0126 log2(max u)=30.87 dim 2 -> ok ZR4 | tail L=None (log2 0.00) |x|_1=None 21L=None
+u=518154dc205e7211 log2(max u)=30.72 dim 3 -> ok ZR3 | tail L=None (log2 0.00) |x|_1=None 21L=None
+u=3c0a5f69a63df6f6 log2(max u)=29.95 dim 3 -> ok ZR3 | tail L=None (log2 0.00) |x|_1=None 21L=None
+u=df41bd38b78f8ef1 log2(max u)=31.18 dim 1 -> ok ZR5 | tail L=None (log2 0.00) |x|_1=None 21L=None
+W-SUM Q=2^30 config=v5 inputs=20 tries=244 outcomes {'ok ZR3': 14, 'ok ZR4': 4, 'ok ZR5': 2} | table call reached 0

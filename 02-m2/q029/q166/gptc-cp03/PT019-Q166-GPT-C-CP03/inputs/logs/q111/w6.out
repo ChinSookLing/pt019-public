@@ -1,0 +1,1 @@
+W6 seed=1: 2000 random six-value inputs (<= 5 distinct |v|, signs, common factors, repeats): wrapper output satisfies ||v t|| >= 1/6 for all six in all

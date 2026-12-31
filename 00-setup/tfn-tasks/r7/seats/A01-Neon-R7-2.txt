@@ -1,0 +1,1 @@
+Neon R7-2 (16:51 via Tuzi): Short §5 width TEST no gap; OddRank re-derived no gap; n=21 3-relation branch passes with exact K_m, n=20 fails; 2-relation worst case Z=1/2,B=3Z attained by core (2,3,5,7) -> crude bound 2Z_i cannot reach n=20,21 (TEST); agrees Fable on Critical §1; merged one-page table (method/limits/first GAP).

@@ -1,0 +1,7 @@
+PT019-Q286 T3a｜A03 Hesper 原生 Lean 重放（2026-12-23 10:25–10:28 +08）｜TEST
+包：Sol PT019-Q286-T3a-SOL-K11-HANDOFF.zip sha256 e63eb68e…，SHA256SUMS 全过；冻结 py 5c248cb6、TFN_Spec_v02.lean f975eac9 与冻结包一致。
+环境：Lean 4.16.0 aarch64（commit 128a1e6b0a82），本机沙盒。build 26 s rc=0（frozen spec、P_F01、K11_Replay 编译通过）。
+examples：5/5，equal、integer_accept、run_trace_equal、fuel_minus_one_none 全 1；与 Sol 预期逐行一致；最大燃料 136,500。examples.tsv cfa3f87d…
+r70：50/50 同上全 1；与 Sol 预期逐行一致；最大燃料 187,539,991；墙钟 88 s。r70.tsv 591d9d17…
+未跑：N≤6 全量 120 分片（8,308,824 列）。
+状态：T3a TEST（原生 run 回执 55 张）；Matches（T3b）OPEN。最终 MISS 走 run=none 而非输出 (1,2)，留 T3b 核定。

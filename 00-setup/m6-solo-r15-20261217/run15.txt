@@ -1,0 +1,6 @@
+N11  D=15  orders 5 3 5 5 5 5 3 3 5 1   t= 20329/304920
+R14-7 57/20500480 min fold 1281280   1/363 min fold 33
+Release N16 P=1 misses; P=13  c= 4 t= 788537/10250240 steps= 4
+product family 282 certificates
+seed only 89 shift 89 max slow 97 max P bits 612 max splits 612 max W digits 230
+explicit receipts 9

@@ -1,0 +1,16 @@
+item	count	source	scope
+rank explicit Fraction constructors	642	site185	observed, not bound
+rank division results	297	site190	observed
+rank product results	774	site192	observed
+rank subtraction results	774	site191	observed
+arithmetic Fraction results	1845	190+191+192	not internal Python allocations
+explicit+arithmetic Fraction results	2487	185+190+191+192	2487 logical result slots; not Phi cost by itself
+check_u gcd	258	A204 / dom7:38	existing A station; not new site
+check_Ax gcd	107	A216 / dom7:48	existing A station
+check_Ax multiplication	642	A221 / dom7:50	existing A station
+check_Ax nontrivial additions	414	A220 / dom7:50	derived; sum starts from 0; safe 6*sumr includes zero add
+check_Ax additions incl initial zero	642	A220 / dom7:50	abstract safe count for frozen 38 calls
+rank index compare	642	A188 / dom7:25	existing A station
+rank pivot increment	107	A193 / dom7:27	existing A station
+dispatch minsafe products	264	two distinct AST sites	22*6*2; Q194 closure_primitives already 12/dispatch
+dispatch minsafe mod	264	two distinct AST sites	22*6*2

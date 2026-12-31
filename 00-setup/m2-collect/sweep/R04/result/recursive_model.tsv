@@ -1,0 +1,4 @@
+fib_n	recursion_limit	generic_recursive_gcd	pinned_v2_gcd	scope
+900	1000	PASS	1	illustrative only; original Q090 source absent
+1100	1000	RecursionError	1	illustrative only; original Q090 source absent
+2000	1000	RecursionError	1	illustrative only; original Q090 source absent

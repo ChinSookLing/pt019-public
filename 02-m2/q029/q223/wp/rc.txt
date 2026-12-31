@@ -1,0 +1,9 @@
+h1 chain6 rc=0 wall=259s
+h2 chain6 rc=0 wall=260s
+h1 chain6b rc=0 wall=305s
+h2 chain6b rc=0 wall=306s
+h1 chain6s rc=0 wall=267s
+h2 chain6s rc=0 wall=270s
+h1 edge rc=0 wall=318s
+h2 edge rc=0 wall=316s
+DONE

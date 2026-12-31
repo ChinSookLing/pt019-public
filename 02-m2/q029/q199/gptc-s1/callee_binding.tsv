@@ -1,0 +1,9 @@
+callee	entry_or_count	primitive_contract	width	slot_or_gap
+g7.entry/SR.fold	15 pairs, <=5 folded inputs; repeated modulo	d add 15, mod150, sub75, min75, zero75	w+1	Q173 CP04 entry_boxes 7.0a
+SR.has_relation	max partition 2+3; prefix generated at every layer	13635 each product/add/mod; <=1215 final crossmod	w+5	entry_boxes 7.0a prefixmul/add/mod, crossneg/mod; hash runtime
+g7.d_fails_all	15*9^5=885735	5 products+5 adds+1 mod+1 comparison per visit; 5 CI multiplies+1 mu add per hit	w+5; CI<=7 bits; mu <= 47 bits; THR numerator/denominator 429/398 bits	entry_boxes 7.0b; 429-bit observed cannot attribute exact internal primitive from aggregate alone
+g7.lifts	5*(9^5-1)=295240	5 products+5 adds+1 mod; accepted: 1 div, negation, subtraction, 6 products+6 adds, zero/in_V guard	partial dot w+5; h<=5; check w+8	CP02 entry_cost; CP04 lifts and integer checks; 2 visits dim4
+g7.rank full	<=295240 x 6, <=6 pivots	rslot count 28342962	beta 21845	CP02 rank_basis_cost full lift rank; 2 calls dim4
+g7.basis_rows	<=295240 trials, <=6x6; no integer modification of selected row	rslot 498 per trial	beta 21845	CP02 rank_basis_cost greedy; sorting runtime
+g7.int_kernel	R<=3 at dispatch L40; R=4 at reduce12/dispatch dim4	per row T=2*bitlen(alpha*U_prev), div<=T(m-j), updates<=div*(m+R)	alpha<=58; IE exact U,AU,q,raw	CP02 kernel_recurrence + top_heights
+chain6.solve	6xr, augmented r+1, no normalization, all rows/full columns	6(r+1) ctor; <=6r pivot cmp; <=5r div+5r(r+1) mul/sub each; r final div, denominator cmp, int conversion; 6r dot mul/add	h_j=4h_(j-1)+1; final division 2h_r; x via Cramer	Q173 CP04 rankcost solve; C3 separate replacement; no automatic merge with Q160 GJ

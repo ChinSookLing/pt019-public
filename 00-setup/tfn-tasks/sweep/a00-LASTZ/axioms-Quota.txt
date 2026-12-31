@@ -1,0 +1,5 @@
+'Last.spare_slot' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Last.ticket_sum' depends on axioms: [propext]
+'Last.quota' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Last.one_slot' depends on axioms: [propext, Quot.sound]
+'Last.max_three' depends on axioms: [propext]

@@ -1,0 +1,756 @@
+===== cl7bind.py  sha256 d0d86517118ffd5e22557ae248a949c8d522725f5de0c44d8c5f2fe727f5a822 =====
+     1	"""PT019-Q111 (Hesper, A03) cl7bind.py -- the CL7 binding used by the Q111 chain (g2cl7 / threefcl7 / d4cl7). TEST harness.
+     2	Loads cl7load v3.1 (7272416b..., file unchanged, Q109 run copy) with:
+     3	  A49-T01 = Q109 poly45-v2 package  PT019-Q109-A49-T01-selector-v0.1-poly45v2.zip  a67b381d...bff6  (poly45 a9ce1a4c...e44e)
+     4	  C45     = frozen R003a C45 evidence zip 39e22f4e...  (t7 da69f104...)
+     5	MANIFEST pins for the A49 package are re-set IN MEMORY only (as chain6_v6, Q109). Contrast runs only: env PT019_Q111_A49=v1
+     6	loads the frozen v0.1 zip (f2a09e12..., poly45 22fa8940..., recursive egcd) instead -- never used for the chain baselines.
+     7	Exports:
+     8	  a49_w6(S2, site)   -> CL7.a49_select on the W6-normalized five values (domain asserted: 5 strictly increasing positive, gcd 1)
+     9	  w6_time(vals, site)-> the W6 adapter (same text as g2.w6: |v|, dedupe, /gcd, pad with smallest missing, sort) + a49_w6,
+    10	                        t = t'/g, closed certificates re-checked on S2 (6 min >= D) and on the original vals (||t v|| >= 1/6);
+    11	                        out of domain (a zero value, or > 5 distinct |v|) raises A49Domain (fail closed, no stand-in fallback)
+    12	  c45_fallback(u)    -> CL7.c45_read(u) (wrapper pins Result type and 7 min >= D) for d4cl7.witness after the pair phase
+    13	Counters: CNT (per site, branch, padding, domain), REC (per call row)."""
+    14	import os, sys, math, hashlib, collections
+    15	from fractions import Fraction as F
+    16	sys.dont_write_bytecode = True
+    17	H = lambda p: hashlib.sha256(open(p, 'rb').read()).hexdigest()
+    18	Q109 = '/workspace/work/pt019/q109/run'
+    19	FROZ = '/workspace/work/pt019/q029/q099/frozen/q058'
+    20	CL7LOAD_SHA = '7272416bc0803fcafe5806f757817b9d84b4513d3858443b2739d9b4261ef4b0'
+    21	V2_ZIP = 'a67b381d087f3cf3ea6fbede520390f6fdd0c45fff6e956de06cd4507ab7bff6'
+    22	V2_POLY45 = 'a9ce1a4c46adc9ac8a968fee28c8d4385eb313295dcc01eb093284d12a53e44e'
+    23	V1_ZIP = 'f2a09e1251c71b2bb25f7f564521f0a5236eb08dd3c2d3a0cc2e2b8c5997a54a'
+    24	V1_POLY45 = '22fa89404ad921f103ef947bcfbf586f674f4f29315d3fa41eb7f74a73f946b0'
+    25	C45_ZIP = '39e22f4e8f46d6a2186b6a61e9745329a42e88521cd8cbb783fc54d0dfa1bfdd'
+    26	C45_T7 = 'da69f1048267c0ef599d2507e74465b9a84372d579a20ad78b9e2974dbc28f46'
+    27	SEL_SHA = '43310791ed25a12304fa9135481105dcfad1b810e4a62df74a607db32b5d27ad'
+    28	VAR = os.environ.get('PT019_Q111_A49', 'v2'); assert VAR in ('v1', 'v2')
+    29	sys.path.insert(0, os.path.join(Q109, 'cl7'))
+    30	import cl7load
+    31	assert H(cl7load.__file__) == CL7LOAD_SHA
+    32	RP = os.path.realpath
+    33	M = cl7load.MANIFEST
+    34	assert M['a49']['modules']['poly45'] == V1_POLY45 and M['a49']['zip_sha'] == V1_ZIP and M['c45']['zip_sha'] == C45_ZIP
+    35	M['c45']['root'] = RP(os.path.join(Q109, 'ext', 'c45', 'reader'))
+    36	M['c45']['zip'] = RP(os.path.join(Q109, 'zips', 'PT008-TF-R003a-C45-evidence-8bc9c3173b0f.zip'))
+    37	if VAR == 'v2':
+    38	    M['a49']['root'] = RP(os.path.join(Q109, 'ext', 'a49v2'))
+    39	    M['a49']['zip'] = RP(os.path.join(Q109, 'zips', 'PT019-Q109-A49-T01-selector-v0.1-poly45v2.zip'))
+    40	    M['a49']['zip_sha'] = V2_ZIP; M['a49']['modules'] = dict(M['a49']['modules'], poly45=V2_POLY45); WANT = V2_POLY45
+    41	else:
+    42	    M['a49']['root'] = RP(os.path.join(Q109, 'ext', 'a49'))
+    43	    M['a49']['zip'] = RP(os.path.join(Q109, 'zips', 'PT008-TF-R002-A49-T01-selector-v0.1-7a1392b09fb9.zip')); WANT = V1_POLY45
+    44	CL = cl7load.CL7(ns='q111' + VAR)
+    45	P45 = CL.p['a49'].mods['poly45']; SEL = CL.p['a49'].mods['selector']; T7 = CL.p['c45'].mods['t7']
+    46	assert SEL.__dict__['rule'] is P45.rule and CL.a49 is SEL and H(SEL.__file__) == SEL_SHA
+    47	assert H(P45.__file__) == WANT and H(CL.p['a49'].m['zip']) == M['a49']['zip_sha']
+    48	if VAR == 'v2': assert CL.p['a49'].src['poly45'].count(b'egcd(') == 2          # def + call in rule (iterative, no self-call)
+    49	assert CL.c45 is T7 and H(T7.__file__) == C45_T7 and H(CL.p['c45'].m['zip']) == C45_ZIP
+    50	BIND = 'Q111 CL7 BIND a49=%s poly45 %s (zip %s) | c45 t7 %s (zip %s) | cl7load %s | recursionlimit %d' % (
+    51	    VAR, H(P45.__file__), H(CL.p['a49'].m['zip']), H(T7.__file__), H(CL.p['c45'].m['zip']), H(cl7load.__file__), sys.getrecursionlimit())
+    52	sys.stderr.write(BIND + '\n')
+    53	
+    54	class A49Domain(Exception):
+    55	    """input outside the A49-T01 domain after the W6 adapter (fail closed)"""
+    56	
+    57	CNT = collections.Counter(); REC = []; MAXIN = collections.defaultdict(int)
+    58	def nrm(x):
+    59	    x = x - math.floor(x); return min(x, 1 - x)
+    60	
+    61	def a49_w6(S2, site):
+    62	    S2 = list(S2)
+    63	    if not (len(S2) == 5 and all(type(s) is int for s in S2) and S2[0] > 0 and all(S2[k] < S2[k + 1] for k in range(4))
+    64	            and math.gcd(*S2) == 1):
+    65	        CNT[site + '.domain_error'] += 1; raise A49Domain('%s: not a strictly increasing primitive positive 5-tuple: %r' % (site, S2))
+    66	    s = CL.a49_select(tuple(S2))
+    67	    CNT[site + '.calls'] += 1; CNT[site + '.branch.' + s.branch] += 1; CNT['branch.' + s.branch] += 1
+    68	    MAXIN[site] = max(MAXIN[site], S2[-1])
+    69	    REC.append((site, ','.join(map(str, S2)), s.branch, '%d/%d' % (s.time.numerator, s.time.denominator)))
+    70	    return s
+    71	
+    72	def w6_time(vals, site):
+    73	    vals = list(vals)
+    74	    if any(v == 0 for v in vals):
+    75	        CNT[site + '.out_of_domain.zero'] += 1; raise A49Domain('%s: zero value in %r' % (site, vals))
+    76	    S = sorted(set(abs(v) for v in vals))
+    77	    if len(S) > 5:
+    78	        CNT[site + '.out_of_domain.gt5'] += 1; raise A49Domain('%s: %d > 5 distinct |v| in %r' % (site, len(S), vals))
+    79	    CNT[site + '.distinct.%d' % len(S)] += 1
+    80	    g = 0
+    81	    for s in S: g = math.gcd(g, s)
+    82	    S2 = [s // g for s in S]; c = 1
+    83	    while len(S2) < 5:
+    84	        if c not in S2: S2.append(c)
+    85	        c += 1
+    86	    S2.sort()
+    87	    if len(S) < 5 or S2 != [s // g for s in S]: CNT[site + '.padded'] += 1
+    88	    if g > 1: CNT[site + '.gcd>1'] += 1
+    89	    s = a49_w6(S2, site); a, D = s.time.numerator, s.time.denominator
+    90	    assert all(6 * min(a * x % D, D - a * x % D) >= D for x in S2)             # closed certificate on S2
+    91	    t = F(a, D * g)
+    92	    assert all(nrm(t * v) >= F(1, 6) for v in vals)                             # closed 1/6 on the original values
+    93	    return t
+    94	
+    95	def c45_fallback(u):
+    96	    r = CL.c45_read(tuple(u)); CNT['c45.calls'] += 1; CNT['c45.route.' + r.route] += 1
+    97	    REC.append(('c45', ','.join(map(str, u)), r.route, '%d/%d' % (r.time.numerator, r.time.denominator)))
+    98	    return r.time.numerator, r.time.denominator
+===== d4cl7.py  sha256 91d2f18acf1fb00a98635155b594c1a1ab9343d6cb65c18a15bef57e5ca07807 =====
+     1	"""PT019-Q126 (Hesper) d4cl7.py v2 = Q111 d4cl7.py (efeb979a...) with witness = R7 (plane7.r7_read, Q129-A02 v3 6f9d792d...,
+     2	signed limited domain Q123-A00 sec. 1); the pair scan is kept only as witness_scan_reference (not called) and the C45 runtime
+     3	fallback (Q111 L25) is removed: None -> R7NoClosedTime, outside the domain -> plane7.R7DomainError (both hard fail, logged apart).
+     4	TEST harness.  --- Q111 docstring follows ---
+     5	PT019-Q111 (Hesper) d4cl7.py = Q058 d4.py (38de71e0...) with the witness D-scan (L22-26) replaced by the REAL
+     6	CL7.c45_read (cl7bind.c45_fallback); the pair phase (L16-21) is kept unchanged. TEST harness.  --- original docstring follows ---
+     7	4d on-demand finite certificate rule, TEST on keys from sample7.out (first K lines).
+     8	Per key: A (HNF rows), L = max |l_k|_1, UMN center theta = t*w (t: closed-1/6 time for the <= 5 distinct |v|, found by exhaustive
+     9	search as a stand-in for the signed six-runner selector A49-T01), rho = 1/(42 L), box condition checked exactly.
+    10	Finite domain F_A = { x primitive : 0 < (Ax)_1 < ... < (Ax)_6, |s| + |p| <= 21 L } enumerated completely; each member gets an
+    11	integer witness a/D (pair denominators first, then D = 2, 3, ...) accepted by 7*min(a u mod D, D - a u mod D) >= D.
+    12	Above the threshold: LR2-SQ readout (S91 sec 2) on random primitive x with 2 rho |x|_1 > 1, integer acceptance.
+    13	usage: d4.py sample7.out K"""
+    14	import sys, os, ast, random
+    15	from fractions import Fraction as F
+    16	from math import gcd, floor, ceil
+    17	sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+    18	sys.path.insert(1, '/workspace/work/pt019/q029/q099/frozen/q058')   # Q111: frozen Q058 modules (read-only)
+    19	import umn, cl7bind as CLB
+    20	import plane7 as P7                        # PT019-Q129-A02 plane7.py v3 (sha 6f9d792d...11034c1c)
+    21	def nrm(x):
+    22	    x = x - floor(x); return min(x, 1 - x)
+    23	def ok(u, a, D): return 0 < a < D and all(7 * min(a * v % D, D - a * v % D) >= D for v in u)
+    24	class R7NoClosedTime(RuntimeError):
+    25	    """R7 returned None on the signed domain: u = A x has no closed 1/7-safe time (R7-EX); fail closed, report."""
+    26	def witness(u, A, x):
+    27	    """7.12 = R7 (PT019-Q123-A00): family stage cached in plane7, per-x readout; no pair scan, no C45 fallback."""
+    28	    r = P7.r7_read(A, x, u)               # raises P7.R7DomainError outside the signed domain (logged apart from None)
+    29	    if r is None:
+    30	        raise R7NoClosedTime((u, A, x))
+    31	    a, D = r
+    32	    assert ok(u, a, D)                    # 7.14 closed integer acceptance, recomputed independently
+    33	    return a, D
+    34	def witness_scan_reference(u):           # Q126: the old pair loop, comparison runs only (never called by the chain); no C45 line
+    35	    for i in range(6):
+    36	        for j in range(i + 1, 6):
+    37	            D = u[i] + u[j]
+    38	            for a in range(1, D):
+    39	                if ok(u, a, D): return a, D
+    40	    return None
+    41	def sgn(x): return (x > 0) - (x < 0)
+    42	def lr2sq(theta, rho, s, p):
+    43	    L1 = abs(s) + abs(p); f0 = p * theta[0] - s * theta[1]; k = ceil(f0 - rho * L1); assert k <= f0 + rho * L1
+    44	    tau = (k - f0) / L1; th = (theta[0] + tau * sgn(p), theta[1] - tau * sgn(s))
+    45	    if s != 0:
+    46	        S = abs(s); m = 0 if S == 1 else ((-k) * pow(p % S, -1, S)) % S; t = (th[0] + m) / s
+    47	    else:
+    48	        t = th[1] / p
+    49	    return t - floor(t)
+    50	def main():
+    51	    lines = [l for l in open(sys.argv[1]) if l.startswith('u=')][:int(sys.argv[2])]
+    52	    rng = random.Random(4040)
+    53	    for ln in lines:
+    54	        Hb = ast.literal_eval(ln.split('HNF=')[1].split(' key=')[0]); A = [(Hb[0][k], Hb[1][k]) for k in range(6)]
+    55	        w, v = umn.construct(A); c, D = umn.lrc_time(v, 6); t = F(c, D); theta = (t * w[0], t * w[1])
+    56	        L = max(abs(a) + abs(b) for a, b in A); rho = F(1, 42 * L)
+    57	        assert all(rho * (abs(a) + abs(b)) <= nrm(a * theta[0] + b * theta[1]) - F(1, 7) for a, b in A)
+    58	        X = 21 * L; mem = dup = 0
+    59	        for s in range(-X, X + 1):
+    60	            for p in range(-(X - abs(s)), X - abs(s) + 1):
+    61	                if gcd(s, p) != 1: continue
+    62	                u = [a * s + b * p for a, b in A]
+    63	                if u[0] <= 0 or any(u[k] >= u[k + 1] for k in range(5)): continue
+    64	                a_, D_ = witness(u, A, (s, p)); assert ok(u, a_, D_); mem += 1
+    65	        st = 0
+    66	        while st < 500:
+    67	            s, p = rng.randint(-10 ** 6, 10 ** 6), rng.randint(-10 ** 6, 10 ** 6)
+    68	            if gcd(s, p) != 1 or 2 * rho * (abs(s) + abs(p)) <= 1: continue
+    69	            u = [abs(a * s + b * p) for a, b in A]
+    70	            if 0 in u: continue
+    71	            tt = lr2sq(theta, rho, s, p); assert ok(u, tt.numerator, tt.denominator); st += 1
+    72	        print('key HNF=%s L=%d w=%s t=%s theta=(%s,%s) rho=1/%d threshold 21L=%d : finite members=%d all witnessed; LR2-SQ above threshold 500/500' % (
+    73	            Hb, L, w, t, theta[0], theta[1], 42 * L, X, mem), flush=True)
+    74	
+    75	if __name__ == '__main__':
+    76	    main()
+===== dispatch7.py  sha256 8b43b6158c88bd0d599988394f62202f3aea2920b162acceb5be9c4be0b166d4 =====
+     1	"""PT019-Q130 (Hesper) dispatch7.py -- CL7 dispatch from u (Q116-A00 sec. 2; Q128-A00 sec. 5; routing per Q048-A00 sec. 3).
+     2	  dispatch7(u):  domain check (six speeds, positive, strictly increasing, gcd 1) -> E7 (g7.entry) -> all 15 exact not-(d)
+     3	                 (g7.d_fails_all) -> lv = g7.lifts(u), d = dim L = g7.rank(lv) -> route:
+     4	     d = 0      E0(7) (Q048-A00 sec. 3: excluded on the domain) -> raise E0Violation (never silently passed)
+     5	     d = 1,2,3  saturated kernel A = int_kernel(basis_rows(lv)) (6 x (6-d)), x = chain6.solve -> g2cl7.chain_zr (G(7)-r + CL7:
+     6	                ZR levels via g1.relation_basis5 / zrd4, C3, rank-2 end threefcl7.certify) -- same construction as g2cl7.mode_chain
+     7	     d = 4      frozen Lemma G(7) reader g7.dispatch(u) (HNF rank-2 Lambda, saturation asserted) -> threefcl7.certify (Q042 rank-2
+     8	                chain: LR2-SQ above 21L, R7 table at / below)
+     9	     d = 5      K1(7) + R12 single deletion threefcl7.reduce12(u, lv) (last basis row) -> threefcl7.certify
+    10	     other      DomainError7 (dim L <= 5 always since lifts lie in u^perp; guard only)
+    11	  Every exit: 7.14 closed integer acceptance 0 < a < D and 7 min ||a u_l / D|| * D >= D recomputed here.
+    12	  Returns dict(dim, route, how, a, D, eq) with eq = (7 * min == D) (equality exit).  TEST harness."""
+    13	import sys, os
+    14	sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+    15	import dom7 as DOM
+    16	import g2cl7 as G, threefcl7 as T, d4cl7 as D4
+    17	import g7, chain6 as C6
+    18	from dom7 import DomainError7
+    19	
+    20	class E0Violation(AssertionError):
+    21	    """dim L(u) = 0 on the CL7 domain (would contradict E0(7), Q048-A00 sec. 3)"""
+    22	
+    23	ROUTE = {1: 'G2.chain_zr', 2: 'G2.chain_zr', 3: 'G2.chain_zr', 4: 'g7.dispatch+certify', 5: 'K1+reduce12+certify'}
+    24	
+    25	def dimL(u):
+    26	    lv = g7.lifts(u); return lv, (g7.rank(list(lv)) if lv else 0)
+    27	
+    28	def minsafe(u, a, D): return min(min(a * v % D, D - a * v % D) for v in u)
+    29	
+    30	def dispatch7(u, log=None):
+    31	    if log is None: log = []
+    32	    DOM.check_u(u, 'dispatch7')
+    33	    u = list(u)
+    34	    if not g7.entry(u): raise DomainError7('dispatch7: E7 false (u not in the CL7 residual domain)')
+    35	    if not g7.d_fails_all(u): raise DomainError7('dispatch7: some (d) holds (u not in the CL7 residual domain)')
+    36	    lv, d = dimL(u)
+    37	    if d == 0:
+    38	        raise E0Violation('E0(7) violated: dim L = 0 for %s' % u)
+    39	    if d in (1, 2, 3):
+    40	        r = 6 - d; Bl = g7.basis_rows(list(lv)); K = g7.int_kernel(Bl, 6)
+    41	        A = [[K[q][i] for q in range(r)] for i in range(6)]; x = C6.solve(A, u)
+    42	        a_, D_, how = G.chain_zr(u, A, x, log)
+    43	    elif d == 4:
+    44	        dd = g7.dispatch(u); assert dd is not None
+    45	        A = [tuple(rw) for rw in dd['A']]; x = tuple(dd['x'])
+    46	        how, a_, D_, L = T.certify(u, A, x)
+    47	        log.append('dim 4: G(7) HNF A=%s x=%s -> rank 2: %s %d/%d (|x|_1=%d, 21L=%d)' % (A, x, how, a_, D_, abs(x[0]) + abs(x[1]), 21 * L))
+    48	    elif d == 5:
+    49	        A, x, key = T.reduce12(u, lv)
+    50	        how, a_, D_, L = T.certify(u, A, x)
+    51	        log.append("dim 5: K1 ok, R12 single drop (last) A'=%s x'=%s -> rank 2: %s %d/%d (|x'|_1=%d, 21L'=%d)" % (
+    52	            A, x, how, a_, D_, abs(x[0]) + abs(x[1]), 21 * L))
+    53	    else:
+    54	        raise DomainError7('dispatch7: dim L = %d outside 0..5' % d)
+    55	    assert D4.ok(u, a_, D_), ('7.14 closed acceptance failed', u, a_, D_)
+    56	    m = minsafe(u, a_, D_)
+    57	    return dict(dim=d, route=ROUTE[d], how=how, a=a_, D=D_, eq=(7 * m == D_), log=log)
+===== dom7.py  sha256 b61348c49d1e221cbb6d320a4a94e8f0df30ee6ea150834a49941170492e1936 =====
+     1	"""PT019-Q130 (Hesper) dom7.py -- CL7 domain checks used at every chain entry (dispatch7, g2cl7.chain_zr, threefcl7.reduce12,
+     2	threefcl7.certify).  Q046-A00 sec. 1 domain: N = 7 (six speeds), positive increasing order, primitive (gcd 1), true rank,
+     3	E7, all 15 exact not-(d).  E7 / not-(d) / dim L are checked once at dispatch7 (they are properties of u, not of the handler);
+     4	the handlers re-check the shape conditions they rely on.  certify does NOT require gcd(u) = 1 (edge mode feeds u = A x with
+     5	x primitive but gcd(u) possibly > 1; the signed rank-2 domain of R7 / Q123-A00 sec. 1 asks x primitive, rows nonzero, rank 2).
+     6	A violation raises DomainError7 (fail closed, logged apart from None / other exceptions).  TEST harness."""
+     7	from math import gcd
+     8	from fractions import Fraction as F
+     9	
+    10	class DomainError7(ValueError):
+    11	    """input outside the CL7 domain at a chain entry (fail closed)"""
+    12	
+    13	CNT = {}
+    14	def _c(site): CNT[site] = CNT.get(site, 0) + 1
+    15	
+    16	def _isint(v): return isinstance(v, int) and not isinstance(v, bool)
+    17	
+    18	def rank(M):
+    19	    M = [[F(x) for x in r] for r in M]; r = 0
+    20	    for c in range(len(M[0]) if M else 0):
+    21	        p = next((i for i in range(r, len(M)) if M[i][c] != 0), None)
+    22	        if p is None: continue
+    23	        M[r], M[p] = M[p], M[r]
+    24	        for i in range(len(M)):
+    25	            if i != r and M[i][c] != 0:
+    26	                f = M[i][c] / M[r][c]; M[i] = [a - f * b for a, b in zip(M[i], M[r])]
+    27	        r += 1
+    28	    return r
+    29	
+    30	def check_u(u, site, need_gcd=True):
+    31	    _c(site)
+    32	    if not isinstance(u, (list, tuple)) or len(u) != 6: raise DomainError7('%s: N = 7 needs six speeds, got %r' % (site, u))
+    33	    if not all(_isint(v) for v in u): raise DomainError7('%s: non-integer speed %r' % (site, u))
+    34	    if not all(v > 0 for v in u): raise DomainError7('%s: speeds must be nonzero (positive representative) %r' % (site, u))
+    35	    if not all(u[k] < u[k + 1] for k in range(5)): raise DomainError7('%s: speeds must be strictly increasing %r' % (site, u))
+    36	    if need_gcd:
+    37	        g = 0
+    38	        for v in u: g = gcd(g, v)
+    39	        if g != 1: raise DomainError7('%s: gcd(u) = %d != 1 %r' % (site, g, u))
+    40	
+    41	def check_Ax(u, A, x, r, site, need_gcd):
+    42	    check_u(u, site, need_gcd)
+    43	    if len(A) != 6 or any(len(row) != r for row in A) or len(x) != r:
+    44	        raise DomainError7('%s: shape A 6x%d / x %d expected' % (site, r, r))
+    45	    if not all(_isint(a) for row in A for a in row) or not all(_isint(z) for z in x): raise DomainError7('%s: non-integer A/x' % site)
+    46	    if not all(any(row) for row in A): raise DomainError7('%s: zero row in A' % site)
+    47	    g = 0
+    48	    for z in x: g = gcd(g, z)
+    49	    if g != 1: raise DomainError7('%s: x not primitive (gcd %d)' % (site, g))
+    50	    if [sum(a * z for a, z in zip(row, x)) for row in A] != list(u): raise DomainError7('%s: u != A x' % site)
+    51	    if rank(A) != r: raise DomainError7('%s: rank A != %d' % (site, r))
+===== g2cl7.py  sha256 9c0c4d1b6487846772f5df5936d14fdffd059c5df365e1183c36f42b7a0f58fe =====
+     1	"""PT019-Q130 (Hesper) g2cl7.py v3 = Q126 v2 (3bc20bcb...) with a CL7 domain check (dom7) at the chain_zr entry.
+     2	TEST harness.  --- Q111 docstring follows ---
+     3	PT019-Q111 (Hesper) g2cl7.py = Q058 g2.py (9be409f3...) with the W6 centre on the REAL CL7.a49_select
+     4	(cl7load v3.1, A49 package = Q109 poly45-v2 zip a67b381d..., poly45 a9ce1a4c...; see cl7bind.py); rank 2 via threefcl7 (W6 adapter
+     5	+ CL7.a49_select) and d4cl7 (pair phase, then CL7.c45_read). TEST harness.  --- Q058 docstring follows ---
+     6	PT019-Q058 (Opus, A02): G2 -- N = 7 ZR chain: rank 5 -> 4 -> 3 ZR levels joined to the signed rank-2 end (21L).  TEST harness.
+     7	Per level (rank r in {5,4,3}, six rows):
+     8	  centre   UMN-r(7) with deterministic Lemma W(7): w(tau) = sum tau^q e_q, tau <= 6(r-2); closed 1/6 time for the <= 5 distinct
+     9	           |l.w| through wrapper W6 (dedupe |v|, divide by gcd, pad with smallest missing positive integers to five values);
+    10	           exhaustive search stands in for A49-T01.  rho = 1/(42L).
+    11	  basis    exact LLL delta = 3/4 (r = 5: g1.relation_basis5, r = 4: zrd4 LLL), exact Lagrange (r = 3)
+    12	  ZR       chain6.zr_readout (2^(r-1) cosets, exact); output -> integer acceptance 7 min >= D and strict 7 min > D on all six speeds
+    13	  failure  frozen bounds: r=5 rho|b1|_2 <= 8 ; r=4 4 rho^2 |b1|_2^2 <= 75 ; r=3 rho|b1|_2 <= 1 ; then C3 along b1 (saturated kernel)
+    14	rank 2: threef.certify (UMN centre via A49-T01 stand-in, rho = 1/(42L), LR2-SQ if |x|_1 > 21L else d4.witness = C45 stand-in).
+    15	modes: chain SEED PER_DIM | stress SEED COUNT | edge SEED FAMILIES | w6 SEED COUNT"""
+    16	import sys, os, random, itertools, math
+    17	from fractions import Fraction as F
+    18	from math import gcd, floor
+    19	sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+    20	sys.path.insert(1, '/workspace/work/pt019/q029/q099/frozen/q058')   # Q111: frozen Q058 modules (read-only)
+    21	import g7, umn, cl7bind as CLB
+    22	import d4cl7 as d4, threefcl7 as threef   # Q111: rebound copies
+    23	import chain6 as C6, zrd4 as Z, g1 as G1
+    24	import dom7 as DOM   # Q130: domain checks
+    25	M = Z.M
+    26	dot, n2 = Z.dot, Z.n2
+    27	ROWS = 6
+    28	STATS = dict(fire={5: 0, 4: 0, 3: 0}, fail={5: 0, 4: 0, 3: 0}, worst={5: 0.0, 4: 0.0, 3: 0.0}, tau=0)
+    29	
+    30	def nrm(x):
+    31	    x = x - floor(x); return min(x, 1 - x)
+    32	
+    33	def w6(vals):
+    34	    """wrapper W6 around the six-runner selector: |v| deduped, divided by g = gcd, padded to five distinct positive integers
+    35	    (smallest missing ones); the selector (stand-in: exhaustive closed 1/6 search) returns t'; t = t'/g"""
+    36	    S = sorted(set(abs(v) for v in vals)); assert S and S[0] > 0 and len(S) <= 5
+    37	    g = 0
+    38	    for s in S: g = gcd(g, s)
+    39	    S2 = [s // g for s in S]; c = 1
+    40	    while len(S2) < 5:
+    41	        if c not in S2: S2.append(c)
+    42	        c += 1
+    43	    S2.sort()
+    44	    _s = CLB.a49_w6(S2, 'w6'); a, D = _s.time.numerator, _s.time.denominator   # Q111: real CL7.a49_select (A49-T01, poly45 v2)
+    45	    assert all(6 * min(a * s % D, D - a * s % D) >= D for s in S2)
+    46	    t = F(a, D * g)
+    47	    assert all(nrm(t * v) >= F(1, 6) for v in vals)
+    48	    return t
+    49	
+    50	def umn_r7(A):
+    51	    r = len(A[0]); rk = M.rank_exact
+    52	    i, j = next((i, j) for i, j in itertools.combinations(range(ROWS), 2) if rk([A[i], A[j]]) == 2)
+    53	    inP = [k for k in range(ROWS) if rk([A[i], A[j], A[k]]) == 2]
+    54	    def coords(l):
+    55	        for c1, c2 in itertools.combinations(range(r), 2):
+    56	            D = A[i][c1] * A[j][c2] - A[i][c2] * A[j][c1]
+    57	            if D: return (F(l[c1] * A[j][c2] - l[c2] * A[j][c1], D), F(A[i][c1] * l[c2] - A[i][c2] * l[c1], D))
+    58	    reps = []
+    59	    for k in inP:
+    60	        a, b = coords(A[k]); s = 1 if (b > 0 or (b == 0 and a > 0)) else -1
+    61	        reps.append((math.atan2(float(s * b), float(s * a)), k, s, (s * a, s * b)))
+    62	    reps.sort(); lines = []
+    63	    for ang, k, s, ab in reps:
+    64	        if not lines or lines[-1][3][0] * ab[1] - lines[-1][3][1] * ab[0] != 0: lines.append((ang, k, s, ab))
+    65	    (_, k1, s1, _), (_, k2, s2, _) = lines[0], lines[1]
+    66	    m = [s1 * A[k1][c] + s2 * A[k2][c] for c in range(r)]
+    67	    assert all(rk([m, A[k]]) == 2 for k in range(ROWS))
+    68	    E = M.int_kernel([m], r)
+    69	    for tau in range(0, ROWS * (r - 2) + 1):                         # Lemma W(7)
+    70	        w = [sum(tau ** q * E[q][c] for q in range(len(E))) for c in range(r)]
+    71	        if all(dot(A[k], w) != 0 for k in range(ROWS)): break
+    72	    else: raise AssertionError('Lemma W(7) failed')
+    73	    STATS['tau'] = max(STATS['tau'], tau)
+    74	    v = [dot(A[k], w) for k in range(ROWS)]; assert abs(v[k1]) == abs(v[k2]) and len(set(map(abs, v))) <= 5
+    75	    t = w6(v); th = [t * c for c in w]
+    76	    L = max(sum(map(abs, A[k])) for k in range(ROWS)); rho = F(1, 42 * L)
+    77	    assert all(rho * sum(map(abs, A[k])) <= nrm(dot(A[k], th)) - F(1, 7) for k in range(ROWS))
+    78	    return th, rho, L
+    79	
+    80	def rel_basis(x):
+    81	    return G1.relation_basis5(x)[0] if len(x) == 5 else Z.relation_basis(x)
+    82	
+    83	def fail_bound(r, rho, b1):
+    84	    q = n2(b1)
+    85	    if r == 5: v = rho * rho * q / 64
+    86	    elif r == 4: v = 4 * rho * rho * q / 75
+    87	    else: v = rho * rho * q
+    88	    return v <= 1, float(v) ** 0.5
+    89	
+    90	def accept_strict(u, a, D):
+    91	    return d4.ok(u, a, D) and all(7 * min(a * v % D, D - a * v % D) > D for v in u)
+    92	
+    93	def chain_zr(u, A, x, log):
+    94	    r = len(x)
+    95	    DOM.check_Ax(u, A, x, r, 'chain_zr', True)          # Q130: entry domain check
+    96	    while r >= 3:
+    97	        th0, rho, L = umn_r7(A); R = rel_basis(x)
+    98	        t, dist = C6.zr_readout(x, th0, rho, R)
+    99	        if t is not None:
+   100	            a_, D_ = t.numerator, t.denominator
+   101	            assert accept_strict(u, a_, D_)
+   102	            STATS['fire'][r] += 1
+   103	            log.append('rank %d: ZR output %d/%d (7min>D on all six)' % (r, a_, D_))
+   104	            return a_, D_, 'ZR%d' % r
+   105	        b1 = R[0]; ok, ratio = fail_bound(r, rho, b1); assert ok
+   106	        STATS['fail'][r] += 1; STATS['worst'][r] = max(STATS['worst'][r], ratio)
+   107	        g = 0
+   108	        for z in b1: g = gcd(g, z)
+   109	        assert g == 1 and dot(b1, x) == 0
+   110	        B = M.int_kernel([b1], r); Bm = [[B[q][i] for q in range(r - 1)] for i in range(r)]
+   111	        A = [[sum(A[row][i] * Bm[i][q] for i in range(r)) for q in range(r - 1)] for row in range(ROWS)]
+   112	        x = C6.solve(A, u); r -= 1
+   113	        g = 0
+   114	        for z in x: g = gcd(g, z)
+   115	        assert g == 1 and all(any(rw) for rw in A) and M.rank_exact(A) == r
+   116	        log.append('rank %d: ZR failed, C3 along b1 (|b1|_inf=%d, bound ratio %.3f)' % (r + 1, max(map(abs, b1)), ratio))
+   117	    how, a_, D_, L = threef.certify(u, [tuple(rw) for rw in A], tuple(x))
+   118	    assert d4.ok(u, a_, D_)
+   119	    log.append('rank 2: %s %d/%d (|x|_1=%d, 21L=%d)' % (how, a_, D_, abs(x[0]) + abs(x[1]), 21 * L))
+   120	    return a_, D_, how
+   121	
+   122	def mode_chain(seed, per):
+   123	    rng = random.Random(seed); out = {}
+   124	    for target in (3, 2, 1):
+   125	        r = 6 - target; got = tries = 0
+   126	        while got < per and tries < 6000:
+   127	            tries += 1
+   128	            A0 = [[rng.randint(0, 3) for _ in range(r)] for _ in range(6)]
+   129	            x0 = [rng.randint(100, 2000) for _ in range(r)]
+   130	            u = sorted(dot(rw, x0) for rw in A0)
+   131	            if u[0] <= 0 or len(set(u)) < 6 or u[-1] <= 32: continue
+   132	            g = 0
+   133	            for v in u: g = gcd(g, v)
+   134	            if g != 1 or not g7.entry(u): continue
+   135	            lv = g7.lifts(u)
+   136	            if (g7.rank(list(lv)) if lv else 0) != target or not g7.d_fails_all(u): continue
+   137	            Bl = g7.basis_rows(list(lv)); K = g7.int_kernel(Bl, 6)
+   138	            A = [[K[q][i] for q in range(r)] for i in range(6)]; x = C6.solve(A, u)
+   139	            log = []; a_, D_, how = chain_zr(u, A, x, log)
+   140	            got += 1; out[(target, how)] = out.get((target, how), 0) + 1
+   141	            print('u=%s dimL=%d | %s' % (','.join(map(str, u)), target, ' ; '.join(log)), flush=True)
+   142	    print('CHAIN7-ZR seed=%d: R7 inputs certified by (dim L, route): %s' % (seed, dict(sorted(out.items()))))
+   143	    print('ZR output by rank %s; failures by rank %s; worst failure ratio to frozen bound %s; max tau (Lemma W(7)) %d; '
+   144	          'C1 rational search 0, C2 not used' % (STATS['fire'], STATS['fail'],
+   145	          {k: round(v, 4) for k, v in STATS['worst'].items()}, STATS['tau']))
+   146	
+   147	def mode_stress(seed, count):
+   148	    rng = random.Random(seed)
+   149	    for r in (5, 4, 3):
+   150	        fire = fail = 0; worst = 0.0
+   151	        while fire + fail < count:
+   152	            A = [[rng.randint(-3, 3) for _ in range(r)] for _ in range(6)]
+   153	            if not all(any(rw) for rw in A) or M.rank_exact(A) != r: continue
+   154	            sc = 10 ** rng.randint(1, 9); x = [rng.randint(-sc, sc) for _ in range(r)]
+   155	            g = 0
+   156	            for z in x: g = gcd(g, z)
+   157	            if g != 1: continue
+   158	            u = [abs(dot(a, x)) for a in A]
+   159	            if 0 in u: continue
+   160	            th0, rho, L = umn_r7(A); R = rel_basis(x)
+   161	            t, dist = C6.zr_readout(x, th0, rho, R)
+   162	            if t is not None:
+   163	                fire += 1; assert t.numerator and accept_strict(u, t.numerator, t.denominator)
+   164	            else:
+   165	                fail += 1; ok, ratio = fail_bound(r, rho, R[0]); assert ok; worst = max(worst, ratio)
+   166	        print('STRESS7 seed=%d rank %d: %d (six-row family, primitive x up to 1e9), rho = 1/(42L): ZR output %d (all strict, '
+   167	              '7 min > D on six speeds); failed %d (frozen bound held in all; worst ratio %.4f)'
+   168	              % (seed, r, count, fire, fail, worst), flush=True)
+   169	
+   170	def mode_edge(seed, fams):
+   171	    rng = random.Random(seed); tot = {}
+   172	    done = 0
+   173	    while done < fams:
+   174	        while True:
+   175	            A = [(rng.randint(-1, 3), rng.randint(0, 3)) for _ in range(6)]
+   176	            if all(a or b for a, b in A) and len(set(A)) == 6 and M.rank_exact([list(a) for a in A]) == 2: break
+   177	        before = sum(tot.values())
+   178	        L = max(abs(a) + abs(b) for a, b in A); T = 21 * L
+   179	        for X in (T - 1, T, T + 1):
+   180	            for s in range(-X, X + 1):
+   181	                for sg in (1, -1):
+   182	                    p = sg * (X - abs(s))
+   183	                    if p == 0 and sg == -1: continue
+   184	                    if gcd(s, p) != 1: continue
+   185	                    u = [a * s + b * p for a, b in A]
+   186	                    if min(u) <= 0 or len(set(u)) < 6: continue
+   187	                    how, a_, D_, _ = threef.certify(sorted(u), sorted(A, key=lambda ab: ab[0] * s + ab[1] * p), (s, p))
+   188	                    tot[(X - T, how)] = tot.get((X - T, how), 0) + 1
+   189	        if sum(tot.values()) > before: done += 1
+   190	    for (dx, how) in tot: assert (how == 'LR2-SQ') == (dx > 0)
+   191	    print('EDGE7 seed=%d families=%d: (|x|_1 - 21L, route) counts %s; LR2-SQ only strictly above 21L, equality layer to the '
+   192	          'finite table; all accepted (7 min >= D)' % (seed, fams, dict(sorted(tot.items()))))
+   193	
+   194	def mode_w6(seed, count):
+   195	    rng = random.Random(seed); n = 0
+   196	    for _ in range(count):
+   197	        k = rng.randint(1, 5); vals = [rng.choice([-1, 1]) * rng.randint(1, 60) * rng.choice([1, 1, 2, 3, 6]) for _ in range(6)]
+   198	        vals = vals[:6]
+   199	        if len(set(abs(v) for v in vals)) > 5: vals[5] = vals[0]
+   200	        w6(vals); n += 1
+   201	    print('W6 seed=%d: %d random six-value inputs (<= 5 distinct |v|, signs, common factors, repeats): wrapper output satisfies '
+   202	          '||v t|| >= 1/6 for all six in all' % (seed, n))
+   203	
+   204	if __name__ == '__main__':
+   205	    a = sys.argv[1:]
+   206	    {'chain': mode_chain, 'stress': mode_stress, 'edge': mode_edge, 'w6': mode_w6}[a[0]](int(a[1]), int(a[2]))
+===== plane7.py  sha256 6f9d792d68e634c9c48a4bc64dbd31316f45a1d3fef5342e4cbe4b6011034c1c =====
+     1	"""PT019-Q129-A02 (Opus, A02): plane7 v3 -- R7 exact plane readout for the N = 7 rank-2 path; family stage sped up.
+     2	v3 = v2 (PT019-Q117-A02-v2, sha a6fd6d2d...4bcb) with ONE change: polygons() skips the candidates that v2 proves empty and the
+     3	clips that v2 performs as identities.  Interface, per-x stage, domain checks and every output are byte-for-byte those of v2
+     4	(same polygon table: labels, vertex lists, order; hence the same (a, D) / None / R7DomainError for every input).
+     5	Signed (limited domain) by PT019-Q123-A00 sec. 1: R7-EX PROOF; R7-COST PROOF with the comparison count 31*N6 + 33 (per-x, unchanged).
+     6	The new family-stage count below is Opus's claim in Q129 (status TEST until A00 rules).
+     7	
+     8	INTERFACE (for the CL7 binding; unchanged)
+     9	    r7_read(A, x, u=None) -> (a, D)   0 < a < D, 7*min(a*u_k mod D, D - a*u_k mod D) >= D for all six k
+    10	                          -> None     u = A x has NO closed 1/7-safe time (R7-EX); caller must fail closed (no scan, no C45)
+    11	                          raises R7DomainError if (A, x[, u]) is outside the signed domain (never mixed up with None)
+    12	
+    13	TWO STAGES (Q123-A00: the per-x bit-cost claim holds only after the family-level stage)
+    14	    1. family stage  family_prep(A)            depends on A only; builds the labelled polygons of the closed safe set;
+    15	                                                cached in _CACHE keyed by A.  v3 cost (Q129 sec. 3): per layer i one pass over
+    16	                                                the N_{i-1} polygons (<= 14 f-evaluations, <= 26 comparisons, one ceil and one
+    17	                                                floor each), then exactly N_i candidates, each <= 2 clips;  so
+    18	                                                candidates = sum_{i=1..6} N_i <= sum_i (2 S_i^2 + 4 S_i + 4) <= 12 S^2 + 24 S + 24,
+    19	                                                clips <= 2 * candidates  (v2: T = sum_i N_{i-1} c_i <= (2S^3 + 6S^2 + 12S)/3).
+    20	    2. per-x stage   read_prepared(table, x)    unchanged: one pass over the cached polygons (<= 16 h-evaluations and <= 31
+    21	                                                comparisons per polygon, <= 33 more at the hit) + one extended Euclid.
+    22	
+    23	SIGNED DOMAIN (Q123-A00 sec. 1, Q121-A04 sec. 1.2): N = 7 rank-2 path, threshold 1/7, A a 6x2 integer matrix with six nonzero
+    24	rows and rank 2 (so neither column is zero), x = (s, p) primitive, u = A x with all components nonzero.  Exact arithmetic only.
+    25	Mathematics: PT019-Q117-A02-v2 sec. 2-4; Lemmas W and I: PT019-Q129-A02 sec. 2."""
+    26	from fractions import Fraction as F
+    27	from math import gcd, ceil, floor
+    28	
+    29	TAU = F(1, 7)
+    30	_CACHE = {}
+    31	
+    32	
+    33	class R7DomainError(ValueError):
+    34	    """input outside the signed R7 domain (reported separately from a mathematical None)"""
+    35	
+    36	
+    37	def egcd(a, b):
+    38	    """iterative extended Euclid (same body as poly45 v2): returns (g, alpha, beta), g = gcd >= 0, alpha*a + beta*b = g"""
+    39	    p, q, r, s = 1, 0, 0, 1
+    40	    while b:
+    41	        d, rem = divmod(a, b); a, b, p, q, r, s = b, rem, r, s, p - d * r, q - d * s
+    42	    return (a, p, q) if a >= 0 else (-a, -p, -q)
+    43	
+    44	
+    45	def clip(poly, A, B, C):
+    46	    """Sutherland-Hodgman, keep A*t1 + B*t2 + C >= 0 (closed), exact; consecutive / wrap-around duplicates removed."""
+    47	    if not poly:
+    48	        return []
+    49	    out = []; f = [A * x + B * y + C for x, y in poly]
+    50	    for i in range(len(poly)):
+    51	        S, E, fs, fe = poly[i - 1], poly[i], f[i - 1], f[i]
+    52	        if fe >= 0:
+    53	            if fs < 0:
+    54	                c = fs / (fs - fe); out.append((S[0] + c * (E[0] - S[0]), S[1] + c * (E[1] - S[1])))
+    55	            out.append(E)
+    56	        elif fs >= 0:
+    57	            c = fs / (fs - fe); out.append((S[0] + c * (E[0] - S[0]), S[1] + c * (E[1] - S[1])))
+    58	    ded = []
+    59	    for P in out:
+    60	        if not ded or ded[-1] != P:
+    61	            ded.append(P)
+    62	    while len(ded) > 1 and ded[0] == ded[-1]:
+    63	        ded.pop()
+    64	    return ded
+    65	
+    66	
+    67	def check_family(A):
+    68	    """domain check for the family matrix: 6 integer rows, all nonzero, rank 2 (hence both columns nonzero)"""
+    69	    if len(A) != 6 or any(len(r) != 2 or not all(isinstance(v, int) for v in r) for r in A):
+    70	        raise R7DomainError('A must be six integer rows (a_k, b_k)')
+    71	    if any(a == 0 and b == 0 for a, b in A):
+    72	        raise R7DomainError('zero row in A')
+    73	    if all(A[i][0] * A[j][1] - A[i][1] * A[j][0] == 0 for i in range(6) for j in range(i + 1, 6)):
+    74	        raise R7DomainError('rank A < 2')
+    75	    # rank 2 => column 0 and column 1 are both nonzero (a zero column forces rank <= 1); asserted for the Lambda7 bound
+    76	    assert any(a for a, b in A) and any(b for a, b in A)
+    77	
+    78	
+    79	def polygons(rows, tau=TAU):
+    80	    """labelled convex polygons covering the closed safe set {theta in [0,1]^2 : ||a t1 + b t2|| >= tau for every row};
+    81	    row (a, b) has exactly |a| + |b| labels k = lo..hi (Lemma LB(tau)).
+    82	
+    83	    v3 (Q129): same polygons, same labels, same vertex lists, same order as v2 -- only the work changes.
+    84	      (W) label window: with f = a t1 + b t2 evaluated once on the vertices of P (fmin, fmax), the v2 pair of clips for label k
+    85	          is nonempty  <=>  k + tau <= fmax  and  fmin <= k + 1 - tau  (P convex; Lemma W, Q129 sec. 2), i.e.
+    86	          k in [ceil(fmin - 1 + tau), floor(fmax - tau)].  Labels outside the window are exactly the v2 empty candidates: skipped.
+    87	      (I) identity skip: if fmin >= k + tau the first clip returns P unchanged; if fmax <= k + 1 - tau the second clip returns
+    88	          its input unchanged (v2 clip on a deduplicated list with all f >= 0 is the identity, Lemma I): skipped.
+    89	    Every examined candidate therefore yields exactly one output polygon: candidates = sum_i N_i, clips <= 2 sum_i N_i."""
+    90	    res = [((), [(F(0), F(0)), (F(1), F(0)), (F(1), F(1)), (F(0), F(1))])]
+    91	    one_m = 1 - tau
+    92	    for a, b in rows:
+    93	        vals = [0, a, a + b, b]; lo, hi = min(vals), max(vals) - 1
+    94	        Fa, Fb, Fma, Fmb = F(a), F(b), F(-a), F(-b)
+    95	        nxt = []; app = nxt.append
+    96	        for lab, P in res:
+    97	            fs = [a * x + b * y for x, y in P]; fmin = min(fs); fmax = max(fs)
+    98	            k0 = max(lo, ceil(fmin - one_m)); k1 = min(hi, floor(fmax - tau))
+    99	            for k in range(k0, k1 + 1):
+   100	                Q = P if fmin >= k + tau else clip(P, Fa, Fb, -(k + tau))
+   101	                if fmax > k + one_m:
+   102	                    Q = clip(Q, Fma, Fmb, k + one_m)
+   103	                assert Q, 'Lemma W violated'                      # never fires: window labels are exactly the nonempty ones
+   104	                app((lab + (k,), Q))
+   105	        res = nxt
+   106	    return res
+   107	
+   108	
+   109	def family_prep(A):
+   110	    """FAMILY STAGE (depends on A only; cached)."""
+   111	    key = tuple(tuple(r) for r in A)
+   112	    if key not in _CACHE:
+   113	        check_family(A)
+   114	        _CACHE[key] = polygons(key)
+   115	    return _CACHE[key]
+   116	
+   117	
+   118	def read_prepared(table, x):
+   119	    """PER-x STAGE: first polygon (label order) whose h-range [m, M] contains an integer; h(theta) = s*t2 - p*t1.
+   120	    Returns the Fraction t = a/D, or None."""
+   121	    s, p = x
+   122	    g, al, be = egcd(s, p)
+   123	    for lab, P in table:
+   124	        hs = [s * th[1] - p * th[0] for th in P]
+   125	        m = min(hs); M = max(hs); j = ceil(m)
+   126	        if j <= M:
+   127	            Xm = P[hs.index(m)]; Xp = P[hs.index(M)]
+   128	            if m < M:
+   129	                c = (j - m) / (M - m); th = (Xm[0] + c * (Xp[0] - Xm[0]), Xm[1] + c * (Xp[1] - Xm[1]))
+   130	            else:
+   131	                th = Xm
+   132	            return (al * th[0] + be * th[1]) % 1
+   133	    return None
+   134	
+   135	
+   136	def r7_read(A, x, u=None):
+   137	    """CL7 interface.  (a, D) on success, None if u = A x has no closed 1/7-safe time, R7DomainError outside the domain."""
+   138	    table = family_prep(A)
+   139	    if len(x) != 2 or not all(isinstance(v, int) for v in x) or gcd(x[0], x[1]) != 1:
+   140	        raise R7DomainError('x must be a primitive integer pair')
+   141	    uu = [a * x[0] + b * x[1] for a, b in A]
+   142	    if any(v == 0 for v in uu):
+   143	        raise R7DomainError('u = A x has a zero component')
+   144	    if u is not None and list(u) != uu:
+   145	        raise R7DomainError('u != A x (binding mismatch)')
+   146	    t = read_prepared(table, x)
+   147	    if t is None:
+   148	        return None
+   149	    a, D = t.numerator, t.denominator
+   150	    assert 0 < a < D and all(7 * min(a * v % D, D - a * v % D) >= D for v in uu), 'R7-EX violated'   # never fires (R7-EX)
+   151	    return a, D
+   152	
+   153	
+   154	# ---------------- instrumented copy of the per-x stage (TEST of the comparison count; same output as read_prepared) ----------
+   155	def read_counted(table, x):
+   156	    """same decisions as read_prepared, counting comparisons exactly as the signed count: per polygon min and max over n vertices
+   157	    (n - 1 each) and the test j <= M (1); at the hit, the two list.index searches (position + 1 each) and m < M (1)."""
+   158	    s, p = x; g, al, be = egcd(s, p); comps = 0
+   159	    for lab, P in table:
+   160	        hs = [s * th[1] - p * th[0] for th in P]; n = len(hs)
+   161	        m = min(hs); M = max(hs); comps += 2 * (n - 1); j = ceil(m); comps += 1
+   162	        if j <= M:
+   163	            im = hs.index(m); iM = hs.index(M); comps += (im + 1) + (iM + 1) + 1
+   164	            Xm = P[im]; Xp = P[iM]
+   165	            if m < M:
+   166	                c = (j - m) / (M - m); th = (Xm[0] + c * (Xp[0] - Xm[0]), Xm[1] + c * (Xp[1] - Xm[1]))
+   167	            else:
+   168	                th = Xm
+   169	            return (al * th[0] + be * th[1]) % 1, comps
+   170	    return None, comps
+===== threefcl7.py  sha256 9f7f23c557045704824a3fce0c9b2bdc2d87d685a8f770f0dc6aa36a9dca5802 =====
+     1	"""PT019-Q130 (Hesper) threefcl7.py v3 = Q126 v2 (8f36d1ba...) with R12 = fixed single deletion (canonical
+     2	basis_rows order, last row; Q116-A00 sec. 2), the K1(7) norm assertion (Q046-A00 sec. 1) and CL7 domain checks (dom7) at the
+     3	reduce12 / certify entries; check() runs one deletion. TEST harness.  --- Q126 docstring follows ---
+     4	PT019-Q126 (Hesper) threefcl7.py v2 = Q111 threefcl7.py (e3bded5f...) with the below-threshold witness call d4.witness(u, A, x)
+     5	(R7, d4cl7 v2). TEST harness.  --- Q111 docstring follows ---
+     6	PT019-Q111 (Hesper) threefcl7.py = Q058 threef.py (71737f81...) with the rank-2 UMN centre on the REAL CL7.a49_select
+     7	through the W6 adapter (cl7bind.w6_time: |v|, dedupe, /gcd, pad, sort; t = t'/g; out of domain -> A49Domain, fail closed);
+     8	d4 -> d4cl7 (C45 fallback). TEST harness.  --- original docstring follows ---
+     9	PT019-Q043 (Opus): 3f (N = 7, dim L = 5) membership and the rank-one -> rank-two reduction (Lemma R12).
+    10	For u with dim L(u) = 5: take 4 independent lifts (height-first) -> L' (dim 4, V-spanned, key in K_th(7)) -> saturated rank-2
+    11	Lambda' = L'^perp cap Z^6 containing u -> u = A' x'.  Then the signed rank-2 machinery applies: UMN centre (t from a closed
+    12	1/6 time for the <= 5 distinct |l.w|; exhaustive search stands in for A49-T01), rho' = 1/(42 L'), LR2-SQ if |x'|_1 > 21 L',
+    13	else x' is in the finite domain F_{A'} and gets a pair-denominator / scan witness (stand-in for C45).  Integer acceptance.
+    14	usage: threef.py check u1,..,u6 [...]   |  threef.py list FILE COUNT SEED   (random sample of a candidate list)"""
+    15	import sys, os, ast, random, itertools
+    16	from fractions import Fraction as F
+    17	from math import gcd, floor
+    18	sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+    19	sys.path.insert(1, '/workspace/work/pt019/q029/q099/frozen/q058')   # Q111: frozen Q058 modules (read-only)
+    20	import g7, umn, cl7bind as CLB
+    21	import d4cl7 as d4   # Q111: rebound copy
+    22	import dom7 as DOM   # Q130: domain checks
+    23	
+    24	K1NORM = 4 * g7.H ** 2 + g7.HI ** 2 + g7.HN ** 2          # Q130: 4*4^2 + 23^2 + 19^2 = 954 (Q046-A00 sec. 1)
+    25	assert K1NORM == 954
+    26	R12DROP = 4                                               # Q130: canonical order (g7.basis_rows sort key), last row
+    27	R12CALLS = []                                             # Q130: one entry per reduce12 call (u, drop) -- audit
+    28	def reduce12(u, lv, drop=None):
+    29	    assert drop is None, 'Q130: R12 is a fixed single deletion (last row); the drop argument is retired'
+    30	    DOM.check_u(u, 'reduce12')
+    31	    g = 0
+    32	    for v in u: g = gcd(g, v)
+    33	    assert sum((v // g) ** 2 for v in u) <= K1NORM ** 5, ('K1(7) violated', u)   # K1: ||u/g||_2 <= 954^(5/2), exact squares
+    34	    B = g7.basis_rows(list(lv)); assert len(B) == 5
+    35	    R12CALLS.append((tuple(u), R12DROP))
+    36	    four = B[:R12DROP]                                    # Q130: single deletion of B[4]; no other deletion is computed
+    37	    assert g7.rank(four) == 4
+    38	    ker = g7.int_kernel(four, 6); Hb = g7.hnf2(ker); A = [(Hb[0][l], Hb[1][l]) for l in range(6)]
+    39	    for i, j in itertools.combinations(range(6), 2):
+    40	        D = A[i][0] * A[j][1] - A[i][1] * A[j][0]
+    41	        if D:
+    42	            s = F(u[i] * A[j][1] - u[j] * A[i][1], D); p = F(A[i][0] * u[j] - A[j][0] * u[i], D); break
+    43	    assert s.denominator == 1 and p.denominator == 1; x = (int(s), int(p))
+    44	    assert [a * x[0] + b * x[1] for a, b in A] == u
+    45	    DOM.check_Ax(u, A, x, 2, 'reduce12.out', True)
+    46	    return A, x, g7.key_L(four)
+    47	
+    48	def certify(u, A, x):
+    49	    DOM.check_Ax(u, A, x, 2, 'certify', False)          # Q130: entry domain check (gcd(u) not required here, see dom7)
+    50	    w, v = umn.construct(A); t = CLB.w6_time(v, 'certify'); th = (t * w[0], t * w[1])   # Q111: W6 adapter + real CL7.a49_select
+    51	    L = max(abs(a) + abs(b) for a, b in A); rho = F(1, 42 * L)
+    52	    assert all(rho * (abs(a) + abs(b)) <= d4.nrm(a * th[0] + b * th[1]) - F(1, 7) for a, b in A)
+    53	    if abs(x[0]) + abs(x[1]) > 21 * L:
+    54	        tt = d4.lr2sq(th, rho, x[0], x[1]); a_, D_ = tt.numerator, tt.denominator; how = 'LR2-SQ'
+    55	    else:
+    56	        a_, D_ = d4.witness(u, A, x); how = 'table'   # Q126: R7 (no scan, no C45)
+    57	    assert d4.ok(u, a_, D_)
+    58	    return how, a_, D_, L
+    59	
+    60	def check(u, verbose=True):
+    61	    u = sorted(u); lv = g7.lifts(u); r = g7.rank(list(lv)) if lv else 0
+    62	    e = g7.entry(u); dfail = g7.d_fails_all(u) if e else None
+    63	    out = dict(u=u, dimL=r, E7=e, dfail=dfail)
+    64	    if r == 5:
+    65	        A, x, key = reduce12(u, lv)                      # Q130: R12 single deletion (was: five drops, best ratio)
+    66	        how, a_, D_, L = certify(u, A, x)
+    67	        best = (F(abs(x[0]) + abs(x[1]), 21 * L), R12DROP, A, x, how, a_, D_)
+    68	        out.update(best=best)
+    69	        if verbose:
+    70	            print('u=%s dimL=5 E7=%s all(d)fail=%s | R12 single drop (last): |x\'|_1/(21L\')=%s via %s, A\'=%s, x\'=%s, witness %d/%d' % (
+    71	                u, e, dfail, best[0], best[4], best[2], best[3], best[5], best[6]), flush=True)
+    72	    elif verbose:
+    73	        print('u=%s dimL=%d E7=%s all(d)fail=%s' % (u, r, e, dfail))
+    74	    return out
+    75	
+    76	if __name__ == '__main__':
+    77	    a = sys.argv[1:]
+    78	    if a[0] == 'check':
+    79	        for s in a[1:]: check(list(map(int, s.split(','))))
+    80	    elif a[0] == 'list':
+    81	        U = [tuple(map(int, l.split()[1:7])) for l in open(a[1]) if l.startswith('U')]
+    82	        rng = random.Random(int(a[3])); pick = rng.sample(U, int(a[2]))
+    83	        inR = lr = tab = 0
+    84	        for u in pick:
+    85	            o = check(list(u), verbose=False)
+    86	            assert o['dimL'] == 5
+    87	            if o['E7'] and o['dfail']: inR += 1
+    88	            if o['best'][4] == 'LR2-SQ': lr += 1
+    89	            else: tab += 1
+    90	        print('PROFILE-1 sample %d of %d: dim L = 5 all; in R7 (E7 and all 15 (d) fail) %d; reduction R12 certified all '
+    91	              '(best drop: LR2-SQ %d, finite table %d)' % (len(pick), len(U), inR, lr, tab))

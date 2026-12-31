@@ -1,0 +1,5 @@
+Y3+ pts 12
+D safe on all labels: True all labels blocked: True
+t=1/45 min 1/15 >=1/15 True
+M(1..11) at 1/12 check 1/12
+[(-1, 2, -1), (1, -2, 1)]

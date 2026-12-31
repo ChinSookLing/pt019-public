@@ -1,0 +1,5 @@
+scope	c0	c1	c2	c3	substitution
+core	170879	15357	1367	42	b=8,c<=w; excludes runtime/load; conditional Q160 Phi
+core+loader	183398	16479	1392	42	b=8,c<=w; excludes runtime/load; conditional Q160 Phi
+CL6_dim1_3	233294	20947	1492	42	b=8,c<=w; excludes runtime/load; conditional Q160 Phi
+CL6_dim4	220820	19830	1467	42	b=8,c<=w; excludes runtime/load; conditional Q160 Phi

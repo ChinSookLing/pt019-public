@@ -1,0 +1,18 @@
+19c19,33
+< import Mathlib
+---
+> import Mathlib.Data.Nat.Totient
+> import Mathlib.Data.Int.GCD
+> import Mathlib.Data.Int.ModEq
+> import Mathlib.Data.Nat.Prime.Int
+> import Mathlib.Order.Interval.Finset.Nat
+> import Mathlib.Data.Finset.Card
+> import Mathlib.Tactic.Linarith
+> import Mathlib.Tactic.Ring
+> import Mathlib.Tactic.Positivity
+> import Mathlib.Tactic.LinearCombination
+> import Mathlib.RingTheory.Coprime.Lemmas
+> import Mathlib.RingTheory.Int.Basic
+> import Mathlib.Data.Int.Interval
+> import Mathlib.Data.Finset.Prod
+> import Mathlib.Algebra.Order.BigOperators.Group.Finset

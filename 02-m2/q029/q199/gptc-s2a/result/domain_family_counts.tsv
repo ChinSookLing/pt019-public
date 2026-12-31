@@ -1,0 +1,6 @@
+dim	check_u	check_u_gcd_true	check_Ax	sum_r	gcd_u	gcd_x	dot_mul	dot_add_incl_zero	Ax_integer_compare	rank_index_compare	rank_increment	entry_alloc_cost_coeff_w	rank2_alloc_cost_coeff_w	scope
+1	3	2	2	7	12	7	42	42	12	42	7	65321057538063570,164189,2275,34,0	30363603569802772,23296550,16714,4,0	max normal path; cold=hot; standalone modes excluded
+2	3	2	2	6	12	6	36	36	12	36	6	62578938185635332,1314247,5672,32,0	15980777264427720,15196518,13498,4,0	max normal path; cold=hot; standalone modes excluded
+3	3	2	2	5	12	5	30	30	12	30	5	32310525088199702,6098857,10533,30,0	13516306403523045,13593682,12766,4,0	max normal path; cold=hot; standalone modes excluded
+4	2	1	1	2	6	2	12	12	6	12	2	38,36,30,12,0	95528905195,6002,262,4,0	max normal path; cold=hot; standalone modes excluded
+5	4	3	2	4	18	4	24	24	12	24	4	95528905278,6099,352,40,0	95528905195,6002,262,4,0	max normal path; cold=hot; standalone modes excluded

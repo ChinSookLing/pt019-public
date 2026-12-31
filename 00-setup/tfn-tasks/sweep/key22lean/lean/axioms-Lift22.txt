@@ -1,0 +1,6 @@
+'GateB.id22' depends on axioms: [propext, Quot.sound]
+'GateB.dev22' depends on axioms: [propext, Quot.sound]
+'GateB.arith22' depends on axioms: [propext, Quot.sound]
+'GateB.return22' depends on axioms: [propext, Quot.sound]
+'GateB.med_lt' depends on axioms: [propext, Quot.sound]
+'GateB.pick22' depends on axioms: [propext, Classical.choice, Quot.sound]

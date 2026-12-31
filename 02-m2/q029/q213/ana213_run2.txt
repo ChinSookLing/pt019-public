@@ -1,0 +1,32 @@
+S table hits (frozen dispatch7, distinct inputs): 24
+  Q=2^10: hits 11, max table polygons 720 (log2 9.492)
+  Q=2^12: hits 7, max table polygons 6678 (log2 12.705)
+  Q=2^14: hits 2, max table polygons 32582 (log2 14.992)
+  Q=2^16: hits 2, max table polygons 82106 (log2 16.325)
+  Q=2^18: hits 1, max table polygons 52106 (log2 15.669)
+  Q=2^20: hits 1, max table polygons 266944 (log2 18.026)
+slope log2(max polygons) vs e (= log2 Q), e in [10, 12, 14, 16, 18, 20]: 0.7557
+pooled slope log2(polygons) vs log2(max u): 1.0570 ; log2(tail L) vs log2(max u): 0.9863
+log2(polygons / max u): min -3.818 max -0.215
+W Q=2^16 v5: W-SUM Q=2^16 config=v5 inputs=20 tries=304 outcomes {'REACHED': 3, 'ok LR2-SQ': 3, 'ok ZR3': 14} | table call reached 3
+    reached: log2 max u 16.90, log2 tail L 15.89, L/max u = 2^-1.01
+    reached: log2 max u 16.39, log2 tail L 14.59, L/max u = 2^-1.80
+    reached: log2 max u 16.70, log2 tail L 13.42, L/max u = 2^-3.28
+W Q=2^20 v5: W-SUM Q=2^20 config=v5 inputs=20 tries=433 outcomes {'REACHED': 3, 'ok LR2-SQ': 1, 'ok ZR3': 14, 'ok ZR4': 2} | table call reached 3
+    reached: log2 max u 20.65, log2 tail L 15.91, L/max u = 2^-4.74
+    reached: log2 max u 21.09, log2 tail L 14.70, L/max u = 2^-6.39
+    reached: log2 max u 20.45, log2 tail L 16.08, L/max u = 2^-4.37
+W Q=2^24 v5: W-SUM Q=2^24 config=v5 inputs=20 tries=323 outcomes {'ok ZR3': 17, 'ok ZR4': 2, 'ok ZR5': 1} | table call reached 0
+W Q=2^30 v5: W-SUM Q=2^30 config=v5 inputs=20 tries=244 outcomes {'ok ZR3': 14, 'ok ZR4': 4, 'ok ZR5': 2} | table call reached 0
+W Q=2^40 v5: W-SUM Q=2^40 config=v5 inputs=20 tries=218 outcomes {'ok ZR3': 15, 'ok ZR4': 3, 'ok ZR5': 2} | table call reached 0
+W Q=2^55 frozen: W-SUM Q=2^55 config=frozen inputs=20 tries=273 outcomes {'ok ZR3': 17, 'ok ZR4': 3} | table call reached 0
+W Q=2^55 v5: W-SUM Q=2^55 config=v5 inputs=20 tries=273 outcomes {'ok ZR3': 17, 'ok ZR4': 3} | table call reached 0
+W Q=2^60 v5: W-SUM Q=2^60 config=v5 inputs=20 tries=212 outcomes {'ok ZR3': 15, 'ok ZR4': 3, 'ok ZR5': 2} | table call reached 0
+W Q=2^100 v5: W-SUM Q=2^100 config=v5 inputs=20 tries=364 outcomes {'ok ZR3': 13, 'ok ZR4': 2, 'ok ZR5': 5} | table call reached 0
+local A* (not via dispatch) Q=2^8: 584 polygons = 2.2812 Q
+local A* (not via dispatch) Q=2^10: 2340 polygons = 2.2852 Q
+local A* (not via dispatch) Q=2^12: 9362 polygons = 2.2856 Q
+local A* (not via dispatch) Q=2^14: 37448 polygons = 2.2856 Q
+local A* (not via dispatch) Q=2^16: 149796 polygons = 2.2857 Q
+slope log2(local A* polygons) vs e: 1.0003
+slope over e in [10, 12, 14, 16]: 1.1393 ; over e in [16, 18, 20]: 0.4252

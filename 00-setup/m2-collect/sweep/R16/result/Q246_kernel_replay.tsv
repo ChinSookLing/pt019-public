@@ -1,0 +1,6 @@
+job	records	max_sx	max_sE	status
+chain6	57	14	13	PASS; local int_kernel only
+chain6b	47	14	13	PASS; local int_kernel only
+chain6s	72	14	13	PASS; local int_kernel only
+zr7	1440	17	17	PASS; local int_kernel only
+zr8	10706	17	18	PASS; local int_kernel only

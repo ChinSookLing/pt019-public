@@ -1,0 +1,13 @@
+X0 replica == frozen int_kernel([y], k) on 20000 inputs (k = 1..5, |y| <= 2^40)
+X1 exhaustive k=2 |y|<=200: max ratio 1.000000 at y=(-200, -199)
+X1 exhaustive k=3 |y|<=60: max ratio 1.850000 at y=(-60, 29, 57)
+X1 exhaustive k=4 |y|<=18: max ratio 1.500000 at y=(-18, -18, 8, 15)
+X1 exhaustive k=5 |y|<=8: max ratio 1.250000 at y=(-8, -8, -8, -5, 6)
+X2 family F_p = (-(2p+1), p, 2p-2), p = 5..3000: frozen kernel = [(-(p-2), -(4p-7), p-1), (-2, -6, 1)] in all; ratio (4p-7)/(2p+1): p=3000 -> 1.998500; sup = 2 (not attained)
+X3 hill climb k=3 (40 starts x 3000 steps, seed 1793): best ratio 1.986527 at y=[668, -333, -665]
+X3 hill climb k=4 (40 starts x 3000 steps, seed 1794): best ratio 1.985680 at y=[835, 279, -838, -558]
+X3 hill climb k=5 (40 starts x 3000 steps, seed 1795): best ratio 1.953964 at y=[-779, -71, 782, 570, -283]
+X4 decomposition W_jc = T_jc (j>=1), p W_0c = -sum_{j>=1} y'_j T_jc: held on 20000 inputs
+X4 T-phase: J max 1.000000 (witness z=[149, 127, 41, 72]); J1 max 1.987801; TB S_c/p max 1.982465 (z=[8155, 8078, 8089])
+X4 all-pairs strengthening K max 1.764706 > 1 at z=[816, 43, 812, 707] coordinate 1 columns (1, 2) -- K is FALSE
+X5 monotonicity M: 100000 runs, violated in 4334 (first y=[2769, 1041065, -925746]) -- M is FALSE

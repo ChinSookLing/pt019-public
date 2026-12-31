@@ -1,0 +1,270 @@
+{
+ "q126/cl7chain_v2/cl7bind.py": {
+  "sha256": "d0d86517118ffd5e22557ae248a949c8d522725f5de0c44d8c5f2fe727f5a822",
+  "defs": [
+   "c45_fallback"
+  ],
+  "sites": [
+   {
+    "line": 96,
+    "call": "CL.c45_read"
+   },
+   {
+    "line": 49,
+    "ref": "CL.c45"
+   },
+   {
+    "line": 96,
+    "ref": "CL.c45_read"
+   }
+  ],
+  "imports": [
+   "Fraction",
+   "cl7load",
+   "collections",
+   "fractions",
+   "hashlib",
+   "math",
+   "os",
+   "sys"
+  ]
+ },
+ "q126/cl7chain_v2/d4cl7.py": {
+  "sha256": "231c4c9a137c9e69d91c3ff32984bcb3631c0d62824dd28ca3b7e1139b510b86",
+  "defs": [
+   "witness",
+   "witness_scan_reference"
+  ],
+  "sites": [
+   {
+    "line": 64,
+    "call": "witness"
+   }
+  ],
+  "imports": [
+   "Fraction",
+   "ast",
+   "ceil",
+   "cl7bind",
+   "floor",
+   "fractions",
+   "gcd",
+   "math",
+   "os",
+   "plane7",
+   "random",
+   "sys",
+   "umn"
+  ]
+ },
+ "q126/cl7chain_v2/g2cl7.py": {
+  "sha256": "3bc20bcb080b5d3c8472efdd630a6c1fab2dc75a60a15da26b33ea7d967f2c9c",
+  "defs": [],
+  "sites": [],
+  "imports": [
+   "Fraction",
+   "chain6",
+   "cl7bind",
+   "d4cl7",
+   "floor",
+   "fractions",
+   "g1",
+   "g7",
+   "gcd",
+   "itertools",
+   "math",
+   "os",
+   "random",
+   "sys",
+   "threefcl7",
+   "umn",
+   "zrd4"
+  ]
+ },
+ "q126/cl7chain_v2/plane7.py": {
+  "sha256": "a6fd6d2dddb3daee0ac340c115de846007df374fc630e3ec3712ac118b924bcb",
+  "defs": [],
+  "sites": [],
+  "imports": [
+   "Fraction",
+   "ceil",
+   "fractions",
+   "gcd",
+   "math"
+  ]
+ },
+ "q126/cl7chain_v2/threefcl7.py": {
+  "sha256": "8f36d1ba3b334c5f5e7314f927b02c16080f95766bef7df0a133c3652645e7cd",
+  "defs": [],
+  "sites": [
+   {
+    "line": 40,
+    "call": "d4.witness"
+   }
+  ],
+  "imports": [
+   "Fraction",
+   "ast",
+   "cl7bind",
+   "d4cl7",
+   "floor",
+   "fractions",
+   "g7",
+   "gcd",
+   "itertools",
+   "math",
+   "os",
+   "random",
+   "sys",
+   "umn"
+  ]
+ },
+ "q029/q099/frozen/q058/g7.py": {
+  "sha256": "da32a0a335ac85c0a1edcb359d5aa8f790ea88025c9e4086da124216fd2730fa",
+  "defs": [],
+  "sites": [],
+  "imports": [
+   "Fraction",
+   "comb",
+   "fractions",
+   "gcd",
+   "hashlib",
+   "itertools",
+   "math",
+   "os",
+   "random",
+   "sys",
+   "tfn_sr"
+  ]
+ },
+ "q029/q099/frozen/q058/umn.py": {
+  "sha256": "e1e0daeb2468f9c9a7883f45d655673ffde4a130138e48f330ef895d7c9e03c0",
+  "defs": [],
+  "sites": [],
+  "imports": [
+   "Fraction",
+   "fractions",
+   "math",
+   "random",
+   "sys"
+  ]
+ },
+ "q029/q099/frozen/q058/chain6.py": {
+  "sha256": "53a9bfe5f5f84002ddd18441003223fac82f84d6566487e05f00cbe675cf5c53",
+  "defs": [],
+  "sites": [
+   {
+    "line": 86,
+    "call": "M.witness"
+   }
+  ],
+  "imports": [
+   "Fraction",
+   "comb",
+   "floor",
+   "fractions",
+   "gcd",
+   "itertools",
+   "m2_first",
+   "math",
+   "os",
+   "random",
+   "sys",
+   "umn"
+  ]
+ },
+ "q029/q099/frozen/q058/zrd4.py": {
+  "sha256": "175ab6d45257922590160a70de06611383521a2e751257f644c62843d40b3011",
+  "defs": [],
+  "sites": [],
+  "imports": [
+   "Fraction",
+   "chain6",
+   "floor",
+   "fractions",
+   "gcd",
+   "itertools",
+   "log",
+   "math",
+   "numpy",
+   "os",
+   "random",
+   "sys"
+  ]
+ },
+ "q029/q099/frozen/q058/g1.py": {
+  "sha256": "e6ade9a2fe7009ccfb70054376abde31dbfc1444083295915b824ebe49340b17",
+  "defs": [],
+  "sites": [],
+  "imports": [
+   "Fraction",
+   "chain6",
+   "chain7",
+   "d4",
+   "floor",
+   "fractions",
+   "gcd",
+   "itertools",
+   "log",
+   "math",
+   "numpy",
+   "os",
+   "random",
+   "sys",
+   "zrd4"
+  ]
+ },
+ "q029/q099/frozen/q058/m2_first.py": {
+  "sha256": "ef21a943889ebc74adc10bd2d175a31667ec7f69771dba95a7ac0a7beaccde39",
+  "defs": [
+   "witness"
+  ],
+  "sites": [
+   {
+    "line": 332,
+    "call": "witness"
+   }
+  ],
+  "imports": [
+   "Fraction",
+   "b14_rank2_boundary_v12",
+   "ceil",
+   "comb",
+   "floor",
+   "fractions",
+   "gcd",
+   "hashlib",
+   "itertools",
+   "math",
+   "os",
+   "random",
+   "sys",
+   "tfn_sr"
+  ]
+ },
+ "q029/q099/frozen/q058/d4.py": {
+  "sha256": "38de71e04362583a5ea08d66bfdbeb979b8989af47e557d516c7f3262505023e",
+  "defs": [
+   "witness"
+  ],
+  "sites": [
+   {
+    "line": 50,
+    "call": "witness"
+   }
+  ],
+  "imports": [
+   "Fraction",
+   "ast",
+   "ceil",
+   "floor",
+   "fractions",
+   "gcd",
+   "math",
+   "os",
+   "random",
+   "sys",
+   "umn"
+  ]
+ }
+}

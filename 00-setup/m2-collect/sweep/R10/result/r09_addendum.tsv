@@ -1,0 +1,3 @@
+id	old_code	new_code	conclusion
+S040	T	T	S4 original 24/24; 17 TSV x2 original replay; exact max coefficients matched; remove original-pack pending
+S041	T	T	T6 FINAL 124/124; actual 60 raw file SHA, 14713 integer closed certificates; remove original-pack pending; no whole T6 rerun

@@ -1,0 +1,1 @@
+{"N": 4, "H": 36, "tables": 10000, "collision_fail": 0, "lifts": 215715, "lift_fail": 0, "equality": 16, "maxleH": 8348, "child_equality_inputs": 40603, "fails": [], "kinds": {"maxleH": 1701, "mostlyequal": 1720, "boundary": 1652, "small": 1641, "repeat": 1574, "uniform": 1712}, "secs": 105.5}

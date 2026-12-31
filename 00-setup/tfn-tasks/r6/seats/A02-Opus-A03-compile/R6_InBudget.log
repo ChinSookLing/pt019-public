@@ -1,0 +1,2 @@
+'PT019Spec.R6InBudget.arith' depends on axioms: [propext, Quot.sound]
+'PT019Spec.R6InBudget.inBudget_of' depends on axioms: [propext, Quot.sound]

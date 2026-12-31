@@ -1,0 +1,43 @@
+--- chain6_v5.py
++++ chain6_v6.py
+@@ -1,4 +1,14 @@
+-"""PT019-Q101 (Hesper, A03) chain6_v5.py = Q095 chain6_v4.py (c9e5ca72...) re-based on the SIGNED frozen relation basis
++"""PT019-Q109 (Hesper, A03) chain6_v6.py = Q101 chain6_v5.py (dbc1e002...) with the A49-T01 call rebound to poly45 v2
++(GPT Q090-A00 sec 3, Q106-A00 sec 3, Q108-A00: I4 engineering rebind). TEST harness. Single change:
++ the A49-T01 package loaded by cl7load v3.1 (7272416b..., file unchanged) is PT019-Q109-A49-T01-selector-v0.1-poly45v2.zip
++ (a67b381d...): selector.py 43310791..., lattice.py da729a71..., finite.json ac9e2b95... byte-identical to the frozen v0.1
++ zip f2a09e12...; poly45.py = Q093 a49v2 a9ce1a4c... (iterative egcd). MANIFEST['a49'] zip_sha and the poly45 pin are
++ re-set in memory only; cl7load still verifies full SHA + zip member + AST gate + capability proxies before any byte runs.
++ After load: asserts selector.rule is poly45.rule and the loaded poly45 file is a9ce1a4c... (line to stderr only, so stdout
++ stays comparable byte for byte with chain6_v5).  Everything else (ZR basis, F5-INT adapter, A49 endpoint wrapper
++ certify2 -> CL.a49_select, random streams, outputs) is unchanged.
++--- Q101 docstring follows ---
++PT019-Q101 (Hesper, A03) chain6_v5.py = Q095 chain6_v4.py (c9e5ca72...) re-based on the SIGNED frozen relation basis
+ (GPT Q054 ZR-D(4) PROOF; Q099-A03 sec 2.3 / path table v0.3 6.6-6.7 exit condition). TEST harness. Changes:
+  (1) every relation basis on the main path (chain rank 4/3: ZR readout AND the C3 descent vector b1 = R[0]; sample-signed
+      descents; zr_stress rank 4/3) is the frozen zrd4.relation_basis (Q052 zrd4.py 175ab6d4..., L72: m2_first.int_kernel
+@@ -82,12 +92,22 @@
+ sys.path.insert(0, CL7DIR)
+ import cl7load
+ _RP = os.path.realpath
+-_RELOC = {'a49': (_RP(os.path.join(HERE, 'ext', 'a49')), _RP(os.path.join(HERE, 'zips', 'PT008-TF-R002-A49-T01-selector-v0.1-7a1392b09fb9.zip'))),
++_RELOC = {'a49': (_RP(os.path.join(HERE, 'ext', 'a49v2')), _RP(os.path.join(HERE, 'zips', 'PT019-Q109-A49-T01-selector-v0.1-poly45v2.zip'))),
+           'c45': (_RP(os.path.join(HERE, 'ext', 'c45', 'reader')), _RP(os.path.join(HERE, 'zips', 'PT008-TF-R003a-C45-evidence-8bc9c3173b0f.zip'))),
+           'f5int': (_RP(os.path.join(HERE, 'ext', 'f5int', 'PT008-TFN-F5-INT-v1.0', 'F5INT')), _RP(os.path.join(HERE, 'zips', 'PT008-TFN-F5-INT-v1.0.zip')))}
+ for _k, (_root, _zip) in _RELOC.items():          # in-memory re-pointing only; every SHA pin in MANIFEST is unchanged
+     cl7load.MANIFEST[_k]['root'] = _root; cl7load.MANIFEST[_k]['zip'] = _zip
+-CL = cl7load.CL7(with_f5=True)   # Q092: + F5-INT; CL7 loader rule: full SHA + zip-member check + AST gate + capability proxies, identity re-check
++A49V1_POLY45 = '22fa89404ad921f103ef947bcfbf586f674f4f29315d3fa41eb7f74a73f946b0'   # Q109: frozen recursive egcd (Q090 COUNTEREXAMPLE)
++A49V2_POLY45 = 'a9ce1a4c46adc9ac8a968fee28c8d4385eb313295dcc01eb093284d12a53e44e'   # Q109: poly45 v2 (Q093 a49v2, Q108-A00)
++A49V2_ZIP = 'a67b381d087f3cf3ea6fbede520390f6fdd0c45fff6e956de06cd4507ab7bff6'
++assert cl7load.MANIFEST['a49']['modules']['poly45'] == A49V1_POLY45
++cl7load.MANIFEST['a49']['zip_sha'] = A49V2_ZIP
++cl7load.MANIFEST['a49']['modules'] = dict(cl7load.MANIFEST['a49']['modules'], poly45=A49V2_POLY45)
++CL = cl7load.CL7(with_f5=True)
++_P45 = CL.p['a49'].mods['poly45']
++assert CL.p['a49'].mods['selector'].__dict__['rule'] is _P45.rule and CL.a49 is CL.p['a49'].mods['selector']
++assert _sha(_P45.__file__) == A49V2_POLY45 and CL.p['a49'].src['poly45'].count(b'egcd(') == 2   # def + call in rule only
++sys.stderr.write('Q109 A49 BIND poly45 v2 %s from %s (zip %s)\n' % (A49V2_POLY45, _P45.__file__, A49V2_ZIP))   # Q092: + F5-INT; CL7 loader rule: full SHA + zip-member check + AST gate + capability proxies, identity re-check
+ A49TAB = []                   # (u, a, D, branch) for every sub-threshold call
+ A49FAIL = []                  # (u, repr(exception))
+ CHK = dict(ok=0, bad=0)

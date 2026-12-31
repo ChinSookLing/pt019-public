@@ -1,0 +1,18 @@
+CENTRE chain6  Q092 calls   106, Q095 calls   106, identical (site,v,a,d,branch,strict)   106, adapted==sorted(set|v|)   106, 5*min on five rows   106
+CENTRE chain6b Q092 calls   100, Q095 calls   100, identical (site,v,a,d,branch,strict)   100, adapted==sorted(set|v|)   100, 5*min on five rows   100
+CENTRE chain6s Q092 calls   120, Q095 calls   120, identical (site,v,a,d,branch,strict)   120, adapted==sorted(set|v|)   120, 5*min on five rows   120
+CENTRE edge    Q092 calls   313, Q095 calls   313, identical (site,v,a,d,branch,strict)   313, adapted==sorted(set|v|)   313, 5*min on five rows   313
+CENTRE zr7     Q092 calls  1643, Q095 calls  1643, identical (site,v,a,d,branch,strict)  1643, adapted==sorted(set|v|)  1643, 5*min on five rows  1643
+CENTRE zr8     Q092 calls 12054, Q095 calls 12054, identical (site,v,a,d,branch,strict) 12054, adapted==sorted(set|v|) 12054, 5*min on five rows 12054
+CENTRE ALL {'rows': 14336, 'same': 14336, 'adapt_ok': 14336, 'check5': 14336}
+A49 chain6  a49.tsv identical (55 calls)
+A49 chain6b a49.tsv identical (51 calls)
+A49 chain6s a49.tsv identical (57 calls)
+A49 edge    a49.tsv identical (144 calls)
+ROUTE chain6: inputs 48, same input sequence; final route changed 0; byte-identical lines 35; identical after removing k(C2)= and FAILCHK fields (chain6s: "ZR failed (dist -1)" = "ZR not run") 48
+ROUTE chain6b: inputs 48, same input sequence; final route changed 0; byte-identical lines 38; identical after removing k(C2)= and FAILCHK fields (chain6s: "ZR failed (dist -1)" = "ZR not run") 48
+ROUTE chain6s: inputs 48, same input sequence; final route changed 0; byte-identical lines 24; identical after removing k(C2)= and FAILCHK fields (chain6s: "ZR failed (dist -1)" = "ZR not run") 48
+OUT e0    lines Q092 1 Q095 1; Q092 lines absent in Q095 0; Q095 lines absent in Q092 0
+OUT edge  lines Q092 3 Q095 4; Q092 lines absent in Q095 0; Q095 lines absent in Q092 1
+OUT zr7   lines Q092 4 Q095 7; Q092 lines absent in Q095 0; Q095 lines absent in Q092 3
+OUT zr8   lines Q092 4 Q095 7; Q092 lines absent in Q095 0; Q095 lines absent in Q092 3

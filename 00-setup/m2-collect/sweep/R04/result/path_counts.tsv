@@ -1,0 +1,3 @@
+partition	PROOF	TEST	OPEN	GAP	total
+阻塞	0	21	2	3	26
+非阻塞	9	3	3	0	15

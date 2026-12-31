@@ -1,0 +1,45 @@
+symbolic 3 5 Bprime distinct tables 6 maximal masks 3 terminal groups 3
+symbolic 3 5 SD distinct tables 6 maximal masks 6 terminal groups 6
+symbolic 8 13 Bprime distinct tables 1716 maximal masks 11 terminal groups 42
+symbolic 8 13 SD distinct tables 1716 maximal masks 11 terminal groups 42
+symbolic 11 19 Bprime distinct tables 646646 maximal masks 18 terminal groups 1045
+symbolic 11 19 SD distinct tables 646646 maximal masks 18 terminal groups 993
+PASS
+Lean (version 4.16.0, aarch64-unknown-linux-gnu, commit 128a1e6b0a82, Release)
+PASS Chain
+PASS Z
+PASS Rank
+PASS Slot
+PASS Tick
+PASS Count
+PASS Capacity
+PASS Window
+PASS Ledger
+PASS Back
+PASS Owners
+PASS Pair
+PASS Origin
+PASS Residue
+PASS Sample
+PASS Cover
+PASS Steps
+PASS Cascade
+PASS Small
+PASS Main
+PASS Orbit
+PASS Triple
+PASS Wide
+PASS Lift
+PASS Middle
+PASS PrimeWindow
+PASS Simultaneous
+PASS NewPart
+PASS Margin
+PASS Third
+PASS WindowPlus
+PASS Extra
+PASS Bprime
+PASS Link
+PASS Counter
+PASS Remainder
+EXIT 0

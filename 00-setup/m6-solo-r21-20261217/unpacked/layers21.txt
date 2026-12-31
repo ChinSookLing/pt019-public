@@ -1,0 +1,17 @@
+three-scale small 80
+K 4200 paired iterations 15 first 18055801/123480000
+K 42000 paired iterations 141 first 1805202001/12348000000
+K 420000 paired iterations 1397 first 180504660001/1234800000000
+K bits 56 W bits 111 d bits 114
+K bits 518 W bits 1035 d bits 1038
+K bits 2054 W bits 4107 d bits 4110
+K bits 4102 W bits 8203 d bits 8206
+six runner paired jumps 6
+combined (8, 23, 34, 98) None OPEN
+paired 2 11/170
+combined (6, 24, 28, 106, 193) None OPEN
+paired 2 31/636
+combined (4, 19, 44, 53, 71, 106) None OPEN
+paired 2 8/133
+combined (7, 36, 61, 89, 105, 143, 165) None OPEN
+paired 2 11/280

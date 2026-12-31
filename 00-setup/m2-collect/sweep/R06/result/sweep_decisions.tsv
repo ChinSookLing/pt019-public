@@ -1,0 +1,8 @@
+id	original_color	code	basis	remaining
+S023	TEST·待升	T	Q182-A00 1.3; CP04 7 groups 42/42 arithmetic; 476<=512	conditional cost and separate bilateral receipt pending
+S024	IDEA	K	Q182-A00 1.1 retains Phi_split IDEA; Phi_V2 baseline	implementation gcd/width/intermediate binding not adopted
+S025	TEST·終點	T	Q182-A00 1.4/3; R01/Q178 original receipts	default v10 only; old diagnostic and remaining Delta6
+S026	TEST·待升	T	Q183-A00 1/2 acceptance; R05 historical Q177 recheck	conditional R7/G6/runtime/all-chain open
+S027	TEST·終點	T	R01 T6 actual binding archival receipts; Q182/Q172	no new chain replay; L525 huge logging GAP
+S028	TEST·終點	T	v2 existing TEST preserved; Q182 6/Q183 2 partial scope	Q222-A00 and Qwen GAP-01..14 original absent; pending
+S029	TEST·終點	T	Q182 1.2/1.3; own F5 and HNF arithmetic	separate DeepSeek C_F5/HNF original and ruling absent; pending

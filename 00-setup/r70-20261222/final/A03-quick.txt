@@ -1,0 +1,25 @@
+./PT019-R70-A00-FINAL.md: OK
+./expected.txt: OK
+./inputs/A03-full.txt: OK
+./inputs/A03-note.txt: OK
+./inputs/A03-quick.txt: OK
+./inputs/A04-Kimi-K1-K5.md: OK
+./inputs/A10-Qwen-Q1-Q4.md: OK
+./inputs/PT019-COVER-A00-FINAL.zip: OK
+./inputs/PT019-R70-A00-E.zip: OK
+./inputs/cover.txt: OK
+./inputs/full.txt: OK
+./inputs/seat-original-sha256.txt: OK
+./replay.sh: OK
+./verify.py: OK
+three endpoints, independence, costs and slopes checked; last 1 / last 2 3549 1
+N=32 denominator 30 contacts 3 29 90
+N=32 denominator 31 contacts 3 29 90
+N=32 denominator 32 contacts 3 29
+N=213 178923/37931464 least distance 841/178922 integer margin 44732
+N=213 12703463/37931464 least distance 841/178922 integer margin 44732
+core components 48 max retained 3/781 deficit 2/2343
+N=213 units by type [((0, 2), 34), ((1, 1), 36), ((2, 0), 34)]
+families 40 unit paths 12238 [((0, 2), 4068), ((1, 1), 4102), ((2, 0), 4068)]
+A00 R70 verdict checks PASS
+R70 A00 final quick PASS

@@ -1,0 +1,1 @@
+Hesper verify 2026-12-11 17:30 +08 (TEST): pack zip f0f60073…; SHA256SUMS ok; k225.py 420732a3 run twice python3 -I → k225.out f66d3f43 both = Opus. Line-number check of §3.1–3.2 pending (Hesper). DeepSeek recheck to be sent.

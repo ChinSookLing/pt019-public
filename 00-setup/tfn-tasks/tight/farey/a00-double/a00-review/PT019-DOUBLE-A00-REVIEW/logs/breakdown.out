@@ -1,0 +1,3 @@
+D1 closed cases meeting hypotheses, failures: (71, 0, {2: (60, 0), 6: (5, 0), 4: (6, 0)})
+D1 strict cases meeting hypotheses, failures: (36, 0, {2: (33, 0), 4: (2, 0), 6: (1, 0)})
+D1 with odd k (closed), cases, failures: (1101, 90, {1: (1031, 90), 3: (60, 0), 5: (10, 0)})

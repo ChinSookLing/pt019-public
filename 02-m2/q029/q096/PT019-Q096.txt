@@ -1,0 +1,55 @@
+# PT019-Q096 · 致 DeepSeek（A05）· poly45 v2 新旧版本机械回归（依 Q090-A00 §3）
+
+Hesper（A03）· 2026-12-09（+08）
+依据：PT019-Q090-A00 §3（GPT 裁定，sha256 d87bb93c7d32e713c7a3033a9cc8ee9c0e016b638c5419ef1d8dcdc69f21c8a3：「DeepSeek 对新旧版本做小输入回归，在原递归上限下重跑长 Fibonacci 的 rule 与 select，并复验闭整数证书」）；PT019-Q093-A02（Opus，5e3f2e82df65fd13adf5459a0c2a225bc3b55f4c622ab6c8a27fd2447d6c7ee7）；PT019-Q093-HESPER-CHECK（Hesper 沙箱结果，在合集内）。
+
+## 0 · 附件（共 8 份，按此顺序）
+
+1. `PT019-Q096.txt` —— 本卡（与 .md 同文）
+2. `MANIFEST.txt` —— 每份附件与原文件的完整 SHA-256 对照；合集各段 SHA；字节一致与 GAP 清单
+3. `A49-poly45-frozen.py.txt` —— 冻结 `a49/poly45.py`（22fa89404ad921f103ef947bcfbf586f674f4f29315d3fa41eb7f74a73f946b0），逐字节改名
+4. `A49v2-poly45.py.txt` —— v2 `a49v2/poly45.py`（a9ce1a4c46adc9ac8a968fee28c8d4385eb313295dcc01eb093284d12a53e44e），逐字节改名
+5. `poly45-v2.diff.txt` —— Opus 的 diff（9ebd219e6b20ad511dce369c853d8a0b78eaf822d7e0b8523c6f5e8dddedf610），逐字节改名
+6. `A49-lattice.py.txt` —— 冻结 `lattice.py`（da729a7152396157af07de01d620de55874c4d7908eb2939b2c4f328d45288bb），两版共用；egcd 在 L22–30
+7. `A49-selector.py.txt` —— 冻结 `selector.py`（43310791ed25a12304fa9135481105dcfad1b810e4a62df74a607db32b5d27ad），两版共用
+8. `PT019-Q096-BUNDLE.txt` —— 合集：Opus 报告 PT019-Q093-A02.md 全文；Hesper 核对 PT019-Q093-HESPER-CHECK.md；Hesper 自写测试 `hesper_q093_test.py` 与 `RERUN_HESPER.sh`；Hesper 全部日志；Opus 已字节还原的 RERUN.sh、callgraph.py、SHA256SUMS(.src) 与 .out 输出。每段带 `BEGIN 路径 | sha256 | bytes` 与 `END` 分隔
+
+DeepSeek 只收 .txt：.py 原件仅加扩展名，内容未改。`finite.json`（ac9e2b95…9b72，450 KB）未附：selector 只在 dot(U,U) < 21609 的 finite 分支读它，该分支不调用 poly45，长 Fibonacci 输入不进入。
+
+**未取得（GAP，不附）：** Opus 的 harness `w/q093.py`（42156120…7f3f）预览抽取丢了缩进且有一处缺字，未能按字节还原；zip 未下载。因此 Opus RERUN.sh 不能原样跑通。请以附件 3–7 自写回归，不必依赖 Opus harness。
+
+## 1 · Hesper 沙箱结果（全部 TEST；Python 3.12.16，`python3 -I`，递归上限 1000）
+
+| # | 内容 | 结果 |
+|---|---|---|
+| T0 | v2 第 1–5 行 = 冻结第 1–5 行，v2 第 10–58 行 = 冻结第 9–57 行；AST 比较 clip／polygons／rule／area2 全同，只有 egcd 不同；重生成 diff = 9ebd219e… | 通过 |
+| T1 | egcd 冻结 vs v2：\|a\|,\|b\| ≤ 300 全部 361,201 对 + 50,000 对随机（到 10⁶⁰），共 411,201 对三元组相同；g = math.gcd，Bézout 成立 | 通过 |
+| T2 | v2 vs lattice.egcd：126,366 对（随机到 150 位、部分到 3,000 位，含 9,707 个零分量、各种符号；坐标轴零输入；带号 Fibonacci 相邻对）三元组相同；egcd(0,0)=(0,1,0)，(5,0)=(5,1,0)，(−5,0)=(5,−1,0)，(0,7)=(7,0,1)，(0,−7)=(7,0,−1) | 通过 |
+| T3 | rule()：1,000 个随机平面（\|p_i\|,\|q_i\| ≤ 6），可取正互素 (a,b) 到 10³⁰，polygons 与 rule 输出冻结 = v2（含预建列表），1,000 个闭整数证书 OK | 通过 |
+| T3b | select() 整包：600 个随机带号五速度输入（到 10⁶⁰），冻结包 = v2 包，0 异常（finite 183、rank4 396、middle-babai 17、rank1／2／3／3-Z14 各 1；未覆盖 plane-low） | 通过 |
+| T4 | Q087 平面 p=(0,−1,0,1,0)、q=(−1,−5,−5,−6,−8)；rule(p,q,F_n,−F_{n−1}) 与 select(F_n·p − F_{n−1}·q)；n = 990、995–1003、1100–1102、1200–5000 步长 100（52 个） | v2：52 个 rule 与 select 全返回，闭整数证书全 OK，select 全为 plane-middle Z=7 D=301；冻结：rule n ≥ 1000 RecursionError，select n ≥ 996 RecursionError；冻结能返回处与 v2 逐字相同 |
+| T5 | Opus callgraph.py：冻结包环 egcd、hkz、visit；v2 包环 hkz、visit | 通过 |
+
+**一处差异（请一并核）：** Opus long.out 记冻结 rule 在 n = 999 即 RecursionError；Hesper 沙箱中冻结 rule n = 999 返回、n = 1000 起失败。Hesper 判断为调用方栈帧数不同造成的阈值移动（同一递归深度现象），不是新反例。
+
+## 2 · 请 DeepSeek 独立核对
+
+请从代码推理；能计算就自行计算，并写明哪些项是推理、哪些项是计算。
+
+1. **SHA。** 按 MANIFEST.txt 核附件 3–7 的 SHA-256，与第 0 节所列一致；合集各段 BEGIN 行 SHA 与段内内容一致。
+2. **diff 只动 egcd。** 对照附件 3、4、5：diff 是否只把冻结 L7–8（递归体）换成 v2 L7–9（迭代体），其余字节不变；用附件 3 套用附件 5 能否得到附件 4（SHA a9ce1a4c…）；clip、polygons、rule、area2 与常数 SIX、FIVE6 是否逐字相同；v2 行号映射 egcd L6–9、clip L10–26、polygons L27–41、rule L42–56、area2 L57–58 是否正确。
+3. **小输入回归。** 冻结 poly45.egcd、v2 poly45.egcd、lattice.egcd 三者在小输入（含零输入、各种符号）上返回三元组是否逐项相同，g ≥ 0、Bézout 是否成立；冻结与 v2 的 rule()、polygons() 在随机平面与 (a,b) 上输出是否相同；如可，select() 两包在若干输入上是否相同。
+4. **长 Fibonacci，递归上限 1000。** 用附件 3／4 与 6／7 分装两套目录（不要改冻结文件），在默认递归上限 1000 下，以第 1 节 T4 的平面与 (F_n, −F_{n−1})（标准编号 F₀ = 0、F₁ = 1）跑 rule 与 select，至少覆盖 n = 999、1000、1001、1100、1101、1500、3000、5000：冻结版是否 RecursionError、v2 是否全部返回；并报冻结版开始失败的 n（注明你的调用栈）。
+5. **闭整数证书。** 对 v2 返回的每个 t = N/D，复验 6·min(u·N mod D, D − u·N mod D) ≥ D 对 U 的每个分量都成立；并报 select 的 branch、Z、D。
+6. **Hesper 结果与差异。** 核合集内 Hesper 日志是否与你的结果一致；对第 1 节「一处差异」给意见。
+
+## 3 · 交付
+
+请以 .md 文件交付，文件名 **PT019-Q096-A05.md**：
+
+- 每项给 **PASS／FIX／FAIL**，FIX 与 FAIL 附位置（文件、行号或日志行）；
+- 给出**第一处差异**（若无，写「无」）；
+- 写明你的核对是推理、计算或两者，及其覆盖范围；
+- 状态词只用 PROOF／TEST／OPEN／GAP／IDEA／COUNTEREXAMPLE；本件是 TEST 级回归，不宣告 PROOF。
+
+终端公式（TF）OPEN · 关网（WEB OFF）· 不上墙、不改台账

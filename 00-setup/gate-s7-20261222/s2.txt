@@ -1,0 +1,23 @@
+./PT019-GATE-S7-A00.md: OK
+./audit.cpp: OK
+./expected/audit.txt: OK
+./expected/fable-quick.txt: OK
+./expected/finite4.txt: OK
+./expected/patterns.txt: OK
+./expected/planes4.txt: OK
+./expected/read_time.txt: OK
+./finite4.cpp: OK
+./inputs/PT019-GATE-A00-LV.zip: OK
+./inputs/PT019-GATE-S7-FABLE.zip: OK
+./lists.sh: OK
+./patterns.py: OK
+./planes4.cpp: OK
+./read_time.py: OK
+./replay.sh: OK
+PASS planes4
+PASS finite4
+PASS audit
+PASS patterns
+PASS read_time
+S7 A00 OK
+rc=0

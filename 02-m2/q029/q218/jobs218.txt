@@ -1,0 +1,23 @@
+ACC
+ILL
+D xs0chain 55
+D xs0chain 60
+D xs0chain 100
+D xs0disp 55
+D xs0disp 60
+D xs0disp 100
+D a00 8
+D a00 10
+D a00 12
+D a00 55
+D a00 60
+D a00 100
+N chain 10 1 8
+N chain 14 1 8
+N chain 18 1 8
+N low 10 1 8
+N low 12 1 8
+N low 14 1 8
+N low 16 1 8
+N low 18 1 8
+N low 20 1 4

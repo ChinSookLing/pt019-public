@@ -1,0 +1,42 @@
+PT019-Q101 · 给 小吉（A06）的复跑卡 · CL6 换基回放（TEST）
+2026-12-09（+08）｜A03 Hesper（代主席）→ A06 小吉
+状态词只用 TEST／OPEN／GAP。只有 GPT（A00）宣布 PROOF。关网（WEB OFF）。
+
+一、要做什么
+用新测试脚本 chain6_v5.py（= Q095 chain6_v4.py，只把关系基换成已签冻结件 zrd4.relation_basis，GPT Q054 ZR-D(4) PROOF）
+重跑 Q049 §8 的七条命令，回报输出的 SHA-256 与计数。只需 python3 标准库（3.12／3.13 均可），不联网，不装包。
+
+二、步骤
+1. 解压 PT019-Q101-PKG.zip，进入目录 PT019-Q101-PKG/。
+2. 先核对包本身：ZIP 的 SHA-256 应为 Hesper 交件时给出的值（见交件消息）。
+3. 核对输入：  sha256sum -c INPUT.sha256      应 11/11 OK（冻结件 zrd4 175ab6d4…、chain6 53a9bfe5…、cl7load 7272416b…、三个 zip）
+4. 试跑（约 15 秒）：  bash RUN101.sh pilot      out/rc.txt 三行 rc=0
+5. 全跑（9 核并行约 4 分钟，单核串行约 12 分钟）：  bash RUN101.sh
+   若环境单次执行有时限，可逐条手动跑（先做一次第 4 步以解出 ext/），每条在包目录下：
+     Q089_TSV=out/NAME.a49.tsv Q092_F5TSV=out/NAME.f5.tsv Q095_FTSV=out/NAME.fchk.tsv Q101_CHAIN=out/NAME.chain.tsv python3 -I chain6_v5.py ARGS > out/NAME.out
+     NAME／ARGS：chain6／sample 49 12；chain6b／sample 50 12；chain6s／sample-signed 49 12；edge／edge 2 20；e0／e0 1 300；zr7／zr 7 400；zr8／zr 8 3000
+   然后：  cd out && sha256sum -c ../EXPECTED.sha256
+6. 截止：2026-12-10 20:00（+08）前回报。
+
+三、预期（Hesper 沙盒，Python 3.12.16；本卡 EXPECTED.sha256 共 27 行）
+- 七条全部 rc=0；*.err 为空；输出中无 F5FAIL／A49FAIL／ZRBOUND／F5OOD 行。
+- chain6、chain6b、chain6s 各 48/48 出证；edge 313/313；e0 300 个输入全过。CHECK6 失败 0，CHECK5 失败 0。
+- out/ 下 27 个文件与 EXPECTED.sha256 逐字节相同（27/27 OK）。关键几个：
+  chain6.out   1373e62f5741cedc06940037c14596237a07c6f9f0c426e19e487eccc5469b9f
+  chain6b.out  89c8d3f558c865f57bf3ae74defc3b2fee1846365fc63a2bb1c3d2ea5cf731e5
+  chain6s.out  efaeee28592ea5cc7f7012262f1a9db79c6f7f88a5fbc21cf8c05fb8912ecbfc
+  edge.out     d9dd22808176f6504a310eeb31a65dc3824e7e7addd42e2b716cc985cfa2f883
+  e0.out       22dced5739d35b9168ed8e9c6d38f64feedbfdfc85306bba4096f5d2aa381174
+  zr7.out      0e1ce29c2bcf9332e6b427d4c8a57f09535f16a9a5d54397118641dbafd3f254
+  zr8.out      9227260e0647d18b392175746990c34e004661accc0667c616f563cfd46ee8b8
+- 链上 ZR 失败点：zrd4.failure_ok（L83）全部成立（chain6 22/22，chain6b 16/16）；压力测试失败 640（zr7）＋4,706（zr8）全部成立。
+
+四、请回报（纯文本即可，不必回传整个目录）
+1. python3 -V、CPU 核数、每条命令的 rc 与用时（out/rc.txt 全文）。
+2. sha256sum -c INPUT.sha256 结果（OK 数）。
+3. out/OUT.sha256 全文（27 行），以及对 EXPECTED.sha256 的 -c 结果（OK／FAILED 数；如有 FAILED，列出文件名）。
+4. 各 .out 末尾的汇总行（以 CHAIN6、ZR (IDEA)、ZR-STRESS、EDGE、E0(6)、Q089、Q092、Q095、Q101 开头的行）。
+5. 任何异常或 .err 内容原文。
+不要改任何文件；冻结件只读。如有不一致，照实回报即可，不需修复。
+
+终端公式（TF）OPEN · 关网（WEB OFF）· 不上墙、不改台账　—— Hesper · PT019-Q101

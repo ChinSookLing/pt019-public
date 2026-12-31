@@ -1,0 +1,132 @@
+./PT019-R7-A00-DECISION.md: OK
+./deps/LeafA06.lean: OK
+./deps/NodeImage.lean: OK
+./deps/PT019-R7-A00-FINAL.zip: OK
+./deps/R7Lemmas.lean: OK
+./deps/R7_Consume.lean: OK
+./deps/R7_Euclid.lean: OK
+./deps/Radius.lean: OK
+./lean.sh: OK
+./proof/Join.lean: OK
+./proof/Review.lean: OK
+./proof/Support.lean: OK
+./replay.sh: OK
+./tests/data/results_all.json: OK
+./tests/data/results_table_final.csv: OK
+./tests/data/supplement_results.json: OK
+./tests/data/transplant_results.json: OK
+./tests/decision.py: OK
+./tests/decision.txt: OK
+./tests/ledger.py: OK
+./tests/ledger.txt: OK
+37 pivot, folded /11 [5, 4, 2, 3, 4]
+37 grid, folded minima /37 for y=0..18 [0, 1, 2, 3, 4, 5, 6, 2, 3, 1, 3, 4, 1, 2, 4, 1, 6, 6, 2]
+37 signed congruences, zero vector included: [((-6, False), 1), ((0, False), 27), ((0, True), 36), ((6, False), 1)]
+Short 13 min margin 6 11/96
+Critical corrected eta=0 12 min margin 9 53176469/1904185472
+rank 2 n14 rational upper 20q 56938852416855630001/57450431734280640720
+new rank-3 class bounds
+repeat 5
+T<=2 19/3
+T3 overlap 7
+T3 disjoint pairs 31/5
+T4 4
+L3 witness 3 3/8 3/2 4 [(0, 1), (3, 6), (6, 8)]
+support check (2, 3, 5, 7) (2, Fraction(1, 2), Fraction(3, 2), [(0, 1), (3, 4)])
+support check (1, 2, 3, 4, 5, 6) (5, Fraction(5, 16), Fraction(23, 16), [(0, 1), (3, 12), (4, 16), (5, 6)])
+support check (1, 1, 2, 3, 5, 7) (5, Fraction(5, 16), Fraction(47, 16), [(0, 1), (2, 2), (3, 10), (4, 8), (5, 14)])
+support check (2, 3, 5, 7, 11, 13, 17) (6, Fraction(3, 16), Fraction(99, 32), [(0, 1), (3, 6), (4, 8), (5, 18), (6, 2), (7, 4)])
+support sample counts by rank [(0, 314), (1, 303), (2, 244), (3, 111), (4, 195), (5, 252)]
+A00-Math §2.2 exceptions / max / tested 52 74 31482
+PT019 decision TEST PASS
+family b,n,s0 ; odd counts 7 20 13 [(13, 14)]
+family b,n,s0 ; odd counts 8 23 15 [(15, 16)]
+family b,n,s0 ; odd counts 9 26 17 [(17, 18)]
+family b,n,s0 ; odd counts 10 27 17 [(17, 20)]
+family structural checks b=7..100 PASS
+A08 rows / main / supplemental / transplant / total: 56 1916 1309 108 3333
+accepted / timeout / main timeout: 3210 123 101
+main k0 nodes: 14
+main descents_pc1333 records / sum: 1916 1760
+main descents_pc1333_from_k0 records / sum: 1916 0
+main pc1333_trigger records / sum: 1916 0
+all k0 nodes: 14
+all descents_pc1333 records / sum: 3225 2168
+all descents_pc1333_from_k0 records / sum: 3225 0
+all pc1333_trigger records / sum: 3333 0
+A08 table and exact integer acceptance PASS
+check TEST PASS
+guards TEST PASS
+pair TEST PASS
+pivot TEST PASS
+short TEST PASS
+width TEST PASS
+puck TEST PASS
+Lean (version 4.16.0, aarch64-unknown-linux-gnu, commit 128a1e6b0a82, Release)
+'PT019Spec.R7.puckHole' depends on axioms: [propext, Quot.sound]
+'PT019Spec.R7.puckTwelve' depends on axioms: [propext, Quot.sound]
+'PT019Spec.R7.coreNamed' depends on axioms: [propext, Quot.sound]
+'PT019Spec.R7.holeRead' depends on axioms: [propext, Quot.sound]
+'PT019Spec.R7.holeBox' depends on axioms: [propext, Quot.sound]
+'PT019Spec.R7.reduce' depends on axioms: [propext, Quot.sound]
+'PT019Spec.R7.strict' depends on axioms: [propext, Quot.sound]
+'PT019Spec.R7.demoByFormula' depends on axioms: [propext, Quot.sound]
+'PT019Spec.R7.afterIff' depends on axioms: [propext, Quot.sound]
+'PT019Spec.R7.afterClose' depends on axioms: [propext, Quot.sound]
+'PT019R7.L1_colop' depends on axioms: [propext, Quot.sound]
+'PT019R7.L2_swap' depends on axioms: [propext, Quot.sound]
+'PT019R7.L3_fix' depends on axioms: [propext, Quot.sound]
+'PT019R7.L4_check' depends on axioms: [propext, Quot.sound]
+'PT019R7.L5_round' depends on axioms: [propext, Quot.sound]
+'PT019Spec.R6Slice.projectionSweep_of_dual_radius' depends on axioms: [propext, Quot.sound]
+'PT019Spec.R7Sol.rootImg' depends on axioms: [propext, Quot.sound]
+'PT019Spec.R7Sol.shearImg' depends on axioms: [propext, Quot.sound]
+'PT019Spec.R7Sol.swapImg' depends on axioms: [propext, Quot.sound]
+'PT019Spec.R7Sol.euclidImg' depends on axioms: [propext, Quot.sound]
+'PT019Spec.R7Sol.fixImg' depends on axioms: [propext, Quot.sound]
+'PT019Spec.R7Sol.readBox' depends on axioms: [propext]
+'PT019Spec.R7Sol.atExit' depends on axioms: [propext]
+'PT019Spec.R7Sol.centerReadback' depends on axioms: [propext]
+'PT019Spec.R7Sol.leafReadback' depends on axioms: [propext]
+'PT019Spec.A06R7.scanIff' depends on axioms: [propext, Quot.sound]
+'PT019Spec.A06R7.zeroImage' depends on axioms: [propext]
+'PT019Spec.A06R7.leafOfScan' depends on axioms: [propext, Quot.sound]
+'PT019Spec.A06R7.readOps' does not depend on any axioms
+'PT019Spec.A06R7.readTailIsSteps' depends on axioms: [propext]
+'PT019Spec.A06R7.tailRead' depends on axioms: [propext, Quot.sound]
+'PT019Spec.A06R7.localReadback' depends on axioms: [propext, Quot.sound]
+'PT019Spec.A06R7.readback174_of_entry' depends on axioms: [propext, Quot.sound]
+'PT019Spec.R7Consume.consume_spec' depends on axioms: [propext, Quot.sound]
+'PT019Spec.R7Consume.clamp_width' depends on axioms: [propext, Quot.sound]
+'PT019Spec.R7Consume.fresh_left_le' depends on axioms: [propext, Quot.sound]
+'PT019Spec.R7Consume.radLoop_eq' depends on axioms: [propext, Quot.sound]
+'PT019Spec.R7Consume.dfsL_steps_lt' depends on axioms: [propext, Quot.sound]
+'PT019Spec.R7Consume.bridge' depends on axioms: [propext, Quot.sound]
+'PT019Spec.R7Euclid.nb_mono' depends on axioms: [propext, Quot.sound]
+'PT019Spec.R7Euclid.pstep_nn' depends on axioms: [propext, Quot.sound]
+'PT019Spec.R7Euclid.pstep_bound' depends on axioms: [propext, Quot.sound]
+'PT019Spec.R7Review.safe37' depends on axioms: [propext, Quot.sound]
+'PT019Spec.R7Review.grid37' depends on axioms: [propext, Quot.sound]
+'PT019Spec.R7Review.empty37' depends on axioms: [propext, Quot.sound]
+'PT019Spec.R7Review.oldP37' does not depend on any axioms
+'PT019Spec.R7Review.onlyZero37' depends on axioms: [propext, Quot.sound]
+'PT019Spec.R7Review.noStrengthening' depends on axioms: [propext, Quot.sound]
+'PT019Spec.R7Review.touchDiv' depends on axioms: [propext, Quot.sound]
+'PT019Spec.R7Review.rankTwoTail' depends on axioms: [propext, Quot.sound]
+'PT019Spec.R7Join.tailAudit' does not depend on any axioms
+'PT019Spec.R7Join.keepLength' depends on axioms: [propext, Quot.sound]
+'PT019Spec.R7Join.prev170' depends on axioms: [propext, Quot.sound]
+'PT019Spec.R7Join.leafLift' depends on axioms: [propext, Quot.sound]
+'PT019Spec.R7Join.leafEntryOfScan' depends on axioms: [propext, Quot.sound]
+'PT019Spec.R7Join.outputFromFrames' depends on axioms: [propext, Quot.sound]
+'PT019Spec.R7Join.joinConditional' depends on axioms: [propext, Quot.sound]
+'PT019Spec.R7Join.signedRem' depends on axioms: [propext, Quot.sound]
+'PT019Spec.R7Join.signedStep' depends on axioms: [propext, Quot.sound]
+'PT019Spec.R7Join.bitsPos' depends on axioms: [propext, Quot.sound]
+'PT019Spec.R7Join.boundBits' depends on axioms: [propext, Quot.sound]
+'PT019R7Support.signedRecovery' depends on axioms: [propext, Quot.sound]
+'PT019R7Support.rankThreeTail' depends on axioms: [propext, Quot.sound]
+'PT019R7Support.largeTail' depends on axioms: [propext, Quot.sound]
+'PT019R7Support.sparseCount' depends on axioms: [propext, Quot.sound]
+Lean 10 + 32 + 23 = 65 dependency checks PASS
+R7 A00 DECISION replay PASS

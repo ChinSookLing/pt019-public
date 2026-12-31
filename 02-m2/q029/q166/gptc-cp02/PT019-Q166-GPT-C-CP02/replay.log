@@ -1,0 +1,8 @@
+command: python3 -I -S -B recalc.py
+Python: 3.13.5
+input hashes verified: 97; 5 zip members matched; supplemental + CP01 reference hashes verified
+static call rows: 901; local parameter rows: 135
+CP01 trace reference checked: 338; L146: 18; branches: {'finite': 47, 'middle-babai': 61, 'rank1': 117, 'rank2': 43, 'rank3': 46, 'rank3-Z14': 12, 'rank4': 12}; not rerun in CP02
+finite mask bits checked: 1429194; mismatches: 0; ones: 956974
+fresh finite replays: 52; fresh Q161 geometry baselines: 2; mismatches: 0
+full loader/chain not run; missing dependencies. Arithmetic and runtime parameters kept separate.

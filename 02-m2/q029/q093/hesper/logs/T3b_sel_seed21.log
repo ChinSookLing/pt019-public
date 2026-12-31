@@ -1,0 +1,5 @@
+T3b SELECT seed=21: 600 random signed 5-speed inputs (up to 1e60): frozen package and v2 package return identical (time, branch, Z, D) on every input; exceptions 0; branches {'finite': 183, 'middle-babai': 17, 'rank1': 1, 'rank2': 1, 'rank3': 1, 'rank3-Z14': 1, 'rank4': 396}
+
+real	0m59.698s
+user	0m27.705s
+sys	0m0.040s

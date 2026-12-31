@@ -1,0 +1,4 @@
+EDGE seed=2 families=2: |x|_1 - 15L -> route counts {} (LR2-SQ only above, equality layer to table, all accepted)
+Q089 A49: sub-threshold calls 0 (distinct u 0), A49 branches {}, A49 fail/raise 0; CHECK6 pass 0 fail 0
+Q092 F5: F5-INT centre calls 0 (distinct v 0), by site {}, branches {}, #distinct|v| {}, strict 0, max d 0; out-of-domain 0, fail/raise 0; CHECK5 pass 0 fail 0
+Q095 F5-adapter: calls 0, dedupe removed rows 0, sign normalised 0, idempotent 0; passed lengths {}

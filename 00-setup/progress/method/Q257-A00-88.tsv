@@ -1,0 +1,89 @@
+cell	frozen_row	frozen_label	original_status	first_round	recommendation	A00_action	evidence	red_frame	caption	A00_scope
+S001	M2 N=6 不靠掃描	K11 λ≤2 全量 · 缺鍵集驗證	TEST·待升	R01	K	KEEP	TEST	無	K11 λ≤2 全量 · 缺鍵集驗證	Q028／R01 的 492 分片、983,235 筆支持全量運行。未給規範目標全集及精確集合差，不能簽無缺鍵。
+S002	M2 N=6 不靠掃描	chain6_v10 基線 · Q182 TEST	TEST·終點	R01	T	GREEN	TEST	無	chain6_v10 基線 TEST	Q182／Q183 歷史 v10。R01 有兩次生成、60 份輸出雜湊及 14,713 筆證書記錄。與 S016 共用收據。
+S003	M2 N=7 不靠掃描	cl7chain_v4 · Q132 TEST	TEST·終點	R02	T	KEEP	TEST	無	Q132 v4 歷史 TEST	沿 Q255 T8 留歷史 v4。104 份輸出對上，舊族表 27 項相符、8 項未比。不可借用 v6-lr7 的驗收。
+S004	M2 今日簽核 12-09	LR2-SQ 9 見證 · Q147 TEST	TEST·待升	R03	T	GREEN	TEST	無	LR2-SQ 9 見證 TEST	Q143／Q147 的 v7 固定刪第 3 項（從 0 起算）。A00 重算 9 例共 45 個座標，最小餘量 +1。只收定向見證。
+S005	M2 今日簽核 12-09	int_kernel 綁定 · Q148 TEST	TEST·待升	R03	T	GREEN	TEST	無	int_kernel 綁定 TEST	Q141／Q148 的兩鏈插樁。CL7 合計改為 18,722 次，違例 0。Q192 的整數包絡依原域引用。
+S006	M2 今日簽核 12-09	GPT-C 位成本表 · v1 TEST	TEST·待升	R03	T	GREEN	TEST	無	GPT-C 位成本 v1 TEST	Q162 v1 的三表各兩輪，6/6 相符，與 Q166 的 18 項相合。保留歷史模型。
+S007	M2 G3 工程・總量	poly45 遞迴 · Q090 反例	COUNTEREXAMPLE	R04	X	X	COUNTEREXAMPLE	無	poly45 遞迴 COUNTEREXAMPLE	依 Q090 封存舊 poly45.rule 的遞迴深度故障。原始程式缺件照記，修後 v2 另驗。
+S008	M2 G3 工程・總量	poly45 v2 壓測 · Q100 TEST	TEST·終點	R04	T	GREEN	TEST	無	poly45 v2 壓測 TEST	Q100 歷史收據 136 項任務、56,526 行。補測 56 例另計，未重建歷史逐例原檔。
+S009	M2 G3 工程・總量	路徑表 v1.3 · 26 行阻塞	TEST·終點	R04	T	GREEN	TEST	無	路徑表 v1.3 TEST	v1.3 共 41 行，當時 26 行阻塞、15 行其餘。只收快照計數。
+S010	M2 G3 工程・總量	A49 位成本 · Q171 TEST 基線	TEST·待升	R04	T	GREEN	TEST	無	A49 位成本 TEST	Q171 的 A49 條件基線。CP06 的 29 項與 CP05 的 13 項相符。未簽全域位成本。
+S011	M2 G3 工程・總量	P7 互斥包絡 · Q183 採用	OPEN·在做	R04	T	GREEN	TEST	無	Q183 互斥包絡採用 TEST	R05 補核 Q183 §2 的採用決定。五族互斥出口逐係數取大，僅收公式對帳，公共段與 Δ₇ 另計。
+S012	M2 G3 工程・總量	long plane-low · 自然覆蓋 GAP	OPEN/GAP	R04	K	KEEP	GAP	無	long plane-low · 自然覆蓋 GAP	長輸入走到其他出口，不能證明長 plane-low 自然可達或不可達。
+S013	M2 G3 工程・總量	全鏈無掃描總簽	OPEN/GAP	R04	K	KEEP	OPEN	無	全鏈無掃描總簽	所有底層路徑免掃描的總簽仍缺全域論證。Q254 的凍結殘餘覆蓋維持原簽。
+S014	M2 今日 12-10	umn_v2 採用 P5 · Q182 TEST	TEST·終點	R05	T	GREEN	TEST	無	umn_v2 採用 P5 TEST	Q172／Q182 的 umn_v2 兩次重建同雜湊。限 P5 採用，聯合載入另見 S027。
+S015	M2 今日 12-10	v9 替換回放 · 逐位元一致	TEST·終點	R05	T	GREEN	TEST	無	v9 替換回放 TEST	v9 替換七條命令與 30 份摘要按原收據驗收。未重新執行整鏈。
+S016	M2 今日 12-10	chain6_v10 · CL6 TEST 基線	TEST·終點	R05	T	GREEN	TEST	無	chain6_v10 TEST	CL6 v10 版本釘點與 Q183 §4 一致。與 S002 同一歷史基線。
+S017	M2 今日 12-10	Q173 GPT-C 終版 · T3 齊件 Q183	TEST·終點	R05	T	GREEN	TEST	無	Q173 GPT-C 終版 TEST	Q173 T3 終版 26/26 相符，依 Q183 收件。只核交件完整性與計算。
+S018	M2 今日 12-10	κ≥2 下界 · Q179 TEST	TEST·待升	R05	P	GREEN	PROOF	無	κ≥2 必要下界 PROOF	凍結三欄單行整數核的統一常數必有 κ≥2。見獨立證明，不含任何上界。
+S019	M2 今日 12-10	SRM κ≤3 · Q179 卡情形 C	OPEN/GAP	R05	K	KEEP	OPEN	無	SRM κ≤3 · Q179 卡情形 C	Q179 主元對歸納情形 C 仍缺全稱論證。S018 無法推出 κ≤3。
+S020	M2 今日 12-10	S 族可達性 · OPEN	OPEN/GAP	R05	K	KEEP	OPEN	無	S 族可達性 · OPEN	S 族的自然路徑可達性未決。條件式上界依賴的 SRM 假設尚未證成。
+S021	M2 今日 12-10	GPT-C C_R7 Q177 · 4/4 Q183 收件	TEST·終點	R05	T	GREEN	TEST	無	GPT-C C_R7 Q177 TEST	Q177 四段依 Q183 收齊。R05 的 10 項算術一致，限舊表版交件。
+S022	M2 今日 12-10	DeepSeek 復算 · Q180 0 差 TEST	TEST·終點	R05	T	GREEN	TEST	無	DeepSeek 復算 TEST	Q180 的 111 項代入、54 項上取整和兩個 UMN 多項式相符。只收可核數據。
+S023	M2 Q182 簽核 12-10	C_F5 雙方複算 · TEST 條件 待裁	TEST·待升	R06	T	KEEP	TEST	留	C_F5 上價 TEST 條件	Q222 的 C_F5 四係數及 42 次代入相符。仍欠實裝成功支、包裝器與連續暫態的同模型上價。沿 Q253 #7。
+S024	M2 Q182 簽核 12-10	Φ_split · IDEA	IDEA	R06	K	KEEP	IDEA	無	Φ_split · IDEA	Φ_split 僅保留提案，採用模型沿 Φ_V2。
+S025	M2 Q182 簽核 12-10	GAP① 關閉 · v10 預設路徑	TEST·終點	R06	T	GREEN	TEST	無	v10 預設路徑 TEST	僅核 v10 預設路徑排除舊問題。額外診斷及 Δ₆ 不併入。
+S026	M2 Q182 簽核 12-10	GAP② 已計價 · Q183 TEST 待裁	TEST·待升	R06	T	GREEN	TEST	撤	舊 R7 族表計價 TEST	Q177／Q183 舊 R7 成功域族表已計價。限冷快取、Q134 粗界及 Φ_V2。此歷史交件可撤紅框。
+S027	M2 Q182 簽核 12-10	T6 v10+umn_v2 · 實載 TEST	TEST·終點	R06	T	GREEN	TEST	無	T6 v10+umn_v2 TEST	T6 的 v10 與 umn_v2 實載及版本對照成立。限原配置。
+S028	M2 Q182 簽核 12-10	Qwen GAP-01..14 · Q222 已裁 TEST	TEST·終點	R06	T	GREEN	TEST	無	Qwen GAP-01..14 TEST	Qwen 的 14 項已與 Q222 對讀。GAP-03 屬措辭，該格只收審查紀錄。
+S029	M2 Q182 簽核 12-10	DeepSeek C_F5・HNF · 複算 PASS 已裁	TEST·終點	R06	T	GREEN	TEST	無	DeepSeek C_F5・HNF TEST	Q185-A05 的 C_F5 與 HNF 複算收件。未將未核的 C3 傳遞併入結論。
+S030	M2 今日 12-11	G6 覆蓋 v1 · Q195 TEST	TEST·終點	R07	T	GREEN	TEST	無	G6 覆蓋 v1 TEST	Q195 的 G6 v1 站點總數對帳成立，限當時清單。
+S031	M2 今日 12-11	h=e+1・q 161 · Q195 採用	TEST·終點	R07	T	GREEN	TEST	無	h=e+1・q 161 TEST	五族的 h=e+1 與 q 的 161 口徑依 Q195 採用，僅收參數對照。
+S032	M2 今日 12-11	D43 42 站 · TEST・473 OPEN	TEST·終點	R07	T	GREEN	TEST	無	D43 42/43 TEST・站 473 OPEN	Q197 的 D43 回放觸發 42/43 站。站號 473 仍 OPEN。測試格只收這次覆蓋紀錄。
+S033	M2 今日 12-11	B 類 65 站 · Q199 S1 TEST	TEST·終點	R07	T	GREEN	TEST	無	B 類 65 站 TEST	Q199／Q201 的 B 類 65 站歸屬相符。另 4 站分列。
+S034	M2 今日 12-11	C_R7 合成 · TEST 條件	TEST·待升	R07	T	KEEP	TEST	無	C_R7 合成 TEST 條件	五族舊表的算術成立。現行 LR7、聯合域、實際分派及尾段計價未整合。沿 Q253 #9。
+S035	M2 早晨 12-11	5a+7 · 反例	COUNTEREXAMPLE	R08	X	X	COUNTEREXAMPLE	無	5a+7 COUNTEREXAMPLE	凍結 dom7.rank 第四主元後，a=8 時原例分子 53 位，另例 49 位，均超過 47。限舊儲存界。
+S036	M2 早晨 12-11	S2A 40/268 · 非作者 TEST	TEST·終點	R08	T	GREEN	TEST	無	S2A 40/268 TEST	S2A 40 站的非作者核與 17 表重放相符，限該批。
+S037	M2 早晨 12-11	A268 268/268 · TEST 已交付	TEST·終點	R08	T	GREEN	TEST	無	A268 268/268 TEST	A268 站號集合 268/268 相符。R09 補 S2B/C/D 的 63 表。收交付覆蓋。
+S038	M2 早晨 12-11	站 407 排序常數 · GAP	OPEN/GAP	R08	K	KEEP	GAP	無	站 407 排序常數 · GAP	站 407 的條件比較費可算，與實際排序控制流的最壞比較次數尚未綁定。
+S039	M2 早晨 12-11	ZR 暫態位寬 · 容器成本 OPEN	OPEN/GAP	R08	K	KEEP	OPEN	無	ZR 暫態位寬 · 容器成本 OPEN	ZR 輸出證書界不控制全部內部暫態與容器執行成本。
+S040	M2 上午 12-11	P6／P7 合成 · TEST 條件	TEST·待升	R09	T	KEEP	TEST	無	P₆/P₇ 合成 TEST 條件	R10 補核 S4 的 17 表。現行 P₆／P₇ 的分支、公共尾段與 Δ₆／Δ₇ 未全數對帳。沿 Q253 #10。
+S041	M2 上午 12-11	T6 差分回歸 · GPT-C 30/30	TEST·終點	R09	T	GREEN	TEST	無	T6 差分回歸 TEST	T6 兩輪各 30/30，證書記錄與 S002 重疊。收差分回歸，勿累加為獨立樣本。
+S042	M2 上午 12-11	FP-ORDER-R7 · 三組反例	COUNTEREXAMPLE	R09	X	X	COUNTEREXAMPLE	無	FP-ORDER-R7 COUNTEREXAMPLE	三個局部浮點角序反例各有 1,772 條提升，秩 4。未證自然高秩路徑失敗。
+S043	M2 現在 12-11	n(n−1)/2 · 反例	COUNTEREXAMPLE	R10	X	X	COUNTEREXAMPLE	無	n(n−1)/2 COUNTEREXAMPLE	三元素 [1,2,0] 在所報 3.13.5 紀錄比較 5 次，大於 3。否定該通用比較上限。
+S044	M2 現在 12-11	FP 起點 2^53 · 反例	COUNTEREXAMPLE	R10	X	X	COUNTEREXAMPLE	無	FP 起點 2^53 COUNTEREXAMPLE	舊 CL7 定向族於 2^53 觸發浮點合併。限具名輸入與環境，不稱所有族最小起點。
+S045	M2 現在 12-11	T3c 無並列錯序 · 反例	COUNTEREXAMPLE	R10	X	X	COUNTEREXAMPLE	無	局部無並列錯序・R10 新例	封存無並列錯序。舊 T3c 在本輪出現並列，無並列見證採 R10 種子 210045 第 9 例，兩者分列。
+S046	M2 現在 12-11	CL6 P5-b · 凍結 TEST 基線	TEST·終點	R10	T	GREEN	TEST	無	CL6 P5-b TEST	Q212 的 CL6 P5-b 凍結配置按回歸基線收件。
+S047	M2 現在 12-11	g2cl7_v4・v5-test · G6 候選 TEST	TEST·終點	R10	T	GREEN	TEST	無	v5 候選 TEST・22 完成／6 未完	只收 v5-test 候選比較紀錄。28 項中 22 項完成比對、6 項資源耗盡未完成。不得寫 28/28 求解成功。
+S048	M2 現在 12-11	R7 建表規模 · GAP	OPEN/GAP	R10	K	KEEP	GAP	無	R7 建表規模 · GAP	Q216 保證指定自然域有限。實用建表規模與資源上界仍未給出。
+S049	M2 現在 12-11	自然可達 Q213 · TEST・Q216 已裁	TEST·終點	R10	T	GREEN	TEST	無	自然可達 Q213 TEST	Q213 的 42 份回執及 6 項 HNF 相符。可達性推論限 Q216 已簽域。
+S050	M2 現在 12-11	LR7-IP Q214 · Q217 已審 TEST	TEST·終點	R10	T	GREEN	TEST	無	LR7-IP Q214 TEST	Q214／Q217 的 6 次直接適配器呼叫，未建表。A00 重驗六份證書，限局部介面。
+S051	M2 現在 12-11	站 407 listsort · 源級 GAP	OPEN/GAP	R10	K	KEEP	GAP	無	站 407 listsort · 源級 GAP	站 407 的 CPython 3.12.16 listsort 源級綁定仍缺。與 S038 共用同一問題。
+S052	M2 下午 12-11	緊界・2^55 排除 · OPEN	OPEN/GAP	R11	K	KEEP	OPEN	無	緊界・2^55 排除 · OPEN	dim 4/5 的具名排除不可推到 dim 1–3。高秩自然高度緊界仍待證。
+S053	M2 下午 12-11	顯式 K≈2^61.1 · Q226 一致 待裁	TEST·待升	R11	T	KEEP	TEST	留	顯式 K 上界 TEST 條件	k225 的 K4 數值及 K5/K6 係數可重建。逐層 K3 父寬傳遞未接完，顯式 K 上界仍待證。沿 Q253 #11。
+S054	M2 下午 12-11	v6-lr7 聯合回歸 · Q218 TEST	TEST·待升	R11	T	GREEN	TEST	無	v6-lr7 聯合回歸 TEST	Q218 的 3,938 對新舊記錄、7,876 份證書全核。限 v6-lr7 聯合回歸，未另重跑全部分派。
+S055	M2 下午 12-11	P7 acc・LR7 · OPEN 缺 L_d 基	OPEN/GAP	R11	K	KEEP	OPEN	無	現行 L_d／LR7 合成 OPEN	已找回舊 L_d。現行同模型的 L_d、B_d 與 LR7 專屬費用仍未合成。
+S056	M2 傍晚 12-11	dim5 C_ok 30/30 · Q222 TEST	TEST·終點	R12	T	GREEN	TEST	無	dim5 C_ok 30/30 TEST	Q221／Q222 的 dim 5 兩輪各 30/30，限局部 C_ok 計數與求解。自然覆蓋另論。
+S057	M2 傍晚 12-11	全 u 快取 · Q222 取消	TEST·終點	R12	T	GREEN	TEST	無	取消全 u 快取 TEST	觀測 1,852 個相異輸入，無重複。收 Q222 取消全 u 快取的當時決定。
+S058	M2 傍晚 12-11	Q219 K2 原式 · 反例 E=I_2/2	COUNTEREXAMPLE	R12	X	X	COUNTEREXAMPLE	無	Q219 K2 原式 COUNTEREXAMPLE	E=I₂/2 時舊式給 I₂/4，整性失敗。清分母後修正式給 4I₂。只封存原式。
+S059	M2 夜晚 12-11	C3 層表 29 行 · Q227 TEST	TEST·終點	R13	T	GREEN	TEST	無	C3 層表 29 行 TEST	R14 補回 Q223 的五件，C3 層表 7+11+11=29 行逐位元組一致。
+S060	M2 夜晚 12-11	FP1 邊界 264→144s · Q224 TEST	TEST·終點	R13	T	GREEN	TEST	無	FP1 邊界 264→144s TEST	Q224 的 FP1 邊界執行時間 264→144 秒按原機收據。只收該次觀測。
+S061	M2 夜晚 12-11	等號出口合法 · Q227 已裁	TEST·終點	R13	T	GREEN	TEST	無	等號出口合法 TEST	1,791 份等號與 61 份嚴格證書均合規。終端用 ≥，不改 (d) 的嚴格判準。
+S062	M2 夜晚 12-11	MISS 樁測 11/11 · Q229 TEST	TEST·終點	R13	T	GREEN	TEST	無	MISS 樁測 11/11 TEST	Q229 的 11/11 函數級樁測。未據此認定自然分派可達。
+S063	M2 夜晚 12-11	GSO 鎖 r・m・s · Q230 0 違例	TEST·終點	R13	T	GREEN	TEST	無	GSO 鎖 r・m・s TEST	Q230 的 2,060 次 GSO 觀測零違例。只收表列 r、m、s。
+S064	M2 夜晚 12-11	K5・K6 數表 · Q234 TEST	TEST·終點	R13	T	GREEN	TEST	無	K5・K6 數表 TEST	Q234 的 K5/K6 數表，63 項係數、10 項數值對上。與 S053 的全程上界分開。
+S065	M2 夜晚 12-11	gso 構造計數 · Q247 已裁 TEST	TEST·終點	R13	T	GREEN	TEST	無	gso 構造計數 TEST	Q247 的 B5、B7 分別為 678／11,663 及 36／370（呼叫／GSO）。D1、D2 分計。
+S066	M2 深夜 12-11	×0.725 總價比 · Q234 TEST	TEST·終點	R14	T	GREEN	TEST	無	C2 求解器係數比 0.725 TEST	C2 比 0.724853493193，V2 比 1.023513831136。只限 TOTAL(solve) 候選係數比，非耗時。
+S067	M2 深夜 12-11	c3=4 文字 · 反例・勘誤	COUNTEREXAMPLE	R14	X	X	COUNTEREXAMPLE	無	c₃ 舊誤值・正值 4	封存錯誤舊文字。2×3×(3/2)²=27/2，介於 8 與 16，正確 c₃=4。生成器無須改。
+S068	M2 深夜 12-11	R2/B5/B7 全域綁定 · GAP	OPEN/GAP	R14	K	KEEP	GAP	無	R2/B5/B7 全域綁定 · GAP	Q251 有條件入口界。R2／B5／B7 各站的全域暫態及費用尚未完整綁定。
+S069	M2 深夜 12-11	Q236 S1–S3 · Q247 已裁 TEST	TEST·終點	R14	T	GREEN	TEST	無	Q236 S1–S3 TEST	Q236 三段沿 Q247 收件。7,592 筆證書、12,033 筆 GSO 紀錄為舊回執核對。
+S070	M2 深夜 12-11	DeepSeek 複算 · Q238・Q239 TEST	TEST·終點	R14	T	GREEN	TEST	無	DeepSeek 複算 TEST	Q238／Q239 的復算與 Q240 勘誤相符。V2 的 b⁴ 來自 P06＋P07，尾段須含 C02。
+S071	M2 深夜 12-11	[R1] L438 預檢 · GAP	OPEN/GAP	R14	K	KEEP	GAP	無	[R1] L438 預檢 · GAP	L438 的短路呼叫式沿 Q240。全域預檢寬度與逐事件計價尚未接完。
+S072	M2 晚間 12-11	C05 五族對帳 · Q247 TEST	TEST·終點	R15	T	GREEN	TEST	無	C05 五族對帳 TEST	五族的 C05 各記一次，納入 T_d，公共尾段不重計。
+S073	M2 晚間 12-11	m=3 入口 s=13 · Q250 TEST 條件	TEST·待升	R15	T	GREEN	TEST	無	m=3 樣本峰值 13 TEST	m=3 正常鏈樣本峰值 s_E=13。每輪 12,322 筆，兩輪有重複。不得把 13 當作任意輸入上界。
+S074	M2 晚間 12-11	C2/V2 價表 · Q250 TEST 條件	TEST·待升	R15	T	KEEP	TEST	無	C2/V2 價表 · Q250 TEST 條件	四組主表算術相符。全域 C2/V2 價表仍欠 G1／G2 暫態傳遞與逐呼叫合成。Q254 的 G4 補驗沿原域收件。
+S075	M2 晚間 12-11	Q215 G6 FINAL · Q250 TEST	TEST·終點	R15	T	GREEN	TEST	無	Q215 G6 FINAL TEST	Q215 FINAL 的 4,286 份證書與 3,938 筆域檢查有重疊。按原回執收件，12 次資源耗盡不計成功。
+S076	M2 晚間 12-11	全域入口寬 s(b) · OPEN	OPEN/GAP	R15	K	KEEP	OPEN	無	全域入口寬 s(b) · OPEN	Q251 的條件入口位寬可引用。任意輸入的完整 s(b) 與中間量界仍未齊。
+S077	M2 晚間 12-11	B_d CP04 重價 · Q248 TEST 待裁	TEST·待升	R15	T	GREEN	TEST	無	CP04 重價 Q248/Q252 TEST	R15＋R16 已補 Q253 #15 的非作者係數對帳。收 CP04 條件重價，保留 48 項 Δ₇ 與鍵寬限制。
+S078	M2 22 時 12-11	入口寬綁定 27 行 · Q251 TEST	TEST·終點	R16	T	GREEN	TEST	無	入口寬綁定 27 行 TEST	Q251 的 27 行、49 處來源及 11 個釘點。採更正後行號。
+S079	M2 22 時 12-11	CL6 s_E≤3b+559 · CL7 ≤3b+2299	TEST·終點	R16	T	GREEN	TEST	無	CL6／7 入口寬條件 TEST	CL6 的 3b+559、CL7 的 3b+2299 按九層復算收件。公式依 Q251 的 CP02、C3 等前提引用。
+S080	M2 22 時 12-11	重放 12,322 筆 · 0 違例	TEST·終點	R16	T	GREEN	TEST	無	重放 12,322 筆 TEST	12,322 筆由 176 筆鏈上及 12,146 筆壓力測試組成，零違例。與 S073 同源。
+S081	M2 22 時 12-11	Q215 兩審計 · 3.12.16 補齊	TEST·終點	R16	T	GREEN	TEST	無	Q215 兩審計 TEST	Q215 兩審計的五份輸出跨版本一致。3.12.16 依既有雙輪收據。
+S082	M2 22 時 12-11	LLL 秩4/5 暫態 · G1 GAP	OPEN/GAP	R16	K	KEEP	GAP	無	LLL 秩4/5 暫態 · G1 GAP	G1 秩 4/5 的整數更新、GSO 及約分前暫態尚未全域綁定。
+S083	M2 22 時 12-11	秩3 分數槽 · G2 GAP	OPEN/GAP	R16	K	KEEP	GAP	無	秩3 分數槽 · G2 GAP	G2 秩 3 的比值、分數與連續暫態尚欠逐槽成本。
+S084	M2 22 時 12-11	lll34 約化態 · G3 條件	OPEN/GAP	R16	K	KEEP	PROOF	無	G3 出口條件 PROOF・沿 Q251	依 K 組留色。Q251 §2 已簽凍結 lll34 出口不變量，未涵蓋中途寬度。勿重派 G3。
+S085	M2 22 時 12-11	Q248 DeepSeek · Q252 1–4 TEST	TEST·終點	R16	T	GREEN	TEST	無	Q252 第 1–4 項 TEST	Q252 第 1–4 項完成五族、20 個公共尾段事件與六條 ZR 早出核對。與 S077 共用證據。
+S086	M2 22 時 12-11	鍵寬 2a+3 餘量 · Q252 OPEN	OPEN/GAP	R16	K	KEEP	OPEN	無	鍵寬 2a+3 餘量 · Q252 OPEN	第 5 項的 2a+3 鍵寬餘量仍缺一般操作數傳遞。數值代入不能代替。
+S087	M2 22:20 12-11	金色格清掃 · Q253 待 A00	OPEN·在做	R17	K	KEEP	TEST	無	Q253 已裁・Q257 已對帳	依 K 組留色。Q253-A00 原件已見，舊「待 A00」已過時。15 格在本表，Q024 屬 M3。本項無待派工作。
+S088	M2–ALL 驗收	位成本 · 條件 TEST	TEST·終點	R17	T	KEEP	TEST	無	位成本條件 TEST・全域 OPEN	沿 Q255 K1 留原條件 TEST。完整最壞位成本 OPEN，未列為進入 M3 的條件。

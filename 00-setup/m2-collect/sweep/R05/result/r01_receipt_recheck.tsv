@@ -1,0 +1,11 @@
+check	count	status
+archive_outer_sha	4	R01 archived verified receipt; MATCH
+archive_manifest_entries	176	R01 archived verified receipt; MATCH
+Q178_input_manifest_entries	11	R01 archived verified receipt; MATCH
+v10_generator_rebuilds	2	R01 archived verified receipt; MATCH
+T6_archived_rounds_exit_zero	14	R01 archived verified receipt; MATCH
+T6_archived_Q178_output_SHA	60	R01 archived verified receipt; MATCH
+T6_umn_v2_calls_archived	12308	R01 archived verified receipt; MATCH
+certificate_records_rechecked	14713	R01 archived verified receipt; TEST
+distinct_certificate_tuples	13449	R01 archived verified receipt; TEST
+round_1_vs_2_same_filename_hash	30	MATCH on archived R01 TSV; not fresh raw run

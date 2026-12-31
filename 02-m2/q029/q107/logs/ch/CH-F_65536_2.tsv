@@ -1,0 +1,11 @@
+CH-F	65536	n=94404 Fn,-Fn-1	140986323832154	True	interp	segment	2	adjacent	False	False	False	eq	65540	0.9999	[]	4.284289360046387
+CH-F	65536	n=94404 -Fn,Fn-1	140986323832154	True	interp	segment	2	adjacent	False	False	False	eq	65540	0.9999	[]	4.226801156997681
+CH-F	65536	n=94404 Fn,Fn-1	140986323832154	True	interp	segment	2	adjacent	False	False	False	eq	65540	0.9999	[]	4.276956558227539
+CH-F	65536	n=94404 Fn-1,-Fn	140986323832154	True	interp	segment	2	adjacent	False	False	False	eq	65541	0.9999	[]	4.2170257568359375
+CH-F	65536	n=94404 Fn+1,-Fn	140986323832154	True	interp	segment	2	adjacent	False	False	False	eq	65541	0.9999	[]	4.20842170715332
+CH-F	65536	n=94405 Fn,-Fn-1	140986323832154	True	interp	segment	2	adjacent	False	False	False	eq	65541	0.9999	[]	4.450862884521484
+CH-F	65536	n=94405 -Fn,Fn-1	140986323832154	True	interp	segment	2	adjacent	False	False	False	eq	65541	0.9999	[]	4.600213527679443
+CH-F	65536	n=94405 Fn,Fn-1	140986323832154	True	interp	segment	2	adjacent	False	False	False	eq	65541	0.9999	[]	4.241691589355469
+CH-F	65536	n=94405 Fn-1,-Fn	140986323832154	True	interp	segment	2	adjacent	False	False	False	eq	65542	0.9999	[]	4.313138246536255
+CH-F	65536	n=94405 Fn+1,-Fn	140986323832154	True	interp	segment	2	adjacent	False	False	False	eq	65542	0.9999	[]	3.9954466819763184
+#end CH-F 65536 2 seed=140986323832154 rows=10 fail=0 secs=42.9

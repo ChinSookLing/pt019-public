@@ -1,0 +1,4 @@
+config cl7chain_v6-lr7 | python 3.12.16 | flags isolated=1 optimize=0 asserts=True | d4cl7 943f1f9743b009bf | lr7bind6 cbc9312b40e7f5f0 | lr7ip 752caa21e9bc224b | plane7 6f9d792d68e634c9
+== D a00 Q=2^10
+A00 family: d4cl7.witness -> ok; A00 witness (1,7) closed True | witness only (L32 + adapter + solve) C_ok 3 {d4cl7.py:32 1, lr7bind6.py:37 1, lr7ip.py:330 1}
+  [a00 10] LR7 exit: A sha ed40bebb60c3b967 x=(1, 2) L=1024 |x|_1=3 21L=21504 | cert a/D=1/7 (sha 282280e6caccaac2) closed True bitlen(D)=3 max bitlen(u)=11 | v6 family_prep calls 0, _CACHE 0 | lr7ip status OK m=0 tried=[0] nodes(d1..6)=[1, 0, 0, 0, 0, 0] maxbr=[0, 0, 0, 0, 0, 0] babai=1 hull=0 swaps=0 width=11 || old r7_read: ok a/D=3085/21539 closed True table polygons 2340 family_prep calls 1 inner C_ok {'plane7.py:150': 1} | feasibility equal True | same (a,D) False

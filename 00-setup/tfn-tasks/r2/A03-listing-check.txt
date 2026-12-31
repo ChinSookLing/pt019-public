@@ -1,0 +1,1 @@
+A03 2026-12-23 12:45: after/listing.txt back jumps in D-prime section pc 239-303 = (260->255),(263->248),(286->270),(299->292),(303->242); section length 65 instr, so each loop-free run <=65. Matches md 7.2; closes DeepSeek GAP(1) as TEST.

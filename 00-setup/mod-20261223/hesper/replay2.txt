@@ -1,0 +1,46 @@
+./PT019-MOD-A00.md: OK
+./audit.py: OK
+./expected.txt: OK
+./inputs/PT019-COVER-A00-FINAL.md: OK
+./inputs/PT019-COVER-A00.md: OK
+./inputs/PT019-MIN-A00-FINAL.md: OK
+./inputs/PT019-MOD-FABLE.zip: OK
+./replay.sh: OK
+OK    modmin
+elapsed 1 s
+ALL OK
+small n, (B,m), U, enlarged 5 (2, 4) 6 (5, 5)
+small n, (B,m), U, enlarged 6 (0, 0) 5 (0, 0)
+small n, (B,m), U, enlarged 7 (2, 6) 9 (7, 7)
+small n, (B,m), U, enlarged 8 (2, 6) 7 (2, 6)
+small n, (B,m), U, enlarged 9 (2, 8) 10 (3, 9)
+small n, (B,m), U, enlarged 10 (3, 9) 8 (3, 9)
+small n, (B,m), U, enlarged 11 (3, 9) 15 (11, 11)
+small n, (B,m), U, enlarged 12 (2, 10) 8 (2, 10)
+small n, (B,m), U, enlarged 13 (2, 12) 18 (13, 13)
+small n, (B,m), U, enlarged 14 (2, 12) 11 (2, 12)
+small n, (B,m), U, enlarged 15 (2, 14) 14 (2, 14)
+min B^2/n (Fraction(361, 1073), 1073, (19, 1007))
+B 10 (3, 9)
+B 26 (5, 25)
+B 100 (7, 91)
+B 1000 (23, 989)
+B 2000 (41, 1927)
+p Q gap top certificates 3 2 2 24 [(15, 24), (21, 32)]
+p Q gap top certificates 5 6 4 120 [(49, 56), (55, 72), (65, 84), (77, 96), (95, 120), (119, 144)]
+p Q gap top certificates 7 30 6 336 [(119, 144), (143, 168), (161, 192), (187, 216), (209, 240), (217, 256), (253, 288), (287, 336), (329, 384)]
+p Q gap top certificates 11 210 10 1320 [(289, 306), (299, 336), (323, 360), (341, 384), (377, 420), (407, 456), (451, 504), (493, 540), (533, 588), (583, 648), (629, 684), (671, 744), (737, 816), (803, 888), (869, 960), (949, 1036), (1027, 1120), (1111, 1224), (1199, 1320), (1313, 1428)]
+projective prime square tests PASS
+A rows 20155
+A lists and thresholds 3450 2116
+variable-window row tests 33787
+n P ceiling 10 3 4
+n P ceiling 26 5 11
+n P ceiling 50 7 20
+n P ceiling 122 11 50
+n P ceiling 362 19 153
+n P ceiling 530 23 226
+n P ceiling 1000 23 425
+n P ceiling 2000 41 868
+MOD audit PASS
+MOD A00 replay PASS

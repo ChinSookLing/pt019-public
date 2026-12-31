@@ -1,0 +1,5 @@
+'PT019Grey.grey_L1' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PT019Grey.grey_L2_closed' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PT019Grey.grey_L2_open' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PT019Grey.grey_L2_closed_gcd' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PT019Grey.grey_L2_open_gcd' depends on axioms: [propext, Classical.choice, Quot.sound]

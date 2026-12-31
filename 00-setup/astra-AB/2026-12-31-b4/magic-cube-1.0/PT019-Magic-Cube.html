@@ -1,0 +1,271 @@
+<!doctype html><html lang="zh-Hant"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; script-src 'unsafe-inline'; img-src data:; connect-src 'none'">
+<title>PT-019 · Magic Cube ｜孤獨時刻讀取器</title>
+<style>
+:root{--ink:#192e3c;--dim:#506779;--line:#dce4e8;--sea:#006756;--teal:#0a7863;--mono:'SFMono-Regular',Consolas,'Liberation Mono',monospace;--white:#fff}
+*{box-sizing:border-box}body{margin:0;background:#f1f5f5;color:var(--ink);font:15px/1.58 -apple-system,BlinkMacSystemFont,"Segoe UI","PingFang TC","Noto Sans CJK TC",sans-serif}button,input,textarea{font:inherit;color:inherit}button{border:1px solid #cbd8dd;background:white;padding:9px 14px;border-radius:9px;cursor:pointer;transition:background .15s}button:hover{background:#eef7f6;border-color:#589d94}button:active{transform:translateY(1px)}button:focus-visible,textarea:focus,input:focus{outline:3px solid #8ccfc2;outline-offset:2px}[hidden]{display:none!important}h1,h2,p{margin:0}h2{font-size:18px;letter-spacing:.02em}small,.minor{color:var(--dim);font-size:13px}.mono,td{font-family:var(--mono);font-variant-numeric:tabular-nums}.brand,.row,.tools,.presets,.bar{display:flex;align-items:center;gap:10px;flex-wrap:wrap}.row.between,.bar{justify-content:space-between}.bar{max-width:1216px;padding:22px 28px;margin:auto}.brand{font-weight:750;font-size:20px;letter-spacing:-.03em}.brand svg{width:36px;height:38px}.pt{font:13px var(--mono);letter-spacing:.08em;border-left:1px solid #c4d2d8;padding-left:16px;margin-left:6px;color:#486172}.status::before{display:inline-block;content:"";margin-right:7px;width:7px;height:7px;background:#0b886b;border-radius:100%}
+main{max-width:1216px;margin:auto;padding:0 28px 22px;display:grid;grid-template-columns:minmax(287px,355px) minmax(0,1fr);gap:20px;align-items:start}.left,.right{display:grid;gap:18px;min-width:0}.box{border:1px solid var(--line);border-radius:18px;background:white;padding:23px;box-shadow:0 4px 14px #15283904;min-width:0}
+h1{font-size:23px;font-weight:760;letter-spacing:.02em}.number{display:flex;justify-content:space-between;align-items:center;margin:20px 0 12px}.number input{width:98px;background:#f9fbfb;padding:7px;text-align:center;border:1px solid #bfcfd5;border-radius:9px;font:600 18px var(--mono)}label{font-weight:600}textarea{background:#f8fbfa;font:17px/1.7 var(--mono);width:100%;resize:vertical;min-height:88px;padding:11px 13px;display:block;margin:8px 0;border-radius:10px;border:1px solid #bfcfd5;overflow-wrap:anywhere}.primary{background:var(--sea);color:white;width:100%;border:0;margin:18px 0 0;font-size:16px;font-weight:650;padding:13px}.primary:hover{background:#00574b}.primary span{float:right}#stop{width:100%;margin-top:15px}.presets{gap:7px;margin-top:9px}.presets button{font-size:13px;padding:6px 12px;border-radius:20px}.presets button[aria-pressed=true]{color:#006555;background:#e3f5ee;border-color:#a2cdbe;font-weight:650}.examples{margin-top:18px}#error{color:#9a382b;font-size:14px;margin-top:9px}#track{margin-top:10px}#track li{display:flex;gap:11px;align-items:center;border-top:1px solid #edf1f3;padding:10px 0;font-size:14px}#track li:first-child{border:none}ul{padding:0;margin:0;list-style:none}.step{font:600 12px var(--mono);background:#ecf1f5;padding:5px 7px;border-radius:6px}li.hit .step{background:#00745d;color:white}li.hit{color:#006756;font-weight:650}li.wait{color:#6e7e8c}.count{font-size:12px;margin-left:auto}.left .box:last-child p{border-top:1px solid #e6eded;padding-top:12px;margin-top:5px;overflow-wrap:anywhere}
+.hero{position:relative;isolation:isolate;overflow:hidden;color:#effdfa;background:linear-gradient(116deg,#102c43,#103b4c);border-radius:19px;padding:23px 26px}.hero:before,.hero:after{position:absolute;content:"";border:1px solid #65ffe528;border-radius:50%;height:310px;width:310px;right:-110px;top:-70px;z-index:-1;box-shadow:0 0 0 33px #3d99a41a,0 0 0 71px #46a4af14}.hero:after{box-shadow:none;top:16px;right:29px;width:132px;height:132px}.hero .eyebrow{color:#bfdbdf;font-size:14px;letter-spacing:.08em}#stamp{font:650 52px/1.18 var(--mono);letter-spacing:-.045em;margin:10px 0 15px;overflow-wrap:anywhere}.hero .tag{color:#a1ffe1;font-size:14px;border:1px solid #86eccc4d;background:#0b655882;padding:4px 10px;border-radius:20px}.hero p{color:#d6e8ed;font-size:14px;overflow-wrap:anywhere}.hero b{color:#97f6dc}.right>.box{padding:21px 25px}.steps{display:flex;flex-direction:column;gap:0;margin-top:11px;max-height:309px;overflow:auto}.lane,.scale{display:grid;grid-template-columns:85px 1fr 64px;align-items:center;gap:15px}.lane{height:34px;font-size:13px}.rail,.axis{position:relative;min-width:40px}.rail{height:100%;--c:#71bfae;background:linear-gradient(to right, transparent 0 var(--l),#ffede8 var(--l) var(--r),transparent var(--r))}.ruler{position:absolute;width:100%;top:50%;border-top:1px solid #c8d6df}.rail i{position:absolute;top:0;bottom:0;border-left:1px dashed #d78d79}.rail .dot{display:block;width:13px;height:13px;border-radius:50%;background:var(--c);border:2px solid #fff;box-shadow:0 0 0 1px var(--c);position:absolute;left:var(--p);top:50%;transform:translate(-50%,-50%)}.who{display:block;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;font:14px var(--mono)}.dist{text-align:right;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;font:13px var(--mono)}.scale{height:26px;color:var(--dim);font-size:12px}.axis{display:flex;justify-content:space-between}.scale span:last-child{text-align:right}.legend{font-size:13px;color:#765448}.legend:before{content:"";display:inline-block;background:#ffede8;border:1px solid #edb4a3;height:9px;width:16px;margin-right:6px;border-radius:2px}
+.report{overflow:auto;max-height:500px}table{width:100%;border-collapse:collapse;white-space:nowrap;margin:13px 0 6px;text-align:right;font-size:14px}td,th{padding:8px 10px;border-bottom:1px solid #e7edef}td:first-child,th:first-child{padding-left:6px;text-align:left}th{background:#f4f7f8;font-size:13px;font-weight:550;color:#476072;position:sticky;top:0}td:last-child{color:var(--sea);font:600 13px sans-serif}td.eq{color:#8c5700;background:#fff8e8}td:first-child{color:#697d8e}.tools{margin:16px 0 9px;gap:8px}.tools button{font-size:14px;padding:9px 13px}.tools button:first-child{background:#e4f4ee;color:#006656;border-color:#b5dfd0;font-weight:bold}.tools button:first-child:hover{background:#cde9df}.hint{color:#556c7a;font-size:13px}.footer{max-width:1216px;margin:0 auto;padding:0 28px 32px;line-height:1.75;font-size:13px;color:var(--dim)}details{margin-top:8px}summary{cursor:pointer;font-weight:650;color:var(--sea)}details p{margin-top:7px}.footno{float:right}#work{padding:22px;border:1px dashed #b1c4c5;border-radius:14px;background:#fbfcfd;color:var(--dim)}
+@media(max-width:935px){main{padding:0 16px 15px;gap:13px;grid-template-columns:275px minmax(0,1fr)}.left,.right{gap:13px}.box,.right>.box,.hero{padding:17px}.bar{padding:17px}.lane,.scale{grid-template-columns:66px 1fr 57px;gap:11px}td,th{padding:7px}.footer{padding:0 18px 22px}}
+@media(max-width:735px){main{display:flex;flex-direction:column;padding:0 12px 14px;gap:13px}.left{display:contents}.left>:last-child{order:3}.right,.left>.box{width:100%}.bar{padding:14px 16px}.brand{font-size:18px}.brand svg{width:30px;height:32px}.pt{padding-left:9px;margin:0;font-size:12px}.status{font-size:12px}.box,.right>.box,.hero{border-radius:15px}h1{font-size:21px}.number{margin:13px 0 10px}textarea{min-height:63px;height:66px;margin-bottom:5px}.primary{margin-top:11px;padding:11px}.examples{margin-top:10px}.presets{margin-top:7px}.presets button{padding:5px 10px}#stamp{font-size:42px;margin:7px 0}.hero p,.hero .tag,.hero .eyebrow{font-size:13px}.lane{height:32px}.who,.dist{font-size:12px}.lane,.scale{grid-template-columns:54px 1fr 49px;gap:12px}.tools button{font-size:13px;padding:9px}.report table{font-size:13px}.report td,.report th{padding:7px 5px}.footer{padding:0 16px 22px}.footno{display:none}}
+</style></head>
+<body>
+<header class="bar"><div class="brand"><svg viewBox="0 0 40 44" aria-hidden="true"><path fill="#4bd9b1" d="M20 1 39 11 20 21 1 11Z"/><path fill="#163f56" d="M1 13 19 23V43L1 33Z"/><path fill="#00836b" d="M21 23 39 13V33L21 43Z"/><path stroke="#F1F5F5" stroke-width="1.6" d="M10 6 30 17V39M30 6 10 17V39M0 22 20 33 40 22" fill="none"/></svg>Magic Cube<span class="pt">PT-019</span></div><div class="minor status">離線運算</div></header>
+<main>
+<div class="left"><form class="box" id="form" novalidate>
+<h1>孤獨時刻讀取器</h1><p class="minor">輸入全體人數和其他人的相對速度。</p>
+<div class="number"><label for="n">總人數 N（含妳）</label><input type="text" inputmode="numeric" id="n" value="5" autocomplete="off"></div>
+<div class="row between"><label for="v">相對速度 V</label><span id="amount" class="minor"></span></div><textarea spellcheck="false" rows="2" id="v" placeholder="例：1, 6, 24, 30">1, 6, 24, 30</textarea>
+<p class="minor">用逗號或空格分隔。可為負數、可重複，不能為 0。</p>
+<p id="error" role="alert" hidden></p>
+<button type="submit" id="run" class="primary">讀取確切時刻 <span>→</span></button>
+<button type="button" id="stop" hidden>停止運算</button>
+<div class="examples"><span class="minor">範例</span><div class="presets" id="presets"></div></div>
+</form>
+<section class="box"><h2>分流紀錄</h2><p class="minor">依序驗算，第一個通過就停（FirstValid）。</p>
+<ul id="track"></ul><p class="minor" id="note"></p>
+</section></div>
+<div class="right" id="results" aria-live="polite">
+<div id="work" hidden></div>
+<section class="hero" id="answer"><div class="row between"><span class="eyebrow">安全時刻 t = a / D</span><span class="tag" id="pass"></span></div><div id="stamp"></div><p id="detail"></p></section>
+<section class="box" id="sky"><div class="row between"><h2>這一刻的跑道</h2><span class="legend">陪伴區 · 邊界算安全</span></div>
+<div class="steps" id="lanes"></div><div class="scale"><span>相對速度</span><div class="axis"><span>−½</span><span>妳</span><span>+½</span></div><span>折距</span></div>
+</section>
+<section class="box" id="audit">
+<div class="row between"><h2>D3 逐人驗算</h2><span class="minor" id="stat"></span></div>
+<div class="report"><table><thead><tr><th>行</th><th>速度 v</th><th>餘數 r</th><th>短側 z</th><th>N × z</th><th>差額</th><th>核對</th></tr></thead><tbody id="rows"></tbody></table></div>
+<div class="hint">r = (a × v) mod D，z = min(r, D − r)。差額 N × z − D ≥ 0 即通過。</div>
+<div class="tools"><button id="exportLean">↓ Lean 證書</button><button id="exportCSV">↓ D3 表格</button><button id="exportJSON">↓ JSON</button></div>
+<p class="hint">本頁用大整數逐行複核。下載的 Lean 原始檔需另以 Lean 4.16.0 編譯。</p>
+<details><summary>如何獨立複核</summary><p class="hint">對照證書中的 N、speeds、a、D 與原始輸入。下載後可將檔案命名為 Witness.lean，執行 <code>lean Witness.lean</code>。另可用核對包的 <code>python3 certificate.py certificate.json</code> 驗算。極大整數請用文字編輯器開啟 CSV，避免試算表自動改寫。</p></details>
+</section></div>
+</main><div class="footer"><span class="footno">ASTRA · 01</span>PT-019　／　分流規則取自第 301–349 場。時間以一個週期為 1，輸出依規則順序選定，不保證是最早時刻。</div>
+<noscript>請在支援 JavaScript 的瀏覽器開啟此離線檔案。</noscript>
+<script>
+const template="/- PT-019 | Magic Cube 1.0 | exact D3 witness\n   Original signed velocities, in input order. Only Lean's Std library is needed.\n   reported entries are (v, r, min(r,D-r), N*min(r,D-r)-D).\n   The inequality below is checked separately, before any Nat subtraction. -/\nimport Std\nnamespace MagicCube\nset_option maxRecDepth 16384\nset_option maxHeartbeats 5000000\n\ndef N : Nat := @N@\ndef a : Nat := @A@\ndef D : Nat := @D@\ndef speeds : List Int := [@SPEEDS@]\ndef reported : List (Int \u00d7 Nat \u00d7 Nat \u00d7 Nat) := [\n  @ROWS@]\n\ndef residue (v : Int) : Nat := (((a : Int) * v) % (D : Int)).toNat\ndef shortSide (v : Int) : Nat := min (residue v) (D - residue v)\ndef checkRow (v : Int) : Bool :=\n  decide (v \u2260 0 \u2227 D \u2264 N * shortSide v)\ndef entry (v : Int) : Int \u00d7 Nat \u00d7 Nat \u00d7 Nat :=\n  (v, residue v, shortSide v, N * shortSide v - D)\n\ntheorem certified :\n    2 \u2264 N \u2227 speeds.length + 1 = N \u2227\n    0 < a \u2227 a < D \u2227 Nat.gcd a D = 1 \u2227\n    speeds.all checkRow = true \u2227 speeds.map entry = reported := by\n  decide\n#print axioms certified\nend MagicCube\n";
+'use strict';
+const abs = x=>x<0n?-x:x, small=(x,y)=>x<y?x:y;
+const mod = (x,d)=>((x%d)+d)%d;
+function gcd(x,y){x=abs(x); y=abs(y);while(y)[x,y]=[y,x%y];return x}
+function inv(x,m){let a=mod(x,m),b=m,u=1n,v=0n;while(b){let k=a/b;[a,b]=[b,a%b];[u,v]=[v,u-k*v]}if(a!==1n)throw Error('模反元素不存在');return mod(u,m)}
+function F(a,d=1n){if(d===0n)throw Error('分母為零');const g=gcd(a,d)*(d<0n?-1n:1n);return [a/g,d/g]}
+const plus=([a,b],[c,d])=>F(a*d+c*b,b*d), le=([a,b],[c,d])=>a*d<=c*b;
+const lo=(x,y)=>le(x,y)?x:y, hi=(x,y)=>le(x,y)?y:x;
+function endOf(n,U,[a,d]){
+  let exit=null, who=null;
+  for(const v of U){
+    const l=a*v,r=l%d;
+    if(n*small(r,d-r)>=d)continue;
+    const k=l/d+(2n*r>d?1n:0n), e=F(n*k+1n,n*v);
+    if(!exit||!le(e,exit)){exit=e;who=[String(v),String(k)]}
+  } return [exit,who]
+}
+function* proposals(n,U,r){
+ if(r===1){
+  for(let q=n;q>=2n;--q){
+   if(U.every(v=>v%q!==0n)){yield F(1n,q);return}
+   yield null
+  }
+ }
+ if(r===2){
+  const m=U[0]; if(m>n && U.includes(2n*n*m))yield F(2n*n+1n,4n*n*m)
+ }
+ if(r===3&&n>=3n){
+  for(let q=n;q>0n;--q){
+   if(U.includes(q)){yield null;continue}
+   let s=n-q+1n;while(gcd(q,s)!==1n)s++;
+   const o=F(q===1n?0n:inv(-s,q),q), b=F(1n,2n*n*q);
+   const L=2n*q<=n?plus(o,b):o, R=plus(o,F(n-q,n*q*s));
+   yield L;
+   if(2n*q<=n)yield plus(o,[-b[0],b[1]]);
+   yield R;
+   const [end]=endOf(n,U,L);
+   if(end&&le(end,R))yield end
+  }
+ }
+ if(r===4){
+  for(const p of [2n,3n]){
+   if(2n*p>n)continue;
+   const A=U.filter(v=>v%p===0n).map(v=>v/p), B=U.filter(v=>v%p!==0n);
+   let d=n;while(d>1n&&!A.every(v=>v%d!==0n)){d--;yield null}
+   if(d<2n)continue;
+   let L=F(0n),H=F(1n);
+   for(const v of A){const k=v/d;L=hi(L,F(n*k+1n,n*v));H=lo(H,F(n*(k+1n)-1n,n*v))}
+   for(const v of B){const k=v/d;L=hi(L,F(k,v));H=lo(H,F(k+1n,v))}
+   if(!le(L,F(1n,d))||!le(F(1n,d),H))throw Error('R4 基準段不一致');
+   for(let j=0n;j<p;j++){
+    let l=L,h=H;
+    for(const v of B){
+     let k=v/d;
+     if((k+v*j)%p===0n)l=hi(l,F(n*k+p,n*v));
+     if((k+1n+v*j)%p===0n)h=lo(h,F(n*(k+1n)-p,n*v));
+    }
+    if(le(l,h))yield F(l[0]+j*l[1],l[1]*p)
+   }
+  }
+ }
+}
+function* solver(N,raw) {
+ const V=raw.map(v=>BigInt(v)), n=BigInt(N);
+ if(n<2n||V.length+1!==N||V.includes(0n))throw Error('請填入 N−1 個非零整數。');
+ const g=V.reduce(gcd,0n), U=[...new Set(V.map(v=>abs(v)/g))].sort((a,b)=>a<b?-1:a>b?1:0);
+ const base={domain:'OMEGA',N,V:V.map(String),gcd:String(g),normalized:U.map(String)};
+ const checks={},seen=new Set();
+ function attempt([b,d],stage){
+  const [a,D]=F(b,d*g); if(a<=0n||a>=D)return null;
+  const D3=[];
+  for(const v of V){
+   const r=mod(a*v,D), z=small(r,D-r), delta=n*z-D;
+   if(delta<0n)return null;
+   D3.push([v,r,z,delta].map(String))
+  }
+  return {...base,status:'YES',stage,a:String(a),D:String(D),t:a+'/'+D,D3,checks}
+ }
+ for(let i=1;i<=4;i++){
+  const stage='R'+i;checks[stage]=0;
+  for(const z of proposals(n,U,i)){
+   yield stage;
+   if(!z)continue;
+   const b=mod(z[0],z[1]),w=F(small(b,z[1]-b),z[1]), key=w.join('/');
+   if(!w[0]||seen.has(key))continue;
+   seen.add(key);checks[stage]++;
+   const c=attempt(w,stage); if(c)return c
+  }
+ }
+ let x=F(0n);const chain=[]; checks.R5=0;
+ while(le(x,F(1n,2n))){
+  checks.R5++;yield 'R5';
+  const [y,owner]=endOf(n,U,x);
+  if(!y){const c=attempt(x,'R5');if(!c)throw Error('原表複核失敗');return c}
+  if(le(y,x))throw Error('終端進度錯誤');
+  chain.push(owner);x=y
+ }
+ return {...base,status:'NO',stage:'R5',chain,checks}
+}
+// Second pass in raw input order. Nearest integer found by rounding, without the router's short-side calculation.
+function recheck(c,N,raw){
+ const a=BigInt(c.a),D=BigInt(c.D);
+ if(c.domain!=='OMEGA'||c.N!==N||N!==raw.length+1||c.D3.length!==raw.length||a<=0n||a>=D||gcd(a,D)!==1n||c.t!==a+'/'+D)return false;
+ return raw.every((v,i)=>{
+   const w=BigInt(v), u=w*a, k=(2n*abs(u)+D)/(2n*D), z=abs(abs(u)-D*k), b=BigInt(N)*z-D;
+   return w!==0n&&c.V[i]===String(w)&&b>=0n&&JSON.stringify(c.D3[i])===JSON.stringify([w,(u%D+D)%D,z,b].map(String))
+ })
+}
+function csv(c){
+ const records=c.D3.map(([v,r,z,u],i)=>[c.N,c.a,c.D,i+1,v,r,z,BigInt(c.N)*BigInt(z),u,u==='0'?'EQUAL':'PASS',c.stage].join(','));
+ return 'N,a,D,i,v,r,short,N_times_short,slack,status,stage\r\n'+records.join('\r\n')+'\r\n'
+}
+function witness(c){
+ return template.replace('@N@',c.N).replace('@A@',c.a).replace('@D@',c.D).replace('@SPEEDS@',c.V.join(', ')).replace('@ROWS@',c.D3.map(r=>'('+r.join(', ')+')').join(',\n  '))
+}
+
+const $=id=>document.getElementById(id), stages=['小分母','大速度公式','缺行閉段','分組格點','區間端點'];
+let cert=null,revision=0;
+function count(){
+ const raw=$('v').value.trim().replace(/[−－]/g,'-');
+ const words=raw?raw.split(/[，,、\s;；]+/).filter(Boolean):[];
+ const N=$('n').value.trim();
+ $('amount').textContent=words.length+' / '+(/^[0-9]+$/.test(N)&&Number.isSafeInteger(+N)&&+N>1?Number(N)-1:'—')+' 筆';
+ return [N,words]
+}
+function showStages(c){
+ $('track').replaceChildren();
+ for(let i=1;i<=5;i++){
+  const id='R'+i,li=document.createElement('li'),step=document.createElement('span'),name=document.createElement('span'),txt=document.createElement('span');
+  step.textContent=id;step.className='step';name.textContent=stages[i-1];txt.className='count';
+  const v=c?.checks[id];li.className=v===undefined?'wait':id===c.stage?'hit':'';
+  txt.textContent=!c?'待運算':v===undefined?'未執行':v===0?'無候選':id===c.stage&&c.status==='YES'?'第 '+v+' 次通過':v+' 次查驗';
+  li.append(step,name,txt);$('track').append(li)
+ }
+ $('note').textContent=c?'公因數 g = '+c.gcd+'。候選時間已換回原尺度，逐行保留原速度及順序。':'輸入變更後請重新讀取。'
+}
+function reset(msg){
+ revision++;cert=null;$('error').hidden=true;$('work').textContent=msg;$('work').hidden=false;
+ $('run').hidden=false;$('stop').hidden=true;
+ for(const id of ['answer','audit','sky'])$(id).hidden=true;
+ for(const b of $('presets').children)b.setAttribute('aria-pressed','false');
+ showStages(null)
+}
+function place(row,name,dist,col,n,D,ref=false){
+ const r=BigInt(row), signed=2n*r>D?r-D:r;
+ const pct=Number((D+2n*signed)*1000000n/(2n*D))/10000;
+ const line=document.createElement('div');line.className='lane';
+ const label=document.createElement('span');label.className='who';label.textContent=name;label.title=name;
+ const rail=document.createElement('div');rail.className='rail';
+ const left=50-100/n,right=50+100/n;
+ rail.style.cssText='--l:'+left+'%;--r:'+right+'%;--p:'+pct+'%;--c:'+col;
+ rail.innerHTML='<span class="ruler"></span><i style="left:var(--l)"></i><i style="left:var(--r)"></i><span class="dot"></span>';
+ const d=document.createElement('div');d.className='dist';d.textContent=dist;d.title=dist;
+ line.append(label,rail,d);$('lanes').append(line)
+}
+function download(name,mime,data){
+ const u=URL.createObjectURL(new Blob([data],{type:mime}));const anchor=document.createElement('a');anchor.href=u;anchor.download=name;document.body.append(anchor);anchor.click();anchor.remove();setTimeout(()=>URL.revokeObjectURL(u),60000)
+}
+function display(c,N,V){
+ if(c.status!=='YES'){
+  reset('R5 產生覆蓋鏈，請交叉複核。');showStages(c);
+  const b=document.createElement('button');b.textContent='下載區間鏈';b.onclick=()=>download('certificate.json','application/json',JSON.stringify(c,null,2));$('work').append(' ',b);return
+ }
+ if(!recheck(c,N,V))throw Error('逐行複核失敗，已停止輸出。');
+ cert=c;showStages(c);$('work').hidden=true;$('run').hidden=false;$('stop').hidden=true;
+ for(const id of ['answer','audit','sky'])$(id).hidden=false;
+ const D=BigInt(c.D);$('stamp').textContent=c.t;
+ $('stamp').style.fontSize=c.t.length>26?'22px':c.t.length>11?'32px':'';
+ $('pass').textContent=c.stage+'  ·  '+V.length+' / '+V.length+' 通過';
+ const z=c.D3.reduce((a,r)=>small(a,BigInt(r[2])),D);
+ const eqs=c.D3.filter(r=>r[3]==='0').length;
+ $('detail').textContent='最近折距 '+F(z,D).join('/')+' 圈　·　安全線 1/'+N+' 圈　·　'+eqs+' 人取等';
+ $('stat').textContent='N = '+N+'　D = '+c.D;$('stat').style.overflowWrap='anywhere';
+ $('rows').replaceChildren();$('lanes').replaceChildren();$('lanes').scrollTop=0;
+ place('0','妳','0','#173b58',N,D,true);
+ c.D3.forEach(([v,r,z,u],i)=>{
+  const tr=document.createElement('tr');
+  const cols=[i+1,v,r,z,BigInt(z)*BigInt(N),u,u==='0'?'取等':'通過'];
+  cols.forEach((x,j)=>{const td=document.createElement('td');td.textContent=String(x);if(j===6&&u==='0')td.className='eq';tr.append(td)});
+  $('rows').append(tr);
+  place(r,v,F(BigInt(z),D).join('/'),['#008472','#6756b5','#b86518','#1578b2'][i%4],N,D)
+ });
+ $('rows').closest('.report').scrollTop=0;
+}
+function start(preset=null){
+ reset('準備分流…');
+ if(preset)preset.setAttribute('aria-pressed','true');
+ const version=revision;
+ function error(e){reset('請更正輸入，重新讀取。');$('error').textContent=e.message;$('error').hidden=false;}
+ try{
+  const [sn,raw]=count(),n=Number(sn);
+  if(!/^\d+$/.test(sn)||!Number.isSafeInteger(n)||n<2)throw Error('N 必須是至少 2 的整數。');
+  if(!raw.every(v=>/^[+-]?\d+$/.test(v)))throw Error('速度只接受整數，請檢查小數或其他字元。');
+  if(raw.length!==n-1)throw Error('總人數為 '+n+'，請給 '+(n-1)+' 個相對速度。');
+  const V=raw.map(v=>String(BigInt(v)));if(V.includes('0'))throw Error('相對速度不能為 0。');
+  $('run').hidden=true;$('stop').hidden=false;
+  const iter=solver(n,V);let ticks=0;
+  function work(){
+   if(version!==revision)return;
+   try{
+    const last=performance.now();let step;
+    do{step=iter.next();if(step.done){display(step.value,n,V);return}ticks++}while(performance.now()-last<17);
+    $('work').textContent=step.value+' 計算中，已處理 '+ticks+' 步。可隨時停止。';
+    setTimeout(work,8)
+   }catch(e){error(e)}
+  }
+  work()
+ }catch(e){error(e)}
+}
+const samples=[['星系 A','1, 6, 24, 30'],['星系 B','1, 12, 18, 30'],['五人跑道','2, 4, 6, 8'],['V8','2, 6, 7, 9, 12, 16, 20'],['正負速度','-4, 4, 8, -12']];
+samples.forEach(([label,v])=>{
+ const b=document.createElement('button');b.type='button';b.textContent=label;
+ b.onclick=()=>{$('v').value=v;$('n').value=String(v.split(',').length+1);start(b)};$('presets').append(b)
+});
+$('form').onsubmit=e=>{e.preventDefault();start()};
+for(const x of ['n','v'])$(x).oninput=()=>{count();reset('輸入已更新，請按「讀取確切時刻」。')};
+$('stop').onclick=()=>reset('已停止，未產生判定結果。');
+$('exportCSV').onclick=()=>{if(cert)download('D3.csv','text/csv;charset=utf-8',csv(cert))};
+$('exportLean').onclick=()=>{if(cert)download('Witness.lean','text/plain;charset=utf-8',witness(cert))};
+$('exportJSON').onclick=()=>{if(cert)download('certificate.json','application/json',JSON.stringify(cert,null,2)+'\n')};
+start($('presets').firstElementChild);
+
+</script></body></html>

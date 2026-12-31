@@ -1,0 +1,4 @@
+S2 Qwen (18:33): recommends code fix `if G in (1,2,4): return None` and flags back door: G=8 -> d=8 -> d//=2 -> d=4 when fixed len 1 and some x ≡ 4 mod 8. A03: Qwen's N=9 example is outside the 8-person type (irrelevant); its "N=8 safe" count argument mixes ratio vs count (3 moving rows with h=2 can kill up to all l). Back door is real in code; whether text's "pick d|G" permits d=4 for G=8 is for A00. No false certificate either way (total<d gate + integer re-check).
+S1 DeepSeek (18:26): n=4 TEST, general n>4 GAP/OPEN; 1/5 optimality equivalent to Q1 (GAP); two TEST sufficient conditions.
+S3 GLM: at capacity twice, no answer.
+S1 Kimi (18:45): Q1 GAP, Q2 lower bound TEST (five-point gap argument), Q3 TEST: (i) full-support kernel vector mod 5 ⇒ δ≤3/10 (x=v/5); (ii) n≤5 and no redundant column mod 5 ⇒ (i) holds (A03 re-checked hyperplane count (4n+1)5^{d-2}<5^d). Also reductions: non-primitive column, even-sum column block. No CE.

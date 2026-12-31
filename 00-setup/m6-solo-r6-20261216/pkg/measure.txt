@@ -1,0 +1,4 @@
+independent exact pair checks 477
+Counter({'exact': 20, 'uncovered': 19})
+N,odd,core,price,coarse 8 (7, 13) 41/560 11/91 1/4
+N,odd,core,price,coarse 12 (17, 19) 293/3960 18/323 1/9

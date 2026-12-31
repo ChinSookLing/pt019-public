@@ -1,0 +1,271 @@
+site_id	file_line	cost_owner	classification
+CL7v4:cl7bind:65:8-65:40:1	cl7bind.py:65	OUTER_LOG	unobserved in these cases
+CL7v4:cl7bind:65:12-65:34:1	cl7bind.py:65	OUTER_ADAPTER	unobserved in these cases
+CL7v4:cl7bind:65:58-65:133:1	cl7bind.py:65	OUTER_ERROR	unobserved in these cases
+CL7v4:cl7bind:75:8-75:46:1	cl7bind.py:75	OUTER_LOG	unobserved in these cases
+CL7v4:cl7bind:75:12-75:40:1	cl7bind.py:75	OUTER_ADAPTER	unobserved in these cases
+CL7v4:cl7bind:75:64-75:101:1	cl7bind.py:75	OUTER_ERROR	unobserved in these cases
+CL7v4:cl7bind:78:8-78:45:1	cl7bind.py:78	OUTER_LOG	unobserved in these cases
+CL7v4:cl7bind:78:12-78:39:1	cl7bind.py:78	OUTER_ADAPTER	unobserved in these cases
+CL7v4:cl7bind:78:63-78:117:1	cl7bind.py:78	OUTER_ERROR	unobserved in these cases
+CL7v4:cl7bind:84:11-84:22:1	cl7bind.py:84	OUTER_ADAPTER	unobserved in these cases
+CL7v4:cl7bind:85:8-85:14:1	cl7bind.py:85	OUTER_ADAPTER	unobserved in these cases
+CL7v4:cl7bind:87:48-87:74:1	cl7bind.py:87	OUTER_LOG	unobserved in these cases
+CL7v4:cl7bind:87:52-87:68:1	cl7bind.py:87	OUTER_LOG	unobserved in these cases
+CL7v4:cl7bind:88:14-88:39:1	cl7bind.py:88	OUTER_LOG	unobserved in these cases
+CL7v4:cl7bind:88:18-88:33:1	cl7bind.py:88	OUTER_LOG	unobserved in these cases
+CL7v4:cl7bind:96:8-96:29:1	cl7bind.py:96	EXCLUDE_DIAG	diagnostic-only
+CL7v4:cl7bind:96:31-96:52:1	cl7bind.py:96	OUTER_LOG	unobserved in these cases
+CL7v4:cl7bind:96:54-96:86:1	cl7bind.py:96	OUTER_LOG	unobserved in these cases
+CL7v4:cl7bind:96:58-96:80:1	cl7bind.py:96	EXCLUDE_DIAG	diagnostic-only
+CL7v4:cl7bind:97:4-97:105:1	cl7bind.py:97	EXCLUDE_DIAG	diagnostic-only
+CL7v4:cl7bind:97:55-97:103:1	cl7bind.py:97	EXCLUDE_DIAG	diagnostic-only
+CL7v4:d4cl7:36:23-36:28:1	d4cl7.py:36	EXCLUDE_DIAG	diagnostic-only
+CL7v4:d4cl7:37:16-37:27:1	d4cl7.py:37	EXCLUDE_DIAG	diagnostic-only
+CL7v4:d4cl7:39:19-39:30:1	d4cl7.py:39	EXCLUDE_DIAG	diagnostic-only
+CL7v4:d4cl7:48:12-48:21:1	d4cl7.py:48	CORE_LR2	unobserved in these cases
+CL7v4:d4cl7:51:66-51:82:1	d4cl7.py:51	EXCLUDE_DIAG	diagnostic-only
+CL7v4:d4cl7:55:15-55:31:1	d4cl7.py:55	EXCLUDE_DIAG	diagnostic-only
+CL7v4:d4cl7:55:64-55:71:1	d4cl7.py:55	EXCLUDE_DIAG	diagnostic-only
+CL7v4:d4cl7:55:82-55:90:1	d4cl7.py:55	EXCLUDE_DIAG	diagnostic-only
+CL7v4:d4cl7:55:92-55:100:1	d4cl7.py:55	EXCLUDE_DIAG	diagnostic-only
+CL7v4:d4cl7:56:12-56:46:1	d4cl7.py:56	EXCLUDE_DIAG	diagnostic-only
+CL7v4:d4cl7:56:16-56:22:1	d4cl7.py:56	EXCLUDE_DIAG	diagnostic-only
+CL7v4:d4cl7:56:16-56:31:1	d4cl7.py:56	EXCLUDE_DIAG	diagnostic-only
+CL7v4:d4cl7:56:25-56:31:1	d4cl7.py:56	EXCLUDE_DIAG	diagnostic-only
+CL7v4:d4cl7:56:54-56:66:1	d4cl7.py:56	EXCLUDE_DIAG	diagnostic-only
+CL7v4:d4cl7:56:59-56:65:1	d4cl7.py:56	EXCLUDE_DIAG	diagnostic-only
+CL7v4:d4cl7:57:19-57:42:1	d4cl7.py:57	EXCLUDE_DIAG	diagnostic-only
+CL7v4:d4cl7:57:19-57:88:1	d4cl7.py:57	EXCLUDE_DIAG	diagnostic-only
+CL7v4:d4cl7:57:26-57:32:1	d4cl7.py:57	EXCLUDE_DIAG	diagnostic-only
+CL7v4:d4cl7:57:26-57:41:1	d4cl7.py:57	EXCLUDE_DIAG	diagnostic-only
+CL7v4:d4cl7:57:35-57:41:1	d4cl7.py:57	EXCLUDE_DIAG	diagnostic-only
+CL7v4:d4cl7:57:46-57:78:1	d4cl7.py:57	EXCLUDE_DIAG	diagnostic-only
+CL7v4:d4cl7:57:46-57:88:1	d4cl7.py:57	EXCLUDE_DIAG	diagnostic-only
+CL7v4:d4cl7:57:50-57:62:1	d4cl7.py:57	EXCLUDE_DIAG	diagnostic-only
+CL7v4:d4cl7:57:50-57:77:1	d4cl7.py:57	EXCLUDE_DIAG	diagnostic-only
+CL7v4:d4cl7:57:65-57:77:1	d4cl7.py:57	EXCLUDE_DIAG	diagnostic-only
+CL7v4:d4cl7:57:81-57:88:1	d4cl7.py:57	EXCLUDE_DIAG	diagnostic-only
+CL7v4:d4cl7:58:12-58:18:1	d4cl7.py:58	EXCLUDE_DIAG	diagnostic-only
+CL7v4:d4cl7:59:23-59:25:1	d4cl7.py:59	EXCLUDE_DIAG	diagnostic-only
+CL7v4:d4cl7:59:27-59:32:1	d4cl7.py:59	EXCLUDE_DIAG	diagnostic-only
+CL7v4:d4cl7:60:27-60:40:1	d4cl7.py:60	EXCLUDE_DIAG	diagnostic-only
+CL7v4:d4cl7:60:29-60:39:1	d4cl7.py:60	EXCLUDE_DIAG	diagnostic-only
+CL7v4:d4cl7:60:33-60:39:1	d4cl7.py:60	EXCLUDE_DIAG	diagnostic-only
+CL7v4:d4cl7:60:42-60:52:1	d4cl7.py:60	EXCLUDE_DIAG	diagnostic-only
+CL7v4:d4cl7:60:42-60:56:1	d4cl7.py:60	EXCLUDE_DIAG	diagnostic-only
+CL7v4:d4cl7:60:46-60:52:1	d4cl7.py:60	EXCLUDE_DIAG	diagnostic-only
+CL7v4:d4cl7:61:19-61:28:1	d4cl7.py:61	EXCLUDE_DIAG	diagnostic-only
+CL7v4:d4cl7:61:19-61:33:1	d4cl7.py:61	EXCLUDE_DIAG	diagnostic-only
+CL7v4:d4cl7:62:21-62:26:1	d4cl7.py:62	EXCLUDE_DIAG	diagnostic-only
+CL7v4:d4cl7:62:21-62:34:1	d4cl7.py:62	EXCLUDE_DIAG	diagnostic-only
+CL7v4:d4cl7:62:29-62:34:1	d4cl7.py:62	EXCLUDE_DIAG	diagnostic-only
+CL7v4:d4cl7:63:19-63:28:1	d4cl7.py:63	EXCLUDE_DIAG	diagnostic-only
+CL7v4:d4cl7:63:36-63:52:1	d4cl7.py:63	EXCLUDE_DIAG	diagnostic-only
+CL7v4:d4cl7:63:46-63:51:1	d4cl7.py:63	EXCLUDE_DIAG	diagnostic-only
+CL7v4:d4cl7:64:25-64:46:1	d4cl7.py:64	EXCLUDE_DIAG	diagnostic-only
+CL7v4:d4cl7:64:55-64:68:1	d4cl7.py:64	EXCLUDE_DIAG	diagnostic-only
+CL7v4:d4cl7:64:70-64:78:1	d4cl7.py:64	EXCLUDE_DIAG	diagnostic-only
+CL7v4:d4cl7:66:14-66:22:1	d4cl7.py:66	EXCLUDE_DIAG	diagnostic-only
+CL7v4:d4cl7:67:31-67:39:1	d4cl7.py:67	EXCLUDE_DIAG	diagnostic-only
+CL7v4:d4cl7:67:32-67:39:1	d4cl7.py:67	EXCLUDE_DIAG	diagnostic-only
+CL7v4:d4cl7:67:41-67:48:1	d4cl7.py:67	EXCLUDE_DIAG	diagnostic-only
+CL7v4:d4cl7:67:63-67:71:1	d4cl7.py:67	EXCLUDE_DIAG	diagnostic-only
+CL7v4:d4cl7:67:64-67:71:1	d4cl7.py:67	EXCLUDE_DIAG	diagnostic-only
+CL7v4:d4cl7:67:73-67:80:1	d4cl7.py:67	EXCLUDE_DIAG	diagnostic-only
+CL7v4:d4cl7:68:15-68:24:1	d4cl7.py:68	EXCLUDE_DIAG	diagnostic-only
+CL7v4:d4cl7:68:15-68:29:1	d4cl7.py:68	EXCLUDE_DIAG	diagnostic-only
+CL7v4:d4cl7:68:33-68:40:1	d4cl7.py:68	EXCLUDE_DIAG	diagnostic-only
+CL7v4:d4cl7:68:33-68:60:1	d4cl7.py:68	EXCLUDE_DIAG	diagnostic-only
+CL7v4:d4cl7:68:33-68:65:1	d4cl7.py:68	EXCLUDE_DIAG	diagnostic-only
+CL7v4:d4cl7:68:44-68:50:1	d4cl7.py:68	EXCLUDE_DIAG	diagnostic-only
+CL7v4:d4cl7:68:44-68:59:1	d4cl7.py:68	EXCLUDE_DIAG	diagnostic-only
+CL7v4:d4cl7:68:53-68:59:1	d4cl7.py:68	EXCLUDE_DIAG	diagnostic-only
+CL7v4:d4cl7:69:17-69:35:1	d4cl7.py:69	EXCLUDE_DIAG	diagnostic-only
+CL7v4:d4cl7:69:21-69:26:1	d4cl7.py:69	EXCLUDE_DIAG	diagnostic-only
+CL7v4:d4cl7:69:21-69:34:1	d4cl7.py:69	EXCLUDE_DIAG	diagnostic-only
+CL7v4:d4cl7:69:29-69:34:1	d4cl7.py:69	EXCLUDE_DIAG	diagnostic-only
+CL7v4:d4cl7:70:15-70:21:1	d4cl7.py:70	EXCLUDE_DIAG	diagnostic-only
+CL7v4:d4cl7:71:17-71:40:1	d4cl7.py:71	EXCLUDE_DIAG	diagnostic-only
+CL7v4:d4cl7:71:49-71:84:1	d4cl7.py:71	EXCLUDE_DIAG	diagnostic-only
+CL7v4:d4cl7:71:86-71:93:1	d4cl7.py:71	EXCLUDE_DIAG	diagnostic-only
+CL7v4:d4cl7:72:14-73:60:1	d4cl7.py:72	EXCLUDE_DIAG	diagnostic-only
+CL7v4:d4cl7:73:45-73:51:1	d4cl7.py:73	EXCLUDE_DIAG	diagnostic-only
+CL7v4:dispatch7:38:26-38:64:1	dispatch7.py:38	OUTER_ERROR	unobserved in these cases
+CL7v4:dispatch7:54:27-54:67:1	dispatch7.py:54	OUTER_ERROR	unobserved in these cases
+CL7v4:dom7:32:75-32:123:1	dom7.py:32	OUTER_ERROR	unobserved in these cases
+CL7v4:dom7:33:57-33:95:1	dom7.py:33	OUTER_ERROR	unobserved in these cases
+CL7v4:dom7:34:53-34:122:1	dom7.py:34	OUTER_ERROR	unobserved in these cases
+CL7v4:dom7:35:70-35:125:1	dom7.py:35	OUTER_ERROR	unobserved in these cases
+CL7v4:dom7:39:38-39:78:1	dom7.py:39	OUTER_ERROR	unobserved in these cases
+CL7v4:dom7:44:27-44:76:1	dom7.py:44	OUTER_ERROR	unobserved in these cases
+CL7v4:dom7:45:105-45:133:1	dom7.py:45	OUTER_ERROR	unobserved in these cases
+CL7v4:dom7:46:58-46:84:1	dom7.py:46	OUTER_ERROR	unobserved in these cases
+CL7v4:dom7:49:34-49:76:1	dom7.py:49	OUTER_ERROR	unobserved in these cases
+CL7v4:dom7:50:88-50:109:1	dom7.py:50	OUTER_ERROR	unobserved in these cases
+CL7v4:dom7:51:40-51:70:1	dom7.py:51	OUTER_ERROR	unobserved in these cases
+CL7v4:g2cl7:125:12-125:22:1	g2cl7.py:125	EXCLUDE_DIAG	diagnostic-only
+CL7v4:g2cl7:126:14-126:23:1	g2cl7.py:126	EXCLUDE_DIAG	diagnostic-only
+CL7v4:g2cl7:126:28-126:40:1	g2cl7.py:126	EXCLUDE_DIAG	diagnostic-only
+CL7v4:g2cl7:127:12-127:22:1	g2cl7.py:127	EXCLUDE_DIAG	diagnostic-only
+CL7v4:g2cl7:130:16-130:48:1	g2cl7.py:130	EXCLUDE_DIAG	diagnostic-only
+CL7v4:g2cl7:130:23-130:34:1	g2cl7.py:130	EXCLUDE_DIAG	diagnostic-only
+CL7v4:g2cl7:131:15-131:24:1	g2cl7.py:131	EXCLUDE_DIAG	diagnostic-only
+CL7v4:g2cl7:131:28-131:43:1	g2cl7.py:131	EXCLUDE_DIAG	diagnostic-only
+CL7v4:g2cl7:131:47-131:58:1	g2cl7.py:131	EXCLUDE_DIAG	diagnostic-only
+CL7v4:g2cl7:131:49-131:51:1	g2cl7.py:131	EXCLUDE_DIAG	diagnostic-only
+CL7v4:g2cl7:133:28-133:37:1	g2cl7.py:133	EXCLUDE_DIAG	diagnostic-only
+CL7v4:g2cl7:134:15-134:21:1	g2cl7.py:134	EXCLUDE_DIAG	diagnostic-only
+CL7v4:g2cl7:134:29-134:40:1	g2cl7.py:134	EXCLUDE_DIAG	diagnostic-only
+CL7v4:g2cl7:135:17-135:28:1	g2cl7.py:135	EXCLUDE_DIAG	diagnostic-only
+CL7v4:g2cl7:136:15-136:57:1	g2cl7.py:136	EXCLUDE_DIAG	diagnostic-only
+CL7v4:g2cl7:136:16-136:33:1	g2cl7.py:136	EXCLUDE_DIAG	diagnostic-only
+CL7v4:g2cl7:136:65-136:82:1	g2cl7.py:136	EXCLUDE_DIAG	diagnostic-only
+CL7v4:g2cl7:137:17-137:40:1	g2cl7.py:137	EXCLUDE_DIAG	diagnostic-only
+CL7v4:g2cl7:137:46-137:66:1	g2cl7.py:137	EXCLUDE_DIAG	diagnostic-only
+CL7v4:g2cl7:138:69-138:83:1	g2cl7.py:138	EXCLUDE_DIAG	diagnostic-only
+CL7v4:g2cl7:139:36-139:58:1	g2cl7.py:139	EXCLUDE_DIAG	diagnostic-only
+CL7v4:g2cl7:140:12-140:20:1	g2cl7.py:140	EXCLUDE_DIAG	diagnostic-only
+CL7v4:g2cl7:140:43-140:72:1	g2cl7.py:140	EXCLUDE_DIAG	diagnostic-only
+CL7v4:g2cl7:141:18-141:88:1	g2cl7.py:141	EXCLUDE_DIAG	diagnostic-only
+CL7v4:g2cl7:142:10-142:108:1	g2cl7.py:142	EXCLUDE_DIAG	diagnostic-only
+CL7v4:g2cl7:142:87-142:106:1	g2cl7.py:142	EXCLUDE_DIAG	diagnostic-only
+CL7v4:g2cl7:143:10-145:76:1	g2cl7.py:143	EXCLUDE_DIAG	diagnostic-only
+CL7v4:g2cl7:145:14-145:25:1	g2cl7.py:145	EXCLUDE_DIAG	diagnostic-only
+CL7v4:g2cl7:151:14-151:25:1	g2cl7.py:151	EXCLUDE_DIAG	diagnostic-only
+CL7v4:g2cl7:151:14-151:33:1	g2cl7.py:151	EXCLUDE_DIAG	diagnostic-only
+CL7v4:g2cl7:152:30-152:32:1	g2cl7.py:152	EXCLUDE_DIAG	diagnostic-only
+CL7v4:g2cl7:153:47-153:62:1	g2cl7.py:153	EXCLUDE_DIAG	diagnostic-only
+CL7v4:g2cl7:153:47-153:67:1	g2cl7.py:153	EXCLUDE_DIAG	diagnostic-only
+CL7v4:g2cl7:154:17-154:40:1	g2cl7.py:154	EXCLUDE_DIAG	diagnostic-only
+CL7v4:g2cl7:154:59-154:62:1	g2cl7.py:154	EXCLUDE_DIAG	diagnostic-only
+CL7v4:g2cl7:156:28-156:37:1	g2cl7.py:156	EXCLUDE_DIAG	diagnostic-only
+CL7v4:g2cl7:157:15-157:21:1	g2cl7.py:157	EXCLUDE_DIAG	diagnostic-only
+CL7v4:g2cl7:158:17-158:31:1	g2cl7.py:158	EXCLUDE_DIAG	diagnostic-only
+CL7v4:g2cl7:158:21-158:30:1	g2cl7.py:158	EXCLUDE_DIAG	diagnostic-only
+CL7v4:g2cl7:159:15-159:21:1	g2cl7.py:159	EXCLUDE_DIAG	diagnostic-only
+CL7v4:g2cl7:160:26-160:35:1	g2cl7.py:160	EXCLUDE_DIAG	diagnostic-only
+CL7v4:g2cl7:160:41-160:53:1	g2cl7.py:160	EXCLUDE_DIAG	diagnostic-only
+CL7v4:g2cl7:161:22-161:51:1	g2cl7.py:161	EXCLUDE_DIAG	diagnostic-only
+CL7v4:g2cl7:162:15-162:28:1	g2cl7.py:162	EXCLUDE_DIAG	diagnostic-only
+CL7v4:g2cl7:163:16-163:25:1	g2cl7.py:163	EXCLUDE_DIAG	diagnostic-only
+CL7v4:g2cl7:163:50-163:94:1	g2cl7.py:163	EXCLUDE_DIAG	diagnostic-only
+CL7v4:g2cl7:165:16-165:25:1	g2cl7.py:165	EXCLUDE_DIAG	diagnostic-only
+CL7v4:g2cl7:165:39-165:63:1	g2cl7.py:165	EXCLUDE_DIAG	diagnostic-only
+CL7v4:g2cl7:165:84-165:101:1	g2cl7.py:165	EXCLUDE_DIAG	diagnostic-only
+CL7v4:g2cl7:166:14-168:51:1	g2cl7.py:166	EXCLUDE_DIAG	diagnostic-only
+CL7v4:g2cl7:173:10-173:21:1	g2cl7.py:173	EXCLUDE_DIAG	diagnostic-only
+CL7v4:g2cl7:175:30-175:32:1	g2cl7.py:175	EXCLUDE_DIAG	diagnostic-only
+CL7v4:g2cl7:176:45-176:61:1	g2cl7.py:176	EXCLUDE_DIAG	diagnostic-only
+CL7v4:g2cl7:176:66-176:100:1	g2cl7.py:176	EXCLUDE_DIAG	diagnostic-only
+CL7v4:g2cl7:176:66-176:105:1	g2cl7.py:176	EXCLUDE_DIAG	diagnostic-only
+CL7v4:g2cl7:177:17-177:34:1	g2cl7.py:177	EXCLUDE_DIAG	diagnostic-only
+CL7v4:g2cl7:178:12-178:46:1	g2cl7.py:178	EXCLUDE_DIAG	diagnostic-only
+CL7v4:g2cl7:178:16-178:22:1	g2cl7.py:178	EXCLUDE_DIAG	diagnostic-only
+CL7v4:g2cl7:178:16-178:31:1	g2cl7.py:178	EXCLUDE_DIAG	diagnostic-only
+CL7v4:g2cl7:178:25-178:31:1	g2cl7.py:178	EXCLUDE_DIAG	diagnostic-only
+CL7v4:g2cl7:178:52-178:58:1	g2cl7.py:178	EXCLUDE_DIAG	diagnostic-only
+CL7v4:g2cl7:179:18-179:23:1	g2cl7.py:179	EXCLUDE_DIAG	diagnostic-only
+CL7v4:g2cl7:179:28-179:33:1	g2cl7.py:179	EXCLUDE_DIAG	diagnostic-only
+CL7v4:g2cl7:180:27-180:29:1	g2cl7.py:180	EXCLUDE_DIAG	diagnostic-only
+CL7v4:g2cl7:180:31-180:36:1	g2cl7.py:180	EXCLUDE_DIAG	diagnostic-only
+CL7v4:g2cl7:181:30-181:32:1	g2cl7.py:181	EXCLUDE_DIAG	diagnostic-only
+CL7v4:g2cl7:182:24-182:41:1	g2cl7.py:182	EXCLUDE_DIAG	diagnostic-only
+CL7v4:g2cl7:182:30-182:40:1	g2cl7.py:182	EXCLUDE_DIAG	diagnostic-only
+CL7v4:g2cl7:182:34-182:40:1	g2cl7.py:182	EXCLUDE_DIAG	diagnostic-only
+CL7v4:g2cl7:183:23-183:29:1	g2cl7.py:183	EXCLUDE_DIAG	diagnostic-only
+CL7v4:g2cl7:183:34-183:42:1	g2cl7.py:183	EXCLUDE_DIAG	diagnostic-only
+CL7v4:g2cl7:183:40-183:42:1	g2cl7.py:183	EXCLUDE_DIAG	diagnostic-only
+CL7v4:g2cl7:184:23-184:32:1	g2cl7.py:184	EXCLUDE_DIAG	diagnostic-only
+CL7v4:g2cl7:184:23-184:37:1	g2cl7.py:184	EXCLUDE_DIAG	diagnostic-only
+CL7v4:g2cl7:185:25-185:30:1	g2cl7.py:185	EXCLUDE_DIAG	diagnostic-only
+CL7v4:g2cl7:185:25-185:38:1	g2cl7.py:185	EXCLUDE_DIAG	diagnostic-only
+CL7v4:g2cl7:185:33-185:38:1	g2cl7.py:185	EXCLUDE_DIAG	diagnostic-only
+CL7v4:g2cl7:186:23-186:29:1	g2cl7.py:186	EXCLUDE_DIAG	diagnostic-only
+CL7v4:g2cl7:186:23-186:34:1	g2cl7.py:186	EXCLUDE_DIAG	diagnostic-only
+CL7v4:g2cl7:186:38-186:53:1	g2cl7.py:186	EXCLUDE_DIAG	diagnostic-only
+CL7v4:g2cl7:187:37-187:119:1	g2cl7.py:187	EXCLUDE_DIAG	diagnostic-only
+CL7v4:g2cl7:187:52-187:61:1	g2cl7.py:187	EXCLUDE_DIAG	diagnostic-only
+CL7v4:g2cl7:187:63-187:110:1	g2cl7.py:187	EXCLUDE_DIAG	diagnostic-only
+CL7v4:g2cl7:187:88-187:97:1	g2cl7.py:187	EXCLUDE_DIAG	diagnostic-only
+CL7v4:g2cl7:187:88-187:109:1	g2cl7.py:187	EXCLUDE_DIAG	diagnostic-only
+CL7v4:g2cl7:187:100-187:109:1	g2cl7.py:187	EXCLUDE_DIAG	diagnostic-only
+CL7v4:g2cl7:188:25-188:30:1	g2cl7.py:188	EXCLUDE_DIAG	diagnostic-only
+CL7v4:g2cl7:188:40-188:68:1	g2cl7.py:188	EXCLUDE_DIAG	diagnostic-only
+CL7v4:g2cl7:188:49-188:54:1	g2cl7.py:188	EXCLUDE_DIAG	diagnostic-only
+CL7v4:g2cl7:189:11-189:28:1	g2cl7.py:189	EXCLUDE_DIAG	diagnostic-only
+CL7v4:g2cl7:189:11-189:37:1	g2cl7.py:189	EXCLUDE_DIAG	diagnostic-only
+CL7v4:g2cl7:189:39-189:48:1	g2cl7.py:189	EXCLUDE_DIAG	diagnostic-only
+CL7v4:g2cl7:190:33-190:62:1	g2cl7.py:190	EXCLUDE_DIAG	diagnostic-only
+CL7v4:g2cl7:190:34-190:49:1	g2cl7.py:190	EXCLUDE_DIAG	diagnostic-only
+CL7v4:g2cl7:190:55-190:61:1	g2cl7.py:190	EXCLUDE_DIAG	diagnostic-only
+CL7v4:g2cl7:191:10-192:93:1	g2cl7.py:191	EXCLUDE_DIAG	diagnostic-only
+CL7v4:g2cl7:192:72-192:91:1	g2cl7.py:192	EXCLUDE_DIAG	diagnostic-only
+CL7v4:g2cl7:197:39-197:79:1	g2cl7.py:197	EXCLUDE_DIAG	diagnostic-only
+CL7v4:g2cl7:197:39-197:109:1	g2cl7.py:197	EXCLUDE_DIAG	diagnostic-only
+CL7v4:g2cl7:197:51-197:53:1	g2cl7.py:197	EXCLUDE_DIAG	diagnostic-only
+CL7v4:g2cl7:199:11-199:45:1	g2cl7.py:199	EXCLUDE_DIAG	diagnostic-only
+CL7v4:g2cl7:199:19-199:25:1	g2cl7.py:199	EXCLUDE_DIAG	diagnostic-only
+CL7v4:g2cl7:200:8-200:16:1	g2cl7.py:200	EXCLUDE_DIAG	diagnostic-only
+CL7v4:g2cl7:200:18-200:24:1	g2cl7.py:200	EXCLUDE_DIAG	diagnostic-only
+CL7v4:g2cl7:201:10-202:57:1	g2cl7.py:201	EXCLUDE_DIAG	diagnostic-only
+CL7v4:g2cl7:206:89-206:98:1	g2cl7.py:206	OUTER_LOAD	unobserved in these cases
+CL7v4:g2cl7:206:100-206:109:1	g2cl7.py:206	OUTER_LOAD	unobserved in these cases
+CL7v4:plane7:158:26-158:36:1	plane7.py:158	EXCLUDE_DIAG	diagnostic-only
+CL7v4:plane7:160:14-160:23:1	plane7.py:160	EXCLUDE_DIAG	diagnostic-only
+CL7v4:plane7:160:14-160:35:1	plane7.py:160	EXCLUDE_DIAG	diagnostic-only
+CL7v4:plane7:160:26-160:35:1	plane7.py:160	EXCLUDE_DIAG	diagnostic-only
+CL7v4:plane7:161:12-161:19:1	plane7.py:161	EXCLUDE_DIAG	diagnostic-only
+CL7v4:plane7:161:25-161:32:1	plane7.py:161	EXCLUDE_DIAG	diagnostic-only
+CL7v4:plane7:161:34-161:54:1	plane7.py:161	EXCLUDE_DIAG	diagnostic-only
+CL7v4:plane7:161:43-161:54:1	plane7.py:161	EXCLUDE_DIAG	diagnostic-only
+CL7v4:plane7:161:48-161:53:1	plane7.py:161	EXCLUDE_DIAG	diagnostic-only
+CL7v4:plane7:161:60-161:67:1	plane7.py:161	EXCLUDE_DIAG	diagnostic-only
+CL7v4:plane7:161:69-161:79:1	plane7.py:161	EXCLUDE_DIAG	diagnostic-only
+CL7v4:plane7:162:11-162:17:1	plane7.py:162	EXCLUDE_DIAG	diagnostic-only
+CL7v4:plane7:163:17-163:28:1	plane7.py:163	EXCLUDE_DIAG	diagnostic-only
+CL7v4:plane7:163:35-163:46:1	plane7.py:163	EXCLUDE_DIAG	diagnostic-only
+CL7v4:plane7:163:48-163:80:1	plane7.py:163	EXCLUDE_DIAG	diagnostic-only
+CL7v4:plane7:163:57-163:76:1	plane7.py:163	EXCLUDE_DIAG	diagnostic-only
+CL7v4:plane7:163:57-163:80:1	plane7.py:163	EXCLUDE_DIAG	diagnostic-only
+CL7v4:plane7:163:58-163:64:1	plane7.py:163	EXCLUDE_DIAG	diagnostic-only
+CL7v4:plane7:163:69-163:75:1	plane7.py:163	EXCLUDE_DIAG	diagnostic-only
+CL7v4:plane7:165:15-165:20:1	plane7.py:165	EXCLUDE_DIAG	diagnostic-only
+CL7v4:plane7:166:20-166:37:1	plane7.py:166	EXCLUDE_DIAG	diagnostic-only
+CL7v4:plane7:166:21-166:26:1	plane7.py:166	EXCLUDE_DIAG	diagnostic-only
+CL7v4:plane7:166:31-166:36:1	plane7.py:166	EXCLUDE_DIAG	diagnostic-only
+CL7v4:plane7:166:45-166:72:1	plane7.py:166	EXCLUDE_DIAG	diagnostic-only
+CL7v4:plane7:166:53-166:72:1	plane7.py:166	EXCLUDE_DIAG	diagnostic-only
+CL7v4:plane7:166:58-166:71:1	plane7.py:166	EXCLUDE_DIAG	diagnostic-only
+CL7v4:plane7:166:74-166:101:1	plane7.py:166	EXCLUDE_DIAG	diagnostic-only
+CL7v4:plane7:166:82-166:101:1	plane7.py:166	EXCLUDE_DIAG	diagnostic-only
+CL7v4:plane7:166:87-166:100:1	plane7.py:166	EXCLUDE_DIAG	diagnostic-only
+CL7v4:plane7:169:19-169:48:1	plane7.py:169	EXCLUDE_DIAG	diagnostic-only
+CL7v4:plane7:169:20-169:30:1	plane7.py:169	EXCLUDE_DIAG	diagnostic-only
+CL7v4:plane7:169:20-169:43:1	plane7.py:169	EXCLUDE_DIAG	diagnostic-only
+CL7v4:plane7:169:33-169:43:1	plane7.py:169	EXCLUDE_DIAG	diagnostic-only
+CL7v4:threefcl7:61:8-61:17:1	threefcl7.py:61	EXCLUDE_DIAG	diagnostic-only
+CL7v4:threefcl7:61:24-61:35:1	threefcl7.py:61	EXCLUDE_DIAG	diagnostic-only
+CL7v4:threefcl7:61:41-61:58:1	threefcl7.py:61	EXCLUDE_DIAG	diagnostic-only
+CL7v4:threefcl7:62:8-62:19:1	threefcl7.py:62	EXCLUDE_DIAG	diagnostic-only
+CL7v4:threefcl7:62:29-62:46:1	threefcl7.py:62	EXCLUDE_DIAG	diagnostic-only
+CL7v4:threefcl7:64:7-64:13:1	threefcl7.py:64	EXCLUDE_DIAG	diagnostic-only
+CL7v4:threefcl7:65:20-65:35:1	threefcl7.py:65	EXCLUDE_DIAG	diagnostic-only
+CL7v4:threefcl7:66:25-66:41:1	threefcl7.py:66	EXCLUDE_DIAG	diagnostic-only
+CL7v4:threefcl7:67:16-67:48:1	threefcl7.py:67	EXCLUDE_DIAG	diagnostic-only
+CL7v4:threefcl7:67:18-67:27:1	threefcl7.py:67	EXCLUDE_DIAG	diagnostic-only
+CL7v4:threefcl7:67:18-67:39:1	threefcl7.py:67	EXCLUDE_DIAG	diagnostic-only
+CL7v4:threefcl7:67:30-67:39:1	threefcl7.py:67	EXCLUDE_DIAG	diagnostic-only
+CL7v4:threefcl7:67:41-67:47:1	threefcl7.py:67	EXCLUDE_DIAG	diagnostic-only
+CL7v4:threefcl7:70:18-71:82:1	threefcl7.py:70	EXCLUDE_DIAG	diagnostic-only
+CL7v4:threefcl7:73:14-73:67:1	threefcl7.py:73	EXCLUDE_DIAG	diagnostic-only
+CL7v4:threefcl7:78:7-78:22:1	threefcl7.py:78	OUTER_LOAD	unobserved in these cases
+CL7v4:threefcl7:80:9-80:23:1	threefcl7.py:80	OUTER_LOAD	unobserved in these cases
+CL7v4:threefcl7:82:28-82:37:1	threefcl7.py:82	OUTER_LOAD	unobserved in these cases
+CL7v4:threefcl7:82:61-82:70:1	threefcl7.py:82	OUTER_LOAD	unobserved in these cases
+CL7v4:threefcl7:86:19-86:33:1	threefcl7.py:86	OUTER_LOAD	unobserved in these cases
+CL7v4:threefcl7:87:39-87:47:1	threefcl7.py:87	OUTER_LOAD	unobserved in these cases
+CL7v4:threefcl7:88:15-88:39:1	threefcl7.py:88	OUTER_LOAD	unobserved in these cases
+CL7v4:threefcl7:88:41-88:48:1	threefcl7.py:88	OUTER_LOAD	unobserved in these cases
+CL7v4:threefcl7:89:18-89:26:1	threefcl7.py:89	OUTER_LOAD	unobserved in these cases
+CL7v4:threefcl7:90:14-91:91:1	threefcl7.py:90	OUTER_LOG	unobserved in these cases

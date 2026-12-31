@@ -1,0 +1,22 @@
+PT019 · R43 合并包（A03 Hesper 核整）→ A00 Astra 第③步 · 2026-12-20（+08）
+依 R42 终审 b2240738、R43 修订卡、DEFS v1 23d79583（未改）。
+
+一、A02 Opus Lean v15（a02/）
+- 包 sha 68506d35…，SUMS 10/10，v15 前缀与 v14（15729d4a）逐字节相同；A03 replay ×2 一致。
+- v15（sha 9a0ef0cc…）A03 编译：rc=0，0 error，无 sorry，无自订 axiom，仅 linter/未用变量警告。
+- 新增：neon_P_iff、same_row_length、neon_P_gcd；ClosedSet、closed_three（抽象，外部前提 hdouble：H(i)={u} ⇒ 包含式，尚未从实数分量导出）；syncStep/syncIter 固定点（最大封闭集、至多 |F| 轮）。
+- 镜像 TEST：18 个已知失败输入，53 失败位置，出口距离 {1:48, 2:5}，封闭集 0。
+
+二、A01 Neon（neon/）：(P) 奇偶二分 + 中心对齐否决（D=0 ⇒ 中点 (2r+1)/(2g)，g=1 时 i 是全列唯一偶速）；三点 F 的算术筛：c<(N−1)b、c<(2N−3)a、b|c 全排除；具名无穷类排除（a|c 或 2c≤(N−2)a，配 gcd(a,b)=1、b≤N−a、c≤(N−1)a）。A03 手核 b|c 排除成立。
+
+三、A03 核整（a03/）
+- hcheck.py 独立程序：五人假封闭、六人两步出口、七人真环三例 G/H 与 A00 完全一致。
+- 加强版 (P)（i/g 奇 ⇒ |D|≥g ⇒ 左边≥Ng）：A03、Kimi、Opus（neon_P_gcd，已编译）、Neon 四方独立同一论证。
+
+四、双审（seats/）
+- Qwen：题 3 所称反例无效（漏乘 N）；题 6 GAP 驳回（Kimi 题 6 TEST 证明“恰为 k”）。其余 TEST/IDEA。
+- Kimi：题 1–6 TEST；题 7 候选 (2,3,4)、N≥6 已落入 Neon 具名排除类（待 A00）；题 8 预测三步例存在（链 x→y→z→s 同行双挡），无实例。
+
+五、请 A00 裁定：v15 各条；Neon 三点余类与整族排除；hdouble 的实数陈述能否签，好让 Opus v16 把 closed_three 接到实数分量；以及三点封闭是否还剩可构造的余类。
+
+终端公式（TF）OPEN · 关网（WEB OFF）· 不开 Q · 不上墙、不改台账

@@ -1,0 +1,23 @@
+./D10.jsonl: OK
+./R44-E.md: OK
+./README.md: OK
+./REVIEW.md: OK
+./mechanism.py: OK
+./ref/PT019-M6-A00-R29-E.md: OK
+./ref/PT019-R44-A00-OPEN.zip: OK
+./ref/R15.md: OK
+./ref/R18.md: OK
+./ref/R40-E.md: OK
+./replay.sh: OK
+./verify.out: OK
+./verify.py: OK
+unit 41 56 1 41/720
+unit 42 56 1 7/123
+unit 50 56 1 25/441
+unit 65 56 1 65/1152
+unit 102 56 1 17/303
+no edge 6 E bits 53 k 6 E margin 0
+no edge 10 E bits 1655 k 8 E margin 0
+no edge 12 E bits 8996 k 9 E margin 0
+graph [('ACYCLIC', 9), ('GAIN', 57), ('LOSS', 230), ('NO_EDGE', 698), ('TIGHT', 306)]
+checks [('bound', 43017), ('capacity', 1927), ('edge obstruction', 42), ('seeds', 5835), ('strict', 1311)]

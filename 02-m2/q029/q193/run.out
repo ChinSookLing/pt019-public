@@ -1,0 +1,5 @@
+BR193 seed=193 rank 5: {'trials': 300, 'fire': 19, 'fail': 281, 'ex_ok': 300, 'nc_ok': 300, 'zrd_ok': 281, 'br_ok': 300, 'box_checked': 0, 'outside_hit_on_fail': 0, 'outside_hit_on_fire': 0}; worst failure_ok ratio 0.0481
+BR193 seed=193 rank 4: {'trials': 300, 'fire': 115, 'fail': 185, 'ex_ok': 300, 'nc_ok': 300, 'zrd_ok': 185, 'br_ok': 300, 'box_checked': 0, 'outside_hit_on_fail': 0, 'outside_hit_on_fire': 0}; worst failure_ok ratio 0.0717
+BR193 seed=193 rank 3: {'trials': 300, 'fire': 192, 'fail': 108, 'ex_ok': 300, 'nc_ok': 300, 'zrd_ok': 108, 'br_ok': 300, 'box_checked': 197, 'outside_hit_on_fail': 0, 'outside_hit_on_fire': 55}; worst failure_ok ratio 0.2684
+BR193 seed=193: all assertions (EX, NC, BR, ZRD) held
+rc0

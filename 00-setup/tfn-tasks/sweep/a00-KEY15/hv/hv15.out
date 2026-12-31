@@ -1,0 +1,22 @@
+assignments 512 min over assignments of max row LCM 1110265 rows (1108927, 1110265)
+distinct max values <= 1110265: [1110265]
+next best max 1185665
+cutoff (largest B with no partition) 1110264
+prod T 1231202835655 isqrt(prod-1) 1109595 gain 669
+places(1110264,2,T) False places(1110265,2,T) True
+denominator 35 safe k count 0
+denominator 91 safe k count 0
+denominator 119 safe k count 0
+denominator 133 safe k count 0
+denominator 203 safe k count 0
+denominator 217 safe k count 0
+denominator 259 safe k count 0
+denominator 287 safe k count 0
+denominator 301 safe k count 0
+2/11 residues [6, 7, 2, 4, 6, 8] D3 True min fold 2/11
+least safe denominator for failure table 6 first k 1
+random inside-box tables (x,y<=1110264, U to 1e12 non-mult-7) 300 failures 0
+places_iff random tests 4000 mismatches 0 (empty T cases 845 )
+edge B=0 r=1 T=[]: False False ; r=0 T=[]: True True
+noncoprime [4,6,9] two rows min max 12
+edge table outer rows distinct: True gcd(table) 1

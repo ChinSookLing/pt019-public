@@ -1,0 +1,47 @@
+./PT019-R69-A00-ASYM.md: OK
+./batch.py: OK
+./bridge.py: OK
+./data/PT019-R69-A00-E.md: OK
+./data/cells.py: OK
+./data/grow17.txt: OK
+./data/hard4_1200.txt.gz: OK
+./data/hardall.txt: OK
+./data/old.out: OK
+./examples.py: OK
+./expected/batch.txt: OK
+./expected/bridge.txt: OK
+./expected/examples.txt: OK
+./expected/family.txt: OK
+./expected/family5.log: OK
+./expected/family5.txt: OK
+./expected/family7.log: OK
+./expected/family7.txt: OK
+./expected/fresh.txt: OK
+./expected/summary.txt: OK
+./expected/switch.txt: OK
+./family.py: OK
+./fresh.py: OK
+./geo.py: OK
+./grow.cpp: OK
+./replay.sh: OK
+./summary.py: OK
+./switch.py: OK
+Examples PASS
+Independent arithmetic PASS
+Summary PASS
+Bridge PASS
+grow.cpp:70:14: warning: unused parameter 'argc' [-Wunused-parameter]
+   70 | int main(int argc,char **argv){
+      |              ^
+1 warning generated.
+total 175992 358
+total 2387418 285
+batch exact match
+fresh exact match
+switch exact match
+R69 ASYM full PASS
+
+real	4m57.331s
+user	6m2.697s
+sys	0m19.133s
+rc=0

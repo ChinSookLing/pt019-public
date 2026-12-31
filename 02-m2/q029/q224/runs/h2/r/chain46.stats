@@ -1,0 +1,44 @@
+{
+ "kind": "chain",
+ "argv": [
+  "chain",
+  "46",
+  "8",
+  "chain46",
+  "/tmp/pt019a/02-m2/q029/q111/logs/chain46.out"
+ ],
+ "wall_s": 465.7,
+ "result": {
+  "identical_to_ref": false,
+  "lines": 26,
+  "ref_lines": 26,
+  "same_lines": 10
+ },
+ "status": {},
+ "closed": 0,
+ "eq": 0,
+ "by_dim_how": {},
+ "reduce12_per_input": {},
+ "calls": {
+  "certify.calls": 21,
+  "certify.eq": 16,
+  "certify.route.LR2-SQ": 5,
+  "certify.route.table": 16,
+  "chain_zr.calls": 24,
+  "r7.calls": 16,
+  "r7.closed": 16,
+  "r7.eq": 16,
+  "r7.ok": 16
+ },
+ "exc": {},
+ "dom_checks": {
+  "certify": 21,
+  "chain_zr": 24
+ },
+ "R12CALLS_drop": {},
+ "plane7_sha": "6f9d792d68e634c9c48a4bc64dbd31316f45a1d3fef5342e4cbe4b6011034c1c",
+ "families": 0,
+ "prep_s_total": 0,
+ "prep_s_max": 0,
+ "r7_rows": 16
+}

@@ -1,0 +1,35 @@
+--- ShortDUp.orig.lean	2026-12-23 14:14:22.932000000 +0000
++++ lean/ShortDUp.lean	2026-12-23 14:12:36.356000000 +0000
+@@ -244,10 +244,7 @@
+     have e : ∑ B ∈ (J \ L).powerset, (fun b => (2 : ℝ) ^ (A.card + b) * phiA A.card b) B.card =
+         ∑ b ∈ range ((J \ L).card + 1),
+           ((J \ L).card.choose b) • (fun b => (2 : ℝ) ^ (A.card + b) * phiA A.card b) b := by
+-      first
+-        | exact Finset.sum_powerset_apply_card _
+-        | exact Finset.sum_powerset_apply_card (f := _)
+-        | exact Finset.sum_powerset_apply_card
++      exact Finset.sum_powerset_apply_card (fun b => (2 : ℝ) ^ (A.card + b) * phiA A.card b) (x := J \ L)
+     simp only [nsmul_eq_mul] at e
+     exact e
+   rw [Finset.sum_congr rfl h2]
+@@ -255,10 +252,8 @@
+         ((J \ L).card.choose b : ℝ) * ((2 : ℝ) ^ (a + b) * phiA a b)) A.card =
+       ∑ a ∈ range (L.card + 1), (L.card.choose a) • (fun a => ∑ b ∈ range ((J \ L).card + 1),
+         ((J \ L).card.choose b : ℝ) * ((2 : ℝ) ^ (a + b) * phiA a b)) a := by
+-    first
+-      | exact Finset.sum_powerset_apply_card _
+-      | exact Finset.sum_powerset_apply_card (f := _)
+-      | exact Finset.sum_powerset_apply_card
++    exact Finset.sum_powerset_apply_card (fun a => ∑ b ∈ range ((J \ L).card + 1),
++        ((J \ L).card.choose b : ℝ) * ((2 : ℝ) ^ (a + b) * phiA a b)) (x := L)
+   simp only [nsmul_eq_mul] at h3
+   rw [h3]
+   refine Finset.sum_congr rfl fun a _ => ?_
+@@ -367,6 +362,7 @@
+     exact no_odd_of_rank0 I h0 ε ⟨hit_rel hε, ho⟩
+   have h1 := Finset.single_le_sum (f := fun ε : Fin I.v.length → ℤ => wt ε) hev (zero_hit I)
+   have h2 : wt (fun _ : Fin I.v.length => (0 : ℤ)) = 1 := by simp [wt, wc]
++  beta_reduce at h1
+   rw [h2] at h1
+   have e : (((0 : ℕ) : ℝ) + 2) / 2 ^ (0 + 1) = 1 := by norm_num
+   rw [e]

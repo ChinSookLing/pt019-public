@@ -1,0 +1,48 @@
+== a) X
+a passes D3 whole X (N=8): True  a in lowest terms denom digits 29
+intersection of closed intervals [(8j+1)/(8v),(8j+7)/(8v)] = [a,b]: True True
+strip b-a >= 2/(8S): True  8S(b-a)= 2.1666666666666665
+circle numbers consistent with 1/2-2/(8L) on retained rows: True
+== b) section 3 example
+13/22 D3: True  3/17 D3: True
+direct G (own chooseG): None  brute legacy: None
+general G (own): (2, 11, 2)
+k=2 split V= [1, 21] A= [7, 8, 12, 13, 15]  sigma_11(2)= 2  V mod 11= [1, 10]  2/11 passes A: True
+x,q,s,g,m,b,r = 1 1 1 2 2 1 0
+  j=0 t=1/11 D3=False
+  j=1 t=13/22 D3=True
+N 7 DMAX 30 increasing distinct 6-sets 593775 with no d<=DMAX: 0
+max least denominator (all): 26 ((3, 5, 8, 13, 18, 21), 7)
+max least denominator (primitive): 26 ((3, 5, 8, 13, 18, 21), 7)  primitive count 588559
+primitive least-denominator distribution: 2=5005 3=38340 4=91091 5=108026 6=80917 7=120576 8=21907 9=37992 10=16632 11=44953 12=6678 13=12961 14=1579 15=301 16=471 17=737 18=49 19=271 20=35 21=19 22=3 23=8 24=3 25=4 26=1
+NOTE: any multiset of <=6 speeds in 1..30 (repeats, non-primitive, fewer rows) has its distinct set contained in some increasing 6-set; masks are monotone under subsets, so the above covers all of them.
+N 8 DMAX 40 increasing distinct 7-sets 2035800 with no d<=DMAX: 0
+max least denominator (all): 32 ((4, 8, 12, 16, 20, 24, 28), 1)
+max least denominator (primitive): 28 ((6, 14, 16, 17, 20, 23, 26), 3)  primitive count 2029245
+primitive least-denominator distribution: 2=6435 3=77280 4=232391 5=302840 6=276663 7=420466 8=285122 9=85104 10=49559 11=149306 12=27857 13=77571 14=15678 15=11909 16=7051 17=1088 18=404 19=1528 20=436 21=226 22=146 23=147 24=15 25=4 26=9 27=5 28=5
+NOTE: any multiset of <=7 speeds in 1..30 (repeats, non-primitive, fewer rows) has its distinct set contained in some increasing 7-set; masks are monotone under subsets, so the above covers all of them.
+== d) section 5.2
+(1, 14, 16, 21, 24, 26, 30) 13/22 D3: True  general G: (2, 11, 2)  direct G: None  least denom: (17, 3)
+(1, 14, 16, 23, 24, 26, 30) 13/22 D3: True  general G: (2, 11, 2)  direct G: None  least denom: (20, 9)
+(1, 16, 23, 24, 26, 28, 30) 13/22 D3: True  general G: (2, 11, 2)  direct G: None  least denom: (18, 5)
+(14, 16, 21, 23, 24, 26, 30) 13/22 D3: True  general G: (2, 11, 2)  direct G: None  least denom: (19, 2)
+(16, 21, 23, 24, 26, 28, 30) 13/22 D3: True  general G: (2, 11, 2)  direct G: None  least denom: (18, 5)
+(6, 13, 14, 16, 19, 22, 25) 8/27 D3: True  least denom: (27, 8)  (3N=24) general G: None
+(3, 5, 8, 13, 18, 21) 7/26 D3: True  least denom: (26, 7)  (3N=21) general G: None
+== e) section 6 billing
+20000 random (N,q,w,v): per-position mismatches formula vs brute: 0  equality positions: 3581  count>h*c violations: 0
+X bill q=3 w=L costs: (1, 0, 0, 0, 0, 1, 0)  sum 2 <3: True
+  j=0 D3=False 
+  j=1 D3=False 
+  j=2 D3=True  (=2/3+1/(8L))
+== f) section 7 hard tables
+N=7 L=lcm(1..56): primitive gcd=1, time D3=True, least d<=8N=56: None, direct G None, general G (d<=min v+1 would be huge; tested d<=200) see below
+   k-splits (k,|V|,outer coprime): [(2, 1, True), (3, 4, True)]
+   min billing total over q,w: (3, 2)  (needs < q to fire)
+N=8 L=lcm(1..64): primitive gcd=1, time D3=True, least d<=8N=64: None, direct G None, general G (d<=min v+1 would be huge; tested d<=200) see below
+   k-splits (k,|V|,outer coprime): [(2, 3, True), (3, 5, True), (4, 3, True)]
+   min billing total over q,w: (3, 2)  (needs < q to fire)
+== g) chooseG vs brute force over splits
+3000 random tables N=4..7, speeds<=180: agree 3000  brute hits 163  disagreements 0 []
+f-addendum N=7: (q,w) pairs where billing total < q (billing fires): []
+f-addendum N=8: (q,w) pairs where billing total < q (billing fires): []

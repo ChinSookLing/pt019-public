@@ -1,0 +1,11 @@
+1/6 safe for V: True
+k=1: comp[1/2,1/2]->[1/6,5/6] cells 1441 blocked 2061 maxded 158 balance -462 truesafe 2
+k=2: comp[4/9,5/9]->[7/18,11/18] cells 721 blocked 795 maxded 0 balance -74 truesafe 0
+k=3: comp[5/12,7/16]->[7/18,11/24] cells 301 blocked 332 maxded 0 balance -31 truesafe 0
+k=4: comp[11/25,9/20]->[13/30,11/24] cells 136 blocked 136 maxded 0 balance 0 truesafe 0
+sec3 (3) random tables meeting (3): 100, no t_a works 0
+46 example rows 45 coprime59 True winning a [2] t2 5429/160126 =5429/160126 True
+nonstrict q=5: wins [], 1/N safe True; with H+1: wins [1]
+nonstrict q=7: wins [], 1/N safe True; with H+1: wins [1]
+nonstrict q=11: wins [], 1/N safe True; with H+1: wins [1]
+nonstrict q=13: wins [], 1/N safe True; with H+1: wins [1]

@@ -1,0 +1,53 @@
+{
+ "kind": "dir",
+ "argv": [
+  "dir",
+  "4",
+  "130",
+  "30",
+  "dir4",
+  "600"
+ ],
+ "wall_s": 73.6,
+ "result": {
+  "dim": 4,
+  "seed": 130,
+  "got": 30,
+  "tried": {
+   "gen": 60,
+   "dholds": 30
+  },
+  "capped": false
+ },
+ "status": {
+  "ok": 30
+ },
+ "closed": 30,
+ "eq": 17,
+ "by_dim_how": {
+  "4/table": 17,
+  "4/LR2-SQ": 13
+ },
+ "reduce12_per_input": {},
+ "calls": {
+  "certify.calls": 30,
+  "certify.eq": 17,
+  "certify.route.LR2-SQ": 13,
+  "certify.route.table": 17,
+  "r7.calls": 17,
+  "r7.closed": 17,
+  "r7.eq": 17,
+  "r7.ok": 17
+ },
+ "exc": {},
+ "dom_checks": {
+  "certify": 30,
+  "dispatch7": 30
+ },
+ "R12CALLS_drop": {},
+ "plane7_sha": "6f9d792d68e634c9c48a4bc64dbd31316f45a1d3fef5342e4cbe4b6011034c1c",
+ "families": 0,
+ "prep_s_total": 0,
+ "prep_s_max": 0,
+ "r7_rows": 17
+}

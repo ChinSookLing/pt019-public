@@ -1,0 +1,1 @@
+all<=40 chunk 0/1 tables 7947963 failures 0 [('direct', 3724617), ('grid1-13', 2821287), ('grid2-13', 368865), ('grid2-5', 718830), ('turn3', 266942), ('turn4', 43139), ('turn5', 4283)] max denominator 210 241s

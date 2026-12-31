@@ -1,0 +1,15 @@
+path	output_row_or_basis_bits	output_lift_or_point_bits	domain
+local_HKZ_r1	1*b	1*b	b bounds both local rational components and integer lifts
+local_HKZ_r2	29448+2904*b	28132+2796*b	b bounds both local rational components and integer lifts
+local_HKZ_r3	5106812330+424882944*b	4681244670+389476098*b	b bounds both local rational components and integer lifts
+local_HKZ_r4	3263287143845906+259110657204000*b	2900699683424504+230320584181928*b	b bounds both local rational components and integer lifts
+local_LLL_r2	28+66*b	37+78*b	b bounds local inputs; integral lifts
+local_LLL_r3	53+192*b	66+225*b	b bounds local inputs; integral lifts
+local_LLL_r4	85+420*b	102+484*b	b bounds local inputs; integral lifts
+local_image_4x5_k1	14929918+21555072*b	14929600+21554611*b	b bounds integer relations and independent normals
+local_image_4x5_k2	56375998+79035264*b	56368750+79025101*b	b bounds integer relations and independent normals
+local_image_4x5_k3	29054158+40678848*b	28919650+40490521*b	b bounds integer relations and independent normals
+local_affine_5_k1	281+32*b	357+41*b	first output basis width; second particular point width; independent rows
+local_affine_5_k2	7211+824*b	9884+1130*b	first output basis width; second particular point width; independent rows
+local_affine_5_k3	122711+14024*b	190353+21755*b	first output basis width; second particular point width; independent rows
+rank4_geometry_prefix	76073381818169906+8291541030528000*b	67620783838546272+7370258693821696*b	b normalized U; stops before dual/time_at at selector:160

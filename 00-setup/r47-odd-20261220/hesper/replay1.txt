@@ -1,0 +1,27 @@
+./ODD.md: OK
+./README.md: OK
+./REVIEW-NEON.md: OK
+./SEATS.md: OK
+./check.out: OK
+./check.py: OK
+./ref/FULL-RANK.md: OK
+./ref/PT019-R47-A00-NEON-JOINT.zip: OK
+./replay.sh: OK
+N=4 S3 empty, moving t=5/16; N=5 S4 [(Fraction(1, 4), Fraction(1, 4)), (Fraction(3, 4), Fraction(3, 4))]
+digit example q,M,mass 3 6 1/27
+digit example q,M,mass 4 8 1/16
+digit example q,M,mass 4 12 1/16
+digit example q,M,mass 5 10 243/3125
+q, B0, H0, asymptotic test lower and upper 4 12 3456 -0.174603175 0.062500000
+q, B0, H0, asymptotic test lower and upper 5 8 2560 -0.121502646 0.077760000
+q, B0, H0, asymptotic test lower and upper 6 7 2940 -0.087023113 0.087791495
+q, B0, H0, asymptotic test lower and upper 7 7 4116 -0.051616565 0.094864506
+q, B0, H0, asymptotic test lower and upper 8 7 5488 -0.032738095 0.100112915
+q, B0, H0, asymptotic test lower and upper 10 7 8820 0.000729188 0.107374182
+q, B0, H0, asymptotic test lower and upper 20 9 61560 0.068283919 0.121576655
+q, B0, H0, asymptotic test lower and upper 50 13 828100 0.108662562 0.129885794
+q, B0, H0, asymptotic test lower and upper 100 19 7147800 0.122030222 0.132619556
+q, B0, H0, asymptotic test lower and upper 1000 59 6955038000 0.134007868 0.135064522
+matrix parity QA (not inputs), odd witness 1846 pairable 154 plus 5 paired fixtures
+primitive pair interval QA through coefficient 30
+ODD finite checks TEST OK. No Lean build.

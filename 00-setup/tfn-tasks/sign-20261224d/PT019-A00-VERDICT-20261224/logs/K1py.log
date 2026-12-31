@@ -1,0 +1,19 @@
+PT019-K1-A02.md: OK
+build.sh: OK
+k1_test.py: OK
+lean/Block.lean: OK
+lean/Core.lean: OK
+lean/Endpoint.lean: OK
+lean/K1Arith.lean: OK
+lean/K1Bridge.lean: OK
+lean/Shift.lean: OK
+lean/TFN_Spec_v02.lean: OK
+lean/TightCharge.lean: OK
+lean/TightOwner.lean: OK
+out/k1_test.out: OK
+ref/PT019-K1-A00-DECISION.md: OK
+ref/TightCharge.log: OK
+ref/TightOwner.log: OK
+ref/bridge-axioms.txt: OK
+replay.sh: OK
+K1 A02 replay 2/2 OK (Python only, no Lean)

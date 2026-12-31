@@ -1,0 +1,87 @@
+Back.lean: OK
+Capacity.lean: OK
+Cascade.lean: OK
+Chain.lean: OK
+Count.lean: OK
+Cover.lean: OK
+Ledger.lean: OK
+Lift.lean: OK
+Limits.lean: OK
+Main.lean: OK
+Middle.lean: OK
+Orbit.lean: OK
+Origin.lean: OK
+Owners.lean: OK
+Pair.lean: OK
+Rank.lean: OK
+Residue.lean: OK
+Sample.lean: OK
+Slot.lean: OK
+Small.lean: OK
+Steps.lean: OK
+Tick.lean: OK
+Triple.lean: OK
+Wide.lean: OK
+Window.lean: OK
+Z.lean: OK
+axioms-Back.txt: OK
+axioms-Capacity.txt: OK
+axioms-Cascade.txt: OK
+axioms-Chain.txt: OK
+axioms-Count.txt: OK
+axioms-Cover.txt: OK
+axioms-Ledger.txt: OK
+axioms-Lift.txt: OK
+axioms-Limits.txt: OK
+axioms-Main.txt: OK
+axioms-Middle.txt: OK
+axioms-Orbit.txt: OK
+axioms-Origin.txt: OK
+axioms-Owners.txt: OK
+axioms-Pair.txt: OK
+axioms-Rank.txt: OK
+axioms-Residue.txt: OK
+axioms-Sample.txt: OK
+axioms-Slot.txt: OK
+axioms-Small.txt: OK
+axioms-Steps.txt: OK
+axioms-Tick.txt: OK
+axioms-Triple.txt: OK
+axioms-Wide.txt: OK
+axioms-Window.txt: OK
+axioms-Z.txt: OK
+PT019-RISEZ-A00.md: OK
+solve.py: OK
+audit.py: OK
+replay.sh: OK
+trace.txt: OK
+TEST 1 PASS
+TEST 2 PASS
+Lean (version 4.16.0, aarch64-unknown-linux-gnu, commit 128a1e6b0a82, Release)
+TEST Lean Chain 11
+TEST Lean Z 16
+TEST Lean Rank 4
+TEST Lean Slot 4
+TEST Lean Tick 1
+TEST Lean Count 6
+TEST Lean Capacity 6
+TEST Lean Window 5
+TEST Lean Ledger 5
+TEST Lean Back 5
+TEST Lean Owners 5
+TEST Lean Pair 8
+TEST Lean Origin 5
+TEST Lean Residue 3
+TEST Lean Sample 3
+TEST Lean Cover 5
+TEST Lean Steps 3
+TEST Lean Cascade 1
+TEST Lean Small 2
+TEST Lean Main 3
+TEST Lean Orbit 4
+TEST Lean Triple 3
+TEST Lean Wide 5
+TEST Lean Lift 4
+TEST Lean Middle 3
+TEST Lean Limits 3
+PASS. 81 inherited and 42 new public theorems. RISEZ (conditional D3) verified. The unrestricted statement remains open.

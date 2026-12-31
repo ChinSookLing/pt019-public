@@ -1,0 +1,100 @@
+== q109/run/out vs q112/r109/run/out
+IDENTICAL OUT.sha256
+IDENTICAL chain6.a49.tsv
+IDENTICAL chain6.chain.tsv
+DIFFERENT chain6.err | normalized (version/wall masked): identical
+IDENTICAL chain6.f5.tsv
+IDENTICAL chain6.fchk.tsv
+IDENTICAL chain6.out
+IDENTICAL chain6b.a49.tsv
+IDENTICAL chain6b.chain.tsv
+DIFFERENT chain6b.err | normalized (version/wall masked): identical
+IDENTICAL chain6b.f5.tsv
+IDENTICAL chain6b.fchk.tsv
+IDENTICAL chain6b.out
+IDENTICAL chain6s.a49.tsv
+IDENTICAL chain6s.chain.tsv
+DIFFERENT chain6s.err | normalized (version/wall masked): identical
+IDENTICAL chain6s.f5.tsv
+IDENTICAL chain6s.fchk.tsv
+IDENTICAL chain6s.out
+DIFFERENT e0.err | normalized (version/wall masked): identical
+IDENTICAL e0.out
+IDENTICAL edge.a49.tsv
+DIFFERENT edge.err | normalized (version/wall masked): identical
+IDENTICAL edge.f5.tsv
+IDENTICAL edge.out
+DIFFERENT python.txt | normalized (version/wall masked): identical
+DIFFERENT rc.txt | normalized: same lines, job completion order differs
+IDENTICAL zr7.chain.tsv
+DIFFERENT zr7.err | normalized (version/wall masked): identical
+IDENTICAL zr7.f5.tsv
+IDENTICAL zr7.fchk.tsv
+IDENTICAL zr7.out
+IDENTICAL zr8.chain.tsv
+DIFFERENT zr8.err | normalized (version/wall masked): identical
+IDENTICAL zr8.f5.tsv
+IDENTICAL zr8.fchk.tsv
+IDENTICAL zr8.out
+== q109/logs vs q112/r109/logs
+IDENTICAL long_v1_fib.err
+IDENTICAL long_v1_fib.out
+DIFFERENT long_v1_fib.tsv | normalized (version/wall masked): identical
+IDENTICAL long_v1_pl.err
+IDENTICAL long_v1_pl.out
+DIFFERENT long_v1_pl.tsv | normalized (version/wall masked): identical
+IDENTICAL long_v1_pllong.err
+IDENTICAL long_v1_pllong.out
+DIFFERENT long_v1_pllong.tsv | normalized (version/wall masked): identical
+DIFFERENT long_v2_fib.err | normalized (version/wall masked): identical
+IDENTICAL long_v2_fib.out
+DIFFERENT long_v2_fib.tsv | normalized (version/wall masked): identical
+DIFFERENT long_v2_pl.err | normalized (version/wall masked): identical
+IDENTICAL long_v2_pl.out
+DIFFERENT long_v2_pl.tsv | normalized (version/wall masked): identical
+DIFFERENT long_v2_pllong.err | normalized (version/wall masked): identical
+IDENTICAL long_v2_pllong.out
+DIFFERENT long_v2_pllong.tsv | normalized (version/wall masked): identical
+DIFFERENT rc_long.txt | normalized: same lines, job completion order differs
+== q111/logs vs q112/r111/logs
+IDENTICAL c45force.tsv
+IDENTICAL chain45.calls.tsv
+DIFFERENT chain45.err | normalized (version/wall masked): identical
+IDENTICAL chain45.out
+DIFFERENT chain45.stats | normalized (version/wall masked): identical
+IDENTICAL chain46.calls.tsv
+DIFFERENT chain46.err | normalized (version/wall masked): identical
+IDENTICAL chain46.out
+DIFFERENT chain46.stats | normalized (version/wall masked): identical
+IDENTICAL edge.calls.tsv
+IDENTICAL edge.err
+IDENTICAL edge.out
+DIFFERENT edge.stats | normalized (version/wall masked): identical
+IDENTICAL long_v1_fib.err
+IDENTICAL long_v1_fib.out
+DIFFERENT long_v1_fib.tsv | normalized (version/wall masked): identical
+IDENTICAL long_v1_pad.err
+IDENTICAL long_v1_pad.out
+DIFFERENT long_v1_pad.tsv | normalized (version/wall masked): identical
+IDENTICAL long_v1_pl.err
+IDENTICAL long_v1_pl.out
+DIFFERENT long_v1_pl.tsv | normalized (version/wall masked): identical
+IDENTICAL long_v2_fib.err
+IDENTICAL long_v2_fib.out
+DIFFERENT long_v2_fib.tsv | normalized (version/wall masked): identical
+IDENTICAL long_v2_pad.err
+IDENTICAL long_v2_pad.out
+DIFFERENT long_v2_pad.tsv | normalized (version/wall masked): identical
+IDENTICAL long_v2_pl.err
+IDENTICAL long_v2_pl.out
+DIFFERENT long_v2_pl.tsv | normalized (version/wall masked): identical
+DIFFERENT rc.txt | lines 3.12=5 3.13=7, differing lines after normalization: 2
+DIFFERENT rc_long.txt | normalized: same lines, job completion order differs
+IDENTICAL stress.calls.tsv
+DIFFERENT stress.err | normalized (version/wall masked): identical
+IDENTICAL stress.out
+DIFFERENT stress.stats | normalized (version/wall masked): identical
+IDENTICAL w6.calls.tsv
+IDENTICAL w6.out
+DIFFERENT w6.stats | normalized (version/wall masked): identical
+TOTAL {'ident': 61, 'diff': 35, 'normident': 34, 'missing': 0}

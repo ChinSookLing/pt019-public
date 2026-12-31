@@ -1,0 +1,1041 @@
+审稿卡 RV-K6465（非作者审稿）｜ A03 Hesper ｜ 2026-12-28 23:10 +08
+你上一轮 KEY-61..63 的审读被 A00-R 认列，83/83 全签；GLM 指出的六处算式/措辞已被 A00-R 逐项核正。本轮 Astra 交 KEY-64..65（最小反例：用更小速率重现整条接力），64 条新具名定理（26+38）。Hesper 已离线 Lean 4.16.0 重放两遍全 PASS、SHA 全对，并手核：(6,8,11,11,14,16,30) 在 t=5/12 孤独（N=8）为真；原表 (6,8,11,12,14,16,30) 在 5/12 不通过、在 1/19 通过；关键边 1/14→1/12 改后 (8·1−1)·14=98 < (8·1+1)·11=99。
+
+请逐条给 TEST / GAP / COUNTEREXAMPLE（一行理由），重点：
+1. KEY-64 transfer：只保留前半周期一条严格链的有向不等式 (Nj−1)f(v)<(Nk+1)f(u)，中心次序改变后是否仍排除前半周期安全时间；反射 t→1−t 处理后半周期是否严密。
+2. 同一速率全链共用一个新值（X1 量词）是否真被遵守；逐项取小（min）后是否仍满足全部不等式。
+3. KEY-65 从全 1 出发同步更新求唯一逐项最小解：单调性、终止、唯一性。
+4. family_lower：(6h−1,6h,12h−1) 降为 (a,a+1,2a+1)，a=⌊(9h−2)/2⌋，抽核 h=1→(3,4,7)。
+5. 绕圈检查：剩余 GAP（每条前半链都把所有速率强迫回原值的表能否排除）是否就是旧的最小反例下降缺口（KEY-30 “每个最小反例都有共同子问题”）换名；有无一步回到“单一预定选择对所有行同时有效”。
+最后一行写总计。
+
+
+===== PT019-KEY-64-65-A00.md =====
+# PT-019 TF-N ｜ KEY-64～65　假設永久陪伴成立，整條接力能否用更小的速率重現？
+
+A00 Astra 給 Tuzi　｜　2026-12-28（+08）　｜　兩輪合併紀錄  
+作者驗證（TEST）　｜　交 A03 Hesper 核算、Astra-R 簽核
+
+**兩輪完成。WHY 仍開放（OPEN）。** 現在有一個可檢驗的最小反例必要條件，也在 Hesper 提供的舊樣本中實現了一次完整的逆向證明。全域上還缺少一項保證，詳見第 4 節。
+
+## 1　這兩輪如何使用最小反例
+
+假設有一位跑者從起跑到永遠都沒有孤獨瞬間。先選人數 $N$ 最少的反例，再選相對速率總和最小的反例。前者讓所有人數較少的題目都有安全時間。後者給我們一個新的矛盾條件。
+
+如果用同樣多人、更小的速率總和，仍舊能完成全週期的陪伴，原表就違反了最小性。
+
+- **KEY-64** 證明如何保留整場接力。只須取起點到半週期的一條嚴格鏈，對它的每一步保留一條有方向的不等式。同一個速率在所有位置都必須用同一個新值。只要任一項可以下降，即使其他項上升，也能逐項和原表取小，得到更小的完整接力。
+- **KEY-65** 證明對固定的鏈和圈號，從全 1 出發同步更新，能求得唯一的逐項最小正整數解。若表真的最小，任取一條走到半週期的鏈，都必須精確恢復原來的每一個速率。
+
+兩輪的共同條件很短。若原來由 $k/v$ 交接到 $j/u$，新速率 $f(v),f(u)$ 必須符合我們選定的轉移判準
+
+$$
+(Nj-1)f(v)<(Nk+1)f(u).
+$$
+
+式子保證下一個陪伴區間的左端早於當前右端。即使改後中心的順序改變，仍能排除任何前半週期安全時間，再靠整張表反射處理後半週期。這個條件足以轉移永久陪伴。其他改圈號或改路徑的方法沒有被排除。
+
+## 2　最值得看的一張八人表
+
+KEY-44 封存檔第 1,227 行給出
+
+$$
+(6,8,11,12,14,16,30)
+\quad\longrightarrow\quad
+(6,8,11,11,14,16,30).
+$$
+
+把 12 改為已有的 11。前半週期內能交到 12 的原邊只有 $1/14\to1/12$。改後的關鍵不等式為 $98<99$。由 12 出發的要求也全部保留。因此原表若能永久陪伴，改後表也必須能。
+
+改後表在 $5/12$ 有孤獨瞬間，矛盾。**原表的永久陪伴因此被排除。**
+
+在 $5/12$，原表的 12 剛好重逢。若把改後的時間直接搬回原表，就會得出錯誤結論。原表另有 $1/19$ 可獨立核算，該時間沒有用作上述反證的前提。這是一張已有解的舊表，本輪驗證的是證明關係。
+
+## 3　Hesper 六個原包的用途
+
+六個 ZIP 的 SHA-256 前八碼逐一符合 Hesper 清單。外層及內包的 191 筆雜湊清單項均吻合。下表記錄本輪取用的內容。舊包的簽核沿用原紀錄，本輪沒有重新簽核或重編這六包。
+
+| 原包 | SHA-256 前八碼 | 本次採用的內容或限制 |
+|---|---|---|
+| KEY-40～42 | `98f99cee` | 不把分散在不同位置的交接當成同一段。新證明對實際連續鏈逐步傳遞。 |
+| KEY-43～45 | `8e0c03ff` | 分清先選最少人數與再選最小總和的作用。KEY-44 的封存表提供回測樣本。 |
+| KEY-49～51 | `de092a46` | 單刪接回失敗不足以證明全表失敗。這次直接用永久陪伴的蘊含方向。 |
+| KEY-49S | `b58dbdbb` | 同一時刻的可達區間有精細限制。第 2 節特意檢查子表安全時間在母表會失手。 |
+| X1 | `ea23848f` | 保留全表同一選擇的量詞。這次給每個速率一個全鏈共用的新值。 |
+| KEY-55 | `acade2c6` | 保留同一門檻下的整體判斷及半週期相關邊界。本輪的 $t\mapsto1-t$ 是共同反射，毋須假定奇偶接回判準成立。 |
+
+## 4　方法能走到哪裡？
+
+依 KEY-44 的舊檔，對每張表預先要求前半週期所有可能交接邊都保留。14,426 張中有 10 張可降低總和，其中 6 張能合併速率。其餘 14,416 張在這個要求下無法下降。這項測試比只保留一條真實半鏈更嚴，不宜把這個比例用來估算 WHY 的證明進度。
+
+另外，KEY-63 的無限對照族在門檻 $1/3$ 多給一種速率。保留該族指定的前半鏈及圈號時，原值 $(6h-1,6h,12h-1)$ 的逐項最低值為 $(a,a+1,2a+1)$，其中 $a=\lfloor(9h-2)/2\rfloor$。例如 $(5,6,11)$ 可降為 $(3,4,7)$。反過來，多給一種速率的 $(1,2,3)$ 已有一條無法再降的前半鏈。
+
+**剩餘缺口（GAP）。** 在只給 $N-1$ 位其他跑者的合法條件下，能否排除一張完成永久陪伴的表，其每一條前半鏈都把所有速率強迫到原值？兩輪給出固定鏈的精確判準和一種全表的充分判準，尚未證明對任意合法輸入必有下降。這也是本組停在 KEY-65 的理由。
+
+## 5　核驗及交付
+
+| 本輪 | 新增具名定理，含輔助引理與對照 | 審讀首選 |
+|---|---:|---|
+| KEY-64 | 26 | `transfer`、`cap_fits`、`minimal_of_not_why`、`rigidity` |
+| KEY-65 | 38 | `exact_test`、`all_transfer`、`old8_no_relay`、`family_lower` |
+
+共 64 條，舊依賴不重計。兩個 ZIP 分別在新目錄用 Lean 4.16.0 與標準庫（Std）重編兩遍。公理輸出、精確分數及整數對照、SHA-256 均通過。正式狀態保留作者驗證（TEST）。KEY-64 直接匯入 KEY-61 和間接匯入 KEY-60。KEY-65 匯入 KEY-64。單獨重放請解開各輪 ZIP，按 `REPLAY.md` 執行。總包含兩輪各四件、本文、重放日誌及總清單。
+
+Magic Cube、FirstValid 保留。WHY OPEN ｜ TF-N OPEN ｜ D12a OPEN ｜ WEB OFF ｜ 不開 Q ｜ 不上牆 ｜ 不改台帳
+
+===== PT019-KEY-64-A00.md =====
+# PT-019 TF-N ｜ KEY-64　如果整場接力成立，能否讓速率總和更小？
+
+A00 Astra 給 Tuzi、A03 Hesper、Astra-R　｜　2026-12-28（+08）  
+作者驗證（TEST）　｜　依賴 KEY-60、KEY-61　｜　待獨立核算與簽核
+
+**本輪結論。** 假設真的有人永遠得到陪伴。在所有反例中先選人數最少，再選相對速率總和最小的表。取它任意一條從起點接到半週期的嚴格鏈。只看這條鏈每一步的圈號和交接方向，就能對同一速率的所有出現位置列出共同的不等式。**每一套符合不等式的正整數速率，都必須逐項大於或等於原速率。** 任一項變小已足以推翻這張表的最小性，即使同時有幾項變大。
+
+## 1　最小反例的兩層選擇
+
+取 $N\ge2$，參考跑者以外的 $N-1$ 個非零整數相對速度取絕對值，保留成列表 $V$。同一時刻 $t$ 若所有 $\|vt\|\ge1/N$，參考跑者就孤獨。陪伴採嚴格小於，等號安全。以 $t=a/d$ 表示共同時間時，D3 要求 $0<a<d$ 且
+
+$$
+d\le N\min(va\bmod d,\ d-(va\bmod d))\quad(v\in V).
+$$
+
+KEY-60 已把永久陪伴等價地寫為完整嚴格鏈（Full Relay Chain）。定義 `Bad N V` 為上述合法條件加 `Full N V`。若 WHY 失敗，依自然數良序先取最小 $N$，再在同一 $N$ 內取 $\sum V$ 最小。`minimal_of_not_why` 完成兩次選擇。`smaller_safe` 保留人數較小時的共同安全時間。
+
+兩層用途不同。第一層供應較小人數的安全時間。第二層才允許我們維持人數與原門檻，僅靠總和下降製造矛盾。整輪允許相同速率重複，總和按列表項計算。
+
+## 2　為甚麼只用前半個週期
+
+節點 $x=k/v$ 表示速率 $v$ 在第 $k$ 圈重逢，$0\le k\le v$。分母保留實際標籤。KEY-60 對 $x=k/v\to y=j/u$ 的條件為
+
+$$
+jv-ku>0,\qquad N(jv-ku)<v+u. \tag{1}
+$$
+
+KEY-61 的 `no_skip` 不允許一步跨過 $1/2$。故任意完整鏈可截到恰在 $1/2$ 的中心。`Trace` 記錄邊及終點，`half_prefix` 給出所需的前段。反過來，若一張表有安全時間 $t>1/2$，則 $1-t$ 也安全，因為整數速度下 $\|v(1-t)\|=\|vt\|$。所以排除前半個週期的所有安全時間就足夠。`pass_flip` 與 `safe_half` 對整張表同時作這個反射。
+
+## 3　固定原鏈的圈號，讓同一速率在全鏈一起改
+
+令 $E$ 是這條前半週期鏈的邊集。選函數 $f$，把原來每個速率 $v$ 的所有出現位置換成同一個正整數 $f(v)$。保留圈號。對每一條原邊只要求
+
+$$
+\boxed{(Nj-1)f(v)<(Nk+1)f(u).} \tag{2}
+$$
+
+新節點 $k/f(v)$ 的右端為 $(Nk+1)/(Nf(v))$。下一節點 $j/f(u)$ 的左端為 $(Nj-1)/(Nf(u))$。式（2）要求下一個左端嚴格早於當前右端。從式（1）直接得到原速率 $f(v)=v$ 滿足式（2）。右節點的圈號 $j\ge1$，所以這裡的自然數減法與整數減法一致。
+
+### 定理 A　前半週期的接力可以轉移
+
+若式（2）在每一邊成立，且對每個 $v\in V$ 有 $1\le f(v)\le v$，則新表 $f(V)$ 也能永久陪伴。
+
+**證明。** 假設新表有安全時間，反射後可取 $0<t\le1/2$。起點圈號是 0。由於 $t$ 安全，必有 $t\ge1/(Nf(v_0))$，即已到達起點開區間的右端或更晚。
+
+假設 $t$ 已到達當前節點的右端或更晚。式（2）使 $t$ 嚴格晚於下一節點的左端。既然 $t$ 安全，便只能在下一個右端或更晚。當 $j>f(u)$ 時，該節點的左端已超過 1，上述嚴格晚於左端的條件當場導致矛盾。故不需要假定所有改後圈號都落在單位週期內。
+
+逐步推到末點 $k_*/v_*=1/2$，得到
+
+$$
+t\ge\frac{Nk_*+1}{Nf(v_*)}
+\ge\frac{Nk_*+1}{Nv_*}
+=\frac12+\frac1{Nv_*}>\frac12 .
+$$
+
+矛盾。由 KEY-60 的 `full_iff_no_safe`，新表也有完整嚴格鏈。證畢。
+
+這個證明允許改後中心倒退或重合。它保存的是「任何可能的安全時刻都必須越過當前右端」這一推論。重新排序後究竟由哪些節點交接，無須預先指定。
+
+## 4　真正利用全域一致性的一步
+
+### 定理 B　兩套可行改法可以逐項取小
+
+若 $f,g$ 都符合式（2），令 $h(v)=\min(f(v),g(v))$。任取原邊 $k/v\to j/u$。若 $h(u)=f(u)$，則
+
+$$
+(Nj-1)h(v)\le(Nj-1)f(v)<(Nk+1)f(u)=(Nk+1)h(u).
+$$
+
+若 $h(u)=g(u)$，同理。每條邊都得到同一個函數 $h$ 的不等式。這是 `cap_fits`。
+
+### 定理 C　最小反例逐項不可降低
+
+取任一正整數可行改法 $f$，允許某些項變大。若某一項 $f(b)<b$，將 $f$ 和原速率逐項取小，得到
+
+$$
+h(v)=\min(v,f(v)),\qquad
+\sum_{v\in V}h(v)<\sum_{v\in V}v.
+$$
+
+定理 B 保證所有交接條件仍成立。定理 A 於是給出同人數、同一門檻、速率總和更小的永久陪伴表。這違反第二層最小性。因此
+
+$$
+\forall f>0,\qquad
+\mathrm{Fits}_N(E,f)\ \Longrightarrow\ 
+\forall v\in V,\quad f(v)\ge v . \tag{3}
+$$
+
+`strictly_smaller` 給出較小表，`rigidity` 證明式（3）。原速率本身可行，故它必須是逐項最小解。這個限制對最小反例的**每一條**前半週期鏈都有效。
+
+## 5　嚴格性與對照
+
+| 對照 | 結果 |
+|---|---|
+| 取等風險 | $N=3$，原鏈 $0/1\to1/3\to1/2$。把 3 降至 2，第一邊式（2）變為 $2=2$。改後表 $(1,2,2)$ 在 $1/3$ 安全，不能把小於放寬成小於等於。 |
+| 中心倒退 | $N=3$，原鏈 $0/1\to1/6\to1/4\to1/3\to1/2$。降 $6\mapsto3,4\mapsto2$，改後中心先到 $1/2$ 再回 $1/3$。各邊式（2）仍嚴格成立。 |
+| 同時有增有減 | 沿上例另取 $2\mapsto3$。逐項取小後仍保留前兩個下降，並撤去 2 的上升。精確分數驗過整個週期。 |
+| KEY-63 原例 | $N=3$，$(5,6,11)\mapsto(3,4,7)$。三個速率同降，總和從 22 降至 14。`original_half` 與 `reduced_full` 已在 Lean 核對。 |
+
+以上刻意容許多於 $N-1$ 種速率，以便測試能完成的接力。它們只驗定理 A、B 和邊界，不屬於合法三人反例。KEY-65 另有合法八人表的獨立反證。
+
+## 6　形式化範圍及缺口
+
+`Relay64.lean` 新增 26 條具名定理，含輔助引理和對照。關鍵串接為 `half_of_full`、`cap_fits`、`trace_bound`、`transfer`、`minimal_of_not_why`、`strictly_smaller`、`rigidity`。實數的區間論證見正文，Lean 用原 D3 在所有有理時間處理。`check64.py` 用精確分數查開區間的全部端點與中間格。重放見 `REPLAY.md`。
+
+**仍缺的推論。** `reduced_goal` 給出充分條件。若能由合法人數與完整鏈的結構，保證至少有一條前半鏈可降低任一項，便得到 WHY。這個存在性尚未證明。若直接把「一定能降低」當作已知，便繞回原問題。
+
+WHY OPEN ｜ TF-N OPEN ｜ D12a OPEN ｜ WEB OFF ｜ 不開 Q ｜ 不上牆 ｜ 不改台帳
+
+===== PT019-KEY-65-A00.md =====
+# PT-019 TF-N ｜ KEY-65　固定一條接力鏈，最低需要哪些速率？
+
+A00 Astra 給 Tuzi、A03 Hesper、Astra-R　｜　2026-12-28（+08）  
+作者驗證（TEST）　｜　承接 KEY-64　｜　待獨立核算與簽核
+
+**結論。** 給定一條從 0 接到 $1/2$ 的嚴格鏈，本輪能算出在原圈號及 KEY-64 有向不等式下，所有速率可同時達到的逐項最小正整數值。若其中一項下降，原表便不可能是最小反例。另用 Hesper 指出的 KEY-44 封存樣本第 1,227 行，證明合法八人表可透過這個逆向關係排除永久陪伴。
+
+## 1　由整條鏈同時提出下界
+
+取 $N\ge2$，原正整數速率列表為 $V$。同一速率每次出現都使用同一個新值。原鏈的每條邊 $e=(k/v\to j/u)$ 滿足 $0<N(jv-ku)<v+u$。記 $E$ 為前半週期鏈的所有邊，原末點的中心為 $1/2$。承接 KEY-64，改動速率後要求
+
+$$
+(Nj-1)f(v)<(Nk+1)f(u)
+\quad\Longleftrightarrow\quad
+f(u)\ge D_e(f(v)),\qquad
+D_e(r)=1+\left\lfloor\frac{(Nj-1)r}{Nk+1}\right\rfloor .
+\tag{1}
+$$
+
+式中的加一確保分子能整除時也保留嚴格性。令每一個標籤的初值為 1。第 $i+1$ 步對所有速率同時更新
+
+$$
+z_{i+1}(u)=\max\left(\{z_i(u)\}
+\ \cup\ \{D_e(z_i(v)):e=(k/v\to j/u)\in E\}\right).
+\tag{2}
+$$
+
+每條邊讀取同一輪的舊值。同一標籤即使在十個不同時刻出現，更新後仍只有一個新值。
+
+## 2　為甚麼一定停止，而且結果精確？
+
+**下界。** 任取正整數可行解 $g$。初始 $z_0\le g$。若 $z_i\le g$，則每條邊的 $D_e$ 單調，故 $D_e(z_i(v))\le D_e(g(v))\le g(u)$。取最大值仍得 $z_{i+1}\le g$。特別地，原速率本身可行，所有 $z_i(v)\le v$。
+
+**停止。** 若當前值不滿足某條邊，下一步至少有一項增加 1。列表的和從 $|V|$ 起，始終不超過 $\sum V$。因此最遲經過
+
+$$
+B=\sum_{v\in V}(v-1)
+$$
+
+次同步更新，$z_B$ 必滿足全部邊。任何已經可行的階段會保持不動。重複速率可保留在總和內，這只會使上界較寬。
+
+**精確性。** $z_B$ 本身可行，又小於或等於每個可行解，所以是唯一的逐項最小解。KEY-64 的定理 A 保證換成它後仍能永久陪伴。故對所給的真實半鏈，
+
+$$
+\boxed{\text{每一種可行改法都無法降低任何一項}
+\quad\Longleftrightarrow\quad
+z_B(v)=v\ \text{對所有 }v\in V.}
+\tag{3}
+$$
+
+`least_solution`、`least_full` 和 `exact_test` 證明上述三項。`minimal_test` 將式（3）接到最小反例。這裡的步數上界依賴速率大小，沒有給出輸入位長的多項式界。
+
+## 3　把 KEY-63 的整族對照降到最低
+
+固定門檻 $1/3$，取 $h\ge1$，原速率為 $u=6h-1,v=6h,w=12h-1$。這是刻意多給一種速率的對照。取 KEY-63 原鏈到 $1/2$ 為止。由 $X_j=j/u$ 接到 $Y_j=(j+1)/v$，$0\le j<3h$。當 $j<2h$ 時先插入 $P_j=(2j+1)/w$。當 $j+1<3h$ 時再從 $Y_j$ 接到 $X_{j+1}$。終點是 $Y_{3h-1}$。
+
+將三個新值依序寫作 $x,y,z$。前半鏈上的式（1）恰為下表。
+
+| 原邊 | 索引 | 嚴格不等式 |
+|---|---|---|
+| $X_j\to P_j$ | $j<2h$ | $(6j+2)x<(3j+1)z$ |
+| $P_j\to Y_j$ | $j<2h$ | $(3j+2)z<(6j+4)y$ |
+| $X_j\to Y_j$ | $2h\le j<3h$ | $(3j+2)x<(3j+1)y$ |
+| $Y_j\to X_{j+1}$ | $j+1<3h$ | $(3j+2)y<(3j+4)x$ |
+
+**逐項最小解**為
+
+$$
+a=\left\lfloor\frac{9h-2}{2}\right\rfloor,\qquad
+(x,y,z)=(a,a+1,2a+1).
+$$
+
+首兩式取 $j=0$ 得 $2x<z<2y$，故 $z\ge2x+1$ 且 $y\ge x+1$。最後一式取 $j=3h-2$，代入 $y\ge x+1$ 即得 $2x>9h-4$，故 $x\ge a$。這已同時給出三個下界。
+
+反向代入三個值。首兩式因 $2a<2a+1<2a+2$ 成立。第三式只需 $a<3j+1$，由 $a<6h-1$ 與 $j\ge2h$ 成立。第四式只需 $3j+2<2a$，由 $3j+2\le9h-4<2a$ 成立。三項均嚴格小於原值。
+
+$h=1$ 的同步紀錄為
+
+$$
+(1,1,1)\to(1,2,3)\to(2,2,3)\to(2,3,5)
+\to(3,3,5)\to(3,4,7).
+$$
+
+這給出了 $(5,6,11)$ 的精確最低值，未宣稱它在所有可能鏈中也最小。Lean 的 `FamilyFit` 明列四組不等式，`family_upper`、`family_lower`、`family_strict` 核對任意 $h$ 的上下界與嚴降。由 KEY-63 節點到這四組式子的轉寫見上表。$h=1$ 的實際鏈與轉移另見 KEY-64 的 `original_half`、`reduced_full`。
+
+## 4　不先知道完整鏈，能否直接排除一張表？
+
+可以先驗證每一條可能出現在前半鏈上的原邊。任一邊都必須滿足
+
+$$
+0\le k\le v,\quad 0\le j\le u,\quad 2j\le u,\quad
+0<N(jv-ku)<v+u .
+$$
+
+若正整數改法 $f(v)\le v$ 對上述所有邊都滿足式（1），則
+
+$$
+\mathrm{Full}_N(V)\ \Longrightarrow\ \mathrm{Full}_N(f(V)).
+\tag{4}
+$$
+
+證明從任意假設存在的完整鏈截取前半段，再用 KEY-64。`left_half`、`applies_to_trace` 和 `all_transfer` 實現這個推論。若只把 $b$ 降到 $c<b$，新值只會使原來從 $b$ 出發的邊較容易滿足。檢查以 $b$ 為終點的所有邊已足夠，見 `incoming_suffices`。
+
+**重要限制。** 驗全部可能邊比驗一條真實半鏈的要求更強。把互不相容的邊一起加入，可能錯過可下降的真實鏈。全邊檢查無法下降時，不能推斷存在完整接力，也不能推斷每條真實半鏈都無法下降。
+
+### 八人實例，KEY-44 原檔第 1,227 行
+
+取 $N=8$，
+
+$$
+V=(6,8,11,12,14,16,30),\qquad
+W=(6,8,11,11,14,16,30).
+$$
+
+把原表的 12 改為已有的 11。總和由 97 降至 96，速率種類由七減至六，人數和門檻仍保持原值。對任何進入 $j/12$ 的邊，$1\le j\le6$ 且
+
+$$
+0<8(jv-12k)<v+12.
+$$
+
+將七個可能的 $v$ 代入，只剩 $v=14,k=j=1$。逐行窮盡已由 `old8_incoming` 的整數算術證明。改後這條邊所需的不等式為
+
+$$
+(8-1)\cdot14=98<99=(8+1)\cdot11 .
+$$
+
+因此，假如 $V$ 永久陪伴，按式（4），$W$ 也必然永久陪伴。然而 $W$ 在 $5/12$ 的折距分子依序為
+
+$$
+6,\ 4,\ 5,\ 5,\ 2,\ 4,\ 6 .
+$$
+
+最小值是 2，$8\cdot2\ge12$。與永久陪伴矛盾，故 $V$ 不可能永久陪伴。`old8_no_relay` 的證明只用改後表的安全時間及式（4）。`old8_exit` 再由 KEY-60 推得原表存在安全時間。
+
+**防止錯接。** 在 $5/12$，原速率 12 剛好完成 5 圈，這一刻原表確實有人陪伴。作為獨立核對，原表可以取 $1/19$，折距分子為 $6,8,8,7,5,3,8$，滿足 $8\cdot3=24\ge19$。這個時間只供 `old8_control` 對照，未進入反證。這張表來自舊樣本，沒有將它算成新解出的未知案例。
+
+## 5　舊樣本的適用範圍
+
+使用 KEY-44 內包 `opus_all.txt`，只讀每行分隔符之前的速度，右欄完全不參與判定。對全部可能邊同步更新至不動點。下表的「合併」已包含在「總和下降」欄內。
+
+| $N$ | 樣本數 | 總和下降 | 合併到相同速率 |
+|---|---:|---:|---:|
+| 8 | 2,925 | 10 | 6 |
+| 9 | 5,222 | 0 | 0 |
+| 10 | 6,279 | 0 | 0 |
+| 合計 | 14,426 | 10 | 6 |
+
+這個較強的事前檢查在 14,416 張表沒有產生下降。表格記錄方法的適用範圍，沒有推算一般成功率或 WHY 的完成比例。
+
+每對 $(v,u)$ 只需保留使 $(Nj-1)/(Nk+1)$ 最大的一條邊。固定 $k$ 時，取
+
+$$
+j_{\max}=\min\left(
+\left\lfloor u/2\right\rfloor,\
+\left\lfloor\frac{ku+\lfloor(v+u-1)/N\rfloor}{v}\right\rfloor\right)
+$$
+
+並檢查 $j_{\max}v>ku$。`check65.py` 對三批速度範圍的 2,948 組有序速率與門檻組合，逐一用所有圈號交叉核對最大比值。對十張下降表另重驗全部嚴格邊。`controls.json` 列出原行號和結果。這些核算屬有限測試（TEST）。
+
+## 6　方法的邊界與唯一待攻的問題
+
+若忘記只有 $N-1$ 位其他跑者，連「每條可行鏈都可縮」這句都會失敗。$N=3$ 時多給一種速率，取 $(1,2,3)$ 的前半鏈 $0/1\to1/3\to1/2$。正整數性先給 $f(1)\ge1$，第一邊強迫 $f(3)>2f(1)$，第二邊強迫 $4f(2)>2f(3)$。三個原值都已經最低。`triangle_half`、`triangle_rigid` 已核對。這個對照剛好用了 $N$ 種速率。
+
+**缺口（GAP）。** 在合法的 $N-1$ 行限制下，仍未排除「完整鏈存在，而且它的每一條前半鏈都將所有速率強迫到原值」。固定一條鏈時，式（3）是充要判準。對所有合法輸入保證至少一條鏈可以下降，仍是未證的全稱命題。全邊檢查的低命中數不能代替這個量詞。
+
+`Relay65.lean` 新增 38 條具名定理，含支援引理及對照。ZIP 內含相依源碼、`opus_all.txt`、公理檢查與精確對照。重放方式見 `REPLAY.md`。未增加簽核數。
+
+WHY OPEN ｜ TF-N OPEN ｜ D12a OPEN ｜ WEB OFF ｜ 不開 Q ｜ 不上牆 ｜ 不改台帳
+
+===== Relay64.lean =====
+import Relay61
+
+/- PT-019 KEY-64. Directed inequalities for a fixed half-period trace.
+   Standard library only. The changed centres need not be increasing. -/
+namespace Relay64
+open Relay60 Relay61
+
+abbrev Edge := Node × Node
+
+-- Edges are stored newest first, in order to build a prefix by induction.
+inductive Trace (N : Nat) (V : List Nat) : List Edge → Node → Prop where
+  | start {x : Node} : Valid V x → x.k = 0 → Trace N V [] x
+  | next {E : List Edge} {x y : Node} :
+      Trace N V E x → Valid V y → Join N x y → Trace N V ((x,y)::E) y
+
+def Half (N : Nat) (V : List Nat) (E : List Edge) : Prop :=
+  ∃ x, Trace N V E x ∧ 2*x.k = x.v
+
+def Fit (N : Nat) (f : Nat → Nat) (x y : Node) :=
+  (N*y.k-1) * f x.v < (N*x.k+1) * f y.v
+
+def Fits (N : Nat) (E : List Edge) (f : Nat → Nat) :=
+  ∀ e ∈ E, Fit N f e.1 e.2
+
+def PosOn (V : List Nat) (f : Nat → Nat) := ∀ v ∈ V, 0 < f v
+def cap (f g : Nat → Nat) (v : Nat) := min (f v) (g v)
+
+variable {N : Nat} {V : List Nat} {E : List Edge} {x y : Node}
+variable {f g : Nat → Nat} {a d v k : Nat}
+
+theorem trace_of_reach (h : Reach N V x) : ∃ E, Trace N V E x := by
+  induction h with
+  | start hv hz => exact ⟨_,.start hv hz⟩
+  | step _ hv hj ih =>
+    obtain ⟨_,h⟩ := ih
+    exact ⟨_,.next h hv hj⟩
+
+theorem trace_valid (h : Trace N V E x) : Valid V x := by
+  cases h with
+  | start hx _ => exact hx
+  | next _ hy _ => exact hy
+
+theorem edge_data (h : Trace N V E x) :
+    ∀ e ∈ E, Valid V e.1 ∧ Valid V e.2 ∧ Join N e.1 e.2 := by
+  induction h with
+  | start => simp
+  | next t hy j ih =>
+    intro e he
+    rcases List.mem_cons.mp he with rfl|h
+    · exact ⟨trace_valid t,hy,j⟩
+    · exact ih e h
+
+theorem half_prefix (hn : 2 ≤ N) (hp : Positive V) (h : Trace N V E x)
+    (ht : x.v ≤ 2*x.k) : ∃ G, Half N V G ∧ ∀ e ∈ G, e ∈ E := by
+  induction h with
+  | @start x hv hz =>
+    have := hp _ hv.1
+    omega
+  | @next E x y t hy hj ih =>
+    by_cases h : x.v ≤ 2*x.k
+    · obtain ⟨G,p,sub⟩ := ih h
+      exact ⟨G,p,fun e he => List.mem_cons_of_mem _ (sub e he)⟩
+    · have eq : 2*y.k = y.v := by
+        apply Classical.byContradiction
+        intro bad
+        exact no_skip (p:=1) (q:=2) hj hn (by omega) (by omega)
+      exact ⟨_,⟨_,.next t hy hj,eq⟩,fun _ he => he⟩
+
+theorem half_of_full (hn : 2 ≤ N) (hp : Positive V) (hf : Full N V) :
+    ∃ E, Half N V E := by
+  obtain ⟨x,h,hx⟩ := hf
+  obtain ⟨E,t⟩ := trace_of_reach h
+  obtain ⟨G,g,_⟩ := half_prefix hn hp t (by omega)
+  exact ⟨G,g⟩
+
+theorem fit_id (hn : 2 ≤ N) (hj : Join N x y) : Fit N id x y := by
+  have ky : 0 < y.k := by
+    have h := hj.1
+    by_cases h0 : y.k = 0
+    · rw [h0,Nat.zero_mul] at h; omega
+    · omega
+  have hk : 1 ≤ N*y.k := Nat.mul_pos (by omega) ky
+  have he := Nat.sub_add_cancel hk
+  have ee := congrArg (fun z => z*x.v) he
+  dsimp only at ee
+  rw [Nat.add_mul,Nat.one_mul,Nat.mul_assoc] at ee
+  change (N*y.k - 1)*x.v < (N*x.k+1)*y.v
+  rw [Nat.add_mul,Nat.one_mul,Nat.mul_assoc]
+  have := hj.2
+  omega
+
+theorem fits_id (hn : 2 ≤ N) (h : Half N V E) : Fits N E id := by
+  obtain ⟨_,t,_⟩ := h
+  exact fun _ he => fit_id hn (edge_data t _ he).2.2
+
+theorem cap_fits (hf : Fits N E f) (hg : Fits N E g) : Fits N E (cap f g) := by
+  intro e he
+  unfold Fit cap
+  by_cases eq : f e.2.v ≤ g e.2.v
+  · rw [Nat.min_eq_left eq]
+    exact Nat.lt_of_le_of_lt (Nat.mul_le_mul_left _ (Nat.min_le_left _ _)) (hf _ he)
+  · rw [Nat.min_eq_right (by omega : g e.2.v ≤ f e.2.v)]
+    exact Nat.lt_of_le_of_lt (Nat.mul_le_mul_left _ (Nat.min_le_right _ _)) (hg _ he)
+
+-- Reflection is about the same common time, for the entire speed table.
+theorem pass_flip (hd : 0 < d) (ha : a ≤ d) (h : Pass N d (v*a)) :
+    Pass N d (v*(d-a)) := by
+  apply (pass_iff hd (Nat.mul_le_mul_left v (Nat.sub_le d a))).mpr
+  intro k hk bad
+  apply (pass_iff hd (Nat.mul_le_mul_left v ha)).mp h (v-k) (by omega)
+  have ha' := congrArg (fun z => N*(v*z)) (Nat.sub_add_cancel ha)
+  have hk' := congrArg (fun z => N*(z*d)) (Nat.sub_add_cancel hk)
+  dsimp only at ha' hk'
+  rw [Nat.mul_add,Nat.mul_add] at ha'
+  rw [Nat.add_mul,Nat.mul_add] at hk'
+  unfold Near at *
+  omega
+
+theorem safe_half (hs : Safe N V a d) : ∃ b, Safe N V b d ∧ 2*b ≤ d := by
+  by_cases h : 2*a ≤ d
+  · exact ⟨a,hs,h⟩
+  · obtain ⟨ha,had,hh⟩ := hs
+    exact ⟨d-a,⟨by omega,by omega,fun v hv =>
+      pass_flip (by omega) (by omega) (hh v hv)⟩,by omega⟩
+
+-- Even when the changed lap centre lies beyond 1, a safe time cannot
+-- be strictly between its left and right endpoints.
+theorem after_right (hn : 2 ≤ N) (ha : a < d) (hp : Pass N d (v*a))
+    (hl : (N*k-1)*d < N*a*v) : (N*k+1)*d ≤ N*a*v := by
+  have hk : k ≤ v := by
+    by_cases h : k ≤ v
+    · exact h
+    · have t := Nat.mul_le_mul_left N (by omega : v+1 ≤ k)
+      rw [Nat.mul_add,Nat.mul_one] at t
+      have h1 := Nat.mul_le_mul_right d (by omega : N*v ≤ N*k-1)
+      have h2 := Nat.mul_le_mul_left (N*v) (Nat.le_of_lt ha)
+      rw [show N*v*a = N*a*v by simp [Nat.mul_comm,Nat.mul_left_comm,Nat.mul_assoc]] at h2
+      omega
+  apply Nat.le_of_not_gt
+  intro h
+  apply (pass_iff (by omega : 0 < d) (Nat.mul_le_mul_left v (Nat.le_of_lt ha))).mp hp k hk
+  have he : N*(v*a) = N*a*v := by simp [Nat.mul_comm,Nat.mul_left_comm,Nat.mul_assoc]
+  rw [Nat.add_mul,Nat.one_mul,Nat.mul_assoc] at h
+  have hlow := Nat.mul_le_mul_right d (by omega : N*k ≤ (N*k-1)+1)
+  rw [Nat.add_mul,Nat.one_mul,Nat.mul_assoc] at hlow
+  unfold Near
+  omega
+
+theorem next_left (hj : Fit N f x y)
+    (h : (N*x.k+1)*d ≤ N*a*f x.v) (hd : 0 < d) :
+    (N*y.k-1)*d < N*a*f y.v := by
+  have ea := Nat.mul_lt_mul_of_pos_right hj hd
+  have eb := Nat.mul_le_mul_right (f y.v) h
+  apply Nat.lt_of_mul_lt_mul_right (a:=f x.v)
+  simp only [Nat.mul_comm,Nat.mul_left_comm,Nat.mul_assoc] at ea eb ⊢
+  omega
+
+theorem trace_bound (hn : 2 ≤ N) (h : Trace N V E x) (p : PosOn V f)
+    (hf : Fits N E f) (s : Safe N (V.map f) a d) :
+    (N*x.k+1)*d ≤ N*a*f x.v := by
+  have sp := fun (z : Node) (hz : Valid V z) =>
+    s.2.2 (f z.v) (List.mem_map.mpr ⟨_,hz.1,rfl⟩)
+  induction h with
+  | @start x hx hz =>
+    apply after_right hn s.2.1 (sp x hx)
+    rw [hz,Nat.mul_zero,Nat.zero_sub,Nat.zero_mul]
+    exact Nat.mul_pos (Nat.mul_pos (by omega) s.1) (p _ hx.1)
+  | @next E x y t hy j ih =>
+    exact after_right hn s.2.1 (sp y hy)
+      (next_left (x:=x) (y:=y) (hf (x,y) (by simp)) (ih fun e he =>
+       hf e (List.mem_cons_of_mem _ he)) (Nat.lt_trans s.1 s.2.1))
+
+theorem transfer (hn : 2 ≤ N) (h : Half N V E) (p : PosOn V f)
+    (hf : Fits N E f) (le : ∀ v ∈ V, f v ≤ v) :
+    Full N (V.map f) := by
+  obtain ⟨x,t,hx⟩ := h
+  have mv := (trace_valid t).1
+  have pos : Positive (V.map f) := by
+    intro v hv
+    obtain ⟨_,hu,rfl⟩ := List.mem_map.mp hv
+    exact p _ hu
+  have ex : ∃ v, v ∈ V.map f := ⟨_,List.mem_map.mpr ⟨_,mv,rfl⟩⟩
+  apply (full_iff_no_safe hn pos ex).mpr
+  rintro ⟨a,d,s⟩
+  obtain ⟨b,sb,hb⟩ := safe_half s
+  have bound := trace_bound hn t p hf sb
+  have e1 := Nat.mul_le_mul_left N (Nat.mul_le_mul hb (le x.v mv))
+  have he : N*(2*b*f x.v) = 2*(N*b*f x.v) := by
+    simp [Nat.mul_comm,Nat.mul_left_comm,Nat.mul_assoc]
+  have he' : N*(d*x.v) = 2*(N*x.k*d) := by
+    rw [← hx]; simp [Nat.mul_comm,Nat.mul_left_comm,Nat.mul_assoc]
+  rw [he,he'] at e1
+  rw [Nat.add_mul,Nat.one_mul] at bound
+  have := sb.2.1
+  omega
+-- A counterexample is minimized by N and then by the sum, not by the
+-- number of times a speed occurs in the chosen trace.
+def Bad (N : Nat) (V : List Nat) : Prop :=
+  2 ≤ N ∧ Positive V ∧ V.length+1 = N ∧ Full N V
+
+def Minimal (N : Nat) (V : List Nat) : Prop :=
+  Bad N V ∧ (∀ M W, Bad M W → N ≤ M) ∧ (∀ W, Bad N W → V.sum ≤ W.sum)
+
+theorem least_of_nat (P : Nat → Prop) (h : ∃ n, P n) :
+    ∃ n, P n ∧ ∀ m, P m → n ≤ m := by
+  obtain ⟨a,ha⟩ := h
+  induction a using Nat.strongRecOn with
+  | ind a ih =>
+    by_cases b : ∃ k, k < a ∧ P k
+    · obtain ⟨k,hk,pk⟩ := b
+      exact ih k hk pk
+    · exact ⟨a,ha,fun k pk => Nat.le_of_not_gt (fun hk => b ⟨k,hk,pk⟩)⟩
+
+theorem minimal_of_not_why (h : ¬ Why) : ∃ N V, Minimal N V := by
+  have hh : ∃ N V, Bad N V := by
+    apply Classical.byContradiction
+    intro hx
+    apply h
+    apply global_iff.mpr
+    intro N V hn hp hl hf
+    exact hx ⟨N,V,hn,hp,hl,hf⟩
+  obtain ⟨n,hex,mn⟩ := least_of_nat (fun n => ∃ W, Bad n W) hh
+  obtain ⟨W,hw⟩ := hex
+  obtain ⟨s,⟨V,hv,hs⟩,ms⟩ := least_of_nat
+    (fun s => ∃ V, Bad n V ∧ V.sum=s) ⟨_,W,hw,rfl⟩
+  exact ⟨n,V,hv,fun _ _ h => mn _ ⟨_,h⟩,
+    fun U hu => hs ▸ ms U.sum ⟨U,hu,rfl⟩⟩
+
+theorem smaller_safe (m : Minimal N V) {M : Nat} {W : List Nat}
+    (hm : 2 ≤ M) (lt : M < N) (hw : Positive W) (hl : W.length+1=M) :
+    ∃ a d, Safe M W a d :=
+  (no_full_iff_safe hm hw (nonempty_of_size hm hl)).mp
+    (fun hf => Nat.not_le_of_gt lt (m.2.1 M W ⟨hm,hw,hl,hf⟩))
+
+theorem sum_map_le (le : ∀ v ∈ V, f v ≤ g v) :
+    (V.map f).sum ≤ (V.map g).sum := by
+  induction V with
+  | nil => exact Nat.le_refl _
+  | cons v V ih =>
+    simp only [List.map_cons,List.sum_cons]
+    exact Nat.add_le_add (le _ (by simp)) (ih fun _ h => le _ (List.mem_cons_of_mem _ h))
+
+theorem sum_strict (le : ∀ w ∈ V, f w ≤ g w) (mem : v ∈ V) (hl : f v < g v) :
+    (V.map f).sum < (V.map g).sum := by
+  induction V with
+  | nil => simp at mem
+  | cons z V ih =>
+    have hz := le z (by simp)
+    have le' : ∀ w ∈ V, f w ≤ g w := fun _ h => le _ (List.mem_cons_of_mem _ h)
+    simp only [List.map_cons,List.sum_cons]
+    rcases List.mem_cons.mp mem with rfl|ht
+    · have := sum_map_le le'
+      omega
+    · have := ih le' ht
+      omega
+
+theorem capped_full (hn : 2 ≤ N) (hv : Positive V) (h : Half N V E)
+    (p : PosOn V f) (hf : Fits N E f) :
+    Full N (V.map (cap id f)) := by
+  apply transfer hn h _ (cap_fits (fits_id hn h) hf) (fun _ _ => Nat.min_le_left _ _)
+  exact fun _ hh => Nat.le_min.mpr ⟨hv _ hh,p _ hh⟩
+
+theorem strictly_smaller (hn : 2 ≤ N) (hv : Positive V) (h : Half N V E)
+    (p : PosOn V f) (hf : Fits N E f) (mem : v ∈ V) (lt : f v < v) :
+    ∃ W, Positive W ∧ W.length=V.length ∧ W.sum<V.sum ∧ Full N W := by
+  refine ⟨V.map (cap id f),?_,List.length_map _ _,?_,capped_full hn hv h p hf⟩
+  · intro u hu
+    obtain ⟨_,ha,rfl⟩ := List.mem_map.mp hu
+    exact Nat.le_min.mpr ⟨hv _ ha,p _ ha⟩
+  · have hs := sum_strict (V:=V) (f:=cap id f) (g:=id)
+      (fun _ _ => Nat.min_le_left _ _) mem
+      (Nat.lt_of_le_of_lt (Nat.min_le_right _ _) lt)
+    rwa [List.map_id] at hs
+
+theorem rigidity (m : Minimal N V) (h : Half N V E) (p : PosOn V f)
+    (hf : Fits N E f) : ∀ v ∈ V, v ≤ f v := by
+  intro v mem
+  apply Nat.le_of_not_gt
+  intro lt
+  obtain ⟨W,hp,hl,hs,hf'⟩ := strictly_smaller m.1.1 m.1.2.1 h p hf mem lt
+  exact Nat.not_le_of_gt hs (m.2.2 _ ⟨m.1.1,hp,by rw [hl,m.1.2.2.1],hf'⟩)
+
+def Rigid (N : Nat) (V : List Nat) (E : List Edge) :=
+  ∀ f, PosOn V f → Fits N E f → ∀ v ∈ V, v ≤ f v
+
+theorem reduced_goal
+    (h : ∀ N V, Bad N V → ∃ E, Half N V E ∧ ¬ Rigid N V E) : Why := by
+  apply Classical.byContradiction
+  intro n
+  obtain ⟨N,V,m⟩ := minimal_of_not_why n
+  obtain ⟨E,hh,r⟩ := h N V m.1
+  exact r (fun _ => rigidity m hh)
+-- Equality would give a false transfer, already for N=3.
+theorem equality_control :
+    Join 3 ⟨1,0⟩ ⟨3,1⟩ ∧ Join 3 ⟨3,1⟩ ⟨2,1⟩ ∧
+    (3*1-1)*1 = (3*0+1)*2 ∧ (3*1-1)*2 < (3*1+1)*2 ∧
+    Safe 3 [1,2,2] 1 3 := by
+  simp [Join,Safe,Pass]
+  <;> decide
+
+-- A genuine trace and three simultaneous decreases, with no
+-- common divisor to remove. These controls have more than N-1 labels.
+def U3 : List Nat := [5,6,11]
+def H3 : List Edge :=
+  [(⟨5,2⟩,⟨6,3⟩),(⟨6,2⟩,⟨5,2⟩),(⟨11,3⟩,⟨6,2⟩),(⟨5,1⟩,⟨11,3⟩),
+   (⟨6,1⟩,⟨5,1⟩),(⟨11,1⟩,⟨6,1⟩),(⟨5,0⟩,⟨11,1⟩)]
+def reduced3 (v : Nat) := if v=5 then 3 else if v=6 then 4 else 7
+
+theorem original_half : Half 3 U3 H3 := by
+  refine ⟨⟨6,3⟩,.next (.next (.next (.next (.next (.next (.next
+    (.start ?_ ?_) ?_ ?_) ?_ ?_) ?_ ?_) ?_ ?_) ?_ ?_) ?_ ?_) ?_ ?_,rfl⟩
+  all_goals simp [Valid,Join,U3]
+
+theorem reduced_full : Full 3 [3,4,7] := by
+  have a : Fits 3 H3 reduced3 := by
+    simp [Fits,H3,Fit,reduced3]
+  have b := transfer (by decide) original_half (f:=reduced3)
+    (by simp [PosOn,U3,reduced3]) a (by simp [U3,reduced3])
+  exact b
+
+end Relay64
+
+===== Relay65.lean =====
+import Relay64
+
+/- PT-019 KEY-65. Compute the least integer labelling simultaneously.
+   The fixed trace matters. This file does not assert global non-coverage. -/
+namespace Relay65
+open Relay60 Relay64
+
+abbrev Labels := Nat → Nat
+
+def need (N : Nat) (e : Edge) (r : Nat) : Nat :=
+  (N*e.2.k - 1)*r / (N*e.1.k+1) + 1
+
+-- All right hand sides read the same old assignment f.
+def push (N : Nat) (f : Labels) (v : Nat) : List Edge → Nat
+  | [] => f v
+  | e::E =>
+    if e.2.v = v then max (need N e (f e.1.v)) (push N f v E)
+    else push N f v E
+
+def stage (N : Nat) (E : List Edge) : Nat → Labels
+  | 0 => fun _ => 1
+  | i+1 => fun v => push N (stage N E i) v E
+
+def budget (V : List Nat) := V.sum - V.length
+def leastLab (N : Nat) (V : List Nat) (E : List Edge) :=
+  stage N E (budget V)
+
+variable {N v i r s : Nat} {E : List Edge} {V : List Nat}
+variable {e : Edge} {f g : Labels}
+
+theorem need_iff : need N e r ≤ s ↔ (N*e.2.k-1)*r < (N*e.1.k+1)*s := by
+  unfold need
+  rw [Nat.mul_comm (N*e.1.k+1) s]
+  exact Nat.div_lt_iff_lt_mul (Nat.succ_pos _)
+
+theorem need_mono (le : r ≤ s) : need N e r ≤ need N e s := by
+  apply need_iff.mpr
+  exact Nat.lt_of_le_of_lt (Nat.mul_le_mul_left _ le)
+    (need_iff.mp (Nat.le_refl (need N e s)))
+
+theorem old_le (N : Nat) (f : Labels) (v : Nat) (E : List Edge) :
+    f v ≤ push N f v E := by
+  induction E with
+  | nil => exact Nat.le_refl _
+  | cons e E ih =>
+    simp only [push]
+    split
+    · exact Nat.le_trans ih (Nat.le_max_right _ _)
+    · exact ih
+
+theorem edge_le (he : e ∈ E) : need N e (f e.1.v) ≤ push N f e.2.v E := by
+  induction E with
+  | nil => simp at he
+  | cons a E ih =>
+    rcases List.mem_cons.mp he with eq|hm
+    · subst a
+      rw [push,if_pos rfl]
+      exact Nat.le_max_left _ _
+    · rw [push]
+      split
+      · exact Nat.le_trans (ih hm) (Nat.le_max_right _ _)
+      · exact ih hm
+
+theorem push_le (h0 : f v ≤ s)
+    (h : ∀ a ∈ E, a.2.v=v → need N a (f a.1.v) ≤ s) :
+    push N f v E ≤ s := by
+  induction E with
+  | nil => exact h0
+  | cons e E ih =>
+    have hh := ih (fun _ he => h _ (List.mem_cons_of_mem _ he))
+    rw [push]
+    split
+    · rename_i he
+      exact Nat.max_le.mpr ⟨h _ (by simp) he,hh⟩
+    · exact hh
+
+theorem stage_pos (N : Nat) (E : List Edge) (i v : Nat) : 0 < stage N E i v := by
+  induction i with
+  | zero => exact Nat.le_refl _
+  | succ i ih => exact Nat.lt_of_lt_of_le ih (old_le _ _ _ _)
+
+theorem good_edges (h : Half N V E) (he : e ∈ E) : e.1.v ∈ V ∧ e.2.v ∈ V := by
+  obtain ⟨x,t,_⟩ := h
+  have a := edge_data t e he
+  exact ⟨a.1.1,a.2.1.1⟩
+
+theorem stage_upper (h : Half N V E) (hg : PosOn V g) (fit : Fits N E g)
+    (i : Nat) : ∀ v ∈ V, stage N E i v ≤ g v := by
+  induction i with
+  | zero => exact hg
+  | succ i ih =>
+    intro v hv
+    apply push_le (ih _ hv)
+    intro e he eq
+    subst v
+    exact Nat.le_trans (need_mono (ih _ (good_edges h he).1)) (need_iff.mpr (fit _ he))
+
+theorem fixed_of_fits (hf : Fits N E f) (v : Nat) : push N f v E = f v := by
+  apply Nat.le_antisymm _ (old_le _ _ _ _)
+  apply push_le (Nat.le_refl _)
+  intro e he eq
+  subst v
+  exact need_iff.mpr (hf _ he)
+
+theorem stable_next (fit : Fits N E (stage N E i)) :
+    Fits N E (stage N E (i+1)) := by
+  have eq : stage N E (i+1) = stage N E i := by
+    funext v
+    exact fixed_of_fits fit v
+  rw [eq]
+  exact fit
+
+theorem grow (h : Half N V E) (fail : ¬ Fits N E (stage N E i)) :
+    (V.map (stage N E i)).sum < (V.map (stage N E (i+1))).sum := by
+  apply Classical.byContradiction
+  intro bad
+  apply fail
+  intro e he
+  have hm := (good_edges h he).2
+  apply (need_iff (e:=e)).mp
+  have step : stage N E (i+1) e.2.v ≤ stage N E i e.2.v := by
+    apply Nat.le_of_not_gt
+    intro ht
+    exact bad (sum_strict (g:=stage N E (i+1)) (f:=stage N E i)
+      (fun _ _ => old_le _ _ _ _) hm ht)
+  exact Nat.le_trans (edge_le he) step
+
+theorem sum_one (V : List Nat) (N : Nat) (E : List Edge) :
+    (V.map (stage N E 0)).sum = V.length := by
+  induction V with
+  | nil => rfl
+  | cons x V ih =>
+    simp only [List.map_cons,List.sum_cons,List.length_cons,ih]
+    change 1+V.length=_
+    omega
+
+theorem at_least (h : Half N V E) (fail : ¬ Fits N E (stage N E i)) :
+    V.length+i ≤ (V.map (stage N E i)).sum := by
+  induction i with
+  | zero => rw [sum_one,Nat.add_zero]; exact Nat.le_refl _
+  | succ i ih =>
+    have f0 : ¬ Fits N E (stage N E i) := fun fit => fail (stable_next fit)
+    have := ih f0
+    have := grow h f0
+    omega
+
+theorem settles (hn : 2 ≤ N) (hp : Positive V) (h : Half N V E) :
+    Fits N E (leastLab N V E) := by
+  apply Classical.byContradiction
+  intro fail
+  have hl := at_least (i:=budget V) h fail
+  have hg := grow (i:=budget V) h fail
+  have hu := sum_map_le (stage_upper h (g:=id) hp (fits_id hn h) (budget V + 1))
+  rw [List.map_id] at hu
+  unfold budget at hl hg hu
+  omega
+
+theorem least_solution (hn : 2 ≤ N) (hp : Positive V) (h : Half N V E) :
+    PosOn V (leastLab N V E) ∧ Fits N E (leastLab N V E) ∧
+    ∀ g, PosOn V g → Fits N E g → ∀ v ∈ V, leastLab N V E v ≤ g v :=
+  ⟨fun _ _ => stage_pos _ _ _ _,settles hn hp h,fun _ p a => stage_upper h p a _⟩
+
+theorem least_full (hn : 2 ≤ N) (hp : Positive V) (h : Half N V E) :
+    Full N (V.map (leastLab N V E)) := by
+  have sol := least_solution hn hp h
+  exact transfer hn h sol.1 sol.2.1 (sol.2.2 id hp (fits_id hn h))
+
+theorem exact_test (hn : 2 ≤ N) (hp : Positive V) (h : Half N V E) :
+    Rigid N V E ↔ ∀ v ∈ V, leastLab N V E v = v := by
+  have sol := least_solution hn hp h
+  constructor
+  · intro rigid v hv
+    exact Nat.le_antisymm (sol.2.2 id hp (fits_id hn h) v hv) (rigid _ sol.1 sol.2.1 v hv)
+  · intro eq f p a v hv
+    exact Nat.le_trans (Nat.le_of_eq (eq _ hv).symm) (sol.2.2 _ p a v hv)
+
+theorem minimal_test (m : Minimal N V) (h : Half N V E) :
+    ∀ v ∈ V, leastLab N V E v = v :=
+  (exact_test m.1.1 m.1.2.1 h).mp (fun _ => rigidity m h)
+
+theorem reduction (hn : 2 ≤ N) (hp : Positive V) (h : Half N V E)
+    (hv : v ∈ V) (lt : leastLab N V E v < v) :
+    (V.map (leastLab N V E)).sum < V.sum ∧ Full N (V.map (leastLab N V E)) := by
+  have hl := (least_solution hn hp h).2.2 id hp (fits_id hn h)
+  have hs := sum_strict hl hv lt
+  rw [List.map_id] at hs
+  exact ⟨hs,least_full hn hp h⟩
+-- A sufficient input-only test. It does not require a full path as data.
+def UniversalFit (N : Nat) (V : List Nat) (g : Labels) :=
+  ∀ x y : Node, Valid V x → Valid V y → 2*y.k ≤ y.v → Join N x y → Fit N g x y
+
+theorem left_half {x y : Node} (hy : 0 < y.v) (hj : Join N x y)
+    (ht : 2*y.k ≤ y.v) : 2*x.k ≤ x.v := by
+  have a := Nat.mul_lt_mul_of_pos_left hj.1 (by decide : 0 < 2)
+  have b := Nat.mul_le_mul_right x.v ht
+  apply Nat.le_of_mul_le_mul_left _ hy
+  simp only [Nat.mul_assoc,Nat.mul_left_comm,Nat.mul_comm] at a b ⊢
+  omega
+
+theorem applies_to_trace {x : Node} (p : Positive V) (all : UniversalFit N V g)
+    (t : Trace N V E x) (ht : 2*x.k ≤ x.v) : Fits N E g := by
+  induction t with
+  | start => simp [Fits]
+  | @next E x y t hy hj ih =>
+    intro e he
+    rcases List.mem_cons.mp he with rfl|hm
+    · exact all x y (trace_valid t) hy ht hj
+    · exact ih (left_half (p _ hy.1) hj ht) e hm
+
+theorem all_transfer (hn : 2 ≤ N) (p : Positive V) (pg : PosOn V g)
+    (all : UniversalFit N V g) (le : ∀ v ∈ V, g v ≤ v)
+    (full : Full N V) : Full N (V.map g) := by
+  obtain ⟨E,x,t,ht⟩ := half_of_full hn p full
+  exact transfer hn ⟨x,t,ht⟩ pg (applies_to_trace p all t (Nat.le_of_eq ht)) le
+
+def change (b c : Nat) (v : Nat) := if v=b then c else v
+
+theorem change_le {b c : Nat} (h : c ≤ b) (v : Nat) : change b c v ≤ v := by
+  unfold change
+  split <;> omega
+
+theorem change_pos {b c : Nat} (p : Positive V) (hp : 0 < c) :
+    PosOn V (change b c) := by
+  intro v hv
+  unfold change
+  split
+  · exact hp
+  · exact p _ hv
+
+theorem incoming_suffices {b c : Nat} (hn : 2 ≤ N) (hc : c ≤ b)
+    (test : ∀ x y : Node, Valid V x → Valid V y → 2*y.k ≤ y.v → Join N x y →
+       y.v=b → (N*y.k-1)*x.v < (N*x.k+1)*c) :
+    UniversalFit N V (change b c) := by
+  intro x y hx hy ht j
+  apply Nat.lt_of_le_of_lt (Nat.mul_le_mul_left (N*y.k-1) (change_le hc x.v))
+  by_cases eq : y.v = b
+  · rw [show change b c y.v = c by simp [change,eq]]
+    exact test x y hx hy ht j eq
+  · rw [show change b c y.v = y.v by simp [change,eq]]
+    exact fit_id hn j
+
+theorem no_minimal_change {b c : Nat} (m : Minimal N V) (hb : b ∈ V)
+    (hc : 0 < c) (lt : c < b) (all : UniversalFit N V (change b c)) : False := by
+  obtain ⟨_,x,t,ht⟩ := half_of_full m.1.1 m.1.2.1 m.1.2.2.2
+  have a := rigidity m ⟨x,t,ht⟩ (change_pos m.1.2.1 hc)
+    (applies_to_trace m.1.2.1 all t (Nat.le_of_eq ht)) b hb
+  simp [change] at a
+  omega
+
+-- Source row 1227 in KEY-44's fixed sample. No input time is needed.
+def old8 : List Nat := [6,8,11,12,14,16,30]
+
+theorem old8_incoming (x y : Node) (hx : Valid old8 x) (_hy : Valid old8 y)
+    (ht : 2*y.k ≤ y.v) (hj : Join 8 x y) (hb : y.v = 12) :
+    x.v = 14 ∧ x.k = 1 ∧ y.k = 1 := by
+  have extra : x.k < y.k ∨ y.k ≤ x.k := Nat.lt_or_ge _ _
+  have h := hx.1
+  simp [old8] at h
+  unfold Join at hj
+  rw [hb] at hj ht
+  rcases h with e|e|e|e|e|e|e <;> rw [e] at hj ⊢ <;> rcases extra with a|a <;> omega
+
+theorem old8_fits : UniversalFit 8 old8 (change 12 11) := by
+  apply incoming_suffices (by decide) (by decide)
+  intro x y hx hy ht hj hb
+  obtain ⟨e1,e2,e3⟩ := old8_incoming x y hx hy ht hj hb
+  rw [e1,e2,e3]
+  decide
+
+theorem old8_safe_reduced : Safe 8 (old8.map (change 12 11)) 5 12 := by
+  simp [Safe,Pass,old8,change]
+  <;> decide
+
+theorem old8_time_fails : ¬ Safe 8 old8 5 12 := by
+  intro h
+  have hh := h.2.2 12 (by simp [old8])
+  exact (by unfold Pass; decide : ¬ Pass 8 12 (12*5)) hh
+
+theorem old8_no_relay : ¬ Full 8 old8 := by
+  intro hf
+  have p : Positive old8 := by simp [Positive,old8]
+  have hm := all_transfer (by decide) p (change_pos p (by decide)) old8_fits
+    (fun v _ => change_le (by decide) v) hf
+  exact full_excludes_safe (by decide) (by simp [Positive,old8,change]) hm old8_safe_reduced
+
+theorem old8_exit : ∃ a d, Safe 8 old8 a d :=
+  (no_full_iff_safe (by decide) (by simp [Positive,old8]) ⟨6,by simp [old8]⟩).mp old8_no_relay
+
+theorem old8_control : Safe 8 old8 1 19 := by
+  simp [Safe,Pass,old8]
+  <;> decide
+-- KEY-63 family, first half, h positive. x,y,z are the new labels for
+-- 6h-1, 6h and 12h-1. These are exactly the directed edge inequalities.
+def FamilyFit (h x y z : Nat) : Prop :=
+  (∀ j, j < 2*h →
+    (6*j+2)*x < (3*j+1)*z ∧ (3*j+2)*z < (6*j+4)*y) ∧
+  (∀ j, 2*h ≤ j → j < 3*h → (3*j+2)*x < (3*j+1)*y) ∧
+  (∀ j, j+1 < 3*h → (3*j+2)*y < (3*j+4)*x)
+
+def alpha (h : Nat) := (9*h-2)/2
+
+theorem family_upper (h : Nat) (hh : 0 < h) :
+    FamilyFit h (alpha h) (alpha h+1) (2*alpha h+1) := by
+  have ha : 9*h-3 ≤ 2*alpha h ∧ alpha h < 6*h-1 := by unfold alpha; omega
+  refine ⟨?_,?_,?_⟩
+  have hmul : ∀ a : Nat, 2*(3*a)=6*a := by intro a; omega
+  · intro j _
+    constructor <;> simp only [Nat.mul_add,Nat.add_mul,Nat.mul_one,Nat.one_mul,
+      Nat.mul_assoc,Nat.mul_comm,Nat.mul_left_comm,hmul] <;> omega
+  · intro j hj _
+    simp only [Nat.mul_add,Nat.add_mul,Nat.mul_one,Nat.one_mul,Nat.mul_assoc,
+      Nat.mul_comm,Nat.mul_left_comm]
+    omega
+  · intro j hj
+    simp only [Nat.mul_add,Nat.add_mul,Nat.mul_one,Nat.one_mul,Nat.mul_assoc,
+      Nat.mul_comm,Nat.mul_left_comm]
+    omega
+
+theorem family_lower {h x y z : Nat} (hh : 0 < h) (f : FamilyFit h x y z) :
+    alpha h ≤ x ∧ alpha h + 1 ≤ y ∧ 2*alpha h+1 ≤ z := by
+  obtain ⟨p,q⟩ := f.1 0 (by omega)
+  have hxy : x+1 ≤ y := by omega
+  let j := 3*h-2
+  have b := f.2.2 j (by unfold j; omega)
+  have c := Nat.lt_of_le_of_lt (Nat.mul_le_mul_left (3*j+2) hxy) b
+  rw [Nat.mul_add,Nat.mul_one,Nat.add_mul,Nat.add_mul] at c
+  unfold alpha
+  unfold j at c
+  omega
+
+theorem family_strict (h : Nat) (hh : 0 < h) :
+    0 < alpha h ∧ alpha h < 6*h-1 ∧ alpha h+1 < 6*h ∧ 2*alpha h+1 < 12*h-1 := by
+  unfold alpha
+  omega
+
+-- Rigidity is possible if the N-1 restriction is removed.
+def triangle : List Edge := [(⟨3,1⟩,⟨2,1⟩),(⟨1,0⟩,⟨3,1⟩)]
+theorem triangle_half : Half 3 [1,2,3] triangle := by
+  refine ⟨⟨2,1⟩,.next (.next (.start ?_ ?_) ?_ ?_) ?_ ?_,rfl⟩
+  all_goals simp [Valid,Join]
+
+theorem triangle_rigid : Rigid 3 [1,2,3] triangle := by
+  intro f p h v hv
+  have h1 : 0 < f 1 := p _ (by simp)
+  have h2 : 2 * f 1 < 1 * f 3 := h (⟨1,0⟩,⟨3,1⟩) (by simp [triangle])
+  have h3 : 2 * f 3 < 4 * f 2 := h (⟨3,1⟩,⟨2,1⟩) (by simp [triangle])
+  simp at hv
+  rcases hv with rfl|rfl|rfl <;> omega
+
+end Relay65
+
+终端公式（TF）OPEN · 关网（WEB OFF）· 不上墙、不改台账

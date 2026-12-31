@@ -1,0 +1,20 @@
+PT019/A17_Arithmetic17.lean:23:11: error: unknown identifier 'one_mul'
+PT019/A17_Arithmetic17.lean:23:11: error: tactic 'rewrite' failed, equality or iff proof expected
+  ?m.787
+case inr
+m c : Int
+hc : 0 ≤ c
+pos : 0 < 1 * (1 - c)
+h : m = 1
+⊢ m = 1 ∧ c = 0
+'PT019.R17.keepHalf' depends on axioms: [propext, Quot.sound]
+'PT019.R17.discardZero' depends on axioms: [propext, Quot.sound]
+'PT019.R17.maskSafe' depends on axioms: [propext, sorryAx]
+'PT019.R17.maskUpper' depends on axioms: [propext, Quot.sound]
+'PT019.R17.unitBudget' depends on axioms: [propext, Quot.sound]
+'PT019.R17.example30' does not depend on any axioms
+'PT019.R17.sixCells' does not depend on any axioms
+'PT019.R17.example16' does not depend on any axioms
+'PT019.R17.eightBlocked' does not depend on any axioms
+'PT019.R17.equalityAllowed' does not depend on any axioms
+'PT019.R17.voteMiss' does not depend on any axioms

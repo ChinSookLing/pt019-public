@@ -1,0 +1,8 @@
+id	row	cell	original_color
+S023	M2 Q182 簽核 12-10	C_F5 雙方複算 · TEST 條件 待裁	TEST·待升
+S024	M2 Q182 簽核 12-10	Φ_split · IDEA	IDEA
+S025	M2 Q182 簽核 12-10	GAP① 關閉 · v10 預設路徑	TEST·終點
+S026	M2 Q182 簽核 12-10	GAP② 已計價 · Q183 TEST 待裁	TEST·待升
+S027	M2 Q182 簽核 12-10	T6 v10+umn_v2 · 實載 TEST	TEST·終點
+S028	M2 Q182 簽核 12-10	Qwen GAP-01..14 · Q222 已裁 TEST	TEST·終點
+S029	M2 Q182 簽核 12-10	DeepSeek C_F5・HNF · 複算 PASS 已裁	TEST·終點

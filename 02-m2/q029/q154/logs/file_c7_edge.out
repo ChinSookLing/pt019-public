@@ -1,0 +1,5 @@
+== FILE ../q150/logs/c7_edge.d0.jsonl.gz ==
+  CL7_finite                                   3173
+  CL7_maxD0_over_V_x1000_finite                6000
+  CL7_maxD0_over_bound_x1e6_finite             75342
+VIOLATIONS 0 (every asserted bound held on every record)

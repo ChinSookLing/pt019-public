@@ -1,0 +1,86 @@
+PHI(beta) = 32 beta^3 + 112 beta^2 + 132 beta + 52 (checked for beta < 50)
+N=6, dim L=R=1 (top rank r0=4): total degree 4
+   layer r=4: log2|A| <= 17 ; log2|x| <= 56 b^0 + 1 b^1
+      centre    deg 0, value at b=64: 7.830e+10
+      kernel_x  deg 3, value at b=64: 3.371e+08
+      basis     deg 4, value at b=64: 1.265e+19
+      zr        deg 3, value at b=64: 2.318e+15
+      ext_unit  deg 3, value at b=64: 7.539e+07
+      c3        deg 3, value at b=64: 1.433e+16
+   layer r=3: log2|A| <= 408.934 b^0 + 6.68222 b^1 ; log2|x| <= 838.869 b^0 + 14.3644 b^1
+      centre    deg 3, value at b=64: 3.553e+15
+      kernel_x  deg 3, value at b=64: 5.934e+11
+      basis     deg 4, value at b=64: 8.559e+17
+      zr        deg 3, value at b=64: 7.808e+17
+      ext_unit  deg 3, value at b=64: 1.640e+11
+      c3        deg 3, value at b=64: 1.101e+19
+   P_N,R(b) = 1.98188e+18 b^0 + 1.13541e+17 b^1 + 2.35498e+15 b^2 + 2.05767e+13 b^3 + 6.15119e+10 b^4
+N=6, dim L=R=2 (top rank r0=3): total degree 4
+   layer r=3: log2|A| <= 74 ; log2|x| <= 151 b^0 + 1 b^1
+      centre    deg 0, value at b=64: 2.911e+12
+      kernel_x  deg 3, value at b=64: 1.114e+09
+      basis     deg 4, value at b=64: 2.392e+14
+      zr        deg 3, value at b=64: 1.149e+15
+      ext_unit  deg 3, value at b=64: 3.121e+08
+      c3        deg 3, value at b=64: 1.972e+16
+   P_N,R(b) = 8.01113e+15 b^0 + 1.42896e+14 b^1 + 8.59082e+11 b^2 + 1.75154e+09 b^3 + 86555.1 b^4
+P_6(b) (coefficient-wise max over dim L) = 1.98188e+18 b^0 + 1.13541e+17 b^1 + 2.35498e+15 b^2 + 2.05767e+13 b^3 + 6.15119e+10 b^4
+   integer ceilings of the coefficients (b^0..b^4): [1981881242315667073, 113540610795606569, 2354982557592015, 20576744462234, 61511887905]
+   P_6(32) = 8.7654e+18 bit operations
+   P_6(64) = 2.5321e+19 bit operations
+   P_6(128) = 1.1476e+20 bit operations
+   P_6(1024) = 9.2315e+22 bit operations
+N=7, dim L=R=1 (top rank r0=5): total degree 4
+   layer r=5: log2|A| <= 17 ; log2|x| <= 75 b^0 + 1 b^1
+      centre    deg 0, value at b=64: 1.005e+21
+      kernel_x  deg 3, value at b=64: 7.770e+08
+      basis     deg 4, value at b=64: 3.887e+20
+      zr        deg 3, value at b=64: 3.499e+16
+      ext_unit  deg 3, value at b=64: 1.457e+08
+      c3        deg 3, value at b=64: 8.737e+16
+   layer r=4: log2|A| <= 538.189 b^0 + 6.68222 b^1 ; log2|x| <= 1634.57 b^0 + 21.0467 b^1
+      centre    deg 3, value at b=64: 1.573e+21
+      kernel_x  deg 3, value at b=64: 4.905e+12
+      basis     deg 4, value at b=64: 4.580e+24
+      zr        deg 3, value at b=64: 4.674e+19
+      ext_unit  deg 3, value at b=64: 1.064e+12
+      c3        deg 3, value at b=64: 2.751e+20
+   layer r=3: log2|A| <= 11478.5 b^0 + 147.321 b^1 ; log2|x| <= 23514.1 b^0 + 302.324 b^1
+      centre    deg 3, value at b=64: 5.556e+24
+      kernel_x  deg 3, value at b=64: 8.567e+15
+      basis     deg 4, value at b=64: 2.926e+23
+      zr        deg 3, value at b=64: 1.386e+22
+      ext_unit  deg 3, value at b=64: 2.363e+15
+      c3        deg 3, value at b=64: 1.981e+23
+   P_N,R(b) = 1.39973e+24 b^0 + 5.94556e+22 b^1 + 9.09226e+20 b^2 + 5.76902e+18 b^3 + 1.20706e+16 b^4
+N=7, dim L=R=2 (top rank r0=4): total degree 4
+   layer r=4: log2|A| <= 77 ; log2|x| <= 236 b^0 + 1 b^1
+      centre    deg 0, value at b=64: 1.005e+21
+      kernel_x  deg 3, value at b=64: 5.098e+09
+      basis     deg 4, value at b=64: 4.786e+20
+      zr        deg 3, value at b=64: 4.373e+16
+      ext_unit  deg 3, value at b=64: 1.119e+09
+      c3        deg 3, value at b=64: 2.796e+17
+   layer r=3: log2|A| <= 1671.73 b^0 + 6.68222 b^1 ; log2|x| <= 3424.47 b^0 + 14.3644 b^1
+      centre    deg 3, value at b=64: 6.709e+21
+      kernel_x  deg 3, value at b=64: 8.928e+12
+      basis     deg 4, value at b=64: 3.125e+19
+      zr        deg 3, value at b=64: 1.433e+19
+      ext_unit  deg 3, value at b=64: 2.464e+12
+      c3        deg 3, value at b=64: 2.062e+20
+   P_N,R(b) = 5.20685e+21 b^0 + 3.91162e+19 b^1 + 1.6334e+17 b^2 + 2.47478e+14 b^3 + 6.15119e+10 b^4
+N=7, dim L=R=3 (top rank r0=3): total degree 4
+   layer r=3: log2|A| <= 289 ; log2|x| <= 581 b^0 + 1 b^1
+      centre    deg 0, value at b=64: 1.021e+21
+      kernel_x  deg 3, value at b=64: 2.948e+10
+      basis     deg 4, value at b=64: 1.641e+16
+      zr        deg 3, value at b=64: 4.408e+16
+      ext_unit  deg 3, value at b=64: 8.174e+09
+      c3        deg 3, value at b=64: 6.725e+17
+   P_N,R(b) = 1.02171e+21 b^0 + 2.59151e+15 b^1 + 4.14519e+12 b^2 + 2.29777e+09 b^3 + 86555.1 b^4
+P_7(b) (coefficient-wise max over dim L) = 1.39973e+24 b^0 + 5.94556e+22 b^1 + 9.09226e+20 b^2 + 5.76902e+18 b^3 + 1.20706e+16 b^4
+   integer ceilings of the coefficients (b^0..b^4): [1399726686740204977086723, 59455608459305897811840, 909226369987558106751, 5769023917484348509, 12070594854579665]
+   P_7(32) = 4.4351e+24 bit operations
+   P_7(64) = 1.0644e+25 bit operations
+   P_7(128) = 3.9246e+25 bit operations
+   P_7(1024) = 2.0482e+28 bit operations

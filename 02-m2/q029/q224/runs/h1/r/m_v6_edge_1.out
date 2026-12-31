@@ -1,0 +1,1 @@
+EDGE7 seed=1 families=4: (|x|_1 - 21L, route) counts {(-1, 'table'): 248, (0, 'table'): 130, (1, 'LR2-SQ'): 301}; LR2-SQ only strictly above 21L, equality layer to the finite table; all accepted (7 min >= D)

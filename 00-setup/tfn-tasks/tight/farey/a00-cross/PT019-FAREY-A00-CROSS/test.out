@@ -1,0 +1,8 @@
+Narrow rows: both signs blocked, 3x+y strict: 43
+N 17 grid denominator digits 22 endpoints 18 shift denominator digits 102
+N 65 grid denominator digits 65 endpoints 72 shift denominator digits 317
+N 257 grid denominator digits 236 endpoints 288 shift denominator digits 1169
+Lift: 6 inputs, all deletion anchors checked. Endpoints: 756
+Narrow step counts: 217308
+Odd prime repeat exclusion: 31520
+CROSS EXACT OK

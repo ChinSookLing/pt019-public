@@ -1,0 +1,4 @@
+S5 ThmC random N=49..60, core of N-3 in [M,M+D], D<=min(M,N), M up to 1e100, g up to 1e20, s,b incl 1..5 and up to 1e120: 250 tables, time found + D3 verified 250 , not found 0 [] (56.5s)
+S5 ThmC random N=49..60, core of N-3 in [M,M+D], D<=min(M,N), M up to 1e100, g up to 1e20, s,b incl 1..5 and up to 1e120: 250 tables, time found + D3 verified 250 , not found 0 [] (59.2s)
+S5 ThmC random N=49..60, core of N-3 in [M,M+D], D<=min(M,N), M up to 1e100, g up to 1e20, s,b incl 1..5 and up to 1e120: 250 tables, time found + D3 verified 250 , not found 0 [] (56.1s)
+S5 ThmC random N=49..60, core of N-3 in [M,M+D], D<=min(M,N), M up to 1e100, g up to 1e20, s,b incl 1..5 and up to 1e120: 250 tables, time found + D3 verified 250 , not found 0 [] (58.2s)

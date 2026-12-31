@@ -1,0 +1,7 @@
+id	row	item	status
+S066	M2 深夜 12-11	×0.725 總價比 · Q234 TEST	TEST·終點
+S067	M2 深夜 12-11	c3=4 文字 · 反例・勘誤	COUNTEREXAMPLE
+S068	M2 深夜 12-11	R2/B5/B7 全域綁定 · GAP	OPEN/GAP
+S069	M2 深夜 12-11	Q236 S1–S3 · Q247 已裁 TEST	TEST·終點
+S070	M2 深夜 12-11	DeepSeek 複算 · Q238・Q239 TEST	TEST·終點
+S071	M2 深夜 12-11	[R1] L438 預檢 · GAP	OPEN/GAP

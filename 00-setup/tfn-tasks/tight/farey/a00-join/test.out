@@ -1,0 +1,21 @@
+small rows checked 39798 double obstructions 3007
+B exhaustive slow subsets N=4..14 5200
+A boundary cases 416 largest chosen b 297
+B boundary cases 416 largest chosen b 1000
+recurrences 90 steps 35910 later mentions 40747
+local disjointness 3 families
+blocked N 18 b 15 all labels 8 strict at b=2
+blocked N 402 b 399 all labels 216 strict at b=2
+blocked N 600 b 597 all labels 396 strict at b=2
+blocked N 1200 b 1197 all labels 648 strict at b=2
+mixed N 400 cluster 237 single 161 s(all) 238 s(S) 4 maxBits 3120
+mixed N 800 cluster 477 single 321 s(all) 478 s(S) 8 maxBits 4446
+mixed N 1200 cluster 717 single 481 s(all) 718 s(S) 12 maxBits 5727
+stride N 100 b 15 g 30150 span 3015000 labels 8
+stride N 400 b 60 g 480600 span 192240000 labels 16
+stride N 800 b 120 g 1921200 span 1536960000 labels 32
+stride N 1200 b 180 g 4321800 span 5186160000 labels 48
+actual N 100 labels 8 min merged ppm floor 149953 min original ppm floor 431590
+actual N 200 labels 8 min merged ppm floor 149953 min original ppm floor 426781
+actual N 400 labels 16 min merged ppm floor 148859 min original ppm floor 422673
+ALL OK

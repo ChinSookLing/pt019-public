@@ -1,0 +1,7 @@
+capacity finite checks 1560
+b 1 product 1 profiles {}
+b 2 product 2 profiles {2: [(1, 1)]}
+b 3 product 18 profiles {2: [(1, 1, 1), (1, 1, 2)], 3: [(1, 1, 1)], 4: [(1, 1, 2)], 5: [(1, 1, 1)], 6: [(1, 1, 1), (1, 1, 2)], 9: [(1, 1, 1)], 10: [(1, 1, 2)]}
+D2 2223
+N8 [9, 18, 27, 36, 5, 7, 8] veto [[0, 7], [1, 5], [1, 2]] first 19/54 margin [18, 90, 162, 90, 50, 146, 26]
+d=N+1 veto checks 56088

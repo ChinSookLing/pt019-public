@@ -1,0 +1,2 @@
+(3, 4, 10, 13, 14, 16, 18, 22, 24) (5, (Fraction(1, 20), Fraction(1, 20), Fraction(1, 20), Fraction(37, 40), Fraction(37, 40)), Fraction(21, 40))
+Counter({'uncertain': 34, 'double': 4, 5: 1})

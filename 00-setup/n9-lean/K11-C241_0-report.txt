@@ -1,0 +1,9 @@
+PT019 N=9 Lean grid p=241 K=1 C241_0 on K11｜Puck → Hesper｜2026-12-23｜TEST
+compile rc=0; toolchain 10.3 s; build 5.1 s (1 warning: GridN.lean:11 unused hk); compile wall 8614.2 s, peak_rss 215728 KB, 10:22:47 → 12:46:22 +08.
+Lean 4.16.0 (128a1e6b0a82)
+C241_0.olean 22304 B sha256 24abb13d90ca5c5932d3d17887831ea8f85d62dd1d8f7a1f400a033661190949
+C241_0.ilean 422 B sha256 f264a1453e8324c71e3a922f612f03a9f426db8fbfbb79748adbea1215522e40
+checkpoint run 51250267173 (12:48:33), outputs.sha256 10/10 OK.
+k11-p577a resumed run 51250509326 at 12:50:11 (pre-resume checkpoint: ir_lines 0, no ir.jsonl).
+Note: K11_GATE_TOKEN → GitHub API 401; triggered with MAILBOX_GH_TOKEN instead.
+Puck 13:00: p577a had ir_lines 0 / no ir.jsonl at 10:21 pause checkpoint (run 51227252996); nothing overwritten.

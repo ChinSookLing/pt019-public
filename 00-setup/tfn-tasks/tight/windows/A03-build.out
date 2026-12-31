@@ -1,0 +1,37 @@
+PT019-WINDOWS-A00.md: OK
+lean/Cross.lean: OK
+lean/TFN_Spec_v02.lean: OK
+lean/Terminal.lean: OK
+audit.py: OK
+guards.py: OK
+two.py: OK
+expected.txt: OK
+build.sh: OK
+replay.sh: OK
+axioms.txt: OK
+Lean (version 4.16.0, aarch64-unknown-linux-gnu, commit 128a1e6b0a82, Release)
+Building TFN_Spec_v02
+Building Cross
+Building Terminal
+'PT019Spec.W24.shortWrap' depends on axioms: [propext, Quot.sound]
+'PT019Spec.W24.noWrap' depends on axioms: [propext, Quot.sound]
+'PT019Spec.W24.smallExclusion' depends on axioms: [propext, Quot.sound]
+'PT019Spec.W24.at_case01' depends on axioms: [propext, Quot.sound]
+'PT019Spec.W24.at_case02' depends on axioms: [propext, Quot.sound]
+'PT019Spec.W24.at_case03' depends on axioms: [propext, Quot.sound]
+'PT019Spec.W24.at_case04' depends on axioms: [propext, Quot.sound]
+'PT019Spec.W24.at_case05' depends on axioms: [propext, Quot.sound]
+'PT019Spec.W24.at_case06' depends on axioms: [propext, Quot.sound]
+'PT019Spec.W24.at_case07' depends on axioms: [propext, Quot.sound]
+'PT019Spec.W24.at_case08' depends on axioms: [propext, Quot.sound]
+'PT019Spec.W24.at_case09' depends on axioms: [propext, Quot.sound]
+'PT019Spec.W24.at_case10' depends on axioms: [propext, Quot.sound]
+'PT019Spec.W24.at_case11' depends on axioms: [propext, Quot.sound]
+'PT019Spec.W24.at_case12' depends on axioms: [propext, Quot.sound]
+'PT019Spec.W24.at_case13' depends on axioms: [propext, Quot.sound]
+'PT019Spec.W24.at_case14' depends on axioms: [propext, Quot.sound]
+'PT019Spec.W24.at_case15' depends on axioms: [propext, Quot.sound]
+'PT019Spec.W24.at_case16' depends on axioms: [propext, Quot.sound]
+'PT019Spec.W24.at_counterK' depends on axioms: [propext, Quot.sound]
+'PT019Spec.W24.at_earliest' depends on axioms: [propext, Quot.sound]
+WINDOWS A00 Lean PASS

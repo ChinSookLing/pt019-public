@@ -1,0 +1,4 @@
+'Boxing.forced_center' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Boxing.private_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Boxing.crowd' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Boxing.private_band' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,16 @@
+TEST rational 1
+TEST rational 2
+Lean (version 4.16.0, aarch64-unknown-linux-gnu, commit 128a1e6b0a82, Release)
+TEST Lean Chain 11
+TEST Lean Z 16
+TEST Lean Cuts 14
+TEST Lean Transfer 8
+TEST Lean Weak 4
+TEST rational 1
+TEST rational 2
+Lean (version 4.16.0, aarch64-unknown-linux-gnu, commit 128a1e6b0a82, Release)
+TEST Lean Chain 11
+TEST Lean Z 16
+TEST Lean Cuts 14
+TEST Lean Transfer 8
+TEST Lean Weak 4

@@ -1,0 +1,9 @@
+{
+ "a49_other": {
+  "chain6_v8.py:certify2:rank1": 81,
+  "chain6_v8.py:certify2:finite": 18,
+  "chain6_v8.py:certify2:middle-babai": 45
+ },
+ "lrc_keys": 4,
+ "lrc_capped": 0
+}

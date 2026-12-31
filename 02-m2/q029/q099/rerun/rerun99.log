@@ -1,0 +1,4 @@
+q052 RERUN rc=1 sha256sum-c rc=1 OK=8 FAIL=9 wall=11s
+q055 RERUN rc=1 sha256sum-c rc=1 OK=14 FAIL=5 wall=40s
+q066 RERUN rc=0 sha256sum-c rc=1 OK=8 FAIL=3 wall=88s
+q058 RERUN rc=0 sha256sum-c rc=0 OK=18 FAIL=0 wall=1137s

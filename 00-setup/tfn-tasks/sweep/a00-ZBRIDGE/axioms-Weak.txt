@@ -1,0 +1,4 @@
+'MatrixCut.weak_table' depends on axioms: [propext]
+'MatrixCut.weak_contact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MatrixCut.weak_no_smaller' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MatrixCut.no_compression' depends on axioms: [propext, Classical.choice, Quot.sound]

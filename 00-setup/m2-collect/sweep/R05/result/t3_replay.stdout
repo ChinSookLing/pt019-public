@@ -1,0 +1,8 @@
+command: python3 -I -S -B recalc.py
+Python: 3.13.5
+Frozen manifests verified: 675 entries across 11 layers (may overlap).
+Finite table: 146 masks x 9789 times = 1429194 bits; mismatches 0; max reduced Dtab 876.
+Fresh finite direct replays 64; previous finite inputs 52, new scaled signed/padded 12.
+Four box registrations reproduced; 4 frozen predicate + independent exhaustive case comparisons.
+18 alpha rows, 9 actual LH entry mappings, 15 finite sites; all coefficient comparisons passed.
+Full chain/loader not executed. Phi V2 and widths conditional; previous total and residuals unchanged.

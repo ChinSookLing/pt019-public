@@ -1,0 +1,6 @@
+PT019-M6-A00-R29-E.md: OK
+PT019-M6-R29-DEFS-v1-RC1.md: OK
+verify29e.py: OK
+expected.txt: OK
+replay.sh: OK
+PASS

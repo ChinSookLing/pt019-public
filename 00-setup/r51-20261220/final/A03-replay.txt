@@ -1,0 +1,23 @@
+README.md: OK
+RULING.md: OK
+R51-E-REVISED.md: OK
+REVISION.diff: OK
+NEXT-R52.md: OK
+audit51.py: OK
+audit51.out: OK
+replay.sh: OK
+ref/A03-drill-check.md: OK
+ref/PT019-R51-A00-E.zip: OK
+ref/PT019-R51-E-SEATS.zip: OK
+PT019-R51-A00-E SHA256 c7c3785d56476dec7561e279fb15151c66e5d5d9e48cc3c9de3d5d91fec8ea89 listed 10 extra []
+PT019-R51-E-SEATS SHA256 0d28799c55d4eb9dcec8c0790753c288557d95677e35a267554c2fb355aa4a05 listed 3 extra ['A03-drill-check.md']
+Separate A03 file matched f7346e3efb8a9fa830bb287abcd8169ad01664399d6f43fdf530c339db564443
+Revision matches diff; P T L L* L-P F51 (6) (7) unchanged
+Original replay identical to saved output; nested replay x2 OK
+Sign guard: length 3 product +1; length 2 product -1; equality R excluded
+Edge sign factorization and opposite incidences OK
+Formal incidence matrix times ones: (0, 0, 0, 0) mean 1/2
+Denominators cleared; q=4+X: [2, 5, 1] [2, 0, 0]
+Strict packing near equality OK
+R51 independent TEST complete; no speed or time-grid search.
+Replay x2 identical. R51 TEST PASS.

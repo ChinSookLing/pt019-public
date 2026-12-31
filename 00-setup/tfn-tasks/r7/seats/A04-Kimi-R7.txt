@@ -1,0 +1,1 @@
+Kimi R7 (17:01 via Tuzi): paper chain TEST (weighted norm, long column on rounding failure, g_k>S0/(k^3 2^k), |Dj-X|<RD, dual L<=gj<=U); machine GAP Reach at pc1129. Lean bridge projectionSweep_of_dual_radius: A03 compiled after replacing |x| (Mathlib notation) by two-sided bound; propext, Quot.sound.

@@ -1,0 +1,32 @@
+PINS: index, N, (5)-feasible, (5)-reached, P1, one sign, P1 targets
+1 5 0 0 3 5 4
+2 6 5 0 2 2 2
+3 7 9 6 11 14 6
+4 8 15 6 9 10 4
+5 9 22 7 15 18 6
+6 10 31 14 18 20 4
+7 5 3 1 5 5 4
+8 6 7 1 4 4 2
+9 8 16 6 9 9 4
+10 8 18 8 11 13 4
+11 11 39 37 44 44 10
+12 12 50 18 27 28 4
+13 13 60 58 64 65 12
+14 14 72 37 48 51 6
+15 14 73 37 49 51 6
+16 20 163 95 105 110 8
+totals 583 331 424 449 86
+A 2 4 5/36 n,H,R= 9 6 4 positive labels= 77/144 59/72 signed distinct= 4
+A 3 3 1/2 n,H,R= 10 5 2 positive labels= 1/6 5/6 5/6 1/6 signed distinct= 2
+A 3 3 1/5 n,H,R= 10 5 2 positive labels= 1/15 2/5 13/15 signed distinct= 6
+width: W= 48 x= 77/144 min= 1/9 T= 32
+width: W= 48 x= 59/72 min= 7/72 T= 16
+width: W= 19683 x= 2/5 min= 1/5 T= 39366/11
+width: W= 16 x= 1/12 min= 1/6 T= 45/4
+width: W= 16 x= 1/12 min= 1/4 T= 45/4
+B 19 third rows (2, 5) feasible k for (6,15,3) []
+B 19 third rows (4, 5) feasible k for (6,15,3) []
+B 21 third rows (2, 5) feasible k for (6,15,3) [18]
+B 21 third rows (4, 5) feasible k for (6,15,3) [18]
+C m=9: all 12 unit endpoints fail, B*+,B*= 287/5 337/3 mu= 8 25/72 min child, mother= 5/36 1/8
+TEST OK

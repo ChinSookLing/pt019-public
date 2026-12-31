@@ -1,0 +1,7 @@
+N=3 U=32 inputs=496 witness=496 miss=0
+N=4 U=32 inputs=4960 witness=4960 miss=0
+N=5 U=32 inputs=35960 witness=35960 miss=0
+N=6 U=32 inputs=201376 witness=201376 miss=0
+N=7 U=32 inputs=906192 witness=906192 miss=0
+N=8 U=32 inputs=3365856 witness=3365856 miss=0
+TOTAL inputs=4514840 witness=4514840 miss=0

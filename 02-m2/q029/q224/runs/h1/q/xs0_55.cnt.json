@@ -1,0 +1,23 @@
+{
+ "args": [
+  "D",
+  "xs0chain",
+  "55"
+ ],
+ "cfg": "v6+fp1",
+ "counts": {
+  "lr7ip.solve": 1,
+  "lr7ip.solve status OK": 1,
+  "plane7._CACHE_at_exit": 0
+ },
+ "exit": null,
+ "fp1": {
+  "calls": 1,
+  "gate_cmp": 4,
+  "gate_k4": 1,
+  "gate_mod": 4,
+  "miss": 1,
+  "miss_gate": 1
+ },
+ "script": "q218/test218.py"
+}

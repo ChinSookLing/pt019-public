@@ -1,0 +1,5 @@
+u=555,1110,3702,4092,5381,5950 dimL=3 | rank 3: ZR failed, C3 along b1 (|b1|_inf=45, bound ratio 0.130) ; rank 2: LR2-SQ 51650711/59391572 (|x|_1=9111, 21L=8631)
+u=6734,7898,8357,11770,13727,18212 dimL=2 | rank 4: ZR failed, C3 along b1 (|b1|_inf=18, bound ratio 0.012) ; rank 3: ZR failed, C3 along b1 (|b1|_inf=71, bound ratio 0.106) ; rank 2: table 493/749 (|x|_1=12596, 21L=20433)
+u=4392,7846,9946,10054,14338,15715 dimL=1 | rank 5: ZR failed, C3 along b1 (|b1|_inf=6, bound ratio 0.012) ; rank 4: ZR failed, C3 along b1 (|b1|_inf=18, bound ratio 0.012) ; rank 3: ZR failed, C3 along b1 (|b1|_inf=74, bound ratio 0.050) ; rank 2: table 15401/30744 (|x|_1=23496, 21L=27216)
+CHAIN7-ZR seed=3: R7 inputs certified by (dim L, route): {(1, 'table'): 1, (2, 'table'): 1, (3, 'LR2-SQ'): 1}
+ZR output by rank {5: 0, 4: 0, 3: 0}; failures by rank {5: 1, 4: 2, 3: 3}; worst failure ratio to frozen bound {5: 0.012, 4: 0.012, 3: 0.1298}; max tau (Lemma W(7)) 2; C1 rational search 0, C2 not used

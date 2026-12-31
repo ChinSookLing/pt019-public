@@ -1,0 +1,5 @@
+'Rise.grow' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rise.wide_win' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rise.gap_solution' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rise.prime_solution' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rise.D3' depends on axioms: [propext, Classical.choice, Quot.sound]

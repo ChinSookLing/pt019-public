@@ -1,0 +1,126 @@
+path	site	unit	rank_or_active_cols	max_count	input_bits	output_or_current_bits	lift_or_point_bits	details	status
+local_HKZ_r1	lattice:169-188 -> lattice:170	LLL early return	1	0	1*b	1*b	1*b	no GSO or iteration	TEST/candidate
+local_HKZ_r1	lattice:169-188	HKZ output	1	1	1*b	1*b	1*b	rank1 immediate return	TEST/candidate
+local_HKZ_r2	lattice:169-188 -> lattice:170	LLL swaps	2	72+198*b	1*b	28+66*b	37+78*b	D=1+10*b; H=2+11*b; potential exponent=24+66*b; within-row=83+198*b	TEST/candidate
+local_HKZ_r2	lattice:169-188 -> lattice:170	LLL iterations	2	145+396*b	1*b	83+198*b	92+210*b	coefficient width=110+264*b; transform width=89+209*b; GSO <= 291+792*b	TEST/candidate
+local_HKZ_r2	lattice:169-188 -> lattice:170	LLL size reductions	2	145+396*b	1*b	83+198*b	92+210*b	descending j; nonzero subset	TEST/candidate
+local_HKZ_r2	lattice:169-188 -> lattice:173	SVP visit incl root	2	13	28+66*b	2	0	level widths i=0..r-1: [3, 3]; level nodes=[1, 3, 9]; |c_i|<=[2, 2]	TEST/candidate
+local_HKZ_r2	lattice:169-188 -> lattice:174 -> lattice:22-29	egcd loops/call	0	7	2	36	0	calls <= 2; signed Euclid; coefficient bound by quotient product	TEST/candidate
+local_HKZ_r2	lattice:169-188 -> lattice:176 row1 lattice:48 -> lattice:22-29	egcd loops/call	0	157	77	636	0	calls <= 2; signed Euclid; coefficient bound by quotient product	TEST/candidate
+local_HKZ_r2	lattice:169-188 -> lattice:176 row1 lattice:64	egcd loops/call	0	157	77	636	0	calls <= 1; signed Euclid; coefficient bound by quotient product	TEST/candidate
+local_HKZ_r2	lattice:169-188 -> lattice:176	affine row 1	2	1	73	639	1	independent rows; zero RHS point remains 0	TEST/candidate
+local_HKZ_r2	lattice:169-188/r1 -> lattice:170	LLL early return	1	0	29429+2904*b	29429+2904*b	1	no GSO or iteration	TEST/candidate
+local_HKZ_r2	lattice:169-188/r1	HKZ output	1	1	29429+2904*b	29429+2904*b	1	rank1 immediate return	TEST/candidate
+local_HKZ_r2	lattice:169-188	HKZ output	2	1	1*b	29448+2904*b	28132+2796*b	LLL out=28+66*b; shortest coeff=2; bezout=73; completion=639; projected input=29429+2904*b; recursive lift=1	TEST/candidate
+local_HKZ_r3	lattice:169-188 -> lattice:170	LLL swaps	3	144+576*b	1*b	53+192*b	66+225*b	D=1+15*b; H=2+16*b; potential exponent=48+192*b; within-row=261+960*b	TEST/candidate
+local_HKZ_r3	lattice:169-188 -> lattice:170	LLL iterations	3	290+1152*b	1*b	261+960*b	274+993*b	coefficient width=312+1152*b; transform width=270+992*b; GSO <= 871+3456*b	TEST/candidate
+local_HKZ_r3	lattice:169-188 -> lattice:170	LLL size reductions	3	580+2304*b	1*b	261+960*b	274+993*b	descending j; nonzero subset	TEST/candidate
+local_HKZ_r3	lattice:169-188 -> lattice:173	SVP visit incl root	3	66	53+192*b	3	0	level widths i=0..r-1: [3, 3, 5]; level nodes=[1, 5, 15, 45]; |c_i|<=[4, 3, 2]	TEST/candidate
+local_HKZ_r3	lattice:169-188 -> lattice:174 -> lattice:22-29	egcd loops/call	0	9	3	44	0	calls <= 3; signed Euclid; coefficient bound by quotient product	TEST/candidate
+local_HKZ_r3	lattice:169-188 -> lattice:176 row1 lattice:48 -> lattice:22-29	egcd loops/call	0	279	138	1124	0	calls <= 3; signed Euclid; coefficient bound by quotient product	TEST/candidate
+local_HKZ_r3	lattice:169-188 -> lattice:176 row1 lattice:64	egcd loops/call	0	279	138	1124	0	calls <= 2; signed Euclid; coefficient bound by quotient product	TEST/candidate
+local_HKZ_r3	lattice:169-188 -> lattice:176	affine row 1	3	1	133	2253	1	independent rows; zero RHS point remains 0	TEST/candidate
+local_HKZ_r3	lattice:169-188/r2 -> lattice:170	LLL swaps	2	30155274+2509056*b	152299+12672*b	10051762+836352*b	11727061+975744*b	D=1522991+126720*b; H=1675291+139392*b; potential exponent=10051758+836352*b; within-row=30155285+2509056*b	TEST/candidate
+local_HKZ_r3	lattice:169-188/r2 -> lattice:170	LLL iterations	2	60310549+5018112*b	152299+12672*b	30155285+2509056*b	31830584+2648448*b	coefficient width=40207046+3345408*b; transform width=31830580+2648448*b; GSO <= 120621099+10036224*b	TEST/candidate
+local_HKZ_r3	lattice:169-188/r2 -> lattice:170	LLL size reductions	2	60310549+5018112*b	152299+12672*b	30155285+2509056*b	31830584+2648448*b	descending j; nonzero subset	TEST/candidate
+local_HKZ_r3	lattice:169-188/r2 -> lattice:173	SVP visit incl root	2	13	10051762+836352*b	2	0	level widths i=0..r-1: [3, 3]; level nodes=[1, 3, 9]; |c_i|<=[2, 2]	TEST/candidate
+local_HKZ_r3	lattice:169-188/r2 -> lattice:174 -> lattice:22-29	egcd loops/call	0	7	2	36	0	calls <= 2; signed Euclid; coefficient bound by quotient product	TEST/candidate
+local_HKZ_r3	lattice:169-188/r2 -> lattice:176 row1 lattice:48 -> lattice:22-29	egcd loops/call	0	157	77	636	0	calls <= 2; signed Euclid; coefficient bound by quotient product	TEST/candidate
+local_HKZ_r3	lattice:169-188/r2 -> lattice:176 row1 lattice:64	egcd loops/call	0	157	77	636	0	calls <= 1; signed Euclid; coefficient bound by quotient product	TEST/candidate
+local_HKZ_r3	lattice:169-188/r2 -> lattice:176	affine row 1	2	1	73	639	1	independent rows; zero RHS point remains 0	TEST/candidate
+local_HKZ_r3	lattice:169-188/r2/r1 -> lattice:170	LLL early return	1	0	442305725+36799488*b	442305725+36799488*b	1	no GSO or iteration	TEST/candidate
+local_HKZ_r3	lattice:169-188/r2/r1	HKZ output	1	1	442305725+36799488*b	442305725+36799488*b	1	rank1 immediate return	TEST/candidate
+local_HKZ_r3	lattice:169-188/r2	HKZ output	2	1	152299+12672*b	442305744+36799488*b	425551540+35405568*b	LLL out=10051762+836352*b; shortest coeff=2; bezout=73; completion=639; projected input=442305725+36799488*b; recursive lift=1	TEST/candidate
+local_HKZ_r3	lattice:169-188	HKZ output	3	1	1*b	5106812330+424882944*b	4681244670+389476098*b	LLL out=53+192*b; shortest coeff=3; bezout=133; completion=2253; projected input=152299+12672*b; recursive lift=425551540+35405568*b	TEST/candidate
+local_HKZ_r4	lattice:169-188 -> lattice:170	LLL swaps	4	240+1260*b	1*b	85+420*b	102+484*b	D=1+20*b; H=2+21*b; potential exponent=80+420*b; within-row=589+2940*b	TEST/candidate
+local_HKZ_r4	lattice:169-188 -> lattice:170	LLL iterations	4	483+2520*b	1*b	589+2940*b	606+3004*b	coefficient width=672+3360*b; transform width=602+3003*b; GSO <= 1933+10080*b	TEST/candidate
+local_HKZ_r4	lattice:169-188 -> lattice:170	LLL size reductions	4	1449+7560*b	1*b	589+2940*b	606+3004*b	descending j; nonzero subset	TEST/candidate
+local_HKZ_r4	lattice:169-188 -> lattice:173	SVP visit incl root	4	397	85+420*b	4	0	level widths i=0..r-1: [3, 3, 5, 6]; level nodes=[1, 6, 30, 90, 270]; |c_i|<=[8, 6, 4, 3]	TEST/candidate
+local_HKZ_r4	lattice:169-188 -> lattice:174 -> lattice:22-29	egcd loops/call	0	11	4	52	0	calls <= 4; signed Euclid; coefficient bound by quotient product	TEST/candidate
+local_HKZ_r4	lattice:169-188 -> lattice:176 row1 lattice:48 -> lattice:22-29	egcd loops/call	0	431	214	1732	0	calls <= 4; signed Euclid; coefficient bound by quotient product	TEST/candidate
+local_HKZ_r4	lattice:169-188 -> lattice:176 row1 lattice:64	egcd loops/call	0	431	214	1732	0	calls <= 3; signed Euclid; coefficient bound by quotient product	TEST/candidate
+local_HKZ_r4	lattice:169-188 -> lattice:176	affine row 1	4	1	209	5203	1	independent rows; zero RHS point remains 0	TEST/candidate
+local_HKZ_r4	lattice:169-188/r3 -> lattice:170	LLL swaps	3	268110288+21288960*b	465469+36960*b	89370101+7096320*b	104265123+8279040*b	D=6982036+554400*b; H=7447506+591360*b; potential exponent=89370096+7096320*b; within-row=446850501+35481600*b	TEST/candidate
+local_HKZ_r4	lattice:169-188/r3 -> lattice:170	LLL iterations	3	536220578+42577920*b	465469+36960*b	446850501+35481600*b	461745523+36664320*b	coefficient width=536220600+42577920*b; transform width=461745518+36664320*b; GSO <= 1608661735+127733760*b	TEST/candidate
+local_HKZ_r4	lattice:169-188/r3 -> lattice:170	LLL size reductions	3	1072441156+85155840*b	465469+36960*b	446850501+35481600*b	461745523+36664320*b	descending j; nonzero subset	TEST/candidate
+local_HKZ_r4	lattice:169-188/r3 -> lattice:173	SVP visit incl root	3	66	89370101+7096320*b	3	0	level widths i=0..r-1: [3, 3, 5]; level nodes=[1, 5, 15, 45]; |c_i|<=[4, 3, 2]	TEST/candidate
+local_HKZ_r4	lattice:169-188/r3 -> lattice:174 -> lattice:22-29	egcd loops/call	0	9	3	44	0	calls <= 3; signed Euclid; coefficient bound by quotient product	TEST/candidate
+local_HKZ_r4	lattice:169-188/r3 -> lattice:176 row1 lattice:48 -> lattice:22-29	egcd loops/call	0	279	138	1124	0	calls <= 3; signed Euclid; coefficient bound by quotient product	TEST/candidate
+local_HKZ_r4	lattice:169-188/r3 -> lattice:176 row1 lattice:64	egcd loops/call	0	279	138	1124	0	calls <= 2; signed Euclid; coefficient bound by quotient product	TEST/candidate
+local_HKZ_r4	lattice:169-188/r3 -> lattice:176	affine row 1	3	1	133	2253	1	independent rows; zero RHS point remains 0	TEST/candidate
+local_HKZ_r4	lattice:169-188/r3/r2 -> lattice:170	LLL swaps	2	1167917942538+92734709760*b	5898575467+468357120*b	389305980850+30911569920*b	454190310997+36063498240*b	D=58985754671+4683571200*b; H=64884330139+5151928320*b; potential exponent=389305980846+30911569920*b; within-row=1167917942549+92734709760*b	TEST/candidate
+local_HKZ_r4	lattice:169-188/r3/r2 -> lattice:170	LLL iterations	2	2335835885077+185469419520*b	5898575467+468357120*b	1167917942549+92734709760*b	1232802272696+97886638080*b	coefficient width=1557223923398+123646279680*b; transform width=1232802272692+97886638080*b; GSO <= 4671671770155+370938839040*b	TEST/candidate
+local_HKZ_r4	lattice:169-188/r3/r2 -> lattice:170	LLL size reductions	2	2335835885077+185469419520*b	5898575467+468357120*b	1167917942549+92734709760*b	1232802272696+97886638080*b	descending j; nonzero subset	TEST/candidate
+local_HKZ_r4	lattice:169-188/r3/r2 -> lattice:173	SVP visit incl root	2	13	389305980850+30911569920*b	2	0	level widths i=0..r-1: [3, 3]; level nodes=[1, 3, 9]; |c_i|<=[2, 2]	TEST/candidate
+local_HKZ_r4	lattice:169-188/r3/r2 -> lattice:174 -> lattice:22-29	egcd loops/call	0	7	2	36	0	calls <= 2; signed Euclid; coefficient bound by quotient product	TEST/candidate
+local_HKZ_r4	lattice:169-188/r3/r2 -> lattice:176 row1 lattice:48 -> lattice:22-29	egcd loops/call	0	157	77	636	0	calls <= 2; signed Euclid; coefficient bound by quotient product	TEST/candidate
+local_HKZ_r4	lattice:169-188/r3/r2 -> lattice:176 row1 lattice:64	egcd loops/call	0	157	77	636	0	calls <= 1; signed Euclid; coefficient bound by quotient product	TEST/candidate
+local_HKZ_r4	lattice:169-188/r3/r2 -> lattice:176	affine row 1	2	1	73	639	1	independent rows; zero RHS point remains 0	TEST/candidate
+local_HKZ_r4	lattice:169-188/r3/r2/r1 -> lattice:170	LLL early return	1	0	17129463185597+1360109076480*b	17129463185597+1360109076480*b	1	no GSO or iteration	TEST/candidate
+local_HKZ_r4	lattice:169-188/r3/r2/r1	HKZ output	1	1	17129463185597+1360109076480*b	17129463185597+1360109076480*b	1	rank1 immediate return	TEST/candidate
+local_HKZ_r4	lattice:169-188/r3/r2	HKZ output	2	1	5898575467+468357120*b	17129463185616+1360109076480*b	16480619882932+1308589793280*b	LLL out=389305980850+30911569920*b; shortest coeff=2; bezout=73; completion=639; projected input=17129463185597+1360109076480*b; recursive lift=1	TEST/candidate
+local_HKZ_r4	lattice:169-188/r3	HKZ output	3	1	465469+36960*b	197774945873066+15703673610240*b	181293730173696+14395036508160*b	LLL out=89370101+7096320*b; shortest coeff=3; bezout=133; completion=2253; projected input=5898575467+468357120*b; recursive lift=16480619882932+1308589793280*b	TEST/candidate
+local_HKZ_r4	lattice:169-188	HKZ output	4	1	1*b	3263287143845906+259110657204000*b	2900699683424504+230320584181928*b	LLL out=85+420*b; shortest coeff=4; bezout=209; completion=5203; projected input=465469+36960*b; recursive lift=181293730173696+14395036508160*b	TEST/candidate
+local_LLL_r2	lattice:118-137	LLL swaps	2	72+198*b	1*b	28+66*b	37+78*b	D=1+10*b; H=2+11*b; potential exponent=24+66*b; within-row=83+198*b	TEST/candidate
+local_LLL_r2	lattice:118-137	LLL iterations	2	145+396*b	1*b	83+198*b	92+210*b	coefficient width=110+264*b; transform width=89+209*b; GSO <= 291+792*b	TEST/candidate
+local_LLL_r2	lattice:118-137	LLL size reductions	2	145+396*b	1*b	83+198*b	92+210*b	descending j; nonzero subset	TEST/candidate
+local_LLL_r3	lattice:118-137	LLL swaps	3	144+576*b	1*b	53+192*b	66+225*b	D=1+15*b; H=2+16*b; potential exponent=48+192*b; within-row=261+960*b	TEST/candidate
+local_LLL_r3	lattice:118-137	LLL iterations	3	290+1152*b	1*b	261+960*b	274+993*b	coefficient width=312+1152*b; transform width=270+992*b; GSO <= 871+3456*b	TEST/candidate
+local_LLL_r3	lattice:118-137	LLL size reductions	3	580+2304*b	1*b	261+960*b	274+993*b	descending j; nonzero subset	TEST/candidate
+local_LLL_r4	lattice:118-137	LLL swaps	4	240+1260*b	1*b	85+420*b	102+484*b	D=1+20*b; H=2+21*b; potential exponent=80+420*b; within-row=589+2940*b	TEST/candidate
+local_LLL_r4	lattice:118-137	LLL iterations	4	483+2520*b	1*b	589+2940*b	606+3004*b	coefficient width=672+3360*b; transform width=602+3003*b; GSO <= 1933+10080*b	TEST/candidate
+local_LLL_r4	lattice:118-137	LLL size reductions	4	1449+7560*b	1*b	589+2940*b	606+3004*b	descending j; nonzero subset	TEST/candidate
+local_image_4x5_k1	lattice:95-115	image_basis loops	4	5971834+8621844*b	1*b	14929918+21555072*b	14929600+21554611*b	1 independent normals in row span; factor width=301+440*b	TEST/candidate
+local_image_4x5_k2	lattice:95-115	image_basis loops	4	22547495+31610040*b	1*b	56375998+79035264*b	56368750+79025101*b	2 independent normals in row span; factor width=6901+9680*b	TEST/candidate
+local_image_4x5_k3	lattice:95-115	image_basis loops	4	11567857+16196208*b	1*b	29054158+40678848*b	28919650+40490521*b	3 independent normals in row span; factor width=128101+179360*b	TEST/candidate
+local_affine_5_k1	lattice:41-69 row1 lattice:48 -> lattice:22-29	egcd loops/call	0	15+2*b	6+1*b	68+8*b	0	calls <= 5; signed Euclid; coefficient bound by quotient product	TEST/candidate
+local_affine_5_k1	lattice:41-69 row1 lattice:64	egcd loops/call	0	15+2*b	6+1*b	68+8*b	0	calls <= 4; signed Euclid; coefficient bound by quotient product	TEST/candidate
+local_affine_5_k1	lattice:41-69	affine row 1	5	1	1*b	281+32*b	357+41*b	independent rows; zero RHS point remains 0	TEST/candidate
+local_affine_5_k2	lattice:41-69 row1 lattice:48 -> lattice:22-29	egcd loops/call	0	15+2*b	6+1*b	68+8*b	0	calls <= 5; signed Euclid; coefficient bound by quotient product	TEST/candidate
+local_affine_5_k2	lattice:41-69 row1 lattice:64	egcd loops/call	0	15+2*b	6+1*b	68+8*b	0	calls <= 4; signed Euclid; coefficient bound by quotient product	TEST/candidate
+local_affine_5_k2	lattice:41-69	affine row 1	5	1	1*b	281+32*b	357+41*b	independent rows; zero RHS point remains 0	TEST/candidate
+local_affine_5_k2	lattice:41-69 row2 lattice:48 -> lattice:22-29	egcd loops/call	0	575+66*b	286+33*b	2308+264*b	0	calls <= 4; signed Euclid; coefficient bound by quotient product	TEST/candidate
+local_affine_5_k2	lattice:41-69 row2 lattice:64	egcd loops/call	0	575+66*b	286+33*b	2308+264*b	0	calls <= 3; signed Euclid; coefficient bound by quotient product	TEST/candidate
+local_affine_5_k2	lattice:41-69	affine row 2	4	1	1*b	7211+824*b	9884+1130*b	independent rows; zero RHS point remains 0	TEST/candidate
+local_affine_5_k3	lattice:41-69 row1 lattice:48 -> lattice:22-29	egcd loops/call	0	15+2*b	6+1*b	68+8*b	0	calls <= 5; signed Euclid; coefficient bound by quotient product	TEST/candidate
+local_affine_5_k3	lattice:41-69 row1 lattice:64	egcd loops/call	0	15+2*b	6+1*b	68+8*b	0	calls <= 4; signed Euclid; coefficient bound by quotient product	TEST/candidate
+local_affine_5_k3	lattice:41-69	affine row 1	5	1	1*b	281+32*b	357+41*b	independent rows; zero RHS point remains 0	TEST/candidate
+local_affine_5_k3	lattice:41-69 row2 lattice:48 -> lattice:22-29	egcd loops/call	0	575+66*b	286+33*b	2308+264*b	0	calls <= 4; signed Euclid; coefficient bound by quotient product	TEST/candidate
+local_affine_5_k3	lattice:41-69 row2 lattice:64	egcd loops/call	0	575+66*b	286+33*b	2308+264*b	0	calls <= 3; signed Euclid; coefficient bound by quotient product	TEST/candidate
+local_affine_5_k3	lattice:41-69	affine row 2	4	1	1*b	7211+824*b	9884+1130*b	independent rows; zero RHS point remains 0	TEST/candidate
+local_affine_5_k3	lattice:41-69 row3 lattice:48 -> lattice:22-29	egcd loops/call	0	14435+1650*b	7216+825*b	57748+6600*b	0	calls <= 3; signed Euclid; coefficient bound by quotient product	TEST/candidate
+local_affine_5_k3	lattice:41-69 row3 lattice:64	egcd loops/call	0	14435+1650*b	7216+825*b	57748+6600*b	0	calls <= 2; signed Euclid; coefficient bound by quotient product	TEST/candidate
+local_affine_5_k3	lattice:41-69	affine row 3	3	1	1*b	122711+14024*b	190353+21755*b	independent rows; zero RHS point remains 0	TEST/candidate
+rank4_geometry_prefix	selector:154 row1 lattice:48 -> lattice:22-29	egcd loops/call	0	15+2*b	6+1*b	68+8*b	0	calls <= 5; signed Euclid; coefficient bound by quotient product	TEST/candidate
+rank4_geometry_prefix	selector:154 row1 lattice:64	egcd loops/call	0	15+2*b	6+1*b	68+8*b	0	calls <= 4; signed Euclid; coefficient bound by quotient product	TEST/candidate
+rank4_geometry_prefix	selector:154	affine row 1	5	1	1*b	281+32*b	1	independent rows; zero RHS point remains 0	TEST/candidate
+rank4_geometry_prefix	selector:155 -> lattice:22-29	egcd loops/call	0	3+2*b	1*b	20+8*b	0	calls <= 5; signed Euclid; coefficient bound by quotient product	TEST/candidate
+rank4_geometry_prefix	selector:156 -> lattice:170	LLL swaps	4	354300+40320*b	281+32*b	118105+13440*b	136106+15488*b	D=5621+640*b; H=5903+672*b; potential exponent=118100+13440*b; within-row=826729+94080*b	TEST/candidate
+rank4_geometry_prefix	selector:156 -> lattice:170	LLL iterations	4	708603+80640*b	281+32*b	826729+94080*b	844730+96128*b	coefficient width=944832+107520*b; transform width=844445+96096*b; GSO <= 2834413+322560*b	TEST/candidate
+rank4_geometry_prefix	selector:156 -> lattice:170	LLL size reductions	4	2125809+241920*b	281+32*b	826729+94080*b	844730+96128*b	descending j; nonzero subset	TEST/candidate
+rank4_geometry_prefix	selector:156 -> lattice:173	SVP visit incl root	4	397	118105+13440*b	4	0	level widths i=0..r-1: [3, 3, 5, 6]; level nodes=[1, 6, 30, 90, 270]; |c_i|<=[8, 6, 4, 3]	TEST/candidate
+rank4_geometry_prefix	selector:156 -> lattice:174 -> lattice:22-29	egcd loops/call	0	11	4	52	0	calls <= 4; signed Euclid; coefficient bound by quotient product	TEST/candidate
+rank4_geometry_prefix	selector:156 -> lattice:176 row1 lattice:48 -> lattice:22-29	egcd loops/call	0	431	214	1732	0	calls <= 4; signed Euclid; coefficient bound by quotient product	TEST/candidate
+rank4_geometry_prefix	selector:156 -> lattice:176 row1 lattice:64	egcd loops/call	0	431	214	1732	0	calls <= 3; signed Euclid; coefficient bound by quotient product	TEST/candidate
+rank4_geometry_prefix	selector:156 -> lattice:176	affine row 1	4	1	209	5203	1	independent rows; zero RHS point remains 0	TEST/candidate
+rank4_geometry_prefix	selector:156/r3 -> lattice:170	LLL swaps	3	6250308048+681246720*b	10851229+1182720*b	2083436021+227082240*b	2430675363+264929280*b	D=162768436+17740800*b; H=173619666+18923520*b; potential exponent=2083436016+227082240*b; within-row=10417180101+1135411200*b	TEST/candidate
+rank4_geometry_prefix	selector:156/r3 -> lattice:170	LLL iterations	3	12500616098+1362493440*b	10851229+1182720*b	10417180101+1135411200*b	10764419443+1173258240*b	coefficient width=12500616120+1362493440*b; transform width=10764419438+1173258240*b; GSO <= 37501848295+4087480320*b	TEST/candidate
+rank4_geometry_prefix	selector:156/r3 -> lattice:170	LLL size reductions	3	25001232196+2724986880*b	10851229+1182720*b	10417180101+1135411200*b	10764419443+1173258240*b	descending j; nonzero subset	TEST/candidate
+rank4_geometry_prefix	selector:156/r3 -> lattice:173	SVP visit incl root	3	66	2083436021+227082240*b	3	0	level widths i=0..r-1: [3, 3, 5]; level nodes=[1, 5, 15, 45]; |c_i|<=[4, 3, 2]	TEST/candidate
+rank4_geometry_prefix	selector:156/r3 -> lattice:174 -> lattice:22-29	egcd loops/call	0	9	3	44	0	calls <= 3; signed Euclid; coefficient bound by quotient product	TEST/candidate
+rank4_geometry_prefix	selector:156/r3 -> lattice:176 row1 lattice:48 -> lattice:22-29	egcd loops/call	0	279	138	1124	0	calls <= 3; signed Euclid; coefficient bound by quotient product	TEST/candidate
+rank4_geometry_prefix	selector:156/r3 -> lattice:176 row1 lattice:64	egcd loops/call	0	279	138	1124	0	calls <= 2; signed Euclid; coefficient bound by quotient product	TEST/candidate
+rank4_geometry_prefix	selector:156/r3 -> lattice:176	affine row 1	3	1	133	2253	1	independent rows; zero RHS point remains 0	TEST/candidate
+rank4_geometry_prefix	selector:156/r3/r2 -> lattice:170	LLL swaps	2	27226371385098+2967510712320*b	137506926187+14987427840*b	9075457128370+989170237440*b	10588033316437+1154031943680*b	D=1375069261871+149874278400*b; H=1512576188059+164861706240*b; potential exponent=9075457128366+989170237440*b; within-row=27226371385109+2967510712320*b	TEST/candidate
+rank4_geometry_prefix	selector:156/r3/r2 -> lattice:170	LLL iterations	2	54452742770197+5935021424640*b	137506926187+14987427840*b	27226371385109+2967510712320*b	28738947573176+3132372418560*b	coefficient width=36301828513478+3956680949760*b; transform width=28738947573172+3132372418560*b; GSO <= 108905485540395+11870042849280*b	TEST/candidate
+rank4_geometry_prefix	selector:156/r3/r2 -> lattice:170	LLL size reductions	2	54452742770197+5935021424640*b	137506926187+14987427840*b	27226371385109+2967510712320*b	28738947573176+3132372418560*b	descending j; nonzero subset	TEST/candidate
+rank4_geometry_prefix	selector:156/r3/r2 -> lattice:173	SVP visit incl root	2	13	9075457128370+989170237440*b	2	0	level widths i=0..r-1: [3, 3]; level nodes=[1, 3, 9]; |c_i|<=[2, 2]	TEST/candidate
+rank4_geometry_prefix	selector:156/r3/r2 -> lattice:174 -> lattice:22-29	egcd loops/call	0	7	2	36	0	calls <= 2; signed Euclid; coefficient bound by quotient product	TEST/candidate
+rank4_geometry_prefix	selector:156/r3/r2 -> lattice:176 row1 lattice:48 -> lattice:22-29	egcd loops/call	0	157	77	636	0	calls <= 2; signed Euclid; coefficient bound by quotient product	TEST/candidate
+rank4_geometry_prefix	selector:156/r3/r2 -> lattice:176 row1 lattice:64	egcd loops/call	0	157	77	636	0	calls <= 1; signed Euclid; coefficient bound by quotient product	TEST/candidate
+rank4_geometry_prefix	selector:156/r3/r2 -> lattice:176	affine row 1	2	1	73	639	1	independent rows; zero RHS point remains 0	TEST/candidate
+rank4_geometry_prefix	selector:156/r3/r2/r1 -> lattice:170	LLL early return	1	0	399320113676477+43523490447360*b	399320113676477+43523490447360*b	1	no GSO or iteration	TEST/candidate
+rank4_geometry_prefix	selector:156/r3/r2/r1	HKZ output	1	1	399320113676477+43523490447360*b	399320113676477+43523490447360*b	1	rank1 immediate return	TEST/candidate
+rank4_geometry_prefix	selector:156/r3/r2	HKZ output	2	1	137506926187+14987427840*b	399320113676496+43523490447360*b	384194351794612+41874873384960*b	LLL out=9075457128370+989170237440*b; shortest coeff=2; bezout=73; completion=639; projected input=399320113676477+43523490447360*b; recursive lift=1	TEST/candidate
+rank4_geometry_prefix	selector:156/r3	HKZ output	3	1	10851229+1182720*b	4610507230350506+502517555527680*b	4226298988966656+460641168261120*b	LLL out=2083436021+227082240*b; shortest coeff=3; bezout=133; completion=2253; projected input=137506926187+14987427840*b; recursive lift=384194351794612+41874873384960*b	TEST/candidate
+rank4_geometry_prefix	selector:156	HKZ output	4	1	281+32*b	76073381818169906+8291541030528000*b	67620783838546272+7370258693821696*b	LLL out=118105+13440*b; shortest coeff=4; bezout=209; completion=5203; projected input=10851229+1182720*b; recursive lift=4226298988966656+460641168261120*b	TEST/candidate

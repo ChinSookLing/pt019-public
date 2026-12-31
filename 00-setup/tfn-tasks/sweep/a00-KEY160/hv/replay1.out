@@ -1,0 +1,11 @@
+OK 2 160 159 139312 378687 139471 0
+D3 reader tests 477
+Lean (version 4.16.0, aarch64-unknown-linux-gnu, commit 128a1e6b0a82, Release)
+PASS Chain
+PASS Z
+PASS Two
+
+real	0m51.467s
+user	0m43.241s
+sys	0m0.902s
+EXIT 0

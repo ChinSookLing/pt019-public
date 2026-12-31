@@ -1,0 +1,13 @@
+1a pairs 6507 bad 0
+1b B' random 352 fail 0
+Y,W 271657 271703
+3 1 vetoers [(271657, 5543)]
+3 2 vetoers [(271703, 5497)]
+4 1 vetoers [(271657, 19403)]
+4 2 vetoers [(271657, 22177), (271703, 22223)]
+4 3 vetoers [(271703, 19357)]
+5 1 vetoers [(271657, 5545)]
+5 2 vetoers [(271703, 27673)]
+5 3 vetoers [(271657, 27719)]
+5 4 vetoers [(271703, 5591)]
+fix 27721/110880 True [Fraction(27721, 110880), Fraction(1, 4), Fraction(1, 2), Fraction(77617, 110880), Fraction(22223, 110880)]

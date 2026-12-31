@@ -1,0 +1,1005 @@
+exit	stage	frozen_location	callee_or_loop	rank_or_width	max_count	note
+finite	select-prefix	selector:182-193	select	5	1	
+finite	finite	selector:193	short_input	5	1	
+finite	finite	selector:45	finite_table(cache hit)	0	1	
+finite	scale-and-check	selector:29-35,195	closed_integer_check	5	1	
+finite	loader-check	loader:334-340,373-377	closed_integer_check	5	1	
+finite	CL6-postcheck	chain6_v8:141-145,251,554	closed_integer_check	5	2	
+finite	CL6-postcheck	supplemental/q162/m2_first.py:197-198; chain6_v8:251,541 or 554	closed_integer_check	5	2	
+rank4	select-prefix	selector:182-193	select	5	1	
+rank4	geometry-common	selector:193	geometric	5	1	
+rank4	geometry-common	selector:154	kernel	5	1	1 rows
+rank4	geometry-common	selector:154	affine_integer	5	1	1 rows, at most 5 active columns
+rank4	geometry-common	lattice:48	bezout	5	1	
+rank4	geometry-common	lattice:48 -> lattice:22-29	egcd	0	5	divmod loops per invocation <=2h+3
+rank4	geometry-common	lattice:64	egcd	0	4	divmod loops per invocation <=2h+3
+rank4	geometry-common	selector:155	bezout	5	1	
+rank4	geometry-common	selector:155 -> lattice:22-29	egcd	0	5	divmod loops per invocation <=2h+3
+rank4	geometry-common	selector:156	hkz	4	1	
+rank4	geometry-common	lattice:170	lll	4	1	
+rank4	geometry-common	lattice:124	LLL iterations	4	967971+193536*b	2*swap bound+r-1
+rank4	geometry-common	lattice:133-135	LLL swaps	4	483984+96768*b	
+rank4	geometry-common	lattice:125-129	LLL size reductions	4	2903913+580608*b	
+rank4	geometry-common	lattice:122,129,135	gso	4	3871885+774144*b	
+rank4	geometry-common	lattice:173	shortest_coeff	4	1	
+rank4	geometry-common	lattice:142	gso	4	1	
+rank4	geometry-common	lattice:147-165	SVP visit nodes	4	397	Q070 node cap plus root (conservative)
+rank4	geometry-common	lattice:174	bezout	4	1	
+rank4	geometry-common	lattice:174 -> lattice:22-29	egcd	0	4	divmod loops per invocation <=2h+3
+rank4	geometry-common	lattice:176	kernel	4	1	1 rows
+rank4	geometry-common	lattice:176	affine_integer	4	1	1 rows, at most 4 active columns
+rank4	geometry-common	lattice:48	bezout	4	1	
+rank4	geometry-common	lattice:48 -> lattice:22-29	egcd	0	4	divmod loops per invocation <=2h+3
+rank4	geometry-common	lattice:64	egcd	0	3	divmod loops per invocation <=2h+3
+rank4	geometry-common	lattice:179	project	1	3	
+rank4	geometry-common	lattice:179	hkz	3	1	
+rank4	geometry-common	lattice:170	lll	3	1	
+rank4	geometry-common	lattice:124	LLL iterations	3	36989095777278745932122258+7395225912173866594074624*b	2*swap bound+r-1
+rank4	geometry-common	lattice:133-135	LLL swaps	3	18494547888639372966061128+3697612956086933297037312*b	
+rank4	geometry-common	lattice:125-129	LLL size reductions	3	73978191554557491864244516+14790451824347733188149248*b	
+rank4	geometry-common	lattice:122,129,135	gso	3	110967287331836237796366775+22185677736521599782223872*b	
+rank4	geometry-common	lattice:173	shortest_coeff	3	1	
+rank4	geometry-common	lattice:142	gso	3	1	
+rank4	geometry-common	lattice:147-165	SVP visit nodes	3	66	Q070 node cap plus root (conservative)
+rank4	geometry-common	lattice:174	bezout	3	1	
+rank4	geometry-common	lattice:174 -> lattice:22-29	egcd	0	3	divmod loops per invocation <=2h+3
+rank4	geometry-common	lattice:176	kernel	3	1	1 rows
+rank4	geometry-common	lattice:176	affine_integer	3	1	1 rows, at most 3 active columns
+rank4	geometry-common	lattice:48	bezout	3	1	
+rank4	geometry-common	lattice:48 -> lattice:22-29	egcd	0	3	divmod loops per invocation <=2h+3
+rank4	geometry-common	lattice:64	egcd	0	2	divmod loops per invocation <=2h+3
+rank4	geometry-common	lattice:179	project	1	2	
+rank4	geometry-common	lattice:179	hkz	2	1	
+rank4	geometry-common	lattice:170	lll	2	1	
+rank4	geometry-common	lattice:124	LLL iterations	2	4057779807421809856375536148619419323697+811271477368061424029965110246616596480*b	2*swap bound+r-1
+rank4	geometry-common	lattice:133-135	LLL swaps	2	2028889903710904928187768074309709661848+405635738684030712014982555123308298240*b	
+rank4	geometry-common	lattice:125-129	LLL size reductions	2	4057779807421809856375536148619419323697+811271477368061424029965110246616596480*b	
+rank4	geometry-common	lattice:122,129,135	gso	2	8115559614843619712751072297238838647395+1622542954736122848059930220493233192960*b	
+rank4	geometry-common	lattice:173	shortest_coeff	2	1	
+rank4	geometry-common	lattice:142	gso	2	1	
+rank4	geometry-common	lattice:147-165	SVP visit nodes	2	13	Q070 node cap plus root (conservative)
+rank4	geometry-common	lattice:174	bezout	2	1	
+rank4	geometry-common	lattice:174 -> lattice:22-29	egcd	0	2	divmod loops per invocation <=2h+3
+rank4	geometry-common	lattice:176	kernel	2	1	1 rows
+rank4	geometry-common	lattice:176	affine_integer	2	1	1 rows, at most 2 active columns
+rank4	geometry-common	lattice:48	bezout	2	1	
+rank4	geometry-common	lattice:48 -> lattice:22-29	egcd	0	2	divmod loops per invocation <=2h+3
+rank4	geometry-common	lattice:64	egcd	0	1	divmod loops per invocation <=2h+3
+rank4	geometry-common	lattice:179	project	1	1	
+rank4	geometry-common	lattice:179	hkz	1	1	
+rank4	geometry-common	lattice:170	lll	1	1	
+rank4	rank4	selector:160	dual	4	1	
+rank4	rank4	selector:160	time_at	4	1	0 normals
+rank4	rank4	selector:64	gso	1	1	
+rank4	rank4	selector:65	project	1	1	
+rank4	rank4	selector:66	nearest	4	1	
+rank4	rank4	lattice:209	gso	4	1	
+rank4	rank4	selector:67	lift_projection	5	1	
+rank4	scale-and-check	selector:29-35,195	closed_integer_check	5	1	
+rank4	loader-check	loader:334-340,373-377	closed_integer_check	5	1	
+rank4	CL6-postcheck	chain6_v8:141-145,251,554	closed_integer_check	5	2	
+rank4	CL6-postcheck	supplemental/q162/m2_first.py:197-198; chain6_v8:251,541 or 554	closed_integer_check	5	2	
+rank3-Z14	select-prefix	selector:182-193	select	5	1	
+rank3-Z14	geometry-common	selector:193	geometric	5	1	
+rank3-Z14	geometry-common	selector:154	kernel	5	1	1 rows
+rank3-Z14	geometry-common	selector:154	affine_integer	5	1	1 rows, at most 5 active columns
+rank3-Z14	geometry-common	lattice:48	bezout	5	1	
+rank3-Z14	geometry-common	lattice:48 -> lattice:22-29	egcd	0	5	divmod loops per invocation <=2h+3
+rank3-Z14	geometry-common	lattice:64	egcd	0	4	divmod loops per invocation <=2h+3
+rank3-Z14	geometry-common	selector:155	bezout	5	1	
+rank3-Z14	geometry-common	selector:155 -> lattice:22-29	egcd	0	5	divmod loops per invocation <=2h+3
+rank3-Z14	geometry-common	selector:156	hkz	4	1	
+rank3-Z14	geometry-common	lattice:170	lll	4	1	
+rank3-Z14	geometry-common	lattice:124	LLL iterations	4	967971+193536*b	2*swap bound+r-1
+rank3-Z14	geometry-common	lattice:133-135	LLL swaps	4	483984+96768*b	
+rank3-Z14	geometry-common	lattice:125-129	LLL size reductions	4	2903913+580608*b	
+rank3-Z14	geometry-common	lattice:122,129,135	gso	4	3871885+774144*b	
+rank3-Z14	geometry-common	lattice:173	shortest_coeff	4	1	
+rank3-Z14	geometry-common	lattice:142	gso	4	1	
+rank3-Z14	geometry-common	lattice:147-165	SVP visit nodes	4	397	Q070 node cap plus root (conservative)
+rank3-Z14	geometry-common	lattice:174	bezout	4	1	
+rank3-Z14	geometry-common	lattice:174 -> lattice:22-29	egcd	0	4	divmod loops per invocation <=2h+3
+rank3-Z14	geometry-common	lattice:176	kernel	4	1	1 rows
+rank3-Z14	geometry-common	lattice:176	affine_integer	4	1	1 rows, at most 4 active columns
+rank3-Z14	geometry-common	lattice:48	bezout	4	1	
+rank3-Z14	geometry-common	lattice:48 -> lattice:22-29	egcd	0	4	divmod loops per invocation <=2h+3
+rank3-Z14	geometry-common	lattice:64	egcd	0	3	divmod loops per invocation <=2h+3
+rank3-Z14	geometry-common	lattice:179	project	1	3	
+rank3-Z14	geometry-common	lattice:179	hkz	3	1	
+rank3-Z14	geometry-common	lattice:170	lll	3	1	
+rank3-Z14	geometry-common	lattice:124	LLL iterations	3	36989095777278745932122258+7395225912173866594074624*b	2*swap bound+r-1
+rank3-Z14	geometry-common	lattice:133-135	LLL swaps	3	18494547888639372966061128+3697612956086933297037312*b	
+rank3-Z14	geometry-common	lattice:125-129	LLL size reductions	3	73978191554557491864244516+14790451824347733188149248*b	
+rank3-Z14	geometry-common	lattice:122,129,135	gso	3	110967287331836237796366775+22185677736521599782223872*b	
+rank3-Z14	geometry-common	lattice:173	shortest_coeff	3	1	
+rank3-Z14	geometry-common	lattice:142	gso	3	1	
+rank3-Z14	geometry-common	lattice:147-165	SVP visit nodes	3	66	Q070 node cap plus root (conservative)
+rank3-Z14	geometry-common	lattice:174	bezout	3	1	
+rank3-Z14	geometry-common	lattice:174 -> lattice:22-29	egcd	0	3	divmod loops per invocation <=2h+3
+rank3-Z14	geometry-common	lattice:176	kernel	3	1	1 rows
+rank3-Z14	geometry-common	lattice:176	affine_integer	3	1	1 rows, at most 3 active columns
+rank3-Z14	geometry-common	lattice:48	bezout	3	1	
+rank3-Z14	geometry-common	lattice:48 -> lattice:22-29	egcd	0	3	divmod loops per invocation <=2h+3
+rank3-Z14	geometry-common	lattice:64	egcd	0	2	divmod loops per invocation <=2h+3
+rank3-Z14	geometry-common	lattice:179	project	1	2	
+rank3-Z14	geometry-common	lattice:179	hkz	2	1	
+rank3-Z14	geometry-common	lattice:170	lll	2	1	
+rank3-Z14	geometry-common	lattice:124	LLL iterations	2	4057779807421809856375536148619419323697+811271477368061424029965110246616596480*b	2*swap bound+r-1
+rank3-Z14	geometry-common	lattice:133-135	LLL swaps	2	2028889903710904928187768074309709661848+405635738684030712014982555123308298240*b	
+rank3-Z14	geometry-common	lattice:125-129	LLL size reductions	2	4057779807421809856375536148619419323697+811271477368061424029965110246616596480*b	
+rank3-Z14	geometry-common	lattice:122,129,135	gso	2	8115559614843619712751072297238838647395+1622542954736122848059930220493233192960*b	
+rank3-Z14	geometry-common	lattice:173	shortest_coeff	2	1	
+rank3-Z14	geometry-common	lattice:142	gso	2	1	
+rank3-Z14	geometry-common	lattice:147-165	SVP visit nodes	2	13	Q070 node cap plus root (conservative)
+rank3-Z14	geometry-common	lattice:174	bezout	2	1	
+rank3-Z14	geometry-common	lattice:174 -> lattice:22-29	egcd	0	2	divmod loops per invocation <=2h+3
+rank3-Z14	geometry-common	lattice:176	kernel	2	1	1 rows
+rank3-Z14	geometry-common	lattice:176	affine_integer	2	1	1 rows, at most 2 active columns
+rank3-Z14	geometry-common	lattice:48	bezout	2	1	
+rank3-Z14	geometry-common	lattice:48 -> lattice:22-29	egcd	0	2	divmod loops per invocation <=2h+3
+rank3-Z14	geometry-common	lattice:64	egcd	0	1	divmod loops per invocation <=2h+3
+rank3-Z14	geometry-common	lattice:179	project	1	1	
+rank3-Z14	geometry-common	lattice:179	hkz	1	1	
+rank3-Z14	geometry-common	lattice:170	lll	1	1	
+rank3-Z14	rank3-Z14	selector:164	image_basis	4	1	1 normals; 3 output rank
+rank3-Z14	rank3-Z14	lattice:97	gso	1	1	
+rank3-Z14	rank3-Z14	lattice:98	project	1	4	
+rank3-Z14	rank3-Z14	selector:165	hkz	3	1	
+rank3-Z14	rank3-Z14	lattice:170	lll	3	1	
+rank3-Z14	rank3-Z14	lattice:124	LLL iterations	3	1040764489880978+207807697649664*b	2*swap bound+r-1
+rank3-Z14	rank3-Z14	lattice:133-135	LLL swaps	3	520382244940488+103903848824832*b	
+rank3-Z14	rank3-Z14	lattice:125-129	LLL size reductions	3	2081528979761956+415615395299328*b	
+rank3-Z14	rank3-Z14	lattice:122,129,135	gso	3	3122293469642935+623423092948992*b	
+rank3-Z14	rank3-Z14	lattice:173	shortest_coeff	3	1	
+rank3-Z14	rank3-Z14	lattice:142	gso	3	1	
+rank3-Z14	rank3-Z14	lattice:147-165	SVP visit nodes	3	66	Q070 node cap plus root (conservative)
+rank3-Z14	rank3-Z14	lattice:174	bezout	3	1	
+rank3-Z14	rank3-Z14	lattice:174 -> lattice:22-29	egcd	0	3	divmod loops per invocation <=2h+3
+rank3-Z14	rank3-Z14	lattice:176	kernel	3	1	1 rows
+rank3-Z14	rank3-Z14	lattice:176	affine_integer	3	1	1 rows, at most 3 active columns
+rank3-Z14	rank3-Z14	lattice:48	bezout	3	1	
+rank3-Z14	rank3-Z14	lattice:48 -> lattice:22-29	egcd	0	3	divmod loops per invocation <=2h+3
+rank3-Z14	rank3-Z14	lattice:64	egcd	0	2	divmod loops per invocation <=2h+3
+rank3-Z14	rank3-Z14	lattice:179	project	1	2	
+rank3-Z14	rank3-Z14	lattice:179	hkz	2	1	
+rank3-Z14	rank3-Z14	lattice:170	lll	2	1	
+rank3-Z14	rank3-Z14	lattice:124	LLL iterations	2	114174002975087677643547618097+22796931409921032597043937280*b	2*swap bound+r-1
+rank3-Z14	rank3-Z14	lattice:133-135	LLL swaps	2	57087001487543838821773809048+11398465704960516298521968640*b	
+rank3-Z14	rank3-Z14	lattice:125-129	LLL size reductions	2	114174002975087677643547618097+22796931409921032597043937280*b	
+rank3-Z14	rank3-Z14	lattice:122,129,135	gso	2	228348005950175355287095236195+45593862819842065194087874560*b	
+rank3-Z14	rank3-Z14	lattice:173	shortest_coeff	2	1	
+rank3-Z14	rank3-Z14	lattice:142	gso	2	1	
+rank3-Z14	rank3-Z14	lattice:147-165	SVP visit nodes	2	13	Q070 node cap plus root (conservative)
+rank3-Z14	rank3-Z14	lattice:174	bezout	2	1	
+rank3-Z14	rank3-Z14	lattice:174 -> lattice:22-29	egcd	0	2	divmod loops per invocation <=2h+3
+rank3-Z14	rank3-Z14	lattice:176	kernel	2	1	1 rows
+rank3-Z14	rank3-Z14	lattice:176	affine_integer	2	1	1 rows, at most 2 active columns
+rank3-Z14	rank3-Z14	lattice:48	bezout	2	1	
+rank3-Z14	rank3-Z14	lattice:48 -> lattice:22-29	egcd	0	2	divmod loops per invocation <=2h+3
+rank3-Z14	rank3-Z14	lattice:64	egcd	0	1	divmod loops per invocation <=2h+3
+rank3-Z14	rank3-Z14	lattice:179	project	1	1	
+rank3-Z14	rank3-Z14	lattice:179	hkz	1	1	
+rank3-Z14	rank3-Z14	lattice:170	lll	1	1	
+rank3-Z14	rank3-Z14	selector:167	centred	1	1	
+rank3-Z14	rank3-Z14	selector:59	affine_integer	5	1	1 rows, at most 5 active columns
+rank3-Z14	rank3-Z14	lattice:48	bezout	5	1	
+rank3-Z14	rank3-Z14	lattice:48 -> lattice:22-29	egcd	0	5	divmod loops per invocation <=2h+3
+rank3-Z14	rank3-Z14	lattice:64	egcd	0	4	divmod loops per invocation <=2h+3
+rank3-Z14	rank3-Z14	selector:167	dual	3	1	
+rank3-Z14	rank3-Z14	selector:167	time_at	3	1	1 normals
+rank3-Z14	rank3-Z14	selector:64	gso	2	1	
+rank3-Z14	rank3-Z14	selector:65	project	2	1	
+rank3-Z14	rank3-Z14	selector:66	nearest	3	1	
+rank3-Z14	rank3-Z14	lattice:209	gso	3	1	
+rank3-Z14	rank3-Z14	selector:67	lift_projection	5	1	
+rank3-Z14	scale-and-check	selector:29-35,195	closed_integer_check	5	1	
+rank3-Z14	loader-check	loader:334-340,373-377	closed_integer_check	5	1	
+rank3-Z14	CL6-postcheck	chain6_v8:141-145,251,554	closed_integer_check	5	2	
+rank3-Z14	CL6-postcheck	supplemental/q162/m2_first.py:197-198; chain6_v8:251,541 or 554	closed_integer_check	5	2	
+middle-babai	select-prefix	selector:182-193	select	5	1	
+middle-babai	geometry-common	selector:193	geometric	5	1	
+middle-babai	geometry-common	selector:154	kernel	5	1	1 rows
+middle-babai	geometry-common	selector:154	affine_integer	5	1	1 rows, at most 5 active columns
+middle-babai	geometry-common	lattice:48	bezout	5	1	
+middle-babai	geometry-common	lattice:48 -> lattice:22-29	egcd	0	5	divmod loops per invocation <=2h+3
+middle-babai	geometry-common	lattice:64	egcd	0	4	divmod loops per invocation <=2h+3
+middle-babai	geometry-common	selector:155	bezout	5	1	
+middle-babai	geometry-common	selector:155 -> lattice:22-29	egcd	0	5	divmod loops per invocation <=2h+3
+middle-babai	geometry-common	selector:156	hkz	4	1	
+middle-babai	geometry-common	lattice:170	lll	4	1	
+middle-babai	geometry-common	lattice:124	LLL iterations	4	967971+193536*b	2*swap bound+r-1
+middle-babai	geometry-common	lattice:133-135	LLL swaps	4	483984+96768*b	
+middle-babai	geometry-common	lattice:125-129	LLL size reductions	4	2903913+580608*b	
+middle-babai	geometry-common	lattice:122,129,135	gso	4	3871885+774144*b	
+middle-babai	geometry-common	lattice:173	shortest_coeff	4	1	
+middle-babai	geometry-common	lattice:142	gso	4	1	
+middle-babai	geometry-common	lattice:147-165	SVP visit nodes	4	397	Q070 node cap plus root (conservative)
+middle-babai	geometry-common	lattice:174	bezout	4	1	
+middle-babai	geometry-common	lattice:174 -> lattice:22-29	egcd	0	4	divmod loops per invocation <=2h+3
+middle-babai	geometry-common	lattice:176	kernel	4	1	1 rows
+middle-babai	geometry-common	lattice:176	affine_integer	4	1	1 rows, at most 4 active columns
+middle-babai	geometry-common	lattice:48	bezout	4	1	
+middle-babai	geometry-common	lattice:48 -> lattice:22-29	egcd	0	4	divmod loops per invocation <=2h+3
+middle-babai	geometry-common	lattice:64	egcd	0	3	divmod loops per invocation <=2h+3
+middle-babai	geometry-common	lattice:179	project	1	3	
+middle-babai	geometry-common	lattice:179	hkz	3	1	
+middle-babai	geometry-common	lattice:170	lll	3	1	
+middle-babai	geometry-common	lattice:124	LLL iterations	3	36989095777278745932122258+7395225912173866594074624*b	2*swap bound+r-1
+middle-babai	geometry-common	lattice:133-135	LLL swaps	3	18494547888639372966061128+3697612956086933297037312*b	
+middle-babai	geometry-common	lattice:125-129	LLL size reductions	3	73978191554557491864244516+14790451824347733188149248*b	
+middle-babai	geometry-common	lattice:122,129,135	gso	3	110967287331836237796366775+22185677736521599782223872*b	
+middle-babai	geometry-common	lattice:173	shortest_coeff	3	1	
+middle-babai	geometry-common	lattice:142	gso	3	1	
+middle-babai	geometry-common	lattice:147-165	SVP visit nodes	3	66	Q070 node cap plus root (conservative)
+middle-babai	geometry-common	lattice:174	bezout	3	1	
+middle-babai	geometry-common	lattice:174 -> lattice:22-29	egcd	0	3	divmod loops per invocation <=2h+3
+middle-babai	geometry-common	lattice:176	kernel	3	1	1 rows
+middle-babai	geometry-common	lattice:176	affine_integer	3	1	1 rows, at most 3 active columns
+middle-babai	geometry-common	lattice:48	bezout	3	1	
+middle-babai	geometry-common	lattice:48 -> lattice:22-29	egcd	0	3	divmod loops per invocation <=2h+3
+middle-babai	geometry-common	lattice:64	egcd	0	2	divmod loops per invocation <=2h+3
+middle-babai	geometry-common	lattice:179	project	1	2	
+middle-babai	geometry-common	lattice:179	hkz	2	1	
+middle-babai	geometry-common	lattice:170	lll	2	1	
+middle-babai	geometry-common	lattice:124	LLL iterations	2	4057779807421809856375536148619419323697+811271477368061424029965110246616596480*b	2*swap bound+r-1
+middle-babai	geometry-common	lattice:133-135	LLL swaps	2	2028889903710904928187768074309709661848+405635738684030712014982555123308298240*b	
+middle-babai	geometry-common	lattice:125-129	LLL size reductions	2	4057779807421809856375536148619419323697+811271477368061424029965110246616596480*b	
+middle-babai	geometry-common	lattice:122,129,135	gso	2	8115559614843619712751072297238838647395+1622542954736122848059930220493233192960*b	
+middle-babai	geometry-common	lattice:173	shortest_coeff	2	1	
+middle-babai	geometry-common	lattice:142	gso	2	1	
+middle-babai	geometry-common	lattice:147-165	SVP visit nodes	2	13	Q070 node cap plus root (conservative)
+middle-babai	geometry-common	lattice:174	bezout	2	1	
+middle-babai	geometry-common	lattice:174 -> lattice:22-29	egcd	0	2	divmod loops per invocation <=2h+3
+middle-babai	geometry-common	lattice:176	kernel	2	1	1 rows
+middle-babai	geometry-common	lattice:176	affine_integer	2	1	1 rows, at most 2 active columns
+middle-babai	geometry-common	lattice:48	bezout	2	1	
+middle-babai	geometry-common	lattice:48 -> lattice:22-29	egcd	0	2	divmod loops per invocation <=2h+3
+middle-babai	geometry-common	lattice:64	egcd	0	1	divmod loops per invocation <=2h+3
+middle-babai	geometry-common	lattice:179	project	1	1	
+middle-babai	geometry-common	lattice:179	hkz	1	1	
+middle-babai	geometry-common	lattice:170	lll	1	1	
+middle-babai	middle	selector:168	affine_integer	5	1	1 rows, at most 5 active columns
+middle-babai	middle	lattice:48	bezout	5	1	
+middle-babai	middle	lattice:48 -> lattice:22-29	egcd	0	5	divmod loops per invocation <=2h+3
+middle-babai	middle	lattice:64	egcd	0	4	divmod loops per invocation <=2h+3
+middle-babai	middle	selector:170	image_basis	4	1	1 normals; 3 output rank
+middle-babai	middle	lattice:97	gso	1	1	
+middle-babai	middle	lattice:98	project	1	4	
+middle-babai	middle	selector:171	lll	3	1	
+middle-babai	middle	lattice:124	LLL iterations	3	1040764489880978+207807697649664*b	2*swap bound+r-1
+middle-babai	middle	lattice:133-135	LLL swaps	3	520382244940488+103903848824832*b	
+middle-babai	middle	lattice:125-129	LLL size reductions	3	2081528979761956+415615395299328*b	
+middle-babai	middle	lattice:122,129,135	gso	3	3122293469642935+623423092948992*b	
+middle-babai	middle	selector:172	dual	3	1	
+middle-babai	middle	selector:173	gso	3	1	
+middle-babai	middle	selector:175	time_at	3	1	1 normals
+middle-babai	middle	selector:64	gso	2	1	
+middle-babai	middle	selector:65	project	2	1	
+middle-babai	middle	selector:66	nearest	3	1	
+middle-babai	middle	lattice:209	gso	3	1	
+middle-babai	middle	selector:67	lift_projection	5	1	
+middle-babai	scale-and-check	selector:29-35,195	closed_integer_check	5	1	
+middle-babai	loader-check	loader:334-340,373-377	closed_integer_check	5	1	
+middle-babai	CL6-postcheck	chain6_v8:141-145,251,554	closed_integer_check	5	2	
+middle-babai	CL6-postcheck	supplemental/q162/m2_first.py:197-198; chain6_v8:251,541 or 554	closed_integer_check	5	2	
+rank3	select-prefix	selector:182-193	select	5	1	
+rank3	geometry-common	selector:193	geometric	5	1	
+rank3	geometry-common	selector:154	kernel	5	1	1 rows
+rank3	geometry-common	selector:154	affine_integer	5	1	1 rows, at most 5 active columns
+rank3	geometry-common	lattice:48	bezout	5	1	
+rank3	geometry-common	lattice:48 -> lattice:22-29	egcd	0	5	divmod loops per invocation <=2h+3
+rank3	geometry-common	lattice:64	egcd	0	4	divmod loops per invocation <=2h+3
+rank3	geometry-common	selector:155	bezout	5	1	
+rank3	geometry-common	selector:155 -> lattice:22-29	egcd	0	5	divmod loops per invocation <=2h+3
+rank3	geometry-common	selector:156	hkz	4	1	
+rank3	geometry-common	lattice:170	lll	4	1	
+rank3	geometry-common	lattice:124	LLL iterations	4	967971+193536*b	2*swap bound+r-1
+rank3	geometry-common	lattice:133-135	LLL swaps	4	483984+96768*b	
+rank3	geometry-common	lattice:125-129	LLL size reductions	4	2903913+580608*b	
+rank3	geometry-common	lattice:122,129,135	gso	4	3871885+774144*b	
+rank3	geometry-common	lattice:173	shortest_coeff	4	1	
+rank3	geometry-common	lattice:142	gso	4	1	
+rank3	geometry-common	lattice:147-165	SVP visit nodes	4	397	Q070 node cap plus root (conservative)
+rank3	geometry-common	lattice:174	bezout	4	1	
+rank3	geometry-common	lattice:174 -> lattice:22-29	egcd	0	4	divmod loops per invocation <=2h+3
+rank3	geometry-common	lattice:176	kernel	4	1	1 rows
+rank3	geometry-common	lattice:176	affine_integer	4	1	1 rows, at most 4 active columns
+rank3	geometry-common	lattice:48	bezout	4	1	
+rank3	geometry-common	lattice:48 -> lattice:22-29	egcd	0	4	divmod loops per invocation <=2h+3
+rank3	geometry-common	lattice:64	egcd	0	3	divmod loops per invocation <=2h+3
+rank3	geometry-common	lattice:179	project	1	3	
+rank3	geometry-common	lattice:179	hkz	3	1	
+rank3	geometry-common	lattice:170	lll	3	1	
+rank3	geometry-common	lattice:124	LLL iterations	3	36989095777278745932122258+7395225912173866594074624*b	2*swap bound+r-1
+rank3	geometry-common	lattice:133-135	LLL swaps	3	18494547888639372966061128+3697612956086933297037312*b	
+rank3	geometry-common	lattice:125-129	LLL size reductions	3	73978191554557491864244516+14790451824347733188149248*b	
+rank3	geometry-common	lattice:122,129,135	gso	3	110967287331836237796366775+22185677736521599782223872*b	
+rank3	geometry-common	lattice:173	shortest_coeff	3	1	
+rank3	geometry-common	lattice:142	gso	3	1	
+rank3	geometry-common	lattice:147-165	SVP visit nodes	3	66	Q070 node cap plus root (conservative)
+rank3	geometry-common	lattice:174	bezout	3	1	
+rank3	geometry-common	lattice:174 -> lattice:22-29	egcd	0	3	divmod loops per invocation <=2h+3
+rank3	geometry-common	lattice:176	kernel	3	1	1 rows
+rank3	geometry-common	lattice:176	affine_integer	3	1	1 rows, at most 3 active columns
+rank3	geometry-common	lattice:48	bezout	3	1	
+rank3	geometry-common	lattice:48 -> lattice:22-29	egcd	0	3	divmod loops per invocation <=2h+3
+rank3	geometry-common	lattice:64	egcd	0	2	divmod loops per invocation <=2h+3
+rank3	geometry-common	lattice:179	project	1	2	
+rank3	geometry-common	lattice:179	hkz	2	1	
+rank3	geometry-common	lattice:170	lll	2	1	
+rank3	geometry-common	lattice:124	LLL iterations	2	4057779807421809856375536148619419323697+811271477368061424029965110246616596480*b	2*swap bound+r-1
+rank3	geometry-common	lattice:133-135	LLL swaps	2	2028889903710904928187768074309709661848+405635738684030712014982555123308298240*b	
+rank3	geometry-common	lattice:125-129	LLL size reductions	2	4057779807421809856375536148619419323697+811271477368061424029965110246616596480*b	
+rank3	geometry-common	lattice:122,129,135	gso	2	8115559614843619712751072297238838647395+1622542954736122848059930220493233192960*b	
+rank3	geometry-common	lattice:173	shortest_coeff	2	1	
+rank3	geometry-common	lattice:142	gso	2	1	
+rank3	geometry-common	lattice:147-165	SVP visit nodes	2	13	Q070 node cap plus root (conservative)
+rank3	geometry-common	lattice:174	bezout	2	1	
+rank3	geometry-common	lattice:174 -> lattice:22-29	egcd	0	2	divmod loops per invocation <=2h+3
+rank3	geometry-common	lattice:176	kernel	2	1	1 rows
+rank3	geometry-common	lattice:176	affine_integer	2	1	1 rows, at most 2 active columns
+rank3	geometry-common	lattice:48	bezout	2	1	
+rank3	geometry-common	lattice:48 -> lattice:22-29	egcd	0	2	divmod loops per invocation <=2h+3
+rank3	geometry-common	lattice:64	egcd	0	1	divmod loops per invocation <=2h+3
+rank3	geometry-common	lattice:179	project	1	1	
+rank3	geometry-common	lattice:179	hkz	1	1	
+rank3	geometry-common	lattice:170	lll	1	1	
+rank3	low-common	selector:162	low_relation	4	1	
+rank3	low-common	selector:123	first_center	5	1	
+rank3	low-common	selector:73 or 75	centred	1	1	
+rank3	low-common	selector:59	affine_integer	5	1	1 rows, at most 5 active columns
+rank3	low-common	lattice:48	bezout	5	1	
+rank3	low-common	lattice:48 -> lattice:22-29	egcd	0	5	divmod loops per invocation <=2h+3
+rank3	low-common	lattice:64	egcd	0	4	divmod loops per invocation <=2h+3
+rank3	low-common	selector:124	image_basis	4	1	1 normals; 3 output rank
+rank3	low-common	lattice:97	gso	1	1	
+rank3	low-common	lattice:98	project	1	4	
+rank3	low-common	selector:125	hkz	3	1	
+rank3	low-common	lattice:170	lll	3	1	
+rank3	low-common	lattice:124	LLL iterations	3	1040764489880978+207807697649664*b	2*swap bound+r-1
+rank3	low-common	lattice:133-135	LLL swaps	3	520382244940488+103903848824832*b	
+rank3	low-common	lattice:125-129	LLL size reductions	3	2081528979761956+415615395299328*b	
+rank3	low-common	lattice:122,129,135	gso	3	3122293469642935+623423092948992*b	
+rank3	low-common	lattice:173	shortest_coeff	3	1	
+rank3	low-common	lattice:142	gso	3	1	
+rank3	low-common	lattice:147-165	SVP visit nodes	3	66	Q070 node cap plus root (conservative)
+rank3	low-common	lattice:174	bezout	3	1	
+rank3	low-common	lattice:174 -> lattice:22-29	egcd	0	3	divmod loops per invocation <=2h+3
+rank3	low-common	lattice:176	kernel	3	1	1 rows
+rank3	low-common	lattice:176	affine_integer	3	1	1 rows, at most 3 active columns
+rank3	low-common	lattice:48	bezout	3	1	
+rank3	low-common	lattice:48 -> lattice:22-29	egcd	0	3	divmod loops per invocation <=2h+3
+rank3	low-common	lattice:64	egcd	0	2	divmod loops per invocation <=2h+3
+rank3	low-common	lattice:179	project	1	2	
+rank3	low-common	lattice:179	hkz	2	1	
+rank3	low-common	lattice:170	lll	2	1	
+rank3	low-common	lattice:124	LLL iterations	2	114174002975087677643547618097+22796931409921032597043937280*b	2*swap bound+r-1
+rank3	low-common	lattice:133-135	LLL swaps	2	57087001487543838821773809048+11398465704960516298521968640*b	
+rank3	low-common	lattice:125-129	LLL size reductions	2	114174002975087677643547618097+22796931409921032597043937280*b	
+rank3	low-common	lattice:122,129,135	gso	2	228348005950175355287095236195+45593862819842065194087874560*b	
+rank3	low-common	lattice:173	shortest_coeff	2	1	
+rank3	low-common	lattice:142	gso	2	1	
+rank3	low-common	lattice:147-165	SVP visit nodes	2	13	Q070 node cap plus root (conservative)
+rank3	low-common	lattice:174	bezout	2	1	
+rank3	low-common	lattice:174 -> lattice:22-29	egcd	0	2	divmod loops per invocation <=2h+3
+rank3	low-common	lattice:176	kernel	2	1	1 rows
+rank3	low-common	lattice:176	affine_integer	2	1	1 rows, at most 2 active columns
+rank3	low-common	lattice:48	bezout	2	1	
+rank3	low-common	lattice:48 -> lattice:22-29	egcd	0	2	divmod loops per invocation <=2h+3
+rank3	low-common	lattice:64	egcd	0	1	divmod loops per invocation <=2h+3
+rank3	low-common	lattice:179	project	1	1	
+rank3	low-common	lattice:179	hkz	1	1	
+rank3	low-common	lattice:170	lll	1	1	
+rank3	rank3	selector:128	dual	3	1	
+rank3	rank3	selector:128	time_at	3	1	1 normals
+rank3	rank3	selector:64	gso	2	1	
+rank3	rank3	selector:65	project	2	1	
+rank3	rank3	selector:66	nearest	3	1	
+rank3	rank3	lattice:209	gso	3	1	
+rank3	rank3	selector:67	lift_projection	5	1	
+rank3	scale-and-check	selector:29-35,195	closed_integer_check	5	1	
+rank3	loader-check	loader:334-340,373-377	closed_integer_check	5	1	
+rank3	CL6-postcheck	chain6_v8:141-145,251,554	closed_integer_check	5	2	
+rank3	CL6-postcheck	supplemental/q162/m2_first.py:197-198; chain6_v8:251,541 or 554	closed_integer_check	5	2	
+rank2	select-prefix	selector:182-193	select	5	1	
+rank2	geometry-common	selector:193	geometric	5	1	
+rank2	geometry-common	selector:154	kernel	5	1	1 rows
+rank2	geometry-common	selector:154	affine_integer	5	1	1 rows, at most 5 active columns
+rank2	geometry-common	lattice:48	bezout	5	1	
+rank2	geometry-common	lattice:48 -> lattice:22-29	egcd	0	5	divmod loops per invocation <=2h+3
+rank2	geometry-common	lattice:64	egcd	0	4	divmod loops per invocation <=2h+3
+rank2	geometry-common	selector:155	bezout	5	1	
+rank2	geometry-common	selector:155 -> lattice:22-29	egcd	0	5	divmod loops per invocation <=2h+3
+rank2	geometry-common	selector:156	hkz	4	1	
+rank2	geometry-common	lattice:170	lll	4	1	
+rank2	geometry-common	lattice:124	LLL iterations	4	967971+193536*b	2*swap bound+r-1
+rank2	geometry-common	lattice:133-135	LLL swaps	4	483984+96768*b	
+rank2	geometry-common	lattice:125-129	LLL size reductions	4	2903913+580608*b	
+rank2	geometry-common	lattice:122,129,135	gso	4	3871885+774144*b	
+rank2	geometry-common	lattice:173	shortest_coeff	4	1	
+rank2	geometry-common	lattice:142	gso	4	1	
+rank2	geometry-common	lattice:147-165	SVP visit nodes	4	397	Q070 node cap plus root (conservative)
+rank2	geometry-common	lattice:174	bezout	4	1	
+rank2	geometry-common	lattice:174 -> lattice:22-29	egcd	0	4	divmod loops per invocation <=2h+3
+rank2	geometry-common	lattice:176	kernel	4	1	1 rows
+rank2	geometry-common	lattice:176	affine_integer	4	1	1 rows, at most 4 active columns
+rank2	geometry-common	lattice:48	bezout	4	1	
+rank2	geometry-common	lattice:48 -> lattice:22-29	egcd	0	4	divmod loops per invocation <=2h+3
+rank2	geometry-common	lattice:64	egcd	0	3	divmod loops per invocation <=2h+3
+rank2	geometry-common	lattice:179	project	1	3	
+rank2	geometry-common	lattice:179	hkz	3	1	
+rank2	geometry-common	lattice:170	lll	3	1	
+rank2	geometry-common	lattice:124	LLL iterations	3	36989095777278745932122258+7395225912173866594074624*b	2*swap bound+r-1
+rank2	geometry-common	lattice:133-135	LLL swaps	3	18494547888639372966061128+3697612956086933297037312*b	
+rank2	geometry-common	lattice:125-129	LLL size reductions	3	73978191554557491864244516+14790451824347733188149248*b	
+rank2	geometry-common	lattice:122,129,135	gso	3	110967287331836237796366775+22185677736521599782223872*b	
+rank2	geometry-common	lattice:173	shortest_coeff	3	1	
+rank2	geometry-common	lattice:142	gso	3	1	
+rank2	geometry-common	lattice:147-165	SVP visit nodes	3	66	Q070 node cap plus root (conservative)
+rank2	geometry-common	lattice:174	bezout	3	1	
+rank2	geometry-common	lattice:174 -> lattice:22-29	egcd	0	3	divmod loops per invocation <=2h+3
+rank2	geometry-common	lattice:176	kernel	3	1	1 rows
+rank2	geometry-common	lattice:176	affine_integer	3	1	1 rows, at most 3 active columns
+rank2	geometry-common	lattice:48	bezout	3	1	
+rank2	geometry-common	lattice:48 -> lattice:22-29	egcd	0	3	divmod loops per invocation <=2h+3
+rank2	geometry-common	lattice:64	egcd	0	2	divmod loops per invocation <=2h+3
+rank2	geometry-common	lattice:179	project	1	2	
+rank2	geometry-common	lattice:179	hkz	2	1	
+rank2	geometry-common	lattice:170	lll	2	1	
+rank2	geometry-common	lattice:124	LLL iterations	2	4057779807421809856375536148619419323697+811271477368061424029965110246616596480*b	2*swap bound+r-1
+rank2	geometry-common	lattice:133-135	LLL swaps	2	2028889903710904928187768074309709661848+405635738684030712014982555123308298240*b	
+rank2	geometry-common	lattice:125-129	LLL size reductions	2	4057779807421809856375536148619419323697+811271477368061424029965110246616596480*b	
+rank2	geometry-common	lattice:122,129,135	gso	2	8115559614843619712751072297238838647395+1622542954736122848059930220493233192960*b	
+rank2	geometry-common	lattice:173	shortest_coeff	2	1	
+rank2	geometry-common	lattice:142	gso	2	1	
+rank2	geometry-common	lattice:147-165	SVP visit nodes	2	13	Q070 node cap plus root (conservative)
+rank2	geometry-common	lattice:174	bezout	2	1	
+rank2	geometry-common	lattice:174 -> lattice:22-29	egcd	0	2	divmod loops per invocation <=2h+3
+rank2	geometry-common	lattice:176	kernel	2	1	1 rows
+rank2	geometry-common	lattice:176	affine_integer	2	1	1 rows, at most 2 active columns
+rank2	geometry-common	lattice:48	bezout	2	1	
+rank2	geometry-common	lattice:48 -> lattice:22-29	egcd	0	2	divmod loops per invocation <=2h+3
+rank2	geometry-common	lattice:64	egcd	0	1	divmod loops per invocation <=2h+3
+rank2	geometry-common	lattice:179	project	1	1	
+rank2	geometry-common	lattice:179	hkz	1	1	
+rank2	geometry-common	lattice:170	lll	1	1	
+rank2	low-common	selector:162	low_relation	4	1	
+rank2	low-common	selector:123	first_center	5	1	
+rank2	low-common	selector:73 or 75	centred	1	1	
+rank2	low-common	selector:59	affine_integer	5	1	1 rows, at most 5 active columns
+rank2	low-common	lattice:48	bezout	5	1	
+rank2	low-common	lattice:48 -> lattice:22-29	egcd	0	5	divmod loops per invocation <=2h+3
+rank2	low-common	lattice:64	egcd	0	4	divmod loops per invocation <=2h+3
+rank2	low-common	selector:124	image_basis	4	1	1 normals; 3 output rank
+rank2	low-common	lattice:97	gso	1	1	
+rank2	low-common	lattice:98	project	1	4	
+rank2	low-common	selector:125	hkz	3	1	
+rank2	low-common	lattice:170	lll	3	1	
+rank2	low-common	lattice:124	LLL iterations	3	1040764489880978+207807697649664*b	2*swap bound+r-1
+rank2	low-common	lattice:133-135	LLL swaps	3	520382244940488+103903848824832*b	
+rank2	low-common	lattice:125-129	LLL size reductions	3	2081528979761956+415615395299328*b	
+rank2	low-common	lattice:122,129,135	gso	3	3122293469642935+623423092948992*b	
+rank2	low-common	lattice:173	shortest_coeff	3	1	
+rank2	low-common	lattice:142	gso	3	1	
+rank2	low-common	lattice:147-165	SVP visit nodes	3	66	Q070 node cap plus root (conservative)
+rank2	low-common	lattice:174	bezout	3	1	
+rank2	low-common	lattice:174 -> lattice:22-29	egcd	0	3	divmod loops per invocation <=2h+3
+rank2	low-common	lattice:176	kernel	3	1	1 rows
+rank2	low-common	lattice:176	affine_integer	3	1	1 rows, at most 3 active columns
+rank2	low-common	lattice:48	bezout	3	1	
+rank2	low-common	lattice:48 -> lattice:22-29	egcd	0	3	divmod loops per invocation <=2h+3
+rank2	low-common	lattice:64	egcd	0	2	divmod loops per invocation <=2h+3
+rank2	low-common	lattice:179	project	1	2	
+rank2	low-common	lattice:179	hkz	2	1	
+rank2	low-common	lattice:170	lll	2	1	
+rank2	low-common	lattice:124	LLL iterations	2	114174002975087677643547618097+22796931409921032597043937280*b	2*swap bound+r-1
+rank2	low-common	lattice:133-135	LLL swaps	2	57087001487543838821773809048+11398465704960516298521968640*b	
+rank2	low-common	lattice:125-129	LLL size reductions	2	114174002975087677643547618097+22796931409921032597043937280*b	
+rank2	low-common	lattice:122,129,135	gso	2	228348005950175355287095236195+45593862819842065194087874560*b	
+rank2	low-common	lattice:173	shortest_coeff	2	1	
+rank2	low-common	lattice:142	gso	2	1	
+rank2	low-common	lattice:147-165	SVP visit nodes	2	13	Q070 node cap plus root (conservative)
+rank2	low-common	lattice:174	bezout	2	1	
+rank2	low-common	lattice:174 -> lattice:22-29	egcd	0	2	divmod loops per invocation <=2h+3
+rank2	low-common	lattice:176	kernel	2	1	1 rows
+rank2	low-common	lattice:176	affine_integer	2	1	1 rows, at most 2 active columns
+rank2	low-common	lattice:48	bezout	2	1	
+rank2	low-common	lattice:48 -> lattice:22-29	egcd	0	2	divmod loops per invocation <=2h+3
+rank2	low-common	lattice:64	egcd	0	1	divmod loops per invocation <=2h+3
+rank2	low-common	lattice:179	project	1	1	
+rank2	low-common	lattice:179	hkz	1	1	
+rank2	low-common	lattice:170	lll	1	1	
+rank2	low-G1	selector:133	kernel	5	1	2 rows
+rank2	low-G1	selector:133	affine_integer	5	1	2 rows, at most 5 active columns
+rank2	low-G1	lattice:48	bezout	5	1	
+rank2	low-G1	lattice:48 -> lattice:22-29	egcd	0	5	divmod loops per invocation <=2h+3
+rank2	low-G1	lattice:64	egcd	0	4	divmod loops per invocation <=2h+3
+rank2	low-G1	lattice:48	bezout	4	1	
+rank2	low-G1	lattice:48 -> lattice:22-29	egcd	0	4	divmod loops per invocation <=2h+3
+rank2	low-G1	lattice:64	egcd	0	3	divmod loops per invocation <=2h+3
+rank2	low-G1	selector:134	lll	3	1	
+rank2	low-G1	lattice:124	LLL iterations	3	47333522	2*swap bound+r-1
+rank2	low-G1	lattice:133-135	LLL swaps	3	23666760	
+rank2	low-G1	lattice:125-129	LLL size reductions	3	94667044	
+rank2	low-G1	lattice:122,129,135	gso	3	142000567	
+rank2	low-G1	selector:135	centre_grid	3	1	
+rank2	low-G1	selector:92	grid candidates	3	6083	selector:135
+rank2	low-G1	selector:94	grid column visits	3	30415	selector:135
+rank2	low-G1	selector:100	grid improving candidates	3	36	selector:135 strict integer min_residue increase
+rank2	low-G1	selector:138	image_basis	4	1	2 normals; 2 output rank
+rank2	low-G1	lattice:97	gso	2	1	
+rank2	low-G1	lattice:98	project	2	4	
+rank2	low-G1	selector:139	hkz	2	1	
+rank2	low-G1	lattice:170	lll	2	1	
+rank2	low-G1	lattice:124	LLL iterations	2	1953872598469480705+390124317720969216*b	2*swap bound+r-1
+rank2	low-G1	lattice:133-135	LLL swaps	2	976936299234740352+195062158860484608*b	
+rank2	low-G1	lattice:125-129	LLL size reductions	2	1953872598469480705+390124317720969216*b	
+rank2	low-G1	lattice:122,129,135	gso	2	3907745196938961411+780248635441938432*b	
+rank2	low-G1	lattice:173	shortest_coeff	2	1	
+rank2	low-G1	lattice:142	gso	2	1	
+rank2	low-G1	lattice:147-165	SVP visit nodes	2	13	Q070 node cap plus root (conservative)
+rank2	low-G1	lattice:174	bezout	2	1	
+rank2	low-G1	lattice:174 -> lattice:22-29	egcd	0	2	divmod loops per invocation <=2h+3
+rank2	low-G1	lattice:176	kernel	2	1	1 rows
+rank2	low-G1	lattice:176	affine_integer	2	1	1 rows, at most 2 active columns
+rank2	low-G1	lattice:48	bezout	2	1	
+rank2	low-G1	lattice:48 -> lattice:22-29	egcd	0	2	divmod loops per invocation <=2h+3
+rank2	low-G1	lattice:64	egcd	0	1	divmod loops per invocation <=2h+3
+rank2	low-G1	lattice:179	project	1	1	
+rank2	low-G1	lattice:179	hkz	1	1	
+rank2	low-G1	lattice:170	lll	1	1	
+rank2	rank2	selector:141	dual	2	1	
+rank2	rank2	selector:141	time_at	2	1	2 normals
+rank2	rank2	selector:64	gso	3	1	
+rank2	rank2	selector:65	project	3	1	
+rank2	rank2	selector:66	nearest	2	1	
+rank2	rank2	lattice:209	gso	2	1	
+rank2	rank2	selector:67	lift_projection	5	1	
+rank2	scale-and-check	selector:29-35,195	closed_integer_check	5	1	
+rank2	loader-check	loader:334-340,373-377	closed_integer_check	5	1	
+rank2	CL6-postcheck	chain6_v8:141-145,251,554	closed_integer_check	5	2	
+rank2	CL6-postcheck	supplemental/q162/m2_first.py:197-198; chain6_v8:251,541 or 554	closed_integer_check	5	2	
+rank1	select-prefix	selector:182-193	select	5	1	
+rank1	geometry-common	selector:193	geometric	5	1	
+rank1	geometry-common	selector:154	kernel	5	1	1 rows
+rank1	geometry-common	selector:154	affine_integer	5	1	1 rows, at most 5 active columns
+rank1	geometry-common	lattice:48	bezout	5	1	
+rank1	geometry-common	lattice:48 -> lattice:22-29	egcd	0	5	divmod loops per invocation <=2h+3
+rank1	geometry-common	lattice:64	egcd	0	4	divmod loops per invocation <=2h+3
+rank1	geometry-common	selector:155	bezout	5	1	
+rank1	geometry-common	selector:155 -> lattice:22-29	egcd	0	5	divmod loops per invocation <=2h+3
+rank1	geometry-common	selector:156	hkz	4	1	
+rank1	geometry-common	lattice:170	lll	4	1	
+rank1	geometry-common	lattice:124	LLL iterations	4	967971+193536*b	2*swap bound+r-1
+rank1	geometry-common	lattice:133-135	LLL swaps	4	483984+96768*b	
+rank1	geometry-common	lattice:125-129	LLL size reductions	4	2903913+580608*b	
+rank1	geometry-common	lattice:122,129,135	gso	4	3871885+774144*b	
+rank1	geometry-common	lattice:173	shortest_coeff	4	1	
+rank1	geometry-common	lattice:142	gso	4	1	
+rank1	geometry-common	lattice:147-165	SVP visit nodes	4	397	Q070 node cap plus root (conservative)
+rank1	geometry-common	lattice:174	bezout	4	1	
+rank1	geometry-common	lattice:174 -> lattice:22-29	egcd	0	4	divmod loops per invocation <=2h+3
+rank1	geometry-common	lattice:176	kernel	4	1	1 rows
+rank1	geometry-common	lattice:176	affine_integer	4	1	1 rows, at most 4 active columns
+rank1	geometry-common	lattice:48	bezout	4	1	
+rank1	geometry-common	lattice:48 -> lattice:22-29	egcd	0	4	divmod loops per invocation <=2h+3
+rank1	geometry-common	lattice:64	egcd	0	3	divmod loops per invocation <=2h+3
+rank1	geometry-common	lattice:179	project	1	3	
+rank1	geometry-common	lattice:179	hkz	3	1	
+rank1	geometry-common	lattice:170	lll	3	1	
+rank1	geometry-common	lattice:124	LLL iterations	3	36989095777278745932122258+7395225912173866594074624*b	2*swap bound+r-1
+rank1	geometry-common	lattice:133-135	LLL swaps	3	18494547888639372966061128+3697612956086933297037312*b	
+rank1	geometry-common	lattice:125-129	LLL size reductions	3	73978191554557491864244516+14790451824347733188149248*b	
+rank1	geometry-common	lattice:122,129,135	gso	3	110967287331836237796366775+22185677736521599782223872*b	
+rank1	geometry-common	lattice:173	shortest_coeff	3	1	
+rank1	geometry-common	lattice:142	gso	3	1	
+rank1	geometry-common	lattice:147-165	SVP visit nodes	3	66	Q070 node cap plus root (conservative)
+rank1	geometry-common	lattice:174	bezout	3	1	
+rank1	geometry-common	lattice:174 -> lattice:22-29	egcd	0	3	divmod loops per invocation <=2h+3
+rank1	geometry-common	lattice:176	kernel	3	1	1 rows
+rank1	geometry-common	lattice:176	affine_integer	3	1	1 rows, at most 3 active columns
+rank1	geometry-common	lattice:48	bezout	3	1	
+rank1	geometry-common	lattice:48 -> lattice:22-29	egcd	0	3	divmod loops per invocation <=2h+3
+rank1	geometry-common	lattice:64	egcd	0	2	divmod loops per invocation <=2h+3
+rank1	geometry-common	lattice:179	project	1	2	
+rank1	geometry-common	lattice:179	hkz	2	1	
+rank1	geometry-common	lattice:170	lll	2	1	
+rank1	geometry-common	lattice:124	LLL iterations	2	4057779807421809856375536148619419323697+811271477368061424029965110246616596480*b	2*swap bound+r-1
+rank1	geometry-common	lattice:133-135	LLL swaps	2	2028889903710904928187768074309709661848+405635738684030712014982555123308298240*b	
+rank1	geometry-common	lattice:125-129	LLL size reductions	2	4057779807421809856375536148619419323697+811271477368061424029965110246616596480*b	
+rank1	geometry-common	lattice:122,129,135	gso	2	8115559614843619712751072297238838647395+1622542954736122848059930220493233192960*b	
+rank1	geometry-common	lattice:173	shortest_coeff	2	1	
+rank1	geometry-common	lattice:142	gso	2	1	
+rank1	geometry-common	lattice:147-165	SVP visit nodes	2	13	Q070 node cap plus root (conservative)
+rank1	geometry-common	lattice:174	bezout	2	1	
+rank1	geometry-common	lattice:174 -> lattice:22-29	egcd	0	2	divmod loops per invocation <=2h+3
+rank1	geometry-common	lattice:176	kernel	2	1	1 rows
+rank1	geometry-common	lattice:176	affine_integer	2	1	1 rows, at most 2 active columns
+rank1	geometry-common	lattice:48	bezout	2	1	
+rank1	geometry-common	lattice:48 -> lattice:22-29	egcd	0	2	divmod loops per invocation <=2h+3
+rank1	geometry-common	lattice:64	egcd	0	1	divmod loops per invocation <=2h+3
+rank1	geometry-common	lattice:179	project	1	1	
+rank1	geometry-common	lattice:179	hkz	1	1	
+rank1	geometry-common	lattice:170	lll	1	1	
+rank1	low-common	selector:162	low_relation	4	1	
+rank1	low-common	selector:123	first_center	5	1	
+rank1	low-common	selector:73 or 75	centred	1	1	
+rank1	low-common	selector:59	affine_integer	5	1	1 rows, at most 5 active columns
+rank1	low-common	lattice:48	bezout	5	1	
+rank1	low-common	lattice:48 -> lattice:22-29	egcd	0	5	divmod loops per invocation <=2h+3
+rank1	low-common	lattice:64	egcd	0	4	divmod loops per invocation <=2h+3
+rank1	low-common	selector:124	image_basis	4	1	1 normals; 3 output rank
+rank1	low-common	lattice:97	gso	1	1	
+rank1	low-common	lattice:98	project	1	4	
+rank1	low-common	selector:125	hkz	3	1	
+rank1	low-common	lattice:170	lll	3	1	
+rank1	low-common	lattice:124	LLL iterations	3	1040764489880978+207807697649664*b	2*swap bound+r-1
+rank1	low-common	lattice:133-135	LLL swaps	3	520382244940488+103903848824832*b	
+rank1	low-common	lattice:125-129	LLL size reductions	3	2081528979761956+415615395299328*b	
+rank1	low-common	lattice:122,129,135	gso	3	3122293469642935+623423092948992*b	
+rank1	low-common	lattice:173	shortest_coeff	3	1	
+rank1	low-common	lattice:142	gso	3	1	
+rank1	low-common	lattice:147-165	SVP visit nodes	3	66	Q070 node cap plus root (conservative)
+rank1	low-common	lattice:174	bezout	3	1	
+rank1	low-common	lattice:174 -> lattice:22-29	egcd	0	3	divmod loops per invocation <=2h+3
+rank1	low-common	lattice:176	kernel	3	1	1 rows
+rank1	low-common	lattice:176	affine_integer	3	1	1 rows, at most 3 active columns
+rank1	low-common	lattice:48	bezout	3	1	
+rank1	low-common	lattice:48 -> lattice:22-29	egcd	0	3	divmod loops per invocation <=2h+3
+rank1	low-common	lattice:64	egcd	0	2	divmod loops per invocation <=2h+3
+rank1	low-common	lattice:179	project	1	2	
+rank1	low-common	lattice:179	hkz	2	1	
+rank1	low-common	lattice:170	lll	2	1	
+rank1	low-common	lattice:124	LLL iterations	2	114174002975087677643547618097+22796931409921032597043937280*b	2*swap bound+r-1
+rank1	low-common	lattice:133-135	LLL swaps	2	57087001487543838821773809048+11398465704960516298521968640*b	
+rank1	low-common	lattice:125-129	LLL size reductions	2	114174002975087677643547618097+22796931409921032597043937280*b	
+rank1	low-common	lattice:122,129,135	gso	2	228348005950175355287095236195+45593862819842065194087874560*b	
+rank1	low-common	lattice:173	shortest_coeff	2	1	
+rank1	low-common	lattice:142	gso	2	1	
+rank1	low-common	lattice:147-165	SVP visit nodes	2	13	Q070 node cap plus root (conservative)
+rank1	low-common	lattice:174	bezout	2	1	
+rank1	low-common	lattice:174 -> lattice:22-29	egcd	0	2	divmod loops per invocation <=2h+3
+rank1	low-common	lattice:176	kernel	2	1	1 rows
+rank1	low-common	lattice:176	affine_integer	2	1	1 rows, at most 2 active columns
+rank1	low-common	lattice:48	bezout	2	1	
+rank1	low-common	lattice:48 -> lattice:22-29	egcd	0	2	divmod loops per invocation <=2h+3
+rank1	low-common	lattice:64	egcd	0	1	divmod loops per invocation <=2h+3
+rank1	low-common	lattice:179	project	1	1	
+rank1	low-common	lattice:179	hkz	1	1	
+rank1	low-common	lattice:170	lll	1	1	
+rank1	low-G1	selector:133	kernel	5	1	2 rows
+rank1	low-G1	selector:133	affine_integer	5	1	2 rows, at most 5 active columns
+rank1	low-G1	lattice:48	bezout	5	1	
+rank1	low-G1	lattice:48 -> lattice:22-29	egcd	0	5	divmod loops per invocation <=2h+3
+rank1	low-G1	lattice:64	egcd	0	4	divmod loops per invocation <=2h+3
+rank1	low-G1	lattice:48	bezout	4	1	
+rank1	low-G1	lattice:48 -> lattice:22-29	egcd	0	4	divmod loops per invocation <=2h+3
+rank1	low-G1	lattice:64	egcd	0	3	divmod loops per invocation <=2h+3
+rank1	low-G1	selector:134	lll	3	1	
+rank1	low-G1	lattice:124	LLL iterations	3	47333522	2*swap bound+r-1
+rank1	low-G1	lattice:133-135	LLL swaps	3	23666760	
+rank1	low-G1	lattice:125-129	LLL size reductions	3	94667044	
+rank1	low-G1	lattice:122,129,135	gso	3	142000567	
+rank1	low-G1	selector:135	centre_grid	3	1	
+rank1	low-G1	selector:92	grid candidates	3	6083	selector:135
+rank1	low-G1	selector:94	grid column visits	3	30415	selector:135
+rank1	low-G1	selector:100	grid improving candidates	3	36	selector:135 strict integer min_residue increase
+rank1	low-G1	selector:138	image_basis	4	1	2 normals; 2 output rank
+rank1	low-G1	lattice:97	gso	2	1	
+rank1	low-G1	lattice:98	project	2	4	
+rank1	low-G1	selector:139	hkz	2	1	
+rank1	low-G1	lattice:170	lll	2	1	
+rank1	low-G1	lattice:124	LLL iterations	2	1953872598469480705+390124317720969216*b	2*swap bound+r-1
+rank1	low-G1	lattice:133-135	LLL swaps	2	976936299234740352+195062158860484608*b	
+rank1	low-G1	lattice:125-129	LLL size reductions	2	1953872598469480705+390124317720969216*b	
+rank1	low-G1	lattice:122,129,135	gso	2	3907745196938961411+780248635441938432*b	
+rank1	low-G1	lattice:173	shortest_coeff	2	1	
+rank1	low-G1	lattice:142	gso	2	1	
+rank1	low-G1	lattice:147-165	SVP visit nodes	2	13	Q070 node cap plus root (conservative)
+rank1	low-G1	lattice:174	bezout	2	1	
+rank1	low-G1	lattice:174 -> lattice:22-29	egcd	0	2	divmod loops per invocation <=2h+3
+rank1	low-G1	lattice:176	kernel	2	1	1 rows
+rank1	low-G1	lattice:176	affine_integer	2	1	1 rows, at most 2 active columns
+rank1	low-G1	lattice:48	bezout	2	1	
+rank1	low-G1	lattice:48 -> lattice:22-29	egcd	0	2	divmod loops per invocation <=2h+3
+rank1	low-G1	lattice:64	egcd	0	1	divmod loops per invocation <=2h+3
+rank1	low-G1	lattice:179	project	1	1	
+rank1	low-G1	lattice:179	hkz	1	1	
+rank1	low-G1	lattice:170	lll	1	1	
+rank1	low-G2G3	selector:143	kernel	5	1	3 rows
+rank1	low-G2G3	selector:143	affine_integer	5	1	3 rows, at most 5 active columns
+rank1	low-G2G3	lattice:48	bezout	5	1	
+rank1	low-G2G3	lattice:48 -> lattice:22-29	egcd	0	5	divmod loops per invocation <=2h+3
+rank1	low-G2G3	lattice:64	egcd	0	4	divmod loops per invocation <=2h+3
+rank1	low-G2G3	lattice:48	bezout	4	1	
+rank1	low-G2G3	lattice:48 -> lattice:22-29	egcd	0	4	divmod loops per invocation <=2h+3
+rank1	low-G2G3	lattice:64	egcd	0	3	divmod loops per invocation <=2h+3
+rank1	low-G2G3	lattice:48	bezout	3	1	
+rank1	low-G2G3	lattice:48 -> lattice:22-29	egcd	0	3	divmod loops per invocation <=2h+3
+rank1	low-G2G3	lattice:64	egcd	0	2	divmod loops per invocation <=2h+3
+rank1	low-G2G3	selector:143	reduced_plane	2	1	
+rank1	low-G2G3	selector:116	lll	2	1	
+rank1	low-G2G3	lattice:124	LLL iterations	2	11826475993964434382212294453535867953+2361359631023487738273866879701352448*b	2*swap bound+r-1
+rank1	low-G2G3	lattice:133-135	LLL swaps	2	5913237996982217191106147226767933976+1180679815511743869136933439850676224*b	
+rank1	low-G2G3	lattice:125-129	LLL size reductions	2	11826475993964434382212294453535867953+2361359631023487738273866879701352448*b	
+rank1	low-G2G3	lattice:122,129,135	gso	2	23652951987928868764424588907071735907+4722719262046975476547733759402704896*b	
+rank1	low-G2G3	selector:144	centre_grid	2	1	
+rank1	low-G2G3	selector:92	grid candidates	2	649	selector:144
+rank1	low-G2G3	selector:94	grid column visits	2	3245	selector:144
+rank1	low-G2G3	selector:100	grid improving candidates	2	36	selector:144 strict integer min_residue increase
+rank1	low-G2G3	selector:146	centre_grid	2	1	
+rank1	low-G2G3	selector:92	grid candidates	2	4250	selector:146
+rank1	low-G2G3	selector:94	grid column visits	2	21250	selector:146
+rank1	low-G2G3	selector:100	grid improving candidates	2	108	selector:146 strict integer min_residue increase
+rank1	low-G2G3	selector:148	image_basis	4	1	3 normals; 1 output rank
+rank1	low-G2G3	lattice:97	gso	3	1	
+rank1	low-G2G3	lattice:98	project	3	4	
+rank1	low-G2G3	selector:149	dual	1	1	
+rank1	low-G2G3	selector:149	time_at	1	1	3 normals
+rank1	low-G2G3	selector:64	gso	4	1	
+rank1	low-G2G3	selector:65	project	4	1	
+rank1	low-G2G3	selector:66	nearest	1	1	
+rank1	low-G2G3	lattice:209	gso	1	1	
+rank1	low-G2G3	selector:67	lift_projection	5	1	
+rank1	scale-and-check	selector:29-35,195	closed_integer_check	5	1	
+rank1	loader-check	loader:334-340,373-377	closed_integer_check	5	1	
+rank1	CL6-postcheck	chain6_v8:141-145,251,554	closed_integer_check	5	2	
+rank1	CL6-postcheck	supplemental/q162/m2_first.py:197-198; chain6_v8:251,541 or 554	closed_integer_check	5	2	
+plane-middle-prefix	select-prefix	selector:182-193	select	5	1	
+plane-middle-prefix	geometry-common	selector:193	geometric	5	1	
+plane-middle-prefix	geometry-common	selector:154	kernel	5	1	1 rows
+plane-middle-prefix	geometry-common	selector:154	affine_integer	5	1	1 rows, at most 5 active columns
+plane-middle-prefix	geometry-common	lattice:48	bezout	5	1	
+plane-middle-prefix	geometry-common	lattice:48 -> lattice:22-29	egcd	0	5	divmod loops per invocation <=2h+3
+plane-middle-prefix	geometry-common	lattice:64	egcd	0	4	divmod loops per invocation <=2h+3
+plane-middle-prefix	geometry-common	selector:155	bezout	5	1	
+plane-middle-prefix	geometry-common	selector:155 -> lattice:22-29	egcd	0	5	divmod loops per invocation <=2h+3
+plane-middle-prefix	geometry-common	selector:156	hkz	4	1	
+plane-middle-prefix	geometry-common	lattice:170	lll	4	1	
+plane-middle-prefix	geometry-common	lattice:124	LLL iterations	4	967971+193536*b	2*swap bound+r-1
+plane-middle-prefix	geometry-common	lattice:133-135	LLL swaps	4	483984+96768*b	
+plane-middle-prefix	geometry-common	lattice:125-129	LLL size reductions	4	2903913+580608*b	
+plane-middle-prefix	geometry-common	lattice:122,129,135	gso	4	3871885+774144*b	
+plane-middle-prefix	geometry-common	lattice:173	shortest_coeff	4	1	
+plane-middle-prefix	geometry-common	lattice:142	gso	4	1	
+plane-middle-prefix	geometry-common	lattice:147-165	SVP visit nodes	4	397	Q070 node cap plus root (conservative)
+plane-middle-prefix	geometry-common	lattice:174	bezout	4	1	
+plane-middle-prefix	geometry-common	lattice:174 -> lattice:22-29	egcd	0	4	divmod loops per invocation <=2h+3
+plane-middle-prefix	geometry-common	lattice:176	kernel	4	1	1 rows
+plane-middle-prefix	geometry-common	lattice:176	affine_integer	4	1	1 rows, at most 4 active columns
+plane-middle-prefix	geometry-common	lattice:48	bezout	4	1	
+plane-middle-prefix	geometry-common	lattice:48 -> lattice:22-29	egcd	0	4	divmod loops per invocation <=2h+3
+plane-middle-prefix	geometry-common	lattice:64	egcd	0	3	divmod loops per invocation <=2h+3
+plane-middle-prefix	geometry-common	lattice:179	project	1	3	
+plane-middle-prefix	geometry-common	lattice:179	hkz	3	1	
+plane-middle-prefix	geometry-common	lattice:170	lll	3	1	
+plane-middle-prefix	geometry-common	lattice:124	LLL iterations	3	36989095777278745932122258+7395225912173866594074624*b	2*swap bound+r-1
+plane-middle-prefix	geometry-common	lattice:133-135	LLL swaps	3	18494547888639372966061128+3697612956086933297037312*b	
+plane-middle-prefix	geometry-common	lattice:125-129	LLL size reductions	3	73978191554557491864244516+14790451824347733188149248*b	
+plane-middle-prefix	geometry-common	lattice:122,129,135	gso	3	110967287331836237796366775+22185677736521599782223872*b	
+plane-middle-prefix	geometry-common	lattice:173	shortest_coeff	3	1	
+plane-middle-prefix	geometry-common	lattice:142	gso	3	1	
+plane-middle-prefix	geometry-common	lattice:147-165	SVP visit nodes	3	66	Q070 node cap plus root (conservative)
+plane-middle-prefix	geometry-common	lattice:174	bezout	3	1	
+plane-middle-prefix	geometry-common	lattice:174 -> lattice:22-29	egcd	0	3	divmod loops per invocation <=2h+3
+plane-middle-prefix	geometry-common	lattice:176	kernel	3	1	1 rows
+plane-middle-prefix	geometry-common	lattice:176	affine_integer	3	1	1 rows, at most 3 active columns
+plane-middle-prefix	geometry-common	lattice:48	bezout	3	1	
+plane-middle-prefix	geometry-common	lattice:48 -> lattice:22-29	egcd	0	3	divmod loops per invocation <=2h+3
+plane-middle-prefix	geometry-common	lattice:64	egcd	0	2	divmod loops per invocation <=2h+3
+plane-middle-prefix	geometry-common	lattice:179	project	1	2	
+plane-middle-prefix	geometry-common	lattice:179	hkz	2	1	
+plane-middle-prefix	geometry-common	lattice:170	lll	2	1	
+plane-middle-prefix	geometry-common	lattice:124	LLL iterations	2	4057779807421809856375536148619419323697+811271477368061424029965110246616596480*b	2*swap bound+r-1
+plane-middle-prefix	geometry-common	lattice:133-135	LLL swaps	2	2028889903710904928187768074309709661848+405635738684030712014982555123308298240*b	
+plane-middle-prefix	geometry-common	lattice:125-129	LLL size reductions	2	4057779807421809856375536148619419323697+811271477368061424029965110246616596480*b	
+plane-middle-prefix	geometry-common	lattice:122,129,135	gso	2	8115559614843619712751072297238838647395+1622542954736122848059930220493233192960*b	
+plane-middle-prefix	geometry-common	lattice:173	shortest_coeff	2	1	
+plane-middle-prefix	geometry-common	lattice:142	gso	2	1	
+plane-middle-prefix	geometry-common	lattice:147-165	SVP visit nodes	2	13	Q070 node cap plus root (conservative)
+plane-middle-prefix	geometry-common	lattice:174	bezout	2	1	
+plane-middle-prefix	geometry-common	lattice:174 -> lattice:22-29	egcd	0	2	divmod loops per invocation <=2h+3
+plane-middle-prefix	geometry-common	lattice:176	kernel	2	1	1 rows
+plane-middle-prefix	geometry-common	lattice:176	affine_integer	2	1	1 rows, at most 2 active columns
+plane-middle-prefix	geometry-common	lattice:48	bezout	2	1	
+plane-middle-prefix	geometry-common	lattice:48 -> lattice:22-29	egcd	0	2	divmod loops per invocation <=2h+3
+plane-middle-prefix	geometry-common	lattice:64	egcd	0	1	divmod loops per invocation <=2h+3
+plane-middle-prefix	geometry-common	lattice:179	project	1	1	
+plane-middle-prefix	geometry-common	lattice:179	hkz	1	1	
+plane-middle-prefix	geometry-common	lattice:170	lll	1	1	
+plane-middle-prefix	middle	selector:168	affine_integer	5	1	1 rows, at most 5 active columns
+plane-middle-prefix	middle	lattice:48	bezout	5	1	
+plane-middle-prefix	middle	lattice:48 -> lattice:22-29	egcd	0	5	divmod loops per invocation <=2h+3
+plane-middle-prefix	middle	lattice:64	egcd	0	4	divmod loops per invocation <=2h+3
+plane-middle-prefix	middle	selector:170	image_basis	4	1	1 normals; 3 output rank
+plane-middle-prefix	middle	lattice:97	gso	1	1	
+plane-middle-prefix	middle	lattice:98	project	1	4	
+plane-middle-prefix	middle	selector:171	lll	3	1	
+plane-middle-prefix	middle	lattice:124	LLL iterations	3	1040764489880978+207807697649664*b	2*swap bound+r-1
+plane-middle-prefix	middle	lattice:133-135	LLL swaps	3	520382244940488+103903848824832*b	
+plane-middle-prefix	middle	lattice:125-129	LLL size reductions	3	2081528979761956+415615395299328*b	
+plane-middle-prefix	middle	lattice:122,129,135	gso	3	3122293469642935+623423092948992*b	
+plane-middle-prefix	middle	selector:172	dual	3	1	
+plane-middle-prefix	middle	selector:173	gso	3	1	
+plane-middle-prefix	middle	selector:176	lift_projection	5	1	
+plane-middle-prefix	middle	selector:177	reduced_plane	2	1	
+plane-middle-prefix	middle	selector:116	lll	2	1	
+plane-middle-prefix	middle	lattice:124	LLL iterations	2	129048668723928935127217+25766930936834574778368*b	2*swap bound+r-1
+plane-middle-prefix	middle	lattice:133-135	LLL swaps	2	64524334361964467563608+12883465468417287389184*b	
+plane-middle-prefix	middle	lattice:125-129	LLL size reductions	2	129048668723928935127217+25766930936834574778368*b	
+plane-middle-prefix	middle	lattice:122,129,135	gso	2	258097337447857870254435+51533861873669149556736*b	
+plane-middle-prefix	middle	selector:179	plane_time HANDOFF	2	1	
+plane-low-prefix	select-prefix	selector:182-193	select	5	1	
+plane-low-prefix	geometry-common	selector:193	geometric	5	1	
+plane-low-prefix	geometry-common	selector:154	kernel	5	1	1 rows
+plane-low-prefix	geometry-common	selector:154	affine_integer	5	1	1 rows, at most 5 active columns
+plane-low-prefix	geometry-common	lattice:48	bezout	5	1	
+plane-low-prefix	geometry-common	lattice:48 -> lattice:22-29	egcd	0	5	divmod loops per invocation <=2h+3
+plane-low-prefix	geometry-common	lattice:64	egcd	0	4	divmod loops per invocation <=2h+3
+plane-low-prefix	geometry-common	selector:155	bezout	5	1	
+plane-low-prefix	geometry-common	selector:155 -> lattice:22-29	egcd	0	5	divmod loops per invocation <=2h+3
+plane-low-prefix	geometry-common	selector:156	hkz	4	1	
+plane-low-prefix	geometry-common	lattice:170	lll	4	1	
+plane-low-prefix	geometry-common	lattice:124	LLL iterations	4	967971+193536*b	2*swap bound+r-1
+plane-low-prefix	geometry-common	lattice:133-135	LLL swaps	4	483984+96768*b	
+plane-low-prefix	geometry-common	lattice:125-129	LLL size reductions	4	2903913+580608*b	
+plane-low-prefix	geometry-common	lattice:122,129,135	gso	4	3871885+774144*b	
+plane-low-prefix	geometry-common	lattice:173	shortest_coeff	4	1	
+plane-low-prefix	geometry-common	lattice:142	gso	4	1	
+plane-low-prefix	geometry-common	lattice:147-165	SVP visit nodes	4	397	Q070 node cap plus root (conservative)
+plane-low-prefix	geometry-common	lattice:174	bezout	4	1	
+plane-low-prefix	geometry-common	lattice:174 -> lattice:22-29	egcd	0	4	divmod loops per invocation <=2h+3
+plane-low-prefix	geometry-common	lattice:176	kernel	4	1	1 rows
+plane-low-prefix	geometry-common	lattice:176	affine_integer	4	1	1 rows, at most 4 active columns
+plane-low-prefix	geometry-common	lattice:48	bezout	4	1	
+plane-low-prefix	geometry-common	lattice:48 -> lattice:22-29	egcd	0	4	divmod loops per invocation <=2h+3
+plane-low-prefix	geometry-common	lattice:64	egcd	0	3	divmod loops per invocation <=2h+3
+plane-low-prefix	geometry-common	lattice:179	project	1	3	
+plane-low-prefix	geometry-common	lattice:179	hkz	3	1	
+plane-low-prefix	geometry-common	lattice:170	lll	3	1	
+plane-low-prefix	geometry-common	lattice:124	LLL iterations	3	36989095777278745932122258+7395225912173866594074624*b	2*swap bound+r-1
+plane-low-prefix	geometry-common	lattice:133-135	LLL swaps	3	18494547888639372966061128+3697612956086933297037312*b	
+plane-low-prefix	geometry-common	lattice:125-129	LLL size reductions	3	73978191554557491864244516+14790451824347733188149248*b	
+plane-low-prefix	geometry-common	lattice:122,129,135	gso	3	110967287331836237796366775+22185677736521599782223872*b	
+plane-low-prefix	geometry-common	lattice:173	shortest_coeff	3	1	
+plane-low-prefix	geometry-common	lattice:142	gso	3	1	
+plane-low-prefix	geometry-common	lattice:147-165	SVP visit nodes	3	66	Q070 node cap plus root (conservative)
+plane-low-prefix	geometry-common	lattice:174	bezout	3	1	
+plane-low-prefix	geometry-common	lattice:174 -> lattice:22-29	egcd	0	3	divmod loops per invocation <=2h+3
+plane-low-prefix	geometry-common	lattice:176	kernel	3	1	1 rows
+plane-low-prefix	geometry-common	lattice:176	affine_integer	3	1	1 rows, at most 3 active columns
+plane-low-prefix	geometry-common	lattice:48	bezout	3	1	
+plane-low-prefix	geometry-common	lattice:48 -> lattice:22-29	egcd	0	3	divmod loops per invocation <=2h+3
+plane-low-prefix	geometry-common	lattice:64	egcd	0	2	divmod loops per invocation <=2h+3
+plane-low-prefix	geometry-common	lattice:179	project	1	2	
+plane-low-prefix	geometry-common	lattice:179	hkz	2	1	
+plane-low-prefix	geometry-common	lattice:170	lll	2	1	
+plane-low-prefix	geometry-common	lattice:124	LLL iterations	2	4057779807421809856375536148619419323697+811271477368061424029965110246616596480*b	2*swap bound+r-1
+plane-low-prefix	geometry-common	lattice:133-135	LLL swaps	2	2028889903710904928187768074309709661848+405635738684030712014982555123308298240*b	
+plane-low-prefix	geometry-common	lattice:125-129	LLL size reductions	2	4057779807421809856375536148619419323697+811271477368061424029965110246616596480*b	
+plane-low-prefix	geometry-common	lattice:122,129,135	gso	2	8115559614843619712751072297238838647395+1622542954736122848059930220493233192960*b	
+plane-low-prefix	geometry-common	lattice:173	shortest_coeff	2	1	
+plane-low-prefix	geometry-common	lattice:142	gso	2	1	
+plane-low-prefix	geometry-common	lattice:147-165	SVP visit nodes	2	13	Q070 node cap plus root (conservative)
+plane-low-prefix	geometry-common	lattice:174	bezout	2	1	
+plane-low-prefix	geometry-common	lattice:174 -> lattice:22-29	egcd	0	2	divmod loops per invocation <=2h+3
+plane-low-prefix	geometry-common	lattice:176	kernel	2	1	1 rows
+plane-low-prefix	geometry-common	lattice:176	affine_integer	2	1	1 rows, at most 2 active columns
+plane-low-prefix	geometry-common	lattice:48	bezout	2	1	
+plane-low-prefix	geometry-common	lattice:48 -> lattice:22-29	egcd	0	2	divmod loops per invocation <=2h+3
+plane-low-prefix	geometry-common	lattice:64	egcd	0	1	divmod loops per invocation <=2h+3
+plane-low-prefix	geometry-common	lattice:179	project	1	1	
+plane-low-prefix	geometry-common	lattice:179	hkz	1	1	
+plane-low-prefix	geometry-common	lattice:170	lll	1	1	
+plane-low-prefix	low-common	selector:162	low_relation	4	1	
+plane-low-prefix	low-common	selector:123	first_center	5	1	
+plane-low-prefix	low-common	selector:73 or 75	centred	1	1	
+plane-low-prefix	low-common	selector:59	affine_integer	5	1	1 rows, at most 5 active columns
+plane-low-prefix	low-common	lattice:48	bezout	5	1	
+plane-low-prefix	low-common	lattice:48 -> lattice:22-29	egcd	0	5	divmod loops per invocation <=2h+3
+plane-low-prefix	low-common	lattice:64	egcd	0	4	divmod loops per invocation <=2h+3
+plane-low-prefix	low-common	selector:124	image_basis	4	1	1 normals; 3 output rank
+plane-low-prefix	low-common	lattice:97	gso	1	1	
+plane-low-prefix	low-common	lattice:98	project	1	4	
+plane-low-prefix	low-common	selector:125	hkz	3	1	
+plane-low-prefix	low-common	lattice:170	lll	3	1	
+plane-low-prefix	low-common	lattice:124	LLL iterations	3	1040764489880978+207807697649664*b	2*swap bound+r-1
+plane-low-prefix	low-common	lattice:133-135	LLL swaps	3	520382244940488+103903848824832*b	
+plane-low-prefix	low-common	lattice:125-129	LLL size reductions	3	2081528979761956+415615395299328*b	
+plane-low-prefix	low-common	lattice:122,129,135	gso	3	3122293469642935+623423092948992*b	
+plane-low-prefix	low-common	lattice:173	shortest_coeff	3	1	
+plane-low-prefix	low-common	lattice:142	gso	3	1	
+plane-low-prefix	low-common	lattice:147-165	SVP visit nodes	3	66	Q070 node cap plus root (conservative)
+plane-low-prefix	low-common	lattice:174	bezout	3	1	
+plane-low-prefix	low-common	lattice:174 -> lattice:22-29	egcd	0	3	divmod loops per invocation <=2h+3
+plane-low-prefix	low-common	lattice:176	kernel	3	1	1 rows
+plane-low-prefix	low-common	lattice:176	affine_integer	3	1	1 rows, at most 3 active columns
+plane-low-prefix	low-common	lattice:48	bezout	3	1	
+plane-low-prefix	low-common	lattice:48 -> lattice:22-29	egcd	0	3	divmod loops per invocation <=2h+3
+plane-low-prefix	low-common	lattice:64	egcd	0	2	divmod loops per invocation <=2h+3
+plane-low-prefix	low-common	lattice:179	project	1	2	
+plane-low-prefix	low-common	lattice:179	hkz	2	1	
+plane-low-prefix	low-common	lattice:170	lll	2	1	
+plane-low-prefix	low-common	lattice:124	LLL iterations	2	114174002975087677643547618097+22796931409921032597043937280*b	2*swap bound+r-1
+plane-low-prefix	low-common	lattice:133-135	LLL swaps	2	57087001487543838821773809048+11398465704960516298521968640*b	
+plane-low-prefix	low-common	lattice:125-129	LLL size reductions	2	114174002975087677643547618097+22796931409921032597043937280*b	
+plane-low-prefix	low-common	lattice:122,129,135	gso	2	228348005950175355287095236195+45593862819842065194087874560*b	
+plane-low-prefix	low-common	lattice:173	shortest_coeff	2	1	
+plane-low-prefix	low-common	lattice:142	gso	2	1	
+plane-low-prefix	low-common	lattice:147-165	SVP visit nodes	2	13	Q070 node cap plus root (conservative)
+plane-low-prefix	low-common	lattice:174	bezout	2	1	
+plane-low-prefix	low-common	lattice:174 -> lattice:22-29	egcd	0	2	divmod loops per invocation <=2h+3
+plane-low-prefix	low-common	lattice:176	kernel	2	1	1 rows
+plane-low-prefix	low-common	lattice:176	affine_integer	2	1	1 rows, at most 2 active columns
+plane-low-prefix	low-common	lattice:48	bezout	2	1	
+plane-low-prefix	low-common	lattice:48 -> lattice:22-29	egcd	0	2	divmod loops per invocation <=2h+3
+plane-low-prefix	low-common	lattice:64	egcd	0	1	divmod loops per invocation <=2h+3
+plane-low-prefix	low-common	lattice:179	project	1	1	
+plane-low-prefix	low-common	lattice:179	hkz	1	1	
+plane-low-prefix	low-common	lattice:170	lll	1	1	
+plane-low-prefix	low-G1	selector:133	kernel	5	1	2 rows
+plane-low-prefix	low-G1	selector:133	affine_integer	5	1	2 rows, at most 5 active columns
+plane-low-prefix	low-G1	lattice:48	bezout	5	1	
+plane-low-prefix	low-G1	lattice:48 -> lattice:22-29	egcd	0	5	divmod loops per invocation <=2h+3
+plane-low-prefix	low-G1	lattice:64	egcd	0	4	divmod loops per invocation <=2h+3
+plane-low-prefix	low-G1	lattice:48	bezout	4	1	
+plane-low-prefix	low-G1	lattice:48 -> lattice:22-29	egcd	0	4	divmod loops per invocation <=2h+3
+plane-low-prefix	low-G1	lattice:64	egcd	0	3	divmod loops per invocation <=2h+3
+plane-low-prefix	low-G1	selector:134	lll	3	1	
+plane-low-prefix	low-G1	lattice:124	LLL iterations	3	47333522	2*swap bound+r-1
+plane-low-prefix	low-G1	lattice:133-135	LLL swaps	3	23666760	
+plane-low-prefix	low-G1	lattice:125-129	LLL size reductions	3	94667044	
+plane-low-prefix	low-G1	lattice:122,129,135	gso	3	142000567	
+plane-low-prefix	low-G1	selector:135	centre_grid	3	1	
+plane-low-prefix	low-G1	selector:92	grid candidates	3	6083	selector:135
+plane-low-prefix	low-G1	selector:94	grid column visits	3	30415	selector:135
+plane-low-prefix	low-G1	selector:100	grid improving candidates	3	36	selector:135 strict integer min_residue increase
+plane-low-prefix	low-G1	selector:138	image_basis	4	1	2 normals; 2 output rank
+plane-low-prefix	low-G1	lattice:97	gso	2	1	
+plane-low-prefix	low-G1	lattice:98	project	2	4	
+plane-low-prefix	low-G1	selector:139	hkz	2	1	
+plane-low-prefix	low-G1	lattice:170	lll	2	1	
+plane-low-prefix	low-G1	lattice:124	LLL iterations	2	1953872598469480705+390124317720969216*b	2*swap bound+r-1
+plane-low-prefix	low-G1	lattice:133-135	LLL swaps	2	976936299234740352+195062158860484608*b	
+plane-low-prefix	low-G1	lattice:125-129	LLL size reductions	2	1953872598469480705+390124317720969216*b	
+plane-low-prefix	low-G1	lattice:122,129,135	gso	2	3907745196938961411+780248635441938432*b	
+plane-low-prefix	low-G1	lattice:173	shortest_coeff	2	1	
+plane-low-prefix	low-G1	lattice:142	gso	2	1	
+plane-low-prefix	low-G1	lattice:147-165	SVP visit nodes	2	13	Q070 node cap plus root (conservative)
+plane-low-prefix	low-G1	lattice:174	bezout	2	1	
+plane-low-prefix	low-G1	lattice:174 -> lattice:22-29	egcd	0	2	divmod loops per invocation <=2h+3
+plane-low-prefix	low-G1	lattice:176	kernel	2	1	1 rows
+plane-low-prefix	low-G1	lattice:176	affine_integer	2	1	1 rows, at most 2 active columns
+plane-low-prefix	low-G1	lattice:48	bezout	2	1	
+plane-low-prefix	low-G1	lattice:48 -> lattice:22-29	egcd	0	2	divmod loops per invocation <=2h+3
+plane-low-prefix	low-G1	lattice:64	egcd	0	1	divmod loops per invocation <=2h+3
+plane-low-prefix	low-G1	lattice:179	project	1	1	
+plane-low-prefix	low-G1	lattice:179	hkz	1	1	
+plane-low-prefix	low-G1	lattice:170	lll	1	1	
+plane-low-prefix	low-G2G3	selector:143	kernel	5	1	3 rows
+plane-low-prefix	low-G2G3	selector:143	affine_integer	5	1	3 rows, at most 5 active columns
+plane-low-prefix	low-G2G3	lattice:48	bezout	5	1	
+plane-low-prefix	low-G2G3	lattice:48 -> lattice:22-29	egcd	0	5	divmod loops per invocation <=2h+3
+plane-low-prefix	low-G2G3	lattice:64	egcd	0	4	divmod loops per invocation <=2h+3
+plane-low-prefix	low-G2G3	lattice:48	bezout	4	1	
+plane-low-prefix	low-G2G3	lattice:48 -> lattice:22-29	egcd	0	4	divmod loops per invocation <=2h+3
+plane-low-prefix	low-G2G3	lattice:64	egcd	0	3	divmod loops per invocation <=2h+3
+plane-low-prefix	low-G2G3	lattice:48	bezout	3	1	
+plane-low-prefix	low-G2G3	lattice:48 -> lattice:22-29	egcd	0	3	divmod loops per invocation <=2h+3
+plane-low-prefix	low-G2G3	lattice:64	egcd	0	2	divmod loops per invocation <=2h+3
+plane-low-prefix	low-G2G3	selector:143	reduced_plane	2	1	
+plane-low-prefix	low-G2G3	selector:116	lll	2	1	
+plane-low-prefix	low-G2G3	lattice:124	LLL iterations	2	11826475993964434382212294453535867953+2361359631023487738273866879701352448*b	2*swap bound+r-1
+plane-low-prefix	low-G2G3	lattice:133-135	LLL swaps	2	5913237996982217191106147226767933976+1180679815511743869136933439850676224*b	
+plane-low-prefix	low-G2G3	lattice:125-129	LLL size reductions	2	11826475993964434382212294453535867953+2361359631023487738273866879701352448*b	
+plane-low-prefix	low-G2G3	lattice:122,129,135	gso	2	23652951987928868764424588907071735907+4722719262046975476547733759402704896*b	
+plane-low-prefix	low-G2G3	selector:144	centre_grid	2	1	
+plane-low-prefix	low-G2G3	selector:92	grid candidates	2	649	selector:144
+plane-low-prefix	low-G2G3	selector:94	grid column visits	2	3245	selector:144
+plane-low-prefix	low-G2G3	selector:100	grid improving candidates	2	36	selector:144 strict integer min_residue increase
+plane-low-prefix	low-G2G3	selector:146	centre_grid	2	1	
+plane-low-prefix	low-G2G3	selector:92	grid candidates	2	4250	selector:146
+plane-low-prefix	low-G2G3	selector:94	grid column visits	2	21250	selector:146
+plane-low-prefix	low-G2G3	selector:100	grid improving candidates	2	108	selector:146 strict integer min_residue increase
+plane-low-prefix	low-G2G3	selector:150	plane_time HANDOFF	2	1	
+CL7-W6-outer	W6-close	g2cl7:45 or cl7bind:90	closed_integer_check	5	1	

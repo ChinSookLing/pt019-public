@@ -1,0 +1,4 @@
+'Rise.scale' depends on axioms: [propext, Quot.sound]
+'Rise.seed' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rise.pos_pow' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rise.region' depends on axioms: [propext, Classical.choice, Quot.sound]

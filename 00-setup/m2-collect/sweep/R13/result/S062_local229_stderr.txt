@@ -1,0 +1,1 @@
+FP224 acc_calls=2 acc_cmp=28 acc_mod=24 acc_mul=36 acc_sub=12 calls=16 gate_cmp=82 gate_k5=14 gate_k6=2 gate_mod=82 hit=2 miss=14 miss_gate=14

@@ -1,0 +1,23 @@
+{
+ "kind": "nat",
+ "argv": [
+  "nat",
+  "w6",
+  "1",
+  "2000",
+  "w6"
+ ],
+ "wall_s": 10.1,
+ "result": {
+  "identical_to_q126": true
+ },
+ "status": {},
+ "closed": 0,
+ "eq": 0,
+ "by_dim_how": {},
+ "reduce12_per_input": {},
+ "calls": {},
+ "exc": {},
+ "dom_checks": {},
+ "R12CALLS_drop": {}
+}

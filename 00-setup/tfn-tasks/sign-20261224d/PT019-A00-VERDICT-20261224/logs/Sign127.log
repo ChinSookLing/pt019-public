@@ -1,0 +1,10 @@
+'PT019Spec.DF.readOne' depends on axioms: [propext, Quot.sound]
+'PT019Spec.DF.readTwo' depends on axioms: [propext, Quot.sound]
+'PT019Spec.DF.readA1' depends on axioms: [propext, Quot.sound]
+'PT019Spec.DF.readA2' depends on axioms: [propext, Quot.sound]
+'PT019Spec.DF.earlyA2' depends on axioms: [propext, Quot.sound]
+'PT019Spec.DF.Sign.mem_num' depends on axioms: [propext, Quot.sound]
+'PT019Spec.DF.Sign.one127' depends on axioms: [propext, Quot.sound]
+'PT019Spec.DF.Sign.two127' depends on axioms: [propext, Quot.sound]
+'PT019Spec.DF.Sign.leastTwo' depends on axioms: [propext, Quot.sound]
+DONE

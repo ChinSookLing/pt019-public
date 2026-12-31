@@ -1,0 +1,5 @@
+signed floors 5000
+guide windows 3000
+direct blocks {'strips': 2318, 'hit': 1538, 'empty': 841, 'open': 21}
+small {2: 13, 3: 78, 4: 286, 5: 715, 6: 1287, 7: 1716, 8: 1716} 5811
+windows {'exact': 1797, 'reference_empty': 80, 'open': 3}

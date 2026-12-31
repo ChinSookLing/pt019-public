@@ -1,0 +1,206 @@
+--- q126/cl7chain_v2/threefcl7.py
++++ q130/cl7chain_v3/threefcl7.py
+@@ -1,4 +1,7 @@
+-"""PT019-Q126 (Hesper) threefcl7.py v2 = Q111 threefcl7.py (e3bded5f...) with the below-threshold witness call d4.witness(u, A, x)
++"""PT019-Q130 (Hesper) threefcl7.py v3 = Q126 v2 (8f36d1ba...) with R12 = fixed single deletion (canonical
++basis_rows order, last row; Q116-A00 sec. 2), the K1(7) norm assertion (Q046-A00 sec. 1) and CL7 domain checks (dom7) at the
++reduce12 / certify entries; check() runs one deletion. TEST harness.  --- Q126 docstring follows ---
++PT019-Q126 (Hesper) threefcl7.py v2 = Q111 threefcl7.py (e3bded5f...) with the below-threshold witness call d4.witness(u, A, x)
+ (R7, d4cl7 v2). TEST harness.  --- Q111 docstring follows ---
+ PT019-Q111 (Hesper) threefcl7.py = Q058 threef.py (71737f81...) with the rank-2 UMN centre on the REAL CL7.a49_select
+ through the W6 adapter (cl7bind.w6_time: |v|, dedupe, /gcd, pad, sort; t = t'/g; out of domain -> A49Domain, fail closed);
+@@ -16,10 +19,21 @@
+ sys.path.insert(1, '/workspace/work/pt019/q029/q099/frozen/q058')   # Q111: frozen Q058 modules (read-only)
+ import g7, umn, cl7bind as CLB
+ import d4cl7 as d4   # Q111: rebound copy
++import dom7 as DOM   # Q130: domain checks
+ 
++K1NORM = 4 * g7.H ** 2 + g7.HI ** 2 + g7.HN ** 2          # Q130: 4*4^2 + 23^2 + 19^2 = 954 (Q046-A00 sec. 1)
++assert K1NORM == 954
++R12DROP = 4                                               # Q130: canonical order (g7.basis_rows sort key), last row
++R12CALLS = []                                             # Q130: one entry per reduce12 call (u, drop) -- audit
+ def reduce12(u, lv, drop=None):
++    assert drop is None, 'Q130: R12 is a fixed single deletion (last row); the drop argument is retired'
++    DOM.check_u(u, 'reduce12')
++    g = 0
++    for v in u: g = gcd(g, v)
++    assert sum((v // g) ** 2 for v in u) <= K1NORM ** 5, ('K1(7) violated', u)   # K1: ||u/g||_2 <= 954^(5/2), exact squares
+     B = g7.basis_rows(list(lv)); assert len(B) == 5
+-    four = [b for k, b in enumerate(B) if k != (4 if drop is None else drop)]
++    R12CALLS.append((tuple(u), R12DROP))
++    four = B[:R12DROP]                                    # Q130: single deletion of B[4]; no other deletion is computed
+     assert g7.rank(four) == 4
+     ker = g7.int_kernel(four, 6); Hb = g7.hnf2(ker); A = [(Hb[0][l], Hb[1][l]) for l in range(6)]
+     for i, j in itertools.combinations(range(6), 2):
+@@ -28,9 +42,11 @@
+             s = F(u[i] * A[j][1] - u[j] * A[i][1], D); p = F(A[i][0] * u[j] - A[j][0] * u[i], D); break
+     assert s.denominator == 1 and p.denominator == 1; x = (int(s), int(p))
+     assert [a * x[0] + b * x[1] for a, b in A] == u
++    DOM.check_Ax(u, A, x, 2, 'reduce12.out', True)
+     return A, x, g7.key_L(four)
+ 
+ def certify(u, A, x):
++    DOM.check_Ax(u, A, x, 2, 'certify', False)          # Q130: entry domain check (gcd(u) not required here, see dom7)
+     w, v = umn.construct(A); t = CLB.w6_time(v, 'certify'); th = (t * w[0], t * w[1])   # Q111: W6 adapter + real CL7.a49_select
+     L = max(abs(a) + abs(b) for a, b in A); rho = F(1, 42 * L)
+     assert all(rho * (abs(a) + abs(b)) <= d4.nrm(a * th[0] + b * th[1]) - F(1, 7) for a, b in A)
+@@ -46,15 +62,12 @@
+     e = g7.entry(u); dfail = g7.d_fails_all(u) if e else None
+     out = dict(u=u, dimL=r, E7=e, dfail=dfail)
+     if r == 5:
+-        best = None
+-        for drop in range(5):
+-            A, x, key = reduce12(u, lv, drop)
+-            how, a_, D_, L = certify(u, A, x)
+-            ratio = F(abs(x[0]) + abs(x[1]), 21 * L)
+-            if best is None or ratio > best[0]: best = (ratio, drop, A, x, how, a_, D_)
++        A, x, key = reduce12(u, lv)                      # Q130: R12 single deletion (was: five drops, best ratio)
++        how, a_, D_, L = certify(u, A, x)
++        best = (F(abs(x[0]) + abs(x[1]), 21 * L), R12DROP, A, x, how, a_, D_)
+         out.update(best=best)
+         if verbose:
+-            print('u=%s dimL=5 E7=%s all(d)fail=%s | best of 5 drops: |x\'|_1/(21L\')=%s via %s, A\'=%s, x\'=%s, witness %d/%d' % (
++            print('u=%s dimL=5 E7=%s all(d)fail=%s | R12 single drop (last): |x\'|_1/(21L\')=%s via %s, A\'=%s, x\'=%s, witness %d/%d' % (
+                 u, e, dfail, best[0], best[4], best[2], best[3], best[5], best[6]), flush=True)
+     elif verbose:
+         print('u=%s dimL=%d E7=%s all(d)fail=%s' % (u, r, e, dfail))
+--- q126/cl7chain_v2/g2cl7.py
++++ q130/cl7chain_v3/g2cl7.py
+@@ -1,4 +1,6 @@
+-"""PT019-Q111 (Hesper) g2cl7.py = Q058 g2.py (9be409f3...) with the W6 centre on the REAL CL7.a49_select
++"""PT019-Q130 (Hesper) g2cl7.py v3 = Q126 v2 (3bc20bcb...) with a CL7 domain check (dom7) at the chain_zr entry.
++TEST harness.  --- Q111 docstring follows ---
++PT019-Q111 (Hesper) g2cl7.py = Q058 g2.py (9be409f3...) with the W6 centre on the REAL CL7.a49_select
+ (cl7load v3.1, A49 package = Q109 poly45-v2 zip a67b381d..., poly45 a9ce1a4c...; see cl7bind.py); rank 2 via threefcl7 (W6 adapter
+ + CL7.a49_select) and d4cl7 (pair phase, then CL7.c45_read). TEST harness.  --- Q058 docstring follows ---
+ PT019-Q058 (Opus, A02): G2 -- N = 7 ZR chain: rank 5 -> 4 -> 3 ZR levels joined to the signed rank-2 end (21L).  TEST harness.
+@@ -19,6 +21,7 @@
+ import g7, umn, cl7bind as CLB
+ import d4cl7 as d4, threefcl7 as threef   # Q111: rebound copies
+ import chain6 as C6, zrd4 as Z, g1 as G1
++import dom7 as DOM   # Q130: domain checks
+ M = Z.M
+ dot, n2 = Z.dot, Z.n2
+ ROWS = 6
+@@ -89,6 +92,7 @@
+ 
+ def chain_zr(u, A, x, log):
+     r = len(x)
++    DOM.check_Ax(u, A, x, r, 'chain_zr', True)          # Q130: entry domain check
+     while r >= 3:
+         th0, rho, L = umn_r7(A); R = rel_basis(x)
+         t, dist = C6.zr_readout(x, th0, rho, R)
+--- /dev/null
++++ q130/cl7chain_v3/dom7.py
+@@ -0,0 +1,51 @@
++"""PT019-Q130 (Hesper) dom7.py -- CL7 domain checks used at every chain entry (dispatch7, g2cl7.chain_zr, threefcl7.reduce12,
++threefcl7.certify).  Q046-A00 sec. 1 domain: N = 7 (six speeds), positive increasing order, primitive (gcd 1), true rank,
++E7, all 15 exact not-(d).  E7 / not-(d) / dim L are checked once at dispatch7 (they are properties of u, not of the handler);
++the handlers re-check the shape conditions they rely on.  certify does NOT require gcd(u) = 1 (edge mode feeds u = A x with
++x primitive but gcd(u) possibly > 1; the signed rank-2 domain of R7 / Q123-A00 sec. 1 asks x primitive, rows nonzero, rank 2).
++A violation raises DomainError7 (fail closed, logged apart from None / other exceptions).  TEST harness."""
++from math import gcd
++from fractions import Fraction as F
++
++class DomainError7(ValueError):
++    """input outside the CL7 domain at a chain entry (fail closed)"""
++
++CNT = {}
++def _c(site): CNT[site] = CNT.get(site, 0) + 1
++
++def _isint(v): return isinstance(v, int) and not isinstance(v, bool)
++
++def rank(M):
++    M = [[F(x) for x in r] for r in M]; r = 0
++    for c in range(len(M[0]) if M else 0):
++        p = next((i for i in range(r, len(M)) if M[i][c] != 0), None)
++        if p is None: continue
++        M[r], M[p] = M[p], M[r]
++        for i in range(len(M)):
++            if i != r and M[i][c] != 0:
++                f = M[i][c] / M[r][c]; M[i] = [a - f * b for a, b in zip(M[i], M[r])]
++        r += 1
++    return r
++
++def check_u(u, site, need_gcd=True):
++    _c(site)
++    if not isinstance(u, (list, tuple)) or len(u) != 6: raise DomainError7('%s: N = 7 needs six speeds, got %r' % (site, u))
++    if not all(_isint(v) for v in u): raise DomainError7('%s: non-integer speed %r' % (site, u))
++    if not all(v > 0 for v in u): raise DomainError7('%s: speeds must be nonzero (positive representative) %r' % (site, u))
++    if not all(u[k] < u[k + 1] for k in range(5)): raise DomainError7('%s: speeds must be strictly increasing %r' % (site, u))
++    if need_gcd:
++        g = 0
++        for v in u: g = gcd(g, v)
++        if g != 1: raise DomainError7('%s: gcd(u) = %d != 1 %r' % (site, g, u))
++
++def check_Ax(u, A, x, r, site, need_gcd):
++    check_u(u, site, need_gcd)
++    if len(A) != 6 or any(len(row) != r for row in A) or len(x) != r:
++        raise DomainError7('%s: shape A 6x%d / x %d expected' % (site, r, r))
++    if not all(_isint(a) for row in A for a in row) or not all(_isint(z) for z in x): raise DomainError7('%s: non-integer A/x' % site)
++    if not all(any(row) for row in A): raise DomainError7('%s: zero row in A' % site)
++    g = 0
++    for z in x: g = gcd(g, z)
++    if g != 1: raise DomainError7('%s: x not primitive (gcd %d)' % (site, g))
++    if [sum(a * z for a, z in zip(row, x)) for row in A] != list(u): raise DomainError7('%s: u != A x' % site)
++    if rank(A) != r: raise DomainError7('%s: rank A != %d' % (site, r))
+--- /dev/null
++++ q130/cl7chain_v3/dispatch7.py
+@@ -0,0 +1,57 @@
++"""PT019-Q130 (Hesper) dispatch7.py -- CL7 dispatch from u (Q116-A00 sec. 2; Q128-A00 sec. 5; routing per Q048-A00 sec. 3).
++  dispatch7(u):  domain check (six speeds, positive, strictly increasing, gcd 1) -> E7 (g7.entry) -> all 15 exact not-(d)
++                 (g7.d_fails_all) -> lv = g7.lifts(u), d = dim L = g7.rank(lv) -> route:
++     d = 0      E0(7) (Q048-A00 sec. 3: excluded on the domain) -> raise E0Violation (never silently passed)
++     d = 1,2,3  saturated kernel A = int_kernel(basis_rows(lv)) (6 x (6-d)), x = chain6.solve -> g2cl7.chain_zr (G(7)-r + CL7:
++                ZR levels via g1.relation_basis5 / zrd4, C3, rank-2 end threefcl7.certify) -- same construction as g2cl7.mode_chain
++     d = 4      frozen Lemma G(7) reader g7.dispatch(u) (HNF rank-2 Lambda, saturation asserted) -> threefcl7.certify (Q042 rank-2
++                chain: LR2-SQ above 21L, R7 table at / below)
++     d = 5      K1(7) + R12 single deletion threefcl7.reduce12(u, lv) (last basis row) -> threefcl7.certify
++     other      DomainError7 (dim L <= 5 always since lifts lie in u^perp; guard only)
++  Every exit: 7.14 closed integer acceptance 0 < a < D and 7 min ||a u_l / D|| * D >= D recomputed here.
++  Returns dict(dim, route, how, a, D, eq) with eq = (7 * min == D) (equality exit).  TEST harness."""
++import sys, os
++sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
++import dom7 as DOM
++import g2cl7 as G, threefcl7 as T, d4cl7 as D4
++import g7, chain6 as C6
++from dom7 import DomainError7
++
++class E0Violation(AssertionError):
++    """dim L(u) = 0 on the CL7 domain (would contradict E0(7), Q048-A00 sec. 3)"""
++
++ROUTE = {1: 'G2.chain_zr', 2: 'G2.chain_zr', 3: 'G2.chain_zr', 4: 'g7.dispatch+certify', 5: 'K1+reduce12+certify'}
++
++def dimL(u):
++    lv = g7.lifts(u); return lv, (g7.rank(list(lv)) if lv else 0)
++
++def minsafe(u, a, D): return min(min(a * v % D, D - a * v % D) for v in u)
++
++def dispatch7(u, log=None):
++    if log is None: log = []
++    DOM.check_u(u, 'dispatch7')
++    u = list(u)
++    if not g7.entry(u): raise DomainError7('dispatch7: E7 false (u not in the CL7 residual domain)')
++    if not g7.d_fails_all(u): raise DomainError7('dispatch7: some (d) holds (u not in the CL7 residual domain)')
++    lv, d = dimL(u)
++    if d == 0:
++        raise E0Violation('E0(7) violated: dim L = 0 for %s' % u)
++    if d in (1, 2, 3):
++        r = 6 - d; Bl = g7.basis_rows(list(lv)); K = g7.int_kernel(Bl, 6)
++        A = [[K[q][i] for q in range(r)] for i in range(6)]; x = C6.solve(A, u)
++        a_, D_, how = G.chain_zr(u, A, x, log)
++    elif d == 4:
++        dd = g7.dispatch(u); assert dd is not None
++        A = [tuple(rw) for rw in dd['A']]; x = tuple(dd['x'])
++        how, a_, D_, L = T.certify(u, A, x)
++        log.append('dim 4: G(7) HNF A=%s x=%s -> rank 2: %s %d/%d (|x|_1=%d, 21L=%d)' % (A, x, how, a_, D_, abs(x[0]) + abs(x[1]), 21 * L))
++    elif d == 5:
++        A, x, key = T.reduce12(u, lv)
++        how, a_, D_, L = T.certify(u, A, x)
++        log.append("dim 5: K1 ok, R12 single drop (last) A'=%s x'=%s -> rank 2: %s %d/%d (|x'|_1=%d, 21L'=%d)" % (
++            A, x, how, a_, D_, abs(x[0]) + abs(x[1]), 21 * L))
++    else:
++        raise DomainError7('dispatch7: dim L = %d outside 0..5' % d)
++    assert D4.ok(u, a_, D_), ('7.14 closed acceptance failed', u, a_, D_)
++    m = minsafe(u, a_, D_)
++    return dict(dim=d, route=ROUTE[d], how=how, a=a_, D=D_, eq=(7 * m == D_), log=log)

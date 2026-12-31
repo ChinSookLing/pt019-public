@@ -1,0 +1,18 @@
+Euler (floor=1/1000): 11084 large-N comparisons OK
+candidate holes 61
+a: potential holes before matching {1: 39, 2: 20, 3: 12, 4: 15, 5: 8}
+ranges 94 segments 174 edges 608 boundary [(1, 35, 72, 96, 131), (3, 85, 192, 256, 341), (3, 91, 192, 256, 347)]
+m 12 offsets [] M 1/12 maximizers 4
+m 12 offsets [2] M 2/23 maximizers 2
+m 14 offsets [2] M 1/14 maximizers 6
+m 74 offsets [2, 4] M 1/74 maximizers 36
+m 14 offsets [3, 2] M 2/23 maximizers 2
+chain b 59 q 126 time 47/126 weak-blockers [126]
+chain b 63 q 127 time 125/127 weak-blockers []
+pin 16384 scale 1 added 49152 t 24577/402677760 minimum 1/16385
+pin 16384 scale 1 added 16384 t 1/16385 minimum 1/16385
+pin 16384 scale 1 added 49153 t 1/16384 minimum 1/16384
+pin 16384 scale 6 added 294913 t 10923/32768 minimum 1/16384
+pin 16384 scale 6 added 294912 t 24577/2416066560 minimum 1/16385
+joint a 57 edges 58 free pair 643 647 time 967/1290 minimum 2/645
+over 2N 65536 height 163840 extra 4 time 133119/133121 minimum 11/133121

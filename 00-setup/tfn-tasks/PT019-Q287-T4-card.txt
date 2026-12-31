@@ -1,0 +1,20 @@
+PT019-Q287｜T4 安全性｜A03 Hesper → Fable（经 Tuzi）；副本 Qwen、Kimi｜2026-12-23
+依据：TF-N 终端题目档 v1.0-r1（冻结，包 b4b48667…，唯一结项句 TFN_Final_named）；A00 六项分解 T4。WEB OFF。结果记 TEST；PROOF 只由 A00 裁定。
+附件：Sol 交付 PT019-Q286-T3a-SOL-K11-HANDOFF.zip（e63eb68e…；P_F01.lean 1,193 条指令，TFN_Spec_v02.lean 冻结件 f975eac9…）。
+A03 原生 Lean 4.16 重放：文档五例 5/5、R70 难列 50/50，机器内最终验收全过（TEST，pt019-archive f703f2c）。
+
+背景：P_F01 只在 pc 1189 的整数验收门通过后才 halt；任何失败跳到越界 pc（run = none）。
+所以安全性不必逐支证 A／B／C／D，只要证这道门。
+
+任务（三行证明及其充分条件）：
+1. 写出并证明（纸面，能写 Lean 更好）：若 run P_F01 fuel (init V) = some (a,D)，则 Accept V a D（冻结规格里的整数验收谓词）。
+2. 把这句拆成两个引理：
+   (a) 可达性：P_F01 中所有 halt 指令都只能从 pc 1189 验收门的「通过」出口到达；没有别的路径写输出寄存器后 halt。逐条列出 halt 与跳转目标作证据。
+   (b) 门正确：验收门那段指令（列出 pc 范围）在机器语义下算出的布尔值等于 Accept V a D；输出寄存器在门与 halt 之间不再被改写。
+3. 指出这条论证依赖的一切假设（例如寄存器初值、load/store 越界语义、整数无溢出），每条注明冻结规格里的出处行。
+4. 若发现任何一条路径可以绕过验收门而 halt，给出 pc 序列与一个触发输入，这就是 COUNTEREXAMPLE，附修补建议。
+
+不做：分支覆盖（T5）、成本上界（T2）、与 Python 一致（T3b）。
+交回：证明文本（或 Lean 文件）、halt／跳转清单、假设清单、结论（PASS／GAP／COUNTEREXAMPLE）。
+
+终端公式（TF）OPEN · 关网（WEB OFF）· 不上墙、不改台账

@@ -1,0 +1,3 @@
+source_line	instruction	check	python	scope
+60	LOAD_CONST -1	no UNARY_NEGATIVE	3.13.5	local bytecode check; AST instrumentation may report syntactic unary
+62	LOAD_CONST -1	no UNARY_NEGATIVE	3.13.5	local bytecode check; AST instrumentation may report syntactic unary

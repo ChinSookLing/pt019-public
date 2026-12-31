@@ -1,0 +1,20 @@
+0
+SKIP sweep (no C++)
+PASS trace
+PASS KEY-2
+Lean (version 4.16.0, aarch64-unknown-linux-gnu, commit 128a1e6b0a82, Release)
+PASS Chain
+PASS Z
+PASS Force
+PASS Relation
+PASS Restore
+PASS Peak
+PASS Grow
+PASS Unit
+PASS Count
+PASS Door
+PASS Budget
+PASS Join
+PASS Reduce
+PASS lean
+EXIT 0

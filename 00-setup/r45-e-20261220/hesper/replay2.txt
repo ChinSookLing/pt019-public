@@ -1,0 +1,41 @@
+./D10.jsonl: OK
+./R45-E.md: OK
+./README.md: OK
+./REVIEW.md: OK
+./forge45.py: OK
+./ref/PT019-R45-OPEN.zip: OK
+./ref/R40-E.md: OK
+./ref/R41-E.md: OK
+./ref/R42-E.md: OK
+./ref/R43-E.md: OK
+./ref/R44-E.md: OK
+./ref/forge40.py: OK
+./ref/forge41.py: OK
+./ref/mechanism.py: OK
+./replay.sh: OK
+./verify45.out: OK
+./verify45.py: OK
+slot tests 6000 including positive collisions 2913
+prime contact 720
+cuts 1047 returned subsets with >1 row 195
+small inputs 2384 components 73178 blocked 12905 near 60272 near misses among successful components 1 deletions certified by exact demand > bound 10073
+A N 7 h bits 3 J retained 1 bound 0
+A N 7 h bits 169 J retained 1 bound 0
+A N 8 h bits 3 J retained 1 bound 0
+A N 8 h bits 169 J retained 1 bound 0
+A N 13 h bits 4 J retained 1 bound 0
+A N 13 h bits 170 J retained 1 bound 0
+A N 21 h bits 5 J retained 1 bound 0
+A N 21 h bits 171 J retained 1 bound 0
+A N 30 h bits 5 J retained 1 bound 0
+A N 30 h bits 171 J retained 1 bound 0
+A N 51 h bits 6 J retained 1 bound 0
+A N 51 h bits 172 J retained 1 bound 0
+B d 16 w bits 10 edges 56 tight and singly covered
+B d 16 w bits 11 edges 56 tight and singly covered
+B d 32 w bits 12 edges 240 tight and singly covered
+B d 32 w bits 13 edges 240 tight and singly covered
+B d 64 w bits 14 edges 992 tight and singly covered
+B d 64 w bits 15 edges 992 tight and singly covered
+D10 pairs 29 moves 29
+R45-E replay OK

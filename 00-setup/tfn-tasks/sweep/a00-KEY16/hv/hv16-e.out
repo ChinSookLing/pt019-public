@@ -1,0 +1,4 @@
+N=6: e=h-1 coincidences r_0=r_(h-1) over all k: 1849, all fail row 2q (1849); e<=h-2 coincidences 1849, all fail row 2qe
+N=8: e=h-1 coincidences r_0=r_(h-1) over all k: 1225, all fail row 2q (1225); e<=h-2 coincidences 3700, all fail row 2qe
+N=10: e=h-1 coincidences r_0=r_(h-1) over all k: 1537, all fail row 2q (1537); e<=h-2 coincidences 4611, all fail row 2qe
+N=12: e=h-1 coincidences r_0=r_(h-1) over all k: 1849, all fail row 2q (1849); e<=h-2 coincidences 14892, all fail row 2qe

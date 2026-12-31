@@ -1,0 +1,13 @@
+[4, 6, 13] [1, 2, 3] ('empty', 0, [])
+[1, 2] [1, 2] ('finite', 32, [3])
+[1, 5] [1, 5] ('cofinite', 0, [])
+[4, 6, 13] [1, 1, 3] ('cofinite', 0, [])
+[3, 6] [3, 6] ('finite', 256, [9])
+spectrum controls {'finite': 24, 'empty': 57, 'cofinite': 24}
+cofinite via dyadic ('cofinite', 256, [])
+R19 spectrum cofinite 5/14 (Fraction(5, 14), Fraction(5, 14)) 1183/2048 (Fraction(4, 7), Fraction(41, 70))
+R19 same t 36/827112078667 d bits 18
+R19 same t 36/827112078667 d bits 18
+R19 same t 36/827112078667 d bits 3322
+R19 same t 36/827112078667 d bits 4097
+R19 same t 36/827112078667 d bits 1034

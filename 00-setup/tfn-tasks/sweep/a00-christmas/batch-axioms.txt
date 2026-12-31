@@ -1,0 +1,8 @@
+'Batch.split' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Batch.removed' depends on axioms: [propext, Quot.sound]
+'Batch.cuts' depends on axioms: [propext, Quot.sound]
+'Batch.shortfall' depends on axioms: [propext, Quot.sound]
+'Batch.units' depends on axioms: [propext, Quot.sound]
+'Batch.shifts' depends on axioms: [propext, Quot.sound]
+'Batch.top_window' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Batch.top_count' depends on axioms: [propext, Quot.sound]

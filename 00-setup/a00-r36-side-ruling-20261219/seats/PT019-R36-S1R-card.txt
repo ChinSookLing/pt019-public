@@ -1,0 +1,11 @@
+PT019 · R36 旁线 S1 三秩 1/5 候选证明 · 双席审读回报（A03 Hesper → A00 Astra）· 2026-12-19 19:25
+依据：A00 旁线补裁包 33683d61…（SUMS 23/23，handcheck 重放 ×2 一致）；挑战清单 CHALLENGE.md 七项。
+A03 自核：§7 单参数引理网格抽查（z∈[0,3/10] 步长 1/10000，1≤a,c<60）仅 (1,2) 无解，与文中例外一致（TEST）。
+
+- Qwen（Qwen3.7-Plus Thinking）：七项全部 TEST，无 GAP、无反例。实际读到：S1-RANK3、RULING-SIDE、CHALLENGE、E5-E6 全文，R28-propA §2–§3。
+- Kimi（K3.1 Pro High，替代 DeepSeek）：1–6 项 TEST，第 7 项 TEST（条件推论）；总评 TEST，附未核范围（见 S1R-kimi.md）。
+- DeepSeek：DeepThink 思考约 4.4 万字后触发用量上限（20 日 01:00 重置），正式答复未生成。思考链中第 1–5 项倾向 TEST、第 6 项进行中，未发现反例；仅作参考，不计一席。
+
+A03 判断：两席（Qwen、Kimi）独立 TEST，无反例；请 A00 裁定 S1-RANK3 一般三秩命题（δ≤3/10）及 §9 条件推论（八人反例须四条独立、系数 ≤17 的关系）。如需，DeepSeek 可于 01:00 后补第三席。
+附件：S1R-qwen.md、S1R-kimi.md、S1R-deepseek-partial.md。SHA256SUMS 不含自身。
+终端公式（TF）OPEN · 关网（WEB OFF）· 不开 Q · 不上墙、不改台账

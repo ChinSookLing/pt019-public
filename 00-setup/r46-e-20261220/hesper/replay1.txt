@@ -1,0 +1,43 @@
+./D10.jsonl: OK
+./HANDOFF.md: OK
+./R46-E.md: OK
+./README.md: OK
+./REVIEW.md: OK
+./forge46.py: OK
+./ref/NEXT-R46.md: OK
+./ref/PT019-M6-R29-DEFS-v1.md: OK
+./ref/PT019-R46-OPEN.zip: OK
+./ref/R40-E.md: OK
+./ref/R42-E.md: OK
+./ref/R43-E.md: OK
+./ref/R44-E.md: OK
+./ref/R45-E.md: OK
+./ref/TFN_R45_v17.lean: OK
+./ref/forge45.py: OK
+./ref/hesper-lean-v17.log: OK
+./ref/near45.py: OK
+./replay.sh: OK
+./verify46.out: OK
+./verify46.py: OK
+ref/PT019-R46-OPEN.zip: OK
+ref/TFN_R45_v17.lean: OK
+closed-form branches (finite QA only) ['consecutive', 'free', 'lower', 'right', 'upper']
+arithmetic guards q=3..300 OK
+consecutive exact-J guards q=3..21 OK
+pairing guards OK
+D10 4 consecutive None None 3 True
+D10 4 lower 1 None 3 False
+D10 5 upper 4 None 1 False
+D10 5 lower 1 None 2 False
+D10 7 upper 5 None 1 False
+D10 10 right 4 11 7 True
+D10 10 right 4 13 9 True
+D10 13 right 5 17 12 True
+D10 31 right 11 41 30 True
+D10 121 right 41 161 120 True
+D10 1000 right 334 1333 999 True
+D10 4 right 2 5 3 True
+D10 10 free 5 11 1 False
+R46-E exact checks OK
+signed/repeat/scale/padding and domain guards OK
+R46-E replay OK

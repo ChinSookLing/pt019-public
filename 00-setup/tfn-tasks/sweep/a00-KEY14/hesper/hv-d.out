@@ -1,0 +1,1 @@
+attach tables 20000 by r [(3, 6667), (4, 6667), (5, 6666)] failures 0 max positions blocked by one outer row 2 min free shifts 1

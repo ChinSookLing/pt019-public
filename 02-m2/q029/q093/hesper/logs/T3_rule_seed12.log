@@ -1,0 +1,5 @@
+T3 RULE seed=12: 250 random planes (|p_i|,|q_i|<=6), primitive positive (a,b) up to 1e30: polygons and rule output identical frozen vs v2 (with/without prebuilt list); 250 returned a time, each closed certificate OK
+
+real	0m53.406s
+user	0m21.317s
+sys	0m0.016s

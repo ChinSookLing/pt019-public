@@ -1,0 +1,2 @@
+(1, 4, 6, 8, 9, 10, 12, 37) I in Y_2: True sealed: True len 98/2997 proposed 92/2997 L>prop True B0 110/2997 L<B0 True
+(1, 4, 6, 8, 9, 10, 35) I in Y_2: True sealed: True len 89/2520 proposed 11/315 L>prop True B0 53/1260 L<B0 True

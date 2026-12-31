@@ -1,0 +1,5 @@
+(2, 3, 4) 1 ((Fraction(403, 480), Fraction(4, 5)), {'nodes': 7, 'splits': 6, 'maxwidth': 2})
+(5, 11, 12) 1 ((Fraction(9191, 13200), Fraction(3049, 4400)), {'nodes': 8, 'splits': 7, 'maxwidth': 2})
+(1, 2, 3) 4 (None, {'nodes': 13, 'splits': 13, 'maxwidth': 2})
+(1, 3, 4, 5) 9 (None, {'nodes': 26, 'splits': 26, 'maxwidth': 2})
+(1, 3, 4, 9) 5 (None, {'nodes': 46, 'splits': 46, 'maxwidth': 3})

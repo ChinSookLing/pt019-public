@@ -1,0 +1,11 @@
+N B 6 60 found 0
+N B 7 45 found 0
+N B 8 26 found 0
+N B 9 23 found 0
+N B 10 22 found 0
+N B 11 21 found 0
+N B 12 22 found 0
+N B 13 22 found 0
+N B 14 22 found 0
+N B 15 22 found 0
+N B 16 24 found 0

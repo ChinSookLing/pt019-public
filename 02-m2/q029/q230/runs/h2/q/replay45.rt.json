@@ -1,0 +1,25 @@
+{
+ "args": [
+  "replay",
+  "replay45",
+  "/tmp/pt019a/02-m2/q029/q126/logs/chain45.out",
+  "all"
+ ],
+ "cpus": 2,
+ "loadavg_after": [
+  0.96875,
+  0.8408203125,
+  0.65234375
+ ],
+ "loadavg_before": [
+  0.95068359375,
+  0.826171875,
+  0.642578125
+ ],
+ "python": "3.12.16",
+ "ru_maxrss_kib": 23380,
+ "ru_utime_s": 27.917,
+ "script": "q132/run132.py",
+ "wall_s_script": 27.818,
+ "wall_s_total": 27.98
+}

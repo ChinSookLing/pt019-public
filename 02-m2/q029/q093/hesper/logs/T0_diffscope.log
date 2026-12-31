@@ -1,0 +1,9 @@
+frozen lines 57 v2 lines 58
+lines 1-5 equal: True | frozen 9..end == v2 10..end: True
+functions: ['area2', 'clip', 'egcd', 'polygons', 'rule']
+  area2 AST identical
+  clip AST identical
+  egcd AST DIFFERS
+  polygons AST identical
+  rule AST identical
+non-function top-level statements identical: True

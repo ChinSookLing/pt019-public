@@ -1,0 +1,15 @@
+./PT019-R66-A00-Q78-FINAL.md: OK
+./audit.py: OK
+./expected/audit.txt: OK
+./expected/fable-comparison.csv: OK
+./expected/one_row.txt: OK
+./one_row.py: OK
+./replay.sh: OK
+./source/PT019-R66-A00-FINAL.md: OK
+./source/PT019-R66-A00-SYNC.md: OK
+./source/PT019-R66-Q7-Q8-FABLE.zip: OK
+./source/PT019-R66-Q7Q8-FABLE.zip: OK
+./source/PT019_R66_time.py: OK
+./source/R66.md: OK
+./source/TO-FABLE.md: OK
+A00 audit and one-row tests PASS. Fable outputs matched to recorded hashes 13/13.

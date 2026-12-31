@@ -1,0 +1,33 @@
+00-A-OPUS.md: OK
+COMMON.md: OK
+check.py: OK
+replay.sh: OK
+source/PT019-A00-VERDICT-20261225.md: OK
+source/PT019-FAREY-A00-CUT.md: OK
+source/PT019-FAREY-A00-DOUBLE.md: OK
+source/PT019-FAREY-A00-JOIN.md: OK
+source/PT019-FAREY-A00-LOCK.md: OK
+test.out: OK
+N=9 q=10: label t blockers(V) blockers(U)
+0 1/80 (81,) (81,)
+1 9/80 () ()
+2 17/80 () ()
+3 5/16 () ()
+4 33/80 () ()
+5 41/80 () ()
+6 49/80 () (31,)
+7 57/80 () (31,)
+8 13/16 () ()
+9 73/80 (81,) (81,)
+joint labels [1, 2, 3, 4, 5, 8]
+A N=9 all q -> capacity {2: 2, 3: 5, 4: 8, 5: 14, 6: 13, 7: 14, 8: 14, 9: 16, 10: 26, 12: 28, 14: 28, 16: 32, 18: 32} strict 5/11 2/11
+A progression 3 12 48 base 1/144 all labels blocked
+A progression 5 20 80 base 1/400 all labels blocked
+A progression 7 28 112 base 1/784 all labels blocked
+B N=8 9/56 3199/19912 3201/19912 37/56 1/7
+B one extra 3/64 545/132492 base 3/32 hits (1, 181) ()
+C N=10 all q min 8/5, 12 blocked unit ends, child not tight
+C doubled standard: 1/16 blocked, 9/16 safe
+A00 standard N=9: small shifts alone fail, left end 1/9 succeeds
+C0 endpoint comparisons 272
+TEST OK

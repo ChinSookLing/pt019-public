@@ -1,0 +1,26 @@
+== W large-Q natural reach kind=low Q=2^16 config=v5 seed=1 n=20
+module tmp/pt019a/02-m2/q029/q132/cl7chain_v4/dispatch7.py 8b43b6158c88bd0d599988394f62202f3aea2920b162acceb5be9c4be0b166d4
+module tmp/pt019a/02-m2/q029/q132/cl7chain_v4/plane7.py 6f9d792d68e634c9c48a4bc64dbd31316f45a1d3fef5342e4cbe4b6011034c1c
+module workspace/work/pt019/q029/q099/frozen/q058/g7.py da32a0a335ac85c0a1edcb359d5aa8f790ea88025c9e4086da124216fd2730fa
+module tmp/pt019a/02-m2/q029/q210/g2cl7_v4.py e87706427e75f15974c24b83238ec016488927589e601eea8526751cf5eceebb
+u=a05996d88e81dbeb log2(max u)=16.37 dim 2 -> ok ZR3 | tail L=None (log2 0.00) |x|_1=None 21L=None
+u=d939a6f939cf95e6 log2(max u)=16.56 dim 3 -> ok ZR3 | tail L=None (log2 0.00) |x|_1=None 21L=None
+u=2f5125ddab3ea822 log2(max u)=16.90 dim 2 -> REACHED family_prep | tail L=60766 (log2 15.89) |x|_1=185003 21L=1276086 | A sha fac1b314d6b07ee2 (no row above 10^6)
+u=a598d9f3ebe4638c log2(max u)=16.44 dim 3 -> ok ZR3 | tail L=None (log2 0.00) |x|_1=None 21L=None
+u=7b0eee02c9792745 log2(max u)=16.39 dim 1 -> REACHED family_prep | tail L=24660 (log2 14.59) |x|_1=144094 21L=517860 | A sha ece46313f9a94171 (no row above 10^6)
+u=bc4077d903445f1a log2(max u)=16.50 dim 3 -> ok ZR3 | tail L=None (log2 0.00) |x|_1=None 21L=None
+u=d8b7432fdda09cb0 log2(max u)=16.16 dim 3 -> ok LR2-SQ | tail L=1639 (log2 10.68) |x|_1=61609 21L=34419
+u=f3a8330c4f2de475 log2(max u)=16.37 dim 3 -> ok ZR3 | tail L=None (log2 0.00) |x|_1=None 21L=None
+u=d14292557c4db237 log2(max u)=15.83 dim 3 -> ok ZR3 | tail L=None (log2 0.00) |x|_1=None 21L=None
+u=b638bdf4cb984c21 log2(max u)=16.45 dim 3 -> ok LR2-SQ | tail L=157 (log2 7.29) |x|_1=25970 21L=3297
+u=d63e3d89ebd22768 log2(max u)=16.40 dim 3 -> ok ZR3 | tail L=None (log2 0.00) |x|_1=None 21L=None
+u=24d6bb579838f9d0 log2(max u)=16.19 dim 3 -> ok LR2-SQ | tail L=776 (log2 9.60) |x|_1=66719 21L=16296
+u=4b5f3782335f0b3a log2(max u)=16.73 dim 3 -> ok ZR3 | tail L=None (log2 0.00) |x|_1=None 21L=None
+u=3e6e5b446e0bf7c5 log2(max u)=16.70 dim 1 -> REACHED family_prep | tail L=10959 (log2 13.42) |x|_1=87919 21L=230139 | A sha c07e615cacf97ec1 (no row above 10^6)
+u=7f2c305f9dcd0f36 log2(max u)=15.86 dim 3 -> ok ZR3 | tail L=None (log2 0.00) |x|_1=None 21L=None
+u=7268874160a1bb51 log2(max u)=16.84 dim 3 -> ok ZR3 | tail L=None (log2 0.00) |x|_1=None 21L=None
+u=e172a4f0042a453d log2(max u)=16.24 dim 3 -> ok ZR3 | tail L=None (log2 0.00) |x|_1=None 21L=None
+u=df8d0c42a4b668f7 log2(max u)=15.83 dim 3 -> ok ZR3 | tail L=None (log2 0.00) |x|_1=None 21L=None
+u=0be62d1f46dad98a log2(max u)=16.52 dim 3 -> ok ZR3 | tail L=None (log2 0.00) |x|_1=None 21L=None
+u=3540ad4aa778d096 log2(max u)=16.26 dim 3 -> ok ZR3 | tail L=None (log2 0.00) |x|_1=None 21L=None
+W-SUM Q=2^16 config=v5 inputs=20 tries=304 outcomes {'REACHED': 3, 'ok LR2-SQ': 3, 'ok ZR3': 14} | table call reached 3

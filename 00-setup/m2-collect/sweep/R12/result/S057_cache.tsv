@@ -1,0 +1,9 @@
+lane	job	cfg	calls	distinct_u	repeats	families	distinct_certificates	result
+h1	edge	v5	1852	1852	0	97	1537	PASS
+h1	edge	v6	1852	1852	0	97	1671	PASS
+h1	replay45	v5	19	19	0	19	19	PASS
+h1	replay45	v6	19	19	0	19	19	PASS
+h2	edge	v5	1852	1852	0	97	1537	PASS
+h2	edge	v6	1852	1852	0	97	1671	PASS
+h2	replay45	v5	19	19	0	19	19	PASS
+h2	replay45	v6	19	19	0	19	19	PASS

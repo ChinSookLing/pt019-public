@@ -1,0 +1,9 @@
+N 5 sub times ok True all fail V1 True V2 True M(V1) 1/5 V2 at 1/(N+2) 2/7
+N 7 sub times ok True all fail V1 True V2 True M(V1) 1/7 V2 at 1/(N+2) 2/9
+N 9 sub times ok True all fail V1 True V2 True M(V1) 1/9 V2 at 1/(N+2) 2/11
+N 11 sub times ok True all fail V1 True V2 True M(V1) 1/11 V2 at 1/(N+2) 2/13
+N10 v24 marks [6, 8]
+r=1009 phi(10r) 4032 >2sqrtN True marks [(18162, 10), (20180, 9)] mod8 4
+#E 22369621 o 44739241 rows 67108863
+x fold > 1/N True
+all low rows strict True x= 15675063/504929240219648

@@ -1,0 +1,6 @@
+A03_Intervals19.lean:49:12: error: function expected at
+  ih (s + 1) hh.right ?m.3036
+term has type
+  ∃ c, good n p ds e c = true
+'K19.masks1' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+A03_Intervals19.lean:188:14: error: unknown constant 'Intervals.all_masks'

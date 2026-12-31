@@ -1,0 +1,13 @@
+NONE n=5 Q=5*2^3: lr7ip NONE (independent exclusion agrees) nodes=[6, 8, 10, 17, 13, 9] maxbr=[2, 2, 3, 2, 1, 0] babai_hits=0 hull_steps=15 swaps=2 width=28
+     control Q+1: OK cert=9bec5111b258610b
+NONE n=5 Q=5*2^10: lr7ip NONE (independent exclusion agrees) nodes=[6, 8, 12, 11, 9, 2] maxbr=[2, 2, 2, 1, 1, 0] babai_hits=0 hull_steps=10 swaps=2 width=55
+     control Q+1: OK cert=9bec5111b258610b
+NONE n=5 Q=5*2^20: lr7ip NONE (independent exclusion agrees) nodes=[6, 8, 12, 11, 9, 2] maxbr=[2, 2, 2, 1, 1, 0] babai_hits=0 hull_steps=10 swaps=2 width=95
+     control Q+1: OK cert=9bec5111b258610b
+NONE n=5 Q=5*2^55: lr7ip NONE (independent exclusion agrees) nodes=[6, 8, 10, 14, 12, 2] maxbr=[2, 2, 3, 2, 1, 0] babai_hits=0 hull_steps=12 swaps=2 width=235
+     control Q+1: OK cert=9bec5111b258610b
+NONE n=5 Q=5*2^60: lr7ip NONE (independent exclusion agrees) nodes=[6, 8, 12, 11, 9, 2] maxbr=[2, 2, 2, 1, 1, 0] babai_hits=0 hull_steps=10 swaps=2 width=255
+     control Q+1: OK cert=9bec5111b258610b
+NONE n=5 Q=5*2^100: lr7ip NONE (independent exclusion agrees) nodes=[6, 8, 12, 11, 9, 2] maxbr=[2, 2, 2, 1, 1, 0] babai_hits=0 hull_steps=10 swaps=2 width=415
+     control Q+1: OK cert=9bec5111b258610b
+NONE: failure semantics at scale -- 6/6 NONE agree with the independent exclusion; controls certified

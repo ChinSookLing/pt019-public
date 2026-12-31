@@ -1,0 +1,15 @@
+  N6_R1_maxmu_bits             3
+  N6_R2_maxmu_bits             5
+  N6_R3_maxmu_bits             7
+  N6_R4_maxmu_bits             10
+  N6_inputs                    300
+  N6_maxheight                 10
+  N6_maxl1                     26
+  N7_R2_maxmu_bits             5
+  N7_R3_maxmu_bits             7
+  N7_R4_maxmu_bits             9
+  N7_R5_maxmu_bits             13
+  N7_inputs                    40
+  N7_maxheight                 11
+  N7_maxl1                     33
+LIFTCHECK: heights <= HI, |q| <= HN, row l1 <= alpha, kernel mu <= integer recurrence: VIOLATIONS 0

@@ -1,0 +1,70 @@
+--- q111/cl7chain/d4cl7.py
++++ q126/cl7chain_v2/d4cl7.py
+@@ -1,4 +1,8 @@
+-"""PT019-Q111 (Hesper) d4cl7.py = Q058 d4.py (38de71e0...) with the witness D-scan (L22-26) replaced by the REAL
++"""PT019-Q126 (Hesper) d4cl7.py v2 = Q111 d4cl7.py (efeb979a...) with witness = R7 (plane7.r7_read, Q117-A02-v2 a6fd6d2d...,
++signed limited domain Q123-A00 sec. 1); the pair scan is kept only as witness_scan_reference (not called) and the C45 runtime
++fallback (Q111 L25) is removed: None -> R7NoClosedTime, outside the domain -> plane7.R7DomainError (both hard fail, logged apart).
++TEST harness.  --- Q111 docstring follows ---
++PT019-Q111 (Hesper) d4cl7.py = Q058 d4.py (38de71e0...) with the witness D-scan (L22-26) replaced by the REAL
+ CL7.c45_read (cl7bind.c45_fallback); the pair phase (L16-21) is kept unchanged. TEST harness.  --- original docstring follows ---
+ 4d on-demand finite certificate rule, TEST on keys from sample7.out (first K lines).
+ Per key: A (HNF rows), L = max |l_k|_1, UMN center theta = t*w (t: closed-1/6 time for the <= 5 distinct |v|, found by exhaustive
+@@ -13,16 +17,27 @@
+ sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+ sys.path.insert(1, '/workspace/work/pt019/q029/q099/frozen/q058')   # Q111: frozen Q058 modules (read-only)
+ import umn, cl7bind as CLB
++import plane7 as P7                        # PT019-Q117-A02-v2 plane7.py (sha a6fd6d2d...cb924bcb)
+ def nrm(x):
+     x = x - floor(x); return min(x, 1 - x)
+ def ok(u, a, D): return 0 < a < D and all(7 * min(a * v % D, D - a * v % D) >= D for v in u)
+-def witness(u):
++class R7NoClosedTime(RuntimeError):
++    """R7 returned None on the signed domain: u = A x has no closed 1/7-safe time (R7-EX); fail closed, report."""
++def witness(u, A, x):
++    """7.12 = R7 (PT019-Q123-A00): family stage cached in plane7, per-x readout; no pair scan, no C45 fallback."""
++    r = P7.r7_read(A, x, u)               # raises P7.R7DomainError outside the signed domain (logged apart from None)
++    if r is None:
++        raise R7NoClosedTime((u, A, x))
++    a, D = r
++    assert ok(u, a, D)                    # 7.14 closed integer acceptance, recomputed independently
++    return a, D
++def witness_scan_reference(u):           # Q126: the old pair loop, comparison runs only (never called by the chain); no C45 line
+     for i in range(6):
+         for j in range(i + 1, 6):
+             D = u[i] + u[j]
+             for a in range(1, D):
+                 if ok(u, a, D): return a, D
+-    return CLB.c45_fallback(u)                       # Q111: real CL7.c45_read replaces the unbounded D-scan stand-in
++    return None
+ def sgn(x): return (x > 0) - (x < 0)
+ def lr2sq(theta, rho, s, p):
+     L1 = abs(s) + abs(p); f0 = p * theta[0] - s * theta[1]; k = ceil(f0 - rho * L1); assert k <= f0 + rho * L1
+@@ -46,7 +61,7 @@
+                 if gcd(s, p) != 1: continue
+                 u = [a * s + b * p for a, b in A]
+                 if u[0] <= 0 or any(u[k] >= u[k + 1] for k in range(5)): continue
+-                a_, D_ = witness(u); assert ok(u, a_, D_); mem += 1
++                a_, D_ = witness(u, A, (s, p)); assert ok(u, a_, D_); mem += 1
+         st = 0
+         while st < 500:
+             s, p = rng.randint(-10 ** 6, 10 ** 6), rng.randint(-10 ** 6, 10 ** 6)
+--- q111/cl7chain/threefcl7.py
++++ q126/cl7chain_v2/threefcl7.py
+@@ -1,4 +1,6 @@
+-"""PT019-Q111 (Hesper) threefcl7.py = Q058 threef.py (71737f81...) with the rank-2 UMN centre on the REAL CL7.a49_select
++"""PT019-Q126 (Hesper) threefcl7.py v2 = Q111 threefcl7.py (e3bded5f...) with the below-threshold witness call d4.witness(u, A, x)
++(R7, d4cl7 v2). TEST harness.  --- Q111 docstring follows ---
++PT019-Q111 (Hesper) threefcl7.py = Q058 threef.py (71737f81...) with the rank-2 UMN centre on the REAL CL7.a49_select
+ through the W6 adapter (cl7bind.w6_time: |v|, dedupe, /gcd, pad, sort; t = t'/g; out of domain -> A49Domain, fail closed);
+ d4 -> d4cl7 (C45 fallback). TEST harness.  --- original docstring follows ---
+ PT019-Q043 (Opus): 3f (N = 7, dim L = 5) membership and the rank-one -> rank-two reduction (Lemma R12).
+@@ -35,7 +37,7 @@
+     if abs(x[0]) + abs(x[1]) > 21 * L:
+         tt = d4.lr2sq(th, rho, x[0], x[1]); a_, D_ = tt.numerator, tt.denominator; how = 'LR2-SQ'
+     else:
+-        a_, D_ = d4.witness(u); how = 'table'
++        a_, D_ = d4.witness(u, A, x); how = 'table'   # Q126: R7 (no scan, no C45)
+     assert d4.ok(u, a_, D_)
+     return how, a_, D_, L
+ 

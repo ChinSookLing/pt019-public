@@ -1,0 +1,6 @@
+'Boxing.Example.left1' does not depend on any axioms
+'Boxing.Example.left2' does not depend on any axioms
+'Boxing.Example.left3' does not depend on any axioms
+'Boxing.Example.left4' does not depend on any axioms
+'Boxing.Example.right2' does not depend on any axioms
+'Boxing.Example.cover' does not depend on any axioms

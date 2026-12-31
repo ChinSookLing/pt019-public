@@ -1,0 +1,7 @@
+'A00K34.proper' depends on axioms: [propext, Classical.choice, Quot.sound]
+'A00K34.ladder' depends on axioms: [propext, Quot.sound]
+'A00K34.cluster' depends on axioms: [propext, Quot.sound]
+'A00K34.wall' depends on axioms: [propext]
+'A00K34.mask2' does not depend on any axioms
+'A00K34.mask3' does not depend on any axioms
+'A00K34.large_prime_cost' depends on axioms: [propext, Quot.sound]

@@ -1,0 +1,14 @@
+line	text
+68	def ck(k):                                    # least c with 2^c >= 2k (3/2)^(k-1)   <=>  2^(c+k-1) >= 2k 3^(k-1)
+69	    c = 0
+70	    while 2 ** (c + k - 1) < 2 * k * 3 ** (k - 1): c += 1
+71	    return c
+72	def GA(k, m, s):
+73	"    """"""G-A1..G-A5 for a from-scratch GSO / textbook LLL (delta 3/4) / Lagrange on a rank-k basis in Z^m, entries |c| < 2^s."
+74	"    R = bits of the squared row norms, e_j = env_j bounds bitlen(d_j) (d_j non-increasing in LLL)."""""""
+75	    R0 = 2 * s + clog(m)                                                  # |b|^2 < m 4^s <= 2^R0
+76	    e = [0] + [2 * j * s + jlogm(j, m) for j in range(1, k + 1)]          # env_j (Q230 A.2, PROOF)
+77	    if k == 2 and m == 3:                                                 # Lagrange: norms never increase (G-A5)
+78	        nbk = ceil_div(R0, 2)
+79	    else:                                                                 # G-A1: |b_k| <= 2k (3/2)^(k-1) B^(k/2) in size reduction
+80	        nbk = ck(k) + ceil_div(k * R0, 2)

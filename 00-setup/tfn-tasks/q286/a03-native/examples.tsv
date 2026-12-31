@@ -1,0 +1,6 @@
+suite	id	input	python_attempt	P_run	python_branch_path	P_branch_path	fuel	steps	machine_final_gate	integer_accept	exit	run_executed	run_trace_equal	fuel_minus_one_none	equal
+DOC	1	1,2,4	5/16	5/16	A,A,A	A,A,A	5929	1835	1	1	HALT	1	1	1	1
+DOC	2	3,4,12	3/16	3/16	A,C-check,C-fast	A,C-check,C-fast	5671	1549	1	1	HALT	1	1	1	1
+DOC	3	1,4,5,6,7	13/36	13/36	A,A,A,C-check,D	A,A,A,C-check,D	77404	15000	1	1	HALT	1	1	1	1
+DOC	4	2,3,8,10,18	1/12	1/12	A,C-check,C-check,C-check,D	A,C-check,C-check,C-check,D	26945	5196	1	1	HALT	1	1	1	1
+DOC	5	4,11,15,17	31/55	31/55	A,A,A,D	A,A,A,D	136500	23814	1	1	HALT	1	1	1	1

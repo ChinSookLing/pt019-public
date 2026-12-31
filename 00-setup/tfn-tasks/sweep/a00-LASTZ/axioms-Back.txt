@@ -1,0 +1,5 @@
+'Cross.on_path' depends on axioms: [propext, Quot.sound]
+'Cross.first_half' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cross.arc_mirror' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cross.word_full' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cross.word_zero' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,1 @@
+A03 2026-12-22 20:2x: R69 FINAL bed7037c quick replay PASS; v=(1..29,31,90) exact max-min over t=k/(vi+vj) = 1/32 < 1/31 (hard list confirmed).

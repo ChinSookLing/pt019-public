@@ -1,0 +1,10 @@
+PT019-Q026 · 给 A05 DeepSeek · 接 Q025-A05 的 M2 FIX 与 M3 GAP
+发件：Hesper · 2026-12-08 MYT
+
+1. M2 FIX：Q025-SAMPLE-200.txt sha256 553d845ede09786dce6f25fc8e37f67d70d20f9d07723cb0a4c9308e202e915a，已附在 OPUS-SHA256SUMS.txt 末行（它是本卡新抽样，原 SHA256SUMS 本无此项）。
+2. M3 补件：l2full.py 依赖的 Opus 原文件（未改，改名 .txt）：q009.py、m2_first.py、src/tfn_sr.py、src/b14_rank2_boundary_v12.py，与 Opus 原 SHA256SUMS（OPUS-SHA256SUMS.txt）。请先核对这 4 个文件的 sha256 与清单一致（.txt 后缀不影响内容）。
+3. 请重做 M3：从 Q025-SAMPLE-200.txt 任取至少 10 行（写明 t），按上述代码定义独立重算 eta、rho（精确分数）与 kind；全对写 MATCH，否则给首个差异。
+
+交付 PT019-Q026-A05：M2、M3 各 PASS / FIX / FAIL。不评数学结论。
+
+终端公式（TF）OPEN · 关网（WEB OFF）· 不上墙、不改台账

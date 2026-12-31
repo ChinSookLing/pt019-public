@@ -1,0 +1,4 @@
+CHORD seed=4: 300 interpolated hits (|a|,|b| up to 1e40): vertex denominators <= 12|p|inf|q|inf; X in [0,1]^2; lcm den(X) <= 2(|a|+|b|) d_m^2 d_p <= 2(|a|+|b|) (12|p|inf|q|inf)^ (continues in part 6)
+PT019-Q093-A02-SRC.md, part 6 of 6 (final; file complete).
+
+nf|q|inf)^3; den(t) <= den(X); max log-ratio 0.957

@@ -1,0 +1,9 @@
+a49: derived stdlib caps {'argparse': [], 'dataclasses': ['dataclass'], 'fractions': ['Fraction'], 'functools': ['lru_cache'], 'itertools': ['product'], 'json': ['loads'], 'math': ['ceil', 'floor', 'gcd', 'isqrt', 'lcm']}
+a49: derived builtins (25) ArithmeticError NotImplemented ValueError abs all any divmod enumerate int len list map max min next range reversed round set sorted str sum tuple type zip; denied builtins used in business code: none; == cl7load v3 MANIFEST caps: YES
+c45: derived stdlib caps {'dataclasses': ['dataclass'], 'fractions': ['Fraction'], 'functools': ['lru_cache'], 'itertools': ['combinations', 'product'], 'math': ['ceil', 'floor', 'gcd', 'isqrt', 'lcm'], 'random': [], 'sys': []}
+c45: derived builtins (28) ArithmeticError NotImplemented RuntimeError ValueError abs all any dict enumerate int isinstance iter len list map max min next range reversed round set sorted str sum tuple type zip; denied builtins used in business code: none; == cl7load v3 MANIFEST caps: YES
+f5int: derived stdlib caps {'fractions': ['Fraction'], 'itertools': [], 'math': ['floor', 'gcd'], 'random': [], 'sys': []}
+f5int: derived builtins (13) AssertionError abs all len map max min next pow range set sorted str; denied builtins used in business code: none; == cl7load v3 MANIFEST caps: YES
+business uses of sys/os/io/builtins/importlib attributes: 0 []
+business '_'-attributes / introspection attributes / dunder names: 1 [('a49', 'lattice', 158, 'attr', '__floor__', 'def:shortest_coeff', 'Y', 'spread = isqrt((radius_sq*center.denominator**2).__floor__())')]
+frozen module SHA-256 all match manifest (12 modules); rows 88; flags 1; caps == manifest: YES; RESULT TEST

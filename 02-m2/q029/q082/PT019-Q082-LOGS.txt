@@ -1,0 +1,117 @@
+PT019-Q082 · 回放日志合集（Hesper A03，沙箱，2026-12-09 +08，python3 -I，Python 3.12.16，2 核）· 全部 TEST
+每段以 ===== BEGIN <原文件名> | sha256 <完整SHA-256> ===== 开始，以 ===== END <原文件名> ===== 结束；两标记之间为原文件逐字节内容（含末尾换行）。
+目录说明：q071/ = 按 Q071-A02-v2 RERUN.sh 重跑 hkzc/aff1/aff2；q076/ = 按 Q076-A02 RERUN.sh 重跑 hkzc/aff1/aff2；冻结源码 a49/lattice.py、a49/selector.py 与 MANIFEST.txt 所列 SHA 相同。
+
+===== BEGIN q071/RERUN.sh | sha256 5d93c7710064e70121ec85e263368a146e749492394b8f6039e5972339446c26 =====
+#!/bin/sh
+# PT019-Q071-A02-v2 rerun. Needs ../a49/selector.py (43310791...) and ../a49/lattice.py (da729a71...); poly45.py here is a stub.
+python3 -I harness.py cof 1 20000 > cof.out
+python3 -I harness.py hkzc > hkzc.out
+python3 -I harness.py aff1 > aff1.out
+python3 -I harness.py aff2 2 > aff2.out          # exhaustive, about 3 minutes on 2 cores
+python3 -I harness.py plane 2 2000 > plane.out
+python3 -I harness.py geo 3 300 > geo.out
+python3 -I harness.py lowsearch 4 6000 > lowsearch.out
+===== END q071/RERUN.sh =====
+
+===== BEGIN q071/SHA256SUMS | sha256 66f8bcb138219af264693cb9826cffa857b494245d7ebe120c3cd535aabd6b6a =====
+6beb549c0482a6e42a8fccea407ef376329b332965749d7f54711b2ef544f022  PT019-Q071-A02-v2.md
+a8010602edbf10f9a637d8f978d1c082edd3cdaceca18be0e9bbaa32c9dd286a  PT019-Q071-A02-v2-SRC.md
+d0e4c2809461f9f53a8f25525c094ee65361bc23a22f3467883a08cba5e60eea  harness.py
+9d3a35bc38a876704b662488e34d3d58ad8f45bee21f557d3186f87e110cc2f6  poly45.py
+5d93c7710064e70121ec85e263368a146e749492394b8f6039e5972339446c26  RERUN.sh
+e2b7f1e7e7ea76410d44ad6741ba5ecec87c1e9e0d9d6d10c8270eed9bb4a6d4  cof.out
+100c8aed859a044ba0c25e8f901d925653f8a3ee2a02d1cc9e5b7d2979e89f3f  hkzc.out
+010b017f7ac7788b6918f3b27f05a9b686b429b80bc39df2b948c973c6de582c  aff1.out
+c742dd5d5401b9ad48e92eb66c7d6de58481d7555b36a5850d37205371c461a1  aff2.out
+7ac44a8eaaa924715fdb7485420552ed3047504413ba2119ad6505807dc349da  plane.out
+8c82995ab4151cdd615959402c1c65c71f9d85063361e65df288adf2a35dc882  geo.out
+4cc6cedacd0a1661427950d4bf675c4fcd27cf0d8b7065868e721aaa15a3b9f9  lowsearch.out
+===== END q071/SHA256SUMS =====
+
+===== BEGIN q071/hkzc.out | sha256 100c8aed859a044ba0c25e8f901d925653f8a3ee2a02d1cc9e5b7d2979e89f3f =====
+HKZC m=2: all 80 coefficient vectors c in [-5,5]^2 with gcd 1: egcd iterations in bezout(c) + kernel([w]) max 10
+HKZC m=3: all 1154 coefficient vectors c in [-5,5]^3 with gcd 1: egcd iterations in bezout(c) + kernel([w]) max 13
+HKZC m=4: all 13856 coefficient vectors c in [-5,5]^4 with gcd 1: egcd iterations in bezout(c) + kernel([w]) max 18
+===== END q071/hkzc.out =====
+
+===== BEGIN q071/aff1.out | sha256 010b017f7ac7788b6918f3b27f05a9b686b429b80bc39df2b948c973c6de582c =====
+AFF1: all 4222 z in Z^5 with 0 < |z|^2 <= 14: egcd iterations in affine_integer([z]) max 15; max |kernel basis entry| 3
+===== END q071/aff1.out =====
+
+===== BEGIN q071/aff2.out | sha256 c742dd5d5401b9ad48e92eb66c7d6de58481d7555b36a5850d37205371c461a1 =====
+AFF2: all z with 3 <= |z|^2 <= 5 (282) x all z2 with |z2|^2 <= cap(Z) (caps of selector L130), 7664684 pairs: egcd iterations in affine_integer([z, z2]) max 30; max |kernel basis entry| 28
+===== END q071/aff2.out =====
+
+===== BEGIN q076/RERUN.sh | sha256 35c637be337190009a24c2393112ea7c0715dbf1ec4add6ca0386370bb708502 =====
+#!/bin/sh
+# PT019-Q076-A02 rerun; needs ../a49/lattice.py (da729a71...) and ../a49/selector.py (43310791...)
+python3 -I q076.py cof > cof.out
+python3 -I q076.py hkzc > hkzc.out
+python3 -I q076.py aff1 > aff1.out
+python3 -I q076.py aff2 2 > aff2.out        # about 4-6 minutes on 2 cores
+===== END q076/RERUN.sh =====
+
+===== BEGIN q076/SHA256SUMS | sha256 6ec72d7e1853fe2439e0a442b58e517572904549223dadb9c4f8994ba3cafc6f =====
+b141301f7f322c00f37d0e5a896dd14a4fc23235c22cbe711dea09ac36fbdfd6  PT019-Q076-A02.md
+ee164188375b0fdadba1be5d648d240a412ec18ec0104bdeab8c9516eb2818ef  PT019-Q076-A02-SRC.md
+f143b4afaf5c8dcf098bee84a1c3650c6ec630c5c6967aa834056a89d22cbe08  q076.py
+35c637be337190009a24c2393112ea7c0715dbf1ec4add6ca0386370bb708502  RERUN.sh
+eb820bb08740fd74687de0b059bc1283e114123d6ce00b717fd6ca78e9a057b4  cof.out
+29855283231b05b2b1c77d3d47134a2e6649353eb2089e511ff99762b0264ddc  hkzc.out
+19979ad913913d4f7e7dc5929191b110b2df5a323ccd5b6b4d8859be95963cb2  aff1.out
+459056a090c4de40ea0a99fb07d46579f313692acebd56df29aec9f1b54699e3  aff2.out
+===== END q076/SHA256SUMS =====
+
+===== BEGIN q076/hkzc.out | sha256 29855283231b05b2b1c77d3d47134a2e6649353eb2089e511ff99762b0264ddc =====
+HKZC m=2: domain [-5,5]^2 with gcd 1 (80 vectors): max egcd iterations of bezout(c) + kernel([w]) = 10; first maximiser c = (-5, -2) (bezout 3 + kernel 7, w = [1, -3])
+HKZC m=3: domain [-5,5]^3 with gcd 1 (1154 vectors): max egcd iterations of bezout(c) + kernel([w]) = 13; first maximiser c = (-5, -2, -5) (bezout 6 + kernel 7, w = [1, -3, 0])
+HKZC m=4: domain [-5,5]^4 with gcd 1 (13856 vectors): max egcd iterations of bezout(c) + kernel([w]) = 18; first maximiser c = (-5, -2, -2, -2) (bezout 7 + kernel 11, w = [1, -3, 1, -1])
+===== END q076/hkzc.out =====
+
+===== BEGIN q076/aff1.out | sha256 19979ad913913d4f7e7dc5929191b110b2df5a323ccd5b6b4d8859be95963cb2 =====
+AFF1: domain 0 < |z|^2 <= 14 in Z^5 (4222 vectors): max egcd iterations of affine_integer([z]) = 15, first maximiser z = (-1, -2, -2, -2, -1); max kernel-basis entry = 3 at z = (-3, -2, -1, 0, 0)
+===== END q076/aff1.out =====
+
+===== BEGIN q076/aff2.out | sha256 459056a090c4de40ea0a99fb07d46579f313692acebd56df29aec9f1b54699e3 =====
+AFF2: domain z with 3 <= |z|^2 <= 5 (282 vectors) x z2 with 0 < |z2|^2 <= cap(Z) (7664684 pairs): max egcd iterations of affine_integer([z, z2]) = 30 at (z, z2) = ((-1, -1, -1, -1, 1), (0, -3, 2, -2, -1)); max kernel-basis entry = 28 at (z, z2) = ((-1, 0, -1, 0, -1), (-2, 0, 5, 2, -2))
+===== END q076/aff2.out =====
+
+===== BEGIN domcount.out | sha256 972931ed44392061579b4d96b6e7cfe74f1050bb9362d7b230a52b56c645c256 =====
+HKZC m=2 primitive c in [-5,5]^2: 80
+HKZC m=3 primitive c in [-5,5]^3: 1154
+HKZC m=4 primitive c in [-5,5]^4: 13856
+AFF1 z in Z^5, 0<|z|^2<=14: 4222
+AFF2 bucket Z=3 |z|inf=1: 80 z x 45004 z2 (0<|z2|^2<=37) = 3600320 pairs
+AFF2 bucket Z=4 |z|inf=1: 80 z x 1902 z2 (0<|z2|^2<=10) = 152160 pairs
+AFF2 bucket Z=4 |z|inf=2: 10 z x 1902 z2 (0<|z2|^2<=10) = 19020 pairs
+AFF2 bucket Z=5 |z|inf=1: 32 z x 9152 z2 (0<|z2|^2<=19) = 292864 pairs
+AFF2 bucket Z=5 |z|inf=2: 80 z x 45004 z2 (0<|z2|^2<=37) = 3600320 pairs
+AFF2 total z 282, pairs 7664684
+===== END domcount.out =====
+
+===== BEGIN witness_trace.out | sha256 dec19cb2b209d0fa52de54990ff9c3b00eb64e43097d165247c4b6285928497e =====
+# PT019-Q082 witness_trace TEST | lattice.py da729a71...88bb | counter: settrace line events at L25 | python 3.12.16
+W HKZC c=(-5, -2): bezout 3 + kernel 7 = 10 (w=[1, -3]) expected (3, 7, 10) -> OK
+W HKZC c=(-5, -2, -5): bezout 6 + kernel 7 = 13 (w=[1, -3, 0]) expected (6, 7, 13) -> OK
+W HKZC c=(-5, -2, -2, -2): bezout 7 + kernel 11 = 18 (w=[1, -3, 1, -1]) expected (7, 11, 18) -> OK
+W AFF1 z=(-1,-2,-2,-2,-1): 15 expected 15 -> OK
+W AFF1 z=(-3,-2,-1,0,0): max kernel-basis entry 3 expected 3 -> OK
+W AFF2 (z,z2)=((-1, -1, -1, -1, 1),(0, -3, 2, -2, -1)): 30 expected 30 -> OK
+W AFF2 (z,z2)=((-1, 0, -1, 0, -1),(-2, 0, 5, 2, -2)): max kernel-basis entry 28 expected 28 -> OK (egcd 16; |z2|^2=37, cap 37)
+F HKZC m=2: 80 primitive c, trace max 10
+F HKZC m=3: 1154 primitive c, trace max 13
+F HKZC m=4: 13856 primitive c, trace max 18
+F AFF1: 4222 z, trace max 15, max kernel-basis entry 3
+S AFF2 seed 82: 40000 random in-domain pairs, trace max 28 (<= 30: True), max kernel-basis entry 24 (<= 28: True)
+X z2 = 0 (outside the 0 < |z2|^2 domain, allowed by selector L130 assert): 282 z, trace max 9
+RESULT TEST
+===== END witness_trace.out =====
+
+===== BEGIN PT019-Q071-RERUN-A03.txt（Hesper 2026-12-09 00:51 首次独立重跑回执）| sha256 f887f297c753d7041d93b4d98fff171a3fe2b31f76255a70965e7bdc3f1f732e =====
+PT019 Hesper independent rerun of Opus Q071-A02-v2 harness (2026-12-09 00:51 +08), python3 -I, frozen a49 selector.py 43310791… lattice.py da729a71…
+hkzc/aff1/aff2 outputs byte-IDENTICAL to Opus zip e48c94d1… members.
+010b017f7ac7788b6918f3b27f05a9b686b429b80bc39df2b948c973c6de582c  aff1.out
+c742dd5d5401b9ad48e92eb66c7d6de58481d7555b36a5850d37205371c461a1  aff2.out
+100c8aed859a044ba0c25e8f901d925653f8a3ee2a02d1cc9e5b7d2979e89f3f  hkzc.out
+===== END PT019-Q071-RERUN-A03.txt =====

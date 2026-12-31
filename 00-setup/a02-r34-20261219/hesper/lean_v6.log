@@ -1,0 +1,6 @@
+PT019/TFN_R34_v6.lean:425:9: warning: `div_le_div_iff` has been deprecated: use `div_le_div_iff₀` instead
+
+real	6m35.710s
+user	0m3.772s
+sys	0m1.455s
+rc=0

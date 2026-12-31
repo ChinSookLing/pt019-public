@@ -1,0 +1,856 @@
+{
+"fn|chain6_v10.certify2|from L562": {
+"in_A": 10,
+"in_u": 14,
+"in_x": 14,
+"n": 36,
+"out": 29
+},
+"fn|chain6_v10.certify2|from L579": {
+"in_A": 6,
+"in_u": 9,
+"in_x": 9,
+"n": 12,
+"out": 20
+},
+"fn|chain6_v10.f5_time|from L275": {
+"in_site": 0,
+"in_v": 11,
+"n": 48,
+"out": 11
+},
+"fn|chain6_v10.f5_time|from L317": {
+"in_site": 0,
+"in_v": 6,
+"n": 36,
+"out": 5
+},
+"fn|chain6_v10.lll34|from L541": {
+"in_x": 14,
+"n": 36,
+"out": 9
+},
+"fn|chain6_v10.relation_basis|from L522": {
+"in_x": 14,
+"n": 36,
+"out": 9
+},
+"fn|chain6_v10.solve|from L555": {
+"in_A": 10,
+"in_u": 14,
+"n": 36,
+"out": 14
+},
+"fn|chain6_v10.solve|from L577": {
+"in_A": 6,
+"in_u": 9,
+"n": 12,
+"out": 9
+},
+"fn|chain6_v10.solve|from L591": {
+"in_A": 4,
+"in_u": 14,
+"n": 36,
+"out": 14
+},
+"fn|chain6_v10.umn_r|from L522": {
+"in_A": 5,
+"n": 36,
+"out": 10
+},
+"fn|chain6_v10.zr_readout|from L541": {
+"in_Mrel": 9,
+"in_rho": 10,
+"in_th0": 8,
+"in_x": 14,
+"n": 72,
+"out": 18
+},
+"fn|m2_first.basis_rows|from L575": {
+"in_vecs": 3,
+"n": 12,
+"out": 3
+},
+"fn|m2_first.basis_rows|from L590": {
+"in_vecs": 4,
+"n": 36,
+"out": 3
+},
+"fn|m2_first.int_kernel|from L310": {
+"in_m": 3,
+"in_rows": 4,
+"n": 36,
+"out": 4
+},
+"fn|m2_first.int_kernel|from L345": {
+"in_m": 3,
+"in_rows": 14,
+"n": 36,
+"out": 13
+},
+"fn|m2_first.int_kernel|from L424": {
+"in_m": 3,
+"in_rows": 14,
+"n": 36,
+"out": 13
+},
+"fn|m2_first.int_kernel|from L553": {
+"in_m": 3,
+"in_rows": 7,
+"n": 36,
+"out": 7
+},
+"fn|m2_first.int_kernel|from L577": {
+"in_m": 3,
+"in_rows": 3,
+"n": 12,
+"out": 6
+},
+"fn|m2_first.int_kernel|from L591": {
+"in_m": 3,
+"in_rows": 3,
+"n": 36,
+"out": 4
+},
+"fn|m2_first.lr2sq_time|from L279": {
+"in_p": 14,
+"in_rho": 14,
+"in_s": 13,
+"in_theta": 12,
+"n": 28,
+"out": 19
+},
+"fn|m2_first.ok_closed|from L287": {
+"in_a": 29,
+"in_d": 29,
+"in_u": 14,
+"n": 48,
+"out": 0
+},
+"fn|m2_first.ok_closed|from L580": {
+"in_a": 18,
+"in_d": 20,
+"in_u": 9,
+"n": 12,
+"out": 0
+},
+"fn|m2_first.ok_closed|from L593": {
+"in_a": 29,
+"in_d": 29,
+"in_u": 14,
+"n": 36,
+"out": 0
+},
+"fn|m2_first.rank_exact|from L293": {
+"in_vecs": 5,
+"n": 38,
+"out": 2
+},
+"fn|m2_first.rank_exact|from L294": {
+"in_vecs": 5,
+"n": 180,
+"out": 2
+},
+"fn|m2_first.rank_exact|from L309": {
+"in_vecs": 5,
+"n": 180,
+"out": 2
+},
+"fn|m2_first.rank_exact|from L345": {
+"in_vecs": 9,
+"n": 36,
+"out": 2
+},
+"fn|m2_first.rank_exact|from L371": {
+"in_vecs": 9,
+"n": 72,
+"out": 2
+},
+"fn|m2_first.rank_exact|from L558": {
+"in_vecs": 10,
+"n": 36,
+"out": 2
+},
+"fn|m2_first.rank_exact|from L559": {
+"in_vecs": 10,
+"n": 36,
+"out": 2
+},
+"fn|m2_first.rank_exact|from L575": {
+"in_vecs": 3,
+"n": 282,
+"out": 3
+},
+"fn|m2_first.rank_exact|from L576": {
+"in_vecs": 3,
+"n": 12,
+"out": 2
+},
+"fn|m2_first.rank_exact|from L578": {
+"in_vecs": 6,
+"n": 12,
+"out": 2
+},
+"fn|m2_first.rank_exact|from L581": {
+"in_vecs": 6,
+"n": 12,
+"out": 2
+},
+"fn|m2_first.rank_exact|from L590": {
+"in_vecs": 4,
+"n": 1634,
+"out": 2
+},
+"fn|m2_first.rank_exact|from L614": {
+"in_vecs": 4,
+"n": 1522,
+"out": 3
+},
+"fn|zrd4.failure_ok|from L546": {
+"in_b1": 7,
+"in_r": 3,
+"in_rho": 10,
+"n": 36,
+"out": 0
+},
+"fn|zrd4.relation_basis|from L345": {
+"in_x": 14,
+"n": 36,
+"out": 9
+},
+"frac|_add|chain6.py:dot:L32 <- chain6_v10.py:_chain:L522": {
+"n": 3048,
+"operand_bits": 31,
+"transient_bits_le": 33
+},
+"frac|_add|chain6_v10.py:<genexpr>:L277 <- chain6_v10.py:certify2:L277": {
+"n": 240,
+"operand_bits": 22,
+"transient_bits_le": 21
+},
+"frac|_add|chain6_v10.py:<genexpr>:L392 <- chain6_v10.py:_chain:L541": {
+"n": 18616,
+"operand_bits": 34,
+"transient_bits_le": 32
+},
+"frac|_add|chain6_v10.py:certify2:L282": {
+"n": 42759,
+"operand_bits": 134,
+"transient_bits_le": 135
+},
+"frac|_add|chain6_v10.py:dot:L181 <- chain6_v10.py:_chain:L522": {
+"n": 600,
+"operand_bits": 11,
+"transient_bits_le": 13
+},
+"frac|_add|chain6_v10.py:dot:L181 <- chain6_v10.py:_chain:L541": {
+"n": 3836,
+"operand_bits": 31,
+"transient_bits_le": 33
+},
+"frac|_add|chain6_v10.py:f5_time:L251 <- chain6_v10.py:_chain:L522": {
+"n": 32,
+"operand_bits": 3,
+"transient_bits_le": 7
+},
+"frac|_add|chain6_v10.py:f5_time:L251 <- chain6_v10.py:certify2:L275": {
+"n": 68,
+"operand_bits": 8,
+"transient_bits_le": 11
+},
+"frac|_add|chain6_v10.py:gso:L408 <- chain6_v10.py:_chain:L541": {
+"n": 3600,
+"operand_bits": 53,
+"transient_bits_le": 54
+},
+"frac|_add|chain6_v10.py:lll34:L428 <- chain6_v10.py:_chain:L541": {
+"n": 202,
+"operand_bits": 26,
+"transient_bits_le": 29
+},
+"frac|_add|chain6_v10.py:zr_readout:L393 <- chain6_v10.py:_chain:L541": {
+"n": 1501,
+"operand_bits": 32,
+"transient_bits_le": 34
+},
+"frac|_add|m2_first.py:lr2sq_time:L180 <- chain6_v10.py:certify2:L279": {
+"n": 28,
+"operand_bits": 19,
+"transient_bits_le": 29
+},
+"frac|_add|m2_first.py:lr2sq_time:L184 <- chain6_v10.py:certify2:L279": {
+"n": 28,
+"operand_bits": 19,
+"transient_bits_le": 24
+},
+"frac|_add|m2_first.py:lr2sq_time:L189 <- chain6_v10.py:certify2:L279": {
+"n": 28,
+"operand_bits": 23,
+"transient_bits_le": 31
+},
+"frac|_add|zrd4.py:gso:L32 <- chain6_v10.py:_chain:L522": {
+"n": 3048,
+"operand_bits": 53,
+"transient_bits_le": 54
+},
+"frac|_add|zrd4.py:lagrange:L65 <- chain6_v10.py:_chain:L522": {
+"n": 58,
+"operand_bits": 24,
+"transient_bits_le": 26
+},
+"frac|_add|zrd4.py:lll:L48 <- chain6_v10.py:_chain:L522": {
+"n": 132,
+"operand_bits": 26,
+"transient_bits_le": 29
+},
+"frac|_div|chain6_v10.py:certify2:L282": {
+"n": 694,
+"operand_bits": 33,
+"transient_bits_le": 38
+},
+"frac|_div|chain6_v10.py:f5_time:L251 <- chain6_v10.py:_chain:L522": {
+"n": 68,
+"operand_bits": 5,
+"transient_bits_le": 6
+},
+"frac|_div|chain6_v10.py:f5_time:L251 <- chain6_v10.py:certify2:L275": {
+"n": 116,
+"operand_bits": 11,
+"transient_bits_le": 12
+},
+"frac|_div|chain6_v10.py:gso:L407 <- chain6_v10.py:_chain:L541": {
+"n": 830,
+"operand_bits": 26,
+"transient_bits_le": 27
+},
+"frac|_div|chain6_v10.py:solve:L212 <- chain6_v10.py:_chain:L555": {
+"n": 268,
+"operand_bits": 10,
+"transient_bits_le": 15
+},
+"frac|_div|chain6_v10.py:solve:L212 <- chain6_v10.py:handle:L577": {
+"n": 86,
+"operand_bits": 6,
+"transient_bits_le": 9
+},
+"frac|_div|chain6_v10.py:solve:L212 <- chain6_v10.py:handle:L591": {
+"n": 191,
+"operand_bits": 4,
+"transient_bits_le": 5
+},
+"frac|_div|chain6_v10.py:solve:L215 <- chain6_v10.py:_chain:L555": {
+"n": 84,
+"operand_bits": 21,
+"transient_bits_le": 15
+},
+"frac|_div|chain6_v10.py:solve:L215 <- chain6_v10.py:handle:L577": {
+"n": 24,
+"operand_bits": 14,
+"transient_bits_le": 10
+},
+"frac|_div|chain6_v10.py:solve:L215 <- chain6_v10.py:handle:L591": {
+"n": 108,
+"operand_bits": 15,
+"transient_bits_le": 15
+},
+"frac|_div|chain6_v10.py:umn_r:L302 <- chain6_v10.py:_chain:L522": {
+"n": 53,
+"operand_bits": 2,
+"transient_bits_le": 3
+},
+"frac|_div|chain6_v10.py:zr_readout:L380 <- chain6_v10.py:_chain:L541": {
+"n": 1488,
+"operand_bits": 14,
+"transient_bits_le": 17
+},
+"frac|_div|chain6_v10.py:zr_readout:L382 <- chain6_v10.py:_chain:L541": {
+"n": 960,
+"operand_bits": 20,
+"transient_bits_le": 18
+},
+"frac|_div|m2_first.py:lr2sq_time:L183 <- chain6_v10.py:certify2:L279": {
+"n": 28,
+"operand_bits": 14,
+"transient_bits_le": 20
+},
+"frac|_div|m2_first.py:lr2sq_time:L189 <- chain6_v10.py:certify2:L279": {
+"n": 28,
+"operand_bits": 29,
+"transient_bits_le": 20
+},
+"frac|_div|m2_first.py:rank_exact:L93 <- chain6_v10.py:_chain:L522": {
+"n": 879,
+"operand_bits": 14,
+"transient_bits_le": 17
+},
+"frac|_div|m2_first.py:rank_exact:L93 <- chain6_v10.py:_chain:L541": {
+"n": 234,
+"operand_bits": 14,
+"transient_bits_le": 17
+},
+"frac|_div|m2_first.py:rank_exact:L93 <- chain6_v10.py:_chain:L558": {
+"n": 268,
+"operand_bits": 10,
+"transient_bits_le": 15
+},
+"frac|_div|m2_first.py:rank_exact:L93 <- chain6_v10.py:_chain:L559": {
+"n": 268,
+"operand_bits": 10,
+"transient_bits_le": 15
+},
+"frac|_div|m2_first.py:rank_exact:L93 <- chain6_v10.py:handle:L575": {
+"n": 2167,
+"operand_bits": 9,
+"transient_bits_le": 10
+},
+"frac|_div|m2_first.py:rank_exact:L93 <- chain6_v10.py:handle:L576": {
+"n": 64,
+"operand_bits": 6,
+"transient_bits_le": 7
+},
+"frac|_div|m2_first.py:rank_exact:L93 <- chain6_v10.py:handle:L578": {
+"n": 86,
+"operand_bits": 6,
+"transient_bits_le": 9
+},
+"frac|_div|m2_first.py:rank_exact:L93 <- chain6_v10.py:handle:L581": {
+"n": 86,
+"operand_bits": 6,
+"transient_bits_le": 9
+},
+"frac|_div|m2_first.py:rank_exact:L93 <- chain6_v10.py:handle:L590": {
+"n": 8747,
+"operand_bits": 4,
+"transient_bits_le": 5
+},
+"frac|_div|zrd4.py:failure_ok:L85 <- chain6_v10.py:_chain:L546": {
+"n": 12,
+"operand_bits": 11,
+"transient_bits_le": 18
+},
+"frac|_div|zrd4.py:gso:L30 <- chain6_v10.py:_chain:L522": {
+"n": 762,
+"operand_bits": 26,
+"transient_bits_le": 27
+},
+"frac|_mul|chain6.py:<genexpr>:L32 <- chain6_v10.py:_chain:L522": {
+"n": 3048,
+"operand_bits": 24,
+"transient_bits_le": 32
+},
+"frac|_mul|chain6_v10.py:<genexpr>:L181 <- chain6_v10.py:_chain:L522": {
+"n": 600,
+"operand_bits": 8,
+"transient_bits_le": 12
+},
+"frac|_mul|chain6_v10.py:<genexpr>:L181 <- chain6_v10.py:_chain:L541": {
+"n": 3836,
+"operand_bits": 24,
+"transient_bits_le": 32
+},
+"frac|_mul|chain6_v10.py:<genexpr>:L277 <- chain6_v10.py:certify2:L277": {
+"n": 720,
+"operand_bits": 17,
+"transient_bits_le": 23
+},
+"frac|_mul|chain6_v10.py:<genexpr>:L319 <- chain6_v10.py:_chain:L522": {
+"n": 180,
+"operand_bits": 10,
+"transient_bits_le": 11
+},
+"frac|_mul|chain6_v10.py:<genexpr>:L392 <- chain6_v10.py:_chain:L541": {
+"n": 18616,
+"operand_bits": 31,
+"transient_bits_le": 34
+},
+"frac|_mul|chain6_v10.py:<genexpr>:L396 <- chain6_v10.py:_chain:L541": {
+"n": 80,
+"operand_bits": 18,
+"transient_bits_le": 31
+},
+"frac|_mul|chain6_v10.py:<genexpr>:L408 <- chain6_v10.py:_chain:L541": {
+"n": 3600,
+"operand_bits": 26,
+"transient_bits_le": 52
+},
+"frac|_mul|chain6_v10.py:_chain:L531": {
+"n": 36,
+"operand_bits": 10,
+"transient_bits_le": 11
+},
+"frac|_mul|chain6_v10.py:_chain:L545": {
+"n": 36,
+"operand_bits": 10,
+"transient_bits_le": 11
+},
+"frac|_mul|chain6_v10.py:certify2:L275": {
+"n": 96,
+"operand_bits": 11,
+"transient_bits_le": 17
+},
+"frac|_mul|chain6_v10.py:certify2:L282": {
+"n": 73346,
+"operand_bits": 136,
+"transient_bits_le": 135
+},
+"frac|_mul|chain6_v10.py:f5_time:L251 <- chain6_v10.py:_chain:L522": {
+"n": 172,
+"operand_bits": 5,
+"transient_bits_le": 10
+},
+"frac|_mul|chain6_v10.py:f5_time:L251 <- chain6_v10.py:certify2:L275": {
+"n": 257,
+"operand_bits": 11,
+"transient_bits_le": 18
+},
+"frac|_mul|chain6_v10.py:gso:L407 <- chain6_v10.py:_chain:L541": {
+"n": 3180,
+"operand_bits": 26,
+"transient_bits_le": 48
+},
+"frac|_mul|chain6_v10.py:lll34:L431 <- chain6_v10.py:_chain:L541": {
+"n": 168,
+"operand_bits": 54,
+"transient_bits_le": 54
+},
+"frac|_mul|chain6_v10.py:solve:L212 <- chain6_v10.py:_chain:L555": {
+"n": 894,
+"operand_bits": 20,
+"transient_bits_le": 21
+},
+"frac|_mul|chain6_v10.py:solve:L212 <- chain6_v10.py:handle:L577": {
+"n": 258,
+"operand_bits": 13,
+"transient_bits_le": 14
+},
+"frac|_mul|chain6_v10.py:solve:L212 <- chain6_v10.py:handle:L591": {
+"n": 735,
+"operand_bits": 15,
+"transient_bits_le": 16
+},
+"frac|_mul|chain6_v10.py:umn_r:L302 <- chain6_v10.py:_chain:L522": {
+"n": 197,
+"operand_bits": 2,
+"transient_bits_le": 3
+},
+"frac|_mul|chain6_v10.py:umn_r:L303 <- chain6_v10.py:_chain:L522": {
+"n": 182,
+"operand_bits": 2,
+"transient_bits_le": 3
+},
+"frac|_mul|chain6_v10.py:umn_r:L306 <- chain6_v10.py:_chain:L522": {
+"n": 110,
+"operand_bits": 2,
+"transient_bits_le": 3
+},
+"frac|_mul|chain6_v10.py:umn_r:L317 <- chain6_v10.py:_chain:L522": {
+"n": 120,
+"operand_bits": 5,
+"transient_bits_le": 9
+},
+"frac|_mul|chain6_v10.py:zr_readout:L380 <- chain6_v10.py:_chain:L541": {
+"n": 5568,
+"operand_bits": 16,
+"transient_bits_le": 21
+},
+"frac|_mul|chain6_v10.py:zr_readout:L388 <- chain6_v10.py:_chain:L541": {
+"n": 3456,
+"operand_bits": 20,
+"transient_bits_le": 21
+},
+"frac|_mul|chain6_v10.py:zr_readout:L393 <- chain6_v10.py:_chain:L541": {
+"n": 1501,
+"operand_bits": 31,
+"transient_bits_le": 33
+},
+"frac|_mul|m2_first.py:lr2sq_time:L179 <- chain6_v10.py:certify2:L279": {
+"n": 56,
+"operand_bits": 14,
+"transient_bits_le": 24
+},
+"frac|_mul|m2_first.py:lr2sq_time:L180 <- chain6_v10.py:certify2:L279": {
+"n": 56,
+"operand_bits": 14,
+"transient_bits_le": 15
+},
+"frac|_mul|m2_first.py:lr2sq_time:L184 <- chain6_v10.py:certify2:L279": {
+"n": 56,
+"operand_bits": 19,
+"transient_bits_le": 20
+},
+"frac|_mul|m2_first.py:lr2sq_time:L185 <- chain6_v10.py:certify2:L279": {
+"n": 56,
+"operand_bits": 25,
+"transient_bits_le": 37
+},
+"frac|_mul|m2_first.py:lr2sq_time:L193 <- chain6_v10.py:certify2:L279": {
+"n": 56,
+"operand_bits": 19,
+"transient_bits_le": 30
+},
+"frac|_mul|m2_first.py:rank_exact:L94 <- chain6_v10.py:_chain:L522": {
+"n": 2904,
+"operand_bits": 16,
+"transient_bits_le": 21
+},
+"frac|_mul|m2_first.py:rank_exact:L94 <- chain6_v10.py:_chain:L541": {
+"n": 606,
+"operand_bits": 16,
+"transient_bits_le": 16
+},
+"frac|_mul|m2_first.py:rank_exact:L94 <- chain6_v10.py:_chain:L558": {
+"n": 626,
+"operand_bits": 14,
+"transient_bits_le": 16
+},
+"frac|_mul|m2_first.py:rank_exact:L94 <- chain6_v10.py:_chain:L559": {
+"n": 626,
+"operand_bits": 14,
+"transient_bits_le": 16
+},
+"frac|_mul|m2_first.py:rank_exact:L94 <- chain6_v10.py:handle:L575": {
+"n": 10835,
+"operand_bits": 10,
+"transient_bits_le": 16
+},
+"frac|_mul|m2_first.py:rank_exact:L94 <- chain6_v10.py:handle:L576": {
+"n": 320,
+"operand_bits": 6,
+"transient_bits_le": 8
+},
+"frac|_mul|m2_first.py:rank_exact:L94 <- chain6_v10.py:handle:L578": {
+"n": 172,
+"operand_bits": 9,
+"transient_bits_le": 9
+},
+"frac|_mul|m2_first.py:rank_exact:L94 <- chain6_v10.py:handle:L581": {
+"n": 172,
+"operand_bits": 9,
+"transient_bits_le": 9
+},
+"frac|_mul|m2_first.py:rank_exact:L94 <- chain6_v10.py:handle:L590": {
+"n": 43735,
+"operand_bits": 4,
+"transient_bits_le": 6
+},
+"frac|_mul|zrd4.py:<genexpr>:L32 <- chain6_v10.py:_chain:L522": {
+"n": 3048,
+"operand_bits": 26,
+"transient_bits_le": 52
+},
+"frac|_mul|zrd4.py:<genexpr>:L58 <- chain6_v10.py:_chain:L522": {
+"n": 24,
+"operand_bits": 37,
+"transient_bits_le": 38
+},
+"frac|_mul|zrd4.py:failure_ok:L85 <- chain6_v10.py:_chain:L546": {
+"n": 84,
+"operand_bits": 12,
+"transient_bits_le": 16
+},
+"frac|_mul|zrd4.py:failure_ok:L86 <- chain6_v10.py:_chain:L546": {
+"n": 96,
+"operand_bits": 20,
+"transient_bits_le": 21
+},
+"frac|_mul|zrd4.py:gram_dets:L37 <- chain6_v10.py:_chain:L522": {
+"n": 36,
+"operand_bits": 28,
+"transient_bits_le": 29
+},
+"frac|_mul|zrd4.py:gso:L31 <- chain6_v10.py:_chain:L522": {
+"n": 3048,
+"operand_bits": 26,
+"transient_bits_le": 48
+},
+"frac|_mul|zrd4.py:lll:L51 <- chain6_v10.py:_chain:L522": {
+"n": 98,
+"operand_bits": 54,
+"transient_bits_le": 54
+},
+"frac|_sub|chain6_v10.py:<genexpr>:L277 <- chain6_v10.py:certify2:L277": {
+"n": 240,
+"operand_bits": 11,
+"transient_bits_le": 14
+},
+"frac|_sub|chain6_v10.py:<genexpr>:L319 <- chain6_v10.py:_chain:L522": {
+"n": 180,
+"operand_bits": 5,
+"transient_bits_le": 8
+},
+"frac|_sub|chain6_v10.py:<genexpr>:L396 <- chain6_v10.py:_chain:L541": {
+"n": 80,
+"operand_bits": 30,
+"transient_bits_le": 31
+},
+"frac|_sub|chain6_v10.py:certify2:L282": {
+"n": 30947,
+"operand_bits": 134,
+"transient_bits_le": 137
+},
+"frac|_sub|chain6_v10.py:f5_time:L251 <- chain6_v10.py:_chain:L522": {
+"n": 362,
+"operand_bits": 9,
+"transient_bits_le": 11
+},
+"frac|_sub|chain6_v10.py:f5_time:L251 <- chain6_v10.py:certify2:L275": {
+"n": 547,
+"operand_bits": 17,
+"transient_bits_le": 19
+},
+"frac|_sub|chain6_v10.py:gso:L407 <- chain6_v10.py:_chain:L541": {
+"n": 3180,
+"operand_bits": 48,
+"transient_bits_le": 49
+},
+"frac|_sub|chain6_v10.py:lll34:L431 <- chain6_v10.py:_chain:L541": {
+"n": 168,
+"operand_bits": 52,
+"transient_bits_le": 55
+},
+"frac|_sub|chain6_v10.py:nrm:L179 <- chain6_v10.py:_chain:L522": {
+"n": 360,
+"operand_bits": 9,
+"transient_bits_le": 11
+},
+"frac|_sub|chain6_v10.py:nrm:L179 <- chain6_v10.py:certify2:L277": {
+"n": 480,
+"operand_bits": 17,
+"transient_bits_le": 19
+},
+"frac|_sub|chain6_v10.py:solve:L212 <- chain6_v10.py:_chain:L555": {
+"n": 894,
+"operand_bits": 21,
+"transient_bits_le": 23
+},
+"frac|_sub|chain6_v10.py:solve:L212 <- chain6_v10.py:handle:L577": {
+"n": 258,
+"operand_bits": 14,
+"transient_bits_le": 16
+},
+"frac|_sub|chain6_v10.py:solve:L212 <- chain6_v10.py:handle:L591": {
+"n": 735,
+"operand_bits": 16,
+"transient_bits_le": 18
+},
+"frac|_sub|chain6_v10.py:umn_r:L306 <- chain6_v10.py:_chain:L522": {
+"n": 55,
+"operand_bits": 2,
+"transient_bits_le": 4
+},
+"frac|_sub|chain6_v10.py:zr_readout:L380 <- chain6_v10.py:_chain:L541": {
+"n": 5568,
+"operand_bits": 21,
+"transient_bits_le": 23
+},
+"frac|_sub|chain6_v10.py:zr_readout:L383 <- chain6_v10.py:_chain:L541": {
+"n": 1344,
+"operand_bits": 17,
+"transient_bits_le": 22
+},
+"frac|_sub|chain6_v10.py:zr_readout:L388 <- chain6_v10.py:_chain:L541": {
+"n": 3456,
+"operand_bits": 20,
+"transient_bits_le": 23
+},
+"frac|_sub|chain6_v10.py:zr_readout:L395 <- chain6_v10.py:_chain:L541": {
+"n": 26,
+"operand_bits": 31,
+"transient_bits_le": 33
+},
+"frac|_sub|m2_first.py:lr2sq_time:L179 <- chain6_v10.py:certify2:L279": {
+"n": 28,
+"operand_bits": 23,
+"transient_bits_le": 25
+},
+"frac|_sub|m2_first.py:lr2sq_time:L180 <- chain6_v10.py:certify2:L279": {
+"n": 28,
+"operand_bits": 19,
+"transient_bits_le": 29
+},
+"frac|_sub|m2_first.py:lr2sq_time:L183 <- chain6_v10.py:certify2:L279": {
+"n": 28,
+"operand_bits": 19,
+"transient_bits_le": 21
+},
+"frac|_sub|m2_first.py:lr2sq_time:L184 <- chain6_v10.py:certify2:L279": {
+"n": 28,
+"operand_bits": 19,
+"transient_bits_le": 26
+},
+"frac|_sub|m2_first.py:lr2sq_time:L185 <- chain6_v10.py:certify2:L279": {
+"n": 28,
+"operand_bits": 36,
+"transient_bits_le": 38
+},
+"frac|_sub|m2_first.py:lr2sq_time:L192 <- chain6_v10.py:certify2:L279": {
+"n": 28,
+"operand_bits": 19,
+"transient_bits_le": 21
+},
+"frac|_sub|m2_first.py:lr2sq_time:L193 <- chain6_v10.py:certify2:L279": {
+"n": 56,
+"operand_bits": 30,
+"transient_bits_le": 31
+},
+"frac|_sub|m2_first.py:rank_exact:L94 <- chain6_v10.py:_chain:L522": {
+"n": 2904,
+"operand_bits": 21,
+"transient_bits_le": 23
+},
+"frac|_sub|m2_first.py:rank_exact:L94 <- chain6_v10.py:_chain:L541": {
+"n": 606,
+"operand_bits": 15,
+"transient_bits_le": 18
+},
+"frac|_sub|m2_first.py:rank_exact:L94 <- chain6_v10.py:_chain:L558": {
+"n": 626,
+"operand_bits": 15,
+"transient_bits_le": 17
+},
+"frac|_sub|m2_first.py:rank_exact:L94 <- chain6_v10.py:_chain:L559": {
+"n": 626,
+"operand_bits": 15,
+"transient_bits_le": 17
+},
+"frac|_sub|m2_first.py:rank_exact:L94 <- chain6_v10.py:handle:L575": {
+"n": 10835,
+"operand_bits": 15,
+"transient_bits_le": 18
+},
+"frac|_sub|m2_first.py:rank_exact:L94 <- chain6_v10.py:handle:L576": {
+"n": 320,
+"operand_bits": 7,
+"transient_bits_le": 9
+},
+"frac|_sub|m2_first.py:rank_exact:L94 <- chain6_v10.py:handle:L578": {
+"n": 172,
+"operand_bits": 8,
+"transient_bits_le": 10
+},
+"frac|_sub|m2_first.py:rank_exact:L94 <- chain6_v10.py:handle:L581": {
+"n": 172,
+"operand_bits": 8,
+"transient_bits_le": 10
+},
+"frac|_sub|m2_first.py:rank_exact:L94 <- chain6_v10.py:handle:L590": {
+"n": 43735,
+"operand_bits": 5,
+"transient_bits_le": 7
+},
+"frac|_sub|zrd4.py:<genexpr>:L58 <- chain6_v10.py:_chain:L522": {
+"n": 24,
+"operand_bits": 35,
+"transient_bits_le": 38
+},
+"frac|_sub|zrd4.py:gso:L31 <- chain6_v10.py:_chain:L522": {
+"n": 3048,
+"operand_bits": 48,
+"transient_bits_le": 49
+},
+"frac|_sub|zrd4.py:lll:L51 <- chain6_v10.py:_chain:L522": {
+"n": 98,
+"operand_bits": 52,
+"transient_bits_le": 55
+}
+}

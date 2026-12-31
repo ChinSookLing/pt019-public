@@ -1,0 +1,11 @@
+PT019-FAREY-OPUS-A02.md: OK
+lemma_o1.py: OK
+o_attack.py: OK
+o_check.py: OK
+o_which.py: OK
+out/lemma_o1.out: OK
+out/o_attack.out: OK
+out/o_check.out: OK
+out/o_which.out: OK
+replay.sh: OK
+FAREY-OPUS A02 replay 2/2 OK (o_attack.py not rerun)

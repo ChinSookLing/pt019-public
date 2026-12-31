@@ -1,0 +1,12 @@
+PASS manifest 16
+PASS D3 15 witnesses including seven supplied scale checks
+PASS nonzero triples tested 559104 B=3..23
+PASS reversed orientation arithmetic only, no box enumeration
+PASS Lean Rank12
+PASS Lean Edges12
+PASS Lean Merge12
+PASS Lean Child12
+PASS Lean Bounds12
+PASS axiom reports 29
+REPLAY PASS / literal RANK-GATE verdict FAIL
+ELAPSED 49 s

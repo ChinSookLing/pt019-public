@@ -1,0 +1,14 @@
+ZR-STRESS seed=7 rank 2: 400 families/x, fired 329, failed 71, on failure max rho*|b1|_1 = 0.4467; LR2-SQ condition held but ZR failed: 0
+ZR-STRESS seed=7 rank 3: 400 families/x, fired 151, failed 249, on failure max rho*|b1|_1 = 0.5037
+ZR-STRESS seed=7 rank 4: 400 families/x, fired 9, failed 391, on failure max rho*|b1|_1 = 0.3524
+Q092 F5: F5-INT centre calls 1643 (distinct v 884), by site {'umn_r3': 489, 'umn_r4': 434, 'zr_stress2': 720}, branches {'F3': 810, 'U3-2+1': 285, 'U3-T1': 7, 'U3-T2': 66, 'm0': 414, 'm2': 59, 'm3': 2}, #distinct|v| {1: 4, 2: 184, 3: 622, 4: 833}, strict 508, max d 125; out-of-domain 0, fail/raise 0; CHECK5 pass 1643 fail 0
+Q095 F5-adapter: calls 1643, dedupe removed rows 1643, sign normalised 1627, idempotent 1643; passed lengths {1: 4, 2: 184, 3: 622, 4: 833}
+Q095 FAILCHK zr seed=7 stress rank 4: ZR failures 391; relation valid 391; used basis meets signed cond 355 (S 379, Lv 367); rank-drop ok n/a; |b1|_inf bound 391; l2 bound 391; worst h/bound 0.0516 | sandbox signed-type basis: valid+cond 391, same b1 342, same basis 88, ZR closes 0, bound 391
+Q095 FAILCHK zr seed=7 stress rank 3: ZR failures 249; relation valid 249; used basis meets signed cond 240 (S 249, Lagr 240); rank-drop ok n/a; |b1|_inf bound 249; l2 bound 249; worst h/bound 0.3407 | sandbox signed-type basis: valid+cond 249, same b1 240, same basis 168, ZR closes 0, bound 249
+ZR-STRESS seed=8 rank 2: 3000 families/x, fired 2481, failed 519, on failure max rho*|b1|_1 = 0.4600; LR2-SQ condition held but ZR failed: 0
+ZR-STRESS seed=8 rank 3: 3000 families/x, fired 1214, failed 1786, on failure max rho*|b1|_1 = 0.7333
+ZR-STRESS seed=8 rank 4: 3000 families/x, fired 80, failed 2920, on failure max rho*|b1|_1 = 0.4444
+Q092 F5: F5-INT centre calls 12054 (distinct v 3294), by site {'umn_r3': 3737, 'umn_r4': 3312, 'zr_stress2': 5005}, branches {'F3': 6163, 'U3-2+1': 2044, 'U3-T0': 1, 'U3-T1': 23, 'U3-T2': 447, 'm0': 2944, 'm2': 412, 'm3': 20}, #distinct|v| {1: 71, 2: 1376, 3: 4716, 4: 5891}, strict 3655, max d 125; out-of-domain 0, fail/raise 0; CHECK5 pass 12054 fail 0
+Q095 F5-adapter: calls 12054, dedupe removed rows 12054, sign normalised 11890, idempotent 12054; passed lengths {1: 71, 2: 1376, 3: 4716, 4: 5891}
+Q095 FAILCHK zr seed=8 stress rank 4: ZR failures 2920; relation valid 2920; used basis meets signed cond 2677 (S 2810, Lv 2783); rank-drop ok n/a; |b1|_inf bound 2920; l2 bound 2920; worst h/bound 0.0495 | sandbox signed-type basis: valid+cond 2920, same b1 2525, same basis 711, ZR closes 0, bound 2920
+Q095 FAILCHK zr seed=8 stress rank 3: ZR failures 1786; relation valid 1786; used basis meets signed cond 1697 (S 1786, Lagr 1697); rank-drop ok n/a; |b1|_inf bound 1786; l2 bound 1786; worst h/bound 0.4714 | sandbox signed-type basis: valid+cond 1786, same b1 1690, same basis 1158, ZR closes 0, bound 1786

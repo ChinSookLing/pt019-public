@@ -1,0 +1,54 @@
+--- q109/chain6_v6.py
++++ q137/chain6_v7.py
+@@ -1,4 +1,12 @@
+-"""PT019-Q109 (Hesper, A03) chain6_v6.py = Q101 chain6_v5.py (dbc1e002...) with the A49-T01 call rebound to poly45 v2
++"""PT019-Q137 (Hesper, A03) chain6_v7.py = Q109 chain6_v6.py (522794c9...) with the CL6 R12 four-deletion loop replaced by
++the fixed single deletion in canonical order (GPT Q116-A00 sec 2; Q134-A00 sec (d)/(e)1; path table v1.0 row 6.2). TEST harness.
++Single change, in handle() dim L = 4 only: Bl = M.basis_rows(lv) (canonical order = frozen m2_first sort key (max|h|, h),
++greedy independent), keep Bl[:R12DROP] with R12DROP = 3, i.e. delete the last row Bl[3]; one int_kernel / solve / certify2
++on the rank-2 auxiliary family (was: four deletions, route of the last reported). The `drop` loop is gone; no other loop
++around R12. Each R12 call is recorded to env Q137_R12TSV. Everything else (ZR, C3, F5-INT, A49 rebind, random streams,
++other output lines) is unchanged.
++--- Q109 docstring follows ---
++PT019-Q109 (Hesper, A03) chain6_v6.py = Q101 chain6_v5.py (dbc1e002...) with the A49-T01 call rebound to poly45 v2
+ (GPT Q090-A00 sec 3, Q106-A00 sec 3, Q108-A00: I4 engineering rebind). TEST harness. Single change:
+  the A49-T01 package loaded by cl7load v3.1 (7272416b..., file unchanged) is PT019-Q109-A49-T01-selector-v0.1-poly45v2.zip
+  (a67b381d...): selector.py 43310791..., lattice.py da729a71..., finite.json ac9e2b95... byte-identical to the frozen v0.1
+@@ -139,6 +147,8 @@
+ K1BOUND = 3 * H * H + HI * HI + HN * HN     # 634: max squared norm of a lift
+ USE_ZR = True
+ STATS = dict(zr_try=0, zr_fire=0, zr_fail=0, zr_fail_ratio=[], c1_hit=0, descents=0)
++R12DROP = 3                   # Q137: canonical-order fixed single deletion for CL6 dim L = 4 (delete last basis_rows row)
++R12REC = []                   # Q137: one record per R12 call
+ 
+ def nrm(x):
+     x = x - floor(x); return min(x, 1 - x)
+@@ -512,14 +522,20 @@
+         for v in u: g = gcd(g, v)
+         assert sum(v * v for v in u) // (g * g) <= K1BOUND ** 4                   # K1(6): ||g||_2 <= 634^2
+         Bl = M.basis_rows(lv); assert len(Bl) == 4
+-        res = []
+-        for drop in range(4):
+-            three = [b for q, b in enumerate(Bl) if q != drop]
+-            Kk = M.int_kernel(three, n); A = [[Kk[q][i] for q in range(2)] for i in range(n)]; x = solve(A, u)
+-            how, a_, D_, L = certify2(u, A, x); res.append(how)
+-            assert M.ok_closed(u, a_, D_)
+-        log.append('dim 4: K1 ok (|g|^2=%d <= 634^4); R12 four drops: %s' % (sum(v * v for v in u) // (g * g), ','.join(res)))
+-        return log, res[-1]
++        three = Bl[:R12DROP]; assert len(three) == 3 and M.rank_exact(three) == 3          # Q137: delete Bl[3] only
++        Kk = M.int_kernel(three, n); A = [[Kk[q][i] for q in range(2)] for i in range(n)]; x = solve(A, u)
++        assert M.rank_exact(A) == 2 and [dot(rw, x) for rw in A] == list(u)
++        how, a_, D_, L = certify2(u, A, x)
++        assert M.ok_closed(u, a_, D_)
++        R12REC.append((tuple(u), [tuple(b) for b in Bl], R12DROP, tuple(Bl[R12DROP]), M.rank_exact(A), how, a_, D_))
++        _t = os.environ.get('Q137_R12TSV')
++        if _t:
++            with open(_t, 'a') as f:
++                f.write('%s\t%s\t%d\t%s\t%d\t%s\t%d\t%d\n' % (','.join(map(str, u)), ';'.join(','.join(map(str, b)) for b in Bl),
++                        R12DROP, ','.join(map(str, Bl[R12DROP])), M.rank_exact(A), how, a_, D_))
++        log.append('dim 4: K1 ok (|g|^2=%d <= 634^4); R12 single drop (canonical order, drop=%d last): %s witness %d/%d'
++                   % (sum(v * v for v in u) // (g * g), R12DROP, how, a_, D_))
++        return log, how
+     Bl = M.basis_rows(lv); r = n - d
+     Kk = M.int_kernel(Bl, n); A = [[Kk[q][i] for q in range(r)] for i in range(n)]; x = solve(A, u)
+     a_, D_, how = chain(u, A, x, log)

@@ -1,0 +1,5 @@
+AP n=7: ['17/28', '3/28', '5/7'] [[5], [1], []]
+AP odd from 7 to 401: 198
+GCD=1 family: 49 cases, 455 times
+Prime-power shift orders: 40 row and phase checks: 7492
+DOUBLE CHECKS OK

@@ -1,0 +1,42 @@
+id	file	lines	status
+E01	q132/cl7chain_v4/dispatch7.py	L30-38	archive; not fresh full binding
+E02	q132/cl7chain_v4/dom7.py	L30-51	archive; not fresh full binding
+E03	q132/cl7chain_v4/dispatch7.py	L39-42	archive; not fresh full binding
+E04	q210/g2cl7_v4.py	L99-122 (umn_r7 L56-84; rel_basis L86-87; fail_bound L89-94)	archive; not fresh full binding
+E04z	q210/g2cl7_v4.py	L96-97, L105-110	archive; not fresh full binding
+E05	srczip/Q058/A/q058/g7.py (loaded from q099/frozen/q058 path)	L169ff (dispatch); dispatch7 L44-45	archive; not fresh full binding
+E06	q132/cl7chain_v4/threefcl7.py	L28-46 (dispatch7 L49)	archive; not fresh full binding
+E07	q132/cl7chain_v4/threefcl7.py (+ q172/a02/umn_v2.py 60cd0040e8d1a97d; q132/cl7chain_v4/cl7bind.py d0d86517118ffd5e L72)	L49-52	archive; not fresh full binding
+E08	q132/cl7chain_v4/threefcl7.py	L53	archive; not fresh full binding
+L01	q218/cl7chain_v6-lr7/d4cl7.py	L42-49 (threefcl7 L54)	archive; not fresh full binding
+P01	q218/cl7chain_v6-lr7/d4cl7.py	L26-28 (threefcl7 L56)	archive; not fresh full binding
+P02	q218/cl7chain_v6-lr7/lr7bind6.py (+ q132/cl7chain_v4/plane7.py 6f9d792d68e634c9 L67-76)	L21-28	archive; not fresh full binding
+P03	q214/a02/lr7ip.py	L311-316	archive; not fresh full binding
+P04	q214/a02/lr7ip.py	L317-318, L152-163	archive; not fresh full binding
+P05	q214/a02/lr7ip.py	L319-320 (arguments)	archive; not fresh full binding
+P06	q214/a02/lr7ip.py	L124-149 (L320)	archive; not fresh full binding
+P07	q214/a02/lr7ip.py	L189-306 (L321)	archive; not fresh full binding
+P08	q214/a02/lr7ip.py	L322-323	archive; not fresh full binding
+P09	q214/a02/lr7ip.py	L324-329	archive; not fresh full binding
+P10	q214/a02/lr7ip.py	L330 (accept L308)	archive; not fresh full binding
+P11	q214/a02/lr7ip.py	L331	archive; not fresh full binding
+P12	q214/a02/lr7ip.py	L30-38 and every st./W( use	archive; not fresh full binding
+P13	q218/cl7chain_v6-lr7/lr7bind6.py	L29-36	archive; not fresh full binding
+P14	q218/cl7chain_v6-lr7/lr7bind6.py	L37	archive; not fresh full binding
+P15	q218/cl7chain_v6-lr7/d4cl7.py	L29-31	archive; not fresh full binding
+P16	q218/cl7chain_v6-lr7/d4cl7.py	L32 (ok L23)	archive; not fresh full binding
+H01	q224/fp224.py	L49-52	archive; not fresh full binding
+H02	q224/fp224.py	L32-38 (called L53; CNT L53)	archive; not fresh full binding
+H03	q224/fp224.py	L57-64	archive; not fresh full binding
+H04	q224/fp224.py	L66-67 (cok17 L40-42)	archive; not fresh full binding
+H05	q224/fp224.py	L68	archive; not fresh full binding
+H06	q224/fp224.py	L54-55	archive; not fresh full binding
+H07	q224/fp224.py	L69	archive; not fresh full binding
+H08	q224/fp224.py	L44-77	archive; not fresh full binding
+C01	q132/cl7chain_v4/threefcl7.py	L57	archive; not fresh full binding
+C02	q210/g2cl7_v4.py	L124	archive; not fresh full binding
+C03	q210/g2cl7_v4.py	L125 (and L109, L122 per level)	archive; not fresh full binding
+C04	q132/cl7chain_v4/dispatch7.py	L55	archive; not fresh full binding
+C05	q132/cl7chain_v4/dispatch7.py	L56-57 (minsafe L28)	archive; not fresh full binding
+C06	q132/cl7chain_v4/dispatch7.py	L47, L51	archive; not fresh full binding
+D01	q218/swap218.py	L38-48, L69-83	archive; not fresh full binding

@@ -1,0 +1,4 @@
+'Boxing.primitive_mid' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Boxing.terminal_cap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Boxing.close_pair' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Boxing.combined' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,267 @@
+========================================================================
+PT019-Q164-A09 机械复算 · GLM（A09）· 2026-12-09
+python: 3.12.16 | fractions: /home/z/.local/share/uv/python/cpython-3.12.16-linux-x86_64-gnu/lib/python3.12/fractions.py
+========================================================================
+
+[1] 引理 LH 常数复核（HN=H(n-1)-1, HI=nH-1, alpha=(n-1)H+2HN）：
+    CL6 (n=5,H=4): HN=15  HI=19  B=5  alpha=46  卡值(15, 19, 46) 相符
+    CL7 (n=6,H=4): HN=19  HI=23  B=5  alpha=58  卡值(19, 23, 58) 相符
+[1] LH 暴力复测 CL6：60 个随机严格递增 u(≤4095) × 全盒 y(9^4) × 全 i：lift 336 个，违例 0；实测 max|q|=5（界 15）、max ℓ1=19（界 46）
+[1] LH 暴力复测 CL7：18 个随机严格递增 u(≤4095) × 全盒 y(9^5) × 全 i：lift 1144 个，违例 0；实测 max|q|=7（界 19）、max ℓ1=28（界 58）
+
+[3] §1.4 整数递推（a_r=alpha*mu_{r-1}; mu_r=2*a_r*3^bitlen(a_r)*mu_{r-1}; mu_0=1）：
+    CL6 R=1: mu bitlen=17  卡值 <2^17 相符
+    CL6 R=2: mu bitlen=74  卡值 <2^74 相符
+    CL6 R=3: mu bitlen=279  卡值 <2^279 相符
+    CL6 R=4: mu bitlen=1016  卡值 <2^1016 相符
+    CL7 R=1: mu bitlen=17  卡值 <2^17 相符
+    CL7 R=2: mu bitlen=77  卡值 <2^77 相符
+    CL7 R=3: mu bitlen=289  卡值 <2^289 相符
+    CL7 R=4: mu bitlen=1053  卡值 <2^1053 相符
+    CL7 R=5: mu bitlen=3790  卡值 <2^3790 相符
+[3] 闭式 dbar*(c^R-1)/(c-1)，dbar=3619/200=18.095，c=717/200（精确分数）：
+    R=1: 精确 3619/200  = 18.0950  （卡列 18.09）
+    R=2: 精确 3318623/40000  = 82.9656  （卡列 82.97）
+    R=3: 精确 2524212691/8000000  = 315.5266  （卡列 315.53）
+    R=4: 精确 1838812499447/1600000000  = 1149.2578  （卡列 1149.26）
+    R=5: 精确 1324218962103499/320000000000  = 4138.1843  （卡列 4138.18）
+[3] 有理上界整数幂核对：2^317 > 3^200 : True ；2^2585 > 6^1000 : True
+[3] ceil(log2 46) = 6 ；ceil(log2 58) = 6 （均 6，dbar=2.585*7=18.095 成立）
+
+[4] Φ 恒等式（G(s)=(2s+1)(s+1)^2, M=(s1+1)(s2+1), s=2b+1, s1=s2）：
+    2G+6M+2(2b+2) == 32b^3+112b^2+132b+52   （β=0..49 全核）: True
+    2G+7M+6(2b+2) == 32b^3+116b^2+148b+64   （A09 修正包络 Φ_V2）: True
+
+[6] P6/P7 与 Q160 §5.2 数值表逐点核对（精确整数求值）：
+    b=   32: P6=8.7654e+18（卡 8.77e+18，比值 0.9995） P7=4.4351e+24（卡 4.44e+24，比值 0.9989）
+    b=   64: P6=2.5321e+19（卡 2.53e+19，比值 1.0008） P7=1.0644e+25（卡 1.06e+25，比值 1.0041）
+    b=  128: P6=1.1476e+20（卡 1.15e+20，比值 0.9979） P7=3.9246e+25（卡 3.92e+25，比值 1.0012）
+    b= 1024: P6=9.2315e+22（卡 9.23e+22，比值 1.0002） P7=2.0482e+28（卡 2.05e+28，比值 0.9991）
+
+[7] Λ 勘误算术（E3）：
+    216*4630 = 1000080 ；1001^2 = 1002001 ；1,000,080 < 1,002,001 : True
+    isqrt(1,000,080) = 1000 → 1000^2=1,000,000 < 1,000,080 < 1001^2，即 √1,000,080≈1000.04>1000：
+    v2 的「√(216·4630)<1000」确不成立；Λ=12‖p‖∞‖q‖∞ 为整数 ⟹ Λ≤1000 成立（v3 勘误正确）
+    plane-low：12*31*685 = 254820 （=Q087 §4.1 的 Λ≤254,820）
+    LP：√2+√1.5 = 2.638958 < 2.64 : True
+    LP：5.28*√5*5 = 59.0322 ≤ 59.1 : True
+    几何支：24*5 = 120（120·V·max(V,25) 与 §0 一致）；5.28 = 2*2.64
+[7] (D1) den((θ+α)/5) 整除 5·den(θ)（随机 200 例）： True ；(D2) den(t/g) 整除 g·den(t)（随机 200 例）： True
+
+[5] XD 的 Plücker 对偶（r=3：饱和核基的 2×2 最大子式 = ± b₁ 各分量）随机核：
+    b1=(-4, 7, -4) → 饱和基 ((-7, -4, 0), (-6, -4, -1))；最大子式 (4, 7, 4)（= ±|b1| 逐位） ✓
+    b1=(-6, -7, -9) → 饱和基 ((-7, -3, 7), (-4, -3, 5))；最大子式 (6, -7, 9)（= ±|b1| 逐位） ✓
+    b1=(-9, 1, -5) → 饱和基 ((-4, -1, 7), (-3, -2, 5))；最大子式 (9, 1, 5)（= ±|b1| 逐位） ✓
+    b1=(-7, 5, 7) → 饱和基 ((-7, -7, -2), (-6, -7, -1))；最大子式 (-7, -5, 7)（= ±|b1| 逐位） ✓
+    b1=(-9, 6, 7) → 饱和基 ((-7, -7, -3), (-5, -4, -3))；最大子式 (9, 6, -7)（= ±|b1| 逐位） ✓
+    Plücker 对偶 5 例： 全部成立
+
+[4] 本沙盒 CPython 3.12.16 fractions.py 运算方法源码摘录（A09 逐行计数依据）：
+    ---- Fraction._add ----
+        def _add(a, b):
+            """a + b"""
+            na, da = a._numerator, a._denominator
+            nb, db = b._numerator, b._denominator
+            g = math.gcd(da, db)
+            if g == 1:
+                return Fraction._from_coprime_ints(na * db + da * nb, da * db)
+            s = da // g
+            t = na * (db // g) + nb * s
+            g2 = math.gcd(t, g)
+            if g2 == 1:
+                return Fraction._from_coprime_ints(t, s * db)
+            return Fraction._from_coprime_ints(t // g2, s * (db // g2))
+    ---- Fraction._sub ----
+        def _sub(a, b):
+            """a - b"""
+            na, da = a._numerator, a._denominator
+            nb, db = b._numerator, b._denominator
+            g = math.gcd(da, db)
+            if g == 1:
+                return Fraction._from_coprime_ints(na * db - da * nb, da * db)
+            s = da // g
+            t = na * (db // g) - nb * s
+            g2 = math.gcd(t, g)
+            if g2 == 1:
+                return Fraction._from_coprime_ints(t, s * db)
+            return Fraction._from_coprime_ints(t // g2, s * (db // g2))
+    ---- Fraction._mul ----
+        def _mul(a, b):
+            """a * b"""
+            na, da = a._numerator, a._denominator
+            nb, db = b._numerator, b._denominator
+            g1 = math.gcd(na, db)
+            if g1 > 1:
+                na //= g1
+                db //= g1
+            g2 = math.gcd(nb, da)
+            if g2 > 1:
+                nb //= g2
+                da //= g2
+            return Fraction._from_coprime_ints(na * nb, db * da)
+    ---- Fraction._div ----
+        def _div(a, b):
+            """a / b"""
+            # Same as _mul(), with inversed b.
+            nb, db = b._numerator, b._denominator
+            if nb == 0:
+                raise ZeroDivisionError('Fraction(%s, 0)' % db)
+            na, da = a._numerator, a._denominator
+            g1 = math.gcd(na, nb)
+            if g1 > 1:
+                na //= g1
+                nb //= g1
+            g2 = math.gcd(db, da)
+            if g2 > 1:
+                da //= g2
+                db //= g2
+            n, d = na * db, nb * da
+            if d < 0:
+                n, d = -n, -d
+            return Fraction._from_coprime_ints(n, d)
+    ---- Fraction._divmod ----
+        def _divmod(a, b):
+            """(a // b, a % b)"""
+            da, db = a.denominator, b.denominator
+            div, n_mod = divmod(a.numerator * db, da * b.numerator)
+            return div, Fraction(n_mod, da * db)
+    ---- Fraction._mod ----
+        def _mod(a, b):
+            """a % b"""
+            da, db = a.denominator, b.denominator
+            return Fraction((a.numerator * db) % (b.numerator * da), da * db)
+    ---- Fraction.__floor__ ----
+        def __floor__(a):
+            """math.floor(a)"""
+            return a._numerator // a._denominator
+    ---- Fraction._richcmp ----
+        def _richcmp(self, other, op):
+            """Helper for comparison operators, for internal use only.
+    
+            Implement comparison between a Rational instance `self`, and
+            either another Rational instance or a float `other`.  If
+            `other` is not a Rational instance or a float, return
+            NotImplemented. `op` should be one of the six standard
+            comparison operators.
+    
+            """
+            # convert other to a Rational instance where reasonable.
+            if isinstance(other, numbers.Rational):
+                return op(self._numerator * other.denominator,
+                          self._denominator * other.numerator)
+            if isinstance(other, float):
+                if math.isnan(other) or math.isinf(other):
+                    return op(0.0, other)
+                else:
+                    return op(self, self.from_float(other))
+            else:
+                return NotImplemented
+    ---- Fraction.__eq__ ----
+        def __eq__(a, b):
+            """a == b"""
+            if type(b) is int:
+                return a._numerator == b and a._denominator == 1
+            if isinstance(b, numbers.Rational):
+                return (a._numerator == b.numerator and
+                        a._denominator == b.denominator)
+            if isinstance(b, numbers.Complex) and b.imag == 0:
+                b = b.real
+            if isinstance(b, float):
+                if math.isnan(b) or math.isinf(b):
+                    # comparisons with an infinity or nan should behave in
+                    # the same way for any finite a, so treat a as zero.
+                    return 0.0 == b
+                else:
+                    return a == a.from_float(b)
+            else:
+                # Since a doesn't know how to compare with b, let's give b
+                # a chance to compare itself with a.
+                return NotImplemented
+    ---- Fraction.__new__ ----
+            self = super(Fraction, cls).__new__(cls)
+    
+            if denominator is None:
+                if type(numerator) is int:
+                    self._numerator = numerator
+                    self._denominator = 1
+                    return self
+    
+                elif isinstance(numerator, numbers.Rational):
+                    self._numerator = numerator.numerator
+                    self._denominator = numerator.denominator
+                    return self
+    
+                elif isinstance(numerator, (float, Decimal)):
+                    # Exact conversion
+                    self._numerator, self._denominator = numerator.as_integer_ratio()
+                    return self
+    
+                elif isinstance(numerator, str):
+                    # Handle construction from strings.
+                    m = _RATIONAL_FORMAT.match(numerator)
+                    if m is None:
+                        raise ValueError('Invalid literal for Fraction: %r' %
+                                         numerator)
+                    numerator = int(m.group('num') or '0')
+                    denom = m.group('denom')
+                    if denom:
+                        denominator = int(denom)
+                    else:
+                        denominator = 1
+                        decimal = m.group('decimal')
+                        if decimal:
+                            decimal = decimal.replace('_', '')
+                            scale = 10**len(decimal)
+                            numerator = numerator * scale + int(decimal)
+                            denominator *= scale
+                        exp = m.group('exp')
+                        if exp:
+                            exp = int(exp)
+                            if exp >= 0:
+                                numerator *= 10**exp
+                            else:
+                                denominator *= 10**-exp
+                    if m.group('sign') == '-':
+                        numerator = -numerator
+    
+                else:
+                    raise TypeError("argument should be a string "
+                                    "or a Rational instance")
+    
+            elif type(numerator) is int is type(denominator):
+                pass # *very* normal case
+    
+            elif (isinstance(numerator, numbers.Rational) and
+                isinstance(denominator, numbers.Rational)):
+                numerator, denominator = (
+                    numerator.numerator * denominator.denominator,
+                    denominator.numerator * numerator.denominator
+                    )
+            else:
+                raise TypeError("both arguments should be "
+                                "Rational instances")
+    
+            if denominator == 0:
+                raise ZeroDivisionError('Fraction(%s, 0)' % numerator)
+            g = math.gcd(numerator, denominator)
+            if denominator < 0:
+                g = -g
+            numerator //= g
+            denominator //= g
+            self._numerator = numerator
+            self._denominator = denominator
+            return self
+    ---- Fraction._from_coprime_ints ----
+        @classmethod
+        def _from_coprime_ints(cls, numerator, denominator, /):
+            """Convert a pair of ints to a rational number, for internal use.
+    
+            The ratio of integers should be in lowest terms and the denominator
+            should be positive.
+            """
+            obj = super(Fraction, cls).__new__(cls)
+            obj._numerator = numerator
+            obj._denominator = denominator
+            return obj
+
+（完）q164check.py · A09 GLM · 2026-12-09

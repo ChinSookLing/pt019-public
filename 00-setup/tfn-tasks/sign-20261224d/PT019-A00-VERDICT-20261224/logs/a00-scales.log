@@ -1,0 +1,35 @@
+./PT019-FAREY-A00-SCALES.md: OK
+./check.py: OK
+./lean/Scale.lean: OK
+./lean/axioms.txt: OK
+./replay.sh: OK
+./sources/COMMON.md: OK
+./sources/OPUS.md: OK
+./sources/PT019-FAREY-A00-FRONT-BACK.md: OK
+./test.out: OK
+rational constants OK
+lookback (s,e) 125750 | multiplier triples 56660 | N=46 y=120 two owners
+exact short interval cuts 288 | largest previous component count 183
+abstract recurrence | first 386 late 9970
+large pure N 1001 q 491 s 10 max bits 4208 | blocked front windows checked 76116 | strict b 502 all 1000 rows verified
+large mixed N 1001 q 841 s 10 max bits 5150 | blocked front windows checked 0 | strict b 502 all 1000 rows verified
+large pure N 2001 q 981 s 20 max bits 7197 | blocked front windows checked 304192 | strict b 1002 all 2000 rows verified
+large mixed N 2001 q 1681 s 20 max bits 8210 | blocked front windows checked 0 | strict b 1002 all 2000 rows verified
+A00 TEST OK
+Lean (version 4.16.0, x86_64-unknown-linux-gnu, commit 128a1e6b0a82, Release)
+'PT019.Scale.firstReserve' depends on axioms: [propext, Quot.sound]
+'PT019.Scale.combinedRatio' depends on axioms: [propext, Quot.sound]
+'PT019.Scale.retainStep' depends on axioms: [propext, Quot.sound]
+'PT019.Scale.twoChoices' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PT019.Scale.threeChoices' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PT019.Scale.ownerBelow' depends on axioms: [propext, Quot.sound]
+'PT019.Scale.backCount' depends on axioms: [propext, Quot.sound]
+'PT019.Scale.pureGate' depends on axioms: [propext, Quot.sound]
+'PT019.Scale.mixedGate' depends on axioms: [propext, Quot.sound]
+'PT019.Scale.gateClash' depends on axioms: [propext, Quot.sound]
+'PT019.Scale.oneGate' depends on axioms: [propext, Quot.sound]
+'PT019.Scale.decayConstant' does not depend on any axioms
+'PT019.Scale.exceptionConstant' does not depend on any axioms
+'PT019.Scale.logarithmConstant' does not depend on any axioms
+REPLAY lean OK
+DONE a00-scales

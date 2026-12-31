@@ -1,0 +1,5 @@
+R7_Euclid.lean:62:43: warning: unused variable `hac`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+'PT019Spec.R7Euclid.nb_mono' depends on axioms: [propext, Quot.sound]
+'PT019Spec.R7Euclid.pstep_nn' depends on axioms: [propext, Quot.sound]
+'PT019Spec.R7Euclid.pstep_bound' depends on axioms: [propext, Quot.sound]

@@ -1,0 +1,15 @@
+  variable (1, 2, 12) A (0, 1, 4) c d 1 -1 W (1, 1, 8) scale 17/12 t 5/17 u 5/12 b 0 n (0, 0, 3) tau 5/17 cells [('17/12', '16/11'), ('48/31', '19/12')] if variable, rays tested 10
+  variable (1, 3, 4, 5) A (0, 1, 2, 2) c d 2 -3 W (2, 3, 2, 4) scale 25/17 t 11/25 u 14/17 b -2 n (1, 2, 1, 3) tau 36/25 cells [('25/17', '20/13')] if variable, rays tested 11
+  fixed (3, 4, 7, 10) A (0, 0, 0, 1) c d 1 -3 W (3, 4, 7, 7) scale 5/4 t 1/15 u 1/12 b 0 n (0, 0, 0, 0) tau 1/15 cells [('5/4', '14/11')] if variable, rays tested 0
+  variable (1, 4, 5, 9) A (0, 1, 2, 3) c d 1 -1 W (1, 3, 3, 6) scale 10/7 t 3/10 u 3/7 b 0 n (0, 1, 1, 2) tau 3/10 cells [('10/7', '45/31'), ('45/29', '25/16')] if variable, rays tested 12
+  variable (4, 11, 15, 19) A (2, 5, 6, 8) c d -4 11 W (6, 11, 6, 12) scale 30/23 t 13/30 u 14/23 b 7 n (3, 6, 3, 7) tau -77/30 cells [('30/23', '95/71')] if variable, rays tested 44
+  variable (1, 15, 16, 17) A (0, 4, 5, 5) c d 1 -1 W (1, 11, 11, 12) scale 32/23 t 9/32 u 9/23 b 0 n (0, 4, 4, 4) tau 9/32 cells [('32/23', '85/61')] if variable, rays tested 44
+  variable (1, 3, 4, 5, 18) A (0, 1, 2, 2, 8) c d 1 -1 W (1, 2, 2, 3, 10) scale 30/17 t 13/30 u 13/17 b 0 n (0, 1, 1, 2, 7) tau 13/30 cells [('30/17', '108/61')] if variable, rays tested 35
+  variable (1, 4, 5, 6, 7) A (0, 2, 2, 3, 3) c d 2 -3 W (2, 2, 4, 3, 5) scale 14/9 t 19/42 u 23/27 b -2 n (1, 1, 3, 2, 4) tau 61/42 cells [('14/9', '8/5')] if variable, rays tested 29
+  variable (1, 4, 5, 6, 7, 11) A (0, 1, 2, 2, 2, 3) c d 1 -1 W (1, 3, 3, 4, 5, 8) scale 49/34 t 15/49 u 15/34 b 0 n (0, 1, 1, 1, 2, 3) tau 15/49 cells [('49/34', '42/29')] if variable, rays tested 47
+  variable (1, 2, 3, 5, 8, 18) A (0, 0, 1, 1, 2, 4) c d 1 -1 W (1, 2, 2, 4, 6, 14) scale 126/97 t 29/126 u 29/97 b 0 n (0, 0, 0, 1, 1, 4) tau 29/126 cells [('126/97', '56/43')] if variable, rays tested 44
+  fixed (2, 5, 7, 12, 17, 19) A (0, 0, 1, 1, 1, 1) c d 1 -2 W (2, 5, 5, 10, 15, 17) scale 7/6 t 1/14 u 1/12 b 0 n (0, 0, 0, 0, 1, 1) tau 1/14 cells [('7/6', '7/6')] if variable, rays tested 0
+  variable (3, 4, 7, 11, 15, 18) A (0, 0, 0, 1, 1, 1) c d 1 -8 W (3, 4, 7, 3, 7, 10) scale 21/13 t 1/21 u 1/13 b 0 n (0, 0, 0, 0, 0, 0) tau 1/21 cells [('21/13', '21/13')] if variable, rays tested 75
+  variable (1, 4, 5, 6, 7, 11, 16) A (0, 2, 2, 3, 3, 5, 7) c d 2 -3 W (2, 2, 4, 3, 5, 7, 11) scale 88/53 t 41/88 u 47/53 b -2 n (1, 1, 3, 2, 4, 6, 9) tau 129/88 cells [('88/53', '32/19')] if variable, rays tested 83
+  variable (1, 2, 3, 5, 7, 8, 11, 13, 18) A (0, 1, 1, 1, 2, 2, 3, 4, 5) c d 1 -1 W (1, 1, 2, 4, 5, 6, 8, 9, 13) scale 10/7 t 3/10 u 3/7 b 0 n (0, 0, 0, 1, 2, 2, 3, 3, 5) tau 3/10 cells [('10/7', '10/7')] if variable, rays tested 97
+scale counts [('fixed', 151), ('variable', 12)]

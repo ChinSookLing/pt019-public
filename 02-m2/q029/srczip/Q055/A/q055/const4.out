@@ -1,0 +1,1 @@
+CONST4 (TEST, 64 vertices + 200000 uniform mu): min sigma_min(diag(1,2^-1/2,1/2,2^-3/2) U) = 0.1807; max ||U^-1||_2 = 2.3278 (Frobenius bound sqrt(457)/8 = 2.6722); 1/(2 sqrt2 max||U^-1||_2) = 0.1519; proof constant 2 sqrt2/sqrt457 = 0.1323

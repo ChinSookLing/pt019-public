@@ -1,0 +1,6 @@
+threshold checks 439
+altered certificates rejected 3
+N 7 maxbits 4 time 7/8 {'nodes': 1, 'splits': 0, 'maxwidth': 0}
+N 7 maxbits 20 time 150856/754273 {'nodes': 1, 'splits': 0, 'maxwidth': 0}
+N 13 maxbits 4 time 7/13 {'nodes': 27, 'splits': 26, 'maxwidth': 2}
+N 4 maxbits 2049 time ('bit lengths', 1, 2) {'nodes': 1, 'splits': 0, 'maxwidth': 0}

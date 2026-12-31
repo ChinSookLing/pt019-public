@@ -1,0 +1,150 @@
+--- A02/Double2.lean-D1
++++ A00/D1-core-side-by-side
+@@ -1,22 +1,5 @@
+-/-
+-PT-019 · DOUBLE · A02 Opus · Double2.lean（A03 Hesper DOUBLE Lean 卡，D1 与 D2）
+-  依赖：Double.lean（A00 原件，逐字节未动：pick、Good、Hit、read、single、doubleHit、escape）。
+-  D1（§1 从时间公式到 escape 的前提）
+-    固定公分母 D：t = τ/D，s = σ/D。前排 T_j = t + js（j < k），新增 T_* = 2t + (k−1)s。
+-    `D1`  闭版：B 行满足 (1)（N‖rvs‖ ≥ 2，r 奇时 ≥ 3，1 ≤ r < k），C 行在 k+1 格闭安全，k 偶
+-          ⇒ 某一格对全列闭安全（取等合法）。
+-    `D1S` 严格版：所有不等式严格（被挡 = 折距 ≤ 1/N）。
+-  D2（§4 跨层计数）q = p^a，u = μ/E，标签 T_{r,j} = (p^r u + j)/q（r ≤ e，j < q，r = 0 或 p ∤ j）。
+-    `same`      (i)  同层两格都挡 ⇒ q ∣ v(j′ − j)；只需 2q ≤ N（卡上写 2q < N，更弱也够）。
+-    `row_count` (i)+(ii) 一行挡住的标签数 ≤ gcd(v, q)。
+-    `cross`     (ii) 跨层各挡一格 ⇒ q ∣ v（与 q ∤ v 矛盾）。
+-    `card_S`、`phi_pp`  标签数 = q + e·φ(q) = q + e(q − q/p) = H。
+-    `D2`        (iii) R = Σ_{v∈B} gcd(v, q) < H ⇒ 有标签对全列闭安全。
+-                “较小子题给出 u”写成显式前提 hC：C 行 v = q·w₀，且每层 r ≤ e 有 N‖p^r w₀ u‖ ≥ 1。
+-2026-12-24 (+08) · 未编译，请 A03 编译。无 sorry、无自设公理、无 native_decide。
+--/
++/- Core translation of A02 DOUBLE, D1/D1S statement text preserved. -/
+ import Double
+-import Mathlib
+ 
+ namespace PT019.Double2
+ open PT019.Double
+@@ -27,10 +10,11 @@
+ 
+ theorem good_neg {n D w x : Int} (h : Good n D w x) : Good n D w (-x) := by
+   intro a
+-  have e : n * (-x - D * a) = -(n * (x - D * (-a))) := by ring
++  have e : n * (-x - D * a) = -(n * (x - D * (-a))) := by
++    rw [Int.mul_neg, show -x - D*a = -(x- -(D*a)) by omega, Int.mul_neg]
+   rcases h (-a) with h1 | h1
+-  · right; rw [e]; linarith
+-  · left; rw [e]; linarith
++  · right; rw [e]; omega
++  · left; rw [e]; omega
+ 
+ /-- 严格安全：N‖x/D‖ > w/D。 -/
+ def SGood (n D w x : Int) : Prop :=
+@@ -42,30 +26,34 @@
+ 
+ theorem sgood_neg {n D w x : Int} (h : SGood n D w x) : SGood n D w (-x) := by
+   intro a
+-  have e : n * (-x - D * a) = -(n * (x - D * (-a))) := by ring
++  have e : n * (-x - D * a) = -(n * (x - D * (-a))) := by
++    rw [Int.mul_neg, show -x - D*a = -(x- -(D*a)) by omega, Int.mul_neg]
+   rcases h (-a) with h1 | h1
+-  · right; rw [e]; linarith
+-  · left; rw [e]; linarith
++  · right; rw [e]; omega
++  · left; rw [e]; omega
+ 
+ theorem readS {n D x : Int} (h : ¬ HitC n D x) : SGood n D D x := by
+   intro a
+-  by_contra hc
+-  push_neg at hc
+-  exact h ⟨a, by linarith [hc.2], hc.1⟩
++  have hh : ¬ (-D ≤ n*(x-D*a) ∧ n*(x-D*a) ≤ D) := fun h1 => h ⟨a,h1⟩
++  omega
+ 
+ theorem singleS {n D x y : Int} (a : HitC n D x) (b : HitC n D y)
+     (h : SGood n D (2 * D) (y - x)) : False := by
+   obtain ⟨i, hi1, hi2⟩ := a
+   obtain ⟨j, hj1, hj2⟩ := b
+-  have e : n * (y - x - D * (j - i)) = n * (y - D * j) - n * (x - D * i) := by ring
+-  rcases h (j - i) with q | q <;> rw [e] at q <;> linarith
++  have e : n * (y - x - D * (j - i)) = n * (y - D * j) - n * (x - D * i) := by
++    rw [Int.mul_sub D j i, show y-x-(D*j-D*i) = y-D*j-(x-D*i) by omega, Int.mul_sub n]
++  rcases h (j - i) with q | q <;> rw [e] at q <;> omega
+ 
+ theorem doubleS {n D x y : Int} (a : HitC n D x) (b : HitC n D y)
+     (h : SGood n D (3 * D) (y - 2 * x)) : False := by
+   obtain ⟨i, hi1, hi2⟩ := a
+   obtain ⟨j, hj1, hj2⟩ := b
+-  have e : n * (y - 2 * x - D * (j - 2 * i)) = n * (y - D * j) - 2 * (n * (x - D * i)) := by ring
+-  rcases h (j - 2 * i) with q | q <;> rw [e] at q <;> linarith
++  have e : n * (y - 2 * x - D * (j - 2 * i)) = n * (y - D * j) - 2 * (n * (x - D * i)) := by
++    rw [Int.mul_sub D j _, Int.mul_left_comm D 2 i,
++      show y-2*x-(D*j-2*(D*i)) = y-D*j-2*(x-D*i) by omega,
++      Int.mul_sub n, Int.mul_left_comm n 2 _]
++  rcases h (j - 2 * i) with q | q <;> rw [e] at q <;> omega
+ 
+ theorem escapeS {n D : Int} (rows keep : List Int) (z : Int → Nat → Int)
+     (k : Nat) (count : rows.length ≤ k)
+@@ -114,11 +102,13 @@
+ 
+ theorem zD1_diff {τ σ v : Int} {k i j : Nat} (hi : i < k) (hj : j < k) :
+     zD1 τ σ k v j - zD1 τ σ k v i = ((j : Int) - (i : Int)) * (v * σ) := by
+-  rw [zD1_lt hi, zD1_lt hj]; ring
++  rw [zD1_lt hi, zD1_lt hj, ← Int.mul_sub, show τ + (j:Int)*σ-(τ+(i:Int)*σ) = ((j:Int)-i)*σ by rw [Int.sub_mul]; omega, Int.mul_left_comm]
+ 
+ theorem zD1_star {τ σ v : Int} {k i : Nat} (hi : i < k) :
+     zD1 τ σ k v k - 2 * zD1 τ σ k v i = ((k : Int) - 1 - 2 * (i : Int)) * (v * σ) := by
+-  rw [zD1_lt hi, zD1_ge (lt_irrefl k)]; ring
++  rw [zD1_lt hi, zD1_ge (Nat.lt_irrefl k), ← Int.mul_left_comm v 2, ← Int.mul_sub,
++      show 2*τ+((k:Int)-1)*σ-2*(τ+(i:Int)*σ) = ((k:Int)-1-2*i)*σ by
++        rw [Int.sub_mul _ (2*(i:Int)), Int.mul_assoc 2]; omega, Int.mul_left_comm]
+ 
+ /-- **D1（闭版，取等合法）。** -/
+ theorem D1 {n D τ σ : Int} {k : Nat} (rows keep : List Int)
+@@ -140,7 +130,8 @@
+     rw [zD1_diff hi hj]
+     by_cases hl : (j : Int) - (i : Int) < 0
+     · have h0 := (hB v hv ((i : Int) - (j : Int)) (by omega) (by omega)).1
+-      have e : ((j : Int) - (i : Int)) * (v * σ) = -(((i : Int) - (j : Int)) * (v * σ)) := by ring
++      have e : ((j : Int) - (i : Int)) * (v * σ) = -(((i : Int) - (j : Int)) * (v * σ)) := by
++        rw [← Int.neg_mul]; congr 1; omega
+       rw [e]; exact good_neg h0
+     · exact (hB v hv ((j : Int) - (i : Int)) (by omega) (by omega)).1
+   have h2 : ∀ v ∈ rows, ∀ i : Nat, i < k →
+@@ -151,7 +142,8 @@
+     · exact (hB v hv _ hpos (by omega)).2 (by omega)
+     · have h0 := (hB v hv (2 * (i : Int) + 1 - (k : Int)) (by omega) (by omega)).2 (by omega)
+       have e : ((k : Int) - 1 - 2 * (i : Int)) * (v * σ) =
+-          -((2 * (i : Int) + 1 - (k : Int)) * (v * σ)) := by ring
++          -((2 * (i : Int) + 1 - (k : Int)) * (v * σ)) := by
++        rw [← Int.neg_mul]; congr 1; omega
+       rw [e]; exact good_neg h0
+   obtain ⟨j, hj, h⟩ := escape (n := n) (D := D) rows keep (zD1 τ σ k) k count hk h1 h2
+   by_cases hjk : j < k
+@@ -184,7 +176,8 @@
+     rw [zD1_diff hi hj]
+     by_cases hl : (j : Int) - (i : Int) < 0
+     · have h0 := (hB v hv ((i : Int) - (j : Int)) (by omega) (by omega)).1
+-      have e : ((j : Int) - (i : Int)) * (v * σ) = -(((i : Int) - (j : Int)) * (v * σ)) := by ring
++      have e : ((j : Int) - (i : Int)) * (v * σ) = -(((i : Int) - (j : Int)) * (v * σ)) := by
++        rw [← Int.neg_mul]; congr 1; omega
+       rw [e]; exact sgood_neg h0
+     · exact (hB v hv ((j : Int) - (i : Int)) (by omega) (by omega)).1
+   have h2 : ∀ v ∈ rows, ∀ i : Nat, i < k →
+@@ -195,7 +188,8 @@
+     · exact (hB v hv _ hpos (by omega)).2 (by omega)
+     · have h0 := (hB v hv (2 * (i : Int) + 1 - (k : Int)) (by omega) (by omega)).2 (by omega)
+       have e : ((k : Int) - 1 - 2 * (i : Int)) * (v * σ) =
+-          -((2 * (i : Int) + 1 - (k : Int)) * (v * σ)) := by ring
++          -((2 * (i : Int) + 1 - (k : Int)) * (v * σ)) := by
++        rw [← Int.neg_mul]; congr 1; omega
+       rw [e]; exact sgood_neg h0
+   obtain ⟨j, hj, h⟩ := escapeS (n := n) (D := D) rows keep (zD1 τ σ k) k count hk h1 h2
+   by_cases hjk : j < k
+@@ -208,3 +202,7 @@
+     have := h v hv
+     rwa [zD1_ge hjk] at this
+ 
++
++#print axioms D1
++#print axioms D1S
++end PT019.Double2

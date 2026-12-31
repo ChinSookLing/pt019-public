@@ -1,0 +1,4 @@
+config	rows	sha256	status
+CL6 chain6_v10	7	3d2f712ff212a93df2190c906e5e0843c3e4a6b22e9a20f9f0b88b9b75b01be8	MATCH original Q223
+CL7 cl7chain_v4 (frozen)	11	3d2f712ff212a93df2190c906e5e0843c3e4a6b22e9a20f9f0b88b9b75b01be8	MATCH original Q223
+CL7 cl7chain_v6-lr7 (candidate)	11	3d2f712ff212a93df2190c906e5e0843c3e4a6b22e9a20f9f0b88b9b75b01be8	MATCH original Q223

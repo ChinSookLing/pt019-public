@@ -1,0 +1,44 @@
+SHA ok  43310791ed25a12304fa9135481105dcfad1b810e4a62df74a607db32b5d27ad /workspace/work/pt019/q109/run/ext/a49v2/selector.py
+SHA ok  da729a7152396157af07de01d620de55874c4d7908eb2939b2c4f328d45288bb /workspace/work/pt019/q109/run/ext/a49v2/lattice.py
+SHA ok  a9ce1a4c46adc9ac8a968fee28c8d4385eb313295dcc01eb093284d12a53e44e /workspace/work/pt019/q109/run/ext/a49v2/poly45.py
+SHA ok  522794c91adcc124000bf704a5c71c872bbae99c9a6915b040bd538e1555aa0e /workspace/work/pt019/q109/chain6_v6.py
+SHA ok  7272416bc0803fcafe5806f757817b9d84b4513d3858443b2739d9b4261ef4b0 /workspace/work/pt019/q109/run/cl7/cl7load.py
+ok  selector.py:L85 'def centre_grid'
+ok  selector.py:L88 'for d in denominators'
+ok  selector.py:L89 'F(d//2,d)-F(1,6)<=best'
+ok  selector.py:L92 'product(range(d),repeat=len(base))'
+ok  selector.py:L94 'for col in cols'
+ok  selector.py:L122 'def low_relation'
+ok  selector.py:L129 'z2=sub(lifts[0],z'
+ok  selector.py:L133 'W=kernel(normals)'
+ok  selector.py:L135 'centre_grid(W,(2,6,4,12,11,10,9,8,7,5,3))'
+ok  selector.py:L143 'reduced_plane(kernel(normals))'
+ok  selector.py:L144 'centre_grid([p,q],(2,6,4,12,11,10,9,8,7,5,3))'
+ok  selector.py:L146 'centre_grid([p,q],range(13,25))'
+ok  selector.py:L150 "'plane-low'"
+ok  selector.py:L106 'def plane_time'
+ok  selector.py:L115 'def reduced_plane'
+ok  selector.py:L178 'MIDDLE_BOUNDS[Z]'
+ok  selector.py:L179 "'plane-middle'"
+ok  selector.py:L18 'MIDDLE_BOUNDS = {6:647,7:4630'
+ok  selector.py:L182 'def select'
+ok  selector.py:L213 '__main__'
+ok  lattice.py:L41 'def affine_integer'
+ok  lattice.py:L68 'base = base[1:]'
+ok  lattice.py:L118 'def lll'
+ok  lattice.py:L124 'while k<len(rows)'
+ok  lattice.py:L130 'sizes[k] >= (delta-mu[k][k-1]**2)*sizes[k-1]'
+ok  lattice.py:L24 'while b'
+ok  lattice.py:L110 'while pts[i][j]'
+ok  poly45.py:L6 'def egcd'
+ok  poly45.py:L8 'while b'
+ok  poly45.py:L10 'def clip'
+ok  poly45.py:L27 'def polygons'
+ok  poly45.py:L33 'lo = ceil(min(vals) - FIVE6)'
+ok  poly45.py:L36 'for ki in range(lo, hi + 1)'
+ok  poly45.py:L37 'clip(P'
+ok  poly45.py:L42 'def rule'
+ok  poly45.py:L45 'for k, P in'
+ok  chain6_v6.py:L227 'CL.a49_select'
+ok  cl7load.py:L343 'class CL7'
+refs 38, SHA files 5, failures 0

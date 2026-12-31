@@ -1,0 +1,4 @@
+'Free.offset' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Free.upper' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Free.plain_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Free.room_density' depends on axioms: [propext, Classical.choice, Quot.sound]

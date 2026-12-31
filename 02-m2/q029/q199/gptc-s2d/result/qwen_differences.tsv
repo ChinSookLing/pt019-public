@@ -1,0 +1,44 @@
+ordinal	file_line	qwen_class	GPTC_class	difference
+257	g2cl7.py:56	OLD_SLOT_CONDITIONAL	OLD_SLOT_CONDITIONAL	missing Qwen row: independently reconstructed from frozen source; summary class only
+258	g2cl7.py:56	OLD_SLOT_CONDITIONAL	OLD_SLOT_CONDITIONAL	missing Qwen row: independently reconstructed from frozen source; summary class only
+259	g2cl7.py:56	OLD_SLOT_CONDITIONAL	OLD_SLOT_CONDITIONAL	missing Qwen row: independently reconstructed from frozen source; summary class only
+260	g2cl7.py:57	OLD_SLOT_CONDITIONAL	OLD_SLOT_CONDITIONAL	missing Qwen row: independently reconstructed from frozen source; summary class only
+261	g2cl7.py:57	OLD_SLOT_CONDITIONAL	OLD_SLOT_CONDITIONAL	missing Qwen row: independently reconstructed from frozen source; summary class only
+262	g2cl7.py:57	OLD_SLOT_CONDITIONAL	OLD_SLOT_CONDITIONAL	missing Qwen row: independently reconstructed from frozen source; summary class only
+263	g2cl7.py:57	OLD_SLOT_CONDITIONAL	OLD_SLOT_CONDITIONAL	missing Qwen row: independently reconstructed from frozen source; summary class only
+264	g2cl7.py:57	OLD_SLOT_CONDITIONAL	OLD_SLOT_CONDITIONAL	missing Qwen row: independently reconstructed from frozen source; summary class only
+265	g2cl7.py:57	OLD_SLOT_CONDITIONAL	OLD_SLOT_CONDITIONAL	missing Qwen row: independently reconstructed from frozen source; summary class only
+266	g2cl7.py:57	OLD_SLOT_CONDITIONAL	OLD_SLOT_CONDITIONAL	missing Qwen row: independently reconstructed from frozen source; summary class only
+267	g2cl7.py:57	OLD_SLOT_CONDITIONAL	OLD_SLOT_CONDITIONAL	missing Qwen row: independently reconstructed from frozen source; summary class only
+268	g2cl7.py:60	EDGE_CONDITIONAL	EDGE_CONDITIONAL	missing Qwen row: independently reconstructed from frozen source; summary class only
+269	g2cl7.py:60	OLD_SLOT_CONDITIONAL	OLD_SLOT_CONDITIONAL	missing Qwen row: independently reconstructed from frozen source; summary class only
+270	g2cl7.py:60	OLD_SLOT_CONDITIONAL	OLD_SLOT_CONDITIONAL	missing Qwen row: independently reconstructed from frozen source; summary class only
+271	g2cl7.py:60	OLD_SLOT_CONDITIONAL	OLD_SLOT_CONDITIONAL	missing Qwen row: independently reconstructed from frozen source; summary class only
+272	g2cl7.py:60	LITERAL_MODEL_RESIDUAL	LITERAL_MODEL_RESIDUAL	missing Qwen row: independently reconstructed from frozen source; summary class only
+275	g2cl7.py:61	OLD_SLOT_CONDITIONAL	OLD_SLOT_CONDITIONAL	missing Qwen row: independently reconstructed from frozen source; summary class only
+277	g2cl7.py:61	OLD_SLOT_CONDITIONAL	OLD_SLOT_CONDITIONAL	missing Qwen row: independently reconstructed from frozen source; summary class only
+278	g2cl7.py:61	OLD_SLOT_CONDITIONAL	OLD_SLOT_CONDITIONAL	missing Qwen row: independently reconstructed from frozen source; summary class only
+279	g2cl7.py:61	OLD_SLOT_CONDITIONAL	OLD_SLOT_CONDITIONAL	missing Qwen row: independently reconstructed from frozen source; summary class only
+281	g2cl7.py:64	OLD_SLOT_CONDITIONAL	OLD_SLOT_CONDITIONAL	missing Qwen row: independently reconstructed from frozen source; summary class only
+282	g2cl7.py:64	OLD_SLOT_CONDITIONAL	OLD_SLOT_CONDITIONAL	missing Qwen row: independently reconstructed from frozen source; summary class only
+283	g2cl7.py:64	OLD_SLOT_CONDITIONAL	OLD_SLOT_CONDITIONAL	missing Qwen row: independently reconstructed from frozen source; summary class only
+284	g2cl7.py:64	LITERAL_MODEL_RESIDUAL	LITERAL_MODEL_RESIDUAL	missing Qwen row: independently reconstructed from frozen source; summary class only
+285	g2cl7.py:64	OLD_SLOT_CONDITIONAL	OLD_SLOT_CONDITIONAL	missing Qwen row: independently reconstructed from frozen source; summary class only
+286	g2cl7.py:64	LITERAL_MODEL_RESIDUAL	LITERAL_MODEL_RESIDUAL	missing Qwen row: independently reconstructed from frozen source; summary class only
+287	g2cl7.py:66	OLD_SLOT_CONDITIONAL	OLD_SLOT_CONDITIONAL	missing Qwen row: independently reconstructed from frozen source; summary class only
+288	g2cl7.py:66	OLD_SLOT_CONDITIONAL	OLD_SLOT_CONDITIONAL	missing Qwen row: independently reconstructed from frozen source; summary class only
+289	g2cl7.py:66	OLD_SLOT_CONDITIONAL	OLD_SLOT_CONDITIONAL	missing Qwen row: independently reconstructed from frozen source; summary class only
+295	g2cl7.py:70	NEW	OLD_SLOT_CONDITIONAL	Qwen NEW -> old pre7 explicit tau arithmetic; no net addition in abstract model
+296	g2cl7.py:70	NEW	OLD_SLOT_CONDITIONAL	Qwen NEW -> old pre7 explicit tau arithmetic; no net addition in abstract model
+297	g2cl7.py:70	NEW	OLD_SLOT_CONDITIONAL	Qwen NEW -> old pre7 explicit tau arithmetic; no net addition in abstract model
+299	g2cl7.py:71	NEW	OLD_SLOT_CONDITIONAL	Qwen NEW -> old pre7 explicit tau arithmetic; no net addition in abstract model
+300	g2cl7.py:73	DIAGNOSTIC_RESIDUAL	DIAGNOSTIC_RESIDUAL	tau bounded historical max only for legal frozen calls; dictionary/runtime OPEN
+313	g2cl7.py:77	OLD_SLOT_CONDITIONAL	OLD_SLOT_CONDITIONAL	right Fraction depends on recovered time denominator, not rho width alone
+316	g2cl7.py:77	OLD_SLOT_CONDITIONAL	OLD_SLOT_CONDITIONAL	subtract 1/7: denominator can grow by factor 7; do not use max denominator alone
+317	g2cl7.py:77	EDGE_CONDITIONAL	EDGE_CONDITIONAL	source cap and conditional pool; no new net fee claimed
+322	g2cl7.py:84	EDGE_CONDITIONAL	EDGE_CONDITIONAL	n2 is exact integer dot-of-self, not free; local fail_bound body separate
+329	g2cl7.py:96	RESERVE_CONDITIONAL	RESERVE_CONDITIONAL	source control count verified; reservation still OPEN
+347	g2cl7.py:111	OLD_SLOT_CONDITIONAL	OLD_SLOT_CONDITIONAL	source cap and conditional pool; no new net fee claimed
+348	g2cl7.py:111	OLD_SLOT_CONDITIONAL	OLD_SLOT_CONDITIONAL	source cap and conditional pool; no new net fee claimed
+352	g2cl7.py:114	OLD_SLOT_CONDITIONAL	OLD_SLOT_CONDITIONAL	failure side and post-descent k_next; not table k
+361	g2cl7.py:118	EDGE_CONDITIONAL	EDGE_CONDITIONAL	rank2 closure only; separate early ZR closure event at 101

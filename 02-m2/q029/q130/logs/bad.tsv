@@ -1,0 +1,20 @@
+idx	site	u	status	dim	route	how	a	D	closed	eq	reduce12	same_line_as_q126	s	msg	log
+	dispatch7	[1, 2, 3, 4, 5]	DomainError7										0.0	dispatch7: N = 7 needs six speeds, got [1, 2, 3, 4, 5]	
+	dispatch7	[1, 2, 3, 4, 5, 6, 7]	DomainError7										0.0	dispatch7: N = 7 needs six speeds, got [1, 2, 3, 4, 5, 6, 7]	
+	dispatch7	[0, 2, 3, 4, 5, 6]	DomainError7										0.0	dispatch7: speeds must be nonzero (positive representative) [0, 2, 3, 4, 5, 6]	
+	dispatch7	[-1, 2, 3, 4, 5, 6]	DomainError7										0.0	dispatch7: speeds must be nonzero (positive representative) [-1, 2, 3, 4, 5, 6]	
+	dispatch7	[2, 1, 3, 4, 5, 6]	DomainError7										0.0	dispatch7: speeds must be strictly increasing [2, 1, 3, 4, 5, 6]	
+	dispatch7	[1, 2, 3, 3, 5, 6]	DomainError7										0.0	dispatch7: speeds must be strictly increasing [1, 2, 3, 3, 5, 6]	
+	dispatch7	[2, 4, 6, 8, 10, 12]	DomainError7										0.0	dispatch7: gcd(u) = 2 != 1 [2, 4, 6, 8, 10, 12]	
+	dispatch7	[1, 2, 3, 4, 5, 6.0]	DomainError7										0.0	dispatch7: non-integer speed [1, 2, 3, 4, 5, 6.0]	
+	dispatch7	[1, 2, 3, 4, 5, True]	DomainError7										0.0	dispatch7: non-integer speed [1, 2, 3, 4, 5, True]	
+	dispatch7	[101, 1013, 10007, 100003, 1000003, 10000019]	DomainError7										0.0	dispatch7: E7 false (u not in the CL7 residual domain)	
+	certify zero row		DomainError7: certify: zero row in A												
+	certify x not primitive		DomainError7: certify: x not primitive (gcd 2)												
+	certify u != A x		DomainError7: certify: u != A x												
+	certify not increasing		DomainError7: certify: speeds must be strictly increasing [7, 5, 12, 17, 19, 31]												
+	certify rank 1		DomainError7: certify: rank A != 2												
+	chain_zr gcd(u)>1		DomainError7: chain_zr: gcd(u) = 2 != 1 [2, 4, 6, 8, 10, 12]												
+	chain_zr wrong rank		DomainError7: chain_zr: rank A != 3												
+	reduce12 drop argument		EXC:AssertionError AssertionError('Q130: R12 is a fixed single deletion (last row); the drop argument is retired')												
+	reduce12 unsorted		DomainError7: reduce12: speeds must be strictly increasing [2, 1, 3, 4, 5, 6]												

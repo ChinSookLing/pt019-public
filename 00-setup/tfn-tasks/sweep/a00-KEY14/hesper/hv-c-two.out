@@ -1,0 +1,9 @@
+two q=5 classes=15 y=1..2: every 4-multiset keeps a common k: True  fails []  min common bits 2  0.0s
+two q=13 classes=39 y=1..6: every 4-multiset keeps a common k: True  fails []  min common bits 1  0.3s
+two q=17 classes=51 y=1..8: every 4-multiset keeps a common k: True  fails []  min common bits 1  0.9s
+two q=19 classes=57 y=1..9: every 4-multiset keeps a common k: True  fails []  min common bits 1  1.4s
+two q=29 classes=87 y=1..14: every 4-multiset keeps a common k: True  fails []  min common bits 1  10.8s
+two q=31 classes=93 y=1..15: every 4-multiset keeps a common k: True  fails []  min common bits 2  15.1s
+two q=37 classes=111 y=1..18: every 4-multiset keeps a common k: True  fails []  min common bits 2  33.8s
+two q=41 classes=123 y=1..20: every 4-multiset keeps a common k: True  fails []  min common bits 3  56.0s
+two q=43 classes=129 y=1..21: every 4-multiset keeps a common k: True  fails []  min common bits 2  96.2s

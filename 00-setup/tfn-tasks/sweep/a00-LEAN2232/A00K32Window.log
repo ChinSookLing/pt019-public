@@ -1,0 +1,24 @@
+/workspace/work/sweep/lean2232/A00K32Window.lean:63:6: error: omega could not prove the goal:
+a possible counterexample may satisfy the constraints
+  f ≥ 1
+  e - i + l ≤ -1
+  d ≥ 2
+  c ≥ 0
+  c - f ≤ -1
+  2*c - f ≥ 0
+where
+ c := N
+ d := g
+ e := g * h
+ f := g * t
+ i := q * (b * j)
+ l := q * (k * w)
+'A00K32Window.central' depends on axioms: [propext, Classical.choice, Quot.sound]
+'A00K32Window.window_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'A00K32Window.multiple_min' depends on axioms: [propext, Quot.sound]
+'A00K32Window.proper_divisor' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+'A00K32Window.shift_identity' depends on axioms: [propext, Quot.sound]
+'A00K32Window.shift_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'A00K32Window.neon_read' does not depend on any axioms
+'A00K32Window.small_anchor' depends on axioms: [propext]
+'A00K32Window.large_anchor' depends on axioms: [propext]

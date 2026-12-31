@@ -1,0 +1,8 @@
+== T4 Q=2^100 x=XS[0] Q210-tag=umn config=cl7chain_v5-test budget=900s
+rank-3 centre (unsorted rows): umn_r7 (v4) ok, ZR failed, frozen r=3 failure bound held True (ratio 4.6e-32)
+log: rank 3: ZR failed, C3 along b1 (|b1|_inf=2, bound ratio 0.000)
+rank-2 tail: A=[(1, 0), (-2, 1), (0, 1), (1, 1), (1267650600228229401496703205374, 1), (1267650600228229401496703205375, 1)] x=(3, 11) | |x|_1=14 21L=26620662604792817431430767312896 -> route table | frozen umn.construct: AssertionError | umn_v2.construct: ok w=(-1, 1267650600228229401496703205376)
+table route work: plane7 family table after row 4 (1267650600228229401496703205374, 1) (prefix 6 polygons) has exactly 1509107857414558811305599054022 polygons (log2 100.25)
+chain_zr not completed: MemoryError table route (d4.witness -> plane7.family_prep) exhausted the 2GB address-space cap
+Q210 same job: chain_zr not completed: AssertionError consecutive-lines lemma violated
+T4 NOT FINISHED (table route, memory cap)

@@ -1,0 +1,4 @@
+id	old_code	recommended_code	verification	limit
+S007	X	X	Q090-A00 archival counterexample ruling and Q100 historical crash receipts	Old frozen v1 source and original raw cases absent
+S008	T	T	Q100 historical plan 136 tasks, 56526 rows, 0 failures recounted	Tasks tarball absent; no new K11 run
+S011	K	T	Q183-A00 original section 2 adopts exclusive_coeffmax; cross-pinned to R01	Conditional accounted P7 only; original Q177 coefficient files absent

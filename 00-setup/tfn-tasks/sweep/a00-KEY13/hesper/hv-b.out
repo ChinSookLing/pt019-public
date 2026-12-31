@@ -1,0 +1,7 @@
+types odd 60 even 39 combined 99 odd&even overlap 0
+min popcount odd 20 even 20
+reachable (q,r) pairs with M<=894, v<6M: 1440 of 1440
+ordered combos 35283600 empty intersections 0 min common bits 1
+soundness: marked bits 4000000 violations 0 (unmarked but D3 pass: 8060 )
+(1,11,18,19,47) passing candidates: [(3, 4, 16, Fraction(25, 36))]
+(4,11,13,17,30) passing candidates: [(1, 2, Fraction(61, 180)), (1, 4, Fraction(121, 180)), (2, 4, Fraction(61, 90)), (5, 5, Fraction(31, 36))]

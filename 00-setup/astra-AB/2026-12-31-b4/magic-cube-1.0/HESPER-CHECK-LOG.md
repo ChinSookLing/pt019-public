@@ -1,0 +1,3 @@
+# Hesper check — Magic Cube 1.0 (2026-12-31 22:56 +08)
+zip sha256 2f485f2277acb4b971864ec42b195b7f1973a3be574f8a92907742e49f6e733b; html sha256 edf1e33ff15bf624844ad751af1ed17fde8d087053631c2891ce25da4f2f22e1.
+- 22:56 Magic Cube 1.0 (Astra, engineering mode; Astra/Neon say "WHY 暫時封存") — zip sha 2f485f22, html sha edf1e33f; workdir /workspace/work/astraAB4/cube10. Hesper: SHA256SUMS OK, html identical to zip copy, replay.py ×2 identical, 8 samples reproduced + Lean PASS, tamper (r=32) rejected by Python and Lean; fresh inputs (5;1,6,24,30)→31/120 R3 and (7;3,10,11,17,23,29)→1/7 R1, certificate OK, Lean PASS. Browser UI on phone not tested. Not archived yet.

@@ -1,0 +1,2 @@
+S6 (A03 proof of A00 mod-p IDEA): Kimi Q1 TEST, Q2 h=p-1 CE (p=3 [[1,0,1,2],[0,1,2,2]], A03 verified), Q3 mod-7 coloop [I5|(7,1,1,1,1)] no full-support (A03 verified), projection+A4 lift GAP, Q4 TEST with k=1 boundary. Qwen Q1 TEST, Q2 CE p=3 [[1,0,1,1],[0,1,1,2]] (A03 verified, delete-stable), Q3 CE [7I5|1] mod-7 rank 1, lift conflict; Q4 TEST (n=p, h=p-1 → 1-dim kernel full support).
+Conclusion (A03): Prop P two-seat TEST; h<=p-2 tight; mod-p coloop branch remains the real gap for A5.

@@ -1,0 +1,7 @@
+Python 3.13.5
+Two independent verify.py output directories: 28/28 byte-identical.
+manifest 1470 PASS 1464 missing 5 known_erratum 1
+S059 rows 29 historical precursor, not Q223 raw
+S060/61 certs 7896 strict 122
+S062 11/11; S063 aggregate GSO 2060 ; S064 coefficient checks 63 ; S065 {'B5': [678, 11663, 30413, 30413], 'B7': [36, 370, 830, 830]}
+result files 28

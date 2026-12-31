@@ -1,0 +1,32 @@
+./PT019-COVER-A00-FINAL.md: OK
+./expected.txt: OK
+./inputs/A03-full.txt: OK
+./inputs/A03-note.txt: OK
+./inputs/A03-quick.txt: OK
+./inputs/A04-Kimi-D1-D4.md: OK
+./inputs/A10-Qwen-C1-C4.md: OK
+./inputs/PT019-COVER-A00.zip: OK
+./inputs/original-seat-hashes.txt: OK
+./inputs/quick.txt: OK
+./replay.sh: OK
+./verify.py: OK
+archive and three triple-min rows checked
+G2 m 2 directions 3 uncovered 0
+G2 m 3 directions 4 uncovered 0
+G2 m 4 directions 6 uncovered 0
+G2 m 5 directions 6 uncovered 0
+G2 m 6 directions 12 uncovered 6
+prime kernels and U checks passed
+affine q 4 lines 24 nodes 44 no failure
+affine q 8 lines 96 nodes 26125128 no failure
+mod4 rank-three space, sets of 6 376740 covering primitive points 28 full mod2 rank among covers 0
+rank-two pencils at the boundary verified
+n12 mod8 rank3, binary patterns, spanning, min>=4, survivors 18564 17941 399 0
+COVER A00 additional tests PASS
+A00 COVER full PASS
+COVER final full PASS
+
+real	6m14.892s
+user	8m57.380s
+sys	0m1.020s
+rc=0

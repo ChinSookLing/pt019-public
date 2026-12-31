@@ -1,0 +1,23 @@
+name: A03 KEY-14 per-module time and memory (non-author run)
+on:
+  push:
+    branches: [ci-key14]
+  workflow_dispatch:
+jobs:
+  key14-modules:
+    runs-on: ubuntu-latest
+    timeout-minutes: 120
+    steps:
+      - uses: actions/checkout@v4
+      - run: |
+          free -m; nproc
+          curl -sSfL https://raw.githubusercontent.com/leanprover/elan/master/elan-init.sh -o /tmp/elan-init.sh
+          sh /tmp/elan-init.sh -y --default-toolchain leanprover/lean4:v4.16.0
+          export PATH="$HOME/.elan/bin:$PATH"
+          elan toolchain install leanprover/lean4:v4.16.0
+          LEANBIN="$(elan which --toolchain leanprover/lean4:v4.16.0 lean 2>/dev/null || elan which lean)"
+          mkdir w && cd w && unzip -q ../pkg/PT019-KEY-14-A00.zip && cd PT019-KEY-14-A00/lean
+          for m in $(cat modules.txt); do
+            /usr/bin/time -f "MODULE $m %e s %M kB" env LEAN_PATH=. $LEANBIN -o $m.olean $m.lean > $m.out 2> $m.time || { cat $m.out $m.time; exit 1; }
+            cmp $m.out axioms-$m.txt && tail -1 $m.time
+          done

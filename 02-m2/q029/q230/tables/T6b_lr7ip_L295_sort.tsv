@@ -1,0 +1,7 @@
+run	d	sorts	len(ts) max	len(ts) total	Br(d)	len>Br	cmp max	cmp total	ties max	ties total	k225 cap Br*lg(Br+1)	cmp>cap	t0 bits num/den max	|t-t0| bits num/den max	t bits max
+CL7v6+FP1:edge	2	36	3	17	25	0	4	8	0	0	125	0	8/9	8/9	1
+CL7v6+FP1:edge	3	42	3	70	85	0	4	41	1	7	595	0	6/8	7/8	2
+CL7v6+FP1:edge	4	95	4	185	228	0	6	160	1	4	1824	0	6/7	7/7	2
+CL7v6+FP1:edge	5	205	5	438	538	0	7	307	3	21	5380	0	6/6	7/6	2
+CL7v6+FP1:edge	6	493	4	1073	1165	0	6	817	1	44	12815	0	6/6	7/6	2
+CL7v6+FP1:replay45	6	4	2	8	1165	0	1	4	0	0	12815	0	5/6	6/6	1

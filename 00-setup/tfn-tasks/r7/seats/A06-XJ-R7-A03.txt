@@ -1,0 +1,1 @@
+A03: LeafA06.lean compiled on R6 6ef404b0 as delivered: 8 theorems, no sorry, propext/Quot.sound or none. SUMS OK.

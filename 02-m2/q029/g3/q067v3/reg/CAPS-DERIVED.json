@@ -1,0 +1,144 @@
+{
+ "a49": {
+  "builtins": [
+   "ArithmeticError",
+   "NotImplemented",
+   "ValueError",
+   "abs",
+   "all",
+   "any",
+   "divmod",
+   "enumerate",
+   "int",
+   "len",
+   "list",
+   "map",
+   "max",
+   "min",
+   "next",
+   "range",
+   "reversed",
+   "round",
+   "set",
+   "sorted",
+   "str",
+   "sum",
+   "tuple",
+   "type",
+   "zip"
+  ],
+  "denied_builtins_used": [],
+  "stdlib": {
+   "argparse": [],
+   "dataclasses": [
+    "dataclass"
+   ],
+   "fractions": [
+    "Fraction"
+   ],
+   "functools": [
+    "lru_cache"
+   ],
+   "itertools": [
+    "product"
+   ],
+   "json": [
+    "loads"
+   ],
+   "math": [
+    "ceil",
+    "floor",
+    "gcd",
+    "isqrt",
+    "lcm"
+   ]
+  }
+ },
+ "c45": {
+  "builtins": [
+   "ArithmeticError",
+   "NotImplemented",
+   "RuntimeError",
+   "ValueError",
+   "abs",
+   "all",
+   "any",
+   "dict",
+   "enumerate",
+   "int",
+   "isinstance",
+   "iter",
+   "len",
+   "list",
+   "map",
+   "max",
+   "min",
+   "next",
+   "range",
+   "reversed",
+   "round",
+   "set",
+   "sorted",
+   "str",
+   "sum",
+   "tuple",
+   "type",
+   "zip"
+  ],
+  "denied_builtins_used": [],
+  "stdlib": {
+   "dataclasses": [
+    "dataclass"
+   ],
+   "fractions": [
+    "Fraction"
+   ],
+   "functools": [
+    "lru_cache"
+   ],
+   "itertools": [
+    "combinations",
+    "product"
+   ],
+   "math": [
+    "ceil",
+    "floor",
+    "gcd",
+    "isqrt",
+    "lcm"
+   ],
+   "random": [],
+   "sys": []
+  }
+ },
+ "f5int": {
+  "builtins": [
+   "AssertionError",
+   "abs",
+   "all",
+   "len",
+   "map",
+   "max",
+   "min",
+   "next",
+   "pow",
+   "range",
+   "set",
+   "sorted",
+   "str"
+  ],
+  "denied_builtins_used": [],
+  "stdlib": {
+   "fractions": [
+    "Fraction"
+   ],
+   "itertools": [],
+   "math": [
+    "floor",
+    "gcd"
+   ],
+   "random": [],
+   "sys": []
+  }
+ }
+}

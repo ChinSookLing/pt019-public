@@ -1,0 +1,19 @@
+m	B	R	alpha	origin	exact_recurrence_U_bits	common_rational_U_bits	original_Q162_U_bits	status
+5	5	1	155	Q162 box	21	22	22	PASS; B=5/LH candidate; old retained
+5	5	2	155	Q162 box	97	100	100	PASS; B=5/LH candidate; old retained
+5	5	3	155	Q162 box	366	379	379	PASS; B=5/LH candidate; old retained
+5	5	4	155	Q162 box	1331	1383	1383	PASS; B=5/LH candidate; old retained
+5	5	1	46	Q160 LH candidate	17	17	22	PASS; B=5/LH candidate; old retained
+5	5	2	46	Q160 LH candidate	74	79	100	PASS; B=5/LH candidate; old retained
+5	5	3	46	Q160 LH candidate	279	299	379	PASS; B=5/LH candidate; old retained
+5	5	4	46	Q160 LH candidate	1016	1091	1383	PASS; B=5/LH candidate; old retained
+6	5	1	186	Q162 box	22	23	23	PASS; B=5/LH candidate; old retained
+6	5	2	186	Q162 box	97	103	103	PASS; B=5/LH candidate; old retained
+6	5	3	186	Q162 box	369	391	391	PASS; B=5/LH candidate; old retained
+6	5	4	186	Q162 box	1344	1427	1427	PASS; B=5/LH candidate; old retained
+6	5	5	186	Q162 box	4839	5160	5160	PASS; B=5/LH candidate; old retained
+6	5	1	58	Q160 LH candidate	17	18	23	PASS; B=5/LH candidate; old retained
+6	5	2	58	Q160 LH candidate	77	83	103	PASS; B=5/LH candidate; old retained
+6	5	3	58	Q160 LH candidate	289	314	391	PASS; B=5/LH candidate; old retained
+6	5	4	58	Q160 LH candidate	1053	1146	1427	PASS; B=5/LH candidate; old retained
+6	5	5	58	Q160 LH candidate	3790	4141	5160	PASS; B=5/LH candidate; old retained

@@ -1,0 +1,23 @@
+'Third.small_factor' depends on axioms: [propext, Quot.sound]
+'Third.only_two' depends on axioms: [propext, Quot.sound]
+'Third.carry_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Third.minor' depends on axioms: [propext, Quot.sound]
+'Third.decomposition' depends on axioms: [propext, Quot.sound]
+'Third.tag' depends on axioms: [propext, Quot.sound]
+'Third.move' depends on axioms: [propext, Quot.sound]
+'Third.support_gap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Third.first_child' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Third.child_halves' depends on axioms: [propext, Quot.sound]
+'Third.only_minus' depends on axioms: [propext, Quot.sound]
+'Third.guard5' does not depend on any axioms
+'Third.guard4' does not depend on any axioms
+'Third.child5' does not depend on any axioms
+'Third.β_two' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Third.pico' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Third.opus' does not depend on any axioms
+'Third.anExtra' does not depend on any axioms
+'Third.one_pair_excluded' depends on axioms: [propext, Quot.sound]
+'Third.sorted_cost' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Third.tag_partition' depends on axioms: [propext, Quot.sound]
+'Third.new_guard' does not depend on any axioms
+'Third.row25' depends on axioms: [propext, Quot.sound]

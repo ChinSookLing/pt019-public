@@ -1,0 +1,28 @@
+1.2 s 2 N 7 t 29/144 min 29/72 >1/N True formula True
+1.2 s 3 N 11 t 55/384 min 55/128 >1/N True formula True
+1.2 s 4 N 16 t 89/800 min 89/200 >1/N True formula True
+1.2 s 5 N 22 t 131/1440 min 131/288 >1/N True formula True
+3 grid 15 blocked True t=17/75 13/75 [17, 13, 30, 60, 45]
+3 small denominators 2..6 blocked True [Fraction(0, 1), Fraction(0, 1), Fraction(0, 1), Fraction(0, 1), Fraction(0, 1)]
+4.1 N 6 closed q<=2N 0 strict at t True
+4.1 N 7 closed q<=2N 0 strict at t True
+4.1 N 8 closed q<=2N 0 strict at t True
+4.1 N 9 closed q<=2N 0 strict at t True
+4.1 N 10 closed q<=2N 0 strict at t True
+4.1 N 11 closed q<=2N 0 strict at t True
+4.1 N 12 closed q<=2N 0 strict at t True
+4.2 N 38 F 19532 |W| 36
+4.2 W min at 1/(2k+1) 1/25 > 1/N+1/(4N)? True
+5 N 256 rows True units 246 repeats 12 all covered True min at 1/(N+2) 1/129
+5 N 1024 rows True units 3950 repeats 177 all covered True min at 1/(N+2) 1/513
+5 N 4096 rows True units 64498 repeats 2707 all covered True min at 1/(N+2) 1/2049
+6.1 N 5 True 1/5
+6.1 N 6 True 1/6
+6.1 N 7 True 1/7
+6.1 N 8 True 1/8
+6.1 N 9 True 1/9
+6.1 N 10 True 1/10
+2 N 10 D_n bits 31
+2 N 50 D_n bits 373
+2 N 100 D_n bits 943
+2 N 500 D_n bits 7026

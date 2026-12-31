@@ -1,0 +1,189 @@
+PT019-Q101-A06 | CL6 換基回放 | TEST
+小吉（A06）→ Hesper（A03）
+TF OPEN · WEB OFF · 不上牆、不改台帳
+回報生成：2026-12-09 00:31:40 UTC
+
+原包 SHA-256（實測）
+de17aae65fbf2d9ccfcad8ac9e622bccffec2f3f3eb3b4b31fa98736a9e0d781  PT019-Q101-PKG.zip
+
+Python / 可用邏輯 CPU
+Python 3.12.16
+9
+
+INPUT.sha256（跑前）
+./chain6_v5.py: OK
+./cl7/cl7load.py: OK
+./frozen/q052/chain6.py: OK
+./frozen/q052/m2_first.py: OK
+./frozen/q052/src/b14_rank2_boundary_v12.py: OK
+./frozen/q052/src/tfn_sr.py: OK
+./frozen/q052/umn.py: OK
+./frozen/q052/zrd4.py: OK
+./zips/PT008-TF-R002-A49-T01-selector-v0.1-7a1392b09fb9.zip: OK
+./zips/PT008-TF-R003a-C45-evidence-8bc9c3173b0f.zip: OK
+./zips/PT008-TFN-F5-INT-v1.0.zip: OK
+輸入 OK：11 / 11；跑後未改原輸入：OK
+
+Pilot rc.txt
+p_edge rc=0 wall=0s
+p_zr rc=0 wall=1s
+p_chain6 rc=0 wall=8s
+
+全跑 rc.txt
+edge rc=0 wall=2s
+zr7 rc=0 wall=5s
+e0 rc=0 wall=7s
+zr8 rc=0 wall=32s
+chain6s rc=0 wall=59s
+chain6 rc=0 wall=60s
+chain6b rc=0 wall=77s
+
+OUT.sha256（實測）
+eb48b8568d76284236617a421b459218f7cac35133e7ad6d6b68b36f83b4f269  chain6.a49.tsv
+b90f8cfc61fc15c79d9a94faef24dfb46493a4d074e4125f592f28e08b4318d3  chain6.chain.tsv
+b3db1d4bf05699fb793456a63857a9da2697c50051c0366edb00b838256f6999  chain6.f5.tsv
+b2075fd7ce1b46f78cf5518bfdaf80759eb511b132675ea05c99a0ddba375361  chain6.fchk.tsv
+1373e62f5741cedc06940037c14596237a07c6f9f0c426e19e487eccc5469b9f  chain6.out
+d76d81158ea2c7a9cd63ac8abec2cacbbba34d2340490a045cbb5c711ee3e271  chain6b.a49.tsv
+63acede4e32efb62796eeb1ef2b61f70031625dd39096aebd589b924d5e29780  chain6b.chain.tsv
+305651d2651a9d7b61824e56c4d5ea3cd12d106ebaa530bd4bd4b494a5dfa2ff  chain6b.f5.tsv
+e2873a6acb485f2398aba355a01aa182ba08ceb8a308c91e2ca2af9df179431b  chain6b.fchk.tsv
+89c8d3f558c865f57bf3ae74defc3b2fee1846365fc63a2bb1c3d2ea5cf731e5  chain6b.out
+13379f845343f16ed5f517de317d1056f97da5de0a31cb075263719dc8ccfd97  chain6s.a49.tsv
+642851563d296d90b680eb7982fcec887ab4c55fb815728489e17379824c60b1  chain6s.chain.tsv
+c532f516ebbe61ca501f18481769543aca3710f3f5125924fcbf87223770af36  chain6s.f5.tsv
+e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855  chain6s.fchk.tsv
+efaeee28592ea5cc7f7012262f1a9db79c6f7f88a5fbc21cf8c05fb8912ecbfc  chain6s.out
+22dced5739d35b9168ed8e9c6d38f64feedbfdfc85306bba4096f5d2aa381174  e0.out
+359f5f890084015d2058f60f50dc7602b9a22a79ac9120f5e75b913e982fc6ff  edge.a49.tsv
+8d6f100d6cc727a82c0c4438d1dc74f428b22bba1f7b9278549c0c152ff4edd7  edge.f5.tsv
+d9dd22808176f6504a310eeb31a65dc3824e7e7addd42e2b716cc985cfa2f883  edge.out
+e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855  zr7.chain.tsv
+e9c4b259d8cd0e4183212a107e2e8b891e9b4455adb2a6cae6b57c4ee847eff9  zr7.f5.tsv
+e374c647d8f96548893aba090f6afcc66e28a17df986f93ca933043531446cbe  zr7.fchk.tsv
+0e1ce29c2bcf9332e6b427d4c8a57f09535f16a9a5d54397118641dbafd3f254  zr7.out
+e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855  zr8.chain.tsv
+5a4018f862178eae243aff8bdfbe17b479508910aaae2c188a67305f8936376c  zr8.f5.tsv
+b4ff4a56154ca441d2eb94998e1f31c18971498e1f154714110fda6900c83088  zr8.fchk.tsv
+9227260e0647d18b392175746990c34e004661accc0667c616f563cfd46ee8b8  zr8.out
+
+EXPECTED.sha256 核對：OK 27；FAILED 0
+chain6.a49.tsv: OK
+chain6.chain.tsv: OK
+chain6.f5.tsv: OK
+chain6.fchk.tsv: OK
+chain6.out: OK
+chain6b.a49.tsv: OK
+chain6b.chain.tsv: OK
+chain6b.f5.tsv: OK
+chain6b.fchk.tsv: OK
+chain6b.out: OK
+chain6s.a49.tsv: OK
+chain6s.chain.tsv: OK
+chain6s.f5.tsv: OK
+chain6s.fchk.tsv: OK
+chain6s.out: OK
+e0.out: OK
+edge.a49.tsv: OK
+edge.f5.tsv: OK
+edge.out: OK
+zr7.chain.tsv: OK
+zr7.f5.tsv: OK
+zr7.fchk.tsv: OK
+zr7.out: OK
+zr8.chain.tsv: OK
+zr8.f5.tsv: OK
+zr8.fchk.tsv: OK
+zr8.out: OK
+
+[chain6.out 摘要]
+CHAIN6 seed=49: R6 inputs certified, by (dim L, final route): {(1, 'LR2-SQ'): 2, (1, 'ZR'): 3, (1, 'table'): 7, (2, 'LR2-SQ'): 2, (2, 'ZR'): 10, (3, 'LR2-SQ'): 12, (4, 'table'): 12}
+E0(6) constructive lift checked on 1522 E_6 inputs (pair (1,5)), all nonzero and in L(u)
+ZR (IDEA): tried 35, fired 13, failed 22; on failure rho*|b1|_1 max 0.55; descents 22
+Q089 A49: sub-threshold calls 55 (distinct u 19), A49 branches {'rank2': 28, 'rank3': 27}, A49 fail/raise 0; CHECK6 pass 120 fail 0
+Q092 F5: F5-INT centre calls 106 (distinct v 90), by site {'certify2': 71, 'umn_r3': 23, 'umn_r4': 12}, branches {'F3': 25, 'U3-2+1': 25, 'U3-T2': 8, 'm0': 39, 'm2': 9}, #distinct|v| {2: 9, 3: 16, 4: 81}, strict 30, max d 1045; out-of-domain 0, fail/raise 0; CHECK5 pass 106 fail 0
+Q095 F5-adapter: calls 106, dedupe removed rows 106, sign normalised 99, idempotent 106; passed lengths {2: 9, 3: 16, 4: 81}
+Q095 FAILCHK seed=49 chain rank 4: ZR failures 11; relation valid 11; used basis meets signed cond 11 (S 11, Lv 11); rank-drop ok 11/11; |b1|_inf bound 11; l2 bound 11; worst h/bound 0.0692 | sandbox signed-type basis: valid+cond 11, same b1 11, same basis 11, ZR closes 0, bound 11
+Q095 FAILCHK seed=49 chain rank 3: ZR failures 11; relation valid 11; used basis meets signed cond 11 (S 11, Lagr 11); rank-drop ok 11/11; |b1|_inf bound 11; l2 bound 11; worst h/bound 0.1238 | sandbox signed-type basis: valid+cond 11, same b1 11, same basis 10, ZR closes 0, bound 11
+Q101 FROZEN-BASIS seed=49 chain rank 4: ZR failures 11; zrd4.failure_ok (L83) 11; worst L83 ratio 0.0062
+Q101 FROZEN-BASIS seed=49 chain rank 3: ZR failures 11; zrd4.failure_ok (L83) 11; worst L83 ratio 0.0259
+Q101 BASIS seed=49: zrd4.relation_basis calls rank4 12 rank3 23, rank-1 kernel (zr_stress rank 2) 0; diagnostic vs Q095 pairwise basis: same b1 30, same basis 19; chain calls 36
+
+[chain6b.out 摘要]
+CHAIN6 seed=50: R6 inputs certified, by (dim L, final route): {(1, 'LR2-SQ'): 5, (1, 'ZR'): 6, (1, 'table'): 1, (2, 'LR2-SQ'): 2, (2, 'ZR'): 9, (2, 'table'): 1, (3, 'LR2-SQ'): 12, (4, 'table'): 12}
+E0(6) constructive lift checked on 2030 E_6 inputs (pair (1,5)), all nonzero and in L(u)
+ZR (IDEA): tried 31, fired 15, failed 16; on failure rho*|b1|_1 max 0.4091; descents 16
+Q089 A49: sub-threshold calls 50 (distinct u 14), A49 branches {'rank2': 25, 'rank3': 25}, A49 fail/raise 0; CHECK6 pass 120 fail 0
+Q092 F5: F5-INT centre calls 100 (distinct v 78), by site {'certify2': 69, 'umn_r3': 19, 'umn_r4': 12}, branches {'F3': 28, 'U3-2+1': 21, 'U3-T1': 3, 'U3-T2': 6, 'm0': 28, 'm2': 14}, #distinct|v| {2: 10, 3: 18, 4: 72}, strict 30, max d 625; out-of-domain 0, fail/raise 0; CHECK5 pass 100 fail 0
+Q095 F5-adapter: calls 100, dedupe removed rows 100, sign normalised 91, idempotent 100; passed lengths {2: 10, 3: 18, 4: 72}
+Q095 FAILCHK seed=50 chain rank 4: ZR failures 7; relation valid 7; used basis meets signed cond 7 (S 7, Lv 7); rank-drop ok 7/7; |b1|_inf bound 7; l2 bound 7; worst h/bound 0.0423 | sandbox signed-type basis: valid+cond 7, same b1 7, same basis 7, ZR closes 0, bound 7
+Q095 FAILCHK seed=50 chain rank 3: ZR failures 9; relation valid 9; used basis meets signed cond 9 (S 9, Lagr 9); rank-drop ok 9/9; |b1|_inf bound 9; l2 bound 9; worst h/bound 0.2303 | sandbox signed-type basis: valid+cond 9, same b1 9, same basis 8, ZR closes 0, bound 9
+Q101 FROZEN-BASIS seed=50 chain rank 4: ZR failures 7; zrd4.failure_ok (L83) 7; worst L83 ratio 0.0026
+Q101 FROZEN-BASIS seed=50 chain rank 3: ZR failures 9; zrd4.failure_ok (L83) 9; worst L83 ratio 0.0819
+Q101 BASIS seed=50: zrd4.relation_basis calls rank4 12 rank3 19, rank-1 kernel (zr_stress rank 2) 0; diagnostic vs Q095 pairwise basis: same b1 27, same basis 18; chain calls 36
+
+[chain6s.out 摘要]
+CHAIN6 seed=49: R6 inputs certified, by (dim L, final route): {(1, 'LR2-SQ'): 4, (1, 'table'): 8, (2, 'LR2-SQ'): 12, (3, 'LR2-SQ'): 12, (4, 'table'): 12}
+E0(6) constructive lift checked on 1522 E_6 inputs (pair (1,5)), all nonzero and in L(u)
+ZR (IDEA): tried 36, fired 0, failed 36; on failure rho*|b1|_1 max 1.278; descents 36
+Q089 A49: sub-threshold calls 56 (distinct u 20), A49 branches {'rank2': 28, 'rank3': 28}, A49 fail/raise 0; CHECK6 pass 120 fail 0
+Q092 F5: F5-INT centre calls 120 (distinct v 103), by site {'certify2': 84, 'umn_r3': 24, 'umn_r4': 12}, branches {'F3': 26, 'U3-2+1': 30, 'U3-T2': 10, 'm0': 44, 'm2': 10}, #distinct|v| {2: 9, 3: 17, 4: 94}, strict 33, max d 1045; out-of-domain 0, fail/raise 0; CHECK5 pass 120 fail 0
+Q095 F5-adapter: calls 120, dedupe removed rows 120, sign normalised 112, idempotent 120; passed lengths {2: 9, 3: 17, 4: 94}
+Q101 BASIS seed=49: zrd4.relation_basis calls rank4 12 rank3 24, rank-1 kernel (zr_stress rank 2) 0; diagnostic vs Q095 pairwise basis: same b1 31, same basis 20; chain calls 36
+Q095 NOZR seed=49: descents with ZR off 36 (rank4 12, rank3 24); |b1|_inf within 130L/30L 36; ZR would close (diagnostic, path unchanged): used basis 13, sandbox signed-type basis 13 -- not ZR failures, diagnostic only
+Q095 DIAG ZR-off descent where ZR would close: rank 3 u=799,2151,2542,2950,4447 (used basis 1, sandbox basis 1)
+Q095 DIAG ZR-off descent where ZR would close: rank 3 u=618,2199,3769,3884,5968 (used basis 1, sandbox basis 1)
+Q095 DIAG ZR-off descent where ZR would close: rank 3 u=2413,4194,5209,6607,8045 (used basis 1, sandbox basis 1)
+Q095 DIAG ZR-off descent where ZR would close: rank 3 u=1535,2973,3191,3742,5277 (used basis 1, sandbox basis 1)
+Q095 DIAG ZR-off descent where ZR would close: rank 3 u=1431,2035,3466,3869,7314 (used basis 1, sandbox basis 1)
+Q095 DIAG ZR-off descent where ZR would close: rank 3 u=1805,2176,3314,4921,7864 (used basis 1, sandbox basis 1)
+Q095 DIAG ZR-off descent where ZR would close: rank 3 u=1184,2428,3020,3612,5309 (used basis 1, sandbox basis 1)
+Q095 DIAG ZR-off descent where ZR would close: rank 3 u=1184,2713,3620,3897,4208 (used basis 1, sandbox basis 1)
+Q095 DIAG ZR-off descent where ZR would close: rank 3 u=2883,3997,4038,4191,8229 (used basis 1, sandbox basis 1)
+Q095 DIAG ZR-off descent where ZR would close: rank 3 u=348,696,1044,3287,5913 (used basis 1, sandbox basis 1)
+Q095 DIAG ZR-off descent where ZR would close: rank 3 u=3953,4287,5291,5821,7710 (used basis 1, sandbox basis 1)
+Q095 DIAG ZR-off descent where ZR would close: rank 4 u=3049,3164,3959,6213,7545 (used basis 1, sandbox basis 1)
+Q095 DIAG ZR-off descent where ZR would close: rank 3 u=1038,3570,4241,4608,5884 (used basis 1, sandbox basis 1)
+
+[edge.out 摘要]
+EDGE seed=2 families=20: |x|_1 - 15L -> route counts {(-1, 'table'): 90, (0, 'table'): 54, (1, 'LR2-SQ'): 82, (2, 'LR2-SQ'): 87} (LR2-SQ only above, equality layer to table, all accepted)
+Q089 A49: sub-threshold calls 144 (distinct u 144), A49 branches {'finite': 18, 'middle-babai': 45, 'rank1': 81}, A49 fail/raise 0; CHECK6 pass 313 fail 0
+Q092 F5: F5-INT centre calls 313 (distinct v 4), by site {'certify2': 313}, branches {'U3-2+1': 210, 'm0': 103}, #distinct|v| {4: 313}, strict 0, max d 50; out-of-domain 0, fail/raise 0; CHECK5 pass 313 fail 0
+Q095 F5-adapter: calls 313, dedupe removed rows 313, sign normalised 199, idempotent 313; passed lengths {4: 313}
+
+[e0.out 摘要]
+E0(6) TEST seed=1: 300 random E_6 inputs, all 4 max-speed pairs give a nonzero lift in L(u); dim L = 0 never
+
+[zr7.out 摘要]
+ZR-STRESS seed=7 rank 2: 400 families/x, fired 329, failed 71, on failure max rho*|b1|_1 = 0.4467; LR2-SQ condition held but ZR failed: 0
+ZR-STRESS seed=7 rank 3: 400 families/x, fired 151, failed 249, on failure max rho*|b1|_1 = 0.5037
+ZR-STRESS seed=7 rank 4: 400 families/x, fired 9, failed 391, on failure max rho*|b1|_1 = 0.3524
+Q092 F5: F5-INT centre calls 1643 (distinct v 884), by site {'umn_r3': 489, 'umn_r4': 434, 'zr_stress2': 720}, branches {'F3': 810, 'U3-2+1': 285, 'U3-T1': 7, 'U3-T2': 66, 'm0': 414, 'm2': 59, 'm3': 2}, #distinct|v| {1: 4, 2: 184, 3: 622, 4: 833}, strict 508, max d 125; out-of-domain 0, fail/raise 0; CHECK5 pass 1643 fail 0
+Q095 F5-adapter: calls 1643, dedupe removed rows 1643, sign normalised 1627, idempotent 1643; passed lengths {1: 4, 2: 184, 3: 622, 4: 833}
+Q095 FAILCHK zr seed=7 stress rank 4: ZR failures 391; relation valid 391; used basis meets signed cond 391 (S 391, Lv 391); rank-drop ok n/a; |b1|_inf bound 391; l2 bound 391; worst h/bound 0.0516 | sandbox signed-type basis: valid+cond 391, same b1 391, same basis 391, ZR closes 0, bound 391
+Q095 FAILCHK zr seed=7 stress rank 3: ZR failures 249; relation valid 249; used basis meets signed cond 249 (S 249, Lagr 249); rank-drop ok n/a; |b1|_inf bound 249; l2 bound 249; worst h/bound 0.3407 | sandbox signed-type basis: valid+cond 249, same b1 248, same basis 209, ZR closes 0, bound 249
+Q101 FROZEN-BASIS zr seed=7 stress rank 4: ZR failures 391; zrd4.failure_ok (L83) 391; worst L83 ratio 0.0030
+Q101 FROZEN-BASIS zr seed=7 stress rank 3: ZR failures 249; zrd4.failure_ok (L83) 249; worst L83 ratio 0.1181
+Q101 BASIS zr seed=7: zrd4.relation_basis calls rank4 400 rank3 400, rank-1 kernel (zr_stress rank 2) 400; diagnostic vs Q095 pairwise basis: same b1 729, same basis 412; chain calls 0
+
+[zr8.out 摘要]
+ZR-STRESS seed=8 rank 2: 3000 families/x, fired 2481, failed 519, on failure max rho*|b1|_1 = 0.4600; LR2-SQ condition held but ZR failed: 0
+ZR-STRESS seed=8 rank 3: 3000 families/x, fired 1214, failed 1786, on failure max rho*|b1|_1 = 0.7333
+ZR-STRESS seed=8 rank 4: 3000 families/x, fired 80, failed 2920, on failure max rho*|b1|_1 = 0.4476
+Q092 F5: F5-INT centre calls 12054 (distinct v 3294), by site {'umn_r3': 3737, 'umn_r4': 3312, 'zr_stress2': 5005}, branches {'F3': 6163, 'U3-2+1': 2044, 'U3-T0': 1, 'U3-T1': 23, 'U3-T2': 447, 'm0': 2944, 'm2': 412, 'm3': 20}, #distinct|v| {1: 71, 2: 1376, 3: 4716, 4: 5891}, strict 3655, max d 125; out-of-domain 0, fail/raise 0; CHECK5 pass 12054 fail 0
+Q095 F5-adapter: calls 12054, dedupe removed rows 12054, sign normalised 11890, idempotent 12054; passed lengths {1: 71, 2: 1376, 3: 4716, 4: 5891}
+Q095 FAILCHK zr seed=8 stress rank 4: ZR failures 2920; relation valid 2920; used basis meets signed cond 2920 (S 2920, Lv 2920); rank-drop ok n/a; |b1|_inf bound 2920; l2 bound 2920; worst h/bound 0.0484 | sandbox signed-type basis: valid+cond 2920, same b1 2920, same basis 2920, ZR closes 0, bound 2920
+Q095 FAILCHK zr seed=8 stress rank 3: ZR failures 1786; relation valid 1786; used basis meets signed cond 1786 (S 1786, Lagr 1786); rank-drop ok n/a; |b1|_inf bound 1786; l2 bound 1786; worst h/bound 0.3917 | sandbox signed-type basis: valid+cond 1786, same b1 1785, same basis 1534, ZR closes 0, bound 1786
+Q101 FROZEN-BASIS zr seed=8 stress rank 4: ZR failures 2920; zrd4.failure_ok (L83) 2920; worst L83 ratio 0.0030
+Q101 FROZEN-BASIS zr seed=8 stress rank 3: ZR failures 1786; zrd4.failure_ok (L83) 1786; worst L83 ratio 0.1944
+Q101 BASIS zr seed=8: zrd4.relation_basis calls rank4 3000 rank3 3000, rank-1 kernel (zr_stress rank 2) 3000; diagnostic vs Q095 pairwise basis: same b1 5414, same basis 3079; chain calls 0
+
+[異常與 stderr]
+無 F5FAIL／A49FAIL／ZRBOUND／F5OOD 異常行。
+chain6.err: 0 bytes
+chain6b.err: 0 bytes
+chain6s.err: 0 bytes
+e0.err: 0 bytes
+edge.err: 0 bytes
+zr7.err: 0 bytes
+zr8.err: 0 bytes

@@ -1,0 +1,14 @@
+f5 True f6 True f10 True
+5 True
+6 True
+10 True
+甲 True
+乙 True
+丙 True
+丁 True
+乙(9) x 4951/51840
+甲 mother (2122, 0) child 
+乙 mother (136, 2) child (64, 8)
+丙 mother (302, 0) child (140, 6)
+丁 mother (24, 0) child (10, 12)
+1..9 (0, 4)

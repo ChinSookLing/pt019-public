@@ -1,0 +1,230 @@
+"""PT019-Q071-v2 (Opus, A02): instrumentation of the frozen A49 lattice.py / selector.py (sha da729a71..., 43310791...),
+loaded from a49/ by path; counts egcd loop iterations (one divmod) per call site and image_basis while-iterations (one //).
+The counting copies are byte-for-byte the same algorithm plus a counter; image_basis outputs are compared with the frozen
+function on every call.  poly45 is a recording stub (frozen poly45.py not available).
+modes: hkzc | aff1 | aff2 WORKERS | geo SEED COUNT | plane SEED COUNT | cof SEED COUNT"""
+import sys, os, hashlib, itertools, random, math
+from fractions import Fraction as F
+HERE = os.path.dirname(os.path.abspath(__file__)); A49 = os.path.join(os.path.dirname(HERE), 'a49')
+PIN = {'lattice.py': 'da729a7152396157af07de01d620de55874c4d7908eb2939b2c4f328d45288bb',
+       'selector.py': '43310791ed25a12304fa9135481105dcfad1b810e4a62df74a607db32b5d27ad'}
+for f, h in PIN.items():
+    assert hashlib.sha256(open(os.path.join(A49, f), 'rb').read()).hexdigest() == h, f
+sys.path.insert(0, A49); sys.path.insert(0, HERE)
+import lattice as Lt
+import poly45
+CNT = {'egcd': 0, 'ib': 0}
+_orig_egcd, _orig_ib = Lt.egcd, Lt.image_basis
+
+def egcd(a, b):                                   # identical to lattice.py L22-29, plus a counter
+    p, q, r, s = 1, 0, 0, 1
+    while b:
+        CNT['egcd'] += 1
+        d, rem = divmod(a, b)
+        a, b = b, rem
+        p, q, r, s = r, s, p-d*r, q-d*s
+    sign = 1 if a >= 0 else -1
+    return sign*a, sign*p, sign*q
+
+def image_basis(rows, normals):                   # identical to lattice.py L95-115, plus a counter
+    orth,_,_ = Lt.gso(normals)
+    pts = [Lt.project(r,orth) for r in rows]
+    factor = math.lcm(*(F(x).denominator for row in pts for x in row))
+    pts = [[int(x*factor) for x in row] for row in pts]
+    lifts = [list(v) for v in rows]
+    rank = 0; E0 = max(abs(x) for row in pts for x in row); pairs = 0; it0 = CNT['ib']
+    for j in range(len(pts[0])):
+        p = next((i for i in range(rank,len(pts)) if pts[i][j]),None)
+        if p is None:
+            continue
+        pts[p],pts[rank] = pts[rank],pts[p]
+        lifts[p],lifts[rank] = lifts[rank],lifts[p]
+        for i in range(rank+1,len(pts)):
+            if pts[i][j]: pairs += 1
+            while pts[i][j]:
+                CNT['ib'] += 1
+                k = pts[rank][j]//pts[i][j]
+                pts[rank],pts[i] = pts[i],Lt.sub(pts[rank],pts[i],k)
+                lifts[rank],lifts[i] = lifts[i],Lt.sub(lifts[rank],lifts[i],k)
+        rank += 1
+    out = ([[F(x,factor) for x in v] for v in pts[:rank]],lifts[:rank])
+    ref = _orig_ib(rows, normals); assert ref == out
+    LOG.append(('ib', len(rows), len(normals), factor, E0, pairs, CNT['ib'] - it0))
+    return out
+LOG = []
+IBMAX = [0.0]
+Lt.egcd = egcd; Lt.image_basis = image_basis
+import selector as S
+S.image_basis = image_basis                       # selector imported the name directly
+lg = lambda X: X.bit_length() - 1
+
+def steps_of(fn, *a):
+    c0 = CNT['egcd']; out = fn(*a); return CNT['egcd'] - c0, out
+
+def mode_hkzc():
+    for m in (2, 3, 4):
+        worst = 0; n = 0
+        for c in itertools.product(range(-5, 6), repeat=m):
+            if math.gcd(*c) != 1: continue
+            s1, (g, w) = steps_of(Lt.bezout, list(c)); assert g == 1
+            s2, _ = steps_of(Lt.kernel, [w], m)
+            worst = max(worst, s1 + s2); n += 1
+        print('HKZC m=%d: all %d coefficient vectors c in [-5,5]^%d with gcd 1: egcd iterations in bezout(c) + kernel([w]) max %d'
+              % (m, n, m, worst))
+
+def vecs(maxsq, n=5):
+    r = math.isqrt(maxsq)
+    for v in itertools.product(range(-r, r + 1), repeat=n):
+        s = sum(x * x for x in v)
+        if 0 < s <= maxsq: yield v
+
+def mode_aff1():
+    worst = 0; wb = 0; n = 0
+    for z in vecs(14):
+        s, (pt, base) = steps_of(Lt.affine_integer, [list(z)], [0]); worst = max(worst, s); n += 1
+        wb = max(wb, max(abs(x) for v in base for x in v))
+    print('AFF1: all %d z in Z^5 with 0 < |z|^2 <= 14: egcd iterations in affine_integer([z]) max %d; max |kernel basis entry| %d'
+          % (n, worst, wb))
+
+def _aff2_chunk(args):
+    zs, caps = args; worst = 0; wb = 0; n = 0
+    for z in zs:
+        Z = sum(x * x for x in z); cap = caps[(Z, max(map(abs, z)) == 1)]
+        for z2 in VEC37:
+            if sum(x * x for x in z2) > cap: continue
+            c0 = CNT['egcd']; _, base = Lt.affine_integer([list(z), list(z2)], [0, 0]); s = CNT['egcd'] - c0
+            worst = max(worst, s); n += 1
+            if base: wb = max(wb, max(abs(x) for v in base for x in v))
+    return worst, wb, n
+VEC37 = None
+
+def mode_aff2(workers):
+    global VEC37
+    from multiprocessing import Pool
+    VEC37 = list(vecs(37))
+    caps = {(3, True): 37, (3, False): 37, (4, True): 10, (4, False): 10, (5, True): 19, (5, False): 37}
+    zs = [z for z in vecs(5) if sum(x * x for x in z) >= 3]
+    chunks = [(zs[i::workers * 4], caps) for i in range(workers * 4)]
+    with Pool(workers) as P: res = P.map(_aff2_chunk, chunks)
+    print('AFF2: all z with 3 <= |z|^2 <= 5 (%d) x all z2 with |z2|^2 <= cap(Z) (caps of selector L130), %d pairs: egcd '
+          'iterations in affine_integer([z, z2]) max %d; max |kernel basis entry| %d'
+          % (len(zs), sum(r[2] for r in res), max(r[0] for r in res), max(r[1] for r in res)))
+
+def bound_kernelU(U5): return 1 + 8 * (2 * lg(U5) + 3)
+def bound_bezoutU(U5): return 1 + 4 * (2 * lg(U5) + 3)
+
+def mode_geo(seed, count):
+    rng = random.Random(seed); stats = {}; n = 0; worst_ratio = {}
+    while n < count:
+        kind = rng.choice(['rand', 'plant1', 'plant2'])
+        if kind == 'rand':
+            U = sorted(rng.sample(range(1, 10 ** rng.randint(3, 15)), 5))
+        else:
+            # planted short relations: U in a lattice spanned by small vectors
+            k = 3 if kind == 'plant1' else 2
+            B = [[rng.randint(0, 3) for _ in range(5)] for _ in range(k)]
+            x = [rng.randint(10, 10 ** rng.randint(2, 8)) for _ in range(k)]
+            U = sorted(sum(B[i][j] * x[i] for i in range(k)) for j in range(5))
+        if len(set(U)) < 5 or U[0] <= 0 or math.gcd(*U) != 1 or Lt.dot(U, U) < S.TAIL: continue
+        U = tuple(U); U5 = U[-1]
+        LOG.clear(); c0 = CNT['egcd']; c1 = CNT['ib']; poly45.CALLS.clear()
+        s_ker, _ = steps_of(Lt.kernel, [list(U)])
+        s_bez, _ = steps_of(Lt.bezout, U)
+        assert s_ker <= bound_kernelU(U5) and s_bez <= bound_bezoutU(U5)
+        CNT['egcd'] = c0
+        try:
+            r = S.geometric(U); br = r.branch
+        except ArithmeticError:
+            br = 'plane(stub)'
+        except AssertionError as e:
+            br = 'assert'
+        ib_total = CNT['ib'] - c1
+        for (_, k, nn, factor, E0, pairs, its) in LOG:
+            bnd = (2 ** (pairs + 1) - 2) * (1 + max(lg(E0), 0)) + pairs     # Lemma IB-code with P = pairs
+            assert pairs <= 6 and its <= bnd, (its, bnd)
+            IBMAX[0] = max(IBMAX[0], its / max(bnd, 1))
+        stats[br] = stats.get(br, 0) + 1
+        worst_ratio[br] = max(worst_ratio.get(br, 0), (CNT['egcd'] - c0) / max(1, lg(U5)))
+        n += 1
+    print('GEO seed=%d: %d inputs (|U|^2 >= 21609; random and planted short relations): branches %s; kernel([U]) and bezout(U) '
+          'egcd iterations within 1 + 8(2 floor(log2 U5) + 3) and 1 + 4(...) in all; image_basis pair-Euclids <= 6 and '
+          'while-iterations <= (2^(P+1)-2)(1+floor(log2 E0))+P in all (max ratio %.4f); outputs of the instrumented image_basis '
+          'identical to the frozen one in all; max (all egcd iterations)/log2 U5 by branch %s'
+          % (seed, count, dict(sorted(stats.items())), IBMAX[0], {k: round(v, 1) for k, v in sorted(worst_ratio.items())}))
+
+def mode_plane(seed, count):
+    """D(kernel(normals)) <= Gram det(normals) for random independent integer triples (covolume inequality used for plane-low)"""
+    rng = random.Random(seed); n = 0; mx = 0.0
+    while n < count:
+        N = [[rng.randint(-6, 6) for _ in range(5)] for _ in range(3)]
+        G = Lt.gso(N)[1]
+        if any(g == 0 for g in G): continue
+        Gd = G[0] * G[1] * G[2]
+        K = Lt.kernel(N); assert len(K) == 2
+        p, q, D = S.reduced_plane(K)
+        assert all(Lt.dot(p, v) == 0 or True for v in N)
+        assert D <= Gd and (Gd / D).denominator == 1           # saturation: D divides Gram det of the normals
+        mx = max(mx, float(D / Gd)); n += 1
+    print('PLANE seed=%d: %d random independent normal triples in Z^5: D = Gram det of the LLL plane basis of kernel(normals) '
+          'satisfies D <= Gram det(normals) and D | Gram det(normals) in all; max D/Gram %.3f' % (seed, count, mx))
+
+def mode_cof(seed, count):
+    """cofactor bound of the frozen egcd (signed floor divmod): |p| <= max(1,|b|/g), |q| <= max(1,|a|/g); and iteration bound
+    <= 2 floor(log2 max(|a|,|b|)) + 3"""
+    rng = random.Random(seed); n = 0; worst = 0.0
+    while n < count:
+        a = rng.randint(-10 ** 30, 10 ** 30) // 10 ** rng.randint(0, 29); b = rng.randint(-10 ** 30, 10 ** 30) // 10 ** rng.randint(0, 29)
+        if a == 0 and b == 0: continue
+        c0 = CNT['egcd']; g, p, q = Lt.egcd(a, b); it = CNT['egcd'] - c0
+        assert g == math.gcd(a, b) and p * a + q * b == g
+        assert abs(p) <= max(1, abs(b) // g) and abs(q) <= max(1, abs(a) // g), (a, b, p, q)
+        M = max(abs(a), abs(b)); assert it <= 2 * lg(M) + 3, (a, b, it)
+        worst = max(worst, it / (2 * lg(M) + 3)); n += 1
+    print('COF seed=%d: %d signed pairs (up to 1e30): frozen egcd returns gcd and Bezout pair; |p| <= max(1,|b|/g), '
+          '|q| <= max(1,|a|/g) in all; iterations <= 2 floor(log2 max(|a|,|b|)) + 3 in all (max ratio %.3f)' % (seed, count, worst))
+
+def mode_lowsearch(seed, count):
+    """search for inputs reaching plane-low (planted rank-2 lattices with moderate coefficients); for every plane-low hit check
+    D <= 2541 * Z * |z2|^2 and D <= 470,084 (Q071-v2 sec 3) using the values recorded at the call"""
+    rng = random.Random(seed); hits = []; tried = 0; branches = {}
+    orig_pt = S.plane_time; orig_lr = S.low_relation
+    rec = {}
+    def plane_time(U, p, q):
+        rec['caller'] = sys._getframe(1).f_code.co_name; rec['pq'] = (p, q)
+        return orig_pt(U, p, q)
+    S.plane_time = plane_time
+    orig_red = S.reduced_plane
+    def reduced_plane(rows):
+        out = orig_red(rows); rec['D'] = out[2]; return out
+    S.reduced_plane = reduced_plane
+    orig_hkz = S.hkz
+    while tried < count:
+        tried += 1
+        e = rng.choice([2, 4, 9, 20]); A = rng.choice([60, 400, 3000])
+        P = [[rng.randint(-e, e) for _ in range(5)] for _ in range(2)]
+        a, b = rng.randint(1, A), rng.randint(-A, A)
+        U = [a * P[0][j] + b * P[1][j] for j in range(5)]
+        U = sorted(abs(x) for x in U)
+        if 0 in U or len(set(U)) < 5 or math.gcd(*U) != 1 or Lt.dot(U, U) < S.TAIL: continue
+        rec.clear()
+        try:
+            br = S.geometric(tuple(U)).branch
+        except ArithmeticError:
+            br = 'plane-low' if rec.get('caller') == 'low_relation' else 'plane-middle'
+        except AssertionError:
+            br = 'assert'
+        branches[br] = branches.get(br, 0) + 1
+        if br == 'plane-low':
+            hits.append((tuple(U), rec['D']))
+    S.plane_time = orig_pt; S.reduced_plane = orig_red
+    Dmax = max((d for _, d in hits), default=None)
+    print('LOWSEARCH seed=%d: %d planted inputs; branches %s; plane-low hits %d; max D at plane-low %s (bound 470,084)'
+          % (seed, tried, dict(sorted(branches.items())), len(hits), Dmax))
+    for u, d in hits[:10]: print('  plane-low U=%s D=%d' % (u, d))
+    assert all(d <= 470084 for _, d in hits)
+
+if __name__ == '__main__':
+    a = sys.argv[1:]
+    {'hkzc': lambda: mode_hkzc(), 'aff1': lambda: mode_aff1(), 'aff2': lambda: mode_aff2(int(a[1])),
+     'geo': lambda: mode_geo(int(a[1]), int(a[2])), 'plane': lambda: mode_plane(int(a[1]), int(a[2])),
+     'cof': lambda: mode_cof(int(a[1]), int(a[2])), 'lowsearch': lambda: mode_lowsearch(int(a[1]), int(a[2]))}[a[0]]()

@@ -1,0 +1,14 @@
+PT019-M6-A00-R30-E.md: OK
+lift30.py: OK
+verify30.py: OK
+verify30.out: OK
+replay.sh: OK
+verify30.out OK
+run1 rc=0 0s
+PT019-M6-A00-R30-E.md: OK
+lift30.py: OK
+verify30.py: OK
+verify30.out: OK
+replay.sh: OK
+verify30.out OK
+run2 rc=0 1s

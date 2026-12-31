@@ -1,0 +1,4 @@
+ZR-STRESS seed=7 rank 2: 400 families/x, fired 329, failed 71, on failure max rho*|b1|_1 = 0.4467; LR2-SQ condition held but ZR failed: 0
+ZR-STRESS seed=7 rank 3: 400 families/x, fired 151, failed 249, on failure max rho*|b1|_1 = 0.5037
+ZR-STRESS seed=7 rank 4: 400 families/x, fired 9, failed 391, on failure max rho*|b1|_1 = 0.3524
+Q092 F5: F5-INT centre calls 1643 (distinct v 884), by site {'umn_r3': 489, 'umn_r4': 434, 'zr_stress2': 720}, branches {'F3': 810, 'U3-2+1': 285, 'U3-T1': 7, 'U3-T2': 66, 'm0': 414, 'm2': 59, 'm3': 2}, #distinct|v| {1: 4, 2: 184, 3: 622, 4: 833}, strict 508, max d 125; out-of-domain 0, fail/raise 0; CHECK5 pass 1643 fail 0

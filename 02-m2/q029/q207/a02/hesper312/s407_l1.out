@@ -1,0 +1,6 @@
+S407 3.12.16: key calls == n (K1); one key comparison costs exactly 2 or 2j+4 <= 14 integer EQ/LT (K2, max seen 14), and integer ops in real sorts <= 14 x model comparisons
+P: minrun(295240) = 37, exhaustive max power at d = minrun+1: 14 <= closed bound 14; closed bound holds at 9 sampled n
+S: stack powers strictly increasing, max power <= P(n), sum of merge sizes <= 2 P(n) n on 60 model runs (max sum/(nP) = 0.909, max C/envelope = 0.2162)
+E: envelope C(295240) = 34934068 (= 118.32 n); max over n in [5, 295240] attained at n = 295240; nondecreasing: False; n(n-1)/2 at 295240 = 43583181180; envelope > n(n-1)/2 exactly for n in (2, 3)
+   bit cost (A(w) = w + 1, ints <= 5 bits): comparisons <= 14 A(5) x C = 2934461712; keys 11 A(5) x n = 19485840; total 2953947552
+L80: 620 rank(B+[v]) calls on 6 real lift sets; max widths stored/f/f*b = [15, 15, 20] (bounds 45/45/65); rank(four) 4x6: [10, 8, 11] (bounds 35/30/50)

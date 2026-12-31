@@ -1,0 +1,7 @@
+manifest	entries	result
+R11 supply outer	136	PASS
+Q221	117	PASS
+Q225 extracted	3	PASS
+Q222 cross-directory	9	PASS
+Q225 card cross-directory	10	PASS
+Q225 inner ZIP	3	PASS

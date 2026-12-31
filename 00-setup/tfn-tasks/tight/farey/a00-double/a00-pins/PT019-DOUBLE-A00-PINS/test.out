@@ -1,0 +1,44 @@
+No. N pins feasible5 reach5 raw targets reachAdaptive targetsAdaptive
+pins [(1, 2), (3, 1), (4, 1), (2, 3), (3, 2), (2, 4), (4, 3)] old feasible []
+raw 1 2 2/5 49/60 7/12 gaps 7/30 1/5
+raw 1 3 1/5 33/40 3/8 gaps 1/5 7/20
+raw 1 4 2/5 3/20 1/4 gaps 1/10 2/5
+raw 2 3 1/5 9/16 51/80 gaps 3/20 9/40
+raw 3 4 2/5 13/20 3/4 gaps 1/5 2/5
+adaptive 1 2 2/5 49/60 7/12 gaps 7/30 1/5
+adaptive 1 3 1/5 33/40 3/8 gaps 1/5 7/20
+adaptive 3 4 2/5 13/20 3/4 gaps 1/5 2/5
+1 5 7 0 0 5 4 3 4
+pins [(1, 2), (4, 1), (2, 4), (2, 5), (4, 3)] old feasible [(1, 3), (1, 5), (2, 3), (3, 5), (4, 5)]
+raw 1 3 1/6 21/25 49/150 gaps 1/6 23/50
+raw 1 4 1/6 9/10 4/15 gaps 1/6 1/3
+adaptive 1 3 1/6 21/25 49/150 gaps 1/6 23/50
+adaptive 1 4 1/6 9/10 4/15 gaps 1/6 1/3
+2 6 5 5 0 2 2 2 2
+3 7 6 9 6 14 6 11 6
+4 8 6 15 6 10 4 9 4
+5 9 6 22 7 18 6 15 6
+6 10 5 31 14 20 4 18 4
+7 5 3 3 1 5 4 5 4
+8 6 3 7 1 4 2 4 2
+9 8 5 16 6 9 4 9 4
+10 8 3 18 8 13 4 11 4
+11 11 6 39 37 44 10 44 10
+12 12 5 50 18 28 4 27 4
+13 13 6 60 58 65 12 64 12
+14 14 6 72 37 51 6 48 6
+15 14 5 73 37 51 6 49 6
+16 20 8 163 95 110 8 105 8
+AP witness 5 x,y 13/15 1/3 gaps 1/5 2/5 sum 1/5
+AP witness 6 x,y 9/10 4/15 gaps 1/6 1/3 sum 1/6
+odd denominators 1/9 9/25 4 blocks 26/225 1/225
+AP8 x=3/7, left/right [('23/56', [5]), ('25/56', [2])]
+E sufficient condition, points 86 including multiple active 2
+AP directed non-pins exhibited 51121
+strict threshold 593 other child 7/48 edges 2903/19912 2905/19912
+boundary 8 L 104 B 2489 x 9/56 bad [[312], [416]] edges 3199/19912 3201/19912
+boundary 8 L 104 B 2490 x 69/364 bad [[], [416]] edges 755/3984 1259/6640
+boundary 8 L 104 B 2495 x 9/56 bad [[], [416]] edges 3207/19960 3209/19960
+boundary 8 L 104 B 2545 x 9/56 bad [[], []] edges 3271/20360 3273/20360
+boundary lists 228
+local trials with deleted row failing 8249 both blocked 1730 screen clears 78

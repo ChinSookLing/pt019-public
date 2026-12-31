@@ -1,0 +1,16 @@
+'A00K41.fees_ok' depends on axioms: [propext]
+'A00K41.all96' does not depend on any axioms
+'A00K41.no_short' depends on axioms: [propext, Quot.sound]
+'A00K41.safe25' does not depend on any axioms
+'A00K41.safe56' does not depend on any axioms
+'A00K41.opposite' does not depend on any axioms
+'A00K41.denominatorTest' does not depend on any axioms
+'A00K41.safeY' does not depend on any axioms
+'A00K41.gridY' does not depend on any axioms
+'A00K41.noIsoY' does not depend on any axioms
+'A00K41.fourY0' depends on axioms: [propext]
+'A00K41.fourY4' depends on axioms: [propext]
+'A00K41.fourY8' depends on axioms: [propext]
+'A00K41.fourY12' depends on axioms: [propext]
+'A00K41.fourY16' depends on axioms: [propext]
+'A00K41.fourY20' depends on axioms: [propext]

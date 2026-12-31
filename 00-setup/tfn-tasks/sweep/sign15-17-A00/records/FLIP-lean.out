@@ -1,0 +1,18 @@
+00-READ-FIRST.md: OK
+PT019-SWEEP-FLIP-A00.md: OK
+check.py: OK
+test.out: OK
+replay.sh: OK
+replay-lean.sh: OK
+lean/Flip.lean: OK
+lean/axioms.txt: OK
+Lean (version 4.16.0, x86_64-unknown-linux-gnu, commit 128a1e6b0a82, Release)
+'Flip.both' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Flip.miss' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Flip.force' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Flip.flipAt' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Flip.uniform' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Flip.marker' depends on axioms: [propext, Quot.sound]
+'Flip.noTriple' depends on axioms: [propext, Quot.sound]
+'Flip.endRow' depends on axioms: [propext, Classical.choice, Quot.sound]
+LEAN TEST OK

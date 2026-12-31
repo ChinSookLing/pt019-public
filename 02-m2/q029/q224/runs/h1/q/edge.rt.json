@@ -1,0 +1,28 @@
+{
+ "args": [
+  "nat",
+  "edge",
+  "3",
+  "20",
+  "edge"
+ ],
+ "cfg": "v6+fp1",
+ "cpus": 2,
+ "loadavg_after": [
+  0.92724609375,
+  0.421875,
+  0.1591796875
+ ],
+ "loadavg_before": [
+  0.1484375,
+  0.05029296875,
+  0.009765625
+ ],
+ "python": "3.12.16",
+ "ru_maxrss_kib": 23576,
+ "ru_stime_s": 0.036,
+ "ru_utime_s": 143.311,
+ "script": "q132/run132.py",
+ "wall_s_script": 143.212,
+ "wall_s_total": 144.697
+}

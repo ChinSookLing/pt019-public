@@ -1,0 +1,13 @@
+R8 full None
+1/8 + 1/6 7/24
+anchor case A B sA sB R8pair R9joint R9guard (1,) (5, 11, 12) 1/2 1/8 None 1009/3300 2017/6600
+anchor case A B sA sB R8pair R9joint R9guard (5,) (1, 11, 12) 1/10 21/44 26/55 21/44 21/44
+anchor case A B sA sB R8pair R9joint R9guard (11,) (1, 5, 12) 1/22 13/48 16/55 None None
+anchor case A B sA sB R8pair R9joint R9guard (12,) (1, 5, 11) 1/24 1/4 None None None
+anchor case A B sA sB R8pair R9joint R9guard (1, 5) (11, 12) 1/2 1/23 None 1539/5060 -
+anchor case A B sA sB R8pair R9joint R9guard (1, 11) (5, 12) 1/2 5/17 None 1703/5610 -
+anchor case A B sA sB R8pair R9joint R9guard (1, 12) (5, 11) 6/13 1/2 26/55 6527/21450 -
+two-group N5 distinct <=12, key=(size A,R8pair hit,R9joint hit) [((1, False, False), 202), ((1, False, True), 78), ((1, True, False), 246), ((1, True, True), 1454), ((2, False, False), 3), ((2, False, True), 850), ((2, True, False), 8), ((2, True, True), 624)] total 3465
+local joint empty, all have signed cross 459
+one guard key=(started unsafe,extended) [((False, True), 1135), ((True, False), 448), ((True, True), 397)] total 1980 exact unit representations checked 448
+kernel sizes 1..150, nonnegative indices 22800

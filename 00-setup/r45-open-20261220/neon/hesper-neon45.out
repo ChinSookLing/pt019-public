@@ -1,0 +1,6 @@
+I: s strong child True 16s 80/9
+ b 35/64 parent ok False same winding True [Fraction(41, 64), Fraction(13, 64), Fraction(3, 4)]
+ b 37/64 parent ok True same winding True [Fraction(47, 64), Fraction(43, 64), Fraction(1, 4)]
+ child strong near: 5761/11520 5/9
+II: K ends strong True True 1/2 parent ok True
+ b- 24/55 b+ 31/55 J 11/25 14/25

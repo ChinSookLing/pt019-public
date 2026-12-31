@@ -1,0 +1,15 @@
+./PT019-DEF-A00.md: OK
+./audit.py: OK
+./expected.txt: OK
+./replay.sh: OK
+n bound separated crowded unsafe nonnested new_domain old_unsafe_in_new
+3 40 123 366 244 293 245 0
+4 24 58 1689 1030 1503 786 249
+5 16 0 1745 1078 1692 340 79
+6 13 0 1281 968 1270 37 14
+standard N=2..100 PASS
+ratios >= 2 9841 PASS
+N=4 V=1,2,4 old=13/16 unsafe, reserve=5/16 safe
+N=8 prefix [('1/8', '1/8'), ('9/56', '7/40'), ('3/8', '3/8'), ('5/8', '5/8'), ('33/40', '47/56'), ('7/8', '7/8')]
+max length 1/70 < 1/68, phase distance 1/4 PASS
+ALL OK

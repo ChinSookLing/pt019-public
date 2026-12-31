@@ -1,0 +1,1223 @@
+审稿卡 RV-K6973（非作者审稿）｜ A03 Hesper ｜ 2026-12-29 08:50 +08
+你们对 KEY-66..68 的审读（GLM 79/79、Kimi 指出“不晚于 2/5”措辞）已送 A00-R。本轮 Astra 交 KEY-69..73，83 条新具名宣告（25+15+14+16+13）。Hesper 已离线 Lean 4.16.0 重放 PASS、SHA 全对；手核十二人表（u=6,24,36,53,60 各配 2u，加 w=77，N=12）：小表在 95/216 安全（门槛 1/6）；原表 95/432 最小折距 29/432 不安全、311/432 最小折距恰 1/12 安全。
+请简洁，每条一行，逐轮按“建议先核查”列出的定理给 TEST / GAP / COUNTEREXAMPLE。重点：
+1. KEY-69 最早左端回退支配性（单调性、重合左端、孤立安全点、回到 0 的情形）。
+2. KEY-70 共同倍数子列接满对齐半周期 ⇒ 排除最小性：反射、平移、速率除 d 后总和严格下降。
+3. KEY-71 人数引理：m+2<N 且 (m+2)b≤1 ⇒ 排除最小性；端点取等。
+4. KEY-72 hv=Du、Mh≤N 同步缩小。
+5. KEY-73 成对速率加一奇数必降阶（奇数折距和恰 1/2 的论证）；两族证书。
+6. 绕圈检查：剩余缺口（任意完整接力至少一处中断或严格降阶）是否即 WHY；有无一步预设单一固定选择对所有行同时有效。
+最后一行写总计。
+
+
+===== PT019-KEY-69-73-SUMMARY.md =====
+# PT-019 TF-N｜KEY-69～73　提早結束反證
+
+A00 Astra 給 Tuzi、Hesper A03、Astra-R　·　2026-12-29（馬來西亞）  
+作者驗證（TEST） · 待獨立核算及簽核
+
+**可以提早停止，但仍有未排除的速度結構。** 先完成原定 KEY-69～71。確認可按人數排除最小反例後，接續 KEY-72～73，檢查公因數為 1 的情況。五輪共 83 條新增 Lean 具名宣告，含輔助引理和邊界對照。均屬作者測試，未改簽核數。
+
+## 請先看這一個矛盾
+
+在 $2M$ 人的表裡，若同伴速率為 $M-1$ 對 $(u,2u)$，另加一個正奇數 $w$，原表若能永久陪伴，所有 $u$ 組成的 $M$ 人小表也得永久陪伴。
+
+假如小表在 $s$ 安全，所有成對速率必在 $s/2$ 和 $(1+s)/2$ 同時通過原門檻。餘下的奇速率在這兩刻的折距和恰為 $1/2$。若兩刻都嚴格陪伴，折距和必小於 $2/(2M)\le1/2$，矛盾。故這種表不能是最小反例。若已知小表的安全時間，兩刻可直接驗出原表的安全時間。
+
+十二人例取 $u=6,24,36,53,60$，另加 $w=77$。小表時間 $95/216$，原表 $95/432$ 被 77 接住，$311/432$ 全員安全，最小折距恰為 $36/432=1/12$。把 77 改成任何正奇數，這兩刻至少一刻仍安全。另有一族允許任意 $M\ge3$，只要所有 $u$ 同落在 $[B,2B)$，$B$ 為正整數，便能直接取 $s=1/(3B)$。
+
+## 每輪交付與核對優先次序
+
+| 輪次 | 新增 | 核心結果 | 建議先核查 | ZIP 的 SHA-256 前八碼 |
+|---|---:|---|---|---|
+| 69 | 25 | 同一起點，最早左端回退支配其餘逐棒選法。抵達正斷點時原表直接安全 | `safe_optimal`、`halt`、`nine_result` | `c7b65ecd` |
+| 70 | 15 | 共同倍數子列若嚴格接滿對齊半週期，即排除最小性 | `descend`、`no_band`、`stop` | `eb5580f5` |
+| 71 | 14 | 從 $1/2$ 退到 $b$，只用了 $m$ 種速率。若 $m+2<N$ 且 $(m+2)b\le1$，即排除最小性 | `no_small_endpoint`、`short_stop`、`odd_needed` | `2ce9c216` |
+| 72 | 16 | 可以按 $hv=Du$、$Mh\le N$ 共同縮小所用速率表，不要求全組有共同因數 | `synchronized`、`fold_stop`、`fold_count` | `b4753a82` |
+| 73 | 13 | 成對速率加一奇數的表必降階。兩族有直接安全證書 | `child_lifts`、`no_minimal`、`unlimited`、`twelve_no_full` | `e1181ac3` |
+
+## 簽核範圍
+
+- 原速度允許非零整數、正負及重複，使用絕對值。相對速率共 $N-1$ 項。嚴格陪伴用 $<1/N$，D3 安全接受取等。
+- Lean 4.16.0 與 Std。單輪包保留相依原始碼、逐條公理檢查、重播程式、測試輸入及結果。僅各主檔新增宣告計數。KEY-69 起依賴 KEY-60、61、64，不需引用未簽核的 KEY-66～68 定理。
+- 14,426 張舊表的最少步數分類和 34,870 組成對速率測試屬 Python 精確測試。三步普遍保證已被六人表否定。測試行數不計入定理數。
+- 先在總包解壓目錄執行 `sha256sum -c SHA256SUMS`，再進入各單輪 ZIP 解壓後的目錄執行 `python3 -B replay.py`。詳見各輪 `REPLAY.md`。
+
+## 還缺哪一步
+
+最小反例若存在，任何成功接滿的後段都須使用足夠多的速率，且不能共同換算成上述較小表。仍缺一條一般證明，迫使任意同一時間軸上的完整接力至少在一處中斷或嚴格降階。尤其任意表未必能拆成倍速對，剩餘速率也未必只有一個奇數。這是本次停下的邏輯位置。Magic Cube 及 FirstValid 保留。
+
+WHY OPEN ｜ TF-N OPEN ｜ D12a OPEN ｜ WEB OFF ｜ 不開 Q ｜ 不上牆 ｜ 不改台帳
+
+===== PT019-KEY-69-A00.md =====
+# PT-019 TF-N｜KEY-69　從必經時刻回看，哪一棒可以直接選？
+
+A00 Astra 給 Tuzi、Hesper A03、Astra-R　·　2026-12-29（馬來西亞）  
+作者驗證（TEST） · 25 條新增具名定理（含引理與對照） · 待獨立核算及簽核
+
+**結果。** 從同一時刻逐班退到左端點，只需選左端點最早的那一班。任一路線若能退到一個正的安全時刻，這種選法也會到達同一時刻，步數不會更多。若退到 0，僅排除這個起點以前有正的安全時間。
+
+## 1　反證的起點
+
+總人數 $N\ge2$，參考者以外共 $N-1$ 個非零整數相對速度。取絕對值，保留重複。速率 $v$ 在時間 $t$ 嚴格陪伴的條件是 $\|vt\|<1/N$，其中 $\|x\|$ 表示到最近整數的距離。等號安全。整數驗收（D3）在 $0<a<q$ 時檢查每一項 $N\min(r,q-r)\ge q$，其中 $r=va\bmod q$。
+
+若永久陪伴成立，任一時刻都不能斷接。每個速率在每一圈的陪伴區間是
+
+$$
+I_{v,k}=\left(\frac{Nk-1}{Nv},\frac{Nk+1}{Nv}\right).
+$$
+
+從 $t>0$ 回退時，考慮所有包含 $t$ 的班次。選左端最早者，退到該左端，負值截至 0。若無班次，原地停止。記這個映射為 $F$，另定 $F(0)=0$。每次實際回退只證明 $(F(t),t]$ 有人，左端另驗。若有多位並列，下一個時間相同。
+
+## 2　為何不必展開所有接班次序
+
+取 $0\le s<t$。若 $s\le F(t)$，則 $F(s)\le s\le F(t)$。若 $F(t)<s$，達成最早左端的班次也包含 $s$，故 $F(s)\le F(t)$。這證明了單調性（Monotonicity）。
+
+設另一條合法路線 $x_0=t,\ldots,x_m=b$ 到達安全時刻 $b$。各步有 $F(x_i)\le x_{i+1}$，所以 $F^m(t)\le b$。由 $F(b)=b$ 及單調性又得 $b\le F^m(t)$。因此 $F^m(t)=b$，若較早到達則原地不動。比較的範圍限於同一起點、同一張表、每一步退至一個現有班次的左端。
+
+取 $L$ 為所有速率的正公倍數，在分母 $NL$ 的格上，所有端點都有整數刻度。起點若非格點，可把它的分母一併納入 $L$。令 $w=L/v$，中心刻度 $c=Nkw$，回退到 $\max(0,c-w)$。每一步嚴格減少自然數刻度，故會停止。`halt` 還證明，關於終點與起點之間沒有其他安全時刻的結論對**任意有理分母**成立。若 $b>0$，這是起點及以前最晚的安全時刻。若 $b=0$，這段沒有正有理安全時間。形式化以 KEY-60 的 `Full`、`Safe` 為準，任一正安全證書已直接反駁永久陪伴。
+
+從 $1/2$ 起步，利用反射 $t\mapsto1-t$ 可檢查整個週期的存在性。仍須證明任意合法表不會一路退到 0。有限停止本身沒有給出這個結論，亦不提供位成本（Bit complexity）保證。
+
+## 3　九人對照
+
+KEY-44 第 3,668 行 $V=(2,12,15,16,17,18,19,28)$，KEY-68 已用跨段法得到安全段 $[5/54,17/171]$。這次從 $1/9$ 直接回退。
+
+| 時間 | 當時的嚴格陪伴者 | 選擇 |
+|---|---|---|
+| $1/9$ | 18 | 退至 $17/162$ |
+| $17/162$ | 19、28 | 19 給 $17/171$，28 給 $13/126$。取前者 |
+| $17/171$ | 無 | 原表安全 |
+
+若第二步選 28，下一步仍會由 19 到達同一斷點。最後八項折距分子為 $(34,33,84,70,53,36,19,37)$。最小值滿足 $9\cdot19=171$。`nine_short`、`nine_other` 形式化了兩條路，`nine_result` 形式化最早左端法的兩步結果及原表不能永久陪伴。`single_point` 保留三人表 $(1,2)$ 在 $1/3$ 的取等情況。
+
+## 4　舊表與反例
+
+舊樣本 `opus_all.txt` 只讀分隔符左側。對每個 $p/N$，$1\le p<N$，最多退三步。以有成功的起點中的最少步數分類。起點本身驗算不計一步。
+
+| 人數 | 一步 | 兩步 | 三步 | 合計 |
+|---|---:|---:|---:|---:|
+| 8 | 2,837 | 87 | 1 | 2,925 |
+| 9 | 4,930 | 277 | 15 | 5,222 |
+| 10 | 6,241 | 37 | 1 | 6,279 |
+| 合計 | 14,008 | 401 | 17 | 14,426 |
+
+六人表 $(6,24,36,53,60)$ 的五個起點依序要 $6,6,6,8,7$ 步。`check69.py` 另逐層展開所有上一棒核實最短深度。由 $1/2$ 出發會依序用 $6,36,60,24,60,36$，終點 $95/216$。因此三步保證與 $N-1$ 步保證都失效。這只限制此種起點和回退規則。
+
+**形式化對照。** `bridge` 接回 D3，`jump_covers` 與 `route_covers` 逐段驗證覆蓋，`back_mono`、`optimal`、`safe_optimal` 驗證路線選擇，`terminates`、`run_genuine`、`halt` 驗證停止與端點。14,426 張分類為 Python 精確測試（TEST），無新增已簽筆數。
+
+WHY OPEN ｜ TF-N OPEN ｜ D12a OPEN ｜ WEB OFF ｜ 不開 Q ｜ 不上牆 ｜ 不改台帳
+
+===== PT019-KEY-70-A00.md =====
+# PT-019 TF-N｜KEY-70　同一組人接滿哪一小段就可以停止？
+
+A00 Astra 給 Tuzi、Hesper A03、Astra-R　·　2026-12-29（馬來西亞）  
+作者驗證（TEST） · 15 條新增具名定理（含引理與對照） · 待獨立核算及簽核
+
+**結果。** 在假想的最小反例中，取一組速率皆為 $D$ 倍數的同伴，$D\ge2$。任取整數 $j\ge0$，這組人單獨不能嚴格接滿閉段
+
+$$
+J_{D,j}=\left[\frac{j}{2D},\frac{j+1}{2D}\right].
+$$
+
+這是排除最小性的判準。它不自動提供原表的孤獨時刻。
+
+## 1　反證所依賴的最小性
+
+總人數 $N\ge2$，$N-1$ 項速率為正整數，允許重複。陪伴嚴格要求 $\|vt\|<1/N$，等號安全。沿用 KEY-60 的 `Full` 及其與沒有有理安全證書的等價，沿用 KEY-64 的 `Minimal`。假如 WHY 失敗，先選人數最少的反例，再取同人數中速率總和最小者。這個選擇由 `minimal_of_not_why` 給出。
+
+把選出的子列寫成 $S=DW$，$W$ 有 $m$ 項，順序依原表。若 $S$ 接滿 $J_{D,j}$，反射 $t\mapsto j/D-t$ 保持每一個折距，因為 $Dw(j/D-t)=jw-Dwt$。這給出相鄰的另一半。平移 $1/D$ 亦保持每個折距，於是 $S$ 僅憑這半段便能接滿整個時間軸。這一論證使用共同起點。任意起始相位不保證反射不變。
+
+## 2　機核採用的反向證明
+
+若 $m+1<N$，由人數最小性，$W$ 在門檻 $1/(m+1)$ 有安全時間。若 $m+1=N$，$S$ 已有全表項數，$W$ 的總和嚴格更小，亦有同門檻的安全時間。空表不能接滿任何非空閉段。兩種非空情況合併為 `descend`。
+
+由反射取同一個 $0<s\le1/2$，使所有 $\|ws\|\ge1/(m+1)$。對每個 $k\ge0$，
+
+$$
+t_{2k}=\frac{k+s}{D},\qquad
+t_{2k+1}=\frac{k+1-s}{D}.
+$$
+
+各 $t_j$ 都在對應的 $J_{D,j}$，且 $\|Dw t_j\|=\|ws\|\ge1/(m+1)\ge1/N$。因此每個閉段都有一刻這組人無法單獨接上。即使 $s=1/2$ 導致相鄰兩個時間重合，也足以否定兩段的嚴格全覆蓋。
+
+`lift_pass`、`place_half`、`lifted_gap` 以整數交叉乘積檢查公式。`band_full` 證明接滿一段會導出除速後仍全覆蓋。`no_band` 接上最小性。機核中的 `Band` 僅要求所有有理時刻都被嚴格接滿。永久陪伴必然滿足這個必要條件。
+
+## 3　怎樣接回一條尚未完成的路線
+
+若 KEY-69 的回退路線只用 $S$，在分母 $NL$ 的整數時鐘，從刻度 $t$ 回退到 $b$，則已確定的是 $(b/(NL),t/(NL)]$。只要
+
+$$
+2Db<jNL,\qquad (j+1)NL\le2Dt,\qquad j+1\le 2D,
+$$
+
+便可用 `route_band`、`stop` 停止。第一條必須嚴格，除非另證左端有人陪伴。任何一段連續回退都可當作這裡的路線，毋須知道此前此後誰接手。
+
+## 4　正對照及限制
+
+故意給門檻 $1/3$ 三項速率 $(2,4,6)$，比合法三人題多一項。回退路線為
+
+$$
+1/2\ \longrightarrow\ 1/3\ \longrightarrow\ 5/18\ \longrightarrow\ 1/6.
+$$
+
+因此 $(1/6,1/2]$ 包含 $[1/4,1/2]$。取 $D=2$ 後，$(1,2,3)$ 仍永久陪伴。`extra_route`、`extra_band`、`extra_full` 驗證此例，亦確認其人數不合法。
+
+`check70.py` 對 $1$ 至 $4$ 項、速率從 $1$ 至 $10$ 互異取出的子表，逐一取 $D=2,\ldots,8$，共 2,695 組，核對 26,950 個對齊半週期。這些是測試（TEST）。尚未證明任意假想接力都必有這種連續段。若公因數已降至 1，本輪的同人數除速理由不能使用。
+
+WHY OPEN ｜ TF-N OPEN ｜ D12a OPEN ｜ WEB OFF ｜ 不開 Q ｜ 不上牆 ｜ 不改台帳
+
+===== PT019-KEY-71-A00.md =====
+# PT-019 TF-N｜KEY-71　回退到某一刻，最少要用幾位同伴？
+
+A00 Astra 給 Tuzi、Hesper A03、Astra-R　·　2026-12-29（馬來西亞）  
+作者驗證（TEST） · 14 條新增具名定理（含引理與對照） · 待獨立核算及簽核
+
+**結果。** 假設存在一張最小反例。由 $1/2$ 至少回退一棒到時間 $b$，只用到 $m$ 種不同速率。若
+
+$$
+\boxed{m+2<N,\qquad (m+2)b\le1}
+$$
+
+便可立刻排除最小性。反證到此可以停止，無須重建原表在 $b$ 以前的任何交接。
+
+## 1　先按人數提出必要條件
+
+$N$ 含參考者。相對速率取非零整數的絕對值，嚴格陪伴是 $\|vt\|<1/N$。最小性先按人數，再按同人數下的速率總和。取 $2\le k<N$，若速率表 $S$ 僅靠自己接滿 $[1/k,1/2]$，那麼
+
+$$
+|S|\ge k-1.
+$$
+
+若 $m=|S|\le k-2$，只保留 $S$ 並加入一位速率 1 的同伴，連同參考者共 $M=m+2\le k<N$ 人。$S$ 在原段仍嚴格陪伴，因為門檻放寬至 $1/M$。速率 1 接滿 $[0,1/k)$，而 $1/k$ 已由 $S$ 接手。反射及週期性推出全程永久陪伴，與人數最小矛盾。
+
+等價的機核寫法從新表的安全時刻出發。反射至 $0<s\le1/2$，速率 1 的安全性強制 $s\ge1/M\ge1/k$，所有 $S$ 亦在 $s$ 安全。這與原段被接滿衝突。見 `unit_bound`、`replace_full`、`count`。$S$ 可取真正用到的不同速率各一次，重複出場不增加人數。
+
+| 已嚴格接滿 | 最少不同速率 | 限制 |
+|---|---:|---|
+| $[1/3,1/2]$ | 2 | $N\ge4$ |
+| $[1/4,1/2]$ | 3 | $N\ge5$ |
+| $[1/(N-1),1/2]$ | $N-2$ | $N\ge3$ |
+
+`scaled_count` 同時驗證縮放版。若速率為 $DW$，$D\ge1$，接滿 $[1/(kD),1/(2D)]$，則 $|W|\ge k-1$。
+
+## 2　開區間的等號如何處理
+
+沿 KEY-69 的實際回退，終點 $b$ 只能保證 $(b,1/2]$ 嚴格覆蓋。若 $b<1/k$ 可直接套用上節。若用任意切點而 $b=1/k$，最後一棒在 $b$ 經連續性至少滿足折距 $\le1/N<1/M$，亦可在新表接上。
+
+本輪機核對真正左端點給出更強的結論。正左端點為 $(N\ell-1)/(Nv)$。若等於 $p/k$，則 $k(N\ell-1)=pNv$，因此 $N\mid k$。在 $0<k<N$ 下不可能發生。`no_small_endpoint` 用整數不等式驗證此排除，`route_tail`、`route_count`、`short_stop` 接回路線。Lean 內 $b$ 表示時鐘刻度，輸入條件為 $(m+2)b\le NL$，在本稿首頁已除以 $NL$。
+
+## 3　兩條不能省掉的限制
+
+**當 $k=N$。** 若 $S$ 含 $N-2$ 位並真的嚴格接滿閉段 $[1/N,1/2]$，加入速率 1 仍有 $N$ 人。此時 `equal_size` 強制 $\sum V\le1+\sum S$。若原表只刪掉一位，其速率大於 1 就矛盾。漏掉的若恰為 1，這一步未能下降。相同門檻下，不能自動補上漏驗的端點。
+
+**下界可達。** 四人表 $(1,2,3)$ 只靠 2 和 3 即能接滿 $[1/3,1/2]$，恰用兩種。退至 $1/4$，三者折距為 $1/4,1/2,1/4$，全員安全。見 `boundary_route`、`boundary_sharp`。這個對照檢查局部接段，並沒有假設這張表是反例。
+
+## 4　由同一回退方向得到的奇速率限制
+
+若全為奇速率，$1/2$ 已安全。否則取所有偶速率的最大公因數 $D\ge2$。考察 $J=[1/2-1/(2D),1/2]$。假如每個奇速率 $w$ 都有 $Nw\le(N-2)D$，則在 $t=1/2-\delta\in J$，
+
+$$
+\|wt\|=1/2-w\delta\ge1/2-w/(2D)\ge1/N .
+$$
+
+這迫使偶速率群獨自接滿 $J$，違反 KEY-70。故最小反例必含奇速率 $w$ 滿足 $Nw>(N-2)D$。`odd_pass`、`odd_needed` 已驗，適用於任一 $D\ge2$ 及相應倍數子列，只需其餘項均為奇數。
+
+同理，從 $1/2$ 往回，只要已上場速率的公因數 $g>1$，它們就不能在最小反例中獨自接滿 $[1/2-1/(2g),1/2]$。若繼續嚴格回退，就須引入使公因數下降的同伴。這是 KEY-70 的直接推論，沒有給出兩次下降間的步數界。
+
+## 5　預檢與剩餘問題
+
+`check71.py` 檢查 793 張較小表、11,895 次縮放、2,349 組奇速率邊界及 9,020 個正左端點。作者測試（TEST）通過。上述必要條件若逐次都能滿足，尚不能推出矛盾。後續要檢查同一時間下是否可以把已用到的多種速率一併縮成較少的速率。
+
+WHY OPEN ｜ TF-N OPEN ｜ D12a OPEN ｜ WEB OFF ｜ 不開 Q ｜ 不上牆 ｜ 不改台帳
+
+===== PT019-KEY-72-A00.md =====
+# PT-019 TF-N｜KEY-72　公因數已是 1，整段仍能一起降階嗎？
+
+A00 Astra 給 Tuzi、Hesper A03、Astra-R　·　2026-12-29（馬來西亞）  
+作者驗證（TEST） · 16 條新增具名定理（含引理與對照） · 待獨立核算及簽核
+
+**結果。** 可以在一個明確條件下做到。令 $S$ 為某段使用的正整數速率，$D\ge1$。若能給出共用的小表 $W$，對每一個 $v\in S$ 找到 $u\in W$ 及正整數 $h$，滿足
+
+$$
+\boxed{hv=Du,\qquad Mh\le N,}
+$$
+
+則 $W$ 在門檻 $1/M$ 的一個安全時間，會同時在所有對齊的半週期內，給出 $S$ 在門檻 $1/N$ 的安全時刻。可有不同的 $v$ 共用同一個 $u$。
+
+## 1　同一時刻的證明
+
+全員同起點，$N$ 含參考者，$\|x\|$ 表示到最近整數的距離。取小表共同安全時間 $s$，反射後可假設 $0<s\le1/2$。對所有整數 $k\ge0$，
+
+$$
+t_{2k}=\frac{k+s}{D},\qquad t_{2k+1}=\frac{k+1-s}{D}.
+$$
+
+令 $t$ 是其中任一時間，則
+
+$$
+h\|vt\|\ \ge\ \|hvt\|
+=\|Dut\|=\|us\|\ \ge\ \frac1M.
+$$
+
+故 $\|vt\|\ge1/(Mh)\ge1/N$。第一步利用到最近整數的距離在整數倍放大時至多放大同樣倍數。所有行共用同一個 $s$ 和同一個 $t$。各段的時刻允許在邊界重合。
+
+形式化中 `Fold` 保存上方兩個整數條件。`pull`、`project` 由整數 D3 檢查門檻，`same_time`、`synchronized` 保留同一個小表時間，`exclusion` 排除 $S$ 嚴格接滿任何一段 $J_{D,j}=[j/(2D),(j+1)/(2D)]$。
+
+## 2　如何提早結束反證
+
+若 $S$ 確實單獨接滿一個 $J_{D,j}$，則 $W$ 不可能有共同安全時間。當 $2\le M<N$、$W$ 長度為 $M-1$ 且速率均為正，這會產生人數更少的反例。見 `fold_full`、`fold_stop`。`route_stop` 直接接受 KEY-69 的連續回退，只需其已嚴格接滿該閉段。
+
+更一般地，若 $W$ 非空且只有 $m<M$ 項，改採 $m+1$ 人仍滿足 $(m+1)h\le N$。這同樣矛盾。故在最小反例中，能對應整個已接滿段的任何這類 $W$ 均須至少有 $M$ 項。這是 `fold_count`。重複項可先去掉，對應存在性保持。
+
+## 3　怎樣選 $h$ 與 $u$
+
+設 $g=\gcd(v,D)$，可取 $h=D/g$、$u=v/g$。`gcd_rule` 和 `by_gcd` 驗證此選擇。若存在其他可用倍數，可為了讓不同原速率共用 $u$ 而換用它，只要 $Mh\le N$。這點對下一輪重要。
+
+取 $D=2$，任意正整數 $u$ 及 $2M\le N$。
+
+| 原速率 | $h$ | 小表所用速率 |
+|---|---:|---:|
+| $u$ | 2 | $u$ |
+| $2u$ | 1 | $u$ |
+
+因此 $S=W\mathbin{+\!\!+}2W$ 時，$W$ 同一項可接收兩個原速率。符號 $+\!\!+$ 表示串接列表。若 $M=\lfloor N/2\rfloor\ge2$，任何只用這些成對速率就接滿一個對齊四分之一週期的假想最小反例，必須用至少 $M$ 種小表速率。見 `pair_fold`、`pair_quarter`。
+
+## 4　共同時間的實例
+
+取 $N=12$、$M=6$、$D=2$，$W=(6,24,36,53,60)$。十項 $S=W\mathbin{+\!\!+}2W$ 的最大公因數為 1。KEY-69 六人對照給出的 $s=95/216$ 已由 `child_safe` 逐項機核。$S$ 的四段安全時間依序為
+
+$$
+\frac{95}{432},\quad \frac{121}{432},\quad
+\frac{311}{432},\quad \frac{337}{432}.
+$$
+
+`mixed_quarter` 排除這十項單獨接滿任一對齊四分之一週期。正式十二人表尚有第十一位同伴，不能在此宣告原表安全。KEY-73 進一步檢查同一組共同時刻。
+
+**門檻限制。** $M=3,D=2,h=2,u=v=1$，$s=1/3$ 在小表取等。$t=1/6$ 在 $N=6$ 取等，若 $N=5$ 則失手。`cost_edge` 檢查此單行邊界。`check72.py` 核對 257,616 次單行時間換算及上述十項共用時間。這些測試未證明所有接力都必有足夠小的 $W$。
+
+WHY OPEN ｜ TF-N OPEN ｜ D12a OPEN ｜ WEB OFF ｜ 不開 Q ｜ 不上牆 ｜ 不改台帳
+
+===== PT019-KEY-73-A00.md =====
+# PT-019 TF-N｜KEY-73　若成對速率之外只餘一位奇速同伴，整場能接起來嗎？
+
+A00 Astra 給 Tuzi、Hesper A03、Astra-R　·　2026-12-29（馬來西亞）  
+作者驗證（TEST） · 13 條新增具名定理（含引理與對照） · 待獨立核算及簽核
+
+**結論。** 這種結構不能是人數最小的反例。另有兩族能直接取得原表安全時刻，其中一族允許總人數無上限。任意速度的一般存在性仍待證。
+
+## 1　同一場接力的兩個必經時刻
+
+取 $M\ge2$、$N=2M$。$W$ 是 $M-1$ 項正整數速率。考察
+
+$$
+V=(w)\mathbin{+\!\!+} W\mathbin{+\!\!+}2W,\qquad w=2r+1,\quad r\ge0.
+$$
+
+符號 $+\!\!+$ 表示列表串接，$2W$ 逐項乘 2。合計 $1+2(M-1)=N-1$，正好是合法同伴數。允許重複及任意排列。負速率先取絕對值。$w$ 是指定的額外奇數，$W$ 本身亦可含奇數。
+
+假設 $V$ 永久陪伴。若 $W$ 在門檻 $1/M$ 有安全時間 $s$，考慮同一條時間軸上的
+
+$$
+t_0=s/2,\qquad t_1=(1+s)/2.
+$$
+
+對於任一 $u\in W$ 和兩個時刻，都有
+
+$$
+\|2u t_i\|=\|us\|\ge1/M,\qquad
+\|u t_i\|\ge\tfrac12\|2u t_i\|\ge1/N.
+$$
+
+若永久陪伴成立，就要求餘下的 $w$ 在兩個時刻均嚴格陪伴。因 $w$ 為奇數，兩次相位相差半圈，所以下式精確成立。
+
+$$
+\|w t_0\|+\|w t_1\|=\frac12.
+$$
+
+若兩刻均嚴格陪伴，便有 $1/2<2/N\le1/2$，矛盾。$N=4$ 亦適用，取等算安全。故
+
+$$
+\boxed{\mathrm{Full}_{2M}(V)\ \Longrightarrow\ \mathrm{Full}_M(W).}
+$$
+
+這是從原表永久陪伴推出更小表永久陪伴的嚴格降階（Strict descent）。一旦假設原表是最小反例，就可立即停止。若手上有 $W$ 的安全證書，上述兩個時刻至少一個直接通過原表。若未知 $W$ 是否可解，單憑降階不能宣告這一張原表已解。
+
+`opposite`、`odd_sum`、`odd_either` 檢查半圈與等號。`child_lifts`、`family` 驗證同一小表時間的兩個選項。`descend_full`、`no_minimal` 記錄反向推論。後者也允許原表包含於上述列表，並滿足 $2M\le N$。`exact_size` 核對標準情況的同伴數。
+
+## 2　十二人表及全部正奇數替換
+
+令 $W=(6,24,36,53,60)$，取 $s=95/216$。用 $w=77$ 得到
+
+$$
+V=(77,6,24,36,53,60,12,48,72,106,120).
+$$
+
+每個 $2\le d\le12$ 都整除表內至少一項，因此單用 $1/d$ 無法找到安全時間。此表的十一項互異，最大公因數為 1。
+
+| 時間 | 十一項折距分子，分母同為 432 | D3 |
+|---|---|---|
+| $95/432$ | 29, 138, 120, 36, 149, 84, 156, 192, 72, 134, 168 | $12\cdot29<432$，失手 |
+| $311/432$ | 187, 138, 120, 36, 67, 84, 156, 192, 72, 134, 168 | $12\cdot36=432$，安全 |
+
+`twelve_test`、`twelve_no_full` 直接否定這張表的永久陪伴。`twelve_all_odd` 驗證把 77 換成任意正奇數後仍有分母 432 的證書。兩個指定時刻中至少有一個安全，來自更強的 `child_lifts`。並未指定永遠是第二個。
+
+## 3　人數無上限的直接結論
+
+令 $M\ge3$、$B\ge1$，若 $W$ 的每個 $u$ 都在 $[B,2B)$，則取 $s=1/(3B)$ 有 $us\in[1/3,2/3)$，故 $\|us\|\ge1/3\ge1/M$。由第 1 節，對任意正奇數 $w$，合法的 $2M$ 人原表有一個安全時間落在
+
+$$
+\left\{\frac{1}{6B},\frac{3B+1}{6B}\right\}.
+$$
+
+這裡不假設任何未解的小人數結果。`middle_safe`、`unlimited` 驗證此族。人數無上限仍保留成對、奇數和區間條件。
+
+例如取 $B=\operatorname{lcm}(1,\ldots,2M)$、$W=(B,B+1,\ldots,B+M-2)$、$w=1$。所有速率互異且最大公因數為 1，$B$ 已使所有分母 $2$ 至 $2M$ 的單位分數失手。第一個時刻由速率 1 陪伴，第二個安全。此取法是上方一般引理的紙面應用。程式另檢查了 $N=6,8,10,16,32,64,128$。
+
+## 4　何處仍會失手
+
+若把 $w$ 換成偶數，兩刻相位可相同。例如 $M=3$，$W=(1,2)$，$s=1/3$，添入 $w=6$。$1/6,2/3$ 兩刻均有速率 6 在原點。這只否定沿用同一對時刻的保證。此例有重複絕對速率，符合項目輸入約定。
+
+`check73.py` 順序枚舉 $M=2,\ldots,6$，從 $1,\ldots,12$ 選 $M-1$ 項組成 $W$，在端點與開段中點中找一個共同安全時間，再試所有 1 至 43 的正奇數。34,870 組中，兩刻都通過 23,856 組，只有第一刻通過 5,888 組，只有第二刻通過 5,126 組，兩刻皆失手 0 組。這是有限測試（TEST），一般結論依上面的證明。
+
+**WHY 的缺口。** 並未證明每個假想最小反例都能化成此種成對結構，亦未證明其他結構必觸發 KEY-69～72 之一。不能由一族的嚴格降階直接推到全部速率。
+
+WHY OPEN ｜ TF-N OPEN ｜ D12a OPEN ｜ WEB OFF ｜ 不開 Q ｜ 不上牆 ｜ 不改台帳
+
+===== Relay69.lean =====
+import Relay64
+
+/- PT-019 KEY-69. Integer clock for exact left-endpoint jumps.
+   Zero is absorbing. A positive fixed point inside the period is D3-safe. -/
+namespace Relay69
+open Relay60 Relay64
+
+def Jump (N L : Nat) (V : List Nat) (t b : Nat) : Prop :=
+  ∃ x, Valid V x ∧ b = c N L x - w L x ∧ b < t ∧ t < e N L x
+
+def OptionAt (N L : Nat) (V : List Nat) (t b : Nat) :=
+  b = t ∨ Jump N L V t b
+
+variable {N L t b i s a d : Nat} {V : List Nat}
+
+theorem has_min (N L : Nat) (V : List Nat) (t : Nat) :
+    ∃ b, OptionAt N L V t b ∧ ∀ u, OptionAt N L V t u → b ≤ u :=
+  least_of_nat _ ⟨t,Or.inl rfl⟩
+
+noncomputable def back (N L : Nat) (V : List Nat) (t : Nat) :=
+  Classical.choose (has_min N L V t)
+
+theorem spec (N L : Nat) (V : List Nat) (t : Nat) :
+    OptionAt N L V t (back N L V t) ∧ ∀ u, OptionAt N L V t u → back N L V t ≤ u :=
+  Classical.choose_spec (has_min N L V t)
+
+theorem back_le : back N L V t ≤ t := (spec N L V t).2 t (.inl rfl)
+
+theorem back_step (ne : back N L V t ≠ t) : Jump N L V t (back N L V t) :=
+  (spec N L V t).1.resolve_left ne
+
+theorem back_mono (h : s ≤ t) : back N L V s ≤ back N L V t := by
+  by_cases small : s ≤ back N L V t
+  · exact Nat.le_trans back_le small
+  have ne : back N L V t ≠ t := by omega
+  obtain ⟨x,hx,hb,_,hr⟩ := back_step ne
+  exact (spec N L V s).2 _ (.inr ⟨x,hx,hb,by omega,by omega⟩)
+
+theorem fixed_iff : back N L V t = t ↔ ¬ ∃ b, Jump N L V t b := by
+  constructor
+  · rintro eq ⟨u,j⟩
+    have lt := (spec N L V t).2 u (.inr j)
+    obtain ⟨_,_,_,h,_⟩ := j
+    omega
+  · intro h
+    exact Classical.byContradiction (fun ne => h ⟨_,back_step ne⟩)
+
+theorem back_zero (N L : Nat) (V : List Nat) : back N L V 0 = 0 :=
+  Nat.eq_zero_of_le_zero back_le
+
+theorem bridge (hc : Clock V L) (ht : 0<t) (hu : t<N*L) :
+    back N L V t = t ↔ Safe N V t (N*L) := by
+  have hd : 0 < N*L := by omega
+  rw [fixed_iff]
+  constructor
+  · intro no
+    refine ⟨ht,hu,?_⟩
+    intro v hv
+    apply (pass_iff hd (Nat.mul_le_mul_left v (Nat.le_of_lt hu))).mpr
+    intro k hk near
+    have hx : Valid V ⟨v,k⟩ := ⟨hv,hk⟩
+    obtain ⟨r,l⟩ := (near_iff hc hx N t (N*L)).mp near
+    rw [Nat.mul_comm (N*L) t,Nat.mul_lt_mul_right hd] at r
+    rw [Nat.mul_comm (N*L) t,← Nat.add_mul,Nat.mul_lt_mul_right hd] at l
+    exact no ⟨_,_,hx,rfl,by omega,r⟩
+  · rintro hs ⟨u,x,hx,he,hl,hr⟩
+    apply (pass_iff hd (Nat.mul_le_mul_left x.v (Nat.le_of_lt hu))).mp (hs.2.2 _ hx.1) x.k hx.2
+    apply (near_iff hc hx N t (N*L)).mpr
+    rw [Nat.mul_comm (N*L) t,← Nat.add_mul,Nat.mul_lt_mul_right hd,Nat.mul_lt_mul_right hd]
+    exact ⟨hr,by omega⟩
+
+-- Proof for every rational in the half-open step, not just clock ticks.
+theorem jump_covers (hc : Clock V L) (j : Jump N L V t b)
+    (hd : 0<d) (ha : a≤d) (lo : b*d < (N*L)*a) (hi : (N*L)*a ≤ t*d) :
+    ∃ v ∈ V, ¬ Pass N d (v*a) := by
+  obtain ⟨x,hx,eq,_,hr⟩ := j
+  refine ⟨x.v,hx.1,?_⟩
+  intro pass
+  apply (pass_iff hd (Nat.mul_le_mul_left x.v ha)).mp pass x.k hx.2
+  apply (near_iff hc hx N a d).mpr
+  have hh := Nat.mul_lt_mul_of_pos_right hr hd
+  have cg : c N L x ≤ b + w L x := by omega
+  have cl := Nat.mul_le_mul_right d cg
+  rw [Nat.add_mul] at cl
+  omega
+
+inductive Route (N L : Nat) (V : List Nat) (t : Nat) : Nat → Nat → Prop where
+  | start : Route N L V t 0 t
+  | more {i u b} : Route N L V t i u → Jump N L V u b → Route N L V t (i+1) b
+
+noncomputable def run (N L : Nat) (V : List Nat) (t : Nat) : Nat → Nat
+  | 0 => t
+  | m+1 => back N L V (run N L V t m)
+
+theorem route_le (r : Route N L V t i b) : b ≤ t := by
+  induction r with
+  | start => exact Nat.le_refl _
+  | more _ j ih => obtain ⟨_,_,_,h,_⟩ := j; omega
+
+theorem dominates (r : Route N L V t i b) : run N L V t i ≤ b := by
+  induction r with
+  | start => exact Nat.le_refl _
+  | more _ j ih =>
+    rw [run]
+    exact Nat.le_trans (back_mono ih) ((spec _ _ _ _).2 _ (.inr j))
+
+theorem barrier (fixb : back N L V b = b) (h : b ≤ t) (i : Nat) :
+    b ≤ run N L V t i := by
+  induction i with
+  | zero => exact h
+  | succ i ih => rw [run]; exact Nat.le_trans (Nat.le_of_eq fixb.symm) (back_mono ih)
+
+theorem optimal (r : Route N L V t i b) (fixb : back N L V b = b) :
+    run N L V t i = b :=
+  Nat.le_antisymm (dominates r) (barrier fixb (route_le r) i)
+
+theorem safe_optimal (hc : Clock V L) (r : Route N L V t i b)
+    (h : Safe N V b (N*L)) : run N L V t i = b :=
+  optimal r ((bridge hc h.1 h.2.1).mpr h)
+
+theorem terminates (N L : Nat) (V : List Nat) (t : Nat) :
+    ∃ i ≤ t, back N L V (run N L V t i) = run N L V t i := by
+  by_cases h : ∃ i ≤ t, back N L V (run N L V t i) = run N L V t i
+  · exact h
+  have dec : ∀ i ≤ t, run N L V t i + i ≤ t := by
+    intro i
+    induction i with
+    | zero => intro _; simp [run]
+    | succ i ih =>
+      intro p
+      have e := ih (by omega)
+      have ne : back N L V (run N L V t i) ≠ run N L V t i :=
+        fun he => h ⟨i,by omega,he⟩
+      obtain ⟨_,_,_,lt,_⟩ := back_step ne
+      rw [run]
+      omega
+  have z : run N L V t t = 0 := by have := dec t (by omega); omega
+  exact ⟨t,by omega,by rw [z,back_zero]⟩
+
+
+theorem run_genuine (N L : Nat) (V : List Nat) (t i : Nat) :
+    ∃ j ≤ i, Route N L V t j (run N L V t i) := by
+  induction i with
+  | zero => exact ⟨0,by omega,.start⟩
+  | succ i ih =>
+    obtain ⟨j,h,r⟩ := ih
+    rw [run]
+    by_cases eq : back N L V (run N L V t i) = run N L V t i
+    · rw [eq]; exact ⟨j,by omega,r⟩
+    · exact ⟨j+1,by omega,.more r (back_step eq)⟩
+
+theorem route_covers (hc : Clock V L) (r : Route N L V t i b)
+    (hd : 0<d) (ha : a≤d) (lo : b*d < (N*L)*a) (hi : (N*L)*a ≤ t*d) :
+    ∃ v ∈ V, ¬ Pass N d (v*a) := by
+  induction r with
+  | start => omega
+  | @more _ u _ _ j ih =>
+    by_cases h : u*d < (N*L)*a
+    · exact ih h
+    · exact jump_covers hc j hd ha lo (by omega)
+
+theorem halt (hc : Clock V L) (ht : t < N*L) :
+    ∃ i ≤ t, ∃ b, run N L V t i = b ∧
+      (b = 0 ∨ Safe N V b (N*L)) ∧
+      (∀ a d, Safe N V a d → (N*L)*a ≤ t*d → (N*L)*a ≤ b*d) := by
+  obtain ⟨i,hi,e⟩ := terminates N L V t
+  obtain ⟨j,_,r⟩ := run_genuine N L V t i
+  refine ⟨i,hi,_,rfl,?_,?_⟩
+  · have le := route_le r
+    by_cases h : run N L V t i = 0
+    · exact .inl h
+    · exact .inr ((bridge hc (by omega) (by omega)).mp e)
+  · intro a d hs u
+    apply Nat.le_of_not_gt
+    intro lt
+    obtain ⟨v,hv,no⟩ := route_covers hc r (Nat.lt_trans hs.1 hs.2.1)
+      (Nat.le_of_lt hs.2.1) lt u
+    exact no (hs.2.2 v hv)
+
+def nine : List Nat := [2,12,15,16,17,18,19,28]
+
+theorem nine_clock : Clock nine 1627920 := by simp [Clock,nine] <;> decide
+
+theorem nine_safe : Safe 9 nine 1456560 (9*1627920) ∧ Safe 9 nine 17 171 := by
+  simp [Safe,Pass,nine] <;> decide
+
+theorem nine_first : Jump 9 1627920 nine 1627920 1537480 :=
+  ⟨⟨18,2⟩,by simp [Valid,nine],by decide,by decide,by decide⟩
+
+theorem nine_short : Route 9 1627920 nine 1627920 2 1456560 :=
+  .more (.more .start nine_first)
+    ⟨⟨19,2⟩,by simp [Valid,nine],by decide,by decide,by decide⟩
+
+theorem nine_other : Route 9 1627920 nine 1627920 3 1456560 :=
+  .more (.more (.more .start nine_first)
+    (show Jump 9 1627920 nine 1537480 1511640 from ⟨⟨28,3⟩,by simp [Valid,nine],by decide,by decide,by decide⟩))
+    ⟨⟨19,2⟩,by simp [Valid,nine],by decide,by decide,by decide⟩
+
+theorem nine_result : run 9 1627920 nine 1627920 2 = 1456560 ∧ ¬ Full 9 nine :=
+  ⟨safe_optimal nine_clock nine_short nine_safe.1,
+   fun hf => full_excludes_safe (by decide) (by simp [Positive,nine]) hf nine_safe.2⟩
+
+theorem single_point : back 3 2 [1,2] 2 = 2 := by
+  apply (bridge (by simp [Clock] <;> decide : Clock [1,2] 2) (by decide) (by decide)).mpr
+  simp [Safe,Pass] <;> decide
+
+end Relay69
+
+===== Relay70.lean =====
+import Relay69
+
+/- PT-019 KEY-70. An aligned half-period suffices for strict descent.
+   The covering hypothesis is stated directly on unshifted rational times. -/
+namespace Relay70
+open Relay60 Relay64 Relay69
+
+def scaled (D : Nat) (W : List Nat) := W.map (fun w => D*w)
+
+def Block (N : Nat) (V : List Nat) (a q : Nat) : Prop :=
+  ∃ v ∈ V, ¬ Pass N q (v*a)
+
+def Band (N : Nat) (S : List Nat) (D j : Nat) : Prop :=
+  ∀ a q, 0<q → j*q ≤ 2*(D*a) → 2*(D*a) ≤ (j+1)*q → Block N S a q
+
+variable {N M a q D j k L b i t : Nat} {V W S : List Nat}
+
+theorem pass_up {z : Nat} (h : M ≤ N) (ok : Pass M q z) : Pass N q z :=
+  Nat.le_trans ok (Nat.mul_le_mul_right _ h)
+
+theorem lift_pass {v : Nat} (h : Pass N q (v*a)) (D k : Nat) :
+    Pass N (D*q) ((D*v)*(a+k*q)) := by
+  have em : (v*(a+k*q))%q = (v*a)%q := by
+    rw [Nat.mul_add,← Nat.mul_assoc,Nat.add_mul_mod_self_right]
+  unfold Pass
+  rw [Nat.mul_assoc D v,Nat.mul_mod_mul_left,em,← Nat.mul_sub_left_distrib,
+    Nat.mul_min_mul_left,Nat.mul_left_comm N D]
+  exact Nat.mul_le_mul_left D h
+
+theorem place_half (ha : 0<a) (h : 2*a≤q) (j : Nat) :
+    ∃ r k, (r=a ∨ r=q-a) ∧ j*q ≤ 2*(r+k*q) ∧ 2*(r+k*q) ≤ (j+1)*q := by
+  let k := j/2
+  have ej : j = 2*k ∨ j = 2*k+1 := by dsimp [k]; omega
+  rcases ej with ej|ej
+  · refine ⟨a,k,Or.inl rfl,?_⟩
+    rw [ej,Nat.add_mul,Nat.one_mul,Nat.mul_assoc]
+    omega
+  · refine ⟨q-a,k,Or.inr rfl,?_⟩
+    simp only [ej,Nat.add_mul,Nat.one_mul,Nat.mul_assoc]
+    omega
+
+theorem lifted_gap (h : Safe M W a q) (mn : M ≤ N) (_d : 0<D) (j : Nat) :
+    ∃ z, j*(D*q) ≤ 2*(D*z) ∧ 2*(D*z) ≤ (j+1)*(D*q) ∧
+      ¬ Block N (scaled D W) z (D*q) := by
+  obtain ⟨s,hs,he⟩ := safe_half h
+  obtain ⟨r,k,p,lo,hi⟩ := place_half hs.1 he j
+  refine ⟨r+k*q,?_,?_,?_⟩
+  · rw [Nat.mul_left_comm j D,Nat.mul_left_comm 2 D]
+    exact Nat.mul_le_mul_left D lo
+  · rw [Nat.mul_left_comm (j+1) D,Nat.mul_left_comm 2 D]
+    exact Nat.mul_le_mul_left D hi
+  · rintro ⟨v,hv,no⟩
+    obtain ⟨u,hu,rfl⟩ := List.mem_map.mp hv
+    apply no
+    apply lift_pass
+    apply pass_up mn
+    rcases p with rfl|rfl
+    · exact hs.2.2 u hu
+    · exact pass_flip (Nat.lt_trans hs.1 hs.2.1) (Nat.le_of_lt hs.2.1) (hs.2.2 u hu)
+
+theorem band_full (hn : 2 ≤ N) (pos : Positive W) (ne : ∃ v, v∈W)
+    (d : 0<D) (h : Band N (scaled D W) D j) : Full N W := by
+  apply (full_iff_no_safe hn pos ne).mpr
+  rintro ⟨a,q,safe⟩
+  obtain ⟨z,lo,hi,ok⟩ := lifted_gap safe (Nat.le_refl N) d j
+  exact ok (h z _ (Nat.mul_pos d (Nat.lt_trans safe.1 safe.2.1)) lo hi)
+
+theorem sum_sub (h : S.Sublist V) : S.sum ≤ V.sum := by
+  induction h with
+  | slnil => exact Nat.le_refl _
+  | cons _ _ ih => rw [List.sum_cons]; omega
+  | cons₂ _ _ ih => rw [List.sum_cons,List.sum_cons]; omega
+
+theorem sum_scaled (W : List Nat) (D : Nat) : (scaled D W).sum = D*W.sum := by
+  induction W with
+  | nil => simp [scaled]
+  | cons v W ih =>
+    simp only [scaled,List.map_cons,List.sum_cons,Nat.mul_add] at *
+    rw [ih]
+
+theorem positive_sum (pos : Positive W) (ne : ∃ v, v∈W) : 0<W.sum := by
+  cases W with
+  | nil => simp at ne
+  | cons v W =>
+    have := pos v (by simp)
+    rw [List.sum_cons]; omega
+
+theorem descend (m : Minimal N V) (d : 2≤D) (sub : (scaled D W).Sublist V)
+    (ne : ∃ v, v∈W) : ∃ a q, Safe (W.length+1) W a q := by
+  have pos : Positive W := by
+    intro u hu
+    have h := m.1.2.1 (D*u) (sub.subset (List.mem_map.mpr ⟨u,hu,rfl⟩))
+    by_cases z : u=0
+    · rw [z,Nat.mul_zero] at h; omega
+    · omega
+  obtain ⟨v,hv⟩ := ne
+  have le := sub.length_le
+  simp only [scaled,List.length_map] at le
+  have len := m.1.2.2.1
+  have l0 := List.length_pos_of_mem hv
+  by_cases lt : W.length+1<N
+  · exact smaller_safe m (by omega) lt pos rfl
+  have eq : W.length+1=N := by omega
+  rw [eq]
+  apply (no_full_iff_safe m.1.1 pos ⟨_,hv⟩).mp
+  intro full
+  have hsum := sum_sub sub
+  rw [sum_scaled] at hsum
+  have g := Nat.mul_le_mul_right W.sum d
+  have p := positive_sum pos ⟨_,hv⟩
+  have l := m.2.2 W ⟨m.1.1,pos,eq,full⟩
+  omega
+
+theorem no_band (m : Minimal N V) (d : 2≤D) (sub : (scaled D W).Sublist V) (j : Nat) :
+    ¬ Band N (scaled D W) D j := by
+  intro h
+  have ne : ∃ v, v∈W := by
+    obtain ⟨u,hu,_⟩ := h j (2*D) (by omega)
+      (by rw [Nat.mul_comm j,Nat.mul_assoc]; exact Nat.le_refl _) (by
+        rw [← Nat.mul_assoc,Nat.mul_comm (2*D)]; exact Nat.mul_le_mul_right _ (by omega))
+    obtain ⟨v,hv,_⟩ := List.mem_map.mp hu
+    exact ⟨v,hv⟩
+  have le := sub.length_le
+  simp only [scaled,List.length_map] at le
+  have len := m.1.2.2.1
+  obtain ⟨a,q,s⟩ := descend m d sub ne
+  obtain ⟨z,lo,hi,ok⟩ := lifted_gap (N:=N) s (by omega) (D:=D) (by omega) j
+  exact ok (h z _ (Nat.mul_pos (by omega) (Nat.lt_trans s.1 s.2.1)) lo hi)
+
+
+theorem route_band (hc : Clock S L) (r : Route N L S t i b)
+    (d : 0<D) (inside : j+1 ≤ 2*D) (lo : (2*D)*b < j*(N*L))
+    (hi : (j+1)*(N*L) ≤ (2*D)*t) : Band N S D j := by
+  intro a q hq l h
+  rw [← Nat.mul_assoc] at l h
+  have aq := Nat.le_of_mul_le_mul_left
+    (Nat.le_trans h (Nat.mul_le_mul_right q inside)) (show 0<2*D by omega)
+  apply route_covers hc r hq aq
+  · apply (Nat.mul_lt_mul_left (show 0<2*D by omega)).mp
+    have p := Nat.mul_lt_mul_of_pos_right lo hq
+    have z := Nat.mul_le_mul_left (N*L) l
+    rw [Nat.mul_assoc (2*D) b q,Nat.mul_assoc j (N*L) q,Nat.mul_left_comm j (N*L)] at p
+    rw [Nat.mul_left_comm (2*D) (N*L)]
+    exact Nat.lt_of_lt_of_le p z
+  · apply Nat.le_of_mul_le_mul_left _ (show 0<2*D by omega)
+    have p := Nat.mul_le_mul_right q hi
+    have z := Nat.mul_le_mul_left (N*L) h
+    rw [Nat.mul_assoc (j+1) (N*L) q,Nat.mul_assoc (2*D) t q,Nat.mul_left_comm (j+1) (N*L)] at p
+    rw [Nat.mul_left_comm (2*D) (N*L)]
+    exact Nat.le_trans z p
+
+theorem stop (m : Minimal N V) (d : 2≤D) (sub : (scaled D W).Sublist V)
+    (hc : Clock (scaled D W) L) (r : Route N L (scaled D W) t i b)
+    (inside : j+1 ≤ 2*D) (lo : (2*D)*b < j*(N*L))
+    (hi : (j+1)*(N*L) ≤ (2*D)*t) : False :=
+  no_band m d sub j (route_band hc r (by omega) inside lo hi)
+
+theorem extra_route : Route 3 12 (scaled 2 [1,2,3]) 18 3 6 := by
+  have a : Jump 3 12 (scaled 2 [1,2,3]) 18 12 :=
+    ⟨⟨2,1⟩,by simp [Valid,scaled],by decide,by decide,by decide⟩
+  have b : Jump 3 12 (scaled 2 [1,2,3]) 12 10 :=
+    ⟨⟨6,2⟩,by simp [Valid,scaled],by decide,by decide,by decide⟩
+  have c : Jump 3 12 (scaled 2 [1,2,3]) 10 6 :=
+    ⟨⟨4,1⟩,by simp [Valid,scaled],by decide,by decide,by decide⟩
+  exact .more (.more (.more .start a) b) c
+
+theorem extra_band : Band 3 (scaled 2 [1,2,3]) 2 1 :=
+  route_band (by simp [Clock,scaled] <;> decide) extra_route
+    (by decide) (by decide) (by decide) (by decide)
+
+theorem extra_full : Full 3 [1,2,3] ∧ [1,2,3].length+1 ≠ 3 :=
+  ⟨band_full (by decide) (by simp [Positive]) ⟨1,by simp⟩ (by decide) extra_band,by decide⟩
+
+end Relay70
+
+===== Relay71.lean =====
+import Relay70
+
+/- PT-019 KEY-71. Cut the reverse trace short and insert one unit speed.
+   All comparisons include a common rational time, with equality D3-safe. -/
+namespace Relay71
+open Relay60 Relay64 Relay69 Relay70
+
+def Tail (N : Nat) (S : List Nat) (k : Nat) :=
+  ∀ a q, 0<q → q≤k*a → 2*a≤q → Block N S a q
+
+variable {N M q a k L b t i D : Nat} {V W S : List Nat}
+
+theorem unit_bound (s : Safe M (1::S) a q) : q ≤ M*a := by
+  have p := s.2.2 1 (by simp)
+  unfold Pass at p
+  rw [Nat.one_mul,Nat.mod_eq_of_lt s.2.1] at p
+  exact Nat.le_trans p (Nat.mul_le_mul_left M (Nat.min_le_left _ _))
+
+theorem unit_pos (h : Positive S) : Positive (1::S) := by
+  intro v hv
+  rcases List.mem_cons.mp hv with he|he
+  · omega
+  · exact h v he
+
+theorem replace_full (h : Tail N S k) (pos : Positive S)
+    (hm : 2≤M) (mk : M≤k) (mn : M≤N) : Full M (1::S) := by
+  apply (full_iff_no_safe hm (unit_pos pos) ⟨1,by simp⟩).mpr
+  rintro ⟨a,q,s⟩
+  obtain ⟨r,sr,hr⟩ := safe_half s
+  have qr := Nat.le_trans (unit_bound sr) (Nat.mul_le_mul_right r mk)
+  obtain ⟨v,hv,no⟩ := h r q (Nat.lt_trans sr.1 sr.2.1) qr hr
+  exact no (pass_up mn (sr.2.2 v (List.mem_cons_of_mem 1 hv)))
+
+theorem count (m : Minimal N V) (lt : k<N) (pos : Positive S)
+    (h : Tail N S k) : k ≤ S.length+1 := by
+  apply Nat.le_of_not_gt
+  intro fewer
+  have full : Full (S.length+2) (1::S) :=
+    replace_full h pos (by omega) (by omega) (by omega)
+  have le := m.2.1 (S.length+2) (1::S) ⟨by omega,unit_pos pos,rfl,full⟩
+  omega
+
+theorem equal_size (m : Minimal N V) (pos : Positive S) (len : S.length+2=N)
+    (h : Tail N S N) : V.sum ≤ 1+S.sum := by
+  have full := replace_full h pos m.1.1 (Nat.le_refl _) (Nat.le_refl _)
+  have le := m.2.2 _ ⟨m.1.1,unit_pos pos,len,full⟩
+  simpa using le
+
+theorem scaled_count (m : Minimal N V) (lt : k<N) (d : 0<D) (pos : Positive W)
+    (h : ∀ a q, 0<q → q≤k*(D*a) → 2*(D*a)≤q → Block N (scaled D W) a q) :
+    k ≤ W.length+1 := by
+  apply count m lt pos
+  intro a q hq lo hi
+  have l := Nat.mul_le_mul_left D lo
+  have u := Nat.mul_le_mul_left D hi
+  rw [Nat.mul_left_comm D k] at l
+  rw [Nat.mul_left_comm D 2] at u
+  obtain ⟨v,hv,no⟩ := h a (D*q) (Nat.mul_pos d hq) l u
+  obtain ⟨u,hu,rfl⟩ := List.mem_map.mp hv
+  exact ⟨u,hu,fun p => no (by simpa using lift_pass p D 0)⟩
+
+-- A positive endpoint of one strict N-window cannot be p/k for k<N.
+theorem no_small_endpoint (hc : Clock S L) (j : Jump N L S t b)
+    (pk : 0<k) (lt : k<N) {p : Nat} (hp : 0<p) : k*b ≠ p*(N*L) := by
+  intro eq
+  obtain ⟨x,hx,hb,_,_⟩ := j
+  have hw := weight_pos hc hx
+  have pos := Nat.mul_pos hp (Nat.mul_pos (show 0<N by omega) hc.1)
+  have bpos : 0<b := by
+    by_cases h : b=0
+    · rw [h,Nat.mul_zero] at eq; omega
+    · omega
+  have ce : b + w L x = c N L x := by omega
+  have h := congrArg (fun y => k*y) ce
+  dsimp only at h
+  rw [Nat.mul_add,eq,show p*(N*L)=p*(N*(x.v*w L x)) by rw [weight_eq hc hx]] at h
+  unfold c at h
+  have l : N*(p*x.v)*w L x + k*w L x = N*(k*x.k)*w L x := by
+    simpa only [Nat.mul_assoc,Nat.mul_comm,Nat.mul_left_comm] using h
+  rw [← Nat.add_mul] at l
+  have r := Nat.eq_of_mul_eq_mul_right hw l
+  rcases Nat.lt_or_ge (p*x.v) (k*x.k) with less|ge
+  · have up := Nat.mul_le_mul_left N (show p*x.v+1 ≤ k*x.k from less)
+    rw [Nat.mul_succ] at up
+    omega
+  · have up := Nat.mul_le_mul_left N ge
+    omega
+
+theorem route_tail (hc : Clock S L) (r : Route N L S t i b)
+    (top : N*L ≤ 2*t) (lo : k*b < N*L) : Tail N S k := by
+  intro a q hq l h
+  apply route_covers hc r hq (by omega)
+  · have ap : 0<a := by
+      by_cases z : a=0
+      · rw [z,Nat.mul_zero] at l; omega
+      · omega
+    have u := Nat.mul_le_mul_left b l
+    rw [← Nat.mul_assoc,Nat.mul_comm b k] at u
+    exact Nat.lt_of_le_of_lt u (Nat.mul_lt_mul_of_pos_right lo ap)
+  · have u := Nat.mul_le_mul_right a top
+    rw [Nat.mul_comm 2 t,Nat.mul_assoc t 2 a] at u
+    exact Nat.le_trans u (Nat.mul_le_mul_left t h)
+
+theorem route_count (m : Minimal N V) (hc : Clock S L) (pos : Positive S)
+    (r : Route N L S t (i+1) b) (top : N*L ≤ 2*t)
+    (pk : 0<k) (lt : k<N) (lo : k*b ≤ N*L) : k ≤ S.length+1 := by
+  have ne : k*b ≠ N*L := by
+    cases r with
+    | more _ j => simpa using no_small_endpoint hc j pk lt (p:=1) (by omega)
+  exact count m lt pos (route_tail hc r top (by omega))
+
+theorem short_stop (m : Minimal N V) (hc : Clock S L) (pos : Positive S)
+    (r : Route N L S t (i+1) b) (top : N*L ≤ 2*t)
+    (lt : S.length+2<N) (lo : (S.length+2)*b ≤ N*L) : False := by
+  have := route_count m hc pos r top (by omega) lt lo
+  omega
+
+theorem boundary_route : Route 4 6 [2,3] 12 2 6 := by
+  have j : Jump 4 6 [2,3] 12 9 :=
+    ⟨⟨2,1⟩,by simp [Valid],by decide,by decide,by decide⟩
+  exact .more (.more .start j) ⟨⟨3,1⟩,by simp [Valid],by decide,by decide,by decide⟩
+
+theorem boundary_sharp : Tail 4 [2,3] 3 ∧ Safe 4 [1,2,3] 1 4 :=
+  ⟨route_tail (by simp [Clock] <;> decide) boundary_route (by decide) (by decide),
+    by simp [Safe,Pass] <;> decide⟩
+
+
+theorem odd_pass {r : Nat} (hn : 2≤N) (hq : 0<q)
+    (lo : (D-1)*q ≤ 2*(D*a)) (hi : 2*a≤q)
+    (bound : N*(2*r+1) ≤ (N-2)*D) : Pass N q ((2*r+1)*a) := by
+  have dx : D*(q-2*a) ≤ q := by
+    rw [Nat.mul_sub_right_distrib,Nat.one_mul,Nat.mul_left_comm 2 D] at lo
+    rw [Nat.mul_sub_left_distrib]
+    omega
+  have u := Nat.le_trans (Nat.mul_le_mul_right (q-2*a) bound)
+    (by rw [Nat.mul_assoc]; exact Nat.mul_le_mul_left (N-2) dx)
+  have nq := Nat.mul_le_mul_right q hn
+  rw [Nat.mul_sub_left_distrib,Nat.mul_sub_right_distrib] at u
+  have hq1 : N*(2*r+1)*q = 2*(N*(r*q))+N*q := by
+    simp only [Nat.mul_add,Nat.add_mul,Nat.mul_one,Nat.mul_comm,Nat.mul_left_comm,Nat.mul_assoc]
+  have ha1 : N*(2*r+1)*(2*a) = 2*(N*((2*r+1)*a)) := by
+    simp only [Nat.mul_comm,Nat.mul_left_comm,Nat.mul_assoc]
+  rw [hq1,ha1] at u
+  have b := Nat.mul_le_mul_left (N*(2*r+1)) hi
+  rw [hq1,ha1] at b
+  apply (pass_iff hq (Nat.mul_le_mul_left _ (by omega : a≤q))).mpr
+  intro k _ p
+  unfold Near at p
+  by_cases h : k≤r
+  · have e := Nat.mul_le_mul_left N (Nat.mul_le_mul_right q h)
+    omega
+  · have e := Nat.mul_le_mul_left N (Nat.mul_le_mul_right q (show r+1 ≤ k by omega))
+    rw [Nat.succ_mul,Nat.mul_add] at e
+    omega
+
+theorem odd_needed (m : Minimal N V) (d : 2≤D) (sub : (scaled D W).Sublist V)
+    (parts : ∀ v ∈ V, v ∈ scaled D W ∨ ∃ r, v=2*r+1) :
+    ∃ r, 2*r+1 ∈ V ∧ (N-2)*D < N*(2*r+1) := by
+  apply Classical.byContradiction
+  intro no
+  apply no_band m d sub (D-1)
+  intro a q hq lo hi
+  rw [Nat.sub_add_cancel (by omega : 1≤D),Nat.mul_left_comm 2 D] at hi
+  have half := Nat.le_of_mul_le_mul_left hi (by omega)
+  have ha : 0<a := by
+    have p := Nat.mul_pos (by omega : 0<D-1) hq
+    by_cases z : a=0
+    · simp [z] at lo; omega
+    · omega
+  apply Classical.byContradiction
+  intro gap
+  apply full_excludes_safe m.1.1 m.1.2.1 m.1.2.2.2 (a:=a) (d:=q)
+  refine ⟨ha,by omega,?_⟩
+  intro v hv
+  rcases parts v hv with he|⟨r,rfl⟩
+  · exact Classical.byContradiction (fun miss => gap ⟨_,he,miss⟩)
+  · exact odd_pass m.1.1 hq lo half (Nat.le_of_not_gt (fun z => no ⟨_,hv,z⟩))
+
+end Relay71
+
+===== Relay72.lean =====
+import Relay71
+
+/- PT-019 KEY-72. One safe time in the smaller table is used on every
+   translated and reflected half-period. No common divisor of S is required. -/
+namespace Relay72
+open Relay60 Relay64 Relay69 Relay70 Relay71
+
+def Fold (N M D : Nat) (S W : List Nat) :=
+  ∀ v ∈ S, ∃ u ∈ W, ∃ h, 0<h ∧ h*v=D*u ∧ M*h≤N
+
+variable {N M D v h u q a z k L b t i j : Nat} {V W S : List Nat}
+
+theorem pull (hq : 0<q) (_hh : 0<h) (cost : M*h ≤ N) (p : Pass M q (h*z)) :
+    Pass N q z := by
+  apply (pass_iff hq (Nat.le_mul_of_pos_right z hq)).mpr
+  intro k hk near
+  apply (pass_iff hq (Nat.le_mul_of_pos_right (h*z) hq)).mp p (h*k)
+    (Nat.mul_le_mul_left h hk)
+  have less : ∀ x y, N*x < N*y + q → M*h*x < M*h*y + q := by
+    intro x y e
+    rcases Nat.lt_or_ge x y with l|l
+    · have := Nat.mul_le_mul_left (M*h) (Nat.le_of_lt l)
+      omega
+    · have i := Nat.mul_le_mul_right (x-y) cost
+      rw [Nat.mul_sub_left_distrib,Nat.mul_sub_left_distrib] at i
+      omega
+  unfold Near
+  simpa only [Nat.mul_assoc] using And.intro (less z (k*q) near.1) (less (k*q) z near.2)
+
+theorem project (hq : 0<q) (hh : 0<h) (e : h*v=D*u)
+    (cost : M*h≤N) (p : Pass M q ((D*u)*a)) : Pass N q (v*a) := by
+  apply pull hq hh cost
+  rwa [← Nat.mul_assoc,e]
+
+theorem gcd_rule (hd : 0<D) (v : Nat) :
+    0 < D / Nat.gcd v D ∧
+    (D / Nat.gcd v D)*v = D*(v / Nat.gcd v D) := by
+  have x := Nat.div_mul_cancel (Nat.gcd_dvd_right v D)
+  have y := Nat.mul_div_cancel' (Nat.gcd_dvd_left v D)
+  constructor
+  · by_cases z : D / Nat.gcd v D = 0
+    · rw [z,Nat.zero_mul] at x; omega
+    · exact Nat.pos_of_ne_zero z
+  · calc
+      _ = (D/Nat.gcd v D)*(Nat.gcd v D*(v/Nat.gcd v D)) := by rw [y]
+      _ = _ := by rw [← Nat.mul_assoc,x]
+
+theorem by_gcd (hd : 0<D)
+    (rows : ∀ v∈S, v/Nat.gcd v D ∈ W ∧ M*(D/Nat.gcd v D) ≤ N) :
+    Fold N M D S W := by
+  intro v hv
+  obtain ⟨mem,cost⟩ := rows _ hv
+  exact ⟨_,mem,_,(gcd_rule hd v).1,(gcd_rule hd v).2,cost⟩
+
+theorem same_time (f : Fold N M D S W) (hd : 0<D) (s : Safe M W a q) (k : Nat) :
+    ¬ Block N S (a+k*q) (D*q) := by
+  rintro ⟨v,hv,no⟩
+  obtain ⟨u,hu,h,hh,e,cost⟩ := f v hv
+  exact no (project (Nat.mul_pos hd (Nat.lt_trans s.1 s.2.1)) hh e cost
+    (lift_pass (s.2.2 u hu) D k))
+
+theorem synchronized (f : Fold N M D S W) (hd : 0<D) (s : Safe M W a q) :
+    ∃ r, Safe M W r q ∧ 2*r ≤ q ∧
+      ∀ k, ¬ Block N S (r+k*q) (D*q) ∧ ¬ Block N S (q-r+k*q) (D*q) := by
+  obtain ⟨r,sr,hr⟩ := safe_half s
+  obtain ⟨pr,lr,all⟩ := sr
+  have rev : Safe M W (q-r) q :=
+    ⟨by omega,by omega,fun v hv => pass_flip (by omega) (by omega) (all v hv)⟩
+  exact ⟨r,⟨pr,lr,all⟩,hr,fun k => ⟨same_time f hd ⟨pr,lr,all⟩ k,same_time f hd rev k⟩⟩
+
+theorem exclusion (f : Fold N M D S W) (hd : 0<D) (s : Safe M W a q)
+    (band : Band N S D j) : False := by
+  obtain ⟨r,sr,hr,all⟩ := synchronized f hd s
+  obtain ⟨x,k,e,l,u⟩ := place_half sr.1 hr j
+  have hq := Nat.mul_pos hd (Nat.lt_trans s.1 s.2.1)
+  have l' := Nat.mul_le_mul_left D l
+  have u' := Nat.mul_le_mul_left D u
+  rw [Nat.mul_left_comm D j,Nat.mul_left_comm D 2] at l'
+  rw [Nat.mul_left_comm D (j+1),Nat.mul_left_comm D 2] at u'
+  have z := band _ _ hq l' u'
+  rcases e with rfl|rfl
+  · exact (all k).1 z
+  · exact (all k).2 z
+
+theorem fold_full (f : Fold N M D S W) (hd : 0<D) (band : Band N S D j)
+    (hm : 2≤M) (pos : Positive W) (len : W.length+1=M) : Full M W := by
+  apply (full_iff_no_safe hm pos (nonempty_of_size hm len)).mpr
+  rintro ⟨_,_,s⟩
+  exact exclusion f hd s band
+
+theorem fold_stop (m : Minimal N V) (f : Fold N M D S W) (hd : 0<D)
+    (band : Band N S D j) (hm : 2≤M) (lt : M<N)
+    (pos : Positive W) (len : W.length+1=M) : False :=
+  Nat.not_le_of_gt lt (m.2.1 _ _ ⟨hm,pos,len,fold_full f hd band hm pos len⟩)
+
+theorem route_stop (m : Minimal N V) (f : Fold N M D S W)
+    (hc : Clock S L) (r : Route N L S t i b)
+    (hd : 0<D) (inside : j+1≤2*D) (lo : (2*D)*b < j*(N*L)) (hi : (j+1)*(N*L) ≤ (2*D)*t)
+    (hm : 2≤M) (lt : M<N) (pos : Positive W) (len : W.length+1=M) : False :=
+  fold_stop m f hd (route_band hc r hd inside lo hi) hm lt pos len
+
+
+theorem fold_count (m : Minimal N V) (f : Fold N M D S W) (hd : 0<D)
+    (band : Band N S D j) (_hm : 2≤M) (lt : M<N)
+    (pos : Positive W) (ne : ∃ u, u∈W) : M ≤ W.length := by
+  by_cases small : W.length < M
+  · have l : 2 ≤ W.length+1 := by
+      obtain ⟨u,hu⟩ := ne
+      have := List.length_pos_of_mem hu
+      omega
+    obtain ⟨a,q,s⟩ := smaller_safe m l (by omega) pos rfl
+    have f' : Fold N (W.length+1) D S W := by
+      intro v hv
+      obtain ⟨u,hu,h,hh,e,c⟩ := f _ hv
+      exact ⟨_,hu,_,hh,e,Nat.le_trans (Nat.mul_le_mul_right h small) c⟩
+    exact False.elim (exclusion f' hd s band)
+  · omega
+
+def pairs (W : List Nat) := W ++ scaled 2 W
+
+theorem pair_fold (cost : M*2≤N) (W : List Nat) : Fold N M 2 (pairs W) W := by
+  intro v hv
+  rcases List.mem_append.mp hv with h|h
+  · exact ⟨_,h,2,by decide,rfl,cost⟩
+  · obtain ⟨u,hu,rfl⟩ := List.mem_map.mp h
+    exact ⟨_,hu,1,by decide,by simp,by omega⟩
+
+theorem pair_quarter (m : Minimal N V) (hm : 2≤M) (cost : M*2≤N)
+    (pos : Positive W) (ne : ∃ v, v∈W) (band : Band N (pairs W) 2 j) :
+    M ≤ W.length :=
+  fold_count m (pair_fold cost _) (by decide) band hm (by omega) pos ne
+
+def five : List Nat := [6,24,36,53,60]
+
+theorem child_safe : Safe 6 five 95 216 := by simp [Safe,Pass,five] <;> decide
+
+theorem mixed_quarter (j : Nat) : ¬ Band 12 (pairs five) 2 j :=
+  fun band => exclusion (pair_fold (by decide) _) (by decide) child_safe band
+
+theorem cost_edge : Pass 3 3 1 ∧ ¬ Pass 5 6 1 ∧ Pass 6 6 1 := by
+  simp [Pass] <;> decide
+
+end Relay72
+
+===== Relay73.lean =====
+import Relay72
+
+/- PT-019 KEY-73. A single common phase gives two antipodal lifts.
+   Pair compression and an odd remaining speed force strict descent. -/
+namespace Relay73
+open Relay60 Relay64 Relay69 Relay70 Relay71 Relay72
+
+variable {N M a q r B v : Nat} {V W S : List Nat}
+
+def dist (q z : Nat) := min (z%q) (q-z%q)
+
+theorem opposite {x : Nat} (hq : 0<q) :
+    dist (2*q) x + dist (2*q) (x+q) = q := by
+  let y := x%(2*q)
+  have ly : y<2*q := Nat.mod_lt x (by omega)
+  have e : (x+q)%(2*q) = (y+q)%(2*q) := (Nat.mod_add_mod x (2*q) q).symm
+  unfold dist
+  rw [e]
+  change min y (2*q-y) + min ((y+q)%(2*q)) (2*q-(y+q)%(2*q)) = q
+  by_cases h : y<q
+  · rw [Nat.mod_eq_of_lt (show y+q<2*q by omega),Nat.min_eq_left (by omega : y≤2*q-y),
+      Nat.min_eq_right (by omega : 2*q-(y+q)≤y+q)]
+    omega
+  · rw [Nat.mod_eq_sub_mod (show 2*q≤y+q by omega),
+      Nat.mod_eq_of_lt (show y+q-2*q<2*q by omega),
+      Nat.min_eq_right (by omega : 2*q-y≤y),
+      Nat.min_eq_left (by omega : y+q-2*q≤2*q-(y+q-2*q))]
+    omega
+
+theorem odd_sum (hq : 0<q) (r a : Nat) :
+    dist (2*q) ((2*r+1)*a) + dist (2*q) ((2*r+1)*(a+q)) = q := by
+  have f : (2*r+1)*(a+q) = (2*r+1)*a+q+r*(2*q) := by
+    rw [Nat.mul_add,Nat.add_mul (2*r) 1 q,Nat.one_mul,Nat.mul_comm 2 r,Nat.mul_assoc r 2 q]
+    omega
+  rw [f]
+  have h : ∀ z, dist (2*q) (z+r*(2*q)) = dist (2*q) z := by
+    intro z
+    unfold dist
+    rw [Nat.add_mul_mod_self_right]
+  rw [h]
+  exact opposite hq
+
+theorem odd_either (hn : 4≤N) (hq : 0<q) (r a : Nat) :
+    Pass N (2*q) ((2*r+1)*a) ∨ Pass N (2*q) ((2*r+1)*(a+q)) := by
+  have h := congrArg (fun t => N*t) (odd_sum hq r a)
+  dsimp only at h
+  rw [Nat.mul_add] at h
+  have c := Nat.mul_le_mul_right q hn
+  unfold dist at h
+  unfold Pass
+  omega
+
+theorem child_lifts (hn : 4≤N) (f : Fold N M 2 S W)
+    (s : Safe M W a q) (r : Nat) :
+    Safe N ((2*r+1)::S) a (2*q) ∨ Safe N ((2*r+1)::S) (a+q) (2*q) := by
+  have pa := s.1
+  have aq := s.2.1
+  have both : ∀ z, ¬ Block N S z (2*q) → Pass N (2*q) ((2*r+1)*z) →
+      ∀ v∈((2*r+1)::S), Pass N (2*q) (v*z) := by
+    intro z ok p v hv
+    rcases List.mem_cons.mp hv with eq|mem
+    · rw [eq]; exact p
+    · exact Classical.byContradiction (fun no => ok ⟨_,mem,no⟩)
+  rcases odd_either hn (by omega : 0<q) r a with h|h
+  · have c : ¬ Block N S a (2*q) := by simpa using same_time f (by decide) s 0
+    exact .inl ⟨pa,by omega,both a c h⟩
+  · have c : ¬ Block N S (a+q) (2*q) := by simpa using same_time f (by decide) s 1
+    exact .inr ⟨by omega,by omega,both _ c h⟩
+
+theorem family (cost : M*2≤N) (hm : 2≤M) (s : Safe M W a q) (r : Nat) :
+    ∃ z, Safe N ((2*r+1)::pairs W) z (2*q) := by
+  rcases child_lifts (by omega) (pair_fold cost W) s r with x|x
+  · exact ⟨_,x⟩
+  · exact ⟨_,x⟩
+
+theorem descend_full (hn : 4≤N) (pos : Positive V) (h : Full N V)
+    (sub : V ⊆ (2*r+1)::S) (f : Fold N M 2 S W)
+    (hm : 2≤M) (pw : Positive W) (len : W.length+1=M) : Full M W := by
+  apply (full_iff_no_safe hm pw (nonempty_of_size hm len)).mpr
+  rintro ⟨a,q,s⟩
+  have no : ∀ z, Safe N ((2*r+1)::S) z (2*q) → False := by
+    intro z g
+    exact full_excludes_safe (by omega) pos h
+      (show Safe N V z (2*q) from ⟨g.1,g.2.1,fun v hv => g.2.2 _ (sub hv)⟩)
+  exact (child_lifts hn f s r).elim (no _) (no _)
+
+theorem no_minimal (m : Minimal N V) (sub : V ⊆ (2*r+1)::pairs W)
+    (hm : 2≤M) (cost : M*2≤N) (pw : Positive W) (len : W.length+1=M) : False := by
+  have h := descend_full (by omega) m.1.2.1 m.1.2.2.2 sub (pair_fold cost W) hm pw len
+  have := m.2.1 M W ⟨hm,pw,len,h⟩
+  omega
+
+theorem exact_size (len : W.length+1=M) (r : Nat) :
+    ((2*r+1)::pairs W).length+1=M*2 := by
+  simp only [pairs,scaled,List.length_cons,List.length_append,List.length_map]
+  omega
+
+theorem middle_safe (hm : 3≤M) (hb : 0<B)
+    (range : ∀ v∈W, B≤v ∧ v<2*B) : Safe M W 1 (3*B) := by
+  refine ⟨by decide,by omega,?_⟩
+  intro v hv
+  obtain ⟨l,u⟩ := range v hv
+  unfold Pass
+  rw [Nat.mul_one,Nat.mod_eq_of_lt (by omega : v<3*B)]
+  exact Nat.mul_le_mul hm (by omega)
+
+theorem unlimited (hm : 3≤M) (hb : 0<B) (range : ∀ v∈W, B≤v ∧ v<2*B) (r : Nat) :
+    ∃ z, Safe (M*2) ((2*r+1)::pairs W) z (2*(3*B)) :=
+  family (Nat.le_refl _) (by omega) (middle_safe hm hb range) r
+
+def twelve := 77::pairs five
+
+theorem twelve_test : twelve.length+1=12 ∧ ¬Pass 12 432 (77*95) ∧ Safe 12 twelve 311 432 := by
+  simp [twelve,pairs,five,scaled,Pass,Safe] <;> decide
+
+theorem twelve_all_odd (r : Nat) : ∃ z, Safe 12 ((2*r+1)::pairs five) z 432 :=
+  family (by decide) (by decide) child_safe r
+
+theorem twelve_no_full : ¬ Full 12 twelve :=
+  fun h => full_excludes_safe (by decide)
+    (by simp [Positive,twelve,pairs,scaled,five]) h twelve_test.2.2
+
+end Relay73
+
+终端公式（TF）OPEN · 关网（WEB OFF）· 不上墙、不改台账

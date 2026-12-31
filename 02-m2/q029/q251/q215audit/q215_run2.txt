@@ -1,0 +1,2 @@
+stderr 36 diff 0 shadow banners 40
+Q211 original comparator core matches 4 / 4

@@ -1,0 +1,4 @@
+e	lifts	rank	frozen_local_outcome	recheck	scope	g7_sha
+55	1772	4	L67 AssertionError	PASS	specific u excluded from natural high-rank route; general reachability OPEN	da32a0a335ac85c0a1edcb359d5aa8f790ea88025c9e4086da124216fd2730fa
+60	1772	4	L67 AssertionError	PASS	specific u excluded from natural high-rank route; general reachability OPEN	da32a0a335ac85c0a1edcb359d5aa8f790ea88025c9e4086da124216fd2730fa
+100	1772	4	L67 AssertionError	PASS	specific u excluded from natural high-rank route; general reachability OPEN	da32a0a335ac85c0a1edcb359d5aa8f790ea88025c9e4086da124216fd2730fa

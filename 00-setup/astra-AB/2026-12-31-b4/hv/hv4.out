@@ -1,0 +1,43 @@
+PASS 303 A-min
+PASS 303 shifts | ([Fraction(7, 16), Fraction(21, 80), Fraction(49, 110), Fraction(149, 352), Fraction(69, 160)], [Fraction(1, 4), Fraction(1, 4), Fraction(3, 11), Fraction(31, 88), Fraction(3, 8)])
+PASS 303 conflict graph = exactly C5 (triangle-free) | [(0, 1), (0, 4), (1, 2), (2, 3), (3, 4)]
+PASS 303 info: times 21/80 and 4/11 are real V8 safe times (argument is under the permanent hypothesis; consistent)
+PASS 306 speed 8 at 1/3 on all 8 times
+PASS 313 L=1/135, vL
+PASS 314 standard8 safe set = isolated points | [(Fraction(1, 8), Fraction(1, 8)), (Fraction(3, 8), Fraction(3, 8)), (Fraction(5, 8), Fraction(5, 8)), (Fraction(7, 8), Fraction(7, 8))]
+PASS 318 L=4/135, cuts inside
+PASS 318 W15=4/135
+PASS 318 89/2907 and diff 43/43605
+PASS 318 5/171 = gamma_19 = (N-2p)/(N*19)
+PASS 320 lengths 7/320, L=3/40, G=1/32
+PASS 320 gamma_9=1/18 (min of 1/14,1/18); 1/9>1/16
+PASS 320 common origin: real times (x+1)/2 have safe components for x in I1 and I2
+PASS 324 centre offsets 28->12 identical (1/84) and shifted by 1/2
+PASS 324 15d-17a = 255*off = 11/2
+PASS 333 N/2<q<r<=N, r|kq => k(N-q)>=N (N<=120)
+PASS 335 gap 33/160..5/24 length 1/480
+PASS 335 [33/160,5/24] is a V8 safe component | [(Fraction(9, 128), Fraction(7, 96)), (Fraction(3, 32), Fraction(3, 32)), (Fraction(33, 160), Fraction(5, 24)), (Fraction(17, 72), Fraction(23, 96)), (Fraction(25, 96), Fraction(15, 56)), (Fraction(57, 160), Fraction(47, 128)), (Fraction(49, 128), Fraction(63, 160)), (Fraction(13, 32), Fraction(13, 32))]
+PASS 342 13/32 isolated V8 safe point
+PASS 342 12t,20t
+PASS 342 supply 7/24
+PASS 345 |K|=1/224, uncovered in K only left endpoint
+PASS 345 K ends 2/5+1/(8*20), 3/7-1/(8*7)
+PASS 343 (5,6) t=1/15 safe, 1/3,2/5
+PASS 343 N=8 table: half-circle safe set = [49/104,23/48], len 5/624 | [(Fraction(49, 104), Fraction(23, 48))]
+PASS 346 K=[1/48,11/48] G=5 | [(Fraction(5, 192), Fraction(7, 192)), (Fraction(3, 64), Fraction(11, 192)), (Fraction(7, 64), Fraction(23, 192)), (Fraction(25, 192), Fraction(7, 52)), (Fraction(37, 192), Fraction(13, 64))]
+PASS 346 K=[13/48,5/16] G=1 | [(Fraction(53, 192), Fraction(55, 192))]
+PASS 346 K=[17/48,23/48] G=1 | [(Fraction(23, 64), Fraction(19, 52))]
+PASS 348 401/1524, 437/1524 safe; K ends
+PASS 341 primorial 510510<=1e6<9699690
+PASS 341 h>192000000/17017 => h>=11283 | 192000000/17017
+PASS 341 weak form prod>=1/(1+floor log2 N)
+PASS 349 lcm(1..32)=144403552893600, P multiple, P>=1e4 N^7 D, P minimal
+PASS 349 31 distinct speeds, gcd 1, all >N
+PASS 349 S matches ceiling.csv, S<1e54<bound
+PASS 349 lonely t_(k,l) k=0 safe & <1/2
+PASS 349 lonely t_(k,l) k=Z-1/~ safe & <1/2
+PASS 349 lonely t_(k,l) k=0 safe & <1/2
+PASS 349 lonely t_(k,l) k=Z-1/~ safe & <1/2
+PASS 349 lonely t_(k,l) k=Z-1/~ safe & <1/2
+PASS 349 size32/multiple32 Lean constants
+42 / 42 PASS

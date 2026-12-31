@@ -1,0 +1,195 @@
+=== 0. Opus L2 formula check (source: opus_artifacts/Grey.lean) ===
+  grey_L2_open   : |N*A-w| < u, |N*B-w| < v, w*(u+v) <= N*(v*A+u*B), exists m: w <= N*g*m < w+u
+  grey_L2_closed : |N*A-w| <= u, |N*B-w| <= v, w*(u+v) <= N*(v*A+u*B), exists m: w <= N*g*m <= w+u
+  third inequality is NON-strict (>=) in both variants; coefficient N (not N-1).
+  Opus CE to (N-1) form: N=3,u=1,v=4,w=3,a=0,b=2,l=1: A=1,B=2; (N-1)(vA+uB)=12 < 15=w(u+v); N(vA+uB)=18 >= 15 -> True
+  ceiling form <=> Lean exists-m form: checked 21294 (open+closed), mismatches = 0
+  identity N*(vA+uB) >= w(u+v) <=> L <= R : violations = 0
+
+=== 1. Smallest inputs under corrected L2 (order: N, then sum(V), then lex V) ===
+  open   | unrestricted: N=3, V=[1, 3], sum=4, adjacency={1: [3], 3: [1]}, #witness components=2, #targets with same N and sum=1, #targets at this N with B<=40=457
+  open   | COMMON §1: N=3, V=[1, 6], sum=7, adjacency={1: [6], 6: [1]}, #witness components=3, #targets with same N and sum=1, #targets at this N with B<=40=82
+  closed | unrestricted: N=3, V=[1, 3], sum=4, adjacency={1: [3], 3: [1]}, #witness components=2, #targets with same N and sum=1, #targets at this N with B<=40=475
+  closed | COMMON §1: N=3, V=[1, 6], sum=7, adjacency={1: [6], 6: [1]}, #witness components=3, #targets with same N and sum=1, #targets at this N with B<=40=82
+
+=== 2. Minimality scans and row-by-row checks ===
+  [minimality scan N=3, open, unrestricted, sum(V) <= 4]
+    V=[1, 2] sum=3: out-degrees=[0, 0], #components w/o common ell=3 -> no
+    V=[1, 3] sum=4: out-degrees=[1, 1], #components w/o common ell=2 -> TARGET
+--- smallest unrestricted [OPEN (<)]: N=3, V=[1, 3], sum=4, gcd=1 ---
+  COMMON §1: gcd=1 -> True; B>(N-1)minV (3>2) -> True; every 1..3 divides some row -> False; §1 all -> False
+    1->3: g=1, ceil(1/3)=1, 3*1*1=3 < 4 -> EDGE   (old (N-1) formula: EDGE)
+    3->1: g=1, ceil(3/3)=1, 3*1*1=3 < 4 -> EDGE   (old (N-1) formula: no)
+  adjacency (corrected): {1: [3], 3: [1]}; min out-degree = 1
+  2-cycles containing B=max(V)=3: [(1, 3)]
+  w=1, V\{w}=[3], component [4/9, 5/9]: u=3,a=1 (L=(3*1+1)/(3*3)), v=3,b=2 (R=(3*2-1)/(3*3))
+    1/2-safe point for V\{w} in [L,R]: t=1/2; endpoints are out-neighbours: u->True, v->True
+    (3): N(vA+uB) = N*w*(u*b-v*a) = 9 >= 6 = w(u+v) -> True
+    (1) |N*A-w| < u : ell in []
+    (2) |N*B-w| < v : ell in []
+    common ell for (1)&(2)&(3): [] -> NONE
+      ell=-1: A= -4, |3*A-1|=13 < 3 (NO); B=  5, |3*B-1|=14 < 3 (NO)
+      ell= 0: A= -1, |3*A-1|= 4 < 3 (NO); B=  2, |3*B-1|= 5 < 3 (NO)
+      ell= 1: A=  2, |3*A-1|= 5 < 3 (NO); B= -1, |3*B-1|= 4 < 3 (NO)
+      ell= 2: A=  5, |3*A-1|=14 < 3 (NO); B= -4, |3*B-1|=13 < 3 (NO)
+  w=3, V\{w}=[1], component [1/3, 2/3]: u=1,a=0 (L=(3*0+1)/(3*1)), v=1,b=1 (R=(3*1-1)/(3*1))
+    1/2-safe point for V\{w} in [L,R]: t=1/2; endpoints are out-neighbours: u->True, v->True
+    (3): N(vA+uB) = N*w*(u*b-v*a) = 9 >= 6 = w(u+v) -> True
+    (1) |N*A-w| < u : ell in [1]
+    (2) |N*B-w| < v : ell in [2]
+    common ell for (1)&(2)&(3): [] -> NONE
+      ell=-3: A= -3, |3*A-3|=12 < 1 (NO); B=  6, |3*B-3|=15 < 1 (NO)
+      ell=-2: A= -2, |3*A-3|= 9 < 1 (NO); B=  5, |3*B-3|=12 < 1 (NO)
+      ell=-1: A= -1, |3*A-3|= 6 < 1 (NO); B=  4, |3*B-3|= 9 < 1 (NO)
+      ell= 0: A=  0, |3*A-3|= 3 < 1 (NO); B=  3, |3*B-3|= 6 < 1 (NO)
+      ell= 1: A=  1, |3*A-3|= 0 < 1 (OK); B=  2, |3*B-3|= 3 < 1 (NO)
+      ell= 2: A=  2, |3*A-3|= 3 < 1 (NO); B=  1, |3*B-3|= 0 < 1 (OK)
+      ell= 3: A=  3, |3*A-3|= 6 < 1 (NO); B=  0, |3*B-3|= 3 < 1 (NO)
+      ell= 4: A=  4, |3*A-3|= 9 < 1 (NO); B= -1, |3*B-3|= 6 < 1 (NO)
+      ell= 5: A=  5, |3*A-3|=12 < 1 (NO); B= -2, |3*B-3|= 9 < 1 (NO)
+      ell= 6: A=  6, |3*A-3|=15 < 1 (NO); B= -3, |3*B-3|=12 < 1 (NO)
+  [minimality scan N=3, open, COMMON §1, sum(V) <= 7]
+    V=[1, 6] sum=7: out-degrees=[1, 1], #components w/o common ell=3 -> TARGET
+--- smallest COMMON §1 [OPEN (<)]: N=3, V=[1, 6], sum=7, gcd=1 ---
+  COMMON §1: gcd=1 -> True; B>(N-1)minV (6>2) -> True; every 1..3 divides some row -> True; §1 all -> True
+    1->6: g=1, ceil(1/3)=1, 3*1*1=3 < 7 -> EDGE   (old (N-1) formula: EDGE)
+    6->1: g=1, ceil(6/3)=2, 3*1*2=6 < 7 -> EDGE   (old (N-1) formula: no)
+  adjacency (corrected): {1: [6], 6: [1]}; min out-degree = 1
+  2-cycles containing B=max(V)=6: [(1, 6)]
+  w=1, V\{w}=[6], component [7/18, 4/9]: u=6,a=2 (L=(3*2+1)/(3*6)), v=6,b=3 (R=(3*3-1)/(3*6))
+    1/2-safe point for V\{w} in [L,R]: t=5/12; endpoints are out-neighbours: u->True, v->True
+    (3): N(vA+uB) = N*w*(u*b-v*a) = 18 >= 12 = w(u+v) -> True
+    (1) |N*A-w| < u : ell in []
+    (2) |N*B-w| < v : ell in []
+    common ell for (1)&(2)&(3): [] -> NONE
+      ell=-1: A= -8, |3*A-1|=25 < 6 (NO); B=  9, |3*B-1|=26 < 6 (NO)
+      ell= 0: A= -2, |3*A-1|= 7 < 6 (NO); B=  3, |3*B-1|= 8 < 6 (NO)
+      ell= 1: A=  4, |3*A-1|=11 < 6 (NO); B= -3, |3*B-1|=10 < 6 (NO)
+      ell= 2: A= 10, |3*A-1|=29 < 6 (NO); B= -9, |3*B-1|=28 < 6 (NO)
+  w=1, V\{w}=[6], component [5/9, 11/18]: u=6,a=3 (L=(3*3+1)/(3*6)), v=6,b=4 (R=(3*4-1)/(3*6))
+    1/2-safe point for V\{w} in [L,R]: t=7/12; endpoints are out-neighbours: u->True, v->True
+    (3): N(vA+uB) = N*w*(u*b-v*a) = 18 >= 12 = w(u+v) -> True
+    (1) |N*A-w| < u : ell in []
+    (2) |N*B-w| < v : ell in []
+    common ell for (1)&(2)&(3): [] -> NONE
+      ell=-1: A= -9, |3*A-1|=28 < 6 (NO); B= 10, |3*B-1|=29 < 6 (NO)
+      ell= 0: A= -3, |3*A-1|=10 < 6 (NO); B=  4, |3*B-1|=11 < 6 (NO)
+      ell= 1: A=  3, |3*A-1|= 8 < 6 (NO); B= -2, |3*B-1|= 7 < 6 (NO)
+      ell= 2: A=  9, |3*A-1|=26 < 6 (NO); B= -8, |3*B-1|=25 < 6 (NO)
+  w=6, V\{w}=[1], component [1/3, 2/3]: u=1,a=0 (L=(3*0+1)/(3*1)), v=1,b=1 (R=(3*1-1)/(3*1))
+    1/2-safe point for V\{w} in [L,R]: t=1/2; endpoints are out-neighbours: u->True, v->True
+    (3): N(vA+uB) = N*w*(u*b-v*a) = 18 >= 12 = w(u+v) -> True
+    (1) |N*A-w| < u : ell in [2]
+    (2) |N*B-w| < v : ell in [4]
+    common ell for (1)&(2)&(3): [] -> NONE
+      ell=-4: A= -4, |3*A-6|=18 < 1 (NO); B= 10, |3*B-6|=24 < 1 (NO)
+      ell=-3: A= -3, |3*A-6|=15 < 1 (NO); B=  9, |3*B-6|=21 < 1 (NO)
+      ell=-2: A= -2, |3*A-6|=12 < 1 (NO); B=  8, |3*B-6|=18 < 1 (NO)
+      ell=-1: A= -1, |3*A-6|= 9 < 1 (NO); B=  7, |3*B-6|=15 < 1 (NO)
+      ell= 0: A=  0, |3*A-6|= 6 < 1 (NO); B=  6, |3*B-6|=12 < 1 (NO)
+      ell= 1: A=  1, |3*A-6|= 3 < 1 (NO); B=  5, |3*B-6|= 9 < 1 (NO)
+      ell= 2: A=  2, |3*A-6|= 0 < 1 (OK); B=  4, |3*B-6|= 6 < 1 (NO)
+      ell= 3: A=  3, |3*A-6|= 3 < 1 (NO); B=  3, |3*B-6|= 3 < 1 (NO)
+      ell= 4: A=  4, |3*A-6|= 6 < 1 (NO); B=  2, |3*B-6|= 0 < 1 (OK)
+      ell= 5: A=  5, |3*A-6|= 9 < 1 (NO); B=  1, |3*B-6|= 3 < 1 (NO)
+      ell= 6: A=  6, |3*A-6|=12 < 1 (NO); B=  0, |3*B-6|= 6 < 1 (NO)
+      ell= 7: A=  7, |3*A-6|=15 < 1 (NO); B= -1, |3*B-6|= 9 < 1 (NO)
+      ell= 8: A=  8, |3*A-6|=18 < 1 (NO); B= -2, |3*B-6|=12 < 1 (NO)
+      ell= 9: A=  9, |3*A-6|=21 < 1 (NO); B= -3, |3*B-6|=15 < 1 (NO)
+      ell=10: A= 10, |3*A-6|=24 < 1 (NO); B= -4, |3*B-6|=18 < 1 (NO)
+  [minimality scan N=3, closed, unrestricted, sum(V) <= 4]
+    V=[1, 2] sum=3: out-degrees=[1, 1], #components w/o common ell=0 -> no
+    V=[1, 3] sum=4: out-degrees=[1, 1], #components w/o common ell=2 -> TARGET
+--- smallest unrestricted [CLOSED (<=)]: N=3, V=[1, 3], sum=4, gcd=1 ---
+  COMMON §1: gcd=1 -> True; B>(N-1)minV (3>2) -> True; every 1..3 divides some row -> False; §1 all -> False
+    1->3: g=1, ceil(1/3)=1, 3*1*1=3 <= 4 -> EDGE   (old (N-1) formula: EDGE)
+    3->1: g=1, ceil(3/3)=1, 3*1*1=3 <= 4 -> EDGE   (old (N-1) formula: no)
+  adjacency (corrected): {1: [3], 3: [1]}; min out-degree = 1
+  2-cycles containing B=max(V)=3: [(1, 3)]
+  w=1, V\{w}=[3], component [4/9, 5/9]: u=3,a=1 (L=(3*1+1)/(3*3)), v=3,b=2 (R=(3*2-1)/(3*3))
+    1/2-safe point for V\{w} in [L,R]: t=1/2; endpoints are out-neighbours: u->True, v->True
+    (3): N(vA+uB) = N*w*(u*b-v*a) = 9 >= 6 = w(u+v) -> True
+    (1) |N*A-w| <= u : ell in []
+    (2) |N*B-w| <= v : ell in []
+    common ell for (1)&(2)&(3): [] -> NONE
+      ell=-1: A= -4, |3*A-1|=13 <= 3 (NO); B=  5, |3*B-1|=14 <= 3 (NO)
+      ell= 0: A= -1, |3*A-1|= 4 <= 3 (NO); B=  2, |3*B-1|= 5 <= 3 (NO)
+      ell= 1: A=  2, |3*A-1|= 5 <= 3 (NO); B= -1, |3*B-1|= 4 <= 3 (NO)
+      ell= 2: A=  5, |3*A-1|=14 <= 3 (NO); B= -4, |3*B-1|=13 <= 3 (NO)
+  w=3, V\{w}=[1], component [1/3, 2/3]: u=1,a=0 (L=(3*0+1)/(3*1)), v=1,b=1 (R=(3*1-1)/(3*1))
+    1/2-safe point for V\{w} in [L,R]: t=1/2; endpoints are out-neighbours: u->True, v->True
+    (3): N(vA+uB) = N*w*(u*b-v*a) = 9 >= 6 = w(u+v) -> True
+    (1) |N*A-w| <= u : ell in [1]
+    (2) |N*B-w| <= v : ell in [2]
+    common ell for (1)&(2)&(3): [] -> NONE
+      ell=-3: A= -3, |3*A-3|=12 <= 1 (NO); B=  6, |3*B-3|=15 <= 1 (NO)
+      ell=-2: A= -2, |3*A-3|= 9 <= 1 (NO); B=  5, |3*B-3|=12 <= 1 (NO)
+      ell=-1: A= -1, |3*A-3|= 6 <= 1 (NO); B=  4, |3*B-3|= 9 <= 1 (NO)
+      ell= 0: A=  0, |3*A-3|= 3 <= 1 (NO); B=  3, |3*B-3|= 6 <= 1 (NO)
+      ell= 1: A=  1, |3*A-3|= 0 <= 1 (OK); B=  2, |3*B-3|= 3 <= 1 (NO)
+      ell= 2: A=  2, |3*A-3|= 3 <= 1 (NO); B=  1, |3*B-3|= 0 <= 1 (OK)
+      ell= 3: A=  3, |3*A-3|= 6 <= 1 (NO); B=  0, |3*B-3|= 3 <= 1 (NO)
+      ell= 4: A=  4, |3*A-3|= 9 <= 1 (NO); B= -1, |3*B-3|= 6 <= 1 (NO)
+      ell= 5: A=  5, |3*A-3|=12 <= 1 (NO); B= -2, |3*B-3|= 9 <= 1 (NO)
+      ell= 6: A=  6, |3*A-3|=15 <= 1 (NO); B= -3, |3*B-3|=12 <= 1 (NO)
+  [minimality scan N=3, closed, COMMON §1, sum(V) <= 7]
+    V=[1, 6] sum=7: out-degrees=[1, 1], #components w/o common ell=3 -> TARGET
+--- smallest COMMON §1 [CLOSED (<=)]: N=3, V=[1, 6], sum=7, gcd=1 ---
+  COMMON §1: gcd=1 -> True; B>(N-1)minV (6>2) -> True; every 1..3 divides some row -> True; §1 all -> True
+    1->6: g=1, ceil(1/3)=1, 3*1*1=3 <= 7 -> EDGE   (old (N-1) formula: EDGE)
+    6->1: g=1, ceil(6/3)=2, 3*1*2=6 <= 7 -> EDGE   (old (N-1) formula: no)
+  adjacency (corrected): {1: [6], 6: [1]}; min out-degree = 1
+  2-cycles containing B=max(V)=6: [(1, 6)]
+  w=1, V\{w}=[6], component [7/18, 4/9]: u=6,a=2 (L=(3*2+1)/(3*6)), v=6,b=3 (R=(3*3-1)/(3*6))
+    1/2-safe point for V\{w} in [L,R]: t=5/12; endpoints are out-neighbours: u->True, v->True
+    (3): N(vA+uB) = N*w*(u*b-v*a) = 18 >= 12 = w(u+v) -> True
+    (1) |N*A-w| <= u : ell in []
+    (2) |N*B-w| <= v : ell in []
+    common ell for (1)&(2)&(3): [] -> NONE
+      ell=-1: A= -8, |3*A-1|=25 <= 6 (NO); B=  9, |3*B-1|=26 <= 6 (NO)
+      ell= 0: A= -2, |3*A-1|= 7 <= 6 (NO); B=  3, |3*B-1|= 8 <= 6 (NO)
+      ell= 1: A=  4, |3*A-1|=11 <= 6 (NO); B= -3, |3*B-1|=10 <= 6 (NO)
+      ell= 2: A= 10, |3*A-1|=29 <= 6 (NO); B= -9, |3*B-1|=28 <= 6 (NO)
+  w=1, V\{w}=[6], component [5/9, 11/18]: u=6,a=3 (L=(3*3+1)/(3*6)), v=6,b=4 (R=(3*4-1)/(3*6))
+    1/2-safe point for V\{w} in [L,R]: t=7/12; endpoints are out-neighbours: u->True, v->True
+    (3): N(vA+uB) = N*w*(u*b-v*a) = 18 >= 12 = w(u+v) -> True
+    (1) |N*A-w| <= u : ell in []
+    (2) |N*B-w| <= v : ell in []
+    common ell for (1)&(2)&(3): [] -> NONE
+      ell=-1: A= -9, |3*A-1|=28 <= 6 (NO); B= 10, |3*B-1|=29 <= 6 (NO)
+      ell= 0: A= -3, |3*A-1|=10 <= 6 (NO); B=  4, |3*B-1|=11 <= 6 (NO)
+      ell= 1: A=  3, |3*A-1|= 8 <= 6 (NO); B= -2, |3*B-1|= 7 <= 6 (NO)
+      ell= 2: A=  9, |3*A-1|=26 <= 6 (NO); B= -8, |3*B-1|=25 <= 6 (NO)
+  w=6, V\{w}=[1], component [1/3, 2/3]: u=1,a=0 (L=(3*0+1)/(3*1)), v=1,b=1 (R=(3*1-1)/(3*1))
+    1/2-safe point for V\{w} in [L,R]: t=1/2; endpoints are out-neighbours: u->True, v->True
+    (3): N(vA+uB) = N*w*(u*b-v*a) = 18 >= 12 = w(u+v) -> True
+    (1) |N*A-w| <= u : ell in [2]
+    (2) |N*B-w| <= v : ell in [4]
+    common ell for (1)&(2)&(3): [] -> NONE
+      ell=-4: A= -4, |3*A-6|=18 <= 1 (NO); B= 10, |3*B-6|=24 <= 1 (NO)
+      ell=-3: A= -3, |3*A-6|=15 <= 1 (NO); B=  9, |3*B-6|=21 <= 1 (NO)
+      ell=-2: A= -2, |3*A-6|=12 <= 1 (NO); B=  8, |3*B-6|=18 <= 1 (NO)
+      ell=-1: A= -1, |3*A-6|= 9 <= 1 (NO); B=  7, |3*B-6|=15 <= 1 (NO)
+      ell= 0: A=  0, |3*A-6|= 6 <= 1 (NO); B=  6, |3*B-6|=12 <= 1 (NO)
+      ell= 1: A=  1, |3*A-6|= 3 <= 1 (NO); B=  5, |3*B-6|= 9 <= 1 (NO)
+      ell= 2: A=  2, |3*A-6|= 0 <= 1 (OK); B=  4, |3*B-6|= 6 <= 1 (NO)
+      ell= 3: A=  3, |3*A-6|= 3 <= 1 (NO); B=  3, |3*B-6|= 3 <= 1 (NO)
+      ell= 4: A=  4, |3*A-6|= 6 <= 1 (NO); B=  2, |3*B-6|= 0 <= 1 (OK)
+      ell= 5: A=  5, |3*A-6|= 9 <= 1 (NO); B=  1, |3*B-6|= 3 <= 1 (NO)
+      ell= 6: A=  6, |3*A-6|=12 <= 1 (NO); B=  0, |3*B-6|= 6 <= 1 (NO)
+      ell= 7: A=  7, |3*A-6|=15 <= 1 (NO); B= -1, |3*B-6|= 9 <= 1 (NO)
+      ell= 8: A=  8, |3*A-6|=18 <= 1 (NO); B= -2, |3*B-6|=12 <= 1 (NO)
+      ell= 9: A=  9, |3*A-6|=21 <= 1 (NO); B= -3, |3*B-6|=15 <= 1 (NO)
+      ell=10: A= 10, |3*A-6|=24 <= 1 (NO); B= -4, |3*B-6|=18 <= 1 (NO)
+
+=== 3. Forced 2-cycle under the corrected corollary ===
+  open (<): 3<=N<=8, V subset [1,25]: downward edges w->u (u<w) checked = 8199016, reverse u->w missing = 0; graphs with min out-degree>=1 = 721214, of which without a 2-cycle through B = 0
+  closed (<=): 3<=N<=8, V subset [1,25]: downward edges w->u (u<w) checked = 9067643, reverse u->w missing = 0; graphs with min out-degree>=1 = 724365, of which without a 2-cycle through B = 0
+  v1 example N=3, V=[3, 4], corrected open adjacency: {3: [4], 4: [3]}
+  v1 example N=3, V=[3, 4], corrected closed adjacency: {3: [4], 4: [3]}
+  v1 example N=4, V=[1, 4, 6], corrected open adjacency: {1: [4, 6], 4: [1, 6], 6: [4]}
+  v1 example N=4, V=[1, 4, 6], corrected closed adjacency: {1: [4, 6], 4: [1, 6], 6: [4]}
+  illustration N=3, w=3>u=1, g=1: ceil(w/(Ng))=1, ceil(u/(Ng))=1; down 3 vs 4; up 3 vs 4
+  illustration N=4, w=6>u=4, g=2: ceil(w/(Ng))=1, ceil(u/(Ng))=1; down 8 vs 10; up 8 vs 10
+
+ALL EXACT INTEGER/RATIONAL ASSERTIONS PASSED.

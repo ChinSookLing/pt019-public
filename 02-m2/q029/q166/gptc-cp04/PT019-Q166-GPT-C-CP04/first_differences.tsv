@@ -1,0 +1,5 @@
+reference	new	domain	old_value	new_value	interpretation
+CP03 report sec3.3; first_differences.tsv	Q076-A02 L127-128, Q084-A00 sec1	normalized U / L142 lift	definition source missing	lambda=b-1; L<=ell+7	Q076 supplement verified; close missing-definition item. Signed aggregate only; local independent recurrences retained.
+CP02 finite_polynomials.tsv; CL6_dim1_3	CP04 branch_polynomials.tsv; finite CL6_dim1_3	w raw, finite b<=8	42*w^3+1492*w^2+20947*w+233294	74*w^3+2548*w^2+33413*w+259095	Different cost normalization: CP03 wider F slot and signed G vs submitted Q160 Phi; conservative raw normalization. Both retained; no claim of contradiction.
+CP02 exit_counts.tsv	CP04 count_crosscheck.tsv	8 geometric exits incl plane prefixes, 11 units each	88 entries	88 matches	same count units; plane_time excluded at handoff; LLL rank1 return included
+Q160 sec5.3	CP04 branch_polynomials.tsv	A49 nonplane per endpoint	OPEN (not included in P6)	7 candidate endpoint arithmetic costs	not a final P6; CP05 must perform scope substitution and multiplicity

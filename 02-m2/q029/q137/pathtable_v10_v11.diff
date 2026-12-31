@@ -1,0 +1,75 @@
+--- q132/PT019-M2-PATHTABLE-v1.0.md
++++ q137/PT019-M2-PATHTABLE-v1.1.md
+@@ -1,6 +1,7 @@
+-# PT019-M2-PATHTABLE v1.0 · M2 无扫描全链路径表（CL6／CL7）＋ plane7 v3 族级提速与 chain 46 补跑（7.12）
+-
+-2026-12-09（+08）｜A03 Hesper（代主席）→ A00｜随卡 `PT019-Q132-A03.md`
++# PT019-M2-PATHTABLE v1.1 · M2 无扫描全链路径表（CL6／CL7）＋ CL6 R12 固定单删（6.2）
++
++2026-12-09（+08）｜A03 Hesper（代主席）→ A00｜随卡 `PT019-Q137-A03.md`
++v1.1 说明：上一版 = `q132/PT019-M2-PATHTABLE-v1.0.md`（v1.0，SHA-256 ec1c12bc…6d77）。本版只改 6.2 行（CL6 R12 四删改固定单删，chain6_v7）、7.12 行末加 Q134-A00 注、§0 计数条、§2 入口句、§5 第 5 项与 §6；其余各行与 v1.0 逐字相同（生成器 `q137/mk_v11.py`，diff `q137/pathtable_v10_v11.diff`）。依据：Q134-A00 §(a)(b)(d)(e)1；Q116-A00 §2（R12 按规范顺序固定单删）；Q051-A00 §1（K1、R12(6) PROOF）。只在沙盒运行，关网；未动 K11、未动办公室 PC；冻结件只读未改。以下 v1.0 原说明保留。
+ v1.0 说明：上一版 = `q130/PT019-M2-PATHTABLE-v0.9.md`（v0.9，SHA-256 dc0f7e4e…49b4）。本版只改 7.12 行（plane7 v3 接入、chain 46 补跑、族级候选界）、7.2／7.3 两行的 R7 注、§0 计数条、§5 第 1 项与 §6 注；行状态不变，其余各行与 v0.9 逐字相同（生成器 `q132/mk_v10.py`，diff `q132/pathtable_v09_v10.diff`）。依据：Q129-A02（Opus plane7 v3：只改 `polygons()`，引理 W／I，族级候选恰 Σ N_i；待 A00 审）；Q123-A00 §1（R7-EX／R7-COST 限域 PROOF）；Q128-A00 §1（chain 46 待提速后补跑）。只在沙盒运行，关网；未动 K11、未动办公室 PC；冻结件只读未改。以下 v0.9 原说明保留。
+ v0.9 说明：上一版 = `q126/PT019-M2-PATHTABLE-v0.8.md`（v0.8，SHA-256 54483c33…1755）。本版只改 N=7 的 7.0c、7.1、7.2、7.3 四行、§3 的分派段、N=7 计数行、§0 前两条、§5 第 5 项与 §6；其余各行与 v0.8 逐字相同（生成器 `q130/mk_v09.py`，diff `q130/pathtable_v08_v09.diff`）。依据：Q128-A00 §5（先补 dispatch7 从 u 起的 dim 0／4／5 分派与各入口域检，再落实 R12 固定单删与 K1 断言）；Q116-A00 §2（规范顺序固定单删）；Q046-A00 §1–2（K1、R12 PROOF）；Q048-A00 §3（d=0 由 E0 排除；d=1–3 G(7)-r＋CL7；d=4 Q042；d=5 K1＋R12）。只在沙盒运行，关网；未动 K11、未动办公室 PC；冻结件只读未改。以下 v0.8 原说明保留。
+ 依据：Q116-A00 第 4 项（C45 → A49 → ZR／kernel；先查清实际可达，再逐项签界）。上一版 = `q122/PT019-M2-PATHTABLE-v0.6.md`（v0.6）。
+@@ -9,7 +10,8 @@
+ ## 0 · 结论
+ 
+ - 共 **41 行**（N=6 13 行、N=7 22 行、共用 6 行），行数不变。
+-- **v1.0 按行状态：PROOF 9、TEST 23、OPEN 6、GAP 3、COUNTEREXAMPLE 0**（与 v0.9 相同；7.12 仍 TEST：plane7 v3 接入 cl7chain_v4，chain 45 输出逐字节同 Q126，chain 46×8 补跑完成（Q126 超时的 16 次 R7 读出全部闭验收），Q111 链的 35 个 rank-2 table 输入全部回归；v3 族级候选界 TEST，待 A00 审 Q129 引理 W／I）。
++- **v1.1 按行状态：PROOF 9、TEST 24、OPEN 5、GAP 3、COUNTEREXAMPLE 0**（v1.0：9／23／6／3；6.2 OPEN → TEST：chain6_v7 以规范序固定单删（删末行 drop = 3）取代四删环，Q109 七条命令重跑，非 dim 4 行逐字节同、dim 4 的 36 行按规则改写且 (路线, a, D) 同 v6 末删、全部闭验收；删位口径与 dim 4 的 LR2-SQ 出口见证待 A00，后者另记 GAP，不并入行状态）。
++- v1.0 原结论：**v1.0 按行状态：PROOF 9、TEST 23、OPEN 6、GAP 3、COUNTEREXAMPLE 0**（与 v0.9 相同；7.12 仍 TEST：plane7 v3 接入 cl7chain_v4，chain 45 输出逐字节同 Q126，chain 46×8 补跑完成（Q126 超时的 16 次 R7 读出全部闭验收），Q111 链的 35 个 rank-2 table 输入全部回归；v3 族级候选界 TEST，待 A00 审 Q129 引理 W／I）。
+ - v0.9 原结论：**v0.9 按行状态：PROOF 9、TEST 23、OPEN 6、GAP 3、COUNTEREXAMPLE 0**（v0.8：9／20／9／3；7.1、7.2、7.3 OPEN → TEST，均待 A00 验收；7.0c 的分派缺件已补（TEST），但多行 int_kernel 位长 K3 仍 OPEN，行仍 **OPEN**；dim 4／5 自然覆盖 0，按 Q128-A00 §2 L146 先例另记 GAP，不并入行状态）。
+ - v0.8 原结论：**v0.8 按行状态：PROOF 9、TEST 20、OPEN 9、GAP 3、COUNTEREXAMPLE 0**（v0.7：9／18／10／4；7.12 OPEN → TEST、7.13 GAP → TEST，均待 A00 接入验收；7.13d 仍 OPEN，c10 运行路径阻塞标为「待验收后解除」）。
+ - v0.7 原结论（以下保留原文）：按行状态（取该行最弱一项）：**PROOF 9、TEST 18、OPEN 10、GAP 4、COUNTEREXAMPLE 0**（v0.6：9／11／17／4；OPEN → TEST 7 行：6.4、6.5、6.6、6.7、7.7、7.8、7.9）。6.0c、7.0c 仍 OPEN（多行 int_kernel 位长增长；7.0c 另缺 `dispatch7`）。
+@@ -24,7 +26,7 @@
+ 
+ ## 2 · N=6（CL6）路径表
+ 
+-入口：u → `m2_first.entry` → `d_all_fail` → `lifts` → `chain6_v6.handle` L507 → 按 dim L 分派。
++入口：u → `m2_first.entry` → `d_all_fail` → `lifts` → `chain6_v6.handle` L507 → 按 dim L 分派。v1.1：dim L = 4 改由 `chain6_v7.handle` L517（q137，2a784d77…）处理，其余分支 v7 与 v6 逐行相同（只差行号平移，见 `q137/chain6_v7.diff`）；本表其余 CL6 行号仍指 v6。
+ 
+ | ID | 分支（条件） | 入口 file:function:line | 枚举／循环对象 | 界的类型 | 状态（出处） | 剩余义务 |
+ |---|---|---|---|---|---|---|
+@@ -32,7 +34,7 @@
+ | 6.0b | (d) 全失败 | `m2_first.d_all_fail` L72／`mu` L59 | **登记**：域 = 10 对 × Box(4)⁴（`BOXK` L56，`itertools.product`）；计数 = 10 × 6,561 = 65,610 次 4 项内积，命中项再乘 ≤4 个 Fraction 系数；覆盖依据 = 对盒穷举求和，就是 B1-7 v1.1 §4.2 的 μ_ij 定义本身，与 r₆^k 比较用精确 Fraction | 冻结常数盒 | 定义 PROOF（Q051-A00 §1）；登记 **TEST** | 同上 |
+ | 6.0c | 提升 L(u)、基、饱和核 | `m2_first.lifts` L102、`basis_rows` L118、`int_kernel` L127（多行调用：`chain6_v6` L524 `int_kernel(Bl, n)`、L518 三行） | **登记**：提升域 = 4 对 (i,5) × (Box(4)⁴∖0)（`BOXH` L99）；计数 = 4 × 6,560 = 26,240 次同余检；`basis_rows` 对去重后 ≤ 26,240 个向量各做一次 ≤5 行精确秩；覆盖依据 = 对盒穷举（L1 定义）。**int_kernel L135 逐行界（TEST，§4.5 K1）**：第 r 行的 while 轮数 T_r ≤ max(1, 2·bitlen(m₁⁽ʳ⁾))，m₁⁽ʳ⁾ = 进入该行时（已被前面各行的列变换改写）的最小非零 \|A[r][c]\| | 盒冻结常数；第 1 行显式；第 r ≥ 2 行依赖改写后的行元位长 | 盒登记 TEST；逐行迭代界 TEST；**多行改写后的位长增长 OPEN**（§4.5 K3），故行仍 **OPEN** | 给多行 int_kernel 中间元（A·U）位长的显式界 |
+ | 6.1 | dim L = 0 | `handle` L509（断言排除） | 无 | — | PROOF（Q051-A00 §1，E0(6)） | — |
+-| 6.2 | dim L = 4：K1／R12 | `handle` L510–522；K1 断言 L513；现行实现 L516 跑四种删法 | 裁定后：**单删一次** | 冻结常数 | 数学 PROOF（Q051-A00 §1）；删法规则已裁定（Q116-A00 §2：规范顺序固定单删）；本版取「`basis_rows` 规范序（L118 排序键）删末行」，即 drop = 3，与 CL7 `threefcl7.reduce12` 缺省（删末行）同一口径；实现仍跑四删 **OPEN** | 链改为单删 drop=3 并回归 |
++| 6.2 | dim L = 4：K1／R12 | `chain6_v7.handle` L517–538（q137，2a784d77…）；K1 断言 L523；单删 L525 `three = Bl[:R12DROP]`，`R12DROP = 3`（L150）；v6 的 L516 `for drop in range(4)` 已删 | **单删一次**：规范序 = 冻结 `m2_first.basis_rows` L118–124（排序键 (max\|h\|, h) 的贪心独立前缀）；被删项 = 末行 Bl[3]（键严格最大，自然 36/36）；辅助族 = 余三行的饱和整数核，秩 2 | 冻结常数 | 数学 PROOF（Q051-A00 §1）；删法已裁定（Q116-A00 §2：规范顺序固定单删）；**实现 TEST**（Q137：静态——v7 中 R12 无循环、`drop` 变量退役，L525 断言余三行秩 3、L527 断言 A 秩 2 且 Ax = u；动态——Q109 七条命令同 argv 重跑，非 dim 4 输出逐字节同 v6，dim 4 自然 36 次（chain6／6b／6s 各 12）每次恰 1 次 R12、删位 3、辅助秩 2，(路线, a, D) 36/36 同 v6 末删且与 v6 四删各自见证相同，闭验收 36/36、等号 0；定向种子 137 另见卡）；删位口径：「删末行」= 规范序降序首条，若按升序首条（drop 0）则辅助族 36/36 不同（见证仍同），**待 A00 确认**；dim 4 自然与定向出口全部为 A49 table，**LR2-SQ 出口见证 0（GAP）** | A00 验收单删实现与删位口径；dim 4 LR2-SQ 出口见证（GAP） |
+ | 6.3 | UMN-r 法向 τ | `umn_r` L236，τ 循环 L256 | τ ≤ 11 | 冻结常数式 | **PROOF**（Q051-A00 §1，引理 W） | — |
+ | 6.4 | 中心 F5 → F5-INT | `f5_time` L187 → … → `f5int.F5int` L82（`v5` L14／while L16；调用点 F3 L40、U3 L53） | α 步 ≤5；`v5` 轮数 = v₅(x) | α PROOF；v5 显式 | α PROOF（Q075-A00 §1）；适配 TEST；**v5 TEST**（§4.5 V1：x ≥ 1，轮数 = v₅(x) ≤ log₅ x；每次 F5int ≤ 1 次 v5；自然 2,182 次 F5int、858 次 v5，定向 2,158／2,813，0 违例） | — |
+ | 6.5 | 秩 4 ZR（dim L=1） | `relation_basis` L284 → 冻结 `zrd4.relation_basis` L72（`int_kernel([x])` L74、`lll` L77）；`zr_readout` L309（陪集循环 L316） | **陪集恰 2^(r−1) = 8**；每陪集候选 ≤ r²+1 = 17；单行核 ≤ 2·bitlen(min\|x_c\|) 轮；LLL 交换 ≤ log_{4/3} Φ₀ | 冻结常数（陪集、候选）；单行核与 LLL 对位长线性 | PROOF（Q054-A00 §1）；回归 TEST；**陪集数 TEST**（§4.5 Z1）；单行核 TEST（K1）；LLL 交换核对 0 违例 | Fraction 位成本另签（同 A4） |
+@@ -66,7 +68,7 @@
+ | 7.9 | 秩 3 ZR | `zrd4.lagrange` L61（L64） | 陪集恰 4；**Lagrange T ≤ 2·log₃ S₀ + 2** | 对位长线性 | PROOF（Q062-A00 §1）；**Lagrange 界 TEST**（LG1）；陪集数 TEST（Z1） | 同 6.6 |
+ | 7.10 | ZR 失败 → C3 | `fail_bound` L80；C3 L101–111（L106 `M.int_kernel([b1], r)` 单行） | 降秩 ≤3 | 冻结常数；单行核对位长线性 | 界 PROOF（Q062-A00 §1）；实现 **TEST**（Q111）；单行核界 TEST（K1） | — |
+ | 7.11 | 秩 2，‖x‖₁ > 21L | `certify` L35–36 → `lr2sq` L27 | 闭式 | egcd 位长 | **PROOF**（Q042-A00 §3；Q062-A00 §1） | — |
+-| 7.12 | 秩 2 阈下：R7 平面读出（替换配对分子枚举） | `cl7chain_v4/d4cl7.witness(u, A, x)` → `plane7.r7_read`（**v3**，Q129-A02，6f9d792d…；只改 `polygons()`）→ `family_prep`（族级，按 A 缓存）＋ `read_prepared`（每 x，未改）；调用点 `threefcl7.certify`（`d4.witness(u, A, x)`）；旧扫描仅存为 `witness_scan_reference`（不被调用） | 族级（v3）：逐层只试标签窗口 [⌈f_min−1+τ⌉, ⌊f_max−τ⌋]（引理 W），恒等裁剪跳过（引理 I）；**候选恰 Σ_{i=1}^{6} N_i ≤ 12S²＋24S＋24、裁剪 ≤ 24S²＋48S＋48**（v2：T ≤ (2S³＋6S²＋12S)/3 个候选、≤ 2T 次裁剪）；N₆ ≤ 2S²＋4S＋4；每 x：比较 ≤ 31N₆＋33 | 族级按 S 显式界（v3 对 S 二次）；固定 A 预处理后每 x 位成本对 x 位长多项式 | **R7-EX PROOF、R7-COST PROOF**（限域：N=7 秩二、阈值 1/7、固定秩二 A、六行非零、本原 x，Q123-A00 §1）；冻结域必返回依 TF-7／C45 安全存在性（Q075-A00）；v3 ≡ v2 逐值相等与 v3 族级界：Opus 证明（Q129-A02 §2–3），**待 A00 审，记 TEST**；接入回归 **TEST**（Q126：自然 1,871 次 R7 读出 = edge 1,852＋chain 45×8 的 19，None 0、域外 0、7·min ≥ D 1,871/1,871、比较数全部 ≤ 31N₆＋33（最大比 0.034）。Q132（cl7chain_v4 = Q130 cl7chain_v3＋plane7 v3）：chain 45×8 整套与 Q126 `chain45.out` **逐字节相同**、R7 (u, A, x, a, D) 19/19 同，dispatch7 从 u 重放 24/24 行逐字同，族级预处理 19 族 13.2 秒（Q126 v2 1,745 秒）；**chain 46×8 补跑完成**（rc 0，514 秒；族级 16 族 12.7 秒）：u／路线 24/24 同 Q111，16 条 table 行 (a, D) 与 Q111 不同、全部闭验收（7·min ≥ D，等号 8），其余行逐字同；dispatch7 重放 24/24 行闭验收；合计自然 R7 读出 1,887 次（edge 1,852＋chain 45 19＋chain 46 16），None 0、域外 0；Q111 链 35 个 rank-2 table 输入全部回归（chain 45 19＋chain 46 16）；v2／v3 族表逐值比较 27 族全同（另 8 族 v2 > 120 秒未比）。chain 46 的 OPEN 注解除）；接入验收待 A00，行记 **TEST** | A00 接入验收；A00 审 Q129 引理 W／I 与 v3 族级界；联合输入 (A,x) 位长多项式不在签署域 |
++| 7.12 | 秩 2 阈下：R7 平面读出（替换配对分子枚举） | `cl7chain_v4/d4cl7.witness(u, A, x)` → `plane7.r7_read`（**v3**，Q129-A02，6f9d792d…；只改 `polygons()`）→ `family_prep`（族级，按 A 缓存）＋ `read_prepared`（每 x，未改）；调用点 `threefcl7.certify`（`d4.witness(u, A, x)`）；旧扫描仅存为 `witness_scan_reference`（不被调用） | 族级（v3）：逐层只试标签窗口 [⌈f_min−1+τ⌉, ⌊f_max−τ⌋]（引理 W），恒等裁剪跳过（引理 I）；**候选恰 Σ_{i=1}^{6} N_i ≤ 12S²＋24S＋24、裁剪 ≤ 24S²＋48S＋48**（v2：T ≤ (2S³＋6S²＋12S)/3 个候选、≤ 2T 次裁剪）；N₆ ≤ 2S²＋4S＋4；每 x：比较 ≤ 31N₆＋33 | 族级按 S 显式界（v3 对 S 二次）；固定 A 预处理后每 x 位成本对 x 位长多项式 | **R7-EX PROOF、R7-COST PROOF**（限域：N=7 秩二、阈值 1/7、固定秩二 A、六行非零、本原 x，Q123-A00 §1）；冻结域必返回依 TF-7／C45 安全存在性（Q075-A00）；v3 ≡ v2 逐值相等与 v3 族级界：Opus 证明（Q129-A02 §2–3），**待 A00 审，记 TEST**；接入回归 **TEST**（Q126：自然 1,871 次 R7 读出 = edge 1,852＋chain 45×8 的 19，None 0、域外 0、7·min ≥ D 1,871/1,871、比较数全部 ≤ 31N₆＋33（最大比 0.034）。Q132（cl7chain_v4 = Q130 cl7chain_v3＋plane7 v3）：chain 45×8 整套与 Q126 `chain45.out` **逐字节相同**、R7 (u, A, x, a, D) 19/19 同，dispatch7 从 u 重放 24/24 行逐字同，族级预处理 19 族 13.2 秒（Q126 v2 1,745 秒）；**chain 46×8 补跑完成**（rc 0，514 秒；族级 16 族 12.7 秒）：u／路线 24/24 同 Q111，16 条 table 行 (a, D) 与 Q111 不同、全部闭验收（7·min ≥ D，等号 8），其余行逐字同；dispatch7 重放 24/24 行闭验收；合计自然 R7 读出 1,887 次（edge 1,852＋chain 45 19＋chain 46 16），None 0、域外 0；Q111 链 35 个 rank-2 table 输入全部回归（chain 45 19＋chain 46 16）；v2／v3 族表逐值比较 27 族全同（另 8 族 v2 > 120 秒未比）。chain 46 的 OPEN 注解除）；接入验收待 A00，行记 **TEST**；**Q134-A00 注**：引理 W／I 数学内容及候选／裁剪次数界 PROOF（Q134-A00 §(a)，限 N=7 秩二、闭安全条带族级预处理），v3 源码绑定、表表示与读出次序 TEST；chain 45／46×8 接受为 cl7chain_v4 的 TEST 基线（§(b)），chain 46 补跑义务撤下；8 族未比、seed 1301／1302 未重跑为具名覆盖缺口（§(c)） | A00 接入验收；A00 审 Q129 引理 W／I 与 v3 族级界；联合输入 (A,x) 位长多项式不在签署域 |
+ | 7.13 | C45 兜底调用点（已拆） | Q111 `d4cl7.witness` L25 → `c45_fallback` L95 → `c45_read` L379 → `t7.read` L73：**cl7chain_v2 中 L25 已删**；None → `R7NoClosedTime`、域外 → `R7DomainError`，硬失败并记录 | 见 7.13a–e | — | 拆点 **TEST**（Q126：静态——cl7chain_v2 与所载冻结模块中 `c45_fallback`／`c45_read` 无调用者，`CL.c45` 只在加载期断言；动态 sys.monitoring——chain 45×8、edge、stress、w6 四条完成命令中 `t7.read`、`c45_read`、`c45_fallback` 及全部 C45 代码对象读时调用 0（加载期 18 个代码对象））；数学依赖 Q075 存在性保留。A00 接入验收后本行及 7.13a–e 移出现行 M2 运行路径（Q123-A00 §3） | A00 接入验收 |
+ | 7.13a | 等距与网格锚点 | `t7.read` L80（等距）、L83–87（`certified_anchors` L37 → `grid_time` L27 → `phase_mask` L22） | **界 B1–B2（TEST）**：锚点元组 ≤1 个，L83 循环至多 1 轮（首轮即 return 或 raise）；`grid_time` 对 6 个速度各调 `phase_mask` 一次，每次 k = 1…⌊q/2⌋，q ∈ {343,1183,1274,2197,4459}，故 ≤ 6 × 2,229 = 13,374 次相位检；观测 L29 ≤ 7 次表头 | 冻结常数 | 迭代界 TEST；网格覆盖（锚点公式正确）待预印本审 **OPEN**（v0.3 c2/c3） | 预印本审定 |
+ | 7.13b | 化秩三（`to_rank3`） | `t7.read` L89 → `q41_layers.to_rank3` L24：`q4.complete_basis` L8（L11 while）、`q4.lll_pairs` L40（L43 while，δ=1）、`q4.gso` L32、`selector7.safe_center` L77、`selector.nearby_lattice_preimage` L99、`selector.extend_relations` L122、`rank3.solve` L39 | **界 B3–B7（TEST）**：L27 外循环 ≤4 轮；**c5 = 引理 C5-E：L11 迭代 ≤ 2·bitlen(v₁)**；L19–25 高斯–约当 6×12 定长；`nearby_lattice_preimage` ≤5 次取整＋4 角；`extend_relations` ≤3 次尺寸约化；`rank3.solve` ≤6 列消元。c6 = `lll_pairs` | c5 位长线性（TEST）；c6 位长显式（PROOF）；其余常数 | **TEST**（c6 PROOF，Q075-A00 §1）；`sub.col_hnf` L64、`rank3.relation_basis` L13、`rank3.lll` L31 **静态不可达**，移出本行（TEST，§3.2） | Fraction 位成本另签（§3.5） |
+@@ -206,19 +208,19 @@
+ 2. **C45**：L25 运行时兜底已在 cl7chain_v2 拆除，新调用图读时 C45 调用 0（TEST）；接入验收后 7.13 及子行移出现行路径，c10 不再阻塞运行路径。c10 层数与格线（7.13d）、7.13a／7.13c 覆盖、位成本作为 C45 自身缺口保留。
+ 3. **A49**：A3 三数已签 TEST（待 A00 验收；L146 无见证）；A4／A5 算术次数 TEST、位成本 OPEN；自然 rule 与长 plane-low 两个 GAP。下一步 ZR／kernel。
+ 4. **ZR／kernel**（本版）：Lagrange、陪集数、v5、单行核、C3 绑定已签 TEST（待 A00 验收）；多行 int_kernel 位长增长 OPEN（6.0c、7.0c）；Fraction 位成本未签。
+-5. **实现改动**：CL7 `dispatch7`（7.0c–7.3）与 R12(7) 单删＋K1 断言 Q130 已落实（TEST，待 A00 验收）；dim 4／5 自然覆盖 0 另记 GAP。仍待落实：CL6 单删（6.2：`chain6_v6` L516 仍跑四删，本件未改）；CL6 改调冻结 C3（6.7；v0.8 已给逐行等价＋回归）。v0.8 原文： **实现改动（已裁定、待落实）**：CL6 改调冻结 C3（6.7；本版已给逐行等价＋回归，A00 可改认此为绑定）；CL6／CL7 单删（6.2、7.3）；写 `dispatch7`（7.0c–7.3）。
++5. **实现改动**：CL7 `dispatch7`（7.0c–7.3）与 R12(7) 单删＋K1 断言 Q130 已落实（TEST，待 A00 验收）；dim 4／5 自然覆盖 0 另记 GAP。CL6 单删 Q137 已落实（6.2 TEST：`chain6_v7` 删末行，待 A00 验收删位口径）。v1.0 原文：仍待落实：CL6 单删（6.2：`chain6_v6` L516 仍跑四删，本件未改）；CL6 改调冻结 C3（6.7；v0.8 已给逐行等价＋回归）。v0.8 原文： **实现改动（已裁定、待落实）**：CL6 改调冻结 C3（6.7；本版已给逐行等价＋回归，A00 可改认此为绑定）；CL6／CL7 单删（6.2、7.3）；写 `dispatch7`（7.0c–7.3）。
+ 6. A00 验收冻结常数盒登记（6.0a–c、7.0a–b）。
+ 
+ ## 6 · 状态计数
+ 
+ | 段 | PROOF | TEST | OPEN | GAP | 合计 |
+ |---|---|---|---|---|---|
+-| N=6 | 4 | 7 | 2 | 0 | 13 |
++| N=6 | 4 | 8 | 1 | 0 | 13 |
+ | N=7 | 3 | 15 | 4 | 0 | 22 |
+ | 共用 | 2 | 1 | 0 | 3 | 6 |
+-| **合计** | **9** | **23** | **6** | **3** | **41** |
+-
+-对 v0.9（PROOF 9、TEST 23、OPEN 6、GAP 3）：行状态无变化；7.12 行内 chain 46 OPEN 注已解除（Q132 补跑完成），v3 族级界记 TEST 待 A00。v0.9 原注：对 v0.8（PROOF 9、TEST 20、OPEN 9、GAP 3）：OPEN → TEST 3 行（7.1、7.2、7.3），均待 A00 验收；7.0c 仍 OPEN（K3）。v0.8 原注：对 v0.7（PROOF 9、TEST 18、OPEN 10、GAP 4）：OPEN → TEST 1 行（7.12）、GAP → TEST 1 行（7.13），均待 A00 接入验收。v0.7 原注：对 v0.6（PROOF 9、TEST 11、OPEN 17、GAP 4）：OPEN → TEST 7 行（6.4、6.5、6.6、6.7、7.7、7.8、7.9）。6.0c、7.0c 仍 OPEN；A4、A5 仍按最弱项记 GAP。
++| **合计** | **9** | **24** | **5** | **3** | **41** |
++
++对 v1.0（PROOF 9、TEST 23、OPEN 6、GAP 3）：OPEN → TEST 1 行（6.2，待 A00 验收）；dim 4 LR2-SQ 出口见证另记 GAP，不并入行状态。v1.0 原注：对 v0.9（PROOF 9、TEST 23、OPEN 6、GAP 3）：行状态无变化；7.12 行内 chain 46 OPEN 注已解除（Q132 补跑完成），v3 族级界记 TEST 待 A00。v0.9 原注：对 v0.8（PROOF 9、TEST 20、OPEN 9、GAP 3）：OPEN → TEST 3 行（7.1、7.2、7.3），均待 A00 验收；7.0c 仍 OPEN（K3）。v0.8 原注：对 v0.7（PROOF 9、TEST 18、OPEN 10、GAP 4）：OPEN → TEST 1 行（7.12）、GAP → TEST 1 行（7.13），均待 A00 接入验收。v0.7 原注：对 v0.6（PROOF 9、TEST 11、OPEN 17、GAP 4）：OPEN → TEST 7 行（6.4、6.5、6.6、6.7、7.7、7.8、7.9）。6.0c、7.0c 仍 OPEN；A4、A5 仍按最弱项记 GAP。
+ 
+ 终端公式（TF）OPEN · 关网（WEB OFF）· 不上墙、不改台账
+ 

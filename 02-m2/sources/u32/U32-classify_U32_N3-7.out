@@ -1,0 +1,6 @@
+N=3 k=5 U=32 inputs=496 gcd1=323 FSR_handled=452 (strict_fail 0) short=44 short_oracle_hit=44 (first-hit d also strict 28) miss=0
+N=4 k=4 U=32 inputs=4960 gcd1=4267 FSR_handled=2644 (strict_fail 0) short=2316 short_oracle_hit=2316 (first-hit d also strict 2244) miss=0
+N=5 k=4 U=32 inputs=35960 gcd1=33919 FSR_handled=1250 (strict_fail 0) short=34710 short_oracle_hit=34710 (first-hit d also strict 33110) miss=0
+N=6 k=4 U=32 inputs=201376 gcd1=196751 FSR_handled=775 (strict_fail 0) short=200601 short_oracle_hit=200601 (first-hit d also strict 195957) miss=0
+N=7 k=4 U=32 inputs=906192 gcd1=897973 FSR_handled=1008 (strict_fail 0) short=905184 short_oracle_hit=905184 (first-hit d also strict 845395) miss=0
+TOTAL inputs=1148984 gcd1=1133233 FSR_handled=6129 strict_fail=0 short=1142855 short_hit=1142855 miss=0

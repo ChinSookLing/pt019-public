@@ -1,0 +1,14 @@
+single grids N=6..20 even, q<=101 coprime: 330 tables all OK
+N=6: step-1 distinctness holds on 3748 k-values where middle rows safe (e=h-1 coincidence cases 0, all killed by row 2q); step-2 slots: 1248 k-values with all top rows safe, all pigeonhole-collide
+N=8: step-1 distinctness holds on 2500 k-values where middle rows safe (e=h-1 coincidence cases 0, all killed by row 2q); step-2 slots: 1560 k-values with all top rows safe, all pigeonhole-collide
+N=10: step-1 distinctness holds on 6248 k-values where middle rows safe (e=h-1 coincidence cases 0, all killed by row 2q); step-2 slots: 1248 k-values with all top rows safe, all pigeonhole-collide
+N=12: step-1 distinctness holds on 3748 k-values where middle rows safe (e=h-1 coincidence cases 0, all killed by row 2q); step-2 slots: 4680 k-values with all top rows safe, all pigeonhole-collide
+N=6 q 1 W [6, 1, 2, 8, 10] exit 7/12 residues [6, 7, 2, 8, 10]
+N=6 q 5 W [6, 1, 10, 16, 26] exit 5/12 residues [6, 5, 2, 8, 10]
+N=6 q 7 W [6, 1, 14, 20, 34] exit 7/12 residues [6, 7, 2, 8, 10]
+N=6 q 25 W [6, 1, 50, 56, 106] exit 7/12 residues [6, 7, 2, 8, 10]
+N=6 q 35 W [6, 1, 70, 76, 146] exit 5/12 residues [6, 5, 2, 8, 10]
+N=6 q 77 W [6, 1, 154, 160, 314] exit 5/12 residues [6, 5, 2, 8, 10]
+N=8 T (5, 13, 17, 19, 29, 31) q 18874505 W (8, 1, 37749010, 75498020, 37749018, 75498028, 113247038) max<28^6 True all 8p blocked True exit 9/16 True [8, 9, 2, 4, 10, 12, 14]
+N=8 T (3, 9, 13, 27) q 351 W (8, 1, 702, 1404, 710, 1412, 2114) max<28^6 True all 8p blocked True exit 7/16 True [8, 7, 2, 4, 10, 12, 14]
+outside-coprime (8,1,5,6,7,11,13): 64 blocked True first pass (9, 19) 9/19 True

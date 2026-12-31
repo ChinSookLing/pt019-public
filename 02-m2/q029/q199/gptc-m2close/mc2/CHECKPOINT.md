@@ -1,0 +1,2 @@
+# MC2 checkpoint
+TEST: reused T6/Q215/Q236/MC1, 1181 input manifest entries. Supply Q254 summary stage gates accepted as citation only; R1 original ZIP not received. New Q224 natural dim4 large-input probe: default log ValueError twice, unlimited-decimal setting returns identical strict certificate twice. 15/15 exact gate pairs. No frozen file changes. Final runner confirmation/decimal policy GAP, FSR solver outer GAP. MC3 next; no more broad regressions. WEB OFF / TF OPEN / no ledger edits. Do not forward to A00 until MC1-MC4 all delivered, as supplied README requests.

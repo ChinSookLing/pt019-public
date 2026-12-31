@@ -1,0 +1,50 @@
+./README.md: OK
+./REVIEW.md: OK
+./RULING.md: OK
+./TOP.md: OK
+./audit.out: OK
+./audit.py: OK
+./ref/ODD.md: OK
+./ref/PT019-R48S-A00-UNIT.zip: OK
+./ref/PT019-R48S-UNIT-SEATS.zip: OK
+./ref/R47-Neon.md: OK
+./ref/R47-ruling.md: OK
+./ref/R48-E.md: OK
+./ref/R48-ruling.md: OK
+./ref/TFN_R48_v19a.lean: OK
+./replay.sh: OK
+./A04-Kimi-yi.md: OK
+./A10-Qwen-jia.md: OK
+./README.md: OK
+NOTE.md: OK
+check.py: OK
+check.out: OK
+D10.jsonl: OK
+replay.sh: OK
+TEST PASS
+UNIT D10 rechecked 205
+unit 1 27/137 (62, 62, 54, 108, 112)
+unit 3 82/137 (106, 106, 110, 54, 56)
+unit 2 109/274 (115, 115, 109, 56, 53)
+strong 5 2 13 (5, 3, 4, 6, 5) strict True
+eligible pair sums, folded multiplier, vector [(156, 1, (1, 2, 3, 5, 1)), (157, 1, (1, 2, 3, 5, 2)), (158, 1, (1, 2, 3, 5, 3)), (160, 1, (1, 2, 3, 5, 5))]
+strong 5 1 4 (1, 2, 1, 1, 1) strict True
+eligible pair sums, folded multiplier, vector [(124, 1, (1, 2, 1, 2, 5)), (127, 1, (1, 5, 4, 1, 2)), (248, 2, (2, 4, 2, 4, 10)), (251, 2, (2, 7, 5, 1, 7)), (249, 2, (2, 5, 3, 3, 9)), (252, 2, (2, 8, 6, 0, 6))]
+strong 5 1 5 (1, 2, 2, 1, 1) strict False
+strong 5 119 149 (30, 60, 59, 59, 58) strict True
+strong 5 11 50 (11, 11, 11, 11, 10) strict False
+strong 15 44 672 (132, 132, 132, 132, 132, 132, 132, 132, 132, 132, 132, 132, 132, 132, 132) strict True
+fastest N,B 7 23
+fastest N,B 8 14
+fastest N,B 11 10
+fastest N,B 31 11
+fastest N,B 101 19
+near boundary N,M,rho,B 7 10 4/651 181
+near boundary N,M,rho,B 7 100 4/6321 1766
+near boundary N,M,rho,B 7 1000 4/63021 17614
+near boundary N,M,rho,B 7 1000000000000 4/63000000000021 17609035322816
+multi q=30, rank, 28 e(10) 29 826511/1656250
+top indices (1-based), B_i [(28, 13), (29, 12), (30, 11)]
+strong 30 1 11 (1, 3, 2, 5, 4, 1, 3, 2, 5, 4, 1, 3, 2, 5, 4, 1, 3, 2, 5, 4, 1, 3, 2, 5, 4, 1, 3, 2, 1, 2) strict True
+frequency checks d=1..8
+TEST PASS

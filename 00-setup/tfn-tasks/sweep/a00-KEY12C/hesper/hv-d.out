@@ -1,0 +1,2 @@
+d {'counts_LUE': {13: (0, 4, 0), 15: (0, 4, 0), 17: (0, 4, 1)}, 'menu': {13: None, 15: None, 17: None}, 'passing_den_le_18': [], 'pass_1_21': True, 'pass_1_24': True, 'folds21': [4, 10, 8, 4, 9], 'least': '1/21', 'primitive': True}
+elapsed 0.0 s

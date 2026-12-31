@@ -1,0 +1,18 @@
+N14 j=1 X 14/169 12/143 exits 9/112 29/336 blocked [[13], [11]]
+family 14 [12] X components 4 max ||Bu|| 2/65 min exit deficit on chosen rows 1/336 delete 13 back 1/14
+family 20 [18] X components 6 max ||Bu|| 2/95 min exit deficit on chosen rows 1/720 delete 19 back 1/20
+family 26 [24] X components 8 max ||Bu|| 2/125 min exit deficit on chosen rows 1/1248 delete 25 back 1/26
+family 74 [70, 72] X components 24 max ||Bu|| 2/365 min exit deficit on chosen rows 1/10656 delete 73 back 1/74
+standard 12 1/12
+standard 14 1/14
+standard 20 1/20
+standard 74 1/74
+PEEL 12 third step both min 1/11
+PEEL 20 third step both min 1/19
+PEEL 100 third step both min 1/99
+PEEL 500 third step both min 1/499
+peak shift 12 2/23 active [1, 22] delete 1 u 21/242 result 21/242 min 21/242
+peak shift 12 7/23 active [3, 20] delete 3 u 67/220 result 67/220 min 19/220
+peak shift 12 2/23 active [1, 22, 24] delete 22 u 1/11 result 23/264 min 1/12
+special local peak only. global max 1/10
+5E-2 TEST OK

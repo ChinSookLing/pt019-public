@@ -1,0 +1,2 @@
+2a3
+> Q092 F5: F5-INT centre calls 313 (distinct v 4), by site {'certify2': 313}, branches {'U3-2+1': 210, 'm0': 103}, #distinct|v| {4: 313}, strict 0, max d 50; out-of-domain 0, fail/raise 0; CHECK5 pass 313 fail 0

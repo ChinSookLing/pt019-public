@@ -1,0 +1,6 @@
+Lean (version 4.16.0, x86_64-unknown-linux-gnu, commit 128a1e6b0a82, Release)
+'PT019Spec.Farey7.back' depends on axioms: [propext, Quot.sound]
+'PT019Spec.Farey7.holes' depends on axioms: [propext, Quot.sound]
+'PT019Spec.Farey7.noSmall' depends on axioms: [propext, Quot.sound]
+'PT019Spec.Farey7.endpoints' depends on axioms: [propext, Quot.sound]
+'PT019Spec.Farey7.noFront' depends on axioms: [propext, Quot.sound]

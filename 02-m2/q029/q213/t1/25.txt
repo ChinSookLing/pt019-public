@@ -1,0 +1,14 @@
+== S natural sample kind=chain Q=2^10 seed=1 n=8
+module tmp/pt019a/02-m2/q029/q132/cl7chain_v4/dispatch7.py 8b43b6158c88bd0d599988394f62202f3aea2920b162acceb5be9c4be0b166d4
+module tmp/pt019a/02-m2/q029/q132/cl7chain_v4/plane7.py 6f9d792d68e634c9c48a4bc64dbd31316f45a1d3fef5342e4cbe4b6011034c1c
+module workspace/work/pt019/q029/q099/frozen/q058/g7.py da32a0a335ac85c0a1edcb359d5aa8f790ea88025c9e4086da124216fd2730fa
+module tmp/pt019a/02-m2/q029/q132/cl7chain_v4/g2cl7.py 9c0c4d1b6487846772f5df5936d14fdffd059c5df365e1183c36f42b7a0f58fe
+u=595f29c5b1d8d375 max u=2^10.48 dim 4 how table | tail L=65 |x|_1=232 21L=1365 | table polygons 284
+u=ed7eb15c0f090512 max u=2^10.18 dim 4 how table | tail L=82 |x|_1=398 21L=1722 | table polygons 258
+u=f4d99178e4ecbdcb max u=2^10.31 dim 4 how table | tail L=25 |x|_1=245 21L=525 | table polygons 90
+u=46d6297949516da0 max u=2^10.54 dim 4 how table | tail L=44 |x|_1=300 21L=924 | table polygons 208
+u=440ea092d46aaa94 max u=2^10.55 dim 3 how table | tail L=56 |x|_1=788 21L=1176 | table polygons 308
+u=acded2e323416dd9 max u=2^10.57 dim 4 how table | tail L=21 |x|_1=185 21L=441 | table polygons 122
+u=8ade0ccbb17f9cc1 max u=2^10.20 dim 4 how table | tail L=22 |x|_1=343 21L=462 | table polygons 162
+u=6e5bf31b28ed08c3 max u=2^10.61 dim 4 how table | tail L=255 |x|_1=220 21L=5355 | table polygons 238
+S-SUM kind=chain Q=2^10 inputs=8 tries=49 (dim,route) {(3, 'table'): 1, (4, 'table'): 7} | max tail L 255 | max table polygons 308

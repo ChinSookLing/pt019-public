@@ -1,0 +1,14 @@
+'Five.merge' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Five.normalize' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Five.noStraddle' depends on axioms: [propext, Quot.sound]
+'Five.selectMultiple' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Five.height' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Five.deficit' depends on axioms: [propext, Quot.sound]
+'Five.spare' depends on axioms: [propext, Quot.sound]
+'Five.quota' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Five.errorBand' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Five.closedMargin' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Five.firstUnit' depends on axioms: [propext]
+'Five.worst' does not depend on any axioms
+'Five.peak' does not depend on any axioms
+'Five.ceiling' does not depend on any axioms

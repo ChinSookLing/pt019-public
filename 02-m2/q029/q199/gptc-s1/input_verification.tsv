@@ -1,0 +1,74 @@
+kind	path	sha256	status	scope
+prior delivery manifest member	ref/PT019-Q166-GPT-C-CP06/a49_cost.tsv	1b8310be3a445e397a78f9bc2237780e71c0431193aa7b4261efcf8e170c6ace	MATCH	parent archive pin recorded; full parent archive not needed on rerun
+prior delivery manifest member	ref/PT019-Q166-GPT-C-CP06/scope_ledger_cp06.tsv	8ba7e481c487958260a1fe73f99fbc17b54f2a64b1a9f9ef1d1e7c39d1278be9	MATCH	parent archive pin recorded; full parent archive not needed on rerun
+prior delivery manifest member	ref/PT019-Q166-GPT-C-CP06/umn_primitive_cost.tsv	d56e312a557eed114581f001286102cfb745adb4739c11a0547827f313bd890e	MATCH	parent archive pin recorded; full parent archive not needed on rerun
+prior delivery manifest member	ref/PT019-Q166-GPT-C-CP06/w6_adapters.tsv	22317e9d767bdabf121cc97e1fda7da0eb9c80e8061e8d9437c7237fc35d01a1	MATCH	parent archive pin recorded; full parent archive not needed on rerun
+prior delivery manifest member	ref/PT019-Q166-GPT-C-CP06/w6_rank2_bindings.tsv	693a0fa64e6a849a03ad66f48862c492516540778d2b01cc407c93cb77129346	MATCH	parent archive pin recorded; full parent archive not needed on rerun
+prior delivery manifest member	ref/PT019-Q173-GPT-C/diagnostic_caps.tsv	9682ede0194724db949d5c655e2714e3dbc73884acaa9bf38d07644cba69d060	MATCH	parent archive pin recorded; full parent archive not needed on rerun
+prior delivery manifest member	ref/PT019-Q173-GPT-C/entry_boxes.tsv	9767a9b3764ff767cd5b08e4ec7769afaa9c145fa958f19a1a28f15a8ef5ab70	MATCH	parent archive pin recorded; full parent archive not needed on rerun
+prior delivery manifest member	ref/PT019-Q173-GPT-C/height_substitutions.tsv	6d59ed16b1941e15066267cc9ebc6809baa5ceb3e2ff8bc4d4ea227776d12d4f	MATCH	parent archive pin recorded; full parent archive not needed on rerun
+prior delivery manifest member	ref/PT019-Q173-GPT-C/lr2_widths.tsv	5e62332633dca3e9d1d27aaac3a5a35e43a979804a5ac0f9f2fede77ad8ddaeb	MATCH	parent archive pin recorded; full parent archive not needed on rerun
+prior delivery manifest member	ref/PT019-Q173-GPT-C/route_components.tsv	36ea25f497f07444e24eab0ed0fa2359f71f39c740f2e43c1747336b34c8f1cf	MATCH	parent archive pin recorded; full parent archive not needed on rerun
+prior delivery manifest member	ref/PT019-Q173-GPT-C-CP02/entry_cost.tsv	72b465a985c6e0c1e2e36014dbcecb5b88414fd89ade58179b46b6a21f5d8790	MATCH	parent archive pin recorded; full parent archive not needed on rerun
+prior delivery manifest member	ref/PT019-Q173-GPT-C-CP02/family_height_layers.tsv	749cf690d42754dc02dec6e90fae6180e02510768c5576b9273720674e43c605	MATCH	parent archive pin recorded; full parent archive not needed on rerun
+prior delivery manifest member	ref/PT019-Q173-GPT-C-CP02/hnf_height_cost.tsv	3054289c0174701d20acbc316c7ce9d7b340bbdc370f388971521102ddb613c6	MATCH	parent archive pin recorded; full parent archive not needed on rerun
+prior delivery manifest member	ref/PT019-Q173-GPT-C-CP02/kernel_entry_mapping.tsv	f2f6e5168f1fd475b2316c5d36d9d878689143aa0a434ea5e3d559478f8dc9c1	MATCH	parent archive pin recorded; full parent archive not needed on rerun
+prior delivery manifest member	ref/PT019-Q173-GPT-C-CP02/rank_basis_cost.tsv	3633c02994cda13837b0c5b68d537728cd6292b72886b67f22f74e9c1c242731	MATCH	parent archive pin recorded; full parent archive not needed on rerun
+prior delivery manifest member	ref/PT019-Q173-GPT-C-CP02/route_entry_ledger.tsv	5e756b18b7805b0fe0b8ffcace7baa78fc818ebfcb8b456de53749a94a1e9dd6	MATCH	parent archive pin recorded; full parent archive not needed on rerun
+prior delivery manifest member	ref/PT019-Q177-GPT-C-CP02/primitive_cost.tsv	6e21ac4ca1def8b165cf8c4d789a6faa41f445bf3328adcd738c39bfafed5c3c	MATCH	parent archive pin recorded; full parent archive not needed on rerun
+prior delivery manifest member	ref/PT019-Q190-A06-CP2/g6_counts.tsv	a7e9e6a70ac9f6eadb98a0a95da31f32616a93454fb5bbe18cfcb7eefc1ab6d7	MATCH	parent archive pin recorded; full parent archive not needed on rerun
+prior delivery manifest member	ref/PT019-Q190-A06-CP2/g6_expr_chains.tsv	fccd286ed4243663184485c0819a529cdf6e2fd1f24e2a827bfedb91fb767465	MATCH	parent archive pin recorded; full parent archive not needed on rerun
+prior delivery manifest member	ref/PT019-Q190-A06-CP2/g6_fraction_internal.tsv	1d99fa5a3baad34cc5d4c5552055d4825b8fee0a72dabdb91ec9c7e108c6b4f4	MATCH	parent archive pin recorded; full parent archive not needed on rerun
+prior delivery manifest member	ref/PT019-Q190-A06-CP2/g6_sites.tsv	97fd85dcbd342c76d5a433a9ff5d53a2bb247a7c562f21fcfca3f5ed7f05ff1e	MATCH	parent archive pin recorded; full parent archive not needed on rerun
+prior delivery manifest member	ref/PT019-Q194-GPT-C-S3/closure_primitives.tsv	96d7a8af96115e5bba643489cef5185343ee3b26223046180d2853a74c6f2fc4	MATCH	parent archive pin recorded; full parent archive not needed on rerun
+prior delivery manifest member	ref/PT019-Q194-GPT-C-S3/group_costs.tsv	3cb328e675bb39ea32b8ffa5f473787ee3cc8287cdca4b5a81bdbee85ce48fc3	MATCH	parent archive pin recorded; full parent archive not needed on rerun
+prior delivery manifest member	ref/PT019-Q194-GPT-C-S3/site_accounting.tsv	e34793f00fed763e66a89c3cd9bb7ecfbb9c606c3d53fa8807558f7110936c6c	MATCH	parent archive pin recorded; full parent archive not needed on rerun
+prior delivery manifest member	ref/q173_recalc.py	7973457ede95586e2a9c78ba7b80831955e0b62a89d61094c581cb8428a11e49	MATCH	parent archive pin recorded; full parent archive not needed on rerun
+prior delivery manifest member	ref/q173_cp02_recalc.py	da7c0b209840a08ffeaa0df3cc1e2160310b26f24f8d2d127853d81337b32c7b	MATCH	parent archive pin recorded; full parent archive not needed on rerun
+prior delivery manifest member	src/cl7bind.py	d0d86517118ffd5e22557ae248a949c8d522725f5de0c44d8c5f2fe727f5a822	MATCH	parent archive pin recorded; full parent archive not needed on rerun
+prior delivery manifest member	src/d4cl7.py	91d2f18acf1fb00a98635155b594c1a1ab9343d6cb65c18a15bef57e5ca07807	MATCH	parent archive pin recorded; full parent archive not needed on rerun
+prior delivery manifest member	src/dispatch7.py	8b43b6158c88bd0d599988394f62202f3aea2920b162acceb5be9c4be0b166d4	MATCH	parent archive pin recorded; full parent archive not needed on rerun
+prior delivery manifest member	src/dom7.py	b61348c49d1e221cbb6d320a4a94e8f0df30ee6ea150834a49941170492e1936	MATCH	parent archive pin recorded; full parent archive not needed on rerun
+prior delivery manifest member	src/g2cl7.py	9c0c4d1b6487846772f5df5936d14fdffd059c5df365e1183c36f42b7a0f58fe	MATCH	parent archive pin recorded; full parent archive not needed on rerun
+prior delivery manifest member	src/plane7.py	6f9d792d68e634c9c48a4bc64dbd31316f45a1d3fef5342e4cbe4b6011034c1c	MATCH	parent archive pin recorded; full parent archive not needed on rerun
+prior delivery manifest member	src/threefcl7.py	9f7f23c557045704824a3fce0c9b2bdc2d87d685a8f770f0dc6aa36a9dca5802	MATCH	parent archive pin recorded; full parent archive not needed on rerun
+prior delivery manifest member	ref/tfn_sr.py	548ef3334b0fe64b7155723203fa24c74f096ae9375a5e82f10b8471af2997e2	MATCH	parent archive pin recorded; full parent archive not needed on rerun
+prior delivery manifest member	ref/bc160.py	7dec989d7bd302098208161082f29b54e3445adfae2e4cdeaf877c501b945263	MATCH	parent archive pin recorded; full parent archive not needed on rerun
+Q199 embedded manifest	q198/a02/HESPER-VERIFY.md	09b373a8460281ce5701d9e19c2705ebca08233003b92f53ea8f36031f4f167a	MATCH	
+Q199 embedded manifest	q198/a02/PT019-Q198-A02.md	7938dda7ceb8dc8faeb721db4d07e1c2ae06ed54aba6613fd89dc96a7b1f41e5	MATCH	
+Q199 embedded manifest	q198/a02/b65_A02_opus_198.tsv	ed09150e80c2dec4dd74541cd0bf4543c8a319ee9caa95c650e173bc1652dbba	MATCH	
+Q199 embedded manifest	q198/a02/in_b65_A02.tsv	c8302948ddf8c6449175757d204d97fbb150e0a6e06677305f9231f5e80eeb6f	MATCH	
+Q199 embedded manifest	q198/a02/mk198.py	433722e03c9cf6f9ce6299b7dbd32ea5e7599da095e6dac4ddf290a84eaf56ac	MATCH	
+Q199 embedded manifest	q198/a05/HESPER-VERIFY.md	32e1fe146163eaddc53a411eff78db22cd3236ad7ea592a15e2e5520c18ffeb8	MATCH	
+Q199 embedded manifest	q198/a05/PT019-Q198-A05.md	59f38905240520526d1ef891d3fa6a6d035b71a2633e8077b061f4e8ee78f331	MATCH	
+Q199 embedded manifest	q198/a10/HESPER-VERIFY.md	0dc3fffbf50fbb314115304c9f943e1422b08b35b93b2ca653309741a3837b13	MATCH	
+Q199 embedded manifest	q198/a10/PT019-Q198-A10.md	ee80128d4fc354bfcae6c1e7e2072a921a4c9971a18b28f088c1a04dfbb458b1	MATCH	
+Q199 embedded manifest	q198/a10/b65_A10_qwen_reply.tsv	82bd57efb24b070ed1790ac9c1343931ec69082c657ab4c29d8b083b538a32d6	MATCH	
+upstream manifest subset	frozen_q058/PT019-Q058-A02.md	1e68f0be6486e4b330123196b755019a0e2eb0b789bacd865ec3b04e3b391cd8	ABSENT	not in Q199 package; not asserted verified
+Q199 embedded manifest	frozen_q058/g2.py	9be409f3a91ccbb2574ce6dfc8b89f3b055405f9f852fd89c400518e2083bc80	MATCH	
+Q199 embedded manifest	frozen_q058/g1.py	e6ade9a2fe7009ccfb70054376abde31dbfc1444083295915b824ebe49340b17	MATCH	
+Q199 embedded manifest	frozen_q058/zrd4.py	175ab6d45257922590160a70de06611383521a2e751257f644c62843d40b3011	MATCH	
+Q199 embedded manifest	frozen_q058/chain6.py	53a9bfe5f5f84002ddd18441003223fac82f84d6566487e05f00cbe675cf5c53	MATCH	
+Q199 embedded manifest	frozen_q058/chain7.py	2b0233ad7b89cf7e5f0341015caeab7dc753427ac4162ee23d4dee2e192c4d07	MATCH	
+Q199 embedded manifest	frozen_q058/g7.py	da32a0a335ac85c0a1edcb359d5aa8f790ea88025c9e4086da124216fd2730fa	MATCH	
+Q199 embedded manifest	frozen_q058/d4.py	38de71e04362583a5ea08d66bfdbeb979b8989af47e557d516c7f3262505023e	MATCH	
+Q199 embedded manifest	frozen_q058/threef.py	71737f817b20de2854823f33b455f033c3a75c2b152b8e4d8fb57b102a48eb04	MATCH	
+Q199 embedded manifest	frozen_q058/umn.py	e1e0daeb2468f9c9a7883f45d655673ffde4a130138e48f330ef895d7c9e03c0	MATCH	
+Q199 embedded manifest	frozen_q058/m2_first.py	ef21a943889ebc74adc10bd2d175a31667ec7f69771dba95a7ac0a7beaccde39	MATCH	
+upstream manifest subset	frozen_q058/src/tfn_sr.py	548ef3334b0fe64b7155723203fa24c74f096ae9375a5e82f10b8471af2997e2	ABSENT	not in Q199 package; not asserted verified
+upstream manifest subset	frozen_q058/src/b14_rank2_boundary_v12.py	45e0ceb37e8bb23f59df43090e6e98ce3e8262c9b1392a04da1ab719602f8f53	ABSENT	not in Q199 package; not asserted verified
+upstream manifest subset	frozen_q058/chain7a.out	e6d92ec330dbc42dd0963e251186479b968904e24b89e146fd533b6d7b9e1b31	ABSENT	not in Q199 package; not asserted verified
+upstream manifest subset	frozen_q058/chain7b.out	0f777d868d7039152688e70226b9696ab4036bd5466632acfac49042d1adf7ab	ABSENT	not in Q199 package; not asserted verified
+upstream manifest subset	frozen_q058/stress7.out	83e60111c79d93bd7ba44e1d49f2804a6c8f291ea8d168cc84677d7b0ed77296	ABSENT	not in Q199 package; not asserted verified
+upstream manifest subset	frozen_q058/edge7.out	f58392c0a57bb5bbe1a62e341bf97e6233b38ff7806e55742a9c9cfe2d21cfb1	ABSENT	not in Q199 package; not asserted verified
+upstream manifest subset	frozen_q058/w6.out	8ce711255f5b13c8056e30b27d3fc8e5dc110353c3ce10da73c88761c224e3c7	ABSENT	not in Q199 package; not asserted verified
+seven-file source	cl7bind.py	d0d86517118ffd5e22557ae248a949c8d522725f5de0c44d8c5f2fe727f5a822	MATCH	numbered lines match CP2 bytes
+seven-file source	d4cl7.py	91d2f18acf1fb00a98635155b594c1a1ab9343d6cb65c18a15bef57e5ca07807	MATCH	numbered lines match CP2 bytes
+seven-file source	dispatch7.py	8b43b6158c88bd0d599988394f62202f3aea2920b162acceb5be9c4be0b166d4	MATCH	numbered lines match CP2 bytes
+seven-file source	dom7.py	b61348c49d1e221cbb6d320a4a94e8f0df30ee6ea150834a49941170492e1936	MATCH	numbered lines match CP2 bytes
+seven-file source	g2cl7.py	9c0c4d1b6487846772f5df5936d14fdffd059c5df365e1183c36f42b7a0f58fe	MATCH	numbered lines match CP2 bytes
+seven-file source	plane7.py	6f9d792d68e634c9c48a4bc64dbd31316f45a1d3fef5342e4cbe4b6011034c1c	MATCH	numbered lines match CP2 bytes
+seven-file source	threefcl7.py	9f7f23c557045704824a3fce0c9b2bdc2d87d685a8f770f0dc6aa36a9dca5802	MATCH	numbered lines match CP2 bytes
+seat split	q198/b65_A02_opus.tsv	c8302948ddf8c6449175757d204d97fbb150e0a6e06677305f9231f5e80eeb6f	MATCH	Q198 pin
+seat split	q198/b65_A05_deepseek.tsv	63b3a1d1ac717b1a0b390e1afe270aa279edb7b50a6415a3c1992d13c082b213	MATCH	Q198 pin
+seat split	q198/b65_A10_qwen.tsv	7341cd9956c7e86dfeca9eddc515496f390441c7abf30595acecbdc75ec26ffa	MATCH	Q198 pin

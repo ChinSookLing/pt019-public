@@ -1,0 +1,5 @@
+A03 Hesper 2026-12-22
+COVER zip sha prefix b1d894a7e00278e9; quick x2 SAME PASS; full replay see A03-full.txt.
+A03 exact: 5-row CE witness (11/21,1/3) min dist = 5/21; psi table rows all psi(m)>n; n=9,m=9 uses U(9)=10>9.
+lists output 8th field triple-min=3 is an extra column not in the md table (noted).
+Seats: Qwen C1-C4 (sec2-3) PASS, reasoning thin (hesitation at n=6 exception and n|g_i); Kimi D1-D4 (sec4, sec5 pt3) PASS. TEST.

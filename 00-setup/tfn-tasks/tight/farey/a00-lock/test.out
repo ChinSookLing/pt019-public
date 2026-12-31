@@ -1,0 +1,10 @@
+budget steps 440464 window widths 12719 kernel cases 11
+exact N=10 window 21/40 27/50 base 2200 q 1993 arcs in 1 base cycle 39878 strict fraction 4327291/19870210
+irregular N 30 fast 28 bits 211 labels 269 all
+irregular N 60 fast 58 bits 376 labels 1085 all
+irregular N 120 fast 118 bits 718 labels 4353 all
+irregular N 240 fast 238 bits 1436 labels 238 one per b
+unfiltered pair certificates 2626792
+thin N 4096 P bits 11823 units 4092 b labels 1728 max first index 6 direct row checks 12285
+thin N 5000 P bits 14473 units 4716 b labels 4998 max first index 7 direct row checks 14997
+ALL OK

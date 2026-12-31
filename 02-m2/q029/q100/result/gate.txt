@@ -1,0 +1,38 @@
+2026-12-09 08:26:35 +08 gate start (Python 3.14.4)
+q093 eq rc=0 sha=995cd08d5a48cee1438e2241a6f1e75bfa4a00a1eb514325502d17b3afbc0f9c
+q093 long rc=0 sha=c0be56f6dbffaffc4d629c304d6f32033ba0b4fbf31556133f00ef3f4a1a0ba3 (Opus long.out c0be56f6...)
+long: byte-identical to Opus long.out
+recursion limit 1000; Fibonacci indexing F_0=0, F_1=1
+LONG n=999 (a=F_999, b=-F_998; U up to 695 bits): frozen rule RecursionError; v2 rule returns t with a 695-bit denominator, closed certificate 6 min >= D holds on U
+LONG n=1000 (a=F_1000, b=-F_999; U up to 696 bits): frozen rule RecursionError; v2 rule returns t with a 695-bit denominator, closed certificate 6 min >= D holds on U
+LONG n=1001 (a=F_1001, b=-F_1000; U up to 697 bits): frozen rule RecursionError; v2 rule returns t with a 694-bit denominator, closed certificate 6 min >= D holds on U
+LONG n=1100 (a=F_1100, b=-F_1099; U up to 765 bits): frozen rule RecursionError; v2 rule returns t with a 765-bit denominator, closed certificate 6 min >= D holds on U
+LONG n=1101 (a=F_1101, b=-F_1100; U up to 766 bits): frozen rule RecursionError; v2 rule returns t with a 766-bit denominator, closed certificate 6 min >= D holds on U
+LONG n=1102 (a=F_1102, b=-F_1101; U up to 767 bits): frozen rule RecursionError; v2 rule returns t with a 766-bit denominator, closed certificate 6 min >= D holds on U
+LONG n=1500 (a=F_1500, b=-F_1499; U up to 1043 bits): frozen rule RecursionError; v2 rule returns t with a 1043-bit denominator, closed certificate 6 min >= D holds on U
+LONG n=3000 (a=F_3000, b=-F_2999; U up to 2084 bits): frozen rule RecursionError; v2 rule returns t with a 2084-bit denominator, closed certificate 6 min >= D holds on U
+LONG n=10000 (a=F_10000, b=-F_9999; U up to 6944 bits): frozen rule RecursionError; v2 rule returns t with a 6944-bit denominator, closed certificate 6 min >= D holds on U
+E0 rc=0 #end E0:edge rows=16 fail=0
+CS rc=0 #end CS:pilot rows=21 fail=0
+n=985	lim=1000;frozen=returned;v2=returned
+n=986	lim=1000;frozen=returned;v2=returned
+n=987	lim=1000;frozen=returned;v2=returned
+n=988	lim=1000;frozen=returned;v2=returned
+n=989	lim=1000;frozen=returned;v2=returned
+n=990	lim=1000;frozen=returned;v2=returned
+n=991	lim=1000;frozen=returned;v2=returned
+n=992	lim=1000;frozen=returned;v2=returned
+n=993	lim=1000;frozen=returned;v2=returned
+n=994	lim=1000;frozen=returned;v2=returned
+n=995	lim=1000;frozen=returned;v2=returned
+n=996	lim=1000;frozen=returned;v2=returned
+n=997	lim=1000;frozen=returned;v2=returned
+n=998	lim=1000;frozen=returned;v2=returned
+n=999	lim=1000;frozen=RecursionError;v2=returned
+n=1000	lim=1000;frozen=RecursionError;v2=returned
+n=1001	lim=1000;frozen=RecursionError;v2=returned
+n=1002	lim=1000;frozen=RecursionError;v2=returned
+n=1003	lim=1000;frozen=RecursionError;v2=returned
+n=1004	lim=1000;frozen=RecursionError;v2=returned
+n=1005	lim=1000;frozen=RecursionError;v2=returned
+#end CS:pilot rows=21 fail=0

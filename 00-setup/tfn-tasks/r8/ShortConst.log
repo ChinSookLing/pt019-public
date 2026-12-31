@@ -1,0 +1,4 @@
+'PT019Spec.R8Short.short_cmp6' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PT019Spec.R8Short.short_cmp18' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PT019Spec.R8Short.crit_cmp18' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PT019Spec.R8Short.big22' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,25 @@
+model	unit	old_count	needed	status
+V2	clip1_1	14	14	MATCH; Q197 already signed
+V2	clip2_1	16	16	MATCH; Q197 already signed
+V2	clip1_2	18	18	MATCH; Q197 already signed
+V2	clip2_2	20	20	MATCH; Q197 already signed
+V2	clip1_3	22	22	MATCH; Q197 already signed
+V2	clip2_3	24	24	MATCH; Q197 already signed
+V2	clip1_4	26	26	MATCH; Q197 already signed
+V2	clip2_4	28	28	MATCH; Q197 already signed
+V2	clip1_5	30	30	MATCH; Q197 already signed
+V2	clip2_5	32	32	MATCH; Q197 already signed
+V2	clip1_6	34	34	MATCH; Q197 already signed
+V2	clip2_6	36	36	MATCH; Q197 already signed
+split	clip1_1	14	14	MATCH; Q197 already signed
+split	clip2_1	16	16	MATCH; Q197 already signed
+split	clip1_2	18	18	MATCH; Q197 already signed
+split	clip2_2	20	20	MATCH; Q197 already signed
+split	clip1_3	22	22	MATCH; Q197 already signed
+split	clip2_3	24	24	MATCH; Q197 already signed
+split	clip1_4	26	26	MATCH; Q197 already signed
+split	clip2_4	28	28	MATCH; Q197 already signed
+split	clip1_5	30	30	MATCH; Q197 already signed
+split	clip2_5	32	32	MATCH; Q197 already signed
+split	clip1_6	34	34	MATCH; Q197 already signed
+split	clip2_6	36	36	MATCH; Q197 already signed

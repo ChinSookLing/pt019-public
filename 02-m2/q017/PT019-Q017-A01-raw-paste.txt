@@ -1,0 +1,406 @@
+收到 PT019-Q017 任务卡，已核对 Q010 剩余域 s < 62 且 \Vert{}x\Vert{}_1 > 18 的完整分派与覆盖论证。核心结论：无 GAP；在终端覆盖层面，整个无界剩余域已被扩签 LR2-SQ 整段接住；在入域分派（\mathcal{B} 精确成员判定）层面，仅需按线性条件 3s+p \ge 45 与 3s+p \le 44 切为「1 个无界参数化主区 + 1 个仅含 99 点的确认有限三角」，无需 s \ge 62 即可彻底闭合。
+以下为正式交件 PT019-Q017-A01.md 及配套自包含脚本 verify_q017_a01.py（已采纳 Hesper 的 (-1 if y % 2 else 1) 整型修正与统一证人格式），请 Tuzi 转交 Hesper 落盘复跑并生成 SHA256SUMS。
+PT019-Q017-A01 · Q010 第二族剩余域 s<62 且 \Vert{}x\Vert{}_1>18 的精确分派与覆盖论证（Neon）
+2026-12-07（+08）｜A01 Neon → A00 技术主席；经 A03 Hesper 沙盒复跑并生成 SHA256SUMS 后转交，复核 A04 Kimi
+依据：PT019-Q017-CARD-A01-Neon；PT019-Q015-A00（89773178…）§二；PT019-Q010-A01（77e88fc1…）；PT019-Q010-A03（acdfec01…）；PT019-Q009-A02（dac05739…）；RUL-001；S91 §2（LR2-SQ）；裁定 19、20、54；tfn_sr.py v1.1（548ef333…）；b14_rank2_boundary_v12.py（45e0ceb3…）
+状态：本件覆盖与分派论证待 A00 裁定；脚本与 99 点有限表记 TEST；M2 整支 OPEN；终端公式（TF）OPEN
+0 · 一页版结论
+固定 Q010 第二族饱和基 A = [(1,0),(0,1),(1,1),(2,1),(1,2)]，参数化 u = A(s,p)^T = (s, p, s+p, 2s+p, s+2p)，正序锥为 0 < s < p、\gcd(s,p)=1（对称半锥 0 < p < s 经 s \leftrightarrow p 给出相同排序五速）。本次剩余域为无界集：
+
+本件交付覆盖论证（无 GAP），逐项分派如下：
+| 区域 / 判定项 | 范围与边界取等 | 接住它的充分条件 | 结果 | 状态 |
+|---|---|---|---|---|
+| 终端读时（全 D_{\mathrm{rem}}，无界） | \Vert{}x\Vert{}_1 = s+p \ge 19（等号层 \Vert{}x\Vert{}_1=18 不在 D_{\mathrm{rem}} 内，已在 Q010 有限表闭合） | 扩签 LR2-SQ（裁定 54）：\theta^*=(1/4,1/4)，\rho=1/36，2\rho\Vert{}x\Vert{}_1 \ge 19/18 > 1（不依赖 s \ge 62 或 \dim L=3） | 整段接住，全得严格整数见证（最小余量 >0） | 待 A00 裁定（脚本 TEST） |
+| Piece I（无界参数化主区） | 3s+p \ge 45（含边界等号 3s+p=45）且 (s,p)\in D_{\mathrm{rem}} | §2 参数化判据：u_5 \ge 35 > 32；十对 E_6 恒成立；十对精确 \mu_{ij} 冻结为常数且均 <1/256<r_6^4；引理 G 四支消元迫使 \dim L(u)=3 | 100% 属于 \mathcal{B}，并由 LR2-SQ 整段覆盖 | 待 A00 裁定（脚本抽样 TEST） |
+| Piece II-a（有限，5 点） | 3s+p \le 44 且 3p+s \le 44（含等号 3p+s=44） | 显式 V_2 额外关系证 \dim L(u)=4，且 u_5 \le 32 | 不属于 \mathcal{B}（既高秩又在 U32 内）；仍由 LR2-SQ 给严格见证 | TEST（5/5 全列复核） |
+| Piece II-b（有限，1 点） | 3s+p \le 44、3p+s \ge 45 且 u_5 \le 32（恰取等 u_5=32） | 唯一点 (6,13)：\dim L=3，E_6 与 \neg(d) 成立，落于 U32 上界等号 u_5=32 | 按 u_5\le 32 扣入 C_{32}^{\mathrm{cert}}；仍由 LR2-SQ 给严格见证 | TEST（1/1 全核） |
+| Piece II-c（有限，93 点） | 3s+p \le 44 且 u_5 \ge 33 | 3p+s \ge 45 \Rightarrow \dim L=3；E_6 恒成立；十对精确 \mu_{ij} 全量整数分数复核均 <r_6^4 | 全部属于 \mathcal{B}，并由 LR2-SQ 给严格见证 | TEST（93/93 全列复核） |
+注：Piece I 的参数化论证实际上对一切 s \ge 1 均成立，s < 62 只是其中的子集。
+1 · 终端覆盖：扩签 LR2-SQ 整段接住全部 D_{\mathrm{rem}}
+ * 充分条件与等号边界： 由 Q010 已核安全闭方块 \theta^*=(1/4,1/4)、\rho=1/36，LR2-SQ 的严格条件为
+   
+   * 边界取等： 等号层 \Vert{}x\Vert{}_1 = 18 严格落在 D_{\mathrm{rem}} 之外，且已包含在 Q010 的 \Vert{}x\Vert{}_1 \le 18 完整有限表内（101 条本原记录全过闭见证，见 PT019-Q010-A03）。
+   * 严格见证保证： 对 D_{\mathrm{rem}} 内任意 (s,p)，步长满足 \vert{}\tau\vert{} \le \frac{1}{2(s+p)} \le \frac{1}{38} < \frac{1}{36} = \rho，回读点 \theta' = \theta^* + \tau(1,-1) 落在闭方块严格内部，因此即使第 4、5 行在方块边界取等，五个速度在读出时刻 t=a/D 均满足严格不等式 6\min(r_i, D-r_i) > D。
+ * 与 s<62 无关性： 裁定 54 的 LR2-SQ 扩签只依赖 x 本原、安全方块与 2\rho\Vert{}x\Vert{}_1>1，不依赖 \dim L(u)=3 或 s\ge 62。故就终端构造 t=a/D 而言，D_{\mathrm{rem}} 已一次性全部闭合。
+2 · 入域精确分派：为什么是 3s+p \ge 45 整段接住无界主区
+Q010 原先仅用粗界 \vert{}\alpha_h\vert{}\le 61, \vert{}\beta_h\vert{}\le 57 推出 s\ge 62 \Rightarrow \dim L=3。下面给出消去 h_5 的锐化参数化判据，把非平凡边界一口气压缩到有限三角 3s+p \le 44。
+2.1 锐化 \dim L(u)=3 判据（消去 h_5）
+按引理 G（PT019-Q009-A02 §1–2），对任意严格递增正整数 u = A(s,p)，有 L(u) = \mathrm{span}(V \cap u^\perp)，其中 V = \bigcup_{i=1}^4 V_i，V_i = \{h \in \mathbb{Z}^5\setminus\{0\} : \vert{}h_l\vert{}\le 4\ (l\neq i,5),\; \vert{}h_i-h_5\vert{}\le 4,\; \vert{}h_5\vert{}\le 15\}。三生成元 h^{(1)}=(1,1,-1,0,0)、h^{(2)}=(1,0,1,-1,0)、h^{(3)}=(0,1,1,0,-1) 均在 V \cap u^\perp 中，故恒有 A^\perp \subseteq L(u)（\dim L(u)\ge 3）。
+设存在 h \in (V \cap u^\perp) \setminus A^\perp。记 \alpha_h = h_1+h_3+2h_4+h_5、\beta_h = h_2+h_3+h_4+2h_5，则 \alpha_h s + \beta_h p = 0 且 (\alpha_h,\beta_h)\neq(0,0)。因 \gcd(s,p)=1 且 V_i = -V_i，不失一般性取 h 符号使 \alpha_h = kp > 0、\beta_h = -ks < 0（k \in \mathbb{Z}_{\ge 1}）。令 \delta_i = h_i - h_5（\vert{}\delta_i\vert{}\le 4），逐支消去 h_5：
+ * h \in V_1： \alpha_h - \beta_h = \delta_1 - h_2 + h_4 \le 12 \implies k(s+p) \le 12 \implies s+p \le 12。在 D_{\mathrm{rem}}（s+p\ge 19）上空集。
+ * h \in V_4： \alpha_h - \beta_h = h_1 - h_2 + \delta_4 \le 12 \implies k(s+p) \le 12 \implies s+p \le 12。在 D_{\mathrm{rem}} 上空集。
+ * h \in V_3： 3\alpha_h - 2\beta_h = 3h_1 - 2h_2 + \delta_3 + 4h_4 \le 40 \implies 3p+2s \le 40。由 s<p 得 5(s+p) = 2(3p+2s)+(s-p) \le 79 \implies s+p \le 15。在 D_{\mathrm{rem}} 上空集。
+ * h \in V_2： 3\alpha_h - \beta_h = 3h_1 - \delta_2 + 2h_3 + 5h_4 \le 44 \implies k(3p+s) \le 44 \implies 3p+s \le 44（等号取在 3p+s=44）。
+   * 结合 s<p 与 s+p\ge 19，有 57-2s \le 3p+s \le 44 \Rightarrow s\ge 7，且 4s+3 \le 3p+s \le 44 \Rightarrow s\le 10。
+   * 穷举得恰有 5 个本原点（均满足 u_5 \le 32，因 3u_5 = 2(3p+s)+s \le 98 \Rightarrow u_5\le 32）：
+     
+   * 上述 5 个显式向量均在 V_2 \cap u^\perp \setminus A^\perp 中，故这 5 点恰为 \dim L(u)=4，其余全部 D_{\mathrm{rem}} 点满足 3p+s \ge 45 \implies \dim L(u)=3。
+2.2 U32 边界（u_5 \le 32）的精确刻画
+若 (s,p) \in D_{\mathrm{rem}} 满足 u_5 = s+2p \le 32，则 p = u_5-(s+p) \le 32-19 = 13，且 3s < s+2p \le 32 \Rightarrow s \le 10，从而自动有
+
+
+因此 3s+p \ge 45 整段位于 u_5 > 32（实际上最小值为 (11,12) 处的 u_5=35）。而 D_{\mathrm{rem}} 内 u_5 \le 32 的全部本原点恰为 6 个：上述 II-a 的 5 点，加上 II-b 的唯一边界点 (6,13)（u=(6,13,19,25,32)，恰取等 u_5=32，且 3p+s=45 \Rightarrow \dim L=3）。
+2.3 十对入口 E_6(u) 恒成立（全 D_{\mathrm{rem}} 无例外）
+对任意 0 < s < p，按 tfn_sr.py v1.1 的折叠去重口径（k_{\mathrm{sharp}}(6)=4）：
+ * (1,2),(1,3),(2,3)： d_{12}=u_3,\; d_{13}=u_4,\; d_{23}=u_5，含零行，直接通过 E_6。
+ * (1,5),(2,4),(2,5),(3,4),(3,5),(4,5)： 六对均有 2(s+p) \le d_{ij}（(1,5),(2,4) 处取等，s<p \Rightarrow s,p,s+p 互异且 \le d_{ij}/2），故 u_1,u_2,u_3 不折叠且满足高度 1 关系 u_1+u_2-u_3=0。
+ * (1,4)： d_{14}=3s+p > 4s，故 \mathrm{fold}(u_1)=s，\mathrm{fold}(u_2)=\min(p, 3s) \neq s，且恒满足高度 3 关系 3\cdot\mathrm{fold}(u_1) \pm \mathrm{fold}(u_2) \equiv 0 \pmod{d_{14}}（p\le 3s 取加号，p>3s 取减号）。
+2.4 十对精确 (d) 的参数化冻结阈值
+记 S = \sum_{l\neq j} y_l u_l（y\in[-4,4]^4），r_6^4 > (1/4)^4 = 1/256。逐对给出精确冻结边界：
+| 配对 | 分母 d_{ij} | 同余归约与频率上界 | 精确冻结充分条件（含边界取等） | 冻结后精确 \mu_{ij} | D_{\mathrm{rem}} 内未冻结的例外集 |
+|---|---|---|---|---|---|
+| (1,2),(1,3),(2,3) | s+p, 2s+p, s+2p | 零行 | 恒成立 | 0 | 空集 |
+| (1,5),(2,4) | 2M\ (M=s+p) | W=y_1-y_2\pm y_4,\; \vert{}W\vert{}\le 12 | M \ge 13 | 455 / 2^{23} | 空集（D_{\mathrm{rem}} 有 M\ge 19） |
+| (4,5) | 3M\ (M=s+p) | W=y_1-y_2+y_4,\; \vert{}W\vert{}\le 12 | M \ge 13 | 945 / 2^{30} | 空集 |
+| (3,5) | 2s+3p | d_{35}\mid S \Leftrightarrow d_{35}\mid W,\; \vert{}W\vert{}\le 40 | 2s+3p \ge 41 | I_{1,2,3,4} | 空集（2s+3p \ge 48） |
+| (3,4) | 3s+2p | d_{34}\mid S \Leftrightarrow d_{34}\mid W,\; \vert{}W\vert{}\le 40（注 1） | 3s+2p \ge 41 | I_{1,2,3,4} | 2 点：(1,18),(2,17)（均在 3s+p\le 44 内） |
+| (2,5) | s+3p | d_{25}\mid S \Leftrightarrow d_{25}\mid W,\; \vert{}W\vert{}\le 44 | s+3p \ge 45 | I_{1,2,3,5} | 5 点：即 II-a（均在 3s+p\le 44 内） |
+| (1,4) | 3s+p | d_{14}\mid S \Leftrightarrow d_{14}\mid W,\; \vert{}W\vert{}\le 44 | 3s+p \ge 45 | I_{1,2,3,5} | Piece II 全部 99 点（d_{14}\in[21,44]） |
+注 1（配对 (3,4) 三种奇偶类的统一证明）： 令 W = 2y_1 - 3y_2 - y_3 - 4y_5（\vert{}W\vert{}\le 40）。
+ * s 为奇数时：\gcd(2s, 3s+2p)=1，由 2S \equiv sW \pmod{d_{34}} 直接得 d_{34}\mid S \Leftrightarrow d_{34}\mid W。
+ * s = 2s'（p 奇数，M=3s'+p，d_{34}=2M）时：代入 p=M-3s' 得 S = M(y_2+y_3+2y_5) + s'W，且 \gcd(s', M)=1。
+   * 若 s' 奇（M 偶）：2M\mid S \Rightarrow M\mid s'W \Rightarrow M\mid W \Rightarrow 2\mid W \Rightarrow 2\mid(y_2+y_3) \Rightarrow 2M\mid M(y_2+y_3+2y_5) \Rightarrow 2M\mid s'W \Rightarrow 2M\mid W（因 \gcd(s',2M)=1）。
+   * 若 s' 偶（M 奇）：2M\mid S \Rightarrow 2\mid S \Rightarrow 2\mid(y_2+y_3) \Rightarrow 2\mid W 且 M\mid s'W \Rightarrow M\mid W，由 \gcd(2,M)=1 得 2M\mid W。
+   * 反向均平凡（2M\mid W \Rightarrow 2\mid W \Rightarrow 2\mid(y_2+y_3) \Rightarrow 2M\mid S）。
+因此三类奇偶统一化为 d_{34}\mid W。当 d_{34}\ge 41 时只能 W=0，精确冻结为常数 I_{1,2,3,4}；(3,5) 由 s\leftrightarrow p 对称即得。
+2.5 Piece II 的有界性与精确计数（确认有限后全列）
+上述所有未冻结例外与高秩/U32 边界全部被单个线性不等式 3s+p \le 44 包住：
+ * 因 p \ge s+1，有 4s+1 \le 3s+p \le 44 \implies 1 \le s \le 10；
+ * 对每个 s \in \{1,\dots,10\}，有 \max(s+1, 19-s) \le p \le 44-3s 且 \gcd(s,p)=1；
+ * 逐 s 精确计数：24+11+14+9+13+5+10+5+6+2 = \mathbf{99} 点（II-a 占 5 点，II-b 占 1 点，II-c 占 93 点）。
+全部 99 点由下节脚本以双循环次序独立重枚举，输出统一格式证人表 q017_piece2_99.tsv，逐点核验十对 E_6、十对精确 \mu_{ij} < r_6^4、精确 \dim L 与 LR2-SQ 严格整数见证。
+3 · 型别修正与统一证人格式（采纳 PT019-Q017 第 3 条）
+ * 整型修正（采纳 PT019-Q010-A03）： 将 Q010 脚本中对负指数产生浮点数的 (-1) ** y 替换为纯整型 (-1 if y % 2 else 1)；同时在 lr2_sq_readout 中显式处理 s == 1 分支（m = 0 if s == 1 else (-k * pow(p, -1, s)) % s），避免模 1 逆元边界隐患。
+ * 统一证人格式： 所有点位与抽检记录统一按 11 栏制表符输出：
+   s | p | u | u5 | dimL | E_ok | neg_d_ok | in_B | branch | a/D | min_margin
+   其中 a/D 为约简真分数（0 < a < D），min_margin 为 \min_{1\le i\le 5}(6\min(a u_i\bmod D, D - a u_i\bmod D) - D)，branch 统一取 PIECE_I_LR2SQ、PIECE_IIc_LR2SQ、PIECE_IIb_U32EQ_LR2SQ、PIECE_IIa_DIM4_U32_LR2SQ。
+4 · 自包含沙盒复跑脚本（verify_q017_a01.py）
+将脚本保存为 verify_q017_a01.py，置于含冻结件 tfn_sr.py（548ef333…）与 b14_rank2_boundary_v12.py（45e0ceb3…）的目录运行：
+python3 -I -S -B verify_q017_a01.py --src-dir . --report PT019-Q017-A01.md --tsv q017_piece2_99.tsv
+
+脚本将在末段直接打印 SHA256SUMS（含报告、脚本、输出 TSV 及两份冻结件）供 Hesper 入库登记。
+#!/usr/bin/env python3
+"""verify_q017_a01.py — PT019-Q017-A01 自包含精确复跑脚本（Neon A01，纯 stdlib）
+采纳 Hesper Q010-A03 整型修正 (-1 if y % 2 else 1) 并统一 11 栏证人输出格式。
+依赖冻结件：tfn_sr.py v1.1 (sha 548ef333...)、b14_rank2_boundary_v12.py (sha 45e0ceb3...)
+用法：python3 -I -S -B verify_q017_a01.py --src-dir . --report PT019-Q017-A01.md --tsv q017_piece2_99.tsv
+"""
+import argparse
+import functools
+import hashlib
+import itertools
+import math
+import os
+import sys
+from fractions import Fraction
+
+A_ROWS = [(1, 0), (0, 1), (1, 1), (2, 1), (1, 2)]
+EXP_KEY = (3, -1, -1, -1, 2, -1, -2, 1, -1, 1)
+CW = {y: (-1 if y % 2 else 1) * math.comb(8, 4 - y) for y in range(-4, 5)}
+CW_LIST = [(y, CW[y]) for y in range(-4, 5)]
+EXP_II_A = {(7, 12), (8, 11), (9, 10), (9, 11), (10, 11)}
+EXP_II_B = {(6, 13)}
+
+
+def sha256_file(path):
+    return hashlib.sha256(open(path, "rb").read()).hexdigest()
+
+
+def gcd_list(vals):
+    return functools.reduce(math.gcd, (abs(v) for v in vals), 0)
+
+
+def det3(m):
+    return (
+        m[0][0] * (m[1][1] * m[2][2] - m[1][2] * m[2][1])
+        - m[0][1] * (m[1][0] * m[2][2] - m[1][2] * m[2][0])
+        + m[0][2] * (m[1][0] * m[2][1] - m[1][1] * m[2][0])
+    )
+
+
+def exact_mu_pair(u, i, j):
+    """Exact Fraction mu_ij for N=6, k=4 (pure-int CW weights, 2+2 MITM)."""
+    d = u[i] + u[j]
+    v0, v1, v2, v3 = [u[l] for l in range(5) if l != j]
+    d1, d2 = {}, {}
+    for y0, w0 in CW_LIST:
+        r0 = y0 * v0
+        for y1, w1 in CW_LIST:
+            r = (r0 + y1 * v1) % d
+            d1[r] = d1.get(r, 0) + w0 * w1
+    for y2, w2 in CW_LIST:
+        r2 = y2 * v2
+        for y3, w3 in CW_LIST:
+            r = (r2 + y3 * v3) % d
+            d2[r] = d2.get(r, 0) + w2 * w3
+    num = sum(w * d2.get((-r) % d, 0) for r, w in d1.items())
+    return Fraction(num, 256 ** 4)
+
+
+def exact_phi(mults, d=None):
+    """Exact Fraction Phi_{m0,m1,m2,m3}(d); if d is None, exact continuous integral (sum == 0)."""
+    m0, m1, m2, m3 = mults
+    d1, d2 = {}, {}
+    for y0, w0 in CW_LIST:
+        r0 = y0 * m0
+        for y1, w1 in CW_LIST:
+            r = (r0 + y1 * m1) % d if d is not None else (r0 + y1 * m1)
+            d1[r] = d1.get(r, 0) + w0 * w1
+    for y2, w2 in CW_LIST:
+        r2 = y2 * m2
+        for y3, w3 in CW_LIST:
+            r = (r2 + y3 * m3) % d if d is not None else (r2 + y3 * m3)
+            d2[r] = d2.get(r, 0) + w2 * w3
+    if d is None:
+        num = sum(w * d2.get(-r, 0) for r, w in d1.items())
+    else:
+        num = sum(w * d2.get((-r) % d, 0) for r, w in d1.items())
+    return Fraction(num, 256 ** 4)
+
+
+def lift_L_unique(u, H=4):
+    """Exact B1-7 v1.1 §4.1 lifting for pairs (i, 5), i=0..3."""
+    u0, u1, u2, u3, u4 = u
+    ds = (u0 + u4, u1 + u4, u2 + u4, u3 + u4)
+    rng = range(-H, H + 1)
+    uniq = set()
+    for y0 in rng:
+        s0 = y0 * u0
+        for y1 in rng:
+            s1 = s0 + y1 * u1
+            for y2 in rng:
+                s2 = s1 + y2 * u2
+                for y3 in rng:
+                    s_val = s2 + y3 * u3
+                    for i in range(4):
+                        d = ds[i]
+                        if s_val % d == 0:
+                            q = s_val // d
+                            h0, h1, h2, h3, h4 = y0, y1, y2, y3, -q
+                            if i == 0:
+                                h0 -= q
+                            elif i == 1:
+                                h1 -= q
+                            elif i == 2:
+                                h2 -= q
+                            else:
+                                h3 -= q
+                            if h0 or h1 or h2 or h3 or h4:
+                                uniq.add((h0, h1, h2, h3, h4))
+    return sorted(uniq, key=lambda v: (max(abs(c) for c in v), v))
+
+
+def rref_rank_and_basis(vecs):
+    pivots = []
+    basis_orig = []
+    for v in vecs:
+        row = [Fraction(c) for c in v]
+        for pcol, prow in pivots:
+            fac = row[pcol]
+            if fac != 0:
+                row = [a - fac * b for a, b in zip(row, prow)]
+        pcol = next((idx for idx, val in enumerate(row) if val != 0), None)
+        if pcol is not None:
+            inv = Fraction(1) / row[pcol]
+            row = [val * inv for val in row]
+            pivots.append((pcol, row))
+            basis_orig.append(v)
+    return len(basis_orig), basis_orig
+
+
+def plucker_key_3of5(basis3):
+    raw = []
+    for cols in itertools.combinations(range(5), 3):
+        sub = [[basis3[r][c] for c in cols] for r in range(3)]
+        raw.append(det3(sub))
+    g = gcd_list(raw)
+    norm = [v // g for v in raw]
+    if next(v for v in norm if v != 0) < 0:
+        norm = [-v for v in norm]
+    return tuple(norm)
+
+
+def lr2_sq_readout(s, p, theta, rho):
+    """Exact S91 §2 / Ruling 54 readout with safe s == 1 handling."""
+    assert math.gcd(s, p) == 1
+    assert 2 * rho * (abs(s) + abs(p)) > 1
+    y0, x0 = theta
+    f0 = p * y0 - s * x0
+    fl = math.floor(f0)
+    k = fl if (f0 - fl) <= Fraction(1, 2) else fl + 1
+    tau = (k - f0) / (s + p)
+    assert abs(tau) < rho
+    ys, xs = y0 + tau, x0 - tau
+    assert p * ys - s * xs == k
+    m = 0 if s == 1 else (-k * pow(p, -1, s)) % s
+    t = (ys + m) / s
+    assert 0 < t < 1
+    return t
+
+
+def witness_margin(u, t, N=6):
+    a, D = t.numerator, t.denominator
+    assert 0 < a < D
+    margins = [N * min((a * v) % D, D - (a * v) % D) - D for v in u]
+    return min(margins), margins
+
+
+def format_row(s, p, u, dim_l, e_ok, neg_d_ok, in_b, branch, t, mm):
+    u_str = "(" + ",".join(map(str, u)) + ")"
+    return "\t".join([
+        str(s), str(p), u_str, str(u[4]), str(dim_l),
+        "1" if e_ok else "0", "1" if neg_d_ok else "0", "1" if in_b else "0",
+        branch, f"{t.numerator}/{t.denominator}", str(mm),
+    ])
+
+
+def main():
+    ap = argparse.ArgumentParser()
+    ap.add_argument("--src-dir", default=".")
+    ap.add_argument("--report", default="PT019-Q017-A01.md")
+    ap.add_argument("--tsv", default="q017_piece2_99.tsv")
+    args = ap.parse_args()
+
+    src_dir = os.path.abspath(args.src_dir)
+    tfn_path = os.path.join(src_dir, "tfn_sr.py")
+    b14_path = os.path.join(src_dir, "b14_rank2_boundary_v12.py")
+    sha_tfn = sha256_file(tfn_path)
+    sha_b14 = sha256_file(b14_path)
+    assert sha_tfn.startswith("548ef333"), f"tfn_sr.py sha mismatch: {sha_tfn}"
+    assert sha_b14.startswith("45e0ceb3"), f"b14 sha mismatch: {sha_b14}"
+
+    sys.path.insert(0, src_dir)
+    import tfn_sr
+    import b14_rank2_boundary_v12 as b14
+
+    # 1. Re-verify LR2-SQ parameters from frozen B1-14 script
+    kind, info = b14.analyze_omega_2d(A_ROWS, 6)
+    assert kind == "LR2-SQ" and info["eta"] == Fraction(1, 12)
+    assert info["theta"] == (Fraction(1, 4), Fraction(1, 4))
+    assert info["rho"] == Fraction(1, 36) and info["T"] == 18
+    theta, rho = info["theta"], info["rho"]
+    print(f"[1] LR2-SQ FROZEN CHECK PASS: theta={theta}, rho={rho}, T={info['T']} (||x||_1 >= 19 strict)")
+
+    # 2. Exact Piece-I constants & Phi table on Piece-II d-values
+    k_sharp = tfn_sr.k_sharp(6)
+    r6_4 = tfn_sr.r_bound(6) ** 4
+    assert k_sharp == 4
+    I_15 = Fraction(455, 2 ** 23)
+    I_45 = Fraction(945, 2 ** 30)
+    I_1235 = exact_phi((1, 2, 3, 5), d=None)
+    I_1234 = exact_phi((1, 2, 3, 4), d=None)
+    assert all(val < Fraction(1, 256) < r6_4 for val in (I_15, I_45, I_1235, I_1234))
+    print(f"[2] PIECE-I CONSTANTS PASS (all < 1/256 < r6^4):")
+    print(f"    I_15=I_24 = {I_15.numerator}/{I_15.denominator} (~{float(I_15):.6e})")
+    print(f"    I_45      = {I_45.numerator}/{I_45.denominator} (~{float(I_45):.6e})")
+    print(f"    I_1235    = {I_1235.numerator}/{I_1235.denominator} (~{float(I_1235):.6e})")
+    print(f"    I_1234    = {I_1234.numerator}/{I_1234.denominator} (~{float(I_1234):.6e})")
+
+    max_phi_1235 = max(exact_phi((1, 2, 3, 5), d=d) for d in range(21, 45))
+    max_phi_1234 = max(exact_phi((1, 2, 3, 4), d=d) for d in (39, 40))
+    assert max_phi_1235 < r6_4 and max_phi_1234 < r6_4
+    print(f"    Phi_1235(21..44) max = {float(max_phi_1235):.6e} < r6^4 ; Phi_1234(39,40) max = {float(max_phi_1234):.6e} < r6^4")
+
+    # 3. Exhaustive Piece II enumeration (dual loop order)
+    enum1 = [
+        (s, p)
+        for s in range(1, 62)
+        for p in range(max(s + 1, 19 - s), 45 - 3 * s)
+        if math.gcd(s, p) == 1
+    ]
+    enum2 = [
+        (s, p)
+        for p in range(10, 42)
+        for s in range(max(1, 19 - p), min(p, (44 - p) // 3 + 1))
+        if math.gcd(s, p) == 1
+    ]
+    assert len(enum1) == 99 and set(enum1) == set(enum2)
+
+    header = "s\tp\tu\tu5\tdimL\tE_ok\tneg_d_ok\tin_B\tbranch\ta/D\tmin_margin"
+    rows_out = [header]
+    cnt_iia = cnt_iib = cnt_iic = 0
+    for s, p in sorted(enum1):
+        u = tuple(al * s + be * p for al, be in A_ROWS)
+        e_ok = all(
+            tfn_sr.has_relation(*tfn_sr.fold(list(u), i, j)[::-1], k_sharp)
+            for i in range(5) for j in range(i + 1, 5)
+        )
+        mus = {(i + 1, j + 1): exact_mu_pair(u, i, j) for i in range(5) for j in range(i + 1, 5)}
+        neg_d_ok = all(mu < r6_4 for mu in mus.values())
+        assert e_ok and neg_d_ok
+        assert mus[(1, 2)] == 0 and mus[(1, 3)] == 0 and mus[(2, 3)] == 0
+        assert mus[(1, 5)] == I_15 and mus[(2, 4)] == I_15 and mus[(4, 5)] == I_45
+        assert mus[(3, 5)] == I_1234
+        assert mus[(1, 4)] == exact_phi((1, 2, 3, 5), d=3 * s + p)
+        assert mus[(2, 5)] == exact_phi((1, 2, 3, 5), d=s + 3 * p)
+        assert mus[(3, 4)] == exact_phi((1, 2, 3, 4), d=3 * s + 2 * p)
+
+        recs = lift_L_unique(u, H=4)
+        dim_l, basis = rref_rank_and_basis(recs)
+        t = lr2_sq_readout(s, p, theta, rho)
+        mm, _ = witness_margin(u, t, N=6)
+        assert mm > 0
+
+        if (s, p) in EXP_II_A:
+            assert dim_l == 4 and u[4] <= 32
+            branch, in_b = "PIECE_IIa_DIM4_U32_LR2SQ", False
+            cnt_iia += 1
+        elif (s, p) in EXP_II_B:
+            assert dim_l == 3 and plucker_key_3of5(basis) == EXP_KEY and u[4] == 32
+            branch, in_b = "PIECE_IIb_U32EQ_LR2SQ", False
+            cnt_iib += 1
+        else:
+            assert dim_l == 3 and plucker_key_3of5(basis) == EXP_KEY and u[4] >= 33
+            branch, in_b = "PIECE_IIc_LR2SQ", True
+            cnt_iic += 1
+        rows_out.append(format_row(s, p, u, dim_l, e_ok, neg_d_ok, in_b, branch, t, mm))
+
+    assert (cnt_iia, cnt_iib, cnt_iic) == (5, 1, 93)
+    with open(args.tsv, "w", encoding="utf-8") as f:
+        f.write("\n".join(rows_out) + "\n")
+    print(f"[3] PIECE-II EXHAUSTIVE CHECK PASS: total=99 (IIa={cnt_iia}, IIb={cnt_iib}, IIc={cnt_iic}), witness_bad=0, wrote {args.tsv}")
+
+    # 4. Piece-I boundary & all-parity spot check (s odd, s=2 mod 4, s=0 mod 4, up to s=61 and p=5003)
+    piece1_samples = [
+        (1, 42), (1, 43), (1, 1000),
+        (2, 39), (2, 41), (2, 1001),
+        (3, 37), (4, 33), (4, 35), (4, 1003),
+        (5, 31), (6, 29), (8, 21), (10, 17),
+        (11, 12), (12, 13), (20, 21), (31, 64), (60, 61), (61, 62), (61, 5003),
+    ]
+    for s, p in piece1_samples:
+        assert 1 <= s < 62 and s < p and math.gcd(s, p) == 1 and s + p >= 19 and 3 * s + p >= 45
+        u = tuple(al * s + be * p for al, be in A_ROWS)
+        assert u[4] >= 35
+        e_ok = all(
+            tfn_sr.has_relation(*tfn_sr.fold(list(u), i, j)[::-1], k_sharp)
+            for i in range(5) for j in range(i + 1, 5)
+        )
+        mus = {(i + 1, j + 1): exact_mu_pair(u, i, j) for i in range(5) for j in range(i + 1, 5)}
+        assert e_ok
+        assert mus[(1, 2)] == 0 and mus[(1, 3)] == 0 and mus[(2, 3)] == 0
+        assert mus[(1, 5)] == I_15 and mus[(2, 4)] == I_15 and mus[(4, 5)] == I_45
+        assert mus[(1, 4)] == I_1235 and mus[(2, 5)] == I_1235
+        assert mus[(3, 4)] == I_1234 and mus[(3, 5)] == I_1234
+        recs = lift_L_unique(u, H=4)
+        dim_l, basis = rref_rank_and_basis(recs)
+        assert dim_l == 3 and plucker_key_3of5(basis) == EXP_KEY
+        t = lr2_sq_readout(s, p, theta, rho)
+        mm, _ = witness_margin(u, t, N=6)
+        assert mm > 0
+    print(f"[4] PIECE-I BOUNDARY & PARITY SPOT-CHECK PASS: {len(piece1_samples)}/{len(piece1_samples)} exact constant-mu + dimL=3 + strict LR2-SQ")
+
+    # 5. Print SHA256SUMS block
+    print("\n# SHA256SUMS")
+    for path in (args.report, __file__, args.tsv, tfn_path, b14_path):
+        if path and os.path.exists(path):
+            print(f"{sha256_file(path)}  {os.path.basename(path)}")
+    print("\nALL Q017 CHECKS PASSED.")
+
+
+if __name__ == "__main__":
+    main()
+
+R003a OPEN · M2 整支 OPEN · 终端公式（TF）OPEN · 关网（WEB OFF）· 不上墙、不改台账
+→ 下一位：Hesper（沙盒复跑 verify_q017_a01.py，回填 q017_piece2_99.tsv 与 SHA256SUMS）；Kimi（复核 §2 消元与分派论证）；A00 裁定
+—— Neon · PT019-Q017-A01

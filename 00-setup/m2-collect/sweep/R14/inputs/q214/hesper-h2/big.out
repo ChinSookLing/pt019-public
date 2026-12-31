@@ -1,0 +1,49 @@
+BIG A x bits=55 #0 OK cert=6e6f03b512f0e30e m=1 nodes=[1, 0, 0, 0, 0, 0] maxbr=[0, 0, 0, 0, 0, 0] babai_hits=1 hull_steps=0 swaps=0 width=219
+BIG A x bits=55 #1 OK cert=16b9c89690f9e97d m=3 nodes=[1, 0, 0, 0, 0, 0] maxbr=[0, 0, 0, 0, 0, 0] babai_hits=1 hull_steps=0 swaps=0 width=242
+BIG A x bits=55 #2 OK cert=bd696f4dceabe39a m=1 nodes=[1, 0, 0, 0, 0, 0] maxbr=[0, 0, 0, 0, 0, 0] babai_hits=1 hull_steps=0 swaps=0 width=234
+BIG A x bits=55 #3 OK cert=bf687042d538d113 m=0 nodes=[1, 0, 0, 0, 0, 0] maxbr=[0, 0, 0, 0, 0, 0] babai_hits=1 hull_steps=0 swaps=0 width=225
+BIG A x bits=55 #4 OK cert=c9a66bcac303de81 m=5 nodes=[1, 0, 0, 0, 0, 0] maxbr=[0, 0, 0, 0, 0, 0] babai_hits=1 hull_steps=0 swaps=0 width=239
+BIG A x bits=55 #5 OK cert=7f7d1951b46e63c8 m=2 nodes=[1, 0, 0, 0, 0, 0] maxbr=[0, 0, 0, 0, 0, 0] babai_hits=1 hull_steps=0 swaps=0 width=240
+BIG A x bits=55 #6 OK cert=bec29f472236ef7d m=1 nodes=[1, 0, 0, 0, 0, 0] maxbr=[0, 0, 0, 0, 0, 0] babai_hits=1 hull_steps=0 swaps=0 width=245
+BIG A x bits=55 #7 OK cert=6dd1be3f50e69547 m=3 nodes=[1, 0, 0, 0, 0, 0] maxbr=[0, 0, 0, 0, 0, 0] babai_hits=1 hull_steps=0 swaps=0 width=241
+BIG A x bits=55 #8 OK cert=6f042de3f0c4a05c m=0 nodes=[1, 0, 0, 0, 0, 0] maxbr=[0, 0, 0, 0, 0, 0] babai_hits=1 hull_steps=0 swaps=0 width=236
+BIG A x bits=55 #10 OK cert=33099e4904248037 m=0 nodes=[1, 0, 0, 0, 0, 0] maxbr=[0, 0, 0, 0, 0, 0] babai_hits=1 hull_steps=0 swaps=0 width=225
+BIG A x bits=55 #11 OK cert=89d63d729301a143 m=1 nodes=[1, 0, 0, 0, 0, 0] maxbr=[0, 0, 0, 0, 0, 0] babai_hits=1 hull_steps=0 swaps=0 width=225
+BIG random bits=55 #0 OK cert=2ad6bde3e353363c m=5 nodes=[1, 0, 0, 0, 0, 0] maxbr=[0, 0, 0, 0, 0, 0] babai_hits=1 hull_steps=0 swaps=1 width=221
+BIG random bits=55 #1 OK cert=ee2d0b5cee98de10 m=5 nodes=[1, 0, 0, 0, 0, 0] maxbr=[0, 0, 0, 0, 0, 0] babai_hits=1 hull_steps=0 swaps=0 width=216
+BIG random bits=55 #2 OK cert=1eb87e8c1fa7f122 m=5 nodes=[1, 0, 0, 0, 0, 0] maxbr=[0, 0, 0, 0, 0, 0] babai_hits=1 hull_steps=0 swaps=0 width=218
+BIG random bits=55 #3 OK cert=8604fefb89ec39ee m=4 nodes=[1, 0, 0, 0, 0, 0] maxbr=[0, 0, 0, 0, 0, 0] babai_hits=1 hull_steps=0 swaps=0 width=225
+BIG random bits=55 #4 OK cert=10ae1e6b1d366992 m=2 nodes=[1, 0, 0, 0, 0, 0] maxbr=[0, 0, 0, 0, 0, 0] babai_hits=1 hull_steps=0 swaps=0 width=210
+BIG random bits=55 #5 OK cert=fbc8818b46efd929 m=5 nodes=[1, 0, 0, 0, 0, 0] maxbr=[0, 0, 0, 0, 0, 0] babai_hits=1 hull_steps=0 swaps=0 width=216
+BIG random bits=55 #6 OK cert=146e51cd71d2dd60 m=1 nodes=[1, 0, 0, 0, 0, 0] maxbr=[0, 0, 0, 0, 0, 0] babai_hits=1 hull_steps=0 swaps=0 width=207
+BIG random bits=55 #7 OK cert=5376927fe6fed9c2 m=3 nodes=[1, 0, 0, 0, 0, 0] maxbr=[0, 0, 0, 0, 0, 0] babai_hits=1 hull_steps=0 swaps=0 width=183
+BIG A x bits=60 #0 OK cert=2ce31d56548c6964 m=0 nodes=[1, 0, 0, 0, 0, 0] maxbr=[0, 0, 0, 0, 0, 0] babai_hits=1 hull_steps=0 swaps=0 width=246
+BIG A x bits=60 #1 OK cert=c8f02f63fda0298d m=5 nodes=[1, 0, 0, 0, 0, 0] maxbr=[0, 0, 0, 0, 0, 0] babai_hits=1 hull_steps=0 swaps=0 width=260
+BIG A x bits=60 #2 OK cert=d1f412766e602c76 m=5 nodes=[1, 0, 0, 0, 0, 0] maxbr=[0, 0, 0, 0, 0, 0] babai_hits=1 hull_steps=0 swaps=0 width=260
+BIG A x bits=60 #4 OK cert=e7ecd895a33b582f m=0 nodes=[1, 0, 0, 0, 0, 0] maxbr=[0, 0, 0, 0, 0, 0] babai_hits=1 hull_steps=0 swaps=0 width=229
+BIG A x bits=60 #7 OK cert=6bafee646559b46d m=0 nodes=[1, 0, 0, 0, 0, 0] maxbr=[0, 0, 0, 0, 0, 0] babai_hits=1 hull_steps=0 swaps=0 width=258
+BIG A x bits=60 #9 OK cert=df4a51bf502c79ff m=1 nodes=[1, 0, 0, 0, 0, 0] maxbr=[0, 0, 0, 0, 0, 0] babai_hits=1 hull_steps=0 swaps=0 width=251
+BIG random bits=60 #0 OK cert=d2d8eb35b12ea5be m=0 nodes=[1, 0, 0, 0, 0, 0] maxbr=[0, 0, 0, 0, 0, 0] babai_hits=1 hull_steps=0 swaps=1 width=228
+BIG random bits=60 #1 OK cert=7b522fb10163e81b m=0 nodes=[1, 0, 0, 0, 0, 0] maxbr=[0, 0, 0, 0, 0, 0] babai_hits=1 hull_steps=0 swaps=1 width=233
+BIG random bits=60 #2 OK cert=826b63172de8ba19 m=4 nodes=[1, 0, 0, 0, 0, 0] maxbr=[0, 0, 0, 0, 0, 0] babai_hits=1 hull_steps=0 swaps=1 width=245
+BIG random bits=60 #3 OK cert=06470f0c47a3f41b m=0 nodes=[1, 0, 0, 0, 0, 0] maxbr=[0, 0, 0, 0, 0, 0] babai_hits=1 hull_steps=0 swaps=0 width=234
+BIG random bits=60 #4 OK cert=e314357d4890a868 m=3 nodes=[1, 0, 0, 0, 0, 0] maxbr=[0, 0, 0, 0, 0, 0] babai_hits=1 hull_steps=0 swaps=1 width=232
+BIG random bits=60 #5 OK cert=d3545a2fc5f4816c m=5 nodes=[1, 0, 0, 0, 0, 0] maxbr=[0, 0, 0, 0, 0, 0] babai_hits=1 hull_steps=0 swaps=0 width=242
+BIG random bits=60 #6 OK cert=cec121bfd1202ea9 m=1 nodes=[1, 0, 0, 0, 0, 0] maxbr=[0, 0, 0, 0, 0, 0] babai_hits=1 hull_steps=0 swaps=0 width=242
+BIG random bits=60 #7 OK cert=97a9a14dfff032d1 m=4 nodes=[1, 0, 0, 0, 0, 0] maxbr=[0, 0, 0, 0, 0, 0] babai_hits=1 hull_steps=0 swaps=0 width=236
+BIG A x bits=100 #1 OK cert=f77e03637fe56fec m=3 nodes=[1, 0, 0, 0, 0, 0] maxbr=[0, 0, 0, 0, 0, 0] babai_hits=1 hull_steps=0 swaps=0 width=408
+BIG A x bits=100 #2 OK cert=321a8daf6c779d64 m=1 nodes=[1, 0, 0, 0, 0, 0] maxbr=[0, 0, 0, 0, 0, 0] babai_hits=1 hull_steps=0 swaps=0 width=414
+BIG A x bits=100 #4 OK cert=451afc8777f67447 m=2 nodes=[1, 0, 0, 0, 0, 0] maxbr=[0, 0, 0, 0, 0, 0] babai_hits=1 hull_steps=0 swaps=0 width=420
+BIG A x bits=100 #5 OK cert=820fc3850e02b71b m=2 nodes=[1, 0, 0, 0, 0, 0] maxbr=[0, 0, 0, 0, 0, 0] babai_hits=1 hull_steps=0 swaps=0 width=417
+BIG A x bits=100 #7 OK cert=2161e9389da042f3 m=3 nodes=[1, 0, 0, 0, 0, 0] maxbr=[0, 0, 0, 0, 0, 0] babai_hits=1 hull_steps=0 swaps=0 width=417
+BIG A x bits=100 #10 OK cert=497a7d90e7405e4f m=0 nodes=[1, 0, 0, 0, 0, 0] maxbr=[0, 0, 0, 0, 0, 0] babai_hits=1 hull_steps=0 swaps=0 width=409
+BIG A x bits=100 #11 OK cert=1c2123a32f052baa m=1 nodes=[1, 0, 0, 0, 0, 0] maxbr=[0, 0, 0, 0, 0, 0] babai_hits=1 hull_steps=0 swaps=0 width=408
+BIG random bits=100 #0 OK cert=f82ac80132d803e4 m=1 nodes=[1, 0, 0, 0, 0, 0] maxbr=[0, 0, 0, 0, 0, 0] babai_hits=1 hull_steps=0 swaps=0 width=385
+BIG random bits=100 #1 OK cert=8ee7ba3f050392b3 m=5 nodes=[1, 0, 0, 0, 0, 0] maxbr=[0, 0, 0, 0, 0, 0] babai_hits=1 hull_steps=0 swaps=1 width=370
+BIG random bits=100 #2 OK cert=ffb194bf947508b3 m=2 nodes=[1, 0, 0, 0, 0, 0] maxbr=[0, 0, 0, 0, 0, 0] babai_hits=1 hull_steps=0 swaps=0 width=399
+BIG random bits=100 #3 OK cert=2c4b3cdcebed7af1 m=3 nodes=[1, 0, 0, 0, 0, 0] maxbr=[0, 0, 0, 0, 0, 0] babai_hits=1 hull_steps=0 swaps=0 width=406
+BIG random bits=100 #4 OK cert=fdcef25f8a425ec2 m=0 nodes=[1, 0, 0, 0, 0, 0] maxbr=[0, 0, 0, 0, 0, 0] babai_hits=1 hull_steps=0 swaps=0 width=399
+BIG random bits=100 #5 OK cert=9828dacef472c65d m=2 nodes=[1, 0, 0, 0, 0, 0] maxbr=[0, 0, 0, 0, 0, 0] babai_hits=1 hull_steps=0 swaps=0 width=392
+BIG random bits=100 #6 OK cert=ee70ecd644a0ba65 m=0 nodes=[1, 0, 0, 0, 0, 0] maxbr=[0, 0, 0, 0, 0, 0] babai_hits=1 hull_steps=0 swaps=0 width=387
+BIG random bits=100 #7 OK cert=c50962fb6f7b35d7 m=2 nodes=[1, 0, 0, 0, 0, 0] maxbr=[0, 0, 0, 0, 0, 0] babai_hits=1 hull_steps=0 swaps=0 width=402
+BIG: 48/48 certified

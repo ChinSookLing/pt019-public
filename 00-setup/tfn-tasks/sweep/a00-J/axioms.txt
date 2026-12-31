@@ -1,0 +1,10 @@
+'PacketJ.threshold' depends on axioms: [propext]
+'PacketJ.slope' depends on axioms: [propext]
+'PacketJ.window' depends on axioms: [propext, Quot.sound]
+'PacketJ.half_lower' depends on axioms: [propext, Quot.sound]
+'PacketJ.right_end' depends on axioms: [propext, Quot.sound]
+'PacketJ.six' depends on axioms: [propext, Quot.sound]
+'PacketJ.ceiling_examples' does not depend on any axioms
+'PacketJ.equality_kept' does not depend on any axioms
+'PacketJ.residual' depends on axioms: [propext, Quot.sound]
+'PacketJ.return_both' depends on axioms: [propext, Classical.choice, Quot.sound]

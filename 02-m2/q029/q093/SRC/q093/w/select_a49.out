@@ -1,0 +1,6 @@
+SELECT a49 n=990 (U = F_990 p - F_989 q, up to 689 bits): branch=plane-middle Z=7 D=301, closed certificate OK
+SELECT a49 n=999 (U = F_999 p - F_998 q, up to 695 bits): RecursionError
+SELECT a49 n=1000 (U = F_1000 p - F_999 q, up to 696 bits): RecursionError
+SELECT a49 n=1001 (U = F_1001 p - F_1000 q, up to 697 bits): RecursionError
+SELECT a49 n=1100 (U = F_1100 p - F_1099 q, up to 765 bits): RecursionError
+SELECT a49 n=1101 (U = F_1101 p - F_1100 q, up to 766 bits): RecursionError

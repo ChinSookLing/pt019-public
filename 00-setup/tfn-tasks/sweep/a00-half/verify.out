@@ -1,0 +1,11 @@
+N/ell >= 10000 unmarked/ell < 10^(-62)
+N/ell >= 50000000 unmarked/ell < 10^(-413)
+tail ppm <= 17400 qualifying q/N count in ppm >= 2459
+odd N 5 all 4 even-optimal times blocked in both families
+odd N 7 all 4 even-optimal times blocked in both families
+odd N 25 all 24 even-optimal times blocked in both families
+odd N 101 all 64 even-optimal times blocked in both families
+N=10 v=24 two marks on 6,8
+expanded marks 181620 on 20180 18162 v%8= 4
+stripe 67108864 e,o,h 22369621 44739241 11184809 q 32212262 strict time 15675063/504929240219648 opposite blocker 16106131
+concentrated h 14428406 span 28856810

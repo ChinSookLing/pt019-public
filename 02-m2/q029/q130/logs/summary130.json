@@ -1,0 +1,136 @@
+{
+ "nat": {
+  "edge": true,
+  "stress": true,
+  "w6": true
+ },
+ "edge_certify": {
+  "certify.calls": 3173,
+  "certify.eq": 616,
+  "certify.route.LR2-SQ": 1321,
+  "certify.route.table": 1852,
+  "r7.calls": 1852,
+  "r7.closed": 1852,
+  "r7.eq": 616,
+  "r7.ok": 1852
+ },
+ "replay": {
+  "files": [
+   "replay45",
+   "replay45_10",
+   "replay45_11",
+   "replay45_12",
+   "replay45_19",
+   "replay45_22",
+   "replay45_8"
+  ],
+  "replayed": 24,
+  "identical": 24,
+  "closed": 24,
+  "eq": 6,
+  "wall_s": 1539.1,
+  "by": {
+   "3/LR2-SQ": 3,
+   "3/ZR3": 1,
+   "2/ZR3": 1,
+   "3/table": 4,
+   "1/table": 8,
+   "2/table": 7
+  }
+ },
+ "dir0": {
+  "files": [
+   "dir0"
+  ],
+  "inputs": 30,
+  "status": {
+   "DomainError7:dispatch7: E7 false (u not in the CL7 re": 30
+  },
+  "closed": 0,
+  "eq": 0,
+  "how": {},
+  "reduce12": {},
+  "u6_max": 9982497,
+  "k1_ratio_max": 0,
+  "wall_s": 11.8,
+  "tried": {
+   "dir0": {
+    "gen": 51,
+    "dim3": 3,
+    "dim2": 6,
+    "dim5": 5,
+    "dim1": 4,
+    "dim4": 3
+   }
+  }
+ },
+ "dir4": {
+  "files": [
+   "dir4",
+   "dir4b"
+  ],
+  "inputs": 180,
+  "status": {
+   "ok": 180
+  },
+  "closed": 180,
+  "eq": 69,
+  "how": {
+   "table": 94,
+   "LR2-SQ": 86
+  },
+  "reduce12": {
+   "0": 180
+  },
+  "u6_max": 1614,
+  "k1_ratio_max": 6.819469556184649e-09,
+  "wall_s": 452.3,
+  "tried": {
+   "dir4": {
+    "gen": 60,
+    "dholds": 30
+   },
+   "dir4b": {
+    "gen": 274,
+    "dholds": 122,
+    "dim5": 1,
+    "E7false": 1
+   }
+  }
+ },
+ "dir5": {
+  "files": [
+   "dir5",
+   "dir5b"
+  ],
+  "inputs": 180,
+  "status": {
+   "ok": 180
+  },
+  "closed": 180,
+  "eq": 112,
+  "how": {
+   "table": 180
+  },
+  "reduce12": {
+   "1": 180
+  },
+  "u6_max": 60,
+  "k1_ratio_max": 1.3476184665025052e-11,
+  "wall_s": 543.3,
+  "tried": {
+   "dir5": {
+    "gen": 45,
+    "dholds": 15
+   },
+   "dir5b": {
+    "gen": 246,
+    "dholds": 96
+   }
+  }
+ },
+ "bad": {
+  "cases": 19
+ },
+ "e0force": "{\"inputs\": 30, \"outcome\": {\"E0Violation\": 30}}"
+}

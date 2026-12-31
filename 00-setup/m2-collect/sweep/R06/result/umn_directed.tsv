@@ -1,0 +1,9 @@
+k	frozen_result	frozen_values_or_error	v2_values	w_max_bits	status
+40	RETURN	[2, -1, 1]	[2, -1, 1]	42	PASS local TEST
+51	RETURN	[2, -1, 1]	[2, -1, 1]	53	PASS local TEST
+52	AssertionError	consecutive-lines lemma violated	[2, -1, 1]	54	PASS local TEST
+53	AssertionError	consecutive-lines lemma violated	[2, -1, 1]	55	PASS local TEST
+61	AssertionError	consecutive-lines lemma violated	[2, -1, 1]	63	PASS local TEST
+62	AssertionError	consecutive-lines lemma violated	[2, -1, 1]	64	PASS local TEST
+200	AssertionError	consecutive-lines lemma violated	[2, -1, 1]	202	PASS local TEST
+1100	OverflowError	int too large to convert to float	[2, -1, 1]	1102	PASS local TEST

@@ -1,0 +1,317 @@
+{
+"calls": {
+"q058:chain6.dot": {
+"calls": 19835,
+"file": "/workspace/work/pt019/q029/q099/frozen/q058/chain6.py",
+"line": 32
+},
+"q058:chain6.ext_unit": {
+"calls": 2,
+"file": "/workspace/work/pt019/q029/q099/frozen/q058/chain6.py",
+"line": 150
+},
+"q058:chain6.solve": {
+"calls": 70,
+"file": "/workspace/work/pt019/q029/q099/frozen/q058/chain6.py",
+"line": 34
+},
+"q058:chain6.zr_readout": {
+"calls": 48,
+"file": "/workspace/work/pt019/q029/q099/frozen/q058/chain6.py",
+"line": 162
+},
+"q058:g1.relation_basis5": {
+"calls": 8,
+"file": "/workspace/work/pt019/q029/q099/frozen/q058/g1.py",
+"line": 26
+},
+"q058:g7.basis_rows": {
+"calls": 24,
+"file": "/workspace/work/pt019/q029/q099/frozen/q058/g7.py",
+"line": 77
+},
+"q058:g7.d_fails_all": {
+"calls": 133,
+"file": "/workspace/work/pt019/q029/q099/frozen/q058/g7.py",
+"line": 40
+},
+"q058:g7.entry": {
+"calls": 2157,
+"file": "/workspace/work/pt019/q029/q099/frozen/q058/g7.py",
+"line": 33
+},
+"q058:g7.in_V": {
+"calls": 43982,
+"file": "/workspace/work/pt019/q029/q099/frozen/q058/g7.py",
+"line": 29
+},
+"q058:g7.int_kernel": {
+"calls": 24,
+"file": "/workspace/work/pt019/q029/q099/frozen/q058/g7.py",
+"line": 83
+},
+"q058:g7.lifts": {
+"calls": 1181,
+"file": "/workspace/work/pt019/q029/q099/frozen/q058/g7.py",
+"line": 53
+},
+"q058:g7.rank": {
+"calls": 2119,
+"file": "/workspace/work/pt019/q029/q099/frozen/q058/g7.py",
+"line": 65
+},
+"q058:m2_first.int_kernel": {
+"calls": 142,
+"file": "/workspace/work/pt019/q029/q099/frozen/q058/m2_first.py",
+"line": 127
+},
+"q058:m2_first.rank_exact": {
+"calls": 766,
+"file": "/workspace/work/pt019/q029/q099/frozen/q058/m2_first.py",
+"line": 82
+},
+"q058:tfn_sr.fold": {
+"calls": 24536,
+"file": "/workspace/work/pt019/q029/q099/frozen/q058/src/tfn_sr.py",
+"line": 83
+},
+"q058:tfn_sr.has_relation": {
+"calls": 24536,
+"file": "/workspace/work/pt019/q029/q099/frozen/q058/src/tfn_sr.py",
+"line": 89
+},
+"q058:tfn_sr.has_relation.sums": {
+"calls": 49000,
+"file": "/workspace/work/pt019/q029/q099/frozen/q058/src/tfn_sr.py",
+"line": 96
+},
+"q058:tfn_sr.k_sharp": {
+"calls": 2,
+"file": "/workspace/work/pt019/q029/q099/frozen/q058/src/tfn_sr.py",
+"line": 60
+},
+"q058:tfn_sr.r_bound": {
+"calls": 4,
+"file": "/workspace/work/pt019/q029/q099/frozen/q058/src/tfn_sr.py",
+"line": 47
+},
+"q058:tfn_sr.s_bound": {
+"calls": 4,
+"file": "/workspace/work/pt019/q029/q099/frozen/q058/src/tfn_sr.py",
+"line": 42
+},
+"q058:tfn_sr.sin_up": {
+"calls": 4,
+"file": "/workspace/work/pt019/q029/q099/frozen/q058/src/tfn_sr.py",
+"line": 37
+},
+"q058:umn.construct": {
+"calls": 22,
+"file": "/workspace/work/pt019/q029/q099/frozen/q058/umn.py",
+"line": 10
+},
+"q058:umn.det": {
+"calls": 242,
+"file": "/workspace/work/pt019/q029/q099/frozen/q058/umn.py",
+"line": 9
+},
+"q058:zrd4.gram_dets": {
+"calls": 32,
+"file": "/workspace/work/pt019/q029/q099/frozen/q058/zrd4.py",
+"line": 35
+},
+"q058:zrd4.gso": {
+"calls": 812,
+"file": "/workspace/work/pt019/q029/q099/frozen/q058/zrd4.py",
+"line": 25
+},
+"q058:zrd4.is_lll": {
+"calls": 24,
+"file": "/workspace/work/pt019/q029/q099/frozen/q058/zrd4.py",
+"line": 55
+},
+"q058:zrd4.lagrange": {
+"calls": 24,
+"file": "/workspace/work/pt019/q029/q099/frozen/q058/zrd4.py",
+"line": 61
+},
+"q058:zrd4.lll": {
+"calls": 24,
+"file": "/workspace/work/pt019/q029/q099/frozen/q058/zrd4.py",
+"line": 41
+},
+"q058:zrd4.n2": {
+"calls": 309,
+"file": "/workspace/work/pt019/q029/q099/frozen/q058/zrd4.py",
+"line": 22
+},
+"q058:zrd4.relation_basis": {
+"calls": 40,
+"file": "/workspace/work/pt019/q029/q099/frozen/q058/zrd4.py",
+"line": 72
+}
+},
+"cov": {
+"q058:g7.int_kernel": [
+84,
+85,
+86,
+87,
+88,
+89,
+90,
+91,
+92,
+93,
+94,
+95,
+96,
+97,
+98,
+99,
+100,
+101,
+102,
+103,
+104,
+105
+],
+"q058:m2_first.int_kernel": [
+129,
+130,
+131,
+132,
+133,
+135,
+136,
+137,
+139,
+140,
+141,
+142,
+143,
+144,
+145,
+146,
+147,
+148,
+149,
+150,
+151,
+152,
+153,
+154,
+155,
+156,
+157,
+158,
+159,
+160
+],
+"q058:zrd4.lagrange": [
+62,
+63,
+64,
+65,
+66,
+67,
+68,
+69,
+70
+],
+"q058:chain6.zr_readout": [
+166,
+167,
+168,
+169,
+171,
+172,
+173,
+174,
+175,
+176,
+177,
+178,
+179,
+180,
+181,
+182,
+183,
+184,
+185,
+186,
+187,
+188,
+189,
+190,
+191,
+192,
+193,
+194
+],
+"q058:zrd4.lll": [
+43,
+44,
+45,
+46,
+47,
+48,
+49,
+50,
+51,
+52,
+53
+]
+},
+"chk": {
+"q058:chain6.zr_readout.r3.fired": 2,
+"q058:chain6.zr_readout.r3.n": 24,
+"q058:chain6.zr_readout.r3.ok": 24,
+"q058:chain6.zr_readout.r3.okc": 24,
+"q058:chain6.zr_readout.r4.fired": 0,
+"q058:chain6.zr_readout.r4.n": 16,
+"q058:chain6.zr_readout.r4.ok": 16,
+"q058:chain6.zr_readout.r4.okc": 16,
+"q058:chain6.zr_readout.r5.fired": 0,
+"q058:chain6.zr_readout.r5.n": 8,
+"q058:chain6.zr_readout.r5.ok": 8,
+"q058:chain6.zr_readout.r5.okc": 8,
+"q058:g7.int_kernel.multi.n": 16,
+"q058:g7.int_kernel.multi.okH": 16,
+"q058:g7.int_kernel.multi.okT": 16,
+"q058:g7.int_kernel.single.n": 8,
+"q058:g7.int_kernel.single.okH": 8,
+"q058:g7.int_kernel.single.okT": 8,
+"q058:m2_first.int_kernel.single.n": 142,
+"q058:m2_first.int_kernel.single.okH": 142,
+"q058:m2_first.int_kernel.single.okT": 142,
+"q058:zrd4.lagrange.n": 24,
+"q058:zrd4.lagrange.ok": 24,
+"q058:zrd4.lagrange.okS": 24,
+"q058:zrd4.lll.n": 24,
+"q058:zrd4.lll.ok": 24,
+"q058:zrd4.lll.okI": 24
+},
+"max": {
+"q058:chain6.zr_readout.r3.cand": 10,
+"q058:chain6.zr_readout.r4.cand": 17,
+"q058:chain6.zr_readout.r5.cand": 26,
+"q058:g7.int_kernel.T": 3,
+"q058:g7.int_kernel.multi.au-in": 2,
+"q058:g7.int_kernel.multi.inb": 3,
+"q058:g7.int_kernel.multi.out-in": 2,
+"q058:g7.int_kernel.multi.out/in x1000": 3000,
+"q058:g7.int_kernel.single.au-in": 0,
+"q058:g7.int_kernel.single.inb": 2,
+"q058:g7.int_kernel.single.out-in": 0,
+"q058:g7.int_kernel.single.out/in x1000": 1000,
+"q058:m2_first.int_kernel.T": 10,
+"q058:m2_first.int_kernel.single.au-in": 0,
+"q058:m2_first.int_kernel.single.inb": 14,
+"q058:m2_first.int_kernel.single.out-in": 1,
+"q058:m2_first.int_kernel.single.out/in x1000": 1076,
+"q058:zrd4.lagrange.T": 4,
+"q058:zrd4.lagrange.ratio x1000": 146,
+"q058:zrd4.lll.it": 23
+}
+}

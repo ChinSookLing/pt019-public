@@ -1,0 +1,37 @@
+TFN_Spec_v02 ok
+GridAux ok
+ShortTrig ok
+ShortAvg ok
+ShortCoef ok
+ShortForb ok
+ShortRatio ok
+ShortGrid ok
+ShortGrid.lean:261:6: warning: 'exact pow_le_pow_left h2 h1 h' tactic does nothing
+note: this linter can be disabled with `set_option linter.unusedTactic false`
+ShortGrid.lean:262:6: warning: 'gcongr' tactic does nothing
+note: this linter can be disabled with `set_option linter.unusedTactic false`
+ShortGrid.lean:261:6: warning: this tactic is never executed
+note: this linter can be disabled with `set_option linter.unreachableTactic false`
+ShortGrid.lean:262:6: warning: this tactic is never executed
+note: this linter can be disabled with `set_option linter.unreachableTactic false`
+ShortGrid.lean:475:6: warning: 'exact Int.gcd_dvd_left _ _' tactic does nothing
+note: this linter can be disabled with `set_option linter.unusedTactic false`
+ShortGrid.lean:475:6: warning: this tactic is never executed
+note: this linter can be disabled with `set_option linter.unreachableTactic false`
+ShortGrid.lean:480:6: warning: 'exact Int.gcd_dvd_right _ _' tactic does nothing
+note: this linter can be disabled with `set_option linter.unusedTactic false`
+ShortGrid.lean:480:6: warning: this tactic is never executed
+note: this linter can be disabled with `set_option linter.unreachableTactic false`
+'PT019Spec.R8Short.grid_gen' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PT019Spec.R8Short.gridA_accept' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PT019Spec.R8Short.gridA_rel' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PT019Spec.R8Short.gridA_rat' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PT019Spec.R8Short.critA_blind' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PT019Spec.R8Short.critA_level0' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PT019Spec.R8Short.G0_accept' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PT019Spec.R8Short.G1' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PT019Spec.R8Short.G1_accept' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+real	1m43.899s
+user	0m52.302s
+sys	0m9.996s

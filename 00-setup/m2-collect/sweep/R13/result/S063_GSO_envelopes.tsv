@@ -1,0 +1,9 @@
+run	slot	k	m	s	calls	env	observed	slack	result
+CL7v6+FP1:replay45	R2	3	4	14	391	[30, 60, 90]	27,28,29	1	PASS
+CL7v6+FP1:replay45	R2	4	5	12	421	[27, 53, 79, 106]	23,27,29,29	2	PASS
+CL6v10:chain6	B5	2	3	13	106	[28, 56]	26,27	1	PASS
+CL6v10:chain6	B5	3	4	12	264	[26, 52, 78]	23,26,28	1	PASS
+CL6v10:chain6	R2	3	4	12	254	[26, 52, 78]	23,26,28	1	PASS
+CL6v10:chain6s	B7	2	3	13	140	[28, 56]	26,28	1	PASS
+CL6v10:chain6s	B7	3	4	12	230	[26, 52, 78]	23,26,28	1	PASS
+CL6v10:chain6s	R2	3	4	12	254	[26, 52, 78]	23,26,28	1	PASS

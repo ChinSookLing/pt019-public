@@ -1,0 +1,22 @@
+PT019-A00-MEASURE-PRE.md: OK
+direct_check.py: OK
+profile_check.py: OK
+direct_check.out: OK
+profile_check.out: OK
+direct.csv: OK
+nontrivial_q5to15.txt: OK
+replay.sh: OK
+A: rows 621 profile coordinates 59205 inside 50030 endpoint-only rows 15
+A: square test passed on all rows. Slope cap 2 fails on 24 rows.
+A: worst slope ratio, row, c, length, left/right loss 9629/3045 145 1/8 29/1232 9629/2310 601/462
+B: distinct internal row-threshold pairs 51731 after union bound 38540
+B: minimum ratio beyond union bound, row, c, A 7384965557/7041974940 606 1/23 321085459/1338557220
+B: zero-length endpoints 1 47 101 515 526 541 552 588 596 602 607 610 612 615 619
+B: one-row ratio test fails 10 times on rows 46 100 145 148 586
+B: first ratio miss (row, c, A, smallest deletion length) 46 1/11 611/2310 27/70
+control Farey c_star 1/8 A 5/84 bound 1/64
+control 593 c_star 3/31 A 61/6510 bound 1/961
+control Fable c_star 3/25 A 4/75 bound 1/625
+control boundary c_star 1/9 A 44/945 bound 1/81
+B: all exact lengths agree. Only named material. TEST, no general proof.
+PASS. Both exact checks agree on the fixed data.

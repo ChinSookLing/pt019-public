@@ -1,0 +1,11 @@
+== A XS[0] reach, Q=2^60, config v5
+module tmp/pt019a/02-m2/q029/q132/cl7chain_v4/dispatch7.py 8b43b6158c88bd0d599988394f62202f3aea2920b162acceb5be9c4be0b166d4
+module tmp/pt019a/02-m2/q029/q132/cl7chain_v4/plane7.py 6f9d792d68e634c9c48a4bc64dbd31316f45a1d3fef5342e4cbe4b6011034c1c
+module workspace/work/pt019/q029/q099/frozen/q058/g7.py da32a0a335ac85c0a1edcb359d5aa8f790ea88025c9e4086da124216fd2730fa
+module tmp/pt019a/02-m2/q029/q210/g2cl7_v4.py e87706427e75f15974c24b83238ec016488927589e601eea8526751cf5eceebb
+u = Q*[0, 0, 0, 0, 3, 3] + [3, 5, 11, 14, 5, 8] = sha:060e0ede3ad2798f
+E7=True all15(d)fail=True lifts=684 dimL=4 max|h|=8 lifts-sha=5d69cc4aaff9519e | every lift kills v1 and v0: True (|h.v0| <= 1058 < 3Q)
+fam(Q) columns (sorted rows) orthogonal to all lifts: [False, False, False]  -> Lambda_fam (rank 3) NOT inside L^perp (rank 2)
+dispatch7: dim 4 route g7.dispatch+certify how LR2-SQ a/D sha 3c9eabf2a25ff1a6 eq False
+rank-2 tail handed to certify: A=((3, 0), (5, 0), (11, 0), (14, 0), (0, 1), (3, 1)) x=sha:0cb46d332d24c16d L=14 |x|_1=about 2^61.00 21L=294 | family_prep calls 0, table polygons 0 | fam(Q) passed to chain_zr: no (dim 4 route)
+A NOT REACHED (XS[0] table call)

@@ -1,0 +1,13 @@
+stage	Q197_n_input	need_coordinate_compare	old_count	slack	CP02_row	scope
+clip1_1	4	12	14	2	33	Q197 count; Q177 Fraction width conditional; one shared slot for 372/375
+clip2_1	5	14	16	2	44	Q197 count; Q177 Fraction width conditional; one shared slot for 372/375
+clip1_2	6	16	18	2	62	Q197 count; Q177 Fraction width conditional; one shared slot for 372/375
+clip2_2	7	18	20	2	73	Q197 count; Q177 Fraction width conditional; one shared slot for 372/375
+clip1_3	8	20	22	2	91	Q197 count; Q177 Fraction width conditional; one shared slot for 372/375
+clip2_3	9	22	24	2	102	Q197 count; Q177 Fraction width conditional; one shared slot for 372/375
+clip1_4	10	24	26	2	120	Q197 count; Q177 Fraction width conditional; one shared slot for 372/375
+clip2_4	11	26	28	2	131	Q197 count; Q177 Fraction width conditional; one shared slot for 372/375
+clip1_5	12	28	30	2	149	Q197 count; Q177 Fraction width conditional; one shared slot for 372/375
+clip2_5	13	30	32	2	160	Q197 count; Q177 Fraction width conditional; one shared slot for 372/375
+clip1_6	14	32	34	2	178	Q197 count; Q177 Fraction width conditional; one shared slot for 372/375
+clip2_6	15	34	36	2	189	Q197 count; Q177 Fraction width conditional; one shared slot for 372/375

@@ -1,0 +1,15 @@
+I 14 frequencies 2 min at escape 1/13
+I 24 frequencies 2 min at escape 1/23
+I 38 frequencies 8 min at escape 1/37
+I 62 frequencies 18 min at escape 1/61
+I 122 frequencies 50 min at escape 1/121
+II 24 single certificates 1012 max coefficient 3598 H 3857 min at u+z 1/12
+II 37 single certificates 3780 max coefficient 9940 H 10648 min at u+z 1/25
+II 60 single certificates 17110 max coefficient 26432 H 28312 min at u+z 1/48
+II 32 mixed certificates 11160 max coefficient 6482 H 6937 min at u+z 1/20
+II 37 mixed certificates 30240 max coefficient 9940 H 10648 min at u+z 1/25
+II 50 mixed certificates 94080 max coefficient 18298 H 19592 min at u+z 1/38
+III 12 two-edge escape 1/11
+III 24 two-edge escape 1/23
+III 50 two-edge escape 1/49
+TEST OK

@@ -1,0 +1,202 @@
+== T4 Q=2^55 x=XS[0] Q210-tag=umn config=cl7chain_v5-test budget=900s
+rank-3 centre (unsorted rows): umn_r7 (v4) ok, ZR failed, frozen r=3 failure bound held True (ratio 1.62e-18)
+log: rank 3: ZR failed, C3 along b1 (|b1|_inf=2, bound ratio 0.000)
+rank-2 tail: A=[(1, 0), (-2, 1), (0, 1), (1, 1), (36028797018963966, 1), (36028797018963967, 1)] x=(3, 11) | |x|_1=14 21L=756604737398243328 -> route table | frozen umn.construct: AssertionError | umn_v2.construct: ok w=(-1, 36028797018963968)
+table route work: plane7 family table after row 4 (36028797018963966, 1) (prefix 6 polygons) has exactly 42891425022576156 polygons (log2 55.25)
+chain_zr not completed: MemoryError table route (d4.witness -> plane7.family_prep) exhausted the 2GB address-space cap
+Q210 same job: chain_zr not completed: AssertionError consecutive-lines lemma violated
+T4 NOT FINISHED (table route, memory cap)
+== T4 Q=2^55 x=XS[0] Q210-tag=v2 config=Q210 threef.umn=umn_v2 (cross-check) budget=900s
+rank-3 centre (unsorted rows): umn_r7 (v4) ok, ZR failed, frozen r=3 failure bound held True (ratio 1.62e-18)
+log: rank 3: ZR failed, C3 along b1 (|b1|_inf=2, bound ratio 0.000)
+rank-2 tail: A=[(1, 0), (-2, 1), (0, 1), (1, 1), (36028797018963966, 1), (36028797018963967, 1)] x=(3, 11) | |x|_1=14 21L=756604737398243328 -> route table | frozen umn.construct: AssertionError | umn_v2.construct: ok w=(-1, 36028797018963968)
+table route work: plane7 family table after row 4 (36028797018963966, 1) (prefix 6 polygons) has exactly 42891425022576156 polygons (log2 55.25)
+chain_zr not completed: MemoryError table route (d4.witness -> plane7.family_prep) exhausted the 2GB address-space cap
+Q210 same job: chain_zr not completed: Slow table route (d4.witness -> plane7) not finished within 15 s
+T4 NOT FINISHED (table route, memory cap)
+== T4 Q=2^55 x=XS[1] Q210-tag=umn config=cl7chain_v5-test budget=120s
+rank-3 centre (unsorted rows): umn_r7 (v4) ok, ZR failed, frozen r=3 failure bound held True (ratio 1.62e-18)
+log: rank 3: ZR failed, C3 along b1 (|b1|_inf=2, bound ratio 0.000) ; rank 2: LR2-SQ 910/276701161105643274249 (|x|_1=184467440737095516166, 21L=756604737398243328)
+rank-2 tail: A=[(1, 0), (-2, 1), (0, 1), (1, 1), (36028797018963966, 1), (36028797018963967, 1)] x=(36893488147419103233, 147573952589676412933) | |x|_1=184467440737095516166 21L=756604737398243328 -> route LR2-SQ | frozen umn.construct: AssertionError | umn_v2.construct: ok w=(-1, 36028797018963968)
+chain_zr certified: route LR2-SQ, a/D sha afdec8d2759b2425, accept (7 min >= D) True
+Q210 same job: chain_zr not completed: AssertionError consecutive-lines lemma violated
+T4 PASS
+== T4 Q=2^55 x=XS[1] Q210-tag=v2 config=Q210 threef.umn=umn_v2 (cross-check) budget=120s
+rank-3 centre (unsorted rows): umn_r7 (v4) ok, ZR failed, frozen r=3 failure bound held True (ratio 1.62e-18)
+log: rank 3: ZR failed, C3 along b1 (|b1|_inf=2, bound ratio 0.000) ; rank 2: LR2-SQ 910/276701161105643274249 (|x|_1=184467440737095516166, 21L=756604737398243328)
+rank-2 tail: A=[(1, 0), (-2, 1), (0, 1), (1, 1), (36028797018963966, 1), (36028797018963967, 1)] x=(36893488147419103233, 147573952589676412933) | |x|_1=184467440737095516166 21L=756604737398243328 -> route LR2-SQ | frozen umn.construct: AssertionError | umn_v2.construct: ok w=(-1, 36028797018963968)
+chain_zr certified: route LR2-SQ, a/D sha afdec8d2759b2425, accept (7 min >= D) True
+Q210 same job: chain_zr certified: route LR2-SQ, a/D sha afdec8d2759b2425, accept (7 min >= D) True
+T4 PASS
+== T4 Q=2^55 x=XS[2] Q210-tag=umn config=cl7chain_v5-test budget=120s
+rank-3 centre (unsorted rows): umn_r7 (v4) ok, ZR failed, frozen r=3 failure bound held True (ratio 1.62e-18)
+log: rank 3: ZR failed, C3 along b1 (|b1|_inf=2, bound ratio 0.000) ; rank 2: LR2-SQ 221360928884514613543/442721857769029238792 (|x|_1=442721857769029238792, 21L=2269814212194730068)
+rank-2 tail: A=[(2, -1), (1, 0), (0, 1), (2, 0), (72057594037927937, -36028797018963968), (72057594037927939, -36028797018963969)] x=(184467440737095516163, 258254417031933722629) | |x|_1=442721857769029238792 21L=2269814212194730068 -> route LR2-SQ | frozen umn.construct: ok (same as v2: True) | umn_v2.construct: ok w=(-1, 1)
+chain_zr certified: route LR2-SQ, a/D sha cc59a871baccbec7, accept (7 min >= D) True
+Q210 same job: chain_zr certified: route LR2-SQ, a/D sha cc59a871baccbec7, accept (7 min >= D) True
+T4 PASS
+== T4 Q=2^55 x=XS[2] Q210-tag=v2 config=Q210 threef.umn=umn_v2 (cross-check) budget=120s
+rank-3 centre (unsorted rows): umn_r7 (v4) ok, ZR failed, frozen r=3 failure bound held True (ratio 1.62e-18)
+log: rank 3: ZR failed, C3 along b1 (|b1|_inf=2, bound ratio 0.000) ; rank 2: LR2-SQ 221360928884514613543/442721857769029238792 (|x|_1=442721857769029238792, 21L=2269814212194730068)
+rank-2 tail: A=[(2, -1), (1, 0), (0, 1), (2, 0), (72057594037927937, -36028797018963968), (72057594037927939, -36028797018963969)] x=(184467440737095516163, 258254417031933722629) | |x|_1=442721857769029238792 21L=2269814212194730068 -> route LR2-SQ | frozen umn.construct: ok (same as v2: True) | umn_v2.construct: ok w=(-1, 1)
+chain_zr certified: route LR2-SQ, a/D sha cc59a871baccbec7, accept (7 min >= D) True
+Q210 same job: chain_zr certified: route LR2-SQ, a/D sha cc59a871baccbec7, accept (7 min >= D) True
+T4 PASS
+== T4 Q=2^60 x=XS[0] Q210-tag=umn config=cl7chain_v5-test budget=900s
+rank-3 centre (unsorted rows): umn_r7 (v4) ok, ZR failed, frozen r=3 failure bound held True (ratio 5.06e-20)
+log: rank 3: ZR failed, C3 along b1 (|b1|_inf=2, bound ratio 0.000)
+rank-2 tail: A=[(1, 0), (-2, 1), (0, 1), (1, 1), (1152921504606846974, 1), (1152921504606846975, 1)] x=(3, 11) | |x|_1=14 21L=24211351596743786496 -> route table | frozen umn.construct: AssertionError | umn_v2.construct: ok w=(-1, 1152921504606846976)
+table route work: plane7 family table after row 4 (1152921504606846974, 1) (prefix 6 polygons) has exactly 1372525600722436878 polygons (log2 60.25)
+chain_zr not completed: MemoryError table route (d4.witness -> plane7.family_prep) exhausted the 2GB address-space cap
+Q210 same job: chain_zr not completed: AssertionError consecutive-lines lemma violated
+T4 NOT FINISHED (table route, memory cap)
+== T4 Q=2^60 x=XS[0] Q210-tag=v2 config=Q210 threef.umn=umn_v2 (cross-check) budget=900s
+rank-3 centre (unsorted rows): umn_r7 (v4) ok, ZR failed, frozen r=3 failure bound held True (ratio 5.06e-20)
+log: rank 3: ZR failed, C3 along b1 (|b1|_inf=2, bound ratio 0.000)
+rank-2 tail: A=[(1, 0), (-2, 1), (0, 1), (1, 1), (1152921504606846974, 1), (1152921504606846975, 1)] x=(3, 11) | |x|_1=14 21L=24211351596743786496 -> route table | frozen umn.construct: AssertionError | umn_v2.construct: ok w=(-1, 1152921504606846976)
+table route work: plane7 family table after row 4 (1152921504606846974, 1) (prefix 6 polygons) has exactly 1372525600722436878 polygons (log2 60.25)
+chain_zr not completed: MemoryError table route (d4.witness -> plane7.family_prep) exhausted the 2GB address-space cap
+Q210 same job: chain_zr not completed: Slow table route (d4.witness -> plane7) not finished within 15 s
+T4 NOT FINISHED (table route, memory cap)
+== T4 Q=2^60 x=XS[1] Q210-tag=umn config=cl7chain_v5-test budget=120s
+rank-3 centre (unsorted rows): umn_r7 (v4) ok, ZR failed, frozen r=3 failure bound held True (ratio 5.06e-20)
+log: rank 3: ZR failed, C3 along b1 (|b1|_inf=2, bound ratio 0.000) ; rank 2: LR2-SQ 1569275433846670190366377515281001110953123899791251576393/1569275433846670191867962074519361076244966789001450094596 (|x|_1=5902958103...
+rank-2 tail: A=[(1, 0), (-2, 1), (0, 1), (1, 1), (1152921504606846974, 1), (1152921504606846975, 1)] x=(1180591620717411303425, 4722366482869645213701) | |x|_1=5902958103587056517126 21L=24211351596743786496 -> route LR2-SQ | frozen umn.construct: AssertionError | umn_v2.construct: ok w=(-1, 1152921504606846976)
+chain_zr certified: route LR2-SQ, a/D sha c84c2b330405202c, accept (7 min >= D) True
+Q210 same job: chain_zr not completed: AssertionError consecutive-lines lemma violated
+T4 PASS
+== T4 Q=2^60 x=XS[1] Q210-tag=v2 config=Q210 threef.umn=umn_v2 (cross-check) budget=120s
+rank-3 centre (unsorted rows): umn_r7 (v4) ok, ZR failed, frozen r=3 failure bound held True (ratio 5.06e-20)
+log: rank 3: ZR failed, C3 along b1 (|b1|_inf=2, bound ratio 0.000) ; rank 2: LR2-SQ 1569275433846670190366377515281001110953123899791251576393/1569275433846670191867962074519361076244966789001450094596 (|x|_1=5902958103...
+rank-2 tail: A=[(1, 0), (-2, 1), (0, 1), (1, 1), (1152921504606846974, 1), (1152921504606846975, 1)] x=(1180591620717411303425, 4722366482869645213701) | |x|_1=5902958103587056517126 21L=24211351596743786496 -> route LR2-SQ | frozen umn.construct: AssertionError | umn_v2.construct: ok w=(-1, 1152921504606846976)
+chain_zr certified: route LR2-SQ, a/D sha c84c2b330405202c, accept (7 min >= D) True
+Q210 same job: chain_zr certified: route LR2-SQ, a/D sha c84c2b330405202c, accept (7 min >= D) True
+T4 PASS
+== T4 Q=2^60 x=XS[2] Q210-tag=umn config=cl7chain_v5-test budget=120s
+rank-3 centre (unsorted rows): umn_r7 (v4) ok, ZR failed, frozen r=3 failure bound held True (ratio 5.06e-20)
+log: rank 3: ZR failed, C3 along b1 (|b1|_inf=2, bound ratio 0.000) ; rank 2: LR2-SQ 7083549724304467814695/14167099448608935641096 (|x|_1=14167099448608935641096, 21L=72634054790231359572)
+rank-2 tail: A=sha:b96118fade00402f (len 123) x=(5902958103587056517123, 8264141345021879123973) | |x|_1=14167099448608935641096 21L=72634054790231359572 -> route LR2-SQ | frozen umn.construct: ok (same as v2: True) | umn_v2.construct: ok w=(-1, 1)
+chain_zr certified: route LR2-SQ, a/D sha e2363e1a3d83464d, accept (7 min >= D) True
+Q210 same job: chain_zr certified: route LR2-SQ, a/D sha e2363e1a3d83464d, accept (7 min >= D) True
+T4 PASS
+== T4 Q=2^60 x=XS[2] Q210-tag=v2 config=Q210 threef.umn=umn_v2 (cross-check) budget=120s
+rank-3 centre (unsorted rows): umn_r7 (v4) ok, ZR failed, frozen r=3 failure bound held True (ratio 5.06e-20)
+log: rank 3: ZR failed, C3 along b1 (|b1|_inf=2, bound ratio 0.000) ; rank 2: LR2-SQ 7083549724304467814695/14167099448608935641096 (|x|_1=14167099448608935641096, 21L=72634054790231359572)
+rank-2 tail: A=sha:b96118fade00402f (len 123) x=(5902958103587056517123, 8264141345021879123973) | |x|_1=14167099448608935641096 21L=72634054790231359572 -> route LR2-SQ | frozen umn.construct: ok (same as v2: True) | umn_v2.construct: ok w=(-1, 1)
+chain_zr certified: route LR2-SQ, a/D sha e2363e1a3d83464d, accept (7 min >= D) True
+Q210 same job: chain_zr certified: route LR2-SQ, a/D sha e2363e1a3d83464d, accept (7 min >= D) True
+T4 PASS
+== T4 Q=2^100 x=XS[0] Q210-tag=umn config=cl7chain_v5-test budget=900s
+rank-3 centre (unsorted rows): umn_r7 (v4) ok, ZR failed, frozen r=3 failure bound held True (ratio 4.6e-32)
+log: rank 3: ZR failed, C3 along b1 (|b1|_inf=2, bound ratio 0.000)
+rank-2 tail: A=[(1, 0), (-2, 1), (0, 1), (1, 1), (1267650600228229401496703205374, 1), (1267650600228229401496703205375, 1)] x=(3, 11) | |x|_1=14 21L=26620662604792817431430767312896 -> route table | frozen umn.construct: AssertionError | umn_v2.construct: ok w=(-1, 1267650600228229401496703205376)
+table route work: plane7 family table after row 4 (1267650600228229401496703205374, 1) (prefix 6 polygons) has exactly 1509107857414558811305599054022 polygons (log2 100.25)
+chain_zr not completed: MemoryError table route (d4.witness -> plane7.family_prep) exhausted the 2GB address-space cap
+Q210 same job: chain_zr not completed: AssertionError consecutive-lines lemma violated
+T4 NOT FINISHED (table route, memory cap)
+== T4 Q=2^100 x=XS[0] Q210-tag=v2 config=Q210 threef.umn=umn_v2 (cross-check) budget=900s
+rank-3 centre (unsorted rows): umn_r7 (v4) ok, ZR failed, frozen r=3 failure bound held True (ratio 4.6e-32)
+log: rank 3: ZR failed, C3 along b1 (|b1|_inf=2, bound ratio 0.000)
+rank-2 tail: A=[(1, 0), (-2, 1), (0, 1), (1, 1), (1267650600228229401496703205374, 1), (1267650600228229401496703205375, 1)] x=(3, 11) | |x|_1=14 21L=26620662604792817431430767312896 -> route table | frozen umn.construct: AssertionError | umn_v2.construct: ok w=(-1, 1267650600228229401496703205376)
+table route work: plane7 family table after row 4 (1267650600228229401496703205374, 1) (prefix 6 polygons) has exactly 1509107857414558811305599054022 polygons (log2 100.25)
+chain_zr not completed: MemoryError table route (d4.witness -> plane7.family_prep) exhausted the 2GB address-space cap
+Q210 same job: chain_zr not completed: Slow table route (d4.witness -> plane7) not finished within 15 s
+T4 NOT FINISHED (table route, memory cap)
+== T4 Q=2^100 x=XS[1] Q210-tag=umn config=cl7chain_v5-test budget=120s
+rank-3 centre (unsorted rows): umn_r7 (v4) ok, ZR failed, frozen r=3 failure bound held True (ratio 4.6e-32)
+log: rank 3: ZR failed, C3 along b1 (|b1|_inf=2, bound ratio 0.000) ; rank 2: LR2-SQ 6257774519299541257016665154791460591809718931747246341851936509629337980620473869604720919259/6257774519299541257016665154796906504841...
+rank-2 tail: A=[(1, 0), (-2, 1), (0, 1), (1, 1), (1267650600228229401496703205374, 1), (1267650600228229401496703205375, 1)] x=(1298074214633706907132624082305025, 5192296858534827628530496329220101) | |x|_1=6490371073168534535663120411525126 21L=26620662604792817431430767312896 -> route LR2-SQ | frozen umn.construct: AssertionError | umn_v2.construct: ok w=(-1, 1267650600228229401496703205376)
+chain_zr certified: route LR2-SQ, a/D sha 5993f263848e4382, accept (7 min >= D) True
+Q210 same job: chain_zr not completed: AssertionError consecutive-lines lemma violated
+T4 PASS
+== T4 Q=2^100 x=XS[1] Q210-tag=v2 config=Q210 threef.umn=umn_v2 (cross-check) budget=120s
+rank-3 centre (unsorted rows): umn_r7 (v4) ok, ZR failed, frozen r=3 failure bound held True (ratio 4.6e-32)
+log: rank 3: ZR failed, C3 along b1 (|b1|_inf=2, bound ratio 0.000) ; rank 2: LR2-SQ 6257774519299541257016665154791460591809718931747246341851936509629337980620473869604720919259/6257774519299541257016665154796906504841...
+rank-2 tail: A=[(1, 0), (-2, 1), (0, 1), (1, 1), (1267650600228229401496703205374, 1), (1267650600228229401496703205375, 1)] x=(1298074214633706907132624082305025, 5192296858534827628530496329220101) | |x|_1=6490371073168534535663120411525126 21L=26620662604792817431430767312896 -> route LR2-SQ | frozen umn.construct: AssertionError | umn_v2.construct: ok w=(-1, 1267650600228229401496703205376)
+chain_zr certified: route LR2-SQ, a/D sha 5993f263848e4382, accept (7 min >= D) True
+Q210 same job: chain_zr certified: route LR2-SQ, a/D sha 5993f263848e4382, accept (7 min >= D) True
+T4 PASS
+== T4 Q=2^100 x=XS[2] Q210-tag=umn config=cl7chain_v5-test budget=120s
+rank-3 centre (unsorted rows): umn_r7 (v4) ok, ZR failed, frozen r=3 failure bound held True (ratio 4.6e-32)
+log: rank 3: ZR failed, C3 along b1 (|b1|_inf=2, bound ratio 0.000) ; rank 2: LR2-SQ 6435/15576890575604482885591488987660296 (|x|_1=15576890575604482885591488987660296, 21L=79861987814378452294292301938772)
+rank-2 tail: A=sha:ca1aaabb90a25cd8 (len 171) x=(6490371073168534535663120411525123, 9086519502435948349928368576135173) | |x|_1=15576890575604482885591488987660296 21L=79861987814378452294292301938772 -> route LR2-SQ | frozen umn.construct: ok (same as v2: True) | umn_v2.construct: ok w=(-1, 1)
+chain_zr certified: route LR2-SQ, a/D sha 072437bdbae56ce1, accept (7 min >= D) True
+Q210 same job: chain_zr certified: route LR2-SQ, a/D sha 072437bdbae56ce1, accept (7 min >= D) True
+T4 PASS
+== T4 Q=2^100 x=XS[2] Q210-tag=v2 config=Q210 threef.umn=umn_v2 (cross-check) budget=120s
+rank-3 centre (unsorted rows): umn_r7 (v4) ok, ZR failed, frozen r=3 failure bound held True (ratio 4.6e-32)
+log: rank 3: ZR failed, C3 along b1 (|b1|_inf=2, bound ratio 0.000) ; rank 2: LR2-SQ 6435/15576890575604482885591488987660296 (|x|_1=15576890575604482885591488987660296, 21L=79861987814378452294292301938772)
+rank-2 tail: A=sha:ca1aaabb90a25cd8 (len 171) x=(6490371073168534535663120411525123, 9086519502435948349928368576135173) | |x|_1=15576890575604482885591488987660296 21L=79861987814378452294292301938772 -> route LR2-SQ | frozen umn.construct: ok (same as v2: True) | umn_v2.construct: ok w=(-1, 1)
+chain_zr certified: route LR2-SQ, a/D sha 072437bdbae56ce1, accept (7 min >= D) True
+Q210 same job: chain_zr certified: route LR2-SQ, a/D sha 072437bdbae56ce1, accept (7 min >= D) True
+T4 PASS
+== T5 directed near-parallel rank-2 tail, Q=2^30 kind=r3 budget=300s
+input: rank 3, sorted u strictly increasing True, gcd(u)=1, u sha d1b12f6728ebbdac
+frozen cl7chain_v4 chain_zr: ok LR2-SQ f49e34568d65fe04
+log: rank 3: ZR failed, C3 along b1 (|b1|_inf=2, bound ratio 0.000) ; rank 2: LR2-SQ 6338252998571284988001585590125/6338253005083369957232016883732 (|x|_1=5497558138886, 21L=22548578304)
+rank-2 tail: |x|_1=5497558138886 > 21L=22548578304 | frozen umn.construct: ok (same as v2: True) | umn_v2: all l.w != 0 True, |v| distinct 5
+v5 chain_zr certified: route LR2-SQ, a/D sha f49e34568d65fe04, independent closed acceptance True
+T5 PASS
+== T5 directed near-parallel rank-2 tail, Q=2^30 kind=r2 budget=300s
+input: rank 2, sorted u strictly increasing True, gcd(u)=1, u sha 0ea30a99aa180a25
+frozen cl7chain_v4 chain_zr: ok LR2-SQ 0e88d3e6d6dc13ef
+log: rank 2: LR2-SQ 467941336766029287866983517125/623921782151791531967215832432 (|x|_1=45097156694, 21L=22548578346)
+rank-2 tail: |x|_1=45097156694 > 21L=22548578346 | frozen umn.construct: ok (same as v2: True) | umn_v2: all l.w != 0 True, |v| distinct 5
+v5 chain_zr certified: route LR2-SQ, a/D sha 0e88d3e6d6dc13ef, independent closed acceptance True
+T5 PASS
+== T5 directed near-parallel rank-2 tail, Q=2^53 kind=r3 budget=300s
+input: rank 3, sorted u strictly increasing True, gcd(u)=1, u sha 1171dfc87fcfa62d
+frozen cl7chain_v4 chain_zr: AssertionError
+log: rank 3: ZR failed, C3 along b1 (|b1|_inf=2, bound ratio 0.000) ; rank 2: LR2-SQ 910/69175290276410818569 (|x|_1=46116860184273879046, 21L=189151184349560832)
+rank-2 tail: |x|_1=46116860184273879046 > 21L=189151184349560832 | frozen umn.construct: AssertionError | umn_v2: all l.w != 0 True, |v| distinct 5
+v5 chain_zr certified: route LR2-SQ, a/D sha c42f34735a26ec4d, independent closed acceptance True
+T5 PASS
+== T5 directed near-parallel rank-2 tail, Q=2^53 kind=r2 budget=300s
+input: rank 2, sorted u strictly increasing True, gcd(u)=1, u sha d60b51745816d845
+frozen cl7chain_v4 chain_zr: AssertionError consecutive-lines lemma violated
+log: rank 2: LR2-SQ 92074603151846915487391126157737960606717056123347/368298412607387700891790943642167703316875244998000 (|x|_1=378302368699121750, 21L=1...
+rank-2 tail: |x|_1=378302368699121750 > 21L=189151184349560874 | frozen umn.construct: AssertionError | umn_v2: all l.w != 0 True, |v| distinct 5
+v5 chain_zr certified: route LR2-SQ, a/D sha 24943ff73a893c14, independent closed acceptance True
+T5 PASS
+== T5 directed near-parallel rank-2 tail, Q=2^55 kind=r3 budget=300s
+input: rank 3, sorted u strictly increasing True, gcd(u)=1, u sha d5c2f455c7f76426
+frozen cl7chain_v4 chain_zr: AssertionError
+log: rank 3: ZR failed, C3 along b1 (|b1|_inf=2, bound ratio 0.000) ; rank 2: LR2-SQ 910/276701161105643274249 (|x|_1=184467440737095516166, 21L=756604737398243328)
+rank-2 tail: |x|_1=184467440737095516166 > 21L=756604737398243328 | frozen umn.construct: AssertionError | umn_v2: all l.w != 0 True, |v| distinct 5
+v5 chain_zr certified: route LR2-SQ, a/D sha afdec8d2759b2425, independent closed acceptance True
+T5 PASS
+== T5 directed near-parallel rank-2 tail, Q=2^55 kind=r2 budget=300s
+input: rank 2, sorted u strictly increasing True, gcd(u)=1, u sha 08ae0438661c0237
+frozen cl7chain_v4 chain_zr: AssertionError consecutive-lines lemma violated
+log: rank 2: LR2-SQ 5892774601718201072446200952657771993018837311160787/23571098406872804912860426834810437983380046956465520 (|x|_1=1513209474796486742, ...
+rank-2 tail: |x|_1=1513209474796486742 > 21L=756604737398243370 | frozen umn.construct: AssertionError | umn_v2: all l.w != 0 True, |v| distinct 5
+v5 chain_zr certified: route LR2-SQ, a/D sha 0a40bbca29b19e0a, independent closed acceptance True
+T5 PASS
+== T5 directed near-parallel rank-2 tail, Q=2^60 kind=r3 budget=300s
+input: rank 3, sorted u strictly increasing True, gcd(u)=1, u sha 44af2463c5d0ac46
+frozen cl7chain_v4 chain_zr: AssertionError
+log: rank 3: ZR failed, C3 along b1 (|b1|_inf=2, bound ratio 0.000) ; rank 2: LR2-SQ 1569275433846670190366377515281001110953123899791251576393/1569275433846670191867962074519361076244966789001450094596 (|x|_1=5902958103...
+rank-2 tail: |x|_1=5902958103587056517126 > 21L=24211351596743786496 | frozen umn.construct: AssertionError | umn_v2: all l.w != 0 True, |v| distinct 5
+v5 chain_zr certified: route LR2-SQ, a/D sha c84c2b330405202c, independent closed acceptance True
+T5 PASS
+== T5 directed near-parallel rank-2 tail, Q=2^60 kind=r2 budget=300s
+input: rank 2, sorted u strictly increasing True, gcd(u)=1, u sha a8ac85e52f0fe7d1
+frozen cl7chain_v4 chain_zr: AssertionError consecutive-lines lemma violated
+log: rank 2: LR2-SQ 579283314447305990668632105257347055715785584523568221125/772377752596407987324232013084984213584149033800473513328 (|x|_1=484227031934...
+rank-2 tail: |x|_1=48422703193487573078 > 21L=24211351596743786538 | frozen umn.construct: AssertionError | umn_v2: all l.w != 0 True, |v| distinct 5
+v5 chain_zr certified: route LR2-SQ, a/D sha f26fdac2227683d5, independent closed acceptance True
+T5 PASS
+== T5 directed near-parallel rank-2 tail, Q=2^100 kind=r3 budget=300s
+input: rank 3, sorted u strictly increasing True, gcd(u)=1, u sha 9485d5da4edf2ce6
+frozen cl7chain_v4 chain_zr: AssertionError
+log: rank 3: ZR failed, C3 along b1 (|b1|_inf=2, bound ratio 0.000) ; rank 2: LR2-SQ 6257774519299541257016665154791460591809718931747246341851936509629337980620473869604720919259/6257774519299541257016665154796906504841...
+rank-2 tail: |x|_1=6490371073168534535663120411525126 > 21L=26620662604792817431430767312896 | frozen umn.construct: AssertionError | umn_v2: all l.w != 0 True, |v| distinct 5
+v5 chain_zr certified: route LR2-SQ, a/D sha 5993f263848e4382, independent closed acceptance True
+T5 PASS
+== T5 directed near-parallel rank-2 tail, Q=2^100 kind=r2 budget=300s
+input: rank 2, sorted u strictly increasing True, gcd(u)=1, u sha b7fe74895cdbdc35
+frozen cl7chain_v4 chain_zr: AssertionError consecutive-lines lemma violated
+log: rank 2: LR2-SQ 769999599054435740609472470221415675907013494643674643737935996323991933806929674501842013125/10266661320725809874792966269616047467802...
+rank-2 tail: |x|_1=53241325209585634862861534625878 > 21L=26620662604792817431430767312938 | frozen umn.construct: AssertionError | umn_v2: all l.w != 0 True, |v| distinct 5
+v5 chain_zr certified: route LR2-SQ, a/D sha 61c60a1fc6640b9d, independent closed acceptance True
+T5 PASS

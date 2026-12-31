@@ -1,0 +1,17 @@
+# Q111 CL7 BIND a49=v1 poly45 22fa89404ad921f103ef947bcfbf586f674f4f29315d3fa41eb7f74a73f946b0 (zip f2a09e1251c71b2bb25f7f564521f0a5236eb08dd3c2d3a0cc2e2b8c5997a54a) | c45 t7 da69f1048267c0ef599d2507e74465b9a84372d579a20ad78b9e2974dbc28f46 (zip 39e22f4e8f46d6a2186b6a61e9745329a42e88521cd8cbb783fc54d0dfa1bfdd) | cl7load 7272416bc0803fcafe5806f757817b9d84b4513d3858443b2739d9b4261ef4b0 | recursionlimit 1000 | python 3.13.5
+case	bits	E1	E1branch	E1cert	E1t	E1rule/egcd	E1s	E2	E2branch	E2cert	E2t	E2rule/egcd	E2s
+pad n=1000 k=2	696	OK	rank2	1	2b4f27f8e7089401	0/0	0.489	OK	rank2	1	2b4f27f8e7089401	0/0	0.496
+pad n=1000 k=3	696	OK	rank3	1	62378178beca0fbe	0/0	0.494	OK	rank3	1	62378178beca0fbe	0/0	0.508
+pad n=1000 k=4	696	OK	middle-babai	1	988330b3ef956107	0/0	0.496	OK	middle-babai	1	988330b3ef956107	0/0	0.496
+gcd n=1000 g=6	698	RecursionError	-	-	-	1/990	0.155	RecursionError	-	-	-	1/989	0.158
+gcd n=1000 g=1e40	829	RecursionError	-	-	-	1/990	0.155	RecursionError	-	-	-	1/989	0.155
+pad n=2000 k=2	1390	OK	rank2	1	fd759128622a7c38	0/0	1.711	OK	rank2	1	fd759128622a7c38	0/0	1.704
+pad n=2000 k=3	1390	OK	rank3	1	468fad1b8e4a2b82	0/0	1.986	OK	rank3	1	468fad1b8e4a2b82	0/0	2.015
+pad n=2000 k=4	1390	OK	middle-babai	1	3048adb9969fd01d	0/0	1.850	OK	middle-babai	1	3048adb9969fd01d	0/0	2.623
+gcd n=2000 g=6	1393	RecursionError	-	-	-	1/990	0.483	RecursionError	-	-	-	1/989	0.483
+gcd n=2000 g=1e40	1523	RecursionError	-	-	-	1/990	0.487	RecursionError	-	-	-	1/989	0.487
+pad n=5000 k=2	3473	OK	rank2	1	5d154c9af7b9160a	0/0	15.510	OK	rank2	1	5d154c9af7b9160a	0/0	16.058
+pad n=5000 k=3	3473	OK	rank3	1	f1e886ba7638f25a	0/0	16.058	OK	rank3	1	f1e886ba7638f25a	0/0	16.366
+pad n=5000 k=4	3473	OK	middle-babai	1	80cdea03d40f19b1	0/0	17.051	OK	middle-babai	1	80cdea03d40f19b1	0/0	17.567
+gcd n=5000 g=6	3475	RecursionError	-	-	-	1/990	3.838	RecursionError	-	-	-	1/989	3.846
+gcd n=5000 g=1e40	3606	RecursionError	-	-	-	1/990	3.935	RecursionError	-	-	-	1/989	4.069

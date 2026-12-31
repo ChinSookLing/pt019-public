@@ -1,0 +1,4 @@
+Q111 CL7 BIND a49=v2 poly45 a9ce1a4c46adc9ac8a968fee28c8d4385eb313295dcc01eb093284d12a53e44e (zip a67b381d087f3cf3ea6fbede520390f6fdd0c45fff6e956de06cd4507ab7bff6) | c45 t7 da69f1048267c0ef599d2507e74465b9a84372d579a20ad78b9e2974dbc28f46 (zip 39e22f4e8f46d6a2186b6a61e9745329a42e88521cd8cbb783fc54d0dfa1bfdd) | cl7load 7272416bc0803fcafe5806f757817b9d84b4513d3858443b2739d9b4261ef4b0 | recursionlimit 1000
+TIME D xs0chain 100 chain_zr 0.1947 s
+TIME   [xs0chain 100#0] lr7 0.1491 s
+Q218 V6 BIND d4cl7=v6-lr7 g2cl7=g2cl7_v4 e87706427e75f159 umn.construct=umn_v2 60cd0040e8d1a97d | construct=1 construct_frozen_fail=1 construct_frozen_differs=0 umn_r7=1 umn_r7_float_misorder=1

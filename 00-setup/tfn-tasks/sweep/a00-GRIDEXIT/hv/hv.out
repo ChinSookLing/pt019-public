@@ -1,0 +1,7 @@
+4/13 safe for full table: True  folds [4, 3, 6, 2, 2, 5]
+X (1/6) left half: [(Fraction(13, 36), Fraction(11, 30)), (Fraction(19, 42), Fraction(11, 24))]
+Y (1/7) left half: [(Fraction(15, 49), Fraction(13, 42)), (Fraction(5, 14), Fraction(13, 35)), (Fraction(22, 49), Fraction(13, 28))]
+Z full: [(Fraction(15, 49), Fraction(13, 42))]
+Theorem B random tables 51000 reader None 0
+Theorem A random collision tables 10451 fail 0
+guard B=13: None  4/11 ok: True

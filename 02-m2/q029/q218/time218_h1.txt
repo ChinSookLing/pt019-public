@@ -1,0 +1,75 @@
+LR7 exit call (lr7_read incl. lr7ip.solve)         n=40 median 0.1592 s max 0.2412 s ([7cb4d6032f591177#0])
+old r7_read on the same call (incl. family_prep)   n=34 median 0.0974 s max 46.0709 s ([7cb4d6032f591177#0])
+dispatch7 / chain_zr per input                     n=74 median 0.8468 s max 1.3432 s (D xs0disp 100)
+wall a01 rc=0 wall=0s : ACC
+wall a02 rc=0 wall=1s : ILL
+wall a03 rc=0 wall=0s : D xs0chain 55
+wall a04 rc=0 wall=1s : D xs0chain 60
+wall a05 rc=0 wall=0s : D xs0chain 100
+wall a06 rc=0 wall=2s : D xs0disp 55
+wall a07 rc=0 wall=1s : D xs0disp 60
+wall a08 rc=0 wall=2s : D xs0disp 100
+wall a09 rc=0 wall=0s : D a00 8
+wall a10 rc=0 wall=1s : D a00 10
+wall a11 rc=0 wall=1s : D a00 12
+wall a12 rc=0 wall=0s : D a00 55
+wall a13 rc=0 wall=1s : D a00 60
+wall a14 rc=0 wall=0s : D a00 100
+wall r_replay45 rc=0 wall=24s
+wall a15 rc=0 wall=17s : N chain 10 1 8
+wall r_replay46 rc=0 wall=23s
+wall a16 rc=0 wall=20s : N chain 14 1 8
+wall a17 rc=0 wall=23s : N chain 18 1 8
+wall a18 rc=0 wall=42s : N low 10 1 8
+wall a19 rc=0 wall=21s : N low 12 1 8
+wall a20 rc=0 wall=23s : N low 14 1 8
+wall a21 rc=0 wall=40s : N low 16 1 8
+wall a22 rc=0 wall=25s : N low 18 1 8
+wall a23 rc=0 wall=56s : N low 20 1 4
+wall t01 rc=0 wall=1s : T4 55 0 umn 900
+wall t02 rc=0 wall=0s : T4 55 0 v2 900
+wall t03 rc=0 wall=0s : T4 55 1 umn 120
+wall t04 rc=0 wall=1s : T4 55 1 v2 120
+wall t05 rc=0 wall=0s : T4 55 2 umn 120
+wall t06 rc=0 wall=0s : T4 55 2 v2 120
+wall t07 rc=0 wall=0s : T4 60 0 umn 900
+wall t08 rc=0 wall=1s : T4 60 0 v2 900
+wall t09 rc=0 wall=0s : T4 60 1 umn 120
+wall t10 rc=0 wall=0s : T4 60 1 v2 120
+wall t11 rc=0 wall=1s : T4 60 2 umn 120
+wall t12 rc=0 wall=0s : T4 60 2 v2 120
+wall t13 rc=0 wall=0s : T4 100 0 umn 900
+wall t14 rc=0 wall=1s : T4 100 0 v2 900
+wall t15 rc=0 wall=0s : T4 100 1 umn 120
+wall t16 rc=0 wall=0s : T4 100 1 v2 120
+wall t17 rc=0 wall=1s : T4 100 2 umn 120
+wall t18 rc=0 wall=0s : T4 100 2 v2 120
+wall t19 rc=0 wall=1s : T5 30 r3 300
+wall t20 rc=0 wall=0s : T5 30 r2 300
+wall t21 rc=0 wall=0s : T5 53 r3 300
+wall t22 rc=0 wall=1s : T5 53 r2 300
+wall t23 rc=0 wall=0s : T5 55 r3 300
+wall t24 rc=0 wall=1s : T5 55 r2 300
+wall t25 rc=0 wall=0s : T5 60 r3 300
+wall t26 rc=0 wall=1s : T5 60 r2 300
+wall t27 rc=0 wall=0s : T5 100 r3 300
+wall t28 rc=0 wall=1s : T5 100 r2 300
+wall r_edge rc=0 wall=262s
+wall r_w6 rc=0 wall=10s
+wall r_stress rc=0 wall=87s
+wall r_dir4 rc=0 wall=82s
+wall r_dir5 rc=0 wall=93s
+wall m_v6_w6_1 rc=0 wall=2s
+wall m_v6_w6_2 rc=0 wall=2s
+wall m_v6_stress_1 rc=0 wall=9s
+wall m_v6_edge_1 rc=0 wall=58s
+wall m_v6_stress_2 rc=0 wall=8s
+wall m_v6_edge_2 rc=0 wall=43s
+wall m_v6_stress_3 rc=0 wall=8s
+wall m_v6_edge_3 rc=0 wall=42s
+wall r_chain46 rc=0 wall=494s
+wall r_chain45 rc=0 wall=303s
+wall m_v6_chain_1 rc=0 wall=38s
+wall m_v6_chain_2 rc=0 wall=43s
+wall m_v6_chain_3 rc=0 wall=31s
+wall DONE

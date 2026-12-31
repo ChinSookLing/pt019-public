@@ -1,0 +1,8 @@
+N 64 a,m,y,j 29 2 37 53 t 40697/53760 min 7/384 blocked []
+N 1009 a,m,y,j 15 3 27 1399 t 25408631/36106056 min 967/6017676 blocked [6018]
+N 1009 a,m,y,j 15 3 29 617 t 11205947/36106056 min 17959/18053028 blocked []
+symbolic K=10^221, d=2^4097, N=d+K, t=(j-7/(12N))/(2d)
+bit lengths j, reduced denominator 4098 8199
+tight N=62, crossing times up to reflection 10012 M=1/62
+tight, add-one checks 5 OK
+in scope N 60000002 d 60000000 tight family local checks OK

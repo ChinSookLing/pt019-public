@@ -1,0 +1,3 @@
+'Free.combine' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Free.whole' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Free.split' depends on axioms: [propext, Classical.choice, Quot.sound]

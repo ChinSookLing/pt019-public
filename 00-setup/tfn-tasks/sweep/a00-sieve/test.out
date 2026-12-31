@@ -1,0 +1,10 @@
+Laurent coefficient checks 6
+N 10 TREE H1 233 sieve H1,Hmid,Hlast 233 25 6 bits TREE,single,graded 75 75 53
+N 50 TREE H1 14853 sieve H1,Hmid,Hlast 12180 240 6 bits TREE,single,graded 800 786 518
+N 100 TREE H1 85307 sieve H1,Hmid,Hlast 56250 540 6 bits TREE,single,graded 1930 1871 1218
+N 500 TREE H1 4826713 sieve H1,Hmid,Hlast 1723470 3320 7 bits TREE,single,graded 13288 12549 8062
+N=10 [1, 1257079824000, 1257079824028, 1257079824840, 1257079851720, 1257080766480, 1257115638240, 1258476579360, 1298982484800] rank at H1 8 min radix 28 x 1257079824001/5028319296000 distance 1/4
+TREE (14) no positive bound on all 128 partitions
+N=500 TREE (7) H5 328985 rank upper 493 independent fourth differences 493
+N=10 parity [1, 232792560, 232792592, 232792848, 232794000, 232802640, 232903440, 234234000, 257297040] heights [5, 7, 9, 11, 13, 17, 21, 32] x 17/32 distance 15/32
+TEST OK

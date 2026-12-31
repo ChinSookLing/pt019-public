@@ -1,0 +1,4 @@
+'A00MCWidth.budget_at' depends on axioms: [propext, Quot.sound]
+'A00MCWidth.small_entry' depends on axioms: [propext, Quot.sound]
+'A00MCWidth.good_digit' depends on axioms: [propext, Quot.sound]
+'A00MCWidth.width_one' depends on axioms: [propext, Quot.sound]

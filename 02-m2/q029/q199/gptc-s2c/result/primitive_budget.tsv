@@ -1,0 +1,84 @@
+group	dim	source	count	operand_bits	unit_model	cost_coeff_b
+one-time module K1NORM	0	threefcl7:24-25	7	<=10	3 M(5,5)+M(3,5)+3 A(10)	165,0,0,0,0
+K1	5	threefcl7:32	6	w	G(w)	72,120,66,12,0
+K1	5	threefcl7:33 quotients+squares	12	w	M(w,w)	48,48,12,0,0
+K1	5	threefcl7:33 sum	6	2w+3	A(2w+3)	36,12,0,0,0
+K1	5	threefcl7:33 fixed power	4	50	M(50,50)	10404,0,0,0,0
+K1	5	threefcl7:33 compare	1	2w+53	A(2w+53)	56,2,0,0,0
+R12 coordinates	5	L40 D products	30	20,20	M(20,20)	13230,0,0,0,0
+R12 coordinates	5	L40-41 sub and truth	30	41	A(41)	1260,0,0,0,0
+R12 coordinates	5	L42 numerator products	4	w,20	M(w,20)	168,84,0,0,0
+R12 coordinates	5	L42 numerator subtraction	2	w+21	A(w+21)	46,2,0,0,0
+R12 coordinates	5	L42 F constructors	2	w+42	Phi(w+42) conservative construction	5530272,375256,8488,64,0
+R12 coordinates	5	L43 denominator compares and int extraction	4	w+42	A(w+42), exact integer conversion abstract	176,4,0,0,0
+R12 coordinates	5	L44 Ax product/add/equality	24	w+42	12 M(20,w+21)+12 A(w+42)	6324,264,0,0,0
+centre	1	L50 theta	2	33708	Phi	2451464641145312,0,0,0,0
+centre	1	L51 row norms and max	23	8427	A	193844,0,0,0,0
+centre	1	L51 rho product	1	6,a+1	M	9751,0,0,0,0
+centre	1	L51 F(1,42L)	1	33708	Phi	1225732320572656,0,0,0,0
+centre	1	L52 row norm repeated	18	8427	A	151704,0,0,0,0
+centre	1	L52 rho product + dot + rhs + compare + F(1,7)	42	33708	Phi (7 per row)	51480757464051552,0,0,0,0
+centre	1	d4.nrm L22 two sub + min	18	33708	Phi (3 per row)	22063181770307808,0,0,0,0
+centre	1	d4.nrm exact floor	6	33708	M	6817780086,0,0,0,0
+guard	1	L53 two abs + add + compare	4	x+a+7	A	11168,4,0,0,0
+guard	1	21*L	1	5,a+1	M	8358,0,0,0,0
+LR2 formula	1	L43-49 Fraction arithmetic incl compare and L48 companion	18	141638,23,0,0,0	Phi	1636714596244138128,797330827168632,129474100008,7008192,0
+LR2 formula	1	L43 ceil/L49 floor and L46 mod,mul,mod	5	141638,23,0,0,0	M	100308031605,32576970,2645,0,0
+LR2 formula	1	L41,43-46 bool/int/abs/neg incl ceil negations	15	141638,23,0,0,0	A	2124585,345,0,0,0
+LR2 formula	1	L46 site139 modular inverse	1	1394,1,0,0,0	INV (same abstract EGCD as Q173)	349478381280,750133016,536704,128,0
+centre	2	L50 theta	2	27284	Phi	1300055211447840,0,0,0,0
+centre	2	L51 row norms and max	23	6821	A	156906,0,0,0,0
+centre	2	L51 rho product	1	6,a+1	M	7875,0,0,0,0
+centre	2	L51 F(1,42L)	1	27284	Phi	650027605723920,0,0,0,0
+centre	2	L52 row norm repeated	18	6821	A	122796,0,0,0,0
+centre	2	L52 rho product + dot + rhs + compare + F(1,7)	42	27284	Phi (7 per row)	27301159440404640,0,0,0,0
+centre	2	d4.nrm L22 two sub + min	18	27284	Phi (3 per row)	11700496903030560,0,0,0,0
+centre	2	d4.nrm exact floor	6	27284	M	4466827350,0,0,0,0
+guard	2	L53 two abs + add + compare	4	x+a+7	A	9024,4,0,0,0
+guard	2	21*L	1	5,a+1	M	6750,0,0,0,0
+LR2 formula	2	L43-49 Fraction arithmetic incl compare and L48 companion	18	114600,23,0,0,0	Phi	866942060679375552,521975318202072,104758339752,7008192,0
+LR2 formula	2	L43 ceil/L49 floor and L46 mod,mul,mod	5	114600,23,0,0,0	M	65666946005,26358230,2645,0,0
+LR2 formula	2	L41,43-46 bool/int/abs/neg incl ceil negations	15	114600,23,0,0,0	A	1719015,345,0,0,0
+LR2 formula	2	L46 site139 modular inverse	1	1126,1,0,0,0	INV (same abstract EGCD as Q173)	184527110592,490040088,433792,128,0
+centre	3	L50 theta	2	25812	Phi	1100793695797280,0,0,0,0
+centre	3	L51 row norms and max	23	6453	A	148442,0,0,0,0
+centre	3	L51 rho product	1	6,a+1	M	7448,0,0,0,0
+centre	3	L51 F(1,42L)	1	25812	Phi	550396847898640,0,0,0,0
+centre	3	L52 row norm repeated	18	6453	A	116172,0,0,0,0
+centre	3	L52 rho product + dot + rhs + compare + F(1,7)	42	25812	Phi (7 per row)	23116667611742880,0,0,0,0
+centre	3	d4.nrm L22 two sub + min	18	25812	Phi (3 per row)	9907143262175520,0,0,0,0
+centre	3	d4.nrm exact floor	6	25812	M	3997865814,0,0,0,0
+guard	3	L53 two abs + add + compare	4	x+a+7	A	8536,4,0,0,0
+guard	3	21*L	1	5,a+1	M	6384,0,0,0,0
+LR2 formula	3	L43-49 Fraction arithmetic incl compare and L48 companion	18	108409,23,0,0,0	Phi	733893464918428560,467102220880968,99099072360,7008192,0
+LR2 formula	3	L43 ceil/L49 floor and L46 mod,mul,mod	5	108409,23,0,0,0	M	58763640500,24934300,2645,0,0
+LR2 formula	3	L41,43-46 bool/int/abs/neg incl ceil negations	15	108409,23,0,0,0	A	1626150,345,0,0,0
+LR2 formula	3	L46 site139 modular inverse	1	1065,1,0,0,0	INV (same abstract EGCD as Q173)	156219751688,438546328,410368,128,0
+centre	4	L50 theta	2	812	Phi	34417997280,0,0,0,0
+centre	4	L51 row norms and max	23	203	A	4692,0,0,0,0
+centre	4	L51 rho product	1	6,a+1	M	154,0,0,0,0
+centre	4	L51 F(1,42L)	1	812	Phi	17208998640,0,0,0,0
+centre	4	L52 row norm repeated	18	203	A	3672,0,0,0,0
+centre	4	L52 rho product + dot + rhs + compare + F(1,7)	42	812	Phi (7 per row)	722777942880,0,0,0,0
+centre	4	d4.nrm L22 two sub + min	18	812	Phi (3 per row)	309761975520,0,0,0,0
+centre	4	d4.nrm exact floor	6	812	M	3965814,0,0,0,0
+guard	4	L53 two abs + add + compare	4	x+a+7	A	200,4,0,0,0
+guard	4	21*L	1	5,a+1	M	132,0,0,0,0
+LR2 formula	4	L43-49 Fraction arithmetic incl compare and L48 companion	18	3197,23,0,0,0	Phi	18842683158000,406522959624,2923520616,7008192,0
+LR2 formula	4	L43 ceil/L49 floor and L46 mod,mul,mod	5	3197,23,0,0,0	M	51136020,735540,2645,0,0
+LR2 formula	4	L41,43-46 bool/int/abs/neg incl ceil negations	15	3197,23,0,0,0	A	47970,345,0,0,0
+LR2 formula	4	L46 site139 modular inverse	1	23,1,0,0,0	INV (same abstract EGCD as Q173)	2419800,272792,10240,128,0
+centre	5	L50 theta	2	812	Phi	34417997280,0,0,0,0
+centre	5	L51 row norms and max	23	203	A	4692,0,0,0,0
+centre	5	L51 rho product	1	6,a+1	M	154,0,0,0,0
+centre	5	L51 F(1,42L)	1	812	Phi	17208998640,0,0,0,0
+centre	5	L52 row norm repeated	18	203	A	3672,0,0,0,0
+centre	5	L52 rho product + dot + rhs + compare + F(1,7)	42	812	Phi (7 per row)	722777942880,0,0,0,0
+centre	5	d4.nrm L22 two sub + min	18	812	Phi (3 per row)	309761975520,0,0,0,0
+centre	5	d4.nrm exact floor	6	812	M	3965814,0,0,0,0
+guard	5	L53 two abs + add + compare	4	x+a+7	A	200,4,0,0,0
+guard	5	21*L	1	5,a+1	M	132,0,0,0,0
+LR2 formula	5	L43-49 Fraction arithmetic incl compare and L48 companion	18	3197,23,0,0,0	Phi	18842683158000,406522959624,2923520616,7008192,0
+LR2 formula	5	L43 ceil/L49 floor and L46 mod,mul,mod	5	3197,23,0,0,0	M	51136020,735540,2645,0,0
+LR2 formula	5	L41,43-46 bool/int/abs/neg incl ceil negations	15	3197,23,0,0,0	A	47970,345,0,0,0
+LR2 formula	5	L46 site139 modular inverse	1	23,1,0,0,0	INV (same abstract EGCD as Q173)	2419800,272792,10240,128,0

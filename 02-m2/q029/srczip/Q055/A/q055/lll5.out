@@ -1,0 +1,1 @@
+LLL5 seed=2: 2000 primitive x in Z^5 (entries up to 1e9): exact LLL output satisfies (S) and (Lv) in all; det(M M^T) = |x|^2 in all; D_k^2 >= D_(k-1)^2/2 and min D^2 >= |b1|^2/8 in all; b1 primitive in all; swaps max 29, max swaps / log_{4/3}(d1 d2 d3) = 0.174; 64|lam^T M|^2 >= |b1|^2 |lam|^2 on 100000 lam, min observed ratio 0.5073 (frozen 1/8 = 0.125)

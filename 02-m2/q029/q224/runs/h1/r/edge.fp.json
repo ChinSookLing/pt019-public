@@ -1,0 +1,19 @@
+{
+ "acc_calls": 838,
+ "acc_cmp": 11732,
+ "acc_mod": 10056,
+ "acc_mul": 15084,
+ "acc_sub": 5028,
+ "calls": 1852,
+ "gate_cmp": 8194,
+ "gate_k1": 213,
+ "gate_k2": 193,
+ "gate_k3": 165,
+ "gate_k4": 210,
+ "gate_k5": 166,
+ "gate_k6": 905,
+ "gate_mod": 8194,
+ "hit": 838,
+ "miss": 1014,
+ "miss_gate": 1014
+}

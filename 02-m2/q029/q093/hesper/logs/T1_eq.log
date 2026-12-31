@@ -1,0 +1,5 @@
+T1 EQ frozen-vs-v2: 411201 pairs (all |a|,|b|<=300 incl. zeros/signs + 50,000 random up to 1e60): identical triples, g=math.gcd, Bezout OK
+
+real	0m1.799s
+user	0m1.773s
+sys	0m0.020s

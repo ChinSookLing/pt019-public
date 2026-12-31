@@ -1,0 +1,3 @@
+'Rise.plus_two' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rise.even_step' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rise.odd_step' depends on axioms: [propext, Classical.choice, Quot.sound]

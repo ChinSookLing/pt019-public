@@ -1,0 +1,5 @@
+PT019-T5-R3 A00 A03 核对（2026-12-23 14:35 +08）｜TEST
+zip 96adfe25 SUMS OK；replay.sh 两次全新解压 PASS 一致（Box exact TEST PASS）。
+F-v0.4（f2dec2b3）独立重跑 Z：…D,D,MISS；F=(1,2) 不过；1/13 过 → v0.4 COUNTEREXAMPLE。
+lean-replay core：17 条声明 PASS，无 sorry，90 s；含 qAll（Coefficients Q f k）、relative（CompleteRun ⇒ TFN_Final_named ⇔ TFN_Exists）、windowsEmpty 等。
+T5 走 Box 路线后，剩余 = CompleteRun（取时端完备＋预算）＋ TFN_Exists（一般存在）。

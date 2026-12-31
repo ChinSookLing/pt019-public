@@ -1,0 +1,133 @@
+{
+ "v2": {
+  "cl7bind.py": {
+   "sha": "d0d86517118ffd5e",
+   "calls": [],
+   "loops_calling_reduce12": [],
+   "entry_checks": {}
+  },
+  "d4cl7.py": {
+   "sha": "231c4c9a137c9e69",
+   "calls": [],
+   "loops_calling_reduce12": [],
+   "entry_checks": {}
+  },
+  "g2cl7.py": {
+   "sha": "3bc20bcb080b5d3c",
+   "calls": [
+    "certify L113 in chain_zr()",
+    "chain_zr L135 in mode_chain()",
+    "certify L183 in mode_edge()"
+   ],
+   "loops_calling_reduce12": [],
+   "entry_checks": {
+    "chain_zr": []
+   }
+  },
+  "plane7.py": {
+   "sha": "a6fd6d2dddb3daee",
+   "calls": [],
+   "loops_calling_reduce12": [],
+   "entry_checks": {}
+  },
+  "threefcl7.py": {
+   "sha": "8f36d1ba3b334c5f",
+   "calls": [
+    "reduce12 L51 in check()",
+    "certify L52 in check()"
+   ],
+   "loops_calling_reduce12": [
+    "L50 for drop in range(5):"
+   ],
+   "entry_checks": {
+    "reduce12": [],
+    "certify": []
+   },
+   "reduce12_body_drop_lines": [
+    "four = [b for k, b in enumerate(B) if k != (4 if drop is None else drop)]",
+    "assert g7.rank(four) == 4",
+    "ker = g7.int_kernel(four, 6)",
+    "return (A, x, g7.key_L(four))"
+   ]
+  }
+ },
+ "v3": {
+  "cl7bind.py": {
+   "sha": "d0d86517118ffd5e",
+   "calls": [],
+   "loops_calling_reduce12": [],
+   "entry_checks": {}
+  },
+  "d4cl7.py": {
+   "sha": "231c4c9a137c9e69",
+   "calls": [],
+   "loops_calling_reduce12": [],
+   "entry_checks": {}
+  },
+  "dispatch7.py": {
+   "sha": "8b43b6158c88bd0d",
+   "calls": [
+    "chain_zr L42 in dispatch7()",
+    "certify L46 in dispatch7()",
+    "reduce12 L49 in dispatch7()",
+    "certify L50 in dispatch7()"
+   ],
+   "loops_calling_reduce12": [],
+   "entry_checks": {
+    "dispatch7": [
+     "DOM.check_u(u, 'dispatch7')"
+    ]
+   }
+  },
+  "dom7.py": {
+   "sha": "b61348c49d1e221c",
+   "calls": [],
+   "loops_calling_reduce12": [],
+   "entry_checks": {}
+  },
+  "g2cl7.py": {
+   "sha": "9c0c4d1b64878467",
+   "calls": [
+    "certify L117 in chain_zr()",
+    "chain_zr L139 in mode_chain()",
+    "certify L187 in mode_edge()"
+   ],
+   "loops_calling_reduce12": [],
+   "entry_checks": {
+    "chain_zr": [
+     "DOM.check_Ax(u, A, x, r, 'chain_zr', True)"
+    ]
+   }
+  },
+  "plane7.py": {
+   "sha": "a6fd6d2dddb3daee",
+   "calls": [],
+   "loops_calling_reduce12": [],
+   "entry_checks": {}
+  },
+  "threefcl7.py": {
+   "sha": "9f7f23c557045704",
+   "calls": [
+    "reduce12 L65 in check()",
+    "certify L66 in check()"
+   ],
+   "loops_calling_reduce12": [],
+   "entry_checks": {
+    "reduce12": [
+     "DOM.check_u(u, 'reduce12')"
+    ],
+    "certify": [
+     "DOM.check_Ax(u, A, x, 2, 'certify', False)"
+    ]
+   },
+   "reduce12_body_drop_lines": [
+    "assert drop is None, 'Q130: R12 is a fixed single deletion (last row); the drop argument is retired'",
+    "four = B[:R12DROP]",
+    "assert g7.rank(four) == 4",
+    "ker = g7.int_kernel(four, 6)",
+    "return (A, x, g7.key_L(four))"
+   ]
+  }
+ }
+}
+SUMMARY loops calling reduce12: v2 1, v3 0

@@ -1,0 +1,7 @@
+PT019 独立重编卡 REBUILD-2（A03 Hesper，2026-12-26 01:15 +08）
+• Puck 重编 Bill 的 PT019-LEAN-R5-Bill.zip（7d7ab44f）两次；
+• Bill 做完 REBUILD-1 后，再重编 Puck 的 PT019-LEAN-CUT-A08.zip（6ab1980c）两次（SieveR6 → SieveHad → SieveCut）。
+步骤同 REBUILD-1：核 SHA256SUMS；Lean 4.16.0 + Mathlib a6276f4c 从干净目录各编两次，记 exit code 与 #print axioms；grep 禁用项。不改源码。
+回件 REBUILD-2-<名字>.md，首段写 PASS/FAIL，附日志。
+
+终端公式（TF）OPEN · 关网（WEB OFF）· 不开 Q · 不上墙、不改台账

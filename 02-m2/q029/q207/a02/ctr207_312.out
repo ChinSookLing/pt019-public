@@ -1,0 +1,3 @@
+CTR207 3.12.3: bytecode lines 60/62: -1 is LOAD_CONST feeding BINARY_SUBSCR, no UNARY_NEGATIVE / BINARY_OP (BINARY_SUBSCR sites per line {60: 1, 62: 4}); line 144: list() CALL + one COMPARE_OP !=, no arithmetic op
+  20000 random clips (n <= 15; half convex, half arbitrary point lists): counted copy == frozen clip; L60 subscripts == |out| - 1 exactly in all (max 20 on arbitrary lists, max 12 <= 15 on convex input); L62 ded[-1] subscripts <= 2 (max 2)
+  list(u) != uu: integer == comparisons = first-difference index + 1 (max 6 <= 6), 0 when lengths differ

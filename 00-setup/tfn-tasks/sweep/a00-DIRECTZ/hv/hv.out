@@ -1,0 +1,17 @@
+§5 N 6 t 31/180 safe True min fold*N 1
+§5 N 10 t 91/900 safe True min fold*N 1
+§5 N 90 t 8011/720900 safe True min fold*N 1
+§5 N=90 t==8011/720900 False
+§5 (4) satisfied for all admissible ints N 6 True 
+§5 (4) satisfied for all admissible ints N 7 True 
+§5 (4) satisfied for all admissible ints N 8 True 
+§5 (4) satisfied for all admissible ints N 9 True 
+§5 (4) satisfied for all admissible ints N 10 True 
+§5 (4) satisfied for all admissible ints N 11 True 
+§5 (4) satisfied for all admissible ints N 12 True 
+§5 (4) satisfied for all admissible ints N 13 True 
+§5 (4) satisfied for all admissible ints N 14 True 
+§5.1 walk [2, None]
+§5 N=90 t check True
+§5.1 walk [2, 89, 0]
+§2.3 min w (3∤w) in F 131  min w (3|w) 402  12|F|>183 ->|F|>= 16

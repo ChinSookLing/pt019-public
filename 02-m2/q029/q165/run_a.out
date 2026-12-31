@@ -1,0 +1,25 @@
+RUN165: inputs by (dim L, route): {(1, 'LR2-SQ'): 7, (1, 'ZR'): 9, (1, 'table'): 8, (2, 'LR2-SQ'): 4, (2, 'ZR'): 19, (2, 'table'): 1, (3, 'LR2-SQ'): 24, (4, 'table'): 24}
+L146 guard passes (v8 L508-510): {4: 18, 3: 20}
+  certify2_LR2-SQ          35
+  certify2_table           33
+  dim1                     24
+  dim2                     24
+  dim3                     24
+  dim4                     24
+  fp_order_calls           66
+  fp_order_same            66
+  inputs                   96
+  inv_C2                   68
+  inv_layer_r3             42
+  inv_layer_r4             24
+  max_HA_r3                18
+  max_HA_r4                1
+  max_P_r3                 19
+  max_P_r4                 1
+  min_sin_gap_r3           0.19611613513818407
+  min_sin_gap_r4           0.7071067811865475
+  umn_r3                   42
+  umn_r4                   24
+VIOLATIONS 0 (no exception on any input; invariants, FP-ORDER agreement and C2 preconditions held at every call)
+Q161 L146 GUARD failure_ok asserted before local C3: rank4 18 rank3 20 passes (a violation raises)
+rc=0

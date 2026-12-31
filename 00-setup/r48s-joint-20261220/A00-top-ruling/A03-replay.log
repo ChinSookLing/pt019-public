@@ -1,0 +1,27 @@
+./MAIN.md: OK
+./README.md: OK
+./RULING.md: OK
+./audit.out: OK
+./audit.py: OK
+./guard.json: OK
+./ref/A03.md: OK
+./ref/A04.md: OK
+./ref/A10.md: OK
+./ref/PT019-R48S-A00-UNIT-RULING.zip: OK
+./ref/SOURCES.txt: OK
+./ref/TOP.md: OK
+./replay.sh: OK
+TEST PASS
+floor Q^6 e(Q) 7 15478
+floor Q^6 e(Q) 9 20629
+floor Q^6 e(Q) 10 17822
+floor Q^6 e(Q) 100 6481
+floor Q^6 e(Q) 1000 6400
+floor Q^6 e(Q) 10000 6400
+Kimi Q5: rank 3, no proportional columns, odd support 3
+piecewise linear breakpoint checks 1397
+41 percent endpoint: sum of prices < 82, exact. No hitting assumption on the 82 needed for this arithmetic.
+scaled floor of (A) LHS times 1000 79603
+guard q=200, rank mod 1009=199, B 2786 undiscounted 80 rhs 82 strong witness 1484962897933618906377/2969925795867237810176
+strong rows 200 minimum margin 34154146652473235074824
+TEST PASS

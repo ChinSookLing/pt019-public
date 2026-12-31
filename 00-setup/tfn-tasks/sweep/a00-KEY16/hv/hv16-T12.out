@@ -1,0 +1,2 @@
+N=12: 335 lists T (sizes 1..4, incl. prime powers), all p in T and Nq blocked (exhaustive k), a/(2N) passes with min fold exactly 1/N; max q 11495
+rc 0

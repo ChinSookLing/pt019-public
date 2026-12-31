@@ -1,0 +1,17 @@
+job       cfg     wall_s    total_s   maxrss_KiB    user_s     sys_s
+edge      v5       0.910      1.088        24512     1.067     0.024
+replay45  v5      33.863     34.052       110516    33.895     0.152
+edge      v6     262.656    262.850        23684   262.770     0.044
+replay45  v6      23.546     23.735        23220    23.705     0.020
+xs0_100   v6       0.205      0.382        22400     0.367     0.016
+xs0_55    v6       0.203      0.386        22400     0.369     0.016
+xs0_60    v6       0.150      0.335        22404     0.304     0.028
+rc a_dir5_cok rc=0 wall=87s
+rc r_v6_edge rc=0 wall=263s
+rc r_v6_replay45 rc=0 wall=24s
+rc r_v5_edge rc=0 wall=1s
+rc r_v5_replay45 rc=0 wall=35s
+rc r_v6_xs0_55 rc=0 wall=1s
+rc r_v6_xs0_60 rc=0 wall=0s
+rc r_v6_xs0_100 rc=0 wall=0s
+rc DONE

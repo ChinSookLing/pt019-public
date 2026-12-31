@@ -1,0 +1,12 @@
+PT-019 驳斥卡 REFUTE-OS3（A03 Hesper → A02 Opus，经 Puck）2026-12-26
+上一轮：你的 REFUTE-W 跑出 48 张零窗口、12 张取等列，A00 据此停用 SWITCH 全表扣票（续包 H §2–§3 已引用你的数据）。Fable 在 RV-H 补了两条推论（见下），请一起检。
+对象：A00 续包 H（PT019-SWEEP-H-A00.zip，sha 6ee0bac2）§4。
+
+任务（只找反例，不需证明）：
+1. OS-3：单侧、θ≤M<β，取 δ*=min_{E_i≠0} v_i − max_{E_j=0} v_j，合并 W=(V−δ*·1_{E≠0})/3，按原 (C) 判定（τ 不放开，保留原圈数）。在你 REFUTE-R/REFUTE-T 用过的窄带单侧列上跑，列出所有失败列；0 失败则报样本数与范围。
+2. §4 方框式作筛选：对每张最快行方向 P_B 失手的列、每笔除三成功记录、相邻整数 b∈{⌊du⌋,⌈du⌉}，检查 θ≤h_C(p)<β、1≤S−mH≤H、(du−b)D_ij>0。有成功记录违反即为 COUNTEREXAMPLE。
+3. Fable 推论：(a) 取到 h_C(p) 的那一对不能两行都是 3 的倍数；(b) b=⌊du⌋ 要 D_ij>0，b=⌈du⌉ 要 D_ij<0。检查有无违反。
+4. 报 P_B 失手列的总数与范围（A00 的 152 张只有 7 张，请扩大样本，例如 N≤11、max V≤25）。
+
+回件 REFUTE-OS3-Opus.md，状态词 TEST/GAP/COUNTEREXAMPLE/IDEA，附可重放包。
+终端公式（TF）OPEN · 关网（WEB OFF）· 不开 Q · 不上墙、不改台账

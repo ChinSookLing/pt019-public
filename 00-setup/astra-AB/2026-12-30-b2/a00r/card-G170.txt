@@ -1,0 +1,522 @@
+审稿卡 RV-AB170-G（非作者覆核）｜A03 Hesper｜2026-12-30 17:55 +08
+A00-R 覆核了 RV-AB170（Scene 089–170），并自写 Clock170.lean（15 条定理，Lean 4.16.0）。Hesper 已离线重放：SUMS OK，Lean 两遍编译输出一致、olean 字节相同，公理仅 propext / Classical.choice / Quot.sound。因 A00-R 是作者，需两席非作者审读才能签。
+另：A00-R 不采纳 Kimi 在 Scene 151、153（及 156）提出的机制反例，理由：替代时刻满足中心整除，但不满足交接窗口的严格重叠，关键距离须 2|d 且 2<6d<14，唯一 d=2。请两席（尤其 Kimi）就此裁定给 TEST（同意 A00-R）或 COUNTEREXAMPLE（维持，给出满足严格重叠的具体排程）。
+
+请简洁：
+1. Clock170.lean 15 条逐条一行：TEST / GAP / COUNTEREXAMPLE，判断陈述是否与对应 Scene 命题一致、有无 Nat 截断陷阱、是否偷换量词。
+2. 对 A00-R 驳回机制反例的裁定：一行。
+3. 末行总计。
+
+—— Clock170.lean 全文 ——
+import Std
+
+/- PT-019 AB170 • A00-R. Arithmetic review lemmas only.
+   Nat times are scaled ticks. No assertion of existence of a relay. -/
+namespace AB170
+
+-- S149. A is a multiple of gcd (15*m) (12*m), and B links 12*m to 1.
+theorem return_obstruction (m A B : Nat) (hm : 0 < m)
+    (ha : 3*m ∣ A) (ha' : 3*m < 6*A) (ha'' : 6*A < 27*m)
+    (hb : 12*m < 6*B+1) (hb' : 6*B < 12*m+1) :
+    A = 3*m ∧ B = 2*m ∧ ¬ 12*m ∣ A + 15*m*B := by
+  obtain ⟨c,hc⟩ := ha
+  have h : c ≤ 1 := by
+    apply Classical.byContradiction
+    intro hh
+    have he := Nat.mul_le_mul_left (3*m) (show 2 ≤ c by omega)
+    omega
+  have h1 : c = 1 := by
+    apply Classical.byContradiction
+    intro hh
+    have : c = 0 := by omega
+    rw [this, Nat.mul_zero] at hc
+    omega
+  rw [h1, Nat.mul_one] at hc
+  have h2 : B = 2*m := by omega
+  refine ⟨hc,h2,?_⟩
+  rw [hc, h2]
+  have he : 3*m + 15*m*(2*m) = (3 + 15*(2*m))*m := by
+    rw [Nat.add_mul, Nat.mul_assoc, Nat.mul_assoc, Nat.mul_comm m (2*m)]
+  rw [he]
+  intro bad
+  have := Nat.dvd_of_mul_dvd_mul_right hm bad
+  omega
+
+-- S151, S153, S156. Clocks alone do not suffice. Use both strict inequalities.
+theorem only_two (d : Nat) (he : 2 ∣ d) (lo : 2 < 6*d) (hi : 6*d < 14) :
+    d = 2 ∧ ¬ 6 ∣ 24+d ∧ ¬ 6 ∣ 104+d ∧ ¬ 8 ∣ 108+d := by omega
+
+-- S154. If the actual centre is at tick T, D divides u*T.
+theorem at_centre {D u T : Nat} (hu : 0 < u) (hud : u ∣ D) :
+    D ∣ u*T ↔ D/u ∣ T := by
+  constructor
+  · intro h
+    apply Nat.dvd_of_mul_dvd_mul_left hu
+    rwa [Nat.mul_div_cancel' hud]
+  · intro h
+    have h' := Nat.mul_dvd_mul_left u h
+    rwa [Nat.mul_div_cancel' hud] at h'
+
+theorem segment {r s x y : Nat} (a : r ∣ x) (b : s ∣ y) (ord : x ≤ y) :
+    Nat.gcd r s ∣ y - x :=
+  Nat.dvd_sub ord (Nat.dvd_trans (Nat.gcd_dvd_right r s) b)
+    (Nat.dvd_trans (Nat.gcd_dvd_left r s) a)
+
+theorem reverse_dvd {D a b : Nat} (hd : 0 < D) (ha : a ∣ D) (hb : b ∣ D)
+    (hab : a ∣ b) : D/b ∣ D/a := by
+  apply Nat.dvd_of_mul_dvd_mul_left (Nat.pos_of_dvd_of_pos ha hd)
+  rw [Nat.mul_div_cancel' ha]
+  have h := Nat.mul_dvd_mul_right hab (D/b)
+  rwa [Nat.mul_div_cancel' hb] at h
+
+theorem clock_gcd {D u v : Nat} (hd : 0 < D) (hu : u ∣ D) (hv : v ∣ D) :
+    Nat.gcd (D/u) (D/v) = D / Nat.lcm u v := by
+  have hl := Nat.lcm_dvd hu hv
+  apply Nat.dvd_antisymm
+  · apply Nat.dvd_of_mul_dvd_mul_left (Nat.pos_of_dvd_of_pos hl hd)
+    rw [Nat.mul_div_cancel' hl]
+    let g := Nat.gcd (D/u) (D/v)
+    have hg : g ∣ D := Nat.dvd_trans (Nat.gcd_dvd_left _ _) (by
+      have h := Nat.dvd_mul_left (D/u) u
+      rwa [Nat.mul_div_cancel' hu] at h)
+    have aux (s : Nat) (hs : s ∣ D) (h : g ∣ D/s) : s ∣ D/g := by
+      apply Nat.dvd_of_mul_dvd_mul_right (Nat.pos_of_dvd_of_pos hg hd)
+      rw [Nat.div_mul_cancel hg]
+      have e := Nat.mul_dvd_mul_left s h
+      rwa [Nat.mul_div_cancel' hs] at e
+    have a := Nat.lcm_dvd (aux u hu (Nat.gcd_dvd_left _ _))
+      (aux v hv (Nat.gcd_dvd_right _ _))
+    have e := Nat.mul_dvd_mul_right a g
+    rwa [Nat.div_mul_cancel hg] at e
+  · exact Nat.dvd_gcd (reverse_dvd hd hu hl (Nat.dvd_lcm_left u v))
+      (reverse_dvd hd hv hl (Nat.dvd_lcm_right u v))
+
+-- S155. Elementary prime definition for Std, without Mathlib.
+def Prime (p : Nat) : Prop := 1 < p ∧ ∀ d, d ∣ p → d = 1 ∨ d = p
+
+theorem prime_factor (n : Nat) (hn : 1 < n) : ∃ p, Prime p ∧ p ∣ n := by
+  induction n using Nat.strongRecOn with
+  | ind n ih =>
+    by_cases h : Prime n
+    · exact ⟨n,h,Nat.dvd_refl n⟩
+    · have h' : ¬ ∀ d, d ∣ n → d = 1 ∨ d = n := fun t => h ⟨hn,t⟩
+      obtain ⟨d,hd⟩ := Classical.not_forall.mp h'
+      have hdn : d ∣ n := Classical.byContradiction (fun e => hd (fun g => False.elim (e g)))
+      have hne : ¬ (d = 1 ∨ d = n) := fun e => hd (fun _ => e)
+      have := Nat.le_of_dvd (show 0 < n by omega) hdn
+      have := Nat.pos_of_dvd_of_pos hdn (show 0 < n by omega)
+      obtain ⟨p,hp,hpn⟩ := ih d (by omega) (by omega)
+      exact ⟨p,hp,Nat.dvd_trans hpn hdn⟩
+
+-- g = gcd of end periods. h = gcd(g, total time).
+-- Pick p once for all interior ticks, before quantifying over them.
+theorem shortest_conflict {g t : Nat} (hg : 0 < g) (bad : ¬g ∣ t) :
+    ∃ p, Prime p ∧ ∀ (r x y : Nat), x+y = t →
+      Nat.gcd g r ∣ x → Nat.gcd g r ∣ y →
+      ∀ b, g ∣ r*b → p ∣ b := by
+  let h := Nat.gcd g t
+  have hpos : 0 < h := Nat.gcd_pos_of_pos_left _ hg
+  have eq : h*(g/h) = g := Nat.mul_div_cancel' (Nat.gcd_dvd_left _ _)
+  have hh : 1 < g/h := by
+    apply Classical.byContradiction
+    intro hn
+    have hnonneg : 0 ≤ g/h := Nat.zero_le _
+    have he : g/h = 0 ∨ g/h = 1 := by omega
+    rcases he with he|he
+    · rw [he, Nat.mul_zero] at eq
+      omega
+    · rw [he, Nat.mul_one] at eq
+      exact bad (eq ▸ (show h ∣ t from Nat.gcd_dvd_right _ _))
+  obtain ⟨p,hp,ph⟩ := prime_factor _ hh
+  refine ⟨p,hp,?_⟩
+  intro r x y xy hx hy b hb
+  have ht : Nat.gcd g r ∣ t := xy ▸ Nat.dvd_add hx hy
+  have dh : Nat.gcd g r ∣ h := Nat.dvd_gcd (Nat.gcd_dvd_left _ _) ht
+  have he := Nat.gcd_mul_dvd_mul_gcd g r b
+  rw [Nat.gcd_eq_left hb] at he
+  apply Nat.dvd_trans ph
+  apply Nat.dvd_of_mul_dvd_mul_left hpos
+  rw [eq]
+  exact Nat.dvd_trans he (Nat.mul_dvd_mul dh (Nat.gcd_dvd_right _ _))
+
+-- Take b = w/gcd(w,a) for either endpoint speed a, middle speed w.
+theorem ratio {D a w g : Nat} (hd : 0 < D) (ha : a ∣ D) (hw : w ∣ D)
+    (endpt : g ∣ D/a) : g ∣ (D/w) * (w / Nat.gcd w a) := by
+  apply Nat.dvd_trans endpt
+  apply Nat.dvd_of_mul_dvd_mul_right
+    (Nat.gcd_pos_of_pos_left a (Nat.pos_of_dvd_of_pos hw hd))
+  rw [Nat.mul_assoc, Nat.div_mul_cancel (Nat.gcd_dvd_left w a), Nat.div_mul_cancel hw]
+  have h := Nat.mul_dvd_mul_left (D/a) (Nat.gcd_dvd_right w a)
+  rwa [Nat.div_mul_cancel ha] at h
+
+-- The same p works for every intermediate speed w. For either end a or b
+-- it survives cancellation against that endpoint, so its exponent is higher.
+theorem middle_prime {D a b t : Nat} (hd : 0 < D) (ha : a ∣ D) (hb : b ∣ D)
+    (bad : ¬ Nat.gcd (D/a) (D/b) ∣ t) :
+    ∃ p, Prime p ∧ ∀ w x y : Nat, w ∣ D → x+y = t →
+      Nat.gcd (D/a) (D/w) ∣ x → Nat.gcd (D/w) (D/b) ∣ y →
+      p ∣ w ∧ p ∣ w / Nat.gcd w a ∧ p ∣ w / Nat.gcd w b := by
+  have hi : 0 < D/a := Nat.pos_of_dvd_of_pos
+    (show D/a ∣ D from ⟨a, (Nat.div_mul_cancel ha).symm⟩) hd
+  obtain ⟨p,hp,h⟩ := shortest_conflict (Nat.gcd_pos_of_pos_left _ hi) bad
+  refine ⟨p,hp,?_⟩
+  intro w x y hw e hx hy
+  let g := Nat.gcd (D/a) (D/b)
+  have l : g ∣ D/a := Nat.gcd_dvd_left _ _
+  have r : g ∣ D/b := Nat.gcd_dvd_right _ _
+  have gl := Nat.dvd_trans (Nat.gcd_dvd_left g (D/w)) l
+  have gr := Nat.dvd_trans (Nat.gcd_dvd_left g (D/w)) r
+  have gw := Nat.gcd_dvd_right g (D/w)
+  have usep := h (D/w) x y e (Nat.dvd_trans (Nat.dvd_gcd gl gw) hx)
+    (Nat.dvd_trans (Nat.dvd_gcd gw gr) hy)
+  refine ⟨usep w ?_, usep _ (ratio hd ha hw l), usep _ (ratio hd hb hw r)⟩
+  rw [Nat.div_mul_cancel hw]
+  exact Nat.dvd_trans l ⟨a, (Nat.div_mul_cancel ha).symm⟩
+
+-- S155 with indexed speeds. Only the two strictly shorter pieces at each
+-- interior k are needed; time monotonicity prevents Nat subtraction truncation.
+theorem path_prime {D : Nat} (hd : 0 < D) (v T : Nat → Nat)
+    (hv : ∀ k, v k ∣ D) (ordered : ∀ i j, i ≤ j → T i ≤ T j)
+    (i j : Nat) (gap : i+1 < j)
+    (bad : ¬ Nat.gcd (D/v i) (D/v j) ∣ T j - T i)
+    (short : ∀ k, i < k → k < j →
+      Nat.gcd (D/v i) (D/v k) ∣ T k - T i ∧
+      Nat.gcd (D/v k) (D/v j) ∣ T j - T k) :
+    ∃ p, Prime p ∧ p ∣ v (i+1) ∧ ∀ k, i < k → k < j →
+      p ∣ v k ∧ p ∣ v k / Nat.gcd (v k) (v i) ∧ p ∣ v k / Nat.gcd (v k) (v j) := by
+  obtain ⟨p,hp,h⟩ := middle_prime hd (hv i) (hv j) bad
+  have useat (k : Nat) (ik : i < k) (kj : k < j) :
+      p ∣ v k ∧ p ∣ v k / Nat.gcd (v k) (v i) ∧ p ∣ v k / Nat.gcd (v k) (v j) := by
+    have a := ordered i k (by omega)
+    have b := ordered k j (by omega)
+    have hshort := short k ik kj
+    exact h (v k) (T k - T i) (T j - T k) (hv k) (by omega) hshort.1 hshort.2
+  exact ⟨p,hp,(useat (i+1) (by omega) gap).1,useat⟩
+
+-- S151-156. Finite period pairs used by the cleaned examples.
+-- This proves uniqueness of distances when an edge is selected, not reachability.
+def Step (r s d : Nat) : Prop :=
+  Nat.gcd r s ∣ d ∧ r < s+6*d ∧ s < r+6*d ∧ 6*d < r+s
+
+theorem distances (d : Nat) :
+    (Step 120 20 d → d=20) ∧ (Step 600 20 d → d=100) ∧
+    (Step 20 8 d → d=4) ∧ (Step 20 15 d → d=5) ∧
+    (Step 15 6 d → d=3) ∧ (Step 8 6 d → d=2) ∧ (Step 6 8 d → d=2) := by
+  unfold Step
+  simp only [show Nat.gcd 120 20 = 20 by decide, show Nat.gcd 600 20 = 20 by decide,
+    show Nat.gcd 20 8 = 4 by decide, show Nat.gcd 20 15 = 5 by decide,
+    show Nat.gcd 15 6 = 3 by decide, show Nat.gcd 8 6 = 2 by decide,
+    show Nat.gcd 6 8 = 2 by decide]
+  omega
+
+theorem failed_ticks :
+    (¬ 15 ∣ (20+5)) ∧ (¬ 6 ∣ (20+4+2)) ∧
+    (¬ 6 ∣ (100+4+2)) ∧ (¬ 8 ∣ (100+5+3+2)) := by decide
+
+-- S156. A single j = floor(m/2) gives D3 witnesses for both six-runner families.
+def Hit (a d v : Nat) : Prop := d ≤ 6*(a*v % d) ∧ d ≤ 6*(d - a*v % d)
+def num (m : Nat) := 2 + 7*(m/2)
+
+theorem lift (m v : Nat) (h : Hit 2 7 v) : Hit (num m) (m*7) (m*v) := by
+  have id : num m * (m*v) % (m*7) = m*(2*v%7) := by
+    rw [Nat.mul_left_comm, Nat.mul_mod_mul_left]
+    unfold num
+    rw [Nat.add_mul, Nat.mul_assoc, Nat.add_mul_mod_self_left]
+  unfold Hit
+  rw [id, ← Nat.mul_sub_left_distrib]
+  constructor
+  · rw [Nat.mul_left_comm 6]
+    exact Nat.mul_le_mul_left m h.1
+  · rw [Nat.mul_left_comm 6]
+    exact Nat.mul_le_mul_left m h.2
+
+theorem grid (m : Nat) (hm : 0 < m) :
+    0 < num m ∧ num m < m*7 ∧ Hit (num m) (m*7) 1 ∧
+    ∀ v, v ∈ [6,8,12,15,16,20] → Hit (num m) (m*7) (m*v) := by
+  have lt : num m < m*7 := by unfold num; omega
+  refine ⟨by unfold num; omega,lt,?_,?_⟩
+  · unfold Hit
+    rw [Nat.mul_one, Nat.mod_eq_of_lt lt]
+    unfold num
+    omega
+  · intro v hv
+    apply lift
+    unfold Hit
+    simp only [List.mem_cons, List.not_mem_nil, or_false] at hv
+    rcases hv with h|h|h|h|h|h <;> subst v <;> decide
+
+end AB170
+#print axioms AB170.return_obstruction
+#print axioms AB170.only_two
+#print axioms AB170.at_centre
+#print axioms AB170.segment
+#print axioms AB170.reverse_dvd
+#print axioms AB170.clock_gcd
+#print axioms AB170.prime_factor
+#print axioms AB170.shortest_conflict
+#print axioms AB170.ratio
+#print axioms AB170.middle_prime
+#print axioms AB170.path_prime
+#print axioms AB170.distances
+#print axioms AB170.failed_ticks
+#print axioms AB170.lift
+#print axioms AB170.grid
+
+
+—— A00-R 覆核报告（节选全文）——
+# PT-019｜RV-AB170 覆核回件
+
+**A00-R Astra Review → Puck A08 → Hesper A03，供 Tuzi 查閱**  
+2026-12-30（+08）｜Astra A vs B 第二批，第 089–170 場｜WEB OFF · 不開 Q · 不上牆 · 不改台帳
+
+## 1　裁定摘要
+
+**不採納 P5 的四項機制反例（mechanism counterexamples）。** 第 151、153、156 場的算式保留為紙面 TEST。Kimi 提出的替代中心都準時，但沒有一個滿足合法交接所需的兩個嚴格不等式。第 152 場辨認的跨相位拼接風險確實存在，第 151、153 場正是用同一個起點把它排除。
+
+| 項目 | A00-R 裁定 | 處理 |
+|---|---|---|
+| 089–170 六張卡 | 82 場連續，12 份回件已覆核 | 依命題裁定。兩席分項粒度不同，票數不折算為定理數 |
+| 151 ⑫、153 ⑮、156 ⑳㉑ | 4 項申報，0 項有效反例 | 153 ⑭、155 ⑲ 的相位疑點也可由同一計算處理 |
+| 136 原表 | 一格數值更正，排名保留 | 速度 1 的最大合法 $H$ 為 2。單獨限制這一行已有 $178<210$ |
+| 170 | 判準全稱版有反例（COUNTEREXAMPLE） | 只否決「所有表皆有分組通過第 168 場充分條件」 |
+| 104 小人數 | 較寬候選集合 3,106/3,106 通過 D3 | 原稿 1,390 表次的精確篩法仍記可追溯性缺口（GAP） |
+| 本次附送 Lean | 15 條本地聲明，作者端雙編 TEST | 新增正式 PROOF **0**。本次補件尚無非作者重放與逐條雙審 |
+
+依 Tuzi 指示，未簽處留橙，缺口不退回 Astra。原拼圖樹、兩席原文和台帳均未改動。如日後另製新版圖，第 151、153 場適合註明「機制反例未成立，交接距離與相位須同驗」。**WHY、TF-N、D12a、終端公式（TF）均 OPEN。**
+
+## 2　關鍵爭點｜第 151、153、156 場究竟可不可以換時刻
+
+### 2.1　整除與重疊必須同時滿足
+
+以正整數速度表 $V$ 表示，$N=1+\#V$。永久陪伴（PC）表示任一共同時刻至少有一行折距嚴格小於 $1/N$。D3 接受等號。將時間乘 $D=\operatorname{lcm}(V)$，速度 $u$ 的中心間隔為 $R_u=D/u$，陪伴窗為中心左右各 $R_u/N$ 的開區間。
+
+第 111 場清理後，前後中心為 $x<y$，$d=y-x$。除 $R_u\mid x$、$R_v\mid y$ 外，必須有
+
+$$
+\gcd(R_u,R_v)\mid d,\qquad |R_u-R_v|<Nd<R_u+R_v .
+$$
+
+左方嚴格界排除包含與同心，右方嚴格界要求重疊。兩窗只碰端點仍會留下安全點。這裡的 $x,y$ 是兩個窗的**中心**，實際換手可在交疊部分發生。
+
+兩案關鍵兩行的間隔同為 8 與 6，$N=6$。正距離必須同時滿足 $2\mid d$ 及 $2<6d<14$，**唯一可能為 $d=2$**。這由任何一次合法交接都必須滿足的條件直接推出，無須借用另一個相位的實例。
+
+| 場次與方向 | 替代中心 | $d$ | $6d$ | 結果 |
+|---|---|---:|---:|---|
+| 151、153，15→20 | 24→24 | 0 | 0 | 同心，較窄窗被包含 |
+| 151、153，15→20 | 24→30 | 6 | 36 | 兩窗半徑和僅 $7/3$ 格，不能重疊 |
+| 156，75→100 | 104→108 | 4 | 24 | 超過嚴格上界 14 |
+| 156，100→75 | 108→112 | 4 | 24 | 超過嚴格上界 14 |
+
+四個替代中心都在各自行的時鐘上。Kimi 正確指出只核「準時」無法保證同一次交接，但替代路線也必須滿足同一套幾何條件。下表的 26、106、110 均為**假設交接可行時被迫要求的格號**，並未將它們視作存在的中心。
+
+### 2.2　確認沒有漏路
+
+| 原表 | 普通班次清理後，從原點出發至第一個失敗的全部路徑 | 累積格號 | 首次失敗 |
+|---|---|---|---|
+| $(1,6,8,15,20)$ | 1→6→15→20 | 0、20、24、26 | $6\nmid26$ |
+| $(1,30,40,75,100)$ | 1→30→75→100 | 0、100、104、106 | $6\nmid106$ |
+| 同上 | 1→30→40→100→75 | 0、100、105、108、110 | $8\nmid110$ |
+
+- **150–151**　首表 $D=120$。清理從 8 型／77 格至 5 型／64 格。保留下來的無向速度對和距離為 $(1,6;20),(6,8;5),(6,15;4),(8,20;3),(15,20;2)$。十個有向狀態互達。圖上可閉行，時鐘仍可失敗。
+- **152**　兩個局部三元組 $0,20,24$ 與 $60,64,66$ 各自可行。兩次 6→15 相差 40 格。不能把第二組直接平移回第一組，因為 $6\nmid40$，第三行 20 的中心會消失。
+- **153**　6→8 的整數 $B$ 須有 $2\mid B$ 及 $2<6B<14$，只能是 2。GLM 另外考察的 1 不在合法集合。1→6→8 的 $K=(8+2)/6=5/3$，等價地 $15\nmid25$。清理後 1→6 的後繼只有 6→15，後者只接 15→20，第三步已足。
+- **154–155**　第一路徑的六對端點逐一核，只有索引 $(0,3)$ 失敗。$g=\gcd(120,6)=6$，$g\nmid26$。可取 $p=3$，中間的 6、15 皆為 3 的倍數，兩端 1、20 皆非。最短失敗例保留。
+- **156**　第二表 $D=600$，8 型／385 格清至 5 型／320 格。首個分叉後，兩支各自通過不同鐘面，兩支均不能繼續。第 2.1 節排除兩個替代距離。
+- **157**　若要求真實中心、相鄰窗嚴格重疊、同一時鐘、閉合且實走一整圈，已足以覆蓋全圈。把「任何表都無此完整接力」作為剩餘目標，仍須證 WHY。
+
+### 2.3　清理與可達性（reachability）如何重算
+
+半圈取不可再刪覆蓋（irredundant cover），鏡像接回整圈。在接縫處，非端點中心的窗不能嚴格覆蓋該端點，兩側外窗也不會跨過接縫相交。故普通班次條件可用於循環的每一步。
+
+以 $(u,v,H)$ 表示有向交接，$H=uv\Delta$，$d=DH/(uv)$。先列所有 $\gcd(u,v)\mid H$、$|u-v|<NH<u+v$ 的正整數型。對 $(p,u,A)\to(u,q,B)$，窮盡 $0\le k<u$，檢查
+
+$$
+pk\equiv A\pmod u,\qquad qk\equiv-B\pmod u,\qquad
+K=\frac{qA+pB}{u}\in\gcd(p,q)\mathbb Z,\qquad NK\ge p+q .
+$$
+
+兩外窗若嚴格重疊，可拿掉中窗，故最後一式允許等號。只有單刪見證需要加強成 $(N-1)K\ge p+q$。鏡像把後繼換為反向前驅，因此每輪同步刪去任何一向無後繼的無向型，真實閉行不會被誤刪。枚舉為必要條件的上包絡，可能多留，並不保證所留路徑可實現。完整清理表、所有穩定後繼及失敗格號在 `logs/transfer.txt`、`logs/review.txt`。
+
+**146–148**　$(1,12,15,16,20)$，$D=240$，11 型／135 格清至 7 型／125 格。從 1→12 出發，可達的全部狀態如下。此表每個保留的速度對只剩一個 $H$。
+
+| 已走 | 下一速度 |
+|---|---|
+| 1→12 | 16 |
+| 12→16 | 20 |
+| 16→20 | 15 |
+| 20→15 | 12、16 |
+| 15→12 | 16、20 |
+| 15→16 | 20 |
+| 12→20 | 15 |
+
+GLM 提出的 16→12→1 確實局部合法。**16→12 不在上述可達集**。因此不能據此返回 1。所用狀態同處一個強連通分量（SCC）是必要條件，最小反例才另要求所有跑者都參與。不同分量的資源不能相加。
+
+**149**　族 $(1,12m,15m,16m,20m)$ 的圖論論證保留 $\gcd(m,6)=1$。內部放大時，$m\gcd(u,v)\mid H$ 強制 $H=mH_0$。共同中心的同餘除以 $m$ 後只需原中間速度的剩餘類，$K$ 與外側速度同倍放大，普通班次條件不變。GLM 僅從開區間列出的非 $m$ 倍數不能入表。
+
+與 1 相接必有 $6H=v$，故唯一入口為 $12m$，$H=2m$。立即折返 1 的 $K=1/3$ 不整。新邊只碰 $12m$，不會救回首輪刪掉的 $(15m,16m)$ 四種低型。往 $15m$ 與返向 $15m\to12m\to1$ 互為鏡像。該返向有 $3m\mid A,\ 3m<6A<27m$，故 $A=3m$ 唯一，$B=2m$。所需 $K=(30m+3)/12$ 永不為整數。入口之後至多去 $16m$ 或 $20m$，均進入上表內部六態，內部回到 $12m$ 的前一位只能為 $15m$。適用範圍內圖論排除成立。
+
+### 2.4　直接交核兩族的共同分數
+
+沿用第 156 場的格點平移（grid shift），兩族都可取
+
+$$
+a=2+7\lfloor m/2\rfloor,\qquad d=7m,\qquad t=a/d,\qquad m\ge1 .
+$$
+
+依原行序，兩族在 $m=1$ 時取 $2/7$ 的折距分子分別為 $(2,3,2,3,2)$、$(2,2,2,2,2)$。放大行 $mv$ 的餘數為 $m(2v\bmod 7)$，D3 左側至少 $12m>7m$。未放大的 1 行在奇數 $m$ 時取 $1/2-3/(14m)$，偶數 $m$ 時取 $1/2+2/(7m)$，均落在 $[2/7,9/14]$。同一分數通過五行。這個直接驗收可用於任意正整數 $m$，不延伸第 149 場的圖論範圍。
+
+## 3　其餘場次及缺口處理
+
+以下 TEST 區分紙面推導與精確有限檢查。凡用最小性（minimality），先取反例中最小人數，再取同人數最小正速度和。取絕對值保折距。若出現兩個相等速度，可刪一行，較小人數門檻更高，仍永久陪伴，矛盾。故最小反例可按互異正速度讀。試換較小正速度時允許重複，毋須偷加互異前提。取等始終安全。
+
+### P1｜089–103
+
+**089–091　配對不是任意指定。** 設 $n=N-1,\ S=\sum v_i$。離開紀錄用「行號、$k$」標識，$0\le k<v_i$，中心 $x=k/v_i$，右端 $e=x+1/(Nv_i)$。按 $e$ 排序，同值按固定次序。用一基編號，令
+
+$$
+J(j)=1+((S+n-j-1)\bmod S),\quad
+F(i,k)=(i,-k\bmod v_i),\quad P=F\circ J .
+$$
+
+在排序紀錄上，$F,J$ 都是對合（involution），$P$ 是置換。$J$ 是模 $S$ 的 $j\mapsto n-j$，保持 $j<n$ 這一塊。$D_j=1-\mathbf1_{j<n}-x_j-x_{Jj}$ 滿足 $D_{Jj}=D_j$ 及 $D_j\equiv x_{Pj}-x_j\pmod1$。因 $2\sum x_j=S-n$，全和為 $S-(n-1)-(S-n)=1$，每個環的和為整數。
+
+第 089 場的嚴格正值結論要列 **$N\ge3$**。此時省去 $j<n$ 的正倒數項，且這些 $D_j$ 非正。故所述剩餘和嚴格為正；$N=2$ 省去零筆，不能取嚴格號，直接取 $1/(2v)$。對固定有序行對，每個整數差值在一圈最多出現 $g$ 次，因為兩中心的解按 $1/g$ 同步平移。因此最大合法值 $H$ 以下若取滿 $2gH$ 筆，平均至多 $1/2$。有重複行時要分行號計，不能同數值合併後仍套單對上限。
+
+**092–093　同時離開、進入也要分清。** 在 $t=e_j$，初始跨零的 $n$ 個窗，加上嚴格早於 $t$ 的進入數，減去不晚於 $t$ 的離開數，才是正在嚴格陪伴的數量。若 PC 成立，該數至少 1。故 $j\ge n$ 時，至少 $j-n+1$ 個入點嚴格早於 $e_j$。入點按 $1-e$ 逆序排列，第 $j-n+1$ 個是 $1-e_{Jj}$。所以 $D_j<(1/u_j+1/u_{Jj})/N$。第三窗若在場早已計入，並不能改用非嚴格號。$j<n$ 時由 $D_j\le0$ 即得。此為有向上界，不主張所有倒退步的絕對距離也受界。
+
+正繞行環需用去超過 $N/2$ 的倒數和，全體只有 $N-1$。故正環唯一、繞數為 1，其餘環各為 0。把正環展開到實線，從起點到起點加 1 的每一點皆由某個前進步跨過，前進步的兩窗嚴格重疊，因而該環單獨覆蓋。只有在最小反例前提下，才進一步推出每行必在此環。
+
+**090、094　有限對照。** $(1,2,3,5,10)$ 有 21 筆、12 環、唯一正環長 8，使用 1、2、3、5。固定 $N=6$ 刪 10 前後，逐斷點與區間中點檢查的安全集均為
+
+$$
+\{1/6,5/6\}\ \cup\ [7/30,5/18]\ \cup\ [13/18,23/30].
+$$
+
+$(1,2,3,4)$ 正環的六個出發行為 1、4、3、2、3、4。首步兩半徑相加恰等於 $1/4$，不滿足嚴格重疊。正環結構單獨不足。
+
+**095–096　鏡像與兩個固定點。** $FPF=P^{-1}$。邊 $j\to Pj$ 在反射後反向走成 $Jj\to Fj$，位移仍是 $D_{Jj}=D_j$，故正環映回自身。取環長 $L$ 及首紀錄 $z$，由 $Fz=P^b z$ 定義整數指標 $b$。固定紀錄滿足 $2i\equiv b\pmod L$，至多兩個。嚴格覆蓋 0、$1/2$ 分別要求同中心，因偏心距離至少為 $1/u$、$1/(2u)$，皆不小於半徑。兩種紀錄分別固定，不能互換。故恰兩筆，$L$ 偶，兩弧的有向和相同、各半圈，鏡像保行號。
+
+**097–103　兼任與快慢界。** $w_q$ 為最小的 $q$ 倍速度。PC 迫使 $q=1,\ldots,N$ 均有此行，故有 $w_q=w_s=u=mq$、$q<s$。$u/s\le m-1$ 給 $m(N-q)\ge N$。任一既約中心 $a/q$ 的兩端 $a/q\pm1/(Nu)$，行 $u$ 自身折距恰 $1/N$，自身其他中心也無法接手。同中心的其他窗只會更窄。別的中心 $b/h$ 要接手，必須 $1/(qh)<1/(Nu)+1/(Nh)$，即 $h>m(N-q)\ge N$。若唯一高速行為 $H>N$，則 $u\ne H$，$u\le N,\ q\le N/2$。
+
+兩端都由 $H$ 接手給 $q\mid 2H$。中心相位若為半圈，需 $H>(N-2)u/2$；若為整圈，因 $H>u$ 需跨向下一整數，得 $H>(N-1)u$。第 099–101 場 $(1,3,4,20)$ 正好示範兩端可接而中間接不完，$3/7$ 的 D3 左側為 $(15,10,10,15)$，均大於 7。
+
+### P2｜104–117
+
+**104　自由選 $r$ 的量詞。** $w_q$ 取決於分母，對每個既約分子都相同。給定任意 $N-q<r\le N$ 且 $\gcd(q,r)=1$，解 $ar\equiv-1\pmod q$，取 $0\le a<q$、$b=(ar+1)/q$。$q=1$ 可取 $a=0,b=1$。兩端既約，$bq-ar=1$。內部中心 $k/v$ 迫使 $v=r(qk-av)+q(bv-rk)\ge q+r>N$。外側低速窗也不能越過端點，因與端點相隔至少 $1/(qv)$ 或 $1/(rv)$。只剩兩端同中心窗可伸入，半徑至多 $1/(Nu)$、$1/(Nr)$，故對**每個**這樣的 $r$ 都有
+
+$$
+\frac{N-2}{2}u<H<\frac{2ru}{m(N-q)-r}.
+$$
+
+分母為正，唯一可能取零的 $m=2,q=N/2,r=N$ 在 $N>2$ 不互質。令 $d=N-2q$。$N\ge15$ 時必要條件為 $N-r+d<5$。$d\ge5$ 直接矛盾。$2\le d\le4$ 時 $q\ge6\ge d+2$，$r=2q-1$ 合法。$d=0$ 選 $q+1$，$d=1$ 選 $q+c$，依 $q$ 為奇、4 的倍數、模 4 餘 2 分別取 $(q-1)/2,q/2-1,q/2-2$。均給 $N-r+d\ge5$。
+
+**小人數有限核算。** 對 $3\le N\le14$ 枚舉 $q\le N/2$、$2\le m\le N/q$。只取最小合法 $r$，施加上述兩界與 $H>N$。暫不施加 $q\mid2H$、較強下界或 $w_q$ 的額外限制。從 $1,\ldots,N$ 任選 $N-2$ 個低速，計 3,264 表次、去重 3,106 張，逐張找到 D3 分數。若有重複，保留不同值再補足不同低速即可，因補行只會增加限制，$N$ 不變。再加兩項算術條件所得 932 張也包含在前者內。`logs/S104.csv` 列出速度、分數、逐行 D3 左側與較強篩選標記。未把這次的計數冒充作者的 1,390 表次。
+
+**105–109　降速與必要中心。** 刪行後的共同安全集 $E_u$ 由其餘行決定。若有一個 $w<u$ 接管 $E_u$ 全部時刻，即違反同人數速度和最小。必要中心編號與 $u$ 有公因數即可同心降速。較一般地，若同一 $w$ 使每個 $\|wk_i/u\|\le (u-w)/(Nu)$，原窗的嚴格號保留。將 $u$ 個點分入 $(2N)^r$ 格並取較短循環差，得 $u\le(2N)^r$。同中心快行的整窗已含於慢行較寬的窗中，不可能有快行獨有時刻。原點另計，逐行的 $w$ 不需相同。
+
+**110–112　端點與相鄰。** 在半圈只需有限窗。先留同中心最寬者，再逐窗刪冗餘。覆蓋 0、$1/2$ 必須同心，故不能刪去最後一個相應端窗。無包含意味著按中心排序時，左右端點都嚴格遞增。相鄰窗不嚴格重疊必漏點，別的窗也補不回。這給第 2.1 節兩個嚴格號和 $\sum d=D/2$；半圈有同心行亦保證 $D$ 偶。
+
+**113–117　奇偶與次數。** $(1,6k,24k)$，$k$ 正奇數，1 與 $6k$ 不能相接。首步 $6k$，須再走奇數次 1 才以 $6k$ 結束，不能到 $12k$。對 $u=ga,v=gb$，同一正差 $h=a\ell-bk$ 在整圈同向最多 $g$ 次，半圈反向邊反射到另半圈，不重算。$(1,6,20)$ 上界 $15+4+6=25<30$。
+
+### P3、P4｜118–145
+
+**118–121　整數上界。** $(3,10,12)$ 逐對 31 格，速度 3 最多參與三次，僅留最大三筆 $6+5+5$，另有 6 格，得 $22<30$。一般行在半圈的內部中心可用兩次、端點一次，故度數至多 $u$，保留兩端奇偶限制。第 120 場 $a\ge2$、有 $m\ge2$ 個合法連續整數時，
+
+$$
+Nh_{\min}\ge b-a+1,\qquad Nh_{\max}\le b+a-1,\qquad
+2a\ge N(m-1)+2 .
+$$
+
+這正給 $a\ge U=1+N(m-1)/2$，無奇偶遺漏。故 $C_{uv}\le m/(NU)\le1/[2(N-1)]$，最後一步對 $N\ge4,m\ge2$ 直接展開為 $NU-2m(N-1)=(N-2)(m(N-2)-N)/2\ge0$。單一 $h$ 用 $ab\ge2(a+b-2)$。$a=1$ 另取 $N\mid b$ 時的 $1/N$。第 121 場 $B=1+jN!$ 的不同冪無合法交接，故距離總界 $1/2-1/[N(N-1)]$ 成立。
+
+**122–124、128–129　固定同一條半圈接力。** 先固定位序，再對每個刪除集合選其較小人數安全時刻 $\tau$，鏡像到半圈。取夾住它的一對相鄰中心，若恰在中心可選任一相鄰段。兩窗聯集覆蓋整段，故至少一端來自被刪行。同速不同中心相距至少 $1/u\ge2/(Nu)$，不能相鄰。若只有 $u$ 被刪，未刪的 $v$ 給 $1/(N-s)\le v|x-y|=H/u$。因此從標記集 $B_s=\{u:(N-s)H_{\max}(u)<u\}$ 選 $s$ 行，必有兩行直接交接，否則矛盾。得獨立數 $\alpha(G[B_s])\le s-1$。不同刪法可重用同一條邊，不能逐層相加。
+
+**125–127　兩人層。** $N\ge6$ 時兩個標記者相接，約分比只能為 $(N-1):N$ 或 $(N-1):(N+1)$，仍須互質。三者首尾比至少 $(N/(N-1))^2$，比可能上界多 $1/(N-1)^2$。$N=5$ 的精確比較為 $(8/7)^2=64/49>5/4$，兩者的**比值**才是 $256/245$。$N=4$ 用 $a\ge2h+1,\ a+b\le4(h+1)$ 得 $b/a\le5/3$。$(1,4,6,10,15)$ 的距離帳達 31，標記 10、15 卻不能相接。
+
+**130–135　排名。** 第 131 場正文已列 $N\ge4s-2$，方框引用應帶此限制。標記者若能相接，$(N-2s)h\le N-3$ 迫使 $h=1$，因而 $a+b\le2N$。若 $1<v/u<N/(N-1)$ 則 $a\ge N$，合法開區間長度至少 2，必含整數，矛盾。取 $k=s-1\ge2$、$N\ge2k^2+2$，相隔 $2k$ 位的比值下界與可交接上界之差至少
+
+$$
+\frac{k(N-2k^2+3k-2)}{(N-1)^2(N-k)}>0 .
+$$
+
+故從第 1 位起間隔 $2k$ 取 $k+1$ 位會違反獨立數界。小 $N$ 用表長，$s=1,2$ 用前述單刪與雙刪。得 $|B_s|\le2(s-1)^2$ 及 $c_{(j)}\ge\lceil\sqrt{j/2}\rceil$。第 134 場二十人表三層標記數重算為 0、0、9，18、90、162 互不相接，$12/25$ 最小折距分子 2。排名只給必要條件。
+
+**136–142　上界、中心及降階。**
+
+- $(1,5,6,12,14)$ 有 $1\leftrightarrow12$、$H=2$，因 $11<12<13$。正確的 $H_{\max}$ 依序為 $(2,3,2,4,4)$，排名仍 $(2,3,3,4,5)$。第 139 場本身也列了這條邊。
+- 逐對 248 格。每行按上限截取最大若干筆，分別為 70、58、104、114、80，合計除二為 213。直接從原來的 248 格只扣速度 1 的超額更強。它有兩筆各 70，至多用一筆，故上界 $248-70=178<210$。只扣一次，不涉及跨行重扣。
+- 速度 12 的共同中心四解 $(k,p,q,K)$ 為 $(2,1,5,1),(10,5,1,1),(2,14,5,4),(10,5,14,4)$。後兩者過 $5K\ge p+q$，但中心都在速度 6 的更寬窗內。$19/72$ 的 D3 左側為 $(114,138,180,72,132)$。
+- 第 141–142 場保留奇數 $k$ 限制。若母表 PC 而刪去 $2Nm$ 後存在較小人數解，必要中心迫使某側 $(N-1)H\ge2Nm$。最後候選 $2(N+1)m$ 使 $H/(2m)$ 為奇數，與 $2m<H<6m$ 衝突。故「若母表 PC，刪去指定行後仍 PC」可讀成條件式。最小反例情境只需結論「此族不能是第一組反例」。
+
+**143–145　普通班次清理。** $(1,5,6,7,8)$ 初始每行確有單刪時刻，例如依序 $1/25,1/5,11/35,11/40,6/25$。其餘行均過 $1/5$，被刪行嚴格低於 $1/6$。普通班次清理的型數與格數逐輪為
+
+| 輪 | 0 | 1 | 2 | 3 | 4 | 5 | 6 | 7 | 8 |
+|---|---:|---:|---:|---:|---:|---:|---:|---:|---:|
+| 型數 | 10 | 7 | 6 | 5 | 4 | 3 | 2 | 1 | 0 |
+| 距離上界 | 430 | 371 | 350 | 280 | 240 | 210 | 168 | 140 | 0 |
+
+第一輪已 $371<420$。$5/11$ 的 D3 左側為 $(30,18,18,12,24)$。
+
+### P5｜146–157
+
+參見第 2 節。各項均只按所列前提保留 TEST。兩席審稿中的異議與 A00-R 重算分列，未把本次重算當成新增的非作者席。
+
+### P6｜158–170
+
+**158–163　真子集的空白。** $S$ 為非空真子集，記 $s=\#S,\ g=\gcd S,\ M_S=\max S$。週期 $1/g$。最小性給出一個 $\tau$ 通過 $1/(s+1)$。在原門檻 $1/N$ 下至少保有以 $\tau$ 為中心、半徑 $(1/(s+1)-1/N)/M_S$ 的閉段。第 160 場的 $(s+1)(u\ell-vk)\ge u+v$ 只保證包含該強見證的空白。正規化後若有偶數，0 與半週期都有陪伴，將兩個鏡像空白分開，故至少 $2g$ 個；全奇時至少 $g$ 個。第 162 場改用強門檻，$\{2,4\}$ 於 $1/6$ 取等，D3 左側 $(6,6)$ 等於分母 6。各二分法的責任可重用，不能累加。
+
+**164–168　判準能做甚麼。** 對互補組 $S,T$，原門檻安全集的交正是全表安全集。只要求某一組分法的真實空白相交就等價於原存在性。可另行檢驗的是第 168 場的充分條件。設 $p=\#S\ge2,\ q=\#T\ge1,\ p+q=N-1,\ L=\operatorname{lcm}(\gcd S,\gcd T)$。對 $S$ 用 $p+1$ 人子題，對 $T$ 加輔助行 $2L$ 用 $q+2$ 人子題。兩者都嚴格較小。輔助行可重複。
+
+兩群相對平移量為 $(1/L)\mathbb Z$。獨立鏡像後，兩中心最短距離為 $|\|Lx\|-\|Ly\||/L$。輔助行令 $\|Ly\|$ 介於 $1/[2(q+2)]$ 與 $1/2-1/[2(q+2)]$。所以只要
+
+$$
+R_S+R_T=
+\frac{L}{M_S}\left(\frac1{p+1}-\frac1N\right)+
+\frac{L}{M_T}\left(\frac1{q+2}-\frac1N\right)
+\ \ge\ \frac12-\frac1{2(q+2)}
+$$
+
+就能把縮放後的兩段安全閉區間接成同一個時刻。只有在子題解已知或最小反例情境才可使用此推論。取等保留。
+
+**169　雙取等精確核。** $(3,6,9,12,20,80,180)$，$L=60$。$x=11/15,\ y=37/50$ 分別過各自的子題。$x+1/160=y-1/2400=71/96$。全表的 D3 左側為 $(168,336,264,96,160,128,96)$。速度 12 和 180 同時取等。族 $(a,2a,3a,4a,20,80,60a)$ 在 $a\ge3,\gcd(a,20)=1$ 時，$L=20a$，兩半徑和 $3/8+1/40=2/5$，排除為最小反例。
+
+**170　精確上界。** $V=(1,2,3,4)$ 的十種有序角色分法已逐項驗算。
+
+| $p+q$ | 分法數 | 最大 $R_S+R_T$ | 取最大值的 $S$ | 所需值 |
+|---|---:|---:|---|---:|
+| 2+2 | 6 | $41/360$ | $\{1,3\}$ | $3/8$ |
+| 3+1 | 4 | $1/5$ | $\{1,2,3\}$ | $1/3$ |
+
+原稿欄頭寫「上界」，$11/60$ 是有效但不緊的上界，不宜稱為最大值。GLM 的 $41/360$ 為精確最大值。所有分法都不過充分判準，而 $1/5$ 的 D3 左側為 $(5,10,10,5)$。所以保留方法反例，全域存在性不受否決。
+
+## 4　可交後續簽核的 Lean 補件
+
+**建議先核第 154–155 場，尤其 `AB170.path_prime`。** 它將跨段失敗的判斷集中在同一個質因數上，無須先形式化連續覆蓋。下表共 15 條 theorem，另有 4 個 def，均在 `AB170` 命名空間。原討論為紙面，附檔是 A00-R 為本次覆核撰寫的局部機核稿，兩席尚未對這份源碼逐條審讀。
+
+| 場次 | 入口或輔助聲明 | 已機核的精確範圍 | 不包括 |
+|---|---|---|---|
+| 149 | `return_obstruction` | 由倍數與兩組嚴格界強制 $A=3m,B=2m$，並否決回程整除 | 轉接圖的完備性 |
+| 151、153、156 | `only_two`、`distances`、`failed_ticks` | 指定週期對的唯一距離、候選格號整除失敗 | 從任意覆蓋抽出指定路徑 |
+| 154 | `at_centre`、`segment`、`reverse_dvd`、`clock_gcd` | 中心整除雙向、兩端時差、$\gcd(D/u,D/v)=D/\operatorname{lcm}(u,v)$ | 從實數路線建構格號序列 |
+| 155 | `prime_factor`、`shortest_conflict`、`ratio`、`middle_prime`、`path_prime` | 對已給定的失敗段及較短兩段通過的前提，同一質數對所有中間速度成立 | 不主張每條路徑一定失敗，也不含選取最短失敗段的搜尋程序 |
+| 156、149 | `lift`、`grid` | $N=6$ 的正自然數 D3 不等式，給一個同時覆蓋兩構造族的顯式時間 | 任意 $N$、一般取時成本與凍結規格的形式化接線 |
+
+### 第 155 場補件的量詞（quantifiers）
+
+令 $a,b$ 為兩端速度，$w$ 為任一中間速度。設 $g=\gcd(R_a,R_b),\ t=T_j-T_i,\ h=\gcd(g,t)$。整段失敗給 $g/h>1$，**先固定任一質因數 $p\mid g/h$**。對每個中間位置，兩個較短子段都通過，故 $\gcd(g,R_w)$ 整除兩段時間之和，亦即整除 $h$。若 $g\mid R_w B$，則
+
+$$
+g\mid\gcd(g,R_w)\gcd(g,B)\mid hB,\qquad p\mid B .
+$$
+
+取 $B=w,\ w/\gcd(w,a),\ w/\gcd(w,b)$ 均可。後兩種利用 $R_w\cdot w/\gcd(w,a)=D/\gcd(w,a)$ 是 $R_a$ 的倍數，另一端同理。故同一 $p$ 在每個中間速度的指數都嚴格高於兩端。Lean 直接證約分後的兩個整除式，自定義質數為大於 1 且正因數僅 1 與本身，未依賴外部質數庫。`path_prime` 要求 $i+1<j$ 以排除沒有中間點的空述。固定起點另須逐一滿足絕對時鐘。
+
+**可重用範圍（proof reuse）。** 若某段內部速度的最大公因數是 1，它就不可能是最短的跨段整除失敗段。這只排除一類失敗位置，不能保證接力有解或全表出現矛盾。第 136 場的單行限額也可在做轉接圖之前使用，避免把涉及同一行的超額重扣。兩者都不需要新開研究分支。
+
+## 5　版本、重放與保留
+
+- 收件 `PT019-RV-AB170-for-A00R.zip` 的 SHA-256 為 `9d0aa19a757a40d0a5988b592ae2d116f683c80f8a84d683f2156e3fdca2b6c3`，包內 21/21 相符。按六張卡正文覆核，未把預告作正式場次。原始 DOCX 與 `chk3.py` 所引的 `chk.py` 不在本包。未宣稱逐字比對 DOCX 或重跑缺依賴的舊腳本。
+- `checks/review.py` 從卡片正文重取 21 個不同速度組，全部給出精確 D3 見證。當中兩組為 169 的子組，按各自人數另核，不能當作 21 個獨立全表定理。求峰值枚舉 $k/(u+v)$，容許 $u=v$，因下包絡在內部局部最大點須有上升與下降兩支相遇。核讀見證本身只需整數餘數。第 134 場長表另核。
+- `checks/Clock170.lean` 的 SHA-256 為 `c8150192af1e12759ea041cce32b9bac92fbd0fa4a277896279ecfc0b7c1b8d0`。Lean 4.16.0，commit `128a1e6b0a82`，僅 `import S
+
+终端公式（TF）OPEN · 关网（WEB OFF）· 不上墙、不改台账

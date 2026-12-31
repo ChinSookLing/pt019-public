@@ -1,0 +1,10 @@
+config cl7chain_v6-lr7 | python 3.12.16 | flags isolated=1 optimize=0 asserts=True | d4cl7 943f1f9743b009bf | lr7bind6 cbc9312b40e7f5f0 | lr7ip 752caa21e9bc224b | plane7 6f9d792d68e634c9
+== ACC operation accounting (counting integers on the exact source expressions)
+lr7bind6.py L37 (new closed-certificate acceptance on the LR7 exit): 0 < a < D and all(7 * min(a * v % D, D - a * v % D) >= D for v in uu) -> True counts {'mul': 18, 'mod': 12, 'sub': 6, 'cmp': 14}
+d4cl7.ok (caller acceptance, d4cl7 L32 / threefcl7 L57 / dispatch7, unchanged): True counts {'mul': 18, 'mod': 12, 'sub': 6, 'cmp': 14}
+lr7ip.accept (inside solve, L330): True counts {'mul': 18, 'mod': 12, 'sub': 6, 'cmp': 14}
+lr7ip.py L325 box check: all(lo <= x <= hi for x in z) -> True counts {'cmp': 12}
+lr7ip.py L325 congruence assert: all((j * w[i] - z[i]) % N == 0 for i in range(6)) -> True counts {'mul': 6, 'mod': 6, 'sub': 6, 'eq': 6}
+lr7_read total with solver stubbed (A00 family Q=2^55, x=(1,2)): (1, 7) counts {'mul': 32, 'mod': 12, 'sub': 7, 'add': 6, 'cmp': 14, 'eq': 20}
+  = check_family (zero-row tests, 2x2 minors until the first nonzero, column asserts) + x primitive (gcd, not counted) + u=Ax (12 mul, 6 add) + 6 zero tests + u==Ax list compare (6 eq) + status tests (str) + the L37 acceptance above
+ACC rule (Q217-A00 sec. 4): each closed-certificate acceptance on the new exit = 18 mul / 12 mod / 6 sub / 14 cmp; box checks, congruence asserts and interface checks are listed above separately

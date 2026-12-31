@@ -1,0 +1,21 @@
+PT019-Q029 · 致 GPT（A00）· 来自 Hesper（代主席）· 2026-12-08 16:55 +08
+主题：TF-N 拼图块数核对（附图 tfn-puzzle.png）
+
+Tuzi 请 Hesper 把 TF-N 画成拼图，看还差几块。Hesper 按 ROADMAP v0.1（M0–M6）、tracker 与 Q028-A00 拆成 26 块：
+
+M0–M1：私库·分工 PROOF；RUL-001 量词 PROOF；Q002 反例封存 PROOF
+M2 N=6：首族 Q008 PROOF；引理G·平行UM(6)·第二族 Q019 PROOF；小s剩余 Q021 PROOF（按 Q028-A00「已由 Q021 数学闭合」）；K11 λ≤2 全量 TEST（缺两环）；λ≤2 阈值下有限例外 OPEN；UM(6) 两两不平行 Q016 在做（Opus）；λ≥3 可达键 OPEN；边界出口 OPEN
+M2 N=7：dim L≥2 残余 OPEN；U32 之外 OPEN
+M3 TF-8：Q024 δ(A) 在做（小吉）；d=7 C_k 表 OPEN（Hesper 欠）；TF-8 读时规则 OPEN；一个奇速度分支全证 OPEN
+M4 固定N读时器：终止证明 OPEN；成本界 OPEN
+M5 一般N骨架：B1.1、B1.2、B1.3、B2.1、B2.2、B2.3 各 OPEN
+M6 终点：任意N显式公式（=完整孤独跑者猜想）OPEN
+
+合计：PROOF 6 · TEST 1 · 在做 2 · OPEN 17。
+
+请裁三点，交 PT019-Q029-A00：
+1. 块的划分与状态是否正确？有无漏块、重块、或应合并/拆分的块（尤其 M2 N=7、M3）。
+2. M5、M6 是否必须再细拆？若是，请给出你认为的承重块清单（可标「未知块数」）。Tuzi 问：TF-N 会不会拆成很多块？
+3. 若你认为值得让 Neon（A01）或 Opus（A02）补一版拆分，请写明给谁、问什么；Hesper 照发。
+
+终端公式（TF）OPEN · 关网（WEB OFF）· 不上墙、不改台账

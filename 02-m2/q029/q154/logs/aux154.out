@@ -1,0 +1,31 @@
+finite.json: entries 9789  D_tab 876  all in (0,1): True  argmax ['1/876', '5/876', '7/876']
+  CL6                                14228
+  CL6_eq5V                           1082
+  CL6_gt2V                           3315
+  CL7_finite                         3271
+  CL7_gt10V                          38
+  CL7_middle-babai                   4
+  CL7_rank1                          6
+  CL7_rank2                          17
+  CL7_rank3                          14
+  fin_maxD0                          654
+  fin_maxD0_over_gDtab_x1e6          746575
+  m_middle-babai                     2
+  m_rank1                            7
+  m_rank2                            8
+  m_rank3                            3
+  maxD0_middle-babai                 50060434
+  maxD0_rank1                        1666458
+  maxD0_rank2                        119596074
+  maxD0_rank3                        244367097
+  ratio_24_x1e6_middle-babai         83333
+  ratio_24_x1e6_rank1                291666
+  ratio_24_x1e6_rank2                333333
+  ratio_24_x1e6_rank3                125000
+  ratio_branch_x1e6_middle-babai     1000000
+  ratio_branch_x1e6_rank1            291666
+  ratio_branch_x1e6_rank2            666666
+  ratio_branch_x1e6_rank3            600000
+  t_in_01                            17540
+AUX VIOLATIONS 0
+rc=0

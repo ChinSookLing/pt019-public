@@ -1,0 +1,13 @@
+path	source	term	treatment	count_or_overlap	gap
+6.5-6.7	chain6_v8:481-523; Q160 bc160:258-289	Q160 rank>=3 original subtotal	reuse conditional	F5 per layer; A49 absent	Q160 LH/BC submitted; not new proof
+6.9	chain6_v8:244-251,524,540,554,541	CP04 CL6_dim1_3/4	add at most once	all seven nonplane exits mutually exclusive; use coefficient max	exclude L237-243 and plane exits
+6.9 pre	chain6_v8:237-242	E6_pre(A,w,x)	OPEN outside A49	rank2 umn.construct missing body, F5/time/threshold	need frozen umn and F5/rank2 mapping
+6.8	chain6_v8:242-243	E6_LR2	OPEN outside nonplane	exclusive from 6.9	not included
+6 entry d=3/4	chain6_v8:532-539,552	E6_entry_d	OPEN outside A49	fixed B kernel candidate in Q162; top solve etc not merged	Q160 chain has only d1/2
+Q160 entry accounting	bc160.py:275-284; Q160 sec1.4/5.3	E_kernel_top/entry	scope difference	script uses mu only to set LA; starts total=entry_solve	no independent multirow primitive cost term in baseline code; do not assume it has been paid
+7.5	g2cl7:33-48,75,96-117	W6_e(LV+1)	replace old poly45 for nonplane	once per visited rank r>=3, max 3/2/1 for dim1/2/3	conditional LV from Q160 comp_centre
+7.5 mixed	selector:106-112; bc160:222-239	old_poly45 + plane_partial + E_plane_coords	partial	old polygons/rule only once per plane alternative	L107-108 coordinates/primitive gcd not priced; plane domain conditional Q157
+7.6	threefcl7:48-52; cl7bind:72-93	W6_certify(w2)	separate once if rank2 reached	before LR2-SQ vs R7 split, dims4/5 direct	w2 mapping requires frozen umn.construct; conditional w2<=LA_final+omega+2
+7.11/7.12	threefcl7:53-57	E7_endpoint	OPEN outside A49	LR2-SQ or R7 plane readout	not priced by CP05
+load	loader:345-371; selector:39-41	C_load once + fixed decode arithmetic	separate	CP02 load_cost.tsv; no per-call repetition	runtime parameter
+runtime	cl7bind:67-69,79,87-88; chain6_v8:250,542-549	C_runtime(w,b,j)	OPEN	history/decimal logs/containers/objects/actual Fraction/isqrt	see CP04 runtime_parameters.tsv; not included in polynomial

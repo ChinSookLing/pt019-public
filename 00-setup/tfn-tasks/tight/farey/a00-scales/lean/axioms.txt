@@ -1,0 +1,15 @@
+Lean (version 4.16.0, x86_64-unknown-linux-gnu, commit 128a1e6b0a82, Release)
+'PT019.Scale.firstReserve' depends on axioms: [propext, Quot.sound]
+'PT019.Scale.combinedRatio' depends on axioms: [propext, Quot.sound]
+'PT019.Scale.retainStep' depends on axioms: [propext, Quot.sound]
+'PT019.Scale.twoChoices' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PT019.Scale.threeChoices' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PT019.Scale.ownerBelow' depends on axioms: [propext, Quot.sound]
+'PT019.Scale.backCount' depends on axioms: [propext, Quot.sound]
+'PT019.Scale.pureGate' depends on axioms: [propext, Quot.sound]
+'PT019.Scale.mixedGate' depends on axioms: [propext, Quot.sound]
+'PT019.Scale.gateClash' depends on axioms: [propext, Quot.sound]
+'PT019.Scale.oneGate' depends on axioms: [propext, Quot.sound]
+'PT019.Scale.decayConstant' does not depend on any axioms
+'PT019.Scale.exceptionConstant' does not depend on any axioms
+'PT019.Scale.logarithmConstant' does not depend on any axioms

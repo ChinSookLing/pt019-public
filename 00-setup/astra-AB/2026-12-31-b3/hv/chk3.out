@@ -1,0 +1,53 @@
+OK   263 U mins 16,30,24 /96 [Fraction(16, 1), Fraction(30, 1), Fraction(24, 1)]
+OK   263 ||9(s-tau)||=1/8 
+OK   265 ||2t||=22/56 ||9t||=15/56 
+OK   265 77/56-54/56=23/56<1/2 
+OK   265 s=13/56 mins 8,12,12 /56 [Fraction(8, 1), Fraction(12, 1), Fraction(12, 1)]
+OK   266 tau=6/23 3/23
+OK   266 tau=4/23 3/23
+OK   268 2=2*7-12 ; 3/24=1/8<1/4 
+OK   269 identity 20000 random bad=0
+OK   270 1/2-3/N>=1/N iff N>=8 
+OK   272 L(v,w) formula vs direct (N=4..12, v<=w<=25) pairs=2925 bad=0 []
+OK   274 L(16,20)=17/640 
+OK   274 I=[17/48,13/32] is a component of U safe set [(Fraction(17, 48), Fraction(13, 32))]
+OK   274 |I|=5/96 > 17/640 
+OK   275 4/(8*6*12)=1/144 < 17/640 < 5/96 
+OK   276 I=[41/640,9/128] others safe, 16 farthest 1/8 inside=True max=1/8
+OK   276 I=[3/16,31/160] others safe, 16 farthest 1/10 inside=True max=1/10
+OK   280 278 bound 2<=D<17/8 
+OK   280 l0,r0, r0-l0=1/96<1/64 
+OK   280 interval (25/24,27/24) no integer 
+OK   282 [3/16,31/160] component of V8\16 
+OK   282 contacts p=6 left, q=20 right 
+OK   282 D=6*4-20*1=4>26/7 
+OK   282 max ||16t|| = 1/10 
+OK   285/286 construction N=5 K=1 (P=765049) V=[1473794, 911818, 1285694, 1301512]
+OK   285/286 construction N=6 K=1 (P=58642669) V=[90536724, 111606448, 77966030, 104726177, 84305972]
+OK   285/286 construction N=5 K=2 (P=3359814435017) V=[4558923320499, 5622321672378, 5447768035141, 6209780799592]
+OK   288 N=5 I safe=True h(s)=1/4
+OK   288 N=6 I safe=True h(s)=1/5
+OK   288 N=7 I safe=True h(s)=1/6
+OK   288 N=8 I safe=True h(s)=1/7
+OK   288 N=9 I safe=True h(s)=1/8
+OK   288 N=10 I safe=True h(s)=1/9
+OK   288 N=11 I safe=True h(s)=1/10
+OK   288 N=12 I safe=True h(s)=1/11
+OK   292 fractional parts at 1/5 
+OK   292 delete 1: component at 1/5 is a point [(Fraction(1, 5), Fraction(1, 5))]
+OK   292 delete 4: component at 1/5 is a point [(Fraction(1, 5), Fraction(1, 5))]
+OK   292 delete 6: component at 1/5 is a point [(Fraction(1, 5), Fraction(1, 5))]
+OK   292 delete 9: component at 1/5 is a point [(Fraction(1, 5), Fraction(1, 5))]
+OK   295 [1/5,3/10] and [2/15,1/5] [(Fraction(1, 5), Fraction(3, 10))] [(Fraction(2, 15), Fraction(1, 5))]
+OK   294 b_8(4)=1, b_8(28)=7 
+OK   294 opposite contacts get different colours (4000 random tables) opposite events=34944 bad=[]
+OK   293/294 exhaustive p,q<=120, N=3..16 (N|P+Q <=> event; colours differ) events=19238 bad=[]
+OK   291 beta lemma (pos-length <=> contains beta-time; length>=1/(NM^2)) components=78176 point-components=2684 bad=0
+OK   295 colour groups have no point components (1500 random tables) bad=0
+OK   AB290 KEY78 intersection = [5/36,23/150] (md says 29/180: typo) (Fraction(5, 36), Fraction(23, 150))
+OK   297 A=(1,2,3,4,6,8) B=(5,7); 8 / 9 comps (on [0,1]); disjoint; dist 1/160 nA=8 nB=9 dist=1/160
+OK   296 dist >= 1/(N*MA*MB) 
+OK   Fable collapse: n=(1,12x9,36), max dev=1586971/B 
+OK   Fable collapse: h(n) at 1/8 = 1/8; lemma C bound h(V)>=1/8-dev/8 holds h(V,1/(8B))=1/8
+OK   Fable collapse: exact h(V,1/(8B)) >= 1/12 (gap 1/8>1/12) 1/8
+SUMMARY chk3 52 / 52

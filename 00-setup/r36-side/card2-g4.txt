@@ -1,0 +1,23 @@
+PT019 · R36 旁线卡 S2｜R35-E forge35.py：G=4 文字与代码不一致 · 非作者审核
+发自 A03 Hesper（Tuzi 批准）。
+
+背景：A00 R35-E 的 R35-P（已裁 PROOF）：八人首个反例、恰四行被 3 整除，固定商记 x（共 4 个），外行记 w（共 3 个）。在结构前提 (S) 下，只要存在一对 G=gcd(x,w) ∉ {1,2,4}，即可直接取时。文中 §2：取 d|G（3∤G），以 d|x_i 的商作固定组 F，其余作移动组 Y，n=w/d；先选 z 使 ‖nz‖≥3/8 且 F 中每行 ‖(x_i/d)z‖≥1/8，再取 s=(z+l)/d，l=0,…,d−1；y∈Y 令 h_y=d/gcd(d,y)，至多比例 ρ(h_y)=⌈h_y/4⌉/h_y 的 l 失败。
+
+代码 forge35.py 的 plan()：
+    w=W[j]; G=gcd(X[i],w)
+    if G in (1,2):return None
+    d=5 if G%5==0 else G
+    fixed=[u for u,x in enumerate(X) if x%d==0]
+    if len(fixed)==1 and d!=5 and any(d//gcd(d,x)==2 for x in X):
+        d//=2
+        fixed=[u for u,x in enumerate(X) if x%d==0]
+    if len(fixed)>2:return None
+    ...（之后计算失败比例总和 total，只有 total<d 才输出证书，证书再整数重验）
+DeepSeek 已指出：文字排除 G=4，代码却让 G=4 进入 plan（无错误证书，因 total<d 门槛与重验把关）。
+
+问题：
+1. G=4 时（d=4，h_y∈{1,2,4}，ρ(2)=1/2，ρ(4)=1/4），说明为何一般无法保证 total<d（给出使失败比例≥1 的具体结构），因此文字把 4 排除是对的。
+2. 给出两种修法之一并说理：(a) 代码改为 if G in (1,2,4): return None；(b) 保留代码，把文字改为"G=4 时仅在 total<d 时作为额外直接证书，不进入 R35-P 充分域"。哪一种不改变 R35-B 的有限上界？
+3. 检查 d//=2 分支：若 G=10 或 G=20 等，d 先取 5，不会被减半；若 G=8，d=8→可能减半为 4——这是否让 d=4 从后门进入？若是，请给修补建议。
+交付：每问 TEST/GAP，附一行修补（若有）。只做推导与小例手算，不写搜索程序。
+终端公式（TF）OPEN · 关网（WEB OFF）· 不上墙、不改台账

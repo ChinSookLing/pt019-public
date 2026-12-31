@@ -1,0 +1,16 @@
+id	change	v8_lines	v10_lines	kind	primitives	where_executed	pricing_effect
+P01	V2 _fi helper	-	183-188	added	sys.get_int_max_str_digits (container read); abs; bit_length; 1 mul, 1 sub, 1 cmp; then "%d" % v (int->str, superlinear in digits) or tag string	sites L529 (x3), L534/536 (x2), L563 (x6); USE_ZR True for L529/534; both configs for L563	formatting (with O(1)-word arith in guard); replaces bare "%d"
+P02	V2 _ff helper	-	190-195	added	F(q) copy; 2 bit_length; 1 sub; 1 cmp; float(q) (rational->float true division) + "%.3g"	sites L529 (dist), L534 (dist), L536 (rho*|b1|_1); USE_ZR True only	formatting; replaces float(q) + "%.3g"
+P03	V2 _fl helper	-	197-201	added	F(q) copy; 2 bit_length; 1 sub; 1 cmp; float(q) or +-inf	site L531 (zr_fail_ratio); both configs, every non-fired rank	container value (diagnostic list); replaces float(q)
+P04	V3 __debug__ import guard	-	97-98	added	1 cmp (constant), raise on -O	module import, all configs	control; O(1)
+P05	V3 __debug__ handle guard	-	568	added	1 cmp per handle call	every handle call (sample modes)	control; O(1)
+P06	V1 exact angle key in umn_r	266	302-303	repriced	was: 2 float(), math.atan2 (float); now: s*b == 0 test, Fraction mul x2 (s = +-1), neg, Fraction div -(s*a)/(s*b), tuple build; sort compares Fraction keys (cross-multiplication) instead of floats	every umn_r call (rank >= 3 visited in _chain; zr_stress)	arith: float ops -> exact rational ops on coords() widths; comparisons in reps.sort() now exact
+P07	D1 reduced_relations off default path	309-310	346-348	removed (default) / conditional	removed from default path: reduced_relations(x) = int_kernel + pairwise size-reduction while loop (Fraction round per pair, Q173 GAP 1 exponential bound), BASIS counters, 2 list compares; added: os.environ.get + 1 str cmp per call	relation_basis r in (3,4): every visited rank; reduced_relations only with PT019_DIAG_PW=1	arith removed from priced path; container read added
+P08	V2 L491 ZR-fire log	491	529	repriced	"%.3g" % float(dist), "%d" x3 -> _ff(dist), _fi x3	ZR fired, USE_ZR True	formatting
+P09	V2 L493 zr_fail_ratio	493	531	repriced	float(rho*|b1|_1) -> _fl(rho*|b1|_1); rho*sum(map(abs,b1)) unchanged (r abs, r-1 add, 1 Fraction mul)	every non-fired rank, both configs	container write + arith
+P10	V2 L496/498 ZR-fail log	496,498	534,536	repriced	"%d"/"%.3g" -> _fi/_ff; rho*|b1|_1 still recomputed once in the format args	USE_ZR True and ZR failed	formatting + arith
+P11	V2 L525 rank-2 log	525	563	repriced	"%d" x6 -> _fi x6 (a_, D_, L, |x|_1, 15L)	every dim1-3 chain reaching rank 2, both configs	formatting
+P12	unchanged, not V2-guarded: False-branch log	506-507	544-545	unchanged (note)	"%d" on rho.denominator, h1; "%.3g" % float(rho*|b1|_1) (float() unguarded)	USE_ZR False only	formatting; OverflowError possible only if |rho*|b1|_1| >= 2^1023 (not seen); OPEN note, no claim
+P13	unchanged, not V2-guarded: dim4 log	548-549	587-588	unchanged (note)	"%d" on |u/g|_2^2, a_, D_ (int->str digit limit applies only above sys.get_int_max_str_digits)	dim 4, both configs	formatting; OPEN note
+P14	unchanged frozen float site	umn.py L14	umn.py L14	unchanged (note)	umn.construct rank-2 float site (P5, Q169-A00 sec 2: not touched by v9/v10)	every certify2 (L274)	frozen; outside v8->v10 diff
+P15	docstrings	1	1-15	text only	no executed primitive (module docstring constant)	-	none

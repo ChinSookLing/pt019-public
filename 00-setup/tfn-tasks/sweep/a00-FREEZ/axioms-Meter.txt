@@ -1,0 +1,6 @@
+'Free.tick' depends on axioms: [propext, Quot.sound]
+'Free.turn' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Free.pulse' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Free.scaled' depends on axioms: [propext, Quot.sound]
+'Free.sep_period' does not depend on any axioms
+'Free.speed_tick' depends on axioms: [propext, Classical.choice, Quot.sound]

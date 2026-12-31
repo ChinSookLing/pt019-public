@@ -1,0 +1,39 @@
+PT019-Q082 MANIFEST · 附件 ↔ 原文件 完整 SHA-256（Hesper A03，2026-12-09 +08）
+规则：所有 .txt 附件除「合集」外均为原文件逐字节改名（扩展名加 .txt 或 .py→.py.txt），故附件 SHA == 原文件 SHA。
+
+## A. 冻结源码（PT-008 A49，pt008/close1413/a49/）
+A49-lattice.py.txt      <- a49/lattice.py      da729a7152396157af07de01d620de55874c4d7908eb2939b2c4f328d45288bb   附件 da729a7152396157af07de01d620de55874c4d7908eb2939b2c4f328d45288bb
+A49-selector.py.txt     <- a49/selector.py     43310791ed25a12304fa9135481105dcfad1b810e4a62df74a607db32b5d27ad   附件 43310791ed25a12304fa9135481105dcfad1b810e4a62df74a607db32b5d27ad
+(未附) a49/poly45.py 冻结版 22fa89404ad921f103ef947bcfbf586f674f4f29315d3fa41eb7f74a73f946b0 —— hkzc/aff1/aff2 三模式不调用；Q071 harness 用记录桩，见 HESPER-TOOLS
+
+## B. Harness（原 zip 成员）
+PT019-Q071-A02-v2.zip   e48c94d107d7031a0ddf01992cd9d7dd68a2df8c8c7df42e05aa8626ff0b61d5
+Q071-harness.py.txt     <- harness.py          d0e4c2809461f9f53a8f25525c094ee65361bc23a22f3467883a08cba5e60eea   附件 d0e4c2809461f9f53a8f25525c094ee65361bc23a22f3467883a08cba5e60eea
+  (zip 内) poly45.py 桩  9d3a35bc38a876704b662488e34d3d58ad8f45bee21f557d3186f87e110cc2f6 ； RERUN.sh 5d93c7710064e70121ec85e263368a146e749492394b8f6039e5972339446c26 ； SHA256SUMS 66f8bcb138219af264693cb9826cffa857b494245d7ebe120c3cd535aabd6b6a
+PT019-Q076-A02.zip      a66eebf4d3f90510fe9dede57034e61cf4e776a03d5a3521ede9be67fa7ea1c9
+Q076-q076.py.txt        <- q076.py             f143b4afaf5c8dcf098bee84a1c3650c6ec630c5c6967aa834056a89d22cbe08   附件 f143b4afaf5c8dcf098bee84a1c3650c6ec630c5c6967aa834056a89d22cbe08
+  (zip 内) RERUN.sh 35c637be337190009a24c2393112ea7c0715dbf1ec4add6ca0386370bb708502 ； SHA256SUMS 6ec72d7e1853fe2439e0a442b58e517572904549223dadb9c4f8994ba3cafc6f
+
+## C. 回放日志（沙箱重跑，逐字节与 zip 内 SHA256SUMS 所列一致；全文在 PT019-Q082-LOGS.txt）
+q071/hkzc.out          100c8aed859a044ba0c25e8f901d925653f8a3ee2a02d1cc9e5b7d2979e89f3f
+q071/aff1.out          010b017f7ac7788b6918f3b27f05a9b686b429b80bc39df2b948c973c6de582c
+q071/aff2.out          c742dd5d5401b9ad48e92eb66c7d6de58481d7555b36a5850d37205371c461a1
+q076/hkzc.out          29855283231b05b2b1c77d3d47134a2e6649353eb2089e511ff99762b0264ddc
+q076/aff1.out          19979ad913913d4f7e7dc5929191b110b2df5a323ccd5b6b4d8859be95963cb2
+q076/aff2.out          459056a090c4de40ea0a99fb07d46579f313692acebd56df29aec9f1b54699e3
+domcount.out           972931ed44392061579b4d96b6e7cfe74f1050bb9362d7b230a52b56c645c256
+witness_trace.out      dec19cb2b209d0fa52de54990ff9c3b00eb64e43097d165247c4b6285928497e
+
+## D. Hesper 辅助脚本（全文在 PT019-Q082-HESPER-TOOLS.txt）
+domcount.py            95f5aba59938b06fba5684808f3b17782cd8127a1cf949f34e8c9752dc411172
+witness_trace.py       1b740d794a7e0843924515e65a6cca4e8f38006aea831c3a88f3d54e60063060
+
+## E. 合集附件本身
+PT019-Q082-LOGS.txt          0351d46a308ed7e71c13835c796d7f3dc0e1042c007518ba8342a454634bfcd2
+PT019-Q082-HESPER-TOOLS.txt  e13439d54fa0846e6064472f309e3d29e68777b885b28b1f18c1d00c2b6eb13d
+
+## F. 依据
+PT019-Q080-A00.md（GPT 裁定）aa279e90f7d23c6a6bead3d6f572baf088fe125097f58bd7bd1f9cb4569d1e93
+PT019-Q071-RERUN-A03.txt     f887f297c753d7041d93b4d98fff171a3fe2b31f76255a70965e7bdc3f1f732e
+
+卡本身（PT019-Q082.md / .txt）的 SHA-256 见归档 02-m2/q029/q082/SHA256SUMS 与 Hesper 送件回执（卡内引用本清单，故不互含）。

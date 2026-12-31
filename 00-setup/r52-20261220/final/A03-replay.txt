@@ -1,0 +1,22 @@
+AUDIT-BOUND.md: OK
+R52-E-REVISED.md: OK
+README.md: OK
+REVISION.diff: OK
+RULING.md: OK
+STOPLOSS.md: OK
+audit52.out: OK
+audit52.py: OK
+ref/A03-drill-check.md: OK
+ref/PT019-R52-A00-E.zip: OK
+ref/PT019-R52-E-SEATS.zip: OK
+ref/R50-RULING.md: OK
+replay.sh: OK
+PT019-R52-E-SEATS listed 3 additional separately checked 1
+PT019-R52-A00-E listed 11 additional separately checked 0
+DEFS v1, revision diff and equation tags OK
+original replay x2 with byte comparison OK
+closed-interval endpoint margins, floor and local gcd checks OK
+formal comparison orders: 24 | common-class orders: 8 | all 3 pairings OK
+auxiliary note: bound constants, observed-cost subtraction and strictness OK
+R52 final checks TEST only | no velocity search | no Lean build
+Replay x2 identical. R52 TEST PASS.

@@ -1,0 +1,28 @@
+./NEON.md: OK
+./README.md: OK
+./RULING.md: OK
+./SIGNED.md: OK
+./audit.out: OK
+./audit.py: OK
+./ref/MAIN.md: OK
+./ref/PT019-R48S-A00-TOP-RULING.zip: OK
+./ref/PT019-R48S-MAIN-A-SEATS.zip: OK
+./ref/R47-FULL-RANK.md: OK
+./ref/R48-E.md: OK
+./replay.sh: OK
+A03-note.md: OK
+A04-kimi-main-a.md: OK
+A10-qwen-main-a.md: OK
+TEST PASS
+Z: pair 1 3 sign of J-h0*Ji 1
+Z: pair 7 9 sign of J-h0*Ji 1
+Z: pair 1 2 sign of J-h0*Ji -1
+Z: pair 1 1593 sign of J-h0*Ji 0
+Z: three odd speeds, all three strict
+window exact clipping checks 96
+motion at threshold: 40 checks
+A guard: exact integer rows 200
+S: minor abs det 1; disjoint odd-sum pairs 9; all rows strong at 1/7
+S: d, E, sum Ei, floor(10000*lower), ceil(10000*upper) 1 415062 4875150 10890 11135
+S: d, E, sum Ei, floor(10000*lower), ceil(10000*upper) 2 18556925035462 150422684132490 702 735
+TEST PASS

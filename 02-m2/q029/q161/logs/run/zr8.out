@@ -1,0 +1,10 @@
+ZR-STRESS seed=8 rank 2: 3000 families/x, fired 2481, failed 519, on failure max rho*|b1|_1 = 0.4600; LR2-SQ condition held but ZR failed: 0
+ZR-STRESS seed=8 rank 3: 3000 families/x, fired 1214, failed 1786, on failure max rho*|b1|_1 = 0.7333
+ZR-STRESS seed=8 rank 4: 3000 families/x, fired 80, failed 2920, on failure max rho*|b1|_1 = 0.4476
+Q092 F5: F5-INT centre calls 12054 (distinct v 3294), by site {'umn_r3': 3737, 'umn_r4': 3312, 'zr_stress2': 5005}, branches {'F3': 6163, 'U3-2+1': 2044, 'U3-T0': 1, 'U3-T1': 23, 'U3-T2': 447, 'm0': 2944, 'm2': 412, 'm3': 20}, #distinct|v| {1: 71, 2: 1376, 3: 4716, 4: 5891}, strict 3655, max d 125; out-of-domain 0, fail/raise 0; CHECK5 pass 12054 fail 0
+Q095 F5-adapter: calls 12054, dedupe removed rows 12054, sign normalised 11890, idempotent 12054; passed lengths {1: 71, 2: 1376, 3: 4716, 4: 5891}
+Q095 FAILCHK zr seed=8 stress rank 4: ZR failures 2920; relation valid 2920; used basis meets signed cond 2920 (S 2920, Lv 2920); rank-drop ok n/a; |b1|_inf bound 2920; l2 bound 2920; worst h/bound 0.0484 | sandbox signed-type basis: valid+cond 2920, same b1 2920, same basis 2920, ZR closes 0, bound 2920
+Q095 FAILCHK zr seed=8 stress rank 3: ZR failures 1786; relation valid 1786; used basis meets signed cond 1786 (S 1786, Lagr 1786); rank-drop ok n/a; |b1|_inf bound 1786; l2 bound 1786; worst h/bound 0.3917 | sandbox signed-type basis: valid+cond 1786, same b1 1785, same basis 1534, ZR closes 0, bound 1786
+Q101 FROZEN-BASIS zr seed=8 stress rank 4: ZR failures 2920; zrd4.failure_ok (L83) 2920; worst L83 ratio 0.0030
+Q101 FROZEN-BASIS zr seed=8 stress rank 3: ZR failures 1786; zrd4.failure_ok (L83) 1786; worst L83 ratio 0.1944
+Q101 BASIS zr seed=8: zrd4.relation_basis calls rank4 3000 rank3 3000, rank-1 kernel (zr_stress rank 2) 3000; diagnostic vs Q095 pairwise basis: same b1 5414, same basis 3079; chain calls 0

@@ -1,0 +1,57 @@
+PASS KEY-3 exact arithmetic
+PASS tail 1470
+D3 bounded readout 765
+Lean (version 4.16.0, aarch64-unknown-linux-gnu, commit 128a1e6b0a82, Release)
+PASS Chain
+PASS Z
+PASS Force
+PASS Relation
+PASS Restore
+PASS Peak
+PASS Grow
+PASS Unit
+PASS Count
+PASS Door
+PASS Budget
+PASS Join
+PASS Reduce
+PASS Fusion
+PASS C20
+PASS Books
+Lean (version 4.16.0, aarch64-unknown-linux-gnu, commit 128a1e6b0a82, Release)
+PASS Chain
+PASS Z
+PASS Rank
+PASS Slot
+PASS Tick
+PASS Count
+PASS Capacity
+PASS Window
+PASS Ledger
+PASS Back
+PASS Owners
+PASS Pair
+PASS Origin
+PASS Residue
+PASS Sample
+PASS Cover
+PASS Steps
+PASS Cascade
+PASS Small
+PASS Main
+PASS Orbit
+PASS Triple
+PASS Wide
+PASS Lift
+PASS Middle
+PASS PrimeWindow
+PASS Simultaneous
+PASS NewPart
+PASS Margin
+PASS Third
+PASS WindowPlus
+PASS Extra
+PASS Bprime
+PASS Two
+FAST=1 SKIPPED tree regeneration and checking
+EXIT 0

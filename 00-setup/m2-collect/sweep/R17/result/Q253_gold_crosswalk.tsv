@@ -1,0 +1,17 @@
+Q253_item	label	card_status	source_position	v2_cell	recommendation	review_scope
+1	K11 λ≤2 全量・缺键集验证	TEST	q029 K11 runs	S001	K	A00 decides; no color change
+2	LR2-SQ 9 见证	Q147 TEST	q147	S004	T	A00 decides; no color change
+3	int_kernel 绑定	Q148 TEST（已由 Q245/Q250 价表取代？）	q148, q245	S005	T	A00 decides; no color change
+4	GPT-C 位成本表 v1	TEST（已由 Q248 取代？）	q199/gptc-*, q248	S006	T	A00 decides; no color change
+5	A49 位成本	Q171 TEST 基线	q171	S010	T	A00 decides; no color change
+6	κ≥2 下界	Q179 TEST	q179	S018	P	A00 decides; no color change
+7	**C_F5 双方复算**（红框）	TEST 条件，待裁	q182, DeepSeek C_F5 PASS	S023	T	A00 decides; no color change
+8	**GAP② 已计价**（红框）	Q183 TEST，待裁	q183	S026	T	A00 decides; no color change
+9	C_R7 合成	TEST 条件	q199	S034	T	A00 decides; no color change
+10	P6／P7 合成	TEST 条件	q208/q212	S040	T	A00 decides; no color change
+11	**显式 K≈2^61.1**（红框）	Q226 一致，待裁	q226	S053	T	A00 decides; no color change
+12	v6-lr7 联合回归	Q218 TEST	q218	S054	T	A00 decides; no color change
+13	m=3 入口 s=13	Q250 TEST 条件	q245, q246, q251	S073	T	A00 decides; no color change
+14	C2/V2 价表	Q250 TEST 条件	q245, q250	S074	T	A00 decides; no color change
+15	B_d CP04 重价	Q248 TEST，DeepSeek Q252 复算中	q248, q252	S077	T	A00 decides; no color change
+16	Q024 δ(A) ℓ1≤5	TEST	q024	OUTSIDE_V2	NOT_REVIEWED	Outside frozen 88; refer separately, no new recommendation

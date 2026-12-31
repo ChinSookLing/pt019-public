@@ -1,0 +1,12 @@
+'PT019Spec.R8.MemSep.P_length' does not depend on any axioms
+'PT019Spec.R8.MemSep.storeEntries_length' does not depend on any axioms
+'PT019Spec.R8.MemSep.extractStores_P' does not depend on any axioms
+'PT019Spec.R8.MemSep.store_iff_mem' depends on axioms: [propext, Quot.sound]
+'PT019Spec.R8.MemSep.allSlices_P' does not depend on any axioms
+'PT019Spec.R8.MemSep.partition_49_stores' does not depend on any axioms
+'PT019Spec.R8.MemSep.seg_nonneg_and_disjoint' depends on axioms: [propext, Quot.sound]
+'PT019Spec.R8.MemSep.memSep_46_nonInit' depends on axioms: [propext, Quot.sound]
+'PT019Spec.R8.MemSep.init_pc34_neg' depends on axioms: [propext, Quot.sound]
+'PT019Spec.R8.MemSep.init_pc34_nonneg' depends on axioms: [propext, Quot.sound]
+'PT019Spec.R8.MemSep.init_pc76_U' depends on axioms: [propext, Quot.sound]
+'PT019Spec.R8.MemSep.init_pc100_U' depends on axioms: [propext, Quot.sound]

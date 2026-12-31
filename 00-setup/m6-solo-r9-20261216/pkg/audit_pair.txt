@@ -1,0 +1,14 @@
+V guard pair(s,t) (1, 2, 3, 4) 1 (Fraction(403, 480), Fraction(4, 5))
+V guard pair(s,t) (1, 2, 3, 4) 2 (Fraction(93, 160), Fraction(3, 5))
+V guard pair(s,t) (1, 2, 3, 4) 3 (Fraction(29, 80), Fraction(2, 5))
+V guard pair(s,t) (1, 2, 3, 4) 4 None
+V guard pair(s,t) (1, 5, 11, 12) 1 (Fraction(9191, 13200), Fraction(3049, 4400))
+V guard pair(s,t) (1, 5, 11, 12) 5 (Fraction(457, 660), Fraction(18253, 26400))
+V guard pair(s,t) (1, 5, 11, 12) 11 (Fraction(167, 352), Fraction(2089, 4400))
+V guard pair(s,t) (1, 5, 11, 12) 12 (Fraction(2641, 5280), Fraction(4219, 8800))
+V guard pair(s,t) (1, 3, 4, 5, 9) 1 (Fraction(509, 600), Fraction(5, 6))
+V guard pair(s,t) (1, 3, 4, 5, 9) 3 None
+V guard pair(s,t) (1, 3, 4, 5, 9) 4 (Fraction(1, 2), Fraction(5, 6))
+V guard pair(s,t) (1, 3, 4, 5, 9) 5 None
+V guard pair(s,t) (1, 3, 4, 5, 9) 9 None
+checked,compatible,empty 43 38 5

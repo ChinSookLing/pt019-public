@@ -1,0 +1,7 @@
+route	event	count	mul	mod	sub	compare	owner
+ZR	g2cl7.py:101 -> L91 -> d4cl7.py:23	1 on hit	18	12	6	14	closed pass, nested in strict wrapper
+ZR	g2cl7.py:91 strict all	1 on hit	18	12	6	12	strict pass (no repeated 0<a<D)
+ZR	dispatch7.py:55	1	18	12	6	14	shared outer closed pass; assign ZR only here
+ZR	dispatch7.py:56-57	1	13	12	6	12	minsafe includes two products+mods per row, 6 inner/5 outer comparisons, final scale and equality
+ZR total	same successful dispatch	1	67	48	24	52	Q208/Q209 new global row; no rank2 visit
+LR2/R7	unchanged rank2 path ledger	mutually exclusive with ZR early	-	-	-	-	Q183 R7-only ledger unchanged; no duplicate shared checks

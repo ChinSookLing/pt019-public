@@ -1,0 +1,6 @@
+force 7 452 20000 logs/force rc=0 wall=190s
+natural edge 3 20 logs/nat_edge rc=0 wall=14s
+natural stress 2 300 logs/nat_stress rc=0 wall=138s
+natural chain 45/46 8 (setprofile) stopped at ~8 min wall (CPU shared with other jobs; est. > 1700 s); rerun as naturalmon (RUN119b.sh)
+naturalmon chain 45 8 rc=0 wall=404s
+naturalmon chain 46 8 rc=0 wall=592s

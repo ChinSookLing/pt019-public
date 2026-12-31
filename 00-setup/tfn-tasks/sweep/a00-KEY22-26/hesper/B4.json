@@ -1,0 +1,1 @@
+{"stats": {"N": 4, "tables": 400, "approx": 400, "lifts": 3594, "lift_fail": 0, "LU_lt1": 0, "both_fail": 0, "no_child": 0, "nearest_fail": 174, "one_side_only": 1735, "secs": 5.4}, "bad": []}

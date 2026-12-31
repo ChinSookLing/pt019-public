@@ -1,0 +1,4 @@
+'WindowReview.release' depends on axioms: [propext, Classical.choice, Quot.sound]
+'WindowReview.one_hole' depends on axioms: [propext, Quot.sound]
+'WindowReview.samples' does not depend on any axioms
+'WindowReview.third_first_two' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,3 @@
+run	d	gso calls traced	core ops (_add+_sub+_mul+_div) min	max	source count d(2d^2+2d)+(2d^2+4d+1)d(d-1)/2	k225 lll_counts gso = d(2d^2+2d)+(2d^2+3d+1)d(d-1)/2	measured - k225	_sub per gso (min)	d^2(d-1)/2	all fractions.py calls per gso, min..max
+CL7v6+FP1:replay45	5	54	1010	1010	1010	960	50	50	50	__new__=170..545 _add=450..450 _div=10..10 _from_coprime_ints=1010..1010 _mul=500..500 _sub=50..50 denominator=15..15 forward=495..870 numerator=15..15 reverse=140..515
+CL7v6+FP1:replay45	6	899	1959	1959	1959	1869	90	90	90	__new__=279..1035 _add=882..882 _div=15..15 _from_coprime_ints=1959..1959 _mul=972..972 _sub=90..90 denominator=21..21 forward=966..1722 numerator=21..21 reverse=237..993

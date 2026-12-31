@@ -1,0 +1,5 @@
+rows True max True
+every d<=N divides some row True
+d with no small multiple in V []
+1995905 1530678 True False False False
+min fold 2 / 1995905 True [9344]

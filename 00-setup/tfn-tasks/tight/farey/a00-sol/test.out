@@ -1,0 +1,14 @@
+Sol boundary: A={2,4}, cost 1, b=4, 59/75 folded [16, 22, 15, 33]
+Sol examples, single-row capacity, wrapped test: OK
+N=15 V [1, 2, 4, 5, 6, 7, 9, 16, 20, 22, 26, 28, 48, 2329089562800] D [3, 8, 10, 11, 12, 13, 14] U [3]
+3/37 folded [3, 6, 12, 15, 18, 16, 10, 11, 14, 8, 4, 10, 4, 18]
+edge 1/3 5/14 bands (y,k,r,s) [(6, 2, 2, 0), (26, 9, 4, 1), (20, 7, 2, 1), (48, 17, 2, 3), (28, 10, 0, 2)] slacks [2, 16, 8, 16]
+edge 2/3 9/13 bands (y,k,r,s) [(6, 4, 2, 0), (28, 19, 5, 1), (22, 15, 3, 1), (16, 11, 1, 1), (26, 18, 0, 2)] slacks [4, 20, 8, 12]
+shift 2329089562799/17468171721000 unused unit residues [8, 14] fast multiples 0
+extra multiple 34936343442000 z=3/2 3105452750399/23290895628000 fast multiples 1
+N 15 (chain size, least overlap numerator) [(5, 2), (5, 4)]
+N 27 (chain size, least overlap numerator) [(7, 2), (7, 4)]
+N 39 (chain size, least overlap numerator) [(9, 2), (9, 4)]
+N 123 (chain size, least overlap numerator) [(23, 2), (23, 4)]
+N 603 (chain size, least overlap numerator) [(103, 2), (103, 4)]
+50 constructed members checked, N = 15,27,...,603. TEST only.

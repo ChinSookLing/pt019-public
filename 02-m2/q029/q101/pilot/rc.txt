@@ -1,0 +1,3 @@
+p_edge rc=0 wall=1s
+p_zr rc=0 wall=1s
+p_chain6 rc=0 wall=11s

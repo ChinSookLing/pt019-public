@@ -1,0 +1,5 @@
+'Cross.repeated' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cross.expensive' depends on axioms: [propext]
+'Cross.as_speed' depends on axioms: [propext]
+'Cross.owner_limit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cross.joint' depends on axioms: [propext]

@@ -1,0 +1,1 @@
+A03 replay 2026-12-23 22:35 +08: replay.sh uses python3 -I and needs numpy (not stdlib); with numpy in user site, python3 gridcompare.py x2 byte-identical to out/gridcompare.out.

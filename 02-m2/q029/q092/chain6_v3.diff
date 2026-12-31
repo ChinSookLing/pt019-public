@@ -1,0 +1,126 @@
+1c1,8
+< """PT019-Q089 (Hesper, A03) chain6_v2.py = Q049 chain6.py (53a9bfe5...) with ONE entry changed (Q049 sec 4 regression,
+---
+> """PT019-Q092 (Hesper, A03) chain6_v3.py = Q089 chain6_v2.py (743007ec...) with the F5-centre stand-in replaced:
+> every f5_time call (certify2 rank 2, umn_r each rank >= 3 layer, zr_stress rank 2) now calls the frozen F5-INT centre
+> (PT008-TFN-F5-INT-v1.0, zip 66e2cfc7..., f5int.py 8ac56bce...; Q065-A00 item 1) through cl7load v3.1
+> CL7(with_f5=True).f5_centre, instead of umn.lrc_time (unbounded D = 2, 3, ... scan with c = 1..D-1). Before each call the
+> F5-INT domain of the signed statement is checked (nonzero integers, 1 <= #distinct |v| <= 4); an out-of-domain call is
+> recorded and NOT sent (no fallback). k_C2 calls are recorded with the IDEA bound k* (Q092 sec 4). TEST harness.
+> --- Q089 docstring follows ---
+> PT019-Q089 (Hesper, A03) chain6_v2.py = Q049 chain6.py (53a9bfe5...) with ONE entry changed (Q049 sec 4 regression,
+34c41
+< CL = cl7load.CL7()            # CL7 loader rule: full SHA + zip-member check + AST gate + capability proxies, identity re-check
+---
+> CL = cl7load.CL7(with_f5=True)   # Q092: + F5-INT; CL7 loader rule: full SHA + zip-member check + AST gate + capability proxies, identity re-check
+37a45,52
+> F5TAB = []                    # Q092: (site, v, branch, d, a, strict) for every F5-INT centre call
+> F5OOD = []                    # Q092: (site, v, reason) calls outside the F5-INT signed domain (not sent)
+> F5FAIL = []                   # Q092: (site, v, repr(exception))
+> KC2 = []                      # Q092: (r, rho denominator, k returned, IDEA bound k*)
+> CHK5 = dict(ok=0, bad=0)
+> 
+> class F5Fail(Exception):
+>     pass
+98,100c113,130
+< def f5_time(v):
+<     """closed 1/5 time for <= 4 distinct |v| (exhaustive search: stand-in for the signed five-runner selector F5)"""
+<     c, D = umn.lrc_time(v, 5); return F(c, D)
+---
+> def f5_time(v, site):
+>     """Q092: closed 1/5 time from the frozen F5-INT centre (cl7load v3.1 CL7.f5_centre). Signed domain (F5(int), PT008
+>     F5-INT card sec 2): nonzero integers c_1..c_r, 1 <= r <= 4, after abs + dedupe (step 1 of the proof). Checked here."""
+>     v = list(v); k = len(set(abs(x) for x in v))
+>     why = None
+>     if not all(type(x) is int for x in v): why = 'non-int entry'
+>     elif any(x == 0 for x in v): why = 'zero entry'
+>     elif not 1 <= k <= 4: why = '#distinct |v| = %d' % k
+>     if why:
+>         F5OOD.append((site, tuple(v), why)); raise F5Fail('F5-INT out of domain at %s: v=%s (%s)' % (site, v, why))
+>     try:
+>         br, d, a, strict, qs = CL.f5_centre(v)            # wrapper: 5*min>=d on |v| (cl7load _cert)
+>     except Exception as e:
+>         F5FAIL.append((site, tuple(v), repr(e))); raise F5Fail('F5-INT failed/raised at %s on v=%s: %r' % (site, v, e))
+>     good = 0 < a < d and all(5 * min(a * abs(x) % d, d - a * abs(x) % d) >= d for x in v)
+>     CHK5['ok' if good else 'bad'] += 1
+>     F5TAB.append((site, tuple(v), br, d, a, strict))
+>     return F(a, d)
+105c135
+<     t = f5_time(v); th = (t * w[0], t * w[1])
+---
+>     t = f5_time(v, 'certify2'); th = (t * w[0], t * w[1])
+146c176
+<     t = f5_time(v); th = [t * c for c in w]
+---
+>     t = f5_time(v, 'umn_r%d' % r); th = [t * c for c in w]
+164a195,204
+> def k_star(r, rho):
+>     """Q092 IDEA bound for the C2 order (not signed): b = 4 rho^2 <= ln(1+a) (a = 4p^2/(q^2-4p^2)); with ln y <= y/e,
+>     k b > ln(3 r k) holds once k b >= ln(3r/b) / (1 - 1/e); 1/(1-1/e) < 1.6. So the C2 inequality holds at
+>     k* = floor(1.6 ln(3r/b) / b) + 1 (assumes 2k+1 <= 3k, i.e. k >= 1)."""
+>     b = 4 * rho * rho
+>     return int(F(16, 10) * F(math.log(3 * r / float(b))) / b) + 1
+> 
+> def k_C2_rec(r, rho):
+>     k = k_C2(r, rho); KC2.append((r, rho.denominator, k, k_star(r, rho))); return k
+> 
+229c269
+<         th0, rho, L, tau = umn_r(A); k = k_C2(r, rho); Mrel = reduced_relations(x)
+---
+>         th0, rho, L, tau = umn_r(A); k = k_C2_rec(r, rho); Mrel = reduced_relations(x)
+304a345,346
+>             except F5Fail as e:
+>                 log, how = ['F5FAIL %s' % e], 'F5FAIL'
+319a362
+>     f5_summary()
+324a368,393
+> def f5_summary():
+>     site = {}; br = {}; ks = {}
+>     for s_, v, b, d, a, st in F5TAB:
+>         site[s_] = site.get(s_, 0) + 1; br[b] = br.get(b, 0) + 1
+>         k = len(set(map(abs, v))); ks[k] = ks.get(k, 0) + 1
+>     maxd = max((t[3] for t in F5TAB), default=0); nstrict = sum(1 for t in F5TAB if t[5])
+>     print('Q092 F5: F5-INT centre calls %d (distinct v %d), by site %s, branches %s, #distinct|v| %s, strict %d, max d %d; '
+>           'out-of-domain %d, fail/raise %d; CHECK5 pass %d fail %d'
+>           % (len(F5TAB), len({tuple(sorted(set(map(abs, t[1])))) for t in F5TAB}), dict(sorted(site.items())),
+>              dict(sorted(br.items())), dict(sorted(ks.items())), nstrict, maxd, len(F5OOD), len(F5FAIL), CHK5['ok'], CHK5['bad']))
+>     for s_, v, why in F5OOD: print('Q092 F5OOD %s v=%s %s' % (s_, ','.join(map(str, v)), why))
+>     for s_, v, e in F5FAIL: print('Q092 F5FAIL %s v=%s %s' % (s_, ','.join(map(str, v)), e))
+>     if KC2:
+>         over = sum(1 for t in KC2 if t[2] > t[3])
+>         print('Q092 kC2: calls %d, k range %d..%d, k*/k range %.3f..%.3f, k > k* (IDEA bound violated) %d'
+>               % (len(KC2), min(t[2] for t in KC2), max(t[2] for t in KC2), min(t[3] / t[2] for t in KC2),
+>                  max(t[3] / t[2] for t in KC2), over))
+>     tsv = os.environ.get('Q092_F5TSV')
+>     if tsv:
+>         with open(tsv, 'w') as f:
+>             for s_, v, b, d, a, st in F5TAB: f.write('%s\t%s\t%d\t%d\t%s\t%s\n' % (s_, ','.join(map(str, v)), a, d, b, 'strict' if st else 'closed'))
+>     tsv = os.environ.get('Q092_KTSV')
+>     if tsv:
+>         with open(tsv, 'w') as f:
+>             for t in KC2: f.write('%d\t%d\t%d\t%d\n' % t)
+> 
+357a427,428
+>                     except F5Fail:
+>                         how = 'F5FAIL'
+360c431
+<         assert how == 'A49FAIL' or (how == 'LR2-SQ') == (dx > 0)
+---
+>         assert how in ('A49FAIL', 'F5FAIL') or (how == 'LR2-SQ') == (dx > 0)
+377,381c448,455
+<             if r == 2:
+<                 w, v = umn.construct([tuple(a) for a in A]); t0 = f5_time(v); th0 = [t0 * w[0], t0 * w[1]]
+<                 L = max(sum(map(abs, a)) for a in A); rho = F(1, 30 * L)
+<             else:
+<                 th0, rho, L, _ = umn_r(A)
+---
+>             try:
+>                 if r == 2:
+>                     w, v = umn.construct([tuple(a) for a in A]); t0 = f5_time(v, 'zr_stress2'); th0 = [t0 * w[0], t0 * w[1]]
+>                     L = max(sum(map(abs, a)) for a in A); rho = F(1, 30 * L)
+>                 else:
+>                     th0, rho, L, _ = umn_r(A)
+>             except F5Fail:
+>                 continue
+397a472
+>     f5_summary()

@@ -1,0 +1,7 @@
+'Change.window' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Change.tied' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Change.opposite' depends on axioms: [propext, Quot.sound]
+'Change.margin' depends on axioms: [propext, Quot.sound]
+'Change.duplicate' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Change.blocks' depends on axioms: [propext, Quot.sound]
+'Change.inside' depends on axioms: [propext, Quot.sound]

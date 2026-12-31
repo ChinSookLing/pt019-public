@@ -1,0 +1,7 @@
+'Direct.one_use' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Direct.count_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Direct.bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Direct.win_of_cut' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Direct.constant_cut' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Direct.no_cut' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Direct.cut_to_zero' depends on axioms: [propext, Classical.choice, Quot.sound]

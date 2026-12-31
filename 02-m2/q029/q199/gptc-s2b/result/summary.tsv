@@ -1,0 +1,24 @@
+item	value
+A original	268
+S2A audited	40
+S2B audited	55
+cumulative audited	95
+remaining	173
+input verification records	225
+slot checks	180
+wrapper polynomials	18
+family substitutions	99
+family route checks	11
+shared nrm centre slots	6
+observed nrm caller split groups	8
+local direct selector replays	48
+local rejects	4
+full CL7 dispatch replays	0
+observed original high W6 calls	31
+observed rank2 W6 calls	19
+replay branch finite	32
+replay branch rank2	8
+replay branch rank3	8
+EDGE_CONDITIONAL	2
+LITERAL_MODEL_RESIDUAL	1
+OLD_SLOT_CONDITIONAL	52

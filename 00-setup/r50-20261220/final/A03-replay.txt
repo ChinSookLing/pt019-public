@@ -1,0 +1,35 @@
+README.md: OK
+RULING.md: OK
+NEXT-R51.md: OK
+audit50.py: OK
+audit50.out: OK
+replay.sh: OK
+ref/A03-drill-check.md: OK
+ref/PT019-R50-A00-E.zip: OK
+ref/PT019-R50-E-SEATS.zip: OK
+ref/R39-RANK-FINAL.md: OK
+ref/R39-RULING.md: OK
+ref/R47-RULING.md: OK
+ref/R48-OPUS.md: OK
+ref/sources.txt: OK
+ref/v19a-signatures.txt: OK
+PT019-R50-E-SEATS SHA256 OK listed 3 unlisted ['A03-drill-check.md']
+Drill check SHA256 1e07b816b057e83697497e0cb587f9bcea24c75c547588263fadf0a54d21eef7
+PT019-R50-A00-E SHA256 OK listed 12 unlisted []
+Original verify50.py x2 fa458b367e238a8b65f92c3cf196b77ecefdb5ab31ba95d03ddeb176c86d525d
+D10 parent/child pairs 4 including reflections; floor and exact margin OK
+A(q) 3 8
+A(q) 4 13
+A(q) 7 31
+A(q) 10 52
+A(q) 20 136
+A(q) 50 445
+A(q) 100 1049
+A(q) 1000 15700
+partial-coloring coefficient 4351/87360
+mixed signs W (301, 90601, 90602, 181202) v 3261 tau 1/3 R 109050268267/656683296080 d 50/301 -3261/90601 x0 -11789/90601
+width 18311/90601 2R 109050268267/328341648040 F+ lhs 50/301 excess 33335733/656683296080 u 304/903
+N 5 time 152506/453005 residues (150801, 90601, 243107, 181202) margins (301000, 0, 596485, 453005)
+N 6 time 6587/19566 residues (6521, 6221, 12808, 12442, 16305) margins (19560, 17760, 20982, 23178, 0)
+R50 audit TEST PASS. hS and TF-N OPEN.
+Replay x2 identical. R50 TEST PASS.

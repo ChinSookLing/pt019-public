@@ -1,0 +1,48 @@
+SHA256SUMS OK
+check.js x2 OK
+Lean (version 4.16.0, aarch64-unknown-linux-gnu, commit 128a1e6b0a82, Release)
+
+1 TFN_Spec_v02
+1 A00_Offer
+1 TFN_Final
+1 Chain
+1 Z
+1 FrozenLink
+1 DistanceB
+1 TiltC
+1 BoxesB
+1 SlotsC
+1 QuotaC
+1 Merge12
+1 SelectB
+1 ReturnB
+1 GateB
+1 InductB
+1 FiniteB
+1 Capped11
+1 Tree11
+1 Table2
+1 Table3
+1 Table4
+1 FinishB
+1 FifthC
+1 MasksC
+1 AlignC
+1 PairC
+1 HeightB
+1 ReaderB
+1 FiveAllC
+1 BridgeC
+1 DeckE
+1 PackE
+1 SpeedE
+1 FastE
+1 ScaleE
+1 RotateE
+1 PayE
+1 SmallE
+1 A25E
+1 A31E
+1 A37E
+
+Lean failed A37E rc=-9

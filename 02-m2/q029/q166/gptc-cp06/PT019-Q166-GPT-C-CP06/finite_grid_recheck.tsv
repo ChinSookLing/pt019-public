@@ -1,0 +1,8 @@
+object	count	secondary_count	basis	status
+L135	6083	30415	sum d^k; <=5 columns per candidate	PASS
+L144	649	3245	sum d^k; <=5 columns per candidate	PASS
+L146	4250	21250	sum d^k; <=5 columns per candidate	PASS
+SVP rank 2	13	12	exact isqrt branching and coordinate recurrence; CP03 width premise	PASS
+SVP rank 3	66	65	exact isqrt branching and coordinate recurrence; CP03 width premise	PASS
+SVP rank 4	397	396	exact isqrt branching and coordinate recurrence; CP03 width premise	PASS
+finite mask bits	1429194	0	all stored bits vs exact closed predicate	PASS

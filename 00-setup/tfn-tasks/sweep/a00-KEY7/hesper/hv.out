@@ -1,0 +1,69 @@
+A ThmC deletion time N=2..200 all w: 20099 tables, 0 failures (incl. check that w itself fails)
+B full 1..N, N=2..12: endpoint hits [None, None, None, None, None, None, None, None, None, None, None] brute a/d (d<=400) hits [None, None, None, None, None, None, None, None, None, None, None]
+B sanity N=12 minus 7 endpoint: (13, 96)
+C pairwise lcm {(30030, 30036): 150330180, (30030, 30037): 128858730, (30030, 30038): 451020570, (30036, 30037): 902191332, (30036, 30038): 451110684, (30037, 30038): 902251406} min 128858730 8*min > N^2: True (N^2=902281444)
+C |U|= 30034 +3 free = 30037 = N-1: True
+C no d divides a core row: True
+C Z coprime, d+z>N, 384z<=d for d in first three: True ; all prime: True
+C rz (r<=48) count 192 distinct 192 max 3216 < min d: True
+D L=lcm(D)= 9688258304945220 paper 9688258304945220 match: True
+D t reduced? True denominator == 30038*L: True
+D min folded residue = 9688258304945220 == L: True ; D3 pass (N*m>=d): True ; equality N*m==d: True (0.01s)
+D all four 1/d blocked by row L (L*k/d integer): True
+E table 1 N=6 first deletion time 1/6 paper 1/6 match | KEY-6 time 1/6 D3 True
+E table 2 N=7 first deletion time 4/13 paper 4/13 match | KEY-6 time 15/49 D3 True
+E table 3 N=8 first deletion time 1/8 paper 1/8 match | KEY-6 time 1/8 D3 True
+E table 4 N=8 first deletion time 7/15 paper 7/15 match | KEY-6 time 1/8 D3 True
+E table 5 N=8 first deletion time 7/15 paper 7/15 match | KEY-6 time 22/47 D3 True
+E table 6 N=8 first deletion time 1/8 paper 1/8 match | KEY-6 time 1/8 D3 True
+E table 7 N=8 first deletion time 15/16 paper 15/16 match | KEY-6 time 1/16 D3 True
+E table 8 N=5 first deletion time 1/5 paper 1/5 match | KEY-6 time 1/5 D3 True
+E table 9 N=7 first deletion time miss paper miss match | KEY-6 time 5/19 D3 True
+E table 10 N=7 first deletion time miss paper miss match | KEY-6 time 3/11 D3 True
+E table 11 N=6 first deletion time miss paper miss match | KEY-6 time 5/29 D3 True
+E table 12 N=5 first deletion time 9/10 paper 9/10 match | KEY-6 time 2/19 D3 True
+E table 13 original backfill (U,30037,60060,60072) at 1/30038: True
+E all tables 1-12 match: True
+G digits N0(1),N0(2),N0(3): [740, 747, 751] ; 6240*6241 = 38943840
+G 5.2 inequality chain at R=CB(k), k=1,2,3,10: True
+H (7.4) with m=2^omega(d), y=phi(d), d=1..3000, x=0..2d: 0 violations
+EXC detail 300 miss 300 lenU 299 V 1697807617119511253983703706125775874193 ('EXC', 'ValueError', 'domain')
+3 sparse no-J n=3000 k=1 (below N0) -> ('None',)
+stat ('fake-segment CRT k=1 J=1 n=2100', 'time-ok') 10
+stat ('fake-segment CRT k=1 J=1 n=3000', 'time-ok') 10
+stat ('front k=1 n=2000', 'time-ok') 5
+stat ('front k=1 n=32', 'None') 3
+stat ('front k=1 n=32', 'time-ok') 2
+stat ('front k=1 n=39', 'None') 3
+stat ('front k=1 n=39', 'time-ok') 2
+stat ('front k=1 n=500', 'time-ok') 5
+stat ('front k=2 n=128', 'None') 3
+stat ('front k=2 n=128', 'time-ok') 2
+stat ('front k=2 n=135', 'None') 3
+stat ('front k=2 n=135', 'time-ok') 2
+stat ('front k=2 n=2000', 'time-ok') 5
+stat ('front k=2 n=500', 'time-ok') 5
+stat ('front k=3 n=2000', 'time-ok') 5
+stat ('front k=3 n=288', 'None') 3
+stat ('front k=3 n=288', 'time-ok') 2
+stat ('front k=3 n=295', 'None') 3
+stat ('front k=3 n=295', 'time-ok') 2
+stat ('front k=3 n=500', 'None') 3
+stat ('front k=3 n=500', 'time-ok') 2
+stat ('sparse k=1 J=1 n=1200', 'None') 22
+stat ('sparse k=1 J=1 n=1200', 'time-ok') 8
+stat ('sparse k=1 J=1 n=2100', 'None') 10
+stat ('sparse k=1 J=1 n=2100', 'time-ok') 20
+stat ('sparse k=1 J=1 n=300', 'EXC') 1
+stat ('sparse k=1 J=1 n=300', 'None') 18
+stat ('sparse k=1 J=1 n=300', 'time-ok') 11
+stat ('sparse k=1 J=1 n=3000', 'None') 17
+stat ('sparse k=1 J=1 n=3000', 'time-ok') 13
+stat ('sparse k=1 J=1 n=600', 'None') 21
+stat ('sparse k=1 J=1 n=600', 'time-ok') 9
+stat ('sparse k=2 J=2 n=1100', 'None') 6
+stat ('sparse k=2 J=2 n=1100', 'time-ok') 6
+stat ('sparse k=2 J=2 n=17000', 'None') 3
+stat ('sparse k=2 J=2 n=17000', 'time-ok') 1
+stat ('sparse k=2 J=2 n=2000', 'None') 6
+stat ('sparse k=2 J=2 n=2000', 'time-ok') 6

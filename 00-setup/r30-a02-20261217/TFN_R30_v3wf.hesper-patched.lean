@@ -1,0 +1,199 @@
+/-
+PT-019 TF-N · R30 · Lean 4 骨架 v3 · A02 Opus（以共用定义 v1 冻结版 23d79583… 为准）
+v3 相对 v2（Hesper 编译 rc=0，无 sorry/axiom）只在文件末尾新增两条已证引理：
+· mu_lt_of_length_lt：列长严降推出 μ 严降；
+· c19_mu_dec：C19（G2 携带一位移动者）子列长 = 父列长 − b + 1，b ≥ 2 ⇒ μ 严降。
+μ 的良基性（InvImage.wf mu wellFounded_lt）放在末尾注释中，留作候选：它依赖 Lex 的 WellFoundedLT 实例名，
+本版不放进主体，以免整文件编译失败。
+以下为 v2 原注：
+v2 相对 v1（v1 已由 Hesper 编译，rc=0，无 sorry/axiom）的改动：
+· Inst.U 改为 List ℕ（正整数）：符号在一次性前处理 absList 中去掉，之后才去重，避免 (−2, 2) 按有号整数被当作两个值。
+· mu 的前两位改为按出现次数计（列长、Σ位长，均在去重前计），以证明去重严格下降（RC2 D9 补）；新增已证引理 dedup_len_lt。
+· TransformStep 只靠状态中的额度与 mu 严降来保证终止，不设单独的 bound 字段（RC2 D9 补）。
+以下为 v1 原注：
+
+状态：未编译。本文件是在已编译通过的 v0 骨架（Hesper 编译，无 sorry）上，按 RC1 改写而成：
+· D1：Ω_N 的速度列长度 = N−1（`Input`）；内部实例 (N, U) 的长度 ≥ 1（`Inst`），两者分开。
+· D3：Safe 与整数验收都以「门槛 N」和「速度列」作为两个独立参数（`SafeL`、`AcceptL`）。
+· D9：良基尺度定义在完整计算状态 `State` 上，状态含阶段与剩余额度。
+新增一条已证引理 `acceptL_mono`：门槛单调。
+约定：不含 sorry，不含 axiom；尚未证明的命题写成 Prop 定义或定理前提。
+-/
+import Mathlib.Data.Real.Archimedean
+import Mathlib.Algebra.Order.Floor
+import Mathlib.Order.WellFounded
+import Mathlib.Data.List.Dedup
+import Mathlib.Data.Nat.Size
+import Mathlib.Data.Prod.Lex
+
+namespace TFN
+
+/-- 圆距 ‖y‖。 -/
+noncomputable def cdist (y : ℝ) : ℝ := min (Int.fract y) (1 - Int.fract y)
+
+/-- D3 Safe：门槛 N 与速度列分离。 -/
+def SafeL (N : ℕ) (v : List ℤ) (t : ℝ) : Prop :=
+  0 < t ∧ t < 1 ∧ ∀ x ∈ v, (1 : ℝ) / N ≤ cdist ((x : ℝ) * t)
+
+/-- D3 整数验收：r = (a·x) mod D 取最小非负余数，要求 N·min(r, D − r) ≥ D。 -/
+def AcceptL (N : ℕ) (v : List ℤ) (a D : ℤ) : Prop :=
+  0 < a ∧ a < D ∧ ∀ x ∈ v, D ≤ (N : ℤ) * min ((a * x) % D) (D - (a * x) % D)
+
+/-- D1 Ω_N：N ≥ 2；有序、可重复、可带负号的 N−1 个非零整数。 -/
+structure Input where
+  N : ℕ
+  two_le : 2 ≤ N
+  v : List ℤ
+  len : v.length = N - 1
+  nz : ∀ x ∈ v, x ≠ 0
+
+/-- D1 内部实例 (N, U) = Ω_{N,m}：U 为正整数列，长度 m ≥ 1，门槛 N。不得把它直接当作 Ω_N 的成员。 -/
+structure Inst where
+  N : ℕ
+  two_le : 2 ≤ N
+  U : List ℕ
+  len_pos : 1 ≤ U.length
+  pos : ∀ x ∈ U, 0 < x
+
+/-- 内部列作为整数列使用（供 SafeL、AcceptL）。 -/
+def Inst.Z (J : Inst) : List ℤ := J.U.map fun n : ℕ => (n : ℤ)
+
+/-- D2 一次性前处理：取绝对值。去重只在此之后、对 ℕ 列进行。 -/
+def absList (v : List ℤ) : List ℕ := v.map Int.natAbs
+
+/-- 待证（显式假设）：取绝对值不改变整数验收。 -/
+def SignInv : Prop :=
+  ∀ (N : ℕ) (v : List ℤ) (a D : ℤ),
+    AcceptL N v a D ↔ AcceptL N ((absList v).map fun n : ℕ => (n : ℤ)) a D
+
+def Safe (I : Input) (t : ℝ) : Prop := SafeL I.N I.v t
+def Accept (I : Input) (a D : ℤ) : Prop := AcceptL I.N I.v a D
+
+/-- D4 -/
+def ExistsSafe (I : Input) : Prop := ∃ t : ℝ, Safe I t
+
+/-- 待证引理（显式假设）：整数验收蕴含实数定义下的 Safe。 -/
+def AcceptSound : Prop :=
+  ∀ (N : ℕ) (v : List ℤ) (a D : ℤ), AcceptL N v a D → SafeL N v ((a : ℝ) / (D : ℝ))
+
+/-- D2 的证书搬回（待证，显式假设）：U 的证书 (a, D) 给出 g·U 的证书 (a, g·D)。 -/
+def ScaleLift : Prop :=
+  ∀ (N : ℕ) (U : List ℤ) (g a D : ℤ), 0 < g → AcceptL N U a D →
+    AcceptL N (U.map fun x => g * x) a (g * D)
+
+/-- 已证：有重复时去重严格缩短列长（mu 第一位下降的依据）。 -/
+theorem dedup_len_lt {l : List ℕ} (h : ¬ l.Nodup) : l.dedup.length < l.length := by
+  have hs := List.dedup_sublist l
+  rcases Nat.lt_or_eq_of_le hs.length_le with hlt | heq
+  · exact hlt
+  · exfalso
+    apply h
+    have e := hs.eq_of_length heq
+    rw [← e]
+    exact List.nodup_dedup l
+
+/-- 已证：门槛单调。若 N' ≤ N，则门槛 N' 下的证书在门槛 N 下仍然通过（D2 去重后降阶所用）。 -/
+theorem acceptL_mono {N N' : ℕ} {v : List ℤ} {a D : ℤ} (h : N' ≤ N)
+    (hA : AcceptL N' v a D) : AcceptL N v a D := by
+  obtain ⟨ha, haD, hx⟩ := hA
+  refine ⟨ha, haD, fun x hxv => ?_⟩
+  have hD : 0 < D := lt_trans ha haD
+  have hr0 : 0 ≤ (a * x) % D := Int.emod_nonneg _ hD.ne'
+  have hr1 : (a * x) % D < D := Int.emod_lt_of_pos _ hD
+  have hm : 0 ≤ min ((a * x) % D) (D - (a * x) % D) := le_min hr0 (by linarith)
+  have hN : (N' : ℤ) ≤ (N : ℤ) := by exact_mod_cast h
+  calc D ≤ (N' : ℤ) * min ((a * x) % D) (D - (a * x) % D) := hx x hxv
+    _ ≤ (N : ℤ) * min ((a * x) % D) (D - (a * x) % D) := mul_le_mul_of_nonneg_right hN hm
+
+/-- D5/D6 抽象规则：输出合格证书或 MISS（none）。执行错误不在抽象层出现（D5、D6）。 -/
+structure Rule where
+  run : Input → Option (ℤ × ℤ)
+  sound : ∀ (I : Input) (a D : ℤ), run I = some (a, D) → Accept I a D
+
+/-- D7 FirstValid（空清单返回 MISS）。 -/
+def firstValid : List Rule → Input → Option (ℤ × ℤ)
+  | [], _ => none
+  | F :: Fs, I =>
+    match F.run I with
+    | some c => some c
+    | none => firstValid Fs I
+
+theorem firstValid_sound :
+    ∀ (Fs : List Rule) (I : Input) (a D : ℤ), firstValid Fs I = some (a, D) → Accept I a D
+  | [], I, a, D, h => by simp [firstValid] at h
+  | F :: Fs, I, a, D, h => by
+    cases hF : F.run I with
+    | none =>
+      simp only [firstValid, hF] at h
+      exact firstValid_sound Fs I a D h
+    | some c =>
+      simp only [firstValid, hF] at h
+      cases h
+      exact F.sound I a D hF
+
+/-- 组合：E 与 C 作为显式假设，推出每个输入都有整数证书。 -/
+theorem tf_of_E_C (Fs : List Rule)
+    (hE : ∀ I : Input, ExistsSafe I)
+    (hC : ∀ I : Input, ExistsSafe I → firstValid Fs I ≠ none) :
+    ∀ I : Input, ∃ a D : ℤ, Accept I a D := by
+  intro I
+  have h := hC I (hE I)
+  cases hc : firstValid Fs I with
+  | none => exact absurd hc h
+  | some c => exact ⟨c.1, c.2, firstValid_sound Fs I c.1 c.2 (by simpa using hc)⟩
+
+/-- D8 操作类型。 -/
+inductive OpKind
+  | direct
+  | reduce
+  | transform
+
+/-- D9 完整计算状态：当前实例、阶段编号、剩余额度。 -/
+structure State where
+  inst : Inst
+  stage : ℕ
+  credit : ℕ
+
+/-- D9 尺度（RC2）：(列长 m, Σ 位长, 阶段, 额度)，前两位按出现次数计（去重前），按字典序比较。
+    去重使 m 严降（dedup_len_lt）；除以 g ≥ 2 时 m 不变、Σ位长严降；Reduce 使 m 严降；
+    Transform 在同一 m 下由阶段或额度下降；额度只能在更高位严降时重置。 -/
+def mu (S : State) : ℕ ×ₗ ℕ ×ₗ ℕ ×ₗ ℕ :=
+  toLex (S.inst.U.length,
+    toLex ((S.inst.U.map Nat.size).sum, toLex (S.stage, S.credit)))
+
+/-- D8 Reduce：子实例、接回映射、尺度严降与接回可靠性。接回可以失败，失败计作该规则 MISS。
+    「从子题失败排除父题」不在本结构内，需要另给覆盖证明（D8）。 -/
+structure ReduceStep where
+  sub : State → Option State
+  lift : State → ℤ × ℤ → Option (ℤ × ℤ)
+  dec : ∀ S T, sub S = some T → mu T < mu S
+  lift_sound : ∀ (S T : State) (a D a' D' : ℤ), sub S = some T →
+    AcceptL T.inst.N T.inst.Z a D → lift S (a, D) = some (a', D') →
+    AcceptL S.inst.N S.inst.Z a' D'
+
+/-- D8 Transform：坐标映射与保持方向；同样要求尺度严降（额度包含在 mu 中）。 -/
+structure TransformStep where
+  tr : State → Option State
+  back : State → ℤ × ℤ → ℤ × ℤ
+  dec : ∀ S T, tr S = some T → mu T < mu S
+  back_sound : ∀ (S T : State) (a D : ℤ), tr S = some T →
+    AcceptL T.inst.N T.inst.Z a D →
+    AcceptL S.inst.N S.inst.Z (back S (a, D)).1 (back S (a, D)).2
+
+/-- 已证：列长（按出现次数）严降推出 μ 严降。 -/
+theorem mu_lt_of_length_lt {S T : State} (h : T.inst.U.length < S.inst.U.length) :
+    mu T < mu S := by
+  unfold mu
+  exact Prod.Lex.lt_iff.2 (Or.inl h)
+
+/-- 已证：C19（G2）的尺度下降。父列长 m，b ≥ 2 个移动者中有 1 个随固定组进入子题，
+    所以子列长 = m − b + 1，故 μ 严降。 -/
+theorem c19_mu_dec {S T : State} {b : ℕ} (hb : 2 ≤ b)
+    (hlen : T.inst.U.length + b = S.inst.U.length + 1) : mu T < mu S := by
+  apply mu_lt_of_length_lt
+  omega
+
+theorem mu_wf : WellFounded (fun S T : State => mu S < mu T) :=
+  InvImage.wf mu wellFounded_lt
+
+end TFN

@@ -1,0 +1,139 @@
+`lake build` 成功。R6 里没有 `native_decide`。已证定理的公理闭包里没有 `Lean.ofReduceBool`，也没有 `sorryAx`。TF 仍 OPEN。字面那句「每条 store 都不碰输入、U、父节点」仍然是 GAP。
+
+## 状态
+
+| 项 | 状态 |
+|---|---|
+| 布局算术（Layout） | 已证 |
+| 49 条 store 名单 `storePcs_eq`、`write_r*`、段覆盖 | 已证。`decide` 按 ≤100 条 pc 分块，再拼起来 |
+| `sliceAt pc = formOf pc` | 已证，具体 pc 上 `rfl` |
+| **46 条**初始化之外的 store，在 `Lay`+`IdxAt` 下不碰输入、U、父节点（`memSep`） | 已证。公理只有 `propext`, `Quot.sound`（`omega`，与冻结的 A00 相同） |
+| 字面全称 MemSep | **GAP** |
+| pc 34 负支写 `\|v\|`（`store34_writes_abs`） | 已证，直线。到达该支是 `pres_abs`，sorry，**GAP** |
+| pc 76 写 `U = v−1`（`store76_writes_pivotU`） | 已证，直线。到达 **GAP**（`pres_Z1`） |
+| pc 100 写 `U = (n−2)·v`（`store100_writes_rowU`） | 已证，直线。到达 **GAP** |
+| `IdxAt` 由可达性给出 | sorry，**GAP** |
+| `pres_*` 共 19 段，含 `pres_swapGate` 980–1025、`pres_colSwap` 1026–1053（store 1045、1049）、`pres_bufSwap` 1054–1072（store 1064、1066） | sorry，**GAP** |
+| `L1` / `L2` 代数（列 j 减 q 倍列 k ↔ 坐标 k 减 q·z_j；交换保行值） | 已证。机器步仍 sorry |
+| `reach_inv` | sorry，**GAP** |
+| `AffineIDEA` | **IDEA** |
+| 窗口 170–180、1122–1128、1345–1347 | 已证，`rfl` |
+| `readout_180`、`readout_1128` | 已证。公理只有 `propext` |
+| `answer_of_box`、`zero_lap_value`、`exit_*_bridge`、`center_round`（= `L5`） | 已证 |
+| `exit_pc180`、`exit_pc1128`（从 `Reach`∧`NodeINV` 得到 `Box`） | sorry，**IDEA / GAP**。pc 180/1128 的 `NodeINV` 故意不约束 R0/R1 |
+| `r52_from_r38`、`r32_cleared`、`bad_path_skips_halt` | 已证，局部直线。R52 等于某个 lap 仍 **GAP** |
+| `nodeInv_init` | 已证。它不表示序言已经算出布局 |
+| FailureSound | **GAP**，未证 |
+| P 在冻结 run 下忠实执行 selector.py | **GAP** |
+
+`storePcs_eq` / `write_r0` / `schunk_append` 的公理是 `propext`, `Quot.sound`。`store76`、`store100`、两条 readout、`nodeInv_init` 只有 `propext`。
+
+## 编译日志（`lake build`，exit 0）
+
+```
+info: KernelChunks.lean:824: 'write_r0' depends on axioms: [propext, Quot.sound]
+info: Kernel.lean:63: 'storePcs_eq' depends on axioms: [propext, Quot.sound]
+info: Kernel.lean:64: 'store_count' depends on axioms: [propext, Quot.sound]
+info: R7Lemmas.lean: L1_colop … L5_round depend on axioms: [propext, Quot.sound]
+warning: Reach.lean: 19 个 pres_* 与 reach_inv 使用 sorry
+warning: Exit.lean:407 与 417: exit_pc180、exit_pc1128 使用 sorry
+Build completed successfully.
+```
+
+另外单独打印过：`memSep`、`abs_hits`、`store34_writes_abs`、`answer_of_box`、`segs_cover_code`、`col_swap_keeps_dot` 都是 `propext`+`Quot.sound`，没有 `sorryAx`。
+
+sorry 一共 22 条：Reach 里 19 个 `pres_*` + `reach_inv`，Exit 里两个出口蕴含。没有别的。
+
+## 这一轮改了什么
+
+1. 扫描拆进 `KernelChunks.lean`：每段 ≤100 条 pc 用 `decide`，禁止整份 1348 条一次归约（那会 OOM）。`Kernel.lean` 只做拼接。`storePcs_eq` 仍是那 49 个 pc。
+2. `memSep` 改成上面的分阶段陈述。pc 34 / 76 / 100 从「不该写」改成预期初始化；值由 `InitWrite` 另证。
+3. 出口不塞进 `NodeINV`。直线读出和 `outA = N·x_p+1`、`outD = N·|v_p|` 已证；从可达状态拿出 `Box` 仍 sorry。
+4. 原 `pres_swap` 980–1072 拆成三段。`colSwap_stores = [1045, 1049]`，`bufSwap_stores = [1064, 1066]`，已证。代数引用 `L2_swap`；符号按 `L1_colop`：列 j 减 q 倍列 k，对应坐标 k 减 q·z_j。
+
+P、冻结的 Spec / Box / Endpoint 没有改。没有上墙，没有改台账。
+
+源码 10 个文件、3410 行（`Layout` `MemSep` `SepLemmas` `KernelChunks` `Kernel` `SepMain` `InitWrite` `R7Lemmas` `Reach` `Exit`）。`KernelChunks` 有 224 条同形的 `by decide`，贴进回复会被截断，下面先给拼接文件全文，其余按定理签名。要哪一份全文，指定文件名即可。
+
+```1:68:R6/Kernel.lean
+/-
+PT019-T5-R6 · concatenate the chunked scans from `KernelChunks`.
+No `Lean.ofReduceBool`. The scans themselves are `decide` on at most
+100 pcs; this file only reassembles the lists.
+-/
+import KernelChunks
+
+namespace PT019Spec.T5R6
+
+theorem append_reassoc_14 (a b c d e f g h i j k l m n : List Nat) :
+    a ++ (b ++ (c ++ (d ++ (e ++ (f ++ (g ++ (h ++ (i ++ (j ++ (k ++ (l ++ (m ++ n))))))))))))
+    = a ++ b ++ c ++ d ++ e ++ f ++ g ++ h ++ i ++ j ++ k ++ l ++ m ++ n := by
+  simp [List.append_assoc]
+
+theorem store_pieces : storePcs =
+    schunk 0 100 ++ schunk 100 100 ++ schunk 200 100 ++ schunk 300 100 ++ schunk 400 100 ++
+    schunk 500 100 ++ schunk 600 100 ++ schunk 700 100 ++ schunk 800 100 ++ schunk 900 100 ++
+    schunk 1000 100 ++ schunk 1100 100 ++ schunk 1200 100 ++ schunk 1300 48 := by
+  -- 14 次 schunk_append，最后 rw (1200+100)=1300，再用 append_reassoc_14
+  rw [store_base]
+  -- … 见文件 19–49 行 …
+  exact append_reassoc_14 (schunk 0 100) (schunk 100 100) (schunk 200 100) (schunk 300 100)
+    (schunk 400 100) (schunk 500 100) (schunk 600 100) (schunk 700 100) (schunk 800 100)
+    (schunk 900 100) (schunk 1000 100) (schunk 1100 100) (schunk 1200 100) (schunk 1300 48)
+
+theorem storePcs_eq : storePcs =
+    [34, 60, 72, 76, 83, 89, 95, 100, 121, 124, 188, 219, 228, 245, 272, 292, 338, 342, 382,
+     433, 501, 541, 558, 620, 636, 664, 666, 730, 734, 760, 764, 768, 811, 833, 883, 941, 953,
+     970, 1045, 1049, 1064, 1066, 1221, 1224, 1227, 1230, 1270, 1310, 1324] := by
+  rw [store_pieces]
+  rw [sc_0, sc_100, sc_200, sc_300, sc_400, sc_500, sc_600, sc_700, sc_800, sc_900, sc_1000,
+      sc_1100, sc_1200, sc_1300]
+  decide
+
+theorem store_count : storePcs.length = 49 := by
+  rw [storePcs_eq]; decide
+```
+
+初始化三条的类型（证明是 `step` 直线，已编译）：
+
+```lean
+theorem store34_writes_abs (s : State) (i : Nat) (v : Int)
+    (hpc : s.pc = 32) (h55 : getD s.reg 55 = 0)
+    (h10 : getD s.reg 10 = (i : Int)) (hv : getD s.mem i = v) (hn : v < 0) :
+    ∃ s1 s2 s3, step P s = some s1 ∧ step P s1 = some s2 ∧ step P s2 = some s3 ∧
+      s3.pc = 35 ∧ getD s3.mem i = (v.natAbs : Int)
+
+theorem store76_writes_pivotU (s : State) (n i : Nat) (v : Int)
+    (hpc : s.pc = 73) (h12 : getD s.reg 12 = v)
+    (h2 : getD s.reg 2 = (n : Int)) (h10 : getD s.reg 10 = (i : Int)) :
+    ∃ s1 s2 s3 s4, … ∧ s4.pc = 77 ∧ getD s4.mem (n + i) = v - 1
+
+theorem store100_writes_rowU (s : State) (n i : Nat) (v : Int)
+    (hn : 2 ≤ n) (hpc : s.pc = 96)
+    (h0 : getD s.reg 0 = (n : Int)) (h12 : getD s.reg 12 = v)
+    (h2 : getD s.reg 2 = (n : Int)) (h10 : getD s.reg 10 = (i : Int)) :
+    ∃ s1 s2 s3 s4 s5, … ∧ s5.pc = 101 ∧
+      getD s5.mem (n + i) = ((n - 2 : Nat) : Int) * v
+```
+
+出口（蕴含仍 sorry）：
+
+```lean
+theorem readout_180 … (hpc : s.pc = 170) … (h55 : getD s.reg 55 = 0)
+    (hmem : getD s.mem (A + pivot * n + d) = cell) :
+    ∃ s' : State, s'.pc = 180 ∧ s'.mem = s.mem ∧
+      getD s'.reg 0 = (n : Int) * cell + 1 ∧ getD s'.reg 1 = (n : Int) * v
+
+theorem readout_1128 … (hpc : s.pc = 1122) (h52 : getD s.reg 52 = ans) … :
+    ∃ s' : State, s'.pc = 1128 ∧ s'.mem = s.mem ∧
+      getD s'.reg 0 = (n : Int) * ans + 1 ∧ getD s'.reg 1 = (n : Int) * v
+
+theorem answer_of_box … (hB : Box I p x) :
+    (outA I p x : Int) = (I.N : Int) * x p + 1 ∧
+    (outD I p : Int) = (I.N : Int) * speed I p
+
+theorem exit_pc180 … (hpc : s.pc = 180) :
+    ∃ p x, Box I p x ∧ getD s.reg 0 = (outA I p x : Int) ∧
+      getD s.reg 1 = (outD I p : Int) := sorry
+-- exit_pc1128 同形，sorry
+```

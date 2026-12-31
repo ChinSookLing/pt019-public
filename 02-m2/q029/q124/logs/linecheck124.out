@@ -1,0 +1,88 @@
+SHA	m2_first	OK	/workspace/work/pt019/q109/run/frozen/q052/m2_first.py
+SHA	m2_first_58	OK	/workspace/work/pt019/q029/q099/frozen/q058/m2_first.py
+SHA	zrd4	OK	/workspace/work/pt019/q109/run/frozen/q052/zrd4.py
+SHA	zrd4_58	OK	/workspace/work/pt019/q029/q099/frozen/q058/zrd4.py
+SHA	chain6	OK	/workspace/work/pt019/q109/run/frozen/q052/chain6.py
+SHA	chain6_58	OK	/workspace/work/pt019/q029/q099/frozen/q058/chain6.py
+SHA	g7	OK	/workspace/work/pt019/q029/q099/frozen/q058/g7.py
+SHA	g1	OK	/workspace/work/pt019/q029/q099/frozen/q058/g1.py
+SHA	f5int	OK	/workspace/work/pt019/q109/run/ext/f5int/PT008-TFN-F5-INT-v1.0/F5INT/f5int.py
+SHA	chain6_v6	OK	/workspace/work/pt019/q109/chain6_v6.py
+SHA	chain6_v6_run	OK	/workspace/work/pt019/q109/run/chain6_v6.py
+SHA	g2cl7	OK	/tmp/pt019a/02-m2/q029/q111/cl7chain/g2cl7.py
+LINE	m2_first:127	OK	'def int_kernel(rows, m):'
+LINE	m2_first:135	OK	'while True:'
+LINE	m2_first:136	OK	'nz = [c for c in range(piv_col, m) if A[r][c] != 0]'
+LINE	m2_first:139	OK	'c0 = min(nz, key=lambda c: abs(A[r][c]))'
+LINE	m2_first:146	OK	'q = A[r][c] // A[r][piv_col]'
+LINE	m2_first:152	OK	'if done:'
+LINE	m2_first:154	OK	'if any(A[r][c] != 0 for c in range(piv_col, m)):'
+LINE	g7:83	OK	'def int_kernel(rows, m):'
+LINE	g7:87	OK	'while True:'
+LINE	g7:88	OK	'nz = [c for c in range(pc, m) if A[r][c] != 0]'
+LINE	g7:96	OK	'q = A[r][c] // A[r][pc]'
+LINE	zrd4:41	OK	'def lll(B):'
+LINE	zrd4:46	OK	'while k < len(B):'
+LINE	zrd4:50	OK	'mu, D = gso(B)'
+LINE	zrd4:52	OK	'else: B[k], B[k - 1] = B[k - 1], B[k]; swaps += 1; k = max(k - 1, 1)'
+LINE	zrd4:61	OK	'def lagrange(b1, b2):'
+LINE	zrd4:63	OK	'if n2(b1) > n2(b2): b1, b2 = b2, b1'
+LINE	zrd4:64	OK	'while True:'
+LINE	zrd4:65	OK	'q = floor(F(dot(b1, b2), n2(b1)) + F(1, 2))'
+LINE	zrd4:67	OK	'if n2(b2) < n2(b1): b1, b2 = b2, b1; continue'
+LINE	zrd4:72	OK	'def relation_basis(x):'
+LINE	zrd4:74	OK	'E = M.int_kernel([list(x)], len(x))'
+LINE	zrd4:75	OK	'if len(x) == 3: R = lagrange(*E)'
+LINE	zrd4:77	OK	'R, _, _ = lll(E); ok, _, _ = is_lll(R); assert ok'
+LINE	zrd4:80	OK	'assert M.rank_exact(R) == len(x) - 1'
+LINE	zrd4:83	OK	'def failure_ok(r, rho, b1):'
+LINE	zrd4:136	OK	'def chain_noscan(u, A, x, log_):'
+LINE	zrd4:146	OK	'b1 = R[0]; ok, ratio = failure_ok(r, rho, b1); assert ok'
+LINE	zrd4:149	OK	'g = 0'
+LINE	zrd4:150	OK	'for z in b1: g = gcd(g, z)'
+LINE	zrd4:151	OK	'assert g == 1                                               # basis vector of a saturated lattice'
+LINE	zrd4:152	OK	'B = M.int_kernel([b1], r); Bm = [[B[q][i] for q in range(r - 1)] for i in range(r)]'
+LINE	zrd4:153	OK	'A = [[sum(A[row][i] * Bm[i][q] for i in range(r)) for q in range(r - 1)] for row in range(5)]'
+LINE	zrd4:154	OK	'x = C.solve(A, u); r -= 1'
+LINE	zrd4:155	OK	'assert all(any(rw) for rw in A) and M.rank_exact(A) == r'
+LINE	chain6:162	OK	'def zr_readout(x, th0, rho, Mrel):'
+LINE	chain6:169	OK	'for k in itertools.product(*[(floor(z), floor(z) + 1) for z in target]):'
+LINE	chain6:171	OK	'aug = [[F(m[c]) for c in J] + [F(kk)] for m, kk in zip(Mrel, k)]'
+LINE	chain6:187	OK	'for s in cand:'
+LINE	chain6:34	OK	'def solve(A, u):'
+LINE	chain6_v6:148	OK	'def solve(A, u):'
+LINE	chain6_v6:284	OK	'def relation_basis(x):'
+LINE	chain6_v6:289	OK	"R = [list(b) for b in Z.relation_basis(list(x))]; BASIS['r%d' % r] += 1"
+LINE	chain6_v6:309	OK	'def zr_readout(x, th0, rho, Mrel):'
+LINE	chain6_v6:316	OK	'for k in itertools.product(*[(floor(z), floor(z) + 1) for z in target]):'
+LINE	chain6_v6:318	OK	'aug = [[F(m[c]) for c in J] + [F(kk)] for m, kk in zip(Mrel, k)]'
+LINE	chain6_v6:334	OK	'for s in cand:'
+LINE	chain6_v6:465	OK	'th0, rho, L, tau = umn_r(A); Mrel = relation_basis(x)'
+LINE	chain6_v6:468	OK	'b1 = Mrel[0]; h1 = max(map(abs, b1))'
+LINE	chain6_v6:476	OK	"fc = fail_check('chain', tuple(u), x, r, th0, rho, L, Mrel)"
+LINE	chain6_v6:489	OK	'x_old, A_old = list(x), [list(rw) for rw in A]'
+LINE	chain6_v6:492	OK	'c = [z // g for z in c]'
+LINE	chain6_v6:493	OK	'B = M.int_kernel([c], r); Bm = [[B[q][i] for q in range(r - 1)] for i in range(r)]'
+LINE	chain6_v6:494	OK	'A = [[sum(A[row][i] * Bm[i][q] for i in range(r)) for q in range(r - 1)] for row in range(n)]'
+LINE	chain6_v6:495	OK	"x = solve(A, u); r -= 1; STATS['descents'] += 1"
+LINE	chain6_v6:496	OK	'g = 0'
+LINE	chain6_v6:498	OK	'assert g == 1 and all(any(rw) for rw in A) and M.rank_exact(A) == r'
+LINE	chain6_v6:254	OK	'E = M.int_kernel([m], r)'
+LINE	chain6_v6:524	OK	'Kk = M.int_kernel(Bl, n); A = [[Kk[q][i] for q in range(r)] for i in range(n)]; x = solve(A, u)'
+LINE	chain6_v6:518	OK	'Kk = M.int_kernel(three, n); A = [[Kk[q][i] for q in range(2)] for i in range(n)]; x = solve(A, u)'
+LINE	f5int:14	OK	'def v5(x):'
+LINE	f5int:16	OK	'while x % 5 == 0: x //= 5; k += 1'
+LINE	f5int:40	OK	'u = D5[0] // 5; n = 5 ** (1 + v5(u)); theta = Fr(1, n)'
+LINE	f5int:53	OK	'u = v0 // 5; n = 5 ** (1 + v5(u)); W = sorted(W)'
+LINE	f5int:82	OK	'def F5int(c):'
+LINE	f5int:83	OK	'A = sorted(set(abs(x) for x in c)); assert all(A) and 1 <= len(A) <= 4'
+LINE	g1:26	OK	'def relation_basis5(x):'
+LINE	g1:28	OK	'E = M.int_kernel([list(x)], 5); R, sw, phi0 = Z.lll(E)'
+LINE	g2cl7:94	OK	't, dist = C6.zr_readout(x, th0, rho, R)'
+LINE	g2cl7:106	OK	'B = M.int_kernel([b1], r); Bm = [[B[q][i] for q in range(r - 1)] for i in range(r)]'
+LINE	g2cl7:133	OK	'Bl = g7.basis_rows(list(lv)); K = g7.int_kernel(Bl, 6)'
+LINE	g2cl7:65	OK	'E = M.int_kernel([m], r)'
+AST	chain6_v6.solve == frozen chain6.solve	OK
+AST	chain6_v6.zr_readout == frozen chain6.zr_readout	OK
+AST	chain6_v6.ext_unit == frozen chain6.ext_unit	OK
+TOTAL files=12 cites=72 mismatches=0

@@ -1,0 +1,2 @@
+csample {'samples': 20000, 'count_fires': 20000, 'E0_and_L_eq_N': 20000, 'menu_failures': [], 'nfail': 0}
+elapsed 6.2 s

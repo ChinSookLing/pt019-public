@@ -1,0 +1,39 @@
+{
+ "kind": "nat",
+ "argv": [
+  "nat",
+  "edge",
+  "3",
+  "20",
+  "cl7/edge"
+ ],
+ "wall_s": 0.9,
+ "result": {
+  "identical_to_q126": true
+ },
+ "status": {},
+ "closed": 0,
+ "eq": 0,
+ "by_dim_how": {},
+ "reduce12_per_input": {},
+ "calls": {
+  "certify.calls": 3173,
+  "certify.eq": 616,
+  "certify.route.LR2-SQ": 1321,
+  "certify.route.table": 1852,
+  "r7.calls": 1852,
+  "r7.closed": 1852,
+  "r7.eq": 616,
+  "r7.ok": 1852
+ },
+ "exc": {},
+ "dom_checks": {
+  "certify": 3173
+ },
+ "R12CALLS_drop": {},
+ "plane7_sha": "6f9d792d68e634c9c48a4bc64dbd31316f45a1d3fef5342e4cbe4b6011034c1c",
+ "families": 97,
+ "prep_s_total": 0.256,
+ "prep_s_max": 0.005,
+ "r7_rows": 1852
+}

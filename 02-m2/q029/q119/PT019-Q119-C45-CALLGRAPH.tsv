@@ -1,0 +1,84 @@
+# PT019-Q119 C45 call graph (zip 39e22f4e..., t7 da69f104...). static = AST closure (static119.py); dynamic = sys.setprofile call counts (q119prof.py). nested defs as outer.inner; genexpr/lambda code objects are not listed
+function	line	kind	static_from_read	static_load	nat_chain45	nat_chain46	nat_edge	nat_stress	force	dir	class	static_callees	guard
+pairs.<module>	1	module	0	1	1	1	1	1	1	1	REACHED(load only)		
+pairs.det	8	FunctionDef	1	0	0	0	0	0	0	0	GUARDED-UNREACHABLE		only via selector7.small_runner_time L66-67 (count==6 needs |reduced|=5); L92 asserts |reduced|<=r+1<=4 since to_rank3 calls safe_center only for r<=3 (q41_layers L27/L30): guarded-unreachable
+pairs.fourth	44	FunctionDef	0	0	0	0	0	0	0	0	UNREACHABLE (static)	pairs.det;q4.dot;rank3.lll;rank3.relation_basis	
+pairs.good	43	FunctionDef	0	0	0	0	0	0	0	0	UNREACHABLE (static)	pairs.prim	
+pairs.int_kernel	18	FunctionDef	0	0	0	0	0	0	0	0	UNREACHABLE (static)	pairs.int_kernel.colop;pairs.int_kernel.swap	
+pairs.int_kernel.colop	21	FunctionDef	0	0	0	0	0	0	0	0	UNREACHABLE (static)		
+pairs.int_kernel.swap	24	FunctionDef	0	0	0	0	0	0	0	0	UNREACHABLE (static)		
+pairs.prim	39	FunctionDef	0	0	0	0	0	0	0	0	UNREACHABLE (static)		
+q4.<module>	1	module	0	1	1	1	1	1	1	1	REACHED(load only)		
+q4.complete_basis	8	FunctionDef	1	0	0	0	0	0	500	58	REACHED(read)		
+q4.dist	7	FunctionDef	0	0	0	0	0	0	0	0	UNREACHABLE (static)		
+q4.dot	6	FunctionDef	1	0	0	0	0	0	720164	58362	REACHED(read)		
+q4.gso	32	FunctionDef	1	0	0	0	0	0	32563	2500	REACHED(read)	q4.dot	
+q4.lll_pairs	40	FunctionDef	1	0	0	0	0	0	500	170	REACHED(read)	q4.dot;q4.gso	
+q4.proj	30	FunctionDef	1	0	0	0	0	0	3000	836	REACHED(read)	q4.dot	
+q4.read	56	FunctionDef	0	0	0	0	0	0	0	0	UNREACHABLE (static)	q4.complete_basis;q4.dist;q4.dot;q4.gso;q4.lll_pairs;q4.proj;q4.window	
+q4.window	52	FunctionDef	0	0	0	0	0	0	0	0	UNREACHABLE (static)		
+q41_layers.<module>	1	module	0	1	1	1	1	1	1	1	REACHED(load only)		
+q41_layers.box_range	20	FunctionDef	1	0	0	0	0	0	0	28	REACHED(read)		
+q41_layers.centre_layer	88	FunctionDef	1	0	0	0	0	0	0	7	REACHED(read)	q4.dot;q41_layers.frac	
+q41_layers.closed	19	FunctionDef	1	0	0	0	0	0	0	0	GUARDED-UNREACHABLE	q41_layers.frac	only in q41_layers.layered when mode != 'strict'; t7.read L95/L98 call layered with the default mode='strict': guarded-unreachable
+q41_layers.frac	17	FunctionDef	1	0	0	0	0	0	3000	621	REACHED(read)		
+q41_layers.ints_closed	23	FunctionDef	1	0	0	0	0	0	0	0	GUARDED-UNREACHABLE		only in q41_layers.layered when mode != 'strict'; t7.read L95/L98 call layered with the default mode='strict': guarded-unreachable
+q41_layers.ints_open	22	FunctionDef	1	0	0	0	0	0	0	36	REACHED(read)		
+q41_layers.layered	39	FunctionDef	1	0	0	0	0	0	0	7	REACHED(read)	q4.dot;q41_layers.box_range;q41_layers.centre_layer;q41_layers.closed;q41_layers.ints_closed;q41_layers.ints_open;q41_layers.strict;rank3.solve	
+q41_layers.pairsum	91	FunctionDef	0	0	0	0	0	0	0	0	UNREACHABLE (static)		
+q41_layers.strict	18	FunctionDef	1	0	0	0	0	0	500	177	REACHED(read)	q41_layers.frac	
+q41_layers.to_rank3	24	FunctionDef	1	0	0	0	0	0	500	58	REACHED(read)	q4.complete_basis;q4.dot;q4.gso;q4.lll_pairs;q4.proj;q41_layers.strict;selector.extend_relations;selector.nearby_lattice_preimage;selector7.safe_center	
+rank3.<module>	1	module	0	1	1	1	1	1	1	1	REACHED(load only)		
+rank3.cross	75	FunctionDef	0	0	0	0	0	0	0	0	UNREACHABLE (static)		
+rank3.gso	21	FunctionDef	1	0	0	0	0	0	0	112	REACHED(read)	q4.dot	
+rank3.layers	89	FunctionDef	0	0	0	0	0	0	0	0	UNREACHABLE (static)	rank3.section;rank3.znorm	
+rank3.lll	29	FunctionDef	0	0	0	0	0	0	0	0	UNREACHABLE (static)	q4.dot;rank3.gso	
+rank3.readout	100	FunctionDef	0	0	0	0	0	0	0	0	UNREACHABLE (static)	q4.complete_basis;q4.dist;q4.dot;rank3.relation_basis;rank3.solve;rank3.vertices	
+rank3.relation_basis	10	FunctionDef	0	0	0	0	0	0	0	0	UNREACHABLE (static)		
+rank3.section	71	FunctionDef	0	0	0	0	0	0	0	0	UNREACHABLE (static)	q4.dot;rank3.vertices	
+rank3.setup	83	FunctionDef	0	0	0	0	0	0	0	0	UNREACHABLE (static)	q4.dot;rank3.lll;rank3.relation_basis	
+rank3.solve	39	FunctionDef	1	0	0	0	0	0	500	1001	REACHED(read)		
+rank3.vertices	54	FunctionDef	0	0	0	0	0	0	0	0	UNREACHABLE (static)	rank3.solve	
+rank3.znorm	76	FunctionDef	0	0	0	0	0	0	0	0	UNREACHABLE (static)	q4.dot;rank3.cross	
+selector.<module>	1	module	0	1	1	1	1	1	1	1	REACHED(load only)	selector.small_table	
+selector.Selection	21	ClassDef	1	0	1	1	1	1	1	1	REACHED(load only)		
+selector.combination	27	FunctionDef	1	0	0	0	0	0	500	170	REACHED(read)		
+selector.extend_relations	122	FunctionDef	1	0	0	0	0	0	0	112	REACHED(read)	q4.dot;rank3.gso;rank3.solve	
+selector.nearby_lattice_preimage	99	FunctionDef	1	0	0	0	0	0	500	170	REACHED(read)	q4.dot;rank3.solve;selector.combination;selector.nearby_lattice_preimage.error_squared	
+selector.nearby_lattice_preimage.error_squared	115	FunctionDef	1	0	0	0	0	0	2000	680	REACHED(read)	q4.dot	
+selector.safe	31	FunctionDef	1	1	16	16	16	16	16	16	REACHED(load only)		
+selector.safe_center	56	FunctionDef	1	0	0	0	0	0	0	0	GUARDED-UNREACHABLE	q4.dot;rank3.solve;selector.combination;sub.feasible_point;sub.normals	only via selector7.small_runner_time L66-67 (count==6 needs |reduced|=5); L92 asserts |reduced|<=r+1<=4 since to_rank3 calls safe_center only for r<=3 (q41_layers L27/L30): guarded-unreachable
+selector.select	167	FunctionDef	1	0	0	0	0	0	0	0	GUARDED-UNREACHABLE	q4.dot;selector.Selection;selector.safe;selector.select_large	only via selector7.small_runner_time L66-67 (count==6 needs |reduced|=5); L92 asserts |reduced|<=r+1<=4 since to_rank3 calls safe_center only for r<=3 (q41_layers L27/L30): guarded-unreachable
+selector.select_large	138	FunctionDef	1	0	0	0	0	0	0	0	GUARDED-UNREACHABLE	q4.complete_basis;q4.dot;q4.gso;q4.lll_pairs;q4.proj;selector.Selection;selector.extend_relations;selector.nearby_lattice_preimage;selector.safe;selector.safe_center	only via selector7.small_runner_time L66-67 (count==6 needs |reduced|=5); L92 asserts |reduced|<=r+1<=4 since to_rank3 calls safe_center only for r<=3 (q41_layers L27/L30): guarded-unreachable
+selector.small_table	38	FunctionDef	0	1	1	1	1	1	1	1	REACHED(load only)	selector.safe	
+selector7.<module>	1	module	0	1	1	1	1	1	1	1	REACHED(load only)	selector7.determinant_bounds	
+selector7.Selection	39	ClassDef	0	0	1	1	1	1	1	1	REACHED(load only)		
+selector7.determinant_bounds	23	FunctionDef	0	1	1	1	1	1	1	1	REACHED(load only)	selector7.next_bound	
+selector7.next_bound	19	FunctionDef	0	1	7	7	7	7	7	7	REACHED(load only)		
+selector7.primitive_direction	45	FunctionDef	1	0	0	0	0	0	0	54	REACHED(read)	rank3.solve	
+selector7.safe_center	77	FunctionDef	1	0	0	0	0	0	500	170	REACHED(read)	q4.dot;selector7.primitive_direction;selector7.small_runner_time	
+selector7.select	99	FunctionDef	0	0	0	0	0	0	0	0	UNREACHABLE (static)	q4.complete_basis;q4.dot;q4.gso;q4.lll_pairs;q4.proj;rank3.gso;selector.extend_relations;selector.nearby_lattice_preimage;selector7.Selection;selector7.safe_center	
+selector7.small_runner_time	63	FunctionDef	1	0	0	0	0	0	0	54	REACHED(read)	selector.select	
+sub.<module>	1	module	0	1	1	1	1	1	1	1	REACHED(load only)		
+sub.check	92	FunctionDef	0	0	0	0	0	0	0	0	UNREACHABLE (static)	q4.dist;q4.dot;q4.gso;q4.proj;q4.window;sub.gram;sub.integer_lift;sub.minors_gcd;sub.q4inv;sub.sub_lattice	
+sub.col_hnf	54	FunctionDef	0	0	0	0	0	0	0	0	UNREACHABLE (static)	sub.col_hnf.colop;sub.col_hnf.swap	
+sub.col_hnf.colop	57	FunctionDef	0	0	0	0	0	0	0	0	UNREACHABLE (static)		
+sub.col_hnf.swap	60	FunctionDef	0	0	0	0	0	0	0	0	UNREACHABLE (static)		
+sub.det	7	FunctionDef	1	0	0	0	0	0	0	0	GUARDED-UNREACHABLE	pairs.det	only via selector7.small_runner_time L66-67 (count==6 needs |reduced|=5); L92 asserts |reduced|<=r+1<=4 since to_rank3 calls safe_center only for r<=3 (q41_layers L27/L30): guarded-unreachable
+sub.feasible_point	29	FunctionDef	1	0	0	0	0	0	0	0	GUARDED-UNREACHABLE	sub.solve	only via selector7.small_runner_time L66-67 (count==6 needs |reduced|=5); L92 asserts |reduced|<=r+1<=4 since to_rank3 calls safe_center only for r<=3 (q41_layers L27/L30): guarded-unreachable
+sub.gram	13	FunctionDef	0	0	0	0	0	0	0	0	UNREACHABLE (static)	q4.dot;sub.det	
+sub.integer_lift	71	FunctionDef	0	0	0	0	0	0	0	0	UNREACHABLE (static)	sub.col_hnf	
+sub.minors_gcd	8	FunctionDef	0	0	0	0	0	0	0	0	UNREACHABLE (static)	sub.det	
+sub.mother_layers	43	FunctionDef	0	0	0	0	0	0	0	0	UNREACHABLE (static)	q4.dot;sub.feasible_point;sub.znorm	
+sub.normals	14	FunctionDef	1	0	0	0	0	0	0	0	GUARDED-UNREACHABLE	sub.det	only via selector7.small_runner_time L66-67 (count==6 needs |reduced|=5); L92 asserts |reduced|<=r+1<=4 since to_rank3 calls safe_center only for r<=3 (q41_layers L27/L30): guarded-unreachable
+sub.q4inv	121	FunctionDef	0	0	0	0	0	0	0	0	UNREACHABLE (static)		
+sub.solve	28	FunctionDef	1	0	0	0	0	0	0	0	GUARDED-UNREACHABLE	rank3.solve	only via selector7.small_runner_time L66-67 (count==6 needs |reduced|=5); L92 asserts |reduced|<=r+1<=4 since to_rank3 calls safe_center only for r<=3 (q41_layers L27/L30): guarded-unreachable
+sub.sub_lattice	80	FunctionDef	0	0	0	0	0	0	0	0	UNREACHABLE (static)	pairs.int_kernel;q4.complete_basis;q4.lll_pairs;q4.proj;sub.solve	
+sub.znorm	23	FunctionDef	0	0	0	0	0	0	0	0	UNREACHABLE (static)	q4.dot;sub.normals	
+t7.<module>	1	module	0	1	1	1	1	1	1	1	REACHED(load only)		
+t7.Result	15	ClassDef	1	0	1	1	1	1	1	1	REACHED(load only)		
+t7.certified_anchors	37	FunctionDef	1	0	0	0	0	0	500	165	REACHED(read)		
+t7.exact_result	66	FunctionDef	1	0	0	0	0	0	500	166	REACHED(read)	t7.Result	
+t7.grid_time	27	FunctionDef	1	0	0	0	0	0	0	107	REACHED(read)	t7.phase_mask	
+t7.phase_mask	22	FunctionDef	1	0	0	0	0	0	0	462	REACHED(read)		
+t7.read	73	FunctionDef	1	0	0	0	0	0	500	166	REACHED(read)	q41_layers.centre_layer;q41_layers.layered;q41_layers.to_rank3;t7.certified_anchors;t7.exact_result;t7.grid_time	

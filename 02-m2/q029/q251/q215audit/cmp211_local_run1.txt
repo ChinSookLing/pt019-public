@@ -1,0 +1,41 @@
+== A: RUN132.sh / RUN132b.sh (dir4, dir5) through swap211.py vs frozen q132/logs
+replay45  .out same | .log same | .tsv same | .stats same | .fam.tsv same | .r7.tsv same
+          v5 result {"res": {"replayed": 24, "identical_lines": 24}, "status": {"ok": 24}, "eq": 6}
+          construct=22 construct_frozen_fail=0 construct_frozen_differs=0 umn_r7=48 umn_r7_float_misorder=0
+replay46  .out same | .log same | .tsv same | .stats same | .fam.tsv same | .r7.tsv same
+          v5 result {"res": {"replayed": 24, "identical_lines": 8}, "status": {"ok": 24}, "eq": 8}
+          construct=21 construct_frozen_fail=0 construct_frozen_differs=0 umn_r7=48 umn_r7_float_misorder=0
+edge      .out same | .log same | .tsv same | .stats same | .fam.tsv same | .r7.tsv same
+          v5 result {"res": {"identical_to_q126": true}, "status": {}, "eq": 0}
+          construct=3173 construct_frozen_fail=0 construct_frozen_differs=0 umn_r7=0 umn_r7_float_misorder=0
+w6        .out same | .log same | .tsv same | .stats same | .fam.tsv same | .r7.tsv same
+          v5 result {"res": {"identical_to_q126": true}, "status": {}, "eq": 0}
+          construct=0 construct_frozen_fail=0 construct_frozen_differs=0 umn_r7=0 umn_r7_float_misorder=0
+stress    .out same | .log same | .tsv same | .stats same | .fam.tsv same | .r7.tsv same
+          v5 result {"res": {"identical_to_q126": true}, "status": {}, "eq": 0}
+          construct=0 construct_frozen_fail=0 construct_frozen_differs=0 umn_r7=9000 umn_r7_float_misorder=0
+dir4      .log same | .tsv same | .stats same | .fam.tsv same | .r7.tsv same
+          v5 result {"res": {"dim": 4, "seed": 130, "got": 30, "tried": {"gen": 60, "dholds": 30}, "capped": false}, "status": {"ok": 30}, "eq": 12}
+          construct=30 construct_frozen_fail=0 construct_frozen_differs=0 umn_r7=0 umn_r7_float_misorder=0
+dir5      .log same | .tsv same | .stats same | .fam.tsv same | .r7.tsv same
+          v5 result {"res": {"dim": 5, "seed": 130, "got": 30, "tried": {"gen": 45, "dholds": 15}, "capped": false}, "status": {"ok": 30}, "eq": 21}
+          construct=30 construct_frozen_fail=0 construct_frozen_differs=0 umn_r7=0 umn_r7_float_misorder=0
+chain46   .out same | .log same | .tsv same | .stats same | .fam.tsv same | .r7.tsv same
+          v5 result {"res": {"identical_to_ref": false, "lines": 26, "ref_lines": 26, "same_lines": 10}, "status": {}, "eq": 0}
+          construct=21 construct_frozen_fail=0 construct_frozen_differs=0 umn_r7=48 umn_r7_float_misorder=0
+chain45   .out same | .log same | .tsv same | .stats same | .fam.tsv same | .r7.tsv same
+          v5 result {"res": {"identical_to_ref": true, "lines": 26, "ref_lines": 26, "same_lines": 26}, "status": {}, "eq": 0}
+          construct=22 construct_frozen_fail=0 construct_frozen_differs=0 umn_r7=48 umn_r7_float_misorder=0
+== B: Q210 T3b frozen modes/seeds, frozen cl7chain_v4 (old) vs cl7chain_v5-test (v5), stdout
+chain_1                old 2f5565b594470c0e v5 2f5565b594470c0e identical lines 5
+chain_2                old 7b4b5fbe98b640ec v5 7b4b5fbe98b640ec identical lines 5
+chain_3                old 2a4f6686133ff1bf v5 2a4f6686133ff1bf identical lines 5
+edge_1                 old 55743c1a68a0cbd4 v5 55743c1a68a0cbd4 identical lines 1
+edge_2                 old 12eab9f2b07ea3d5 v5 12eab9f2b07ea3d5 identical lines 1
+edge_3                 old e0297fe7ff335024 v5 e0297fe7ff335024 identical lines 1
+stress_1               old 5d3f3d862260f446 v5 5d3f3d862260f446 identical lines 3
+stress_2               old 7b7a1f062ecf3f00 v5 7b7a1f062ecf3f00 identical lines 3
+stress_3               old 2e262cc4e8319667 v5 2e262cc4e8319667 identical lines 3
+w6_1                   old 0e1adf8e4fd93c91 v5 0e1adf8e4fd93c91 identical lines 1
+w6_2                   old 4bb5bb33c2d7aa2f v5 4bb5bb33c2d7aa2f identical lines 1
+== rc: edge rc=0 replay45 rc=0 replay46 rc=0 w6 rc=0 dir4 rc=0 dir5 rc=0 chain45 rc=0 m_old_chain_1 rc=0 m_old_chain_2 rc=0 m_old_chain_3 rc=0 m_old_edge_1 rc=0 m_old_edge_2 rc=0 m_old_edge_3 rc=0 m_old_stress_1 rc=0 m_old_stress_2 rc=0 m_old_stress_3 rc=0 m_old_w6_1 rc=0 m_old_w6_2 rc=0 m_v5_chain_1 rc=0 m_v5_chain_2 rc=0 chain46 rc=0 m_v5_chain_3 rc=0 m_v5_edge_1 rc=0 m_v5_edge_2 rc=0 m_v5_edge_3 rc=0 m_v5_stress_1 rc=0 m_v5_stress_2 rc=0 m_v5_stress_3 rc=0 m_v5_w6_1 rc=0 m_v5_w6_2 rc=0 stress rc=0 DONE

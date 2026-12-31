@@ -1,0 +1,78 @@
+PT019-Q114 K11 rerun summary (TEST only; nothing here is PROOF)
+run114 rc=0
+3.14.4 (main, Aug 20 2026, 10:41:58) [GCC 15.2.0] | executable /usr/bin/python3 | recursionlimit 1000 | flags.isolated 1 | platform Linux-7.0.0-42-generic-x86_64-with-glibc2.43 | machine x86_64 | impl CPython | cpu_count 16
+PY=python3 -> /usr/bin/python3
+Linux k11 7.0.0-42-generic #42-Ubuntu SMP PREEMPT_DYNAMIC Thu Oct 15 08:06:44 UTC 2026 x86_64 GNU/Linux
+model name	: AMD Ryzen 9 8945HS w/ Radeon 780M Graphics
+MemTotal: 29062740 kB MemAvailable: 27797912 kB 
+--- master.log
+2026-12-09 15:05:40 +08 START Python 3.14.4
+2026-12-09 15:05:40 +08 P3 start
+2026-12-09 15:05:40 +08 P2 start
+2026-12-09 15:05:40 +08 P1 start
+2026-12-09 15:05:40 +08 P4 start
+2026-12-09 15:06:19 +08 P2 done
+2026-12-09 15:06:30 +08 P1 done
+2026-12-09 15:08:13 +08 P4 done
+2026-12-09 15:10:30 +08 P3 done
+2026-12-09 15:10:30 +08 ALLDONE
+--- rc
+edge rc=0 wall=2s
+zr7 rc=0 wall=4s
+e0 rc=0 wall=6s
+zr8 rc=0 wall=23s
+chain6s rc=0 wall=39s
+chain6 rc=0 wall=39s
+chain6b rc=0 wall=50s
+DONE
+v1 pl rc=0 wall=2s
+v2 pl rc=0 wall=3s
+v2 pllong rc=0 wall=5s
+v1 pllong rc=0 wall=5s
+v2 fib rc=0 wall=35s
+v1 fib rc=0 wall=39s
+DONE
+chain45 rc=0 wall=146s
+edge rc=0 wall=1s
+chain46 rc=0 wall=235s
+stress rc=0 wall=44s
+DONE
+w6 rc=0 wall=5s
+c45force rc=0 wall=6s
+long v2 fib rc=0 wall=63s
+long v1 fib rc=0 wall=69s
+long v2 pad rc=0 wall=80s
+long v2 pl rc=0 wall=5s
+long v1 pad rc=0 wall=80s
+long v1 pl rc=0 wall=4s
+DONE
+--- OUT.sha256 sha fde8ba0beffae66ebff243ba35c59613eee6b993cb4b87975cd1410536ed6d70
+--- c45force
+c45 forced 500 {'chain.ok': 48, 'random.ok': 452, 'route.read at rank 0': 500} wall 6s
+--- stderr tails
+out/chain6b.err: Q109 A49 BIND poly45 v2 a9ce1a4c46adc9ac8a968fee28c8d4385eb313295dcc01eb093284d12a53e44e from /home/k11run/k11/work/k11-pt019-q114-rerun/run/tree/q109/run/ext/a49v2/poly45.py (zip a67b381d087f3cf3ea6f
+out/chain6.err: Q109 A49 BIND poly45 v2 a9ce1a4c46adc9ac8a968fee28c8d4385eb313295dcc01eb093284d12a53e44e from /home/k11run/k11/work/k11-pt019-q114-rerun/run/tree/q109/run/ext/a49v2/poly45.py (zip a67b381d087f3cf3ea6f
+out/chain6s.err: Q109 A49 BIND poly45 v2 a9ce1a4c46adc9ac8a968fee28c8d4385eb313295dcc01eb093284d12a53e44e from /home/k11run/k11/work/k11-pt019-q114-rerun/run/tree/q109/run/ext/a49v2/poly45.py (zip a67b381d087f3cf3ea6f
+out/e0.err: Q109 A49 BIND poly45 v2 a9ce1a4c46adc9ac8a968fee28c8d4385eb313295dcc01eb093284d12a53e44e from /home/k11run/k11/work/k11-pt019-q114-rerun/run/tree/q109/run/ext/a49v2/poly45.py (zip a67b381d087f3cf3ea6f
+out/edge.err: Q109 A49 BIND poly45 v2 a9ce1a4c46adc9ac8a968fee28c8d4385eb313295dcc01eb093284d12a53e44e from /home/k11run/k11/work/k11-pt019-q114-rerun/run/tree/q109/run/ext/a49v2/poly45.py (zip a67b381d087f3cf3ea6f
+out/zr7.err: Q109 A49 BIND poly45 v2 a9ce1a4c46adc9ac8a968fee28c8d4385eb313295dcc01eb093284d12a53e44e from /home/k11run/k11/work/k11-pt019-q114-rerun/run/tree/q109/run/ext/a49v2/poly45.py (zip a67b381d087f3cf3ea6f
+out/zr8.err: Q109 A49 BIND poly45 v2 a9ce1a4c46adc9ac8a968fee28c8d4385eb313295dcc01eb093284d12a53e44e from /home/k11run/k11/work/k11-pt019-q114-rerun/run/tree/q109/run/ext/a49v2/poly45.py (zip a67b381d087f3cf3ea6f
+logs/long_v1_fib.err: 
+logs/long_v1_pl.err: 
+logs/long_v1_pllong.err: 
+logs/long_v2_fib.err: Q109 A49 BIND poly45 v2 a9ce1a4c46adc9ac8a968fee28c8d4385eb313295dcc01eb093284d12a53e44e from /home/k11run/k11/work/k11-pt019-q114-rerun/run/tree/q109/run/ext/a49v2/poly45.py (zip a67b381d087f3cf3ea6f
+logs/long_v2_pl.err: Q109 A49 BIND poly45 v2 a9ce1a4c46adc9ac8a968fee28c8d4385eb313295dcc01eb093284d12a53e44e from /home/k11run/k11/work/k11-pt019-q114-rerun/run/tree/q109/run/ext/a49v2/poly45.py (zip a67b381d087f3cf3ea6f
+logs/long_v2_pllong.err: Q109 A49 BIND poly45 v2 a9ce1a4c46adc9ac8a968fee28c8d4385eb313295dcc01eb093284d12a53e44e from /home/k11run/k11/work/k11-pt019-q114-rerun/run/tree/q109/run/ext/a49v2/poly45.py (zip a67b381d087f3cf3ea6f
+logs/c45force.err: Q111 CL7 BIND a49=v2 poly45 a9ce1a4c46adc9ac8a968fee28c8d4385eb313295dcc01eb093284d12a53e44e (zip a67b381d087f3cf3ea6fbede520390f6fdd0c45fff6e956de06cd4507ab7bff6) | c45 t7 da69f1048267c0ef599d2507e74
+logs/chain45.err: done chain 45 8 wall 146s exc 0
+logs/chain46.err: done chain 46 8 wall 235s exc 0
+logs/edge.err: done edge 3 20 wall 0s exc 0
+logs/long_v1_fib.err: Q111 CL7 BIND a49=v1 poly45 22fa89404ad921f103ef947bcfbf586f674f4f29315d3fa41eb7f74a73f946b0 (zip f2a09e1251c71b2bb25f7f564521f0a5236eb08dd3c2d3a0cc2e2b8c5997a54a) | c45 t7 da69f1048267c0ef599d2507e74
+logs/long_v1_pad.err: Q111 CL7 BIND a49=v1 poly45 22fa89404ad921f103ef947bcfbf586f674f4f29315d3fa41eb7f74a73f946b0 (zip f2a09e1251c71b2bb25f7f564521f0a5236eb08dd3c2d3a0cc2e2b8c5997a54a) | c45 t7 da69f1048267c0ef599d2507e74
+logs/long_v1_pl.err: Q111 CL7 BIND a49=v1 poly45 22fa89404ad921f103ef947bcfbf586f674f4f29315d3fa41eb7f74a73f946b0 (zip f2a09e1251c71b2bb25f7f564521f0a5236eb08dd3c2d3a0cc2e2b8c5997a54a) | c45 t7 da69f1048267c0ef599d2507e74
+logs/long_v2_fib.err: Q111 CL7 BIND a49=v2 poly45 a9ce1a4c46adc9ac8a968fee28c8d4385eb313295dcc01eb093284d12a53e44e (zip a67b381d087f3cf3ea6fbede520390f6fdd0c45fff6e956de06cd4507ab7bff6) | c45 t7 da69f1048267c0ef599d2507e74
+logs/long_v2_pad.err: Q111 CL7 BIND a49=v2 poly45 a9ce1a4c46adc9ac8a968fee28c8d4385eb313295dcc01eb093284d12a53e44e (zip a67b381d087f3cf3ea6fbede520390f6fdd0c45fff6e956de06cd4507ab7bff6) | c45 t7 da69f1048267c0ef599d2507e74
+logs/long_v2_pl.err: Q111 CL7 BIND a49=v2 poly45 a9ce1a4c46adc9ac8a968fee28c8d4385eb313295dcc01eb093284d12a53e44e (zip a67b381d087f3cf3ea6fbede520390f6fdd0c45fff6e956de06cd4507ab7bff6) | c45 t7 da69f1048267c0ef599d2507e74
+logs/stress.err: done stress 2 3000 wall 44s exc 0
+logs/w6.err: done w6 1 2000 wall 5s exc 0
+label TEST; nothing here is PROOF

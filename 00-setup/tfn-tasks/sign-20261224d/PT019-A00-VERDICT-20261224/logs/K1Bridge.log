@@ -1,0 +1,8 @@
+'PT019Spec.K1.strictToAccept' depends on axioms: [propext]
+'PT019Spec.K1.shiftRow' depends on axioms: [propext, Quot.sound]
+'PT019Spec.K1.signed' depends on axioms: [propext, Quot.sound]
+'PT019Spec.K1.shiftAll' depends on axioms: [propext, Quot.sound]
+'PT019Spec.K1.missing' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PT019Spec.K1.strict_of_base' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PT019Spec.K1.feasible_of_base' depends on axioms: [propext, Classical.choice, Quot.sound]
+DONE

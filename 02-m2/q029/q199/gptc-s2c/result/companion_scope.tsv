@@ -1,0 +1,4 @@
+ordinal	file_line	original_status	note
+139	d4cl7.py:46	GAP_SCOPE_OR_MODEL	old INV abstract model retained; C implementation OPEN; not an A96 site
+144	d4cl7.py:48	GAP_UNOBSERVED	strict LR2 branch plus primitive x: s=0 implies |p|=1, L>=1, threshold impossible. Four direct equality-helper probes outside chain. No status change.
+410	threefcl7.py:37	GAP_SCOPE_OR_MODEL	Q201 separate dim5 beta105 pending costing; do not allocate in R12 coordinate budget

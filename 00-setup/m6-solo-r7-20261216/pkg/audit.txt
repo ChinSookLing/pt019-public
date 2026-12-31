@@ -1,0 +1,4 @@
+p=3,5 exhaustive binary patterns [((3, 'cycle'), 20), ((3, 'shift'), 840), ((5, 'shift'), 511)] 1371
+old pool, dense relation available x 2N-1 path 39 [((False, 'base'), 13), ((False, 'excess'), 1), ((False, 'outside'), 3), ((False, 'shift'), 1), ((True, 'base'), 12), ((True, 'excess'), 1), ((True, 'outside'), 6), ((True, 'shift'), 2)]
+odd composite moduli, fixed seed [('cycle', 38), ('shift', 2132)]
+weighted obstruction [(Fraction(1, 12), Fraction(1, 6)), (Fraction(7, 30), Fraction(5, 18)), (Fraction(13, 18), Fraction(23, 30)), (Fraction(5, 6), Fraction(11, 12))] bound 5/18

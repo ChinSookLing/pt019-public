@@ -1,0 +1,10 @@
+id	location	issue	needed	status
+G1	v10 L108-109 first pin then L103 chain6.py	full tree absent from Q184; prior packets supply partial functions only	frozen q052 chain6.py + full pinned loader tree + original v9/v10 output files	OPEN full-chain replay; local AST replay only
+G2	L346; L582; counters/containers/logs	environment lookup, string comparison, hash, allocation, actual formatting/float/I/O	implementation model, accumulated counters/record sizes and input width caps	OPEN runtime; D1 not zero-cost
+G3	L456-457, L533; Q173 G6	retained diagnostic LLL34/ZR/validation; inherited analogous cost not full binding	G6 consecutive widths and per-call primitive coverage; no Dred deletion here	OPEN conditional reservation
+G4	L302-306	v9 exact rational angle order is not v8 atan2; no v10-specific reprice in Q173	sort comparisons and exact key raw/temp widths under v9 entry; G6	OPEN version delta; preserve old coefficients as accounting baseline only
+G5	L274, FPIN umn.py L105	rank2 old frozen umn.construct still pinned; not umn_v2	new signed binding and regression if changed	OPEN FP-ORDER; do not conflate v10 D1 with umn_v2
+G6	RUN178.sh L6-7; OUT.sha256 / OUT-DIFF	runner does not explicitly unset PT019_DIAG_PW; supplied output digest list/diff receipt not actual output bytes or two independent trees	record env unset, two output trees and both manifests for independent byte comparison	Hesper TEST receipt accepted as supplied, not independently replayed
+G7	L587-588; L544-545; zrd4:85-86	raw decimal formatting and float sites still exist; sample-signed separate	execution success domain; runtime limits	OPEN; no all-domain theorem
+G8	dim5 / invalid caller	handle has no explicit dim5 reject branch; mathematically invalid for nonzero u under rank input domain	G2 and valid lift classification preconditions	N/A successful dim5; no claim invalid input rejection in arbitrary calls
+G9	external modules loaded by CL7 / M / Z	diagnostic internals outside supplied v10 source not all independently scanned	full tree and external per-site instrumentation	OPEN external runtime; no same-name call claims outside local binding

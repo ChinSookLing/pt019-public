@@ -1,0 +1,6 @@
+EDGE seed=2 families=20: |x|_1 - 15L -> route counts {(-1, 'table'): 90, (0, 'table'): 54, (1, 'LR2-SQ'): 82, (2, 'LR2-SQ'): 87} (LR2-SQ only above, equality layer to table, all accepted)
+Q089 A49: sub-threshold calls 144 (distinct u 144), A49 branches {'finite': 18, 'middle-babai': 45, 'rank1': 81}, A49 fail/raise 0; CHECK6 pass 313 fail 0
+Q092 F5: F5-INT centre calls 313 (distinct v 4), by site {'certify2': 313}, branches {'U3-2+1': 210, 'm0': 103}, #distinct|v| {4: 313}, strict 0, max d 50; out-of-domain 0, fail/raise 0; CHECK5 pass 313 fail 0
+Q095 F5-adapter: calls 313, dedupe removed rows 313, sign normalised 199, idempotent 313; passed lengths {4: 313}
+
+# cl6 edge 2 20; wall 3s

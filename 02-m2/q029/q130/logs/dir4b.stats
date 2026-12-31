@@ -1,0 +1,50 @@
+{
+ "kind": "dir",
+ "argv": [
+  "dir",
+  "4",
+  "1301",
+  "150",
+  "dir4b",
+  "600"
+ ],
+ "wall_s": 376.1,
+ "result": {
+  "dim": 4,
+  "seed": 1301,
+  "got": 150,
+  "tried": {
+   "gen": 274,
+   "dholds": 122,
+   "dim5": 1,
+   "E7false": 1
+  },
+  "capped": false
+ },
+ "status": {
+  "ok": 150
+ },
+ "closed": 150,
+ "eq": 57,
+ "by_dim_how": {
+  "4/LR2-SQ": 73,
+  "4/table": 77
+ },
+ "reduce12_per_input": {},
+ "calls": {
+  "certify.calls": 150,
+  "certify.eq": 57,
+  "certify.route.LR2-SQ": 73,
+  "certify.route.table": 77,
+  "r7.calls": 77,
+  "r7.closed": 77,
+  "r7.eq": 57,
+  "r7.ok": 77
+ },
+ "exc": {},
+ "dom_checks": {
+  "certify": 150,
+  "dispatch7": 150
+ },
+ "R12CALLS_drop": {}
+}

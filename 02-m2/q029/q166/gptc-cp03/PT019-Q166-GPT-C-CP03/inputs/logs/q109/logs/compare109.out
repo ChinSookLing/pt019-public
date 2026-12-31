@@ -1,0 +1,35 @@
+== (a) chain6_v6 vs chain6_v5 (Q101 logs_full)
+  output files 27, byte-identical 27
+  stderr files 7, identical after removing the bind line 7
+== (b) A49 calls on the CL6 chain (certify2 sub-threshold -> CL.a49_select), v2 run
+  chain6.a49.tsv: 55 {'rank2': 28, 'rank3': 27}
+  chain6b.a49.tsv: 50 {'rank2': 25, 'rank3': 25}
+  chain6s.a49.tsv: 56 {'rank2': 28, 'rank3': 28}
+  edge.a49.tsv: 144 {'finite': 18, 'middle-babai': 45, 'rank1': 81}
+  TOTAL A49 calls 305 {'finite': 18, 'middle-babai': 45, 'rank1': 81, 'rank2': 81, 'rank3': 80}
+  rc edge rc=0 wall=8s
+  rc zr7 rc=0 wall=15s
+  rc e0 rc=0 wall=21s
+  rc zr8 rc=0 wall=119s
+  rc chain6s rc=0 wall=254s
+  rc chain6 rc=0 wall=256s
+  rc chain6b rc=0 wall=283s
+  rc DONE
+== (c) long-input / plane-low (logs/long_*.tsv)
+  fib: inputs 56
+    v1 E1 {'OK': 23, 'RecursionError': 33} branches {'plane-middle': 23} certV 23/23 certU 23/23 | E2 run 46 {'OK': 22, 'A49Fail:RecursionError': 24} E2cert 22/22 viaA49 22/22
+    v2 E1 {'OK': 56} branches {'plane-middle': 56} certV 56/56 certU 56/56 | E2 run 46 {'OK': 46} E2cert 46/46 viaA49 46/46
+    where v1 E1 returns: 23 inputs, v2 identical time 23
+    v1 E1 first RecursionError: fib n=995 (count 33); v2 on those: {'OK': 33}
+    v1 E2 first RecursionError: fib n=994 (count 24); v2 on those: {'OK': 24}
+    max bits of V: 6944
+  pl: inputs 35
+    v1 E1 {'OK': 35} branches {'plane-low': 35} certV 35/35 certU 35/35 | E2 run 35 {'OK': 35} E2cert 35/35 viaA49 35/35
+    v2 E1 {'OK': 35} branches {'plane-low': 35} certV 35/35 certU 35/35 | E2 run 35 {'OK': 35} E2cert 35/35 viaA49 35/35
+    where v1 E1 returns: 35 inputs, v2 identical time 35
+    max bits of V: 8
+  pllong: inputs 70
+    v1 E1 {'OK': 70} branches {'rank1': 70} certV 70/70 certU 70/70 | E2 run 35 {'OK': 35} E2cert 35/35 viaA49 35/35
+    v2 E1 {'OK': 70} branches {'rank1': 70} certV 70/70 certU 70/70 | E2 run 35 {'OK': 35} E2cert 35/35 viaA49 35/35
+    where v1 E1 returns: 70 inputs, v2 identical time 70
+    max bits of V: 1392

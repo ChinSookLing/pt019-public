@@ -1,0 +1,10 @@
+15=3*5 N 11 equality 1
+R14-7-2N^2+1 N 16 equality 1
+R14-7-33*11 N 16 equality 0
+release13 N 16 equality 1
+product15 N 15 equality 1
+shift15-0 N 15 equality 1
+shift15-5 N 15 equality 1
+shift16-5 N 16 equality 1
+shift200-97 N 200 equality 1
+checked 9 with equality 8

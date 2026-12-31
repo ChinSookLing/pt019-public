@@ -1,0 +1,30 @@
+Outer manifest 12 OK
+A03 original 8/8 OK
+Lean (version 4.16.0, aarch64-unknown-linux-gnu, commit 128a1e6b0a82, Release)
+Gap45.lean sha256 b70e127c47fe0132157f0397b30bb8ff3c6d85acb30adeee5e9b04db4e60506c
+Fresh runs x2 rc=0, stderr empty, same stdout and .olean, 22/22 reports
+stdout sha256 21fa302a17c144b1802ac5da35de4b717f982be6ab638ef92cdf3ae95b3c3bc2
+olean sha256 e6070fb45f70a059b4b9eb8cae9805990e7f5ff4f3298d8bdf7f9241cf82f1a8
+'AB45.pc_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AB45.base_mem' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AB45.base_info' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AB45.hole' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AB45.large' depends on axioms: [propext]
+'AB45.uniqueH' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AB45.perm_sum' depends on axioms: [propext, Quot.sound]
+'AB45.perm_of_set' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AB45.balance' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AB45.cost_le' depends on axioms: [propext, Quot.sound]
+'AB45.row_aux' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AB45.row' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AB45.charge_sum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AB45.sum_cons_debit' depends on axioms: [propext, Quot.sound]
+'AB45.column_lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AB45.all_columns' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AB45.forced' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AB45.small_pass' depends on axioms: [propext, Quot.sound]
+'AB45.exists_large' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AB45.even_base' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AB45.B1' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AB45.B5' depends on axioms: [propext, Classical.choice, Quot.sound]
+Independent checks matched sample.txt

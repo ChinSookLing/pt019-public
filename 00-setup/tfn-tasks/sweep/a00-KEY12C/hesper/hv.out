@@ -1,0 +1,18 @@
+a1 {'count': 1837620, 'leftovers': 0, 'leftover_bad': [], 'max_least_den': 27, 'arg': '((15, 45, 60, 75), Fraction(1, 27))'}
+elapsed 5.8 s
+ex {'tables': 595665, 'branch_counts': {'free': 250620, 'near': 104242, 'core2': 91893, 'draw2': 6920, 'align': 121838, 'draw1': 24400, 'core3': 17512, 'repeat': 13296}, 'failures': [], 'nfail': 0}
+elapsed 13.1 s
+rand {'tables': 200000, 'branch_counts': {'align': 75996, 'free': 40973, 'core3': 16527, 'core2': 26713, 'draw2': 12761, 'draw1': 39798, 'near': 19329, 'repeat': 1019}, 'failures': [], 'nfail': 0}
+elapsed 7.9 s
+b {'pairs_tested': 100000, 'count_fires': 58818, 'composite_p_fires': 29837, 'hit_kinds': {'grid': 36772, 'shift': 22046}, 'failures': [], 'nfail': 0}
+elapsed 14.4 s
+danger {'triples': 832656, 'mismatches': 0}
+elapsed 51.0 s
+barrier {'Ns': [2, 3, 5, 6, 8, 9, 11, 14, 15, 18, 20, 21, 23, 26, 29, 30], 'only_1_3N': True, 'detail': {}}
+elapsed 0.5 s
+csample {'samples': 20000, 'count_fires': 20000, 'E0_and_L_eq_N': 20000, 'menu_failures': [], 'nfail': 0}
+elapsed 6.2 s
+twice {3: (27, [], 0), 5: (1000, [], 0), 6: (6187, [], 0)}
+elapsed 0.0 s
+d {'counts_LUE': {13: (0, 4, 0), 15: (0, 4, 0), 17: (0, 4, 1)}, 'menu': {13: None, 15: None, 17: None}, 'passing_den_le_18': [], 'pass_1_21': True, 'pass_1_24': True, 'folds21': [4, 10, 8, 4, 9], 'least': '1/21', 'primitive': True}
+elapsed 0.0 s

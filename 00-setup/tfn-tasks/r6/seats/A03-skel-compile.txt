@@ -1,0 +1,1 @@
+A03: CompleteRunSkel.lean (Kimi, patched: opaque->axiom placeholders, Rat->Int, abs syntax) compiles vs Box.lean, 15 sorry; closeIf_hc proved from abstract_search_complete + run_implements_abstract (no sorry in its body).

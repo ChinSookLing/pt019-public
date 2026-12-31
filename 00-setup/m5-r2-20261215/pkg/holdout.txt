@@ -1,0 +1,6 @@
+5 100 {'bound': 8, 'choice': 38, 'half': 14, 'odd': 3, 'overlap': 37}
+7 100 {'choice': 77, 'half': 1, 'middle': 1, 'odd': 3, 'overlap': 18}
+8 100 {'choice': 86, 'half': 1, 'overlap': 13}
+12 100 {'choice': 97, 'overlap': 3}
+16 100 {'choice': 96, 'half': 2, 'overlap': 2}
+24 100 {'choice': 91, 'overlap': 9}

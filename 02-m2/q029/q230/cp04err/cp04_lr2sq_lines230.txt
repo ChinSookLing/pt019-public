@@ -1,0 +1,22 @@
+d4cl7.py cl7chain_v4 91d2f18acf1fb00a  vs  cl7chain_v6-lr7 943f1f9743b009bf : lines 34-49
+L34	v4==v6:1	def witness_scan_reference(u):           # Q126: the old pair loop, comparison runs only (never called by the chain); no C45 line
+L35	v4==v6:1	    for i in range(6):
+L36	v4==v6:1	        for j in range(i + 1, 6):
+L37	v4==v6:1	            D = u[i] + u[j]
+L38	v4==v6:1	            for a in range(1, D):
+L39	v4==v6:1	                if ok(u, a, D): return a, D
+L40	v4==v6:1	    return None
+L41	v4==v6:1	def sgn(x): return (x > 0) - (x < 0)
+L42	v4==v6:1	def lr2sq(theta, rho, s, p):
+L43	v4==v6:1	    L1 = abs(s) + abs(p); f0 = p * theta[0] - s * theta[1]; k = ceil(f0 - rho * L1); assert k <= f0 + rho * L1
+L44	v4==v6:1	    tau = (k - f0) / L1; th = (theta[0] + tau * sgn(p), theta[1] - tau * sgn(s))
+L45	v4==v6:1	    if s != 0:
+L46	v4==v6:1	        S = abs(s); m = 0 if S == 1 else ((-k) * pow(p % S, -1, S)) % S; t = (th[0] + m) / s
+L47	v4==v6:1	    else:
+L48	v4==v6:1	        t = th[1] / p
+L49	v4==v6:1	    return t - floor(t)
+def at L34: def witness_scan_reference
+def at L41: def sgn
+def at L42: def lr2sq
+lr2sq body L42-49 sha256 c98e4a7b8ca9fe9c15c977e3f59853d9c6173c0ec1678851921fea4bd76af950 ; sgn L41 (callee of lr2sq L44) sha256 c5dbcb167235fbae9a10d74b9c999eb43e81ec7845f5c2c1a921e7eeb4ffe994
+other CP04 occurrence (not a table row): recalc.py:363 string literal 'm2_first:176-194 / d4cl7:34-41; abstract inv' (generator; frozen, not edited)

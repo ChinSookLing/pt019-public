@@ -1,0 +1,39 @@
+{
+ "kind": "replay",
+ "argv": [
+  "replay",
+  "replay45_12",
+  "12"
+ ],
+ "wall_s": 147.3,
+ "result": {
+  "replayed": 1,
+  "identical_lines": 1
+ },
+ "status": {
+  "ok": 1
+ },
+ "closed": 1,
+ "eq": 1,
+ "by_dim_how": {
+  "2/table": 1
+ },
+ "reduce12_per_input": {},
+ "calls": {
+  "certify.calls": 1,
+  "certify.eq": 1,
+  "certify.route.table": 1,
+  "chain_zr.calls": 1,
+  "r7.calls": 1,
+  "r7.closed": 1,
+  "r7.eq": 1,
+  "r7.ok": 1
+ },
+ "exc": {},
+ "dom_checks": {
+  "certify": 1,
+  "chain_zr": 1,
+  "dispatch7": 1
+ },
+ "R12CALLS_drop": {}
+}

@@ -1,0 +1,1 @@
+RB5 seed=200: 300 primitive x in Z^5 (k up to 64 bits): IE entries <= M1(alpha) all (max bitlen ratio 0.356); d_i <= X^i, d_4 = |x|^2 all; sw <= log_{4/3} Phi0 all (max ratio 0.167); gso calls <= 8 sw + 15 all (max ratio 0.774); LLL |b|^2 <= Z^2 all (max log ratio 0.247); gso Fraction widths <= Q133 3.3 bound all (max ratio 0.343)

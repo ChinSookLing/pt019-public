@@ -1,0 +1,25 @@
+== 1  closed form check: |D_p(e(y))|^2 = 4 B^p T_p(L sin(pi y)/sqrt B)^2  (float, TEST)
+  p=1 L=4 B=10 max rel err 5.2e-16
+  p=3 L=5 B=10 max rel err 2.5e-14
+  p=4 L=7 B=10 max rel err 8.1e-14
+== 2  inputs: exact delta(V), theta_N = arcsin(sqrt(10)/N)/pi, H_0 sign (exact integer) and whether H > 0 somewhere on a 20011-point grid via the product form (p = 1..6, L = N, B = 10; TEST)
+  V=(1, 2, 3) N=4 core=True delta=1/4 (at x=1/4, 1.00000*N) theta_N*N=1.16086 | p1:H0=nonpos,H>0:no p2:H0=nonpos,H>0:no p3:H0=nonpos,H>0:no p4:H0=nonpos,H>0:no p5:H0=nonpos,H>0:no p6:H0=nonpos,H>0:no
+  V=(1, 2, 4) N=4 core=False delta=1/3 (at x=2/3, 1.33333*N) theta_N*N=1.16086 | p1:H0=nonpos,H>0:no p2:H0=nonpos,H>0:no p3:H0=nonpos,H>0:yes p4:H0=nonpos,H>0:yes p5:H0=nonpos,H>0:yes p6:H0=nonpos,H>0:yes
+  V=(1, 3, 5) N=4 core=True delta=1/2 (at x=1/2, 2.00000*N) theta_N*N=1.16086 | p1:H0=nonpos,H>0:no p2:H0=nonpos,H>0:yes p3:H0=pos,H>0:yes p4:H0=pos,H>0:yes p5:H0=pos,H>0:yes p6:H0=pos,H>0:yes
+  V=(2, 3, 5) N=4 core=True delta=2/7 (at x=6/7, 1.14286*N) theta_N*N=1.16086 | p1:H0=nonpos,H>0:no p2:H0=nonpos,H>0:no p3:H0=nonpos,H>0:no p4:H0=nonpos,H>0:no p5:H0=nonpos,H>0:no p6:H0=nonpos,H>0:no
+  V=(1, 2, 3, 4) N=5 core=True delta=1/5 (at x=1/5, 1.00000*N) theta_N*N=1.08976 | p1:H0=nonpos,H>0:no p2:H0=nonpos,H>0:no p3:H0=nonpos,H>0:no p4:H0=nonpos,H>0:no p5:H0=nonpos,H>0:no p6:H0=nonpos,H>0:no
+  V=(1, 3, 4, 7) N=5 core=True delta=1/5 (at x=1/5, 1.00000*N) theta_N*N=1.08976 | p1:H0=nonpos,H>0:no p2:H0=nonpos,H>0:no p3:H0=nonpos,H>0:no p4:H0=nonpos,H>0:no p5:H0=nonpos,H>0:no p6:H0=nonpos,H>0:no
+  V=(1, 2, 3, 5) N=5 core=True delta=1/4 (at x=1/4, 1.25000*N) theta_N*N=1.08976 | p1:H0=nonpos,H>0:no p2:H0=nonpos,H>0:no p3:H0=nonpos,H>0:yes p4:H0=nonpos,H>0:yes p5:H0=nonpos,H>0:yes p6:H0=nonpos,H>0:yes
+  V=(1, 3, 5, 7) N=5 core=True delta=1/2 (at x=1/2, 2.50000*N) theta_N*N=1.08976 | p1:H0=nonpos,H>0:no p2:H0=pos,H>0:yes p3:H0=pos,H>0:yes p4:H0=pos,H>0:yes p5:H0=pos,H>0:yes p6:H0=pos,H>0:yes
+  V=(2, 3, 4, 5) N=5 core=True delta=2/7 (at x=6/7, 1.42857*N) theta_N*N=1.08976 | p1:H0=nonpos,H>0:no p2:H0=nonpos,H>0:yes p3:H0=pos,H>0:yes p4:H0=pos,H>0:yes p5:H0=pos,H>0:yes p6:H0=pos,H>0:yes
+  V=(1, 2, 3, 4, 5) N=6 core=True delta=1/6 (at x=1/6, 1.00000*N) theta_N*N=1.06020 | p1:H0=nonpos,H>0:no p2:H0=nonpos,H>0:no p3:H0=nonpos,H>0:no p4:H0=nonpos,H>0:no p5:H0=nonpos,H>0:no p6:H0=nonpos,H>0:no
+== 3  tight inputs (delta(V) = 1/N exactly) inside the Kimi core, distinct speeds
+  N=4 speeds<=30 core inputs=1150 tight=1 : [(1, 2, 3)]
+  N=5 speeds<=24 core inputs=6658 tight=2 : [(1, 2, 3, 4), (1, 3, 4, 7)]
+  N=6 speeds<=18 core inputs=7140 tight=2 : [(1, 2, 3, 4, 5), (1, 3, 4, 5, 9)]
+  N=7 speeds<=14 core inputs=2849 tight=1 : [(1, 2, 3, 4, 5, 6)]
+== 4  blind band: core inputs with 1/N < delta(V) <= theta_N (strictly solvable, yet H <= 0 for every p) ; theta test exact: sin(pi*delta)^2 <= 10/N^2 checked by interval-free comparison of floats with margin report
+  N=4 speeds<=30 core inputs=1150 blind-band=3 (theta_N*N=1.16086): [((1, 3, 4), '2/7', 1.14286), ((1, 5, 6), '2/7', 1.14286), ((2, 3, 5), '2/7', 1.14286)]
+  N=5 speeds<=24 core inputs=6658 blind-band=0 (theta_N*N=1.08976): []
+  N=6 speeds<=18 core inputs=7140 blind-band=0 (theta_N*N=1.06020): []
+  N=7 speeds<=14 core inputs=2849 blind-band=0 (theta_N*N=1.04441): []

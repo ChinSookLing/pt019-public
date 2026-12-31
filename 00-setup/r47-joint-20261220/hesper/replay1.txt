@@ -1,0 +1,29 @@
+./DIRECTED.md: OK
+./FULL-RANK.md: OK
+./NEON.md: OK
+./README.md: OK
+./REVIEW.md: OK
+./certificates.jsonl: OK
+./check47.out: OK
+./check47.py: OK
+./directed.py: OK
+./ref/PT019-M6-A00-SOLO-R10.md: OK
+./ref/PT019-M6-A00-SOLO-R19.md: OK
+./ref/PT019-M6-A00-SOLO-R28.md: OK
+./ref/PT019-R47-A00-LARGE-RULING.zip: OK
+./ref/RANK.md: OK
+./replay.sh: OK
+LARGE ruling + directed conditional lift TEST OK (no Lean build)
+m=1 specified stationary counterexample (1, 2, 3, 12) moving t 4/15
+full rank safe example (1, 2, 3, 5, 11, 13, 17) t=1/7, rank 6
+q 3 height profile [5, 30]
+q 4 height profile [4, 12, 57]
+q 5 height profile [4, 8, 22, 95]
+q 6 height profile [4, 7, 14, 36, 146]
+q 7 height profile [4, 7, 12, 23, 55, 210]
+q 8 height profile [5, 7, 11, 19, 34, 79, 288]
+q 9 height profile [5, 7, 11, 17, 27, 47, 108, 382]
+q=7 projected box bound 9913171968 base 30840979456
+independent two-direction families, lift checks 60
+ceil 42 floor 18
+Joint TEST OK. No Lean build.

@@ -1,0 +1,4 @@
+config cl7chain_v6-lr7 | python 3.12.16 | flags isolated=1 optimize=0 asserts=True | d4cl7 943f1f9743b009bf | lr7bind6 cbc9312b40e7f5f0 | lr7ip 752caa21e9bc224b | plane7 6f9d792d68e634c9
+== D xs0disp Q=2^55
+dispatch7(XS[0] u): dim 4 exit LR2-SQ cert sha 3cb334b946ffb3d4 closed True | C_ok 2 {dispatch7.py:55 1, threefcl7.py:57 1} | family_prep calls 0 _CACHE 0 | LR7 calls 0
+  [xs0disp-tail 55] LR7 exit: A sha 0acd487677afb142 x=sha:9dfe40a8d9031293 L=14 |x|_1=108086391056891910 21L=294 | cert a/D=360287970189639696/756604737398243363 (sha ff14a6e79adfbf09) closed True bitlen(D)=60 max bitlen(u)=57 | v6 family_prep calls 0, _CACHE 0 | lr7ip status OK m=0 tried=[0] nodes(d1..6)=[1, 1, 1, 0, 0, 0] maxbr=[1, 1, 0, 0, 0, 0] babai=1 hull=0 swaps=0 width=14 || old r7_read: ok a/D=46322739024382259/756604737398243657 closed True table polygons 22 family_prep calls 1 inner C_ok {'plane7.py:150': 1} | feasibility equal True | same (a,D) False

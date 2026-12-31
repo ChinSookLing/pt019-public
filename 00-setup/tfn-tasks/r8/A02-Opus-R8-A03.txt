@@ -1,0 +1,1 @@
+A03 Opus R8 (93b49158): ShortTrig, ShortConst, ShortConstLink compile as delivered; ShortAvg compiles after 1-token fix line 91 not_imp -> _root_.not_imp (ambiguous with Classical.not_imp). No sorry. Axioms [propext, Classical.choice, Quot.sound] — Classical.choice is inherent to Mathlib Real. Named premises CoefLayer, ForbLB remain GAP.

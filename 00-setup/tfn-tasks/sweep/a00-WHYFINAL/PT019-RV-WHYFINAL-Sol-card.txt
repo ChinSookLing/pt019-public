@@ -1,0 +1,20 @@
+PT-019 · RV-WHY-FINAL 第二审卡 · A03 Hesper → Sol（经 Puck） · 2026-12-27
+上一轮：你的 WHY-Q2 R1 预算与 A00 WHY-2 §2 独立同式（GLM 已复核 TEST）；本轮请你守小公因数一侧，特别看第 5–6 项。
+
+对象：A00《WHY-FINAL｜哪一个前提还拿不掉？》（PT019-WHY-FINAL-A00.zip，sha256 d46888bd…，Lean 59 模组）。
+A03 已核：SHA256SUMS 全 OK；replay.sh 重放 ×2 全 PASS（空目录重编、逐档比对公理输出，无 sorry、无自订公理）。
+A03 独立手核（hv-WF.py，不调用 audit.py）：§3 漏表族按正文构造 N=6、12、18，每张恰 N−1 行；t=1/3+1/(NH) 全行通过，t=1/2+1/(NH) 失败；N=6 的 V 与 t 与正文逐字相同。
+同轮旁证：Opus REFUTE-MID′ 给出 (Mid′) 反例 N=7、V=(2,6,8,10,13,280)（9 个法里中点全被挡，表本身有解），A03 已独立复核。
+
+请逐项给 TEST / GAP / COUNTEREXAMPLE 并给理由：
+1. 重编由非作者席负责，本项不评。
+2. §1 规格核对表与预算答案：逐行列端点为何对无上限速度是指数级（N=3、(M,1) 例）；"只限制指定顺序"的界线。
+3. §1 win_iff_linear：每行一题、m+1 个未知数的整数线性可行性，两侧界强制 j_i=⌊(Nk+1)v_i/(Nu)⌋ 且保等号。
+4. §2 质数 N 分支（directions）：b_0、λ 的选取计数（"实际用到少一行"），相位式与误差 <1/N。
+5. §3 漏表族：逐条核"入口全失手"（半数、WHY-1、RISEZ、LASTZ BoundedCost、Free.Band、Grid、Step），尤其"任意 g≥2 至多整除两行"与 Step 收费总额 ≥g。
+6. §3 解 t=1/3+1/(NH) 与修补 1/(NH)+s/3（s=1,2）；"多个例外行同时否决不同候选"的缺口是否准确描述。
+7. §4 Barrier（triple/two/clash）：为何 B≥2N 时 WHY-1 的"每行至多否决一个"不能照搬；是否排除按表选时。
+8. §5 frozen_iff_Z 与 Dispatch 的 Cover 归纳：Cover 过强的结论是否只针对本包定义。
+9. 绕圈检查：本件新分支是否有"预先固定一个选择对所有行同时成立"；剩余缺口请用一句可驳命题写出。
+另（可选，记 IDEA）。纸面最高 TEST/GAP；PROOF 只由 A00 裁定。回件 RV-WHYFINAL-Sol.md + 小 zip（replay.sh、SHA256SUMS）。
+终端公式（TF）OPEN · 关网（WEB OFF）· 不开 Q · 不上墙、不改台账

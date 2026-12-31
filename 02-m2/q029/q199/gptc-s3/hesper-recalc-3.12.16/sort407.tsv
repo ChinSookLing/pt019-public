@@ -1,0 +1,2 @@
+Nmax	Emax_receipt	key_unit	compare_unit	key_cost	compare_cost	sum	local_n3_comparisons	local_sequence	status
+295240	34934068	66	84	19485840	2934461712	2953947552	4	[(2, 1), (0, 2), (0, 2), (0, 1)]	Q208 E(n) model TEST; formula absent, max not independently recomputed; CPython listsort control flow binding OPEN

@@ -1,0 +1,1 @@
+A03: Opus R7 (d8b7fdff) R7_Euclid + R7_Consume compiled first try, rc=0, axioms propext+Quot.sound, no sorry (1 unused-variable warning). Proved: consume step = abstract DFS step, width<=2R+2, slots<=4R+5, DFS steps < prod(w_j+2), Euclid pair <=2nb+3 divisions. GAPs G1 refinement, G2 zero-dim empty, G3 count bound, G4 bit growth, G5 signed q, G6 vertex/LLL cost (dominant 82-97%).

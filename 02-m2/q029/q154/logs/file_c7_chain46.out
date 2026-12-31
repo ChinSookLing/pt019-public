@@ -1,0 +1,17 @@
+== FILE ../q150/logs/c7_chain46.d0.jsonl.gz ==
+  CL7_finite                                   49
+  CL7_maxD0_over_V_x1000_finite                6000
+  CL7_maxD0_over_V_x1000_middle-babai          1685288
+  CL7_maxD0_over_V_x1000_rank1                 721200
+  CL7_maxD0_over_V_x1000_rank2                 40940315
+  CL7_maxD0_over_V_x1000_rank3                 30776712
+  CL7_maxD0_over_bound_x1e6_finite             746575
+  CL7_maxD0_over_bound_x1e6_middle-babai       1000000
+  CL7_maxD0_over_bound_x1e6_rank1              41666
+  CL7_maxD0_over_bound_x1e6_rank2              666666
+  CL7_maxD0_over_bound_x1e6_rank3              600000
+  CL7_middle-babai                             2
+  CL7_rank1                                    2
+  CL7_rank2                                    9
+  CL7_rank3                                    7
+VIOLATIONS 0 (every asserted bound held on every record)

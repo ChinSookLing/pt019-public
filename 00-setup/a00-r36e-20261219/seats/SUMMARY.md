@@ -1,0 +1,3 @@
+# R36-E seat summary (2026-12-19 18:35)
+DeepSeek: items 1,2,3,6,7 对 TEST; 6 (W) relies on R35-P not attached -> GAP (it is in ref/, card did not attach); 7 minor GAP (_module() loads ref/c16r.py — deployment path); 4 structure 对, 52/9 count & two-way agreement GAP (not recomputed); 5 envelope 对, "all by R34-D" GAP; 8 boundary TEST, external dedupe GAP. First failing condition: simple "one pair <=1/12" threshold. No counterexample.
+Qwen: all 8 对 TEST; independently re-derived the 1/12-relaxation CE family X=(5m,7m,8m,4m+1), W=(9m−2,15m+1,48m+1), s=1/(24m); confirmed (15,21,24,6,13,19,34) d_ij=(2,7,5) all fixed quotients -> MISS.

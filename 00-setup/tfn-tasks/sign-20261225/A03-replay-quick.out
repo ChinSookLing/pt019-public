@@ -1,0 +1,20 @@
+PT019-A00-VERDICT-20261225.md: OK
+check.out: OK
+check.py: OK
+input/PT019-RV-OG-seats.zip: OK
+input/PT019-SIGN-REQ-20261225.zip: OK
+logs/PT019-DOUBLE-A00-ABC.out: OK
+logs/PT019-DOUBLE-A00-OPUS-GLM.out: OK
+logs/PT019-DOUBLE-A00-PINS.out: OK
+logs/PT019-DOUBLE-A00-REVIEW.out: OK
+logs/PT019-DOUBLE-A00-SOL.out: OK
+logs/PT019-FAREY-A00-CROSS.out: OK
+logs/PT019-FAREY-A00-CUT.out: OK
+logs/PT019-FAREY-A00-DOUBLE.out: OK
+logs/PT019-FAREY-A00-LOCK.out: OK
+logs/PT019-FAREY-A00-PAIR.out: OK
+logs/PT019-GREY-A02.out: OK
+replay.sh: OK
+verify.out: OK
+verify.py: OK
+PT019 A00 20261225 TEST OK (offline, no Lean build)

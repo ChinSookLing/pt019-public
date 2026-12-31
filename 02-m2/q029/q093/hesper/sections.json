@@ -1,0 +1,110 @@
+{
+ "q093/a49v2/poly45.py": {
+  "sha": "a9ce1a4c46adc9ac8a968fee28c8d4385eb313295dcc01eb093284d12a53e44e",
+  "bytes": 2926,
+  "raw": "raw/q093__a49v2__poly45.py",
+  "ok": false
+ },
+ "q093/w/q093.py": {
+  "sha": "42156120c476247252df2ed2e76e63d5043ee4fdc981a78ea82d2e4a9db47f3f",
+  "bytes": 11217,
+  "raw": "raw/q093__w__q093.py",
+  "ok": false
+ },
+ "q093/w/callgraph.py": {
+  "sha": "172c1ef4aa773ccdc59bc368a135f6c288931c43d2b35802aca00e111ff0d981",
+  "bytes": 1085,
+  "raw": "raw/q093__w__callgraph.py",
+  "ok": false
+ },
+ "q093/w/RERUN.sh": {
+  "sha": "09f690a769bf7dae2245260f4c5cd4b55bd99e2feafeb67c4aabbf698874810c",
+  "bytes": 1470,
+  "raw": "raw/q093__w__RERUN.sh",
+  "ok": true
+ },
+ "q093/w/SHA256SUMS.src": {
+  "sha": "bfbee2562a8d27db3ae86248127195acd276fd85a91d760e3392e84b7c2d32b4",
+  "bytes": 732,
+  "raw": "raw/q093__w__SHA256SUMS.src",
+  "ok": false
+ },
+ "q093/w/poly45-v2.diff": {
+  "sha": "9ebd219e6b20ad511dce369c853d8a0b78eaf822d7e0b8523c6f5e8dddedf610",
+  "bytes": 607,
+  "raw": "raw/q093__w__poly45-v2.diff",
+  "ok": false
+ },
+ "q093/SHA256SUMS": {
+  "sha": "f9ce97075e825771578d4e8c794064b3a96d935d178432834cbd93d918787731",
+  "bytes": 1954,
+  "raw": "raw/q093__SHA256SUMS",
+  "ok": false
+ },
+ "q093/w/bytes.out": {
+  "sha": "8f6a2587955b34ef5de173087ae36066690219ba2c97f774d759708c2dda34a2",
+  "bytes": 248,
+  "raw": "raw/q093__w__bytes.out",
+  "ok": true
+ },
+ "q093/w/callgraph.out": {
+  "sha": "20b9fb81848ac08fb87a16c268c9f2b1a8493a5854c95c07fe429e33efb84445",
+  "bytes": 139,
+  "raw": "raw/q093__w__callgraph.out",
+  "ok": true
+ },
+ "q093/w/eq.out": {
+  "sha": "995cd08d5a48cee1438e2241a6f1e75bfa4a00a1eb514325502d17b3afbc0f9c",
+  "bytes": 293,
+  "raw": "raw/q093__w__eq.out",
+  "ok": true
+ },
+ "q093/w/rule.out": {
+  "sha": "abe636f007d041e13a5adad341a81d4fa46669ce3b625cc75dc2ceb3a1235ade",
+  "bytes": 158,
+  "raw": "raw/q093__w__rule.out",
+  "ok": true
+ },
+ "q093/w/degen.out": {
+  "sha": "ef343e1c57d26039fcd7259c22d996a38aa63329c25cd680f4ad50cd7a7fdd1e",
+  "bytes": 172,
+  "raw": "raw/q093__w__degen.out",
+  "ok": true
+ },
+ "q093/w/chord.out": {
+  "sha": "9a094486f1ad90007cd7ea81782527d366356636c11feb2eacf0308807630909",
+  "bytes": 218,
+  "raw": "raw/q093__w__chord.out",
+  "ok": false
+ },
+ "q093/w/long.out": {
+  "sha": "c0be56f6dbffaffc4d629c304d6f32033ba0b4fbf31556133f00ef3f4a1a0ba3",
+  "bytes": 1570,
+  "raw": "raw/q093__w__long.out",
+  "ok": true
+ },
+ "q093/w/select_a49.out": {
+  "sha": "0da5a6331bae4ae08a99b51ee89bf8843f9e38278f457578b42ad033c08ec019",
+  "bytes": 487,
+  "raw": "raw/q093__w__select_a49.out",
+  "ok": true
+ },
+ "q093/w/select_a49v2.out": {
+  "sha": "e7f73730f2fe00aacbcce2d563adc2a2d102f1db1dcd1a83328379e794355571",
+  "bytes": 1042,
+  "raw": "raw/q093__w__select_a49v2.out",
+  "ok": true
+ },
+ "q093/w/select_a49v2_25000.out": {
+  "sha": "40cbd11a210def5238f6241a389bf6b04a289fe53f32095dec1c1131f60f3fb8",
+  "bytes": 121,
+  "raw": "raw/q093__w__select_a49v2_25000.out",
+  "ok": true
+ },
+ "q093/w/extract_src.py": {
+  "sha": "833bd8b1f76a35d3e82b6331eebc743b914e3addc683437c34211340b26ae108",
+  "bytes": 1060,
+  "raw": "raw/q093__w__extract_src.py",
+  "ok": false
+ }
+}

@@ -1,0 +1,1 @@
+A03 check 2026-12-23 12:35: DeepSeek candidate V=(7560,87665761,89454960,89467560,89480160,89492760,89505360,89517960,89517961), N=10, under F-v0.2: attempt=(3383,102291840), branches A,A,A,C x6, accept=True. Not a counterexample. Seat verdict GAP stands (TEST).

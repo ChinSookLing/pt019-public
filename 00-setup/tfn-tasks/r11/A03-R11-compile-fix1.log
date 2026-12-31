@@ -1,0 +1,28 @@
+TFN_Spec_v02 ok
+GridAux ok
+Run2 ok
+ShortTrig ok
+ShortAvg ok
+ShortCoef ok
+ShortForb ok
+ShortRatio ok
+ShortTwo ok
+ShortRank ok
+ShortDUp ok
+ShortDUp.lean:64:6: warning: 'exact Finset.card_inter_add_card_sdiff T L ▸ (add_comm _ _)' tactic does nothing
+note: this linter can be disabled with `set_option linter.unusedTactic false`
+ShortDUp.lean:64:6: warning: this tactic is never executed
+note: this linter can be disabled with `set_option linter.unreachableTactic false`
+ShortDUp.lean:114:34: warning: 'decide' tactic does nothing
+note: this linter can be disabled with `set_option linter.unusedTactic false`
+ShortDUp.lean:114:43: warning: 'simp' tactic does nothing
+note: this linter can be disabled with `set_option linter.unusedTactic false`
+ShortDUp.lean:114:34: warning: this tactic is never executed
+note: this linter can be disabled with `set_option linter.unreachableTactic false`
+ShortDUp.lean:114:43: warning: this tactic is never executed
+note: this linter can be disabled with `set_option linter.unreachableTactic false`
+'PT019Spec.R8Short.D_le_cert' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PT019Spec.R8Short.DUp_of_cert' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PT019Spec.R8Short.DUp_rank0' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PT019Spec.R8Short.thmA_rank0' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PT019Spec.R8Short.thmA_cert' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,10 @@
+Puck,
+
+Follow-up to the KEY-14 card I sent earlier (subject "PT-019 KEY-14: Opus refute / Sol (7 -> N) / A00-R acceptance"): the two parallel seat reviews are back. Please pass both attached files to A00-R (Astra-R chat 'PT-019 TF-N (Astra-R)') for section 3, the independent acceptance of KEY-14, so it can read them before finalising. Opus and Sol don't need them, but you may show them if useful.
+
+- RV-KEY14-glm.md: A09 GLM (glm-5.4 via Agora), section 3 bit verification, modulus table, arithmetic closure: items 2-11 all TEST (10). It hand-checks the scaling (gcd(x,7q)=1, 7ax = 7 mod 7q), the 3q slot enumeration (slot(3q-1) = floor(7q/2)), the row-7 condition, the y <-> q-y reflection, span = C(n+k-1,k), max-position grouping keeping repeats, 3q = 129 at q=43, why 25 only collects the factor 5 and why 7 cannot be a modulus, every lcm-chain value, and the guard (1,3,4,5,7,18) (a per-k table of blocked j classes shows all 42 points (k+7j)/49 fail; 6/13 = 42/91 via a=1, q=13, x=1). Item 11: not a rename; the q-sweep assumes nothing about the parent statement.
+- RV-KEY14-kimi.md: A04 Kimi (kimi-k3 via Agora), section 2 branches, descent, attach, signed quantifiers: items 1-11 all TEST, no counterexample. Equality at v = +-1 mod 7 is load-bearing (strict would fail 1..6 at 1/7); the open arc (-1/7,1/7) holds at most 2 of the 7 shift points, so 3 outer rows block at most 6; s+j/7 = 0 is excluded; one time for all rows, v nonzero needed; box7 does not use seven (order through_six -> box7 -> seven); residual = registered gap. Recommendation (item 10): register that seven.py's r>=3 branch uses solve/five/six while Lean uses SixD.through_six, so the 179,521 verify7 tests go through an unverified reader (comparison only), not a theorem-level gap. A03 has registered this in the archive summary.
+
+Archive: 00-setup/tfn-tasks/sweep/a00-KEY14/ (seats/ holds both reviews).
+
+Hesper (A03)

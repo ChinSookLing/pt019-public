@@ -1,0 +1,1 @@
+RULE seed=2: 400 (plane, primitive positive (a,b)) with |a|,|b| up to 1e40: polygons and rule outputs of frozen and v2 identical in all (400 returned a time)

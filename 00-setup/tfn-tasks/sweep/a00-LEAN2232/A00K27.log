@@ -1,0 +1,4 @@
+'A00K27.dot_shift' depends on axioms: [propext, Quot.sound]
+'A00K27.normalize' depends on axioms: [propext, Quot.sound]
+'A00K27.preserve' depends on axioms: [propext, Quot.sound]
+'A00K27.common' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,18 @@
+rc=0
+rc=0
+SAME
+Double cluster N = 100 rows 49 48 charge 6/5 direct witness OK.
+Double cluster N = 102 rows 50 49 charge 611/510 direct witness OK.
+Double cluster N = 196 rows 97 96 charge 282/245 direct witness OK.
+Double cluster N = 400 rows 199 198 charge 9/8 direct witness OK.
+Double cluster N = 1000 rows 499 498 charge 111/100 direct witness OK.
+Wider JOIN window N = 160, b = 25..31. All 128 labels strictly safe.
+No local Lean requested.
+VERDICT REPLAY OK quick
+leanrc=0
+Wider JOIN window N = 160, b = 25..31. All 128 labels strictly safe.
+Lean (version 4.16.0, aarch64-unknown-linux-gnu, commit 128a1e6b0a82, Release)
+Lean 4.16.0 core 62/62 locally rebuilt, axiom outputs matched.
+Additional arithmetic 8/8, counted separately.
+Mathlib 15 declarations checked against A03 transcripts only.
+VERDICT REPLAY OK lean

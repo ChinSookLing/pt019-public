@@ -1,0 +1,5 @@
+CPython 3.13.5 -I -S -B; asserts enabled; two independent output directories.
+Run1: PASS R11 1392 manifest entries; 74 Q211 regression pairs; 3938 archived LR7 cert pairs; 10 local adapter replays; 9 local negative/status tests
+Run2: PASS R11 1392 manifest entries; 74 Q211 regression pairs; 3938 archived LR7 cert pairs; 10 local adapter replays; 9 local negative/status tests
+24/24 files identical and match archived result/.
+No full chain process replay; local adapter calls only.

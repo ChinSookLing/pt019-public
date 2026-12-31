@@ -1,0 +1,3 @@
+{"label": "exhaustive nondecr primitive max<=12", "N": 9, "n": 74129, "secs": 1.6, "stats": {"grid": 74128, "primes": {"383": 74129}, "exact": 1}, "fails": [], "nfail": 0}
+{"label": "random signed 20000 up to 1000000000000 seed 3", "N": 9, "n": 20000, "secs": 0.6, "stats": {"grid": 20000, "primes": {"383": 19587, "389": 404, "397": 8, "409": 1}}, "fails": [], "nfail": 0}
+{"label": "forced-template mod p 20000 seed 4", "N": 9, "n": 20000, "secs": 4.8, "stats": {"shift": 20000, "primes": {"383": 20000}}, "fails": [], "nfail": 0}

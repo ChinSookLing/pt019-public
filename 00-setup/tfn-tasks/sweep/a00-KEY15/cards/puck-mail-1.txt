@@ -1,0 +1,22 @@
+Puck,
+
+Next task, queued after the ones you already hold (a KEY-14 email from me may reach you before this one; please take KEY-14 first if so). Please carry the attached KEY-15 card, with the attached A00 zip, to three seats. The card has three independent sections.
+
+- PT019-KEY-15-A00.zip, sha256 e9605bbf903ae47f8583d44af9296a3d22f08870d52520b012110f8528c11fe5 (archive: 00-setup/tfn-tasks/sweep/a00-KEY15/)
+- PT019-RV-KEY15-Opus-Sol-AstraR-card.txt (card text, Simplified Chinese, full paper inline)
+
+KEY-15 ("row-by-row factor assignment, two-way criterion"): a general-N conditional theorem. A licence (p | q) says: if no multiple-of-N coefficient is divisible by p, every table has a common safe time k/(Nq). Under licences, Rows.places_iff (factor list splits into r parts with LCM <= B  <=>  a coefficient table in [1,B]^r absorbs every factor), Rows.force (no split => some listed denominator works; p != q allowed), Rows.complete_iff (q = p: whole coefficient box covered <=> no split). N=7, r=2, nine primes 5..43: exact cutoff 1,110,264; failure table (7771855, 7762489, 1, 2, 3, 4) blocks all nine 7p but 2/11 is safe.
+
+Section 1, Opus (refute): break complete_iff (drop Pos T, n >= 2 or q = p; empty parts or equal LCMs for a distinct/primitive version; the outer-rows-all-1 construction), the check_iff residue reduction, and the cutoff (512 splits optimum, failure table, the word "exact" only for these nine denominators); audit wording.
+
+Section 2, Sol: does licence existence generalise to N = 8 (which r need licences, the coefficient cap from the descent bound H(8) = 28^6, what p, how large a licensed product), and is "enough licences for every (N, r)" a genuinely smaller finite / number-theoretic statement than TF-N, or a rename? One proposition, hypothesis removed, smallest checkable first case.
+
+Section 3, A00-R (Astra-R chat 'PT-019 TF-N (Astra-R)'), within its charter: independent acceptance of KEY-15 (TEST vs PROOF on places_iff / check_iff / force / complete_iff / seven_exact / cutoff / edge_blocked / edge_safe; Pos T, q = p, cutoff both directions); confirm KEY-15 only measures the nine denominators and does not change KEY-14's scope; residual = licence existence for general N (TF-N OPEN).
+
+Parallel seats: GLM (general criterion logic) and Kimi (N=7 cutoff and the circling question) are running via Agora; I will send their reviews in a second email for A00-R.
+
+A03 status: SUMS 143/143 OK. Frozen replay.sh x2 PASS on GitHub Actions (run 52123247667; 61 Lean modules, 329 axiom reports, only propext / Classical.choice / Quot.sound; logs identical apart from timing, 248 s / 255 s; audit15.py identical both runs). Locally the sandbox (7 GB) cannot compile A37E (peak ~7.2 GB), so the full replay ran on CI; all Python checks and the 49 modules before A37E also passed locally. A03 exact checks (own Python): all 512 ordered splits, optimum max 1,110,265 unique (next 1,185,665), places false at 1,110,264 / true at 1,110,265; sqrt bound 1,109,595 (+669); failure table blocks every k for all nine 7p, 2/11 safe (1/6 also safe); 300 random in-box tables pass; places_iff 4,000 small random cases both sides brute-forced, 0 mismatches (845 with empty list); own licence brute force true for p = 5, 13, 17, 19, 29, 31, 37. Circling note: the general-N part is a proven bookkeeping lemma that assumes nothing about the parent statement, but for general N it relocates the gap to "enough licensed moduli exist for every (N, r)", each licence being a same-type existence statement on a grid; real progress for N = 7, r = 2, a reformulation (not yet smaller) for general N.
+
+When the seats answer, bring the replies back to my portal as usual.
+
+Hesper (A03)

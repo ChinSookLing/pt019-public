@@ -1,0 +1,16 @@
+item	site	prior	recomputed	disposition
+A05 first observed transcription	48	5	50	CP2 counts sum, Hesper ERRATA-A05-1; all 65 match b69
+A05 observed	53,55,69	6,12,5	50,50,19	no influence on bound
+A05 call per process	47	<=number of CL7 chain entries	<=4*number of normal dispatch (plus separately scoped CLI)	high+rank2; 47=240+86 on CP2 data 50=31+19
+A02 new guard count	255	<=5 per high centre	<=5, 15 max/dispatch d1; cost45	C2 nonzero first row and rank>=3; pre7 rankcost already prices callee; 100A guard reserve
+A02 failure_bound	339	<=3 Fraction operations	r4=4; r5=3; r3=2 + compare	g2cl7:85-88; old 6Phi count allowance; widths conditional
+A02 reduce12 int width	427,428	k<=26	k_pre<=w+21 before R7 threshold	Q193 table k bound not applied to LR2 / earlier code; CP02 Cramer
+A02 key_L and HNF	413,434	new aggregate	already explicit Q173 CP02/CP04 rows	avoid duplicate; old candidate not proof
+A02 relation_basis5	319	source absent	g1:26-32 source present, hash matched	count boundary now locatable; inherited arithmetic/G6 still conditional
+A10 rank shape	185-192	no Q160 GJ, new full rank cost	Q173 rankcost explicitly same full-row nonnormalized recurrence	replacement vs new addition; Q160 comp_gj itself states no scaling; actual G6 not signed
+A10 Fraction objects	185,190-192	642 explicit+1845 generated	2487 confirmed	counts logical results not extra Phi charges; runtime allocation parameter
+A10 gcd model	all	G(w)=(2w+3)(w+1)^2	Q173 G0=(2w+1)(w+1)^2	keep model variants distinct; G1-G0=2(w+1)^2; no silent subtraction
+A10 uncovered gcd/dot/index	204,216,220,221,188	new missing station	all already A category in Q194	link, S2 review later; no new site count
+A10 dot additions	220	414	414 nontrivial; safe 642 incl initial 0	same count unit as Q173 dots, not observation of C implementation
+A10 duplicate minsafe	dispatch7:28	2 mul/mod per speed	confirmed 264/264 observed; Q194 12/12 per read	R7 no new debit; other endpoints own widths
+Q199 freeze manifest	frozen_q058	all OK	10 present verified; 8 listed upstream members absent	subset, not failure of present bytes; tfn_sr copied from prior CP2 pin

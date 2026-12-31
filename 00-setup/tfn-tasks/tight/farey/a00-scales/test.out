@@ -1,0 +1,9 @@
+rational constants OK
+lookback (s,e) 125750 | multiplier triples 56660 | N=46 y=120 two owners
+exact short interval cuts 288 | largest previous component count 183
+abstract recurrence | first 386 late 9970
+large pure N 1001 q 491 s 10 max bits 4208 | blocked front windows checked 76116 | strict b 502 all 1000 rows verified
+large mixed N 1001 q 841 s 10 max bits 5150 | blocked front windows checked 0 | strict b 502 all 1000 rows verified
+large pure N 2001 q 981 s 20 max bits 7197 | blocked front windows checked 304192 | strict b 1002 all 2000 rows verified
+large mixed N 2001 q 1681 s 20 max bits 8210 | blocked front windows checked 0 | strict b 1002 all 2000 rows verified
+A00 TEST OK

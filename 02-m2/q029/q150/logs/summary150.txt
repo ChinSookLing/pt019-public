@@ -1,0 +1,110 @@
+C45 c6_chain6      rc 0 | C45 starts {'load': 54} | load-phase code objects 18 | run-phase C45 defs 0 | pairs {('load', '<module>'): 1} | int_kernel load 0 run 0 | pairs body caller ['pairs.py:<module>:L0']
+D0  c6_chain6      CL6|certify2|F3                    n     5 distinct    5 | maxV     16 maxD0       25 | D0/bound max    2.5000 viol     1 | D0/V max    5.0000 | D0|D     3 | first-hit     3
+D0  c6_chain6      CL6|certify2|U3-2+1                n     8 distinct    8 | maxV     77 maxD0       25 | D0/bound max    2.5000 viol     3 | D0/V max    5.0000 | D0|D     0 | first-hit     0
+D0  c6_chain6      CL6|certify2|U3-T2                 n     3 distinct    3 | maxV    328 maxD0       25 | D0/bound max    1.0417 viol     1 | D0/V max    2.0833 | D0|D     0 | first-hit     0
+D0  c6_chain6      CL6|certify2|m0                    n    14 distinct   14 | maxV   1251 maxD0        5 | D0/bound max    0.4167 viol     0 | D0/V max    0.8333 | D0|D    12 | first-hit    12
+D0  c6_chain6      CL6|certify2|m2                    n     5 distinct    5 | maxV    942 maxD0     1045 | D0/bound max    0.7421 viol     0 | D0/V max    1.4841 | D0|D     0 | first-hit     0
+D0  c6_chain6      CL6|umn_r3|F3                      n    11 distinct   11 | maxV     14 maxD0       25 | D0/bound max    2.5000 viol     2 | D0/V max    5.0000 | D0|D     2 | first-hit     2
+D0  c6_chain6      CL6|umn_r3|U3-2+1                  n     4 distinct    4 | maxV     14 maxD0       25 | D0/bound max    2.5000 viol     3 | D0/V max    5.0000 | D0|D     0 | first-hit     0
+D0  c6_chain6      CL6|umn_r3|U3-T2                   n     3 distinct    3 | maxV     18 maxD0       25 | D0/bound max    1.2500 viol     1 | D0/V max    2.5000 | D0|D     0 | first-hit     0
+D0  c6_chain6      CL6|umn_r3|m0                      n     5 distinct    5 | maxV     27 maxD0        5 | D0/bound max    0.6250 viol     0 | D0/V max    1.2500 | D0|D     3 | first-hit     3
+D0  c6_chain6      CL6|umn_r4|F3                      n     9 distinct    4 | maxV      4 maxD0        5 | D0/bound max    0.7500 viol     0 | D0/V max    1.5000 | D0|D     7 | first-hit     7
+D0  c6_chain6      CL6|umn_r4|m0                      n     3 distinct    1 | maxV      4 maxD0        5 | D0/bound max    0.6250 viol     0 | D0/V max    1.2500 | D0|D     3 | first-hit     3
+C45 c6_chain6b     rc 0 | C45 starts {'load': 54} | load-phase code objects 18 | run-phase C45 defs 0 | pairs {('load', '<module>'): 1} | int_kernel load 0 run 0 | pairs body caller ['pairs.py:<module>:L0']
+D0  c6_chain6b     CL6|certify2|F3                    n     4 distinct    4 | maxV      3 maxD0        5 | D0/bound max    0.8333 viol     0 | D0/V max    1.6667 | D0|D     0 | first-hit     0
+D0  c6_chain6b     CL6|certify2|U3-2+1                n     8 distinct    8 | maxV    787 maxD0       25 | D0/bound max    1.7857 viol     3 | D0/V max    3.5714 | D0|D     0 | first-hit     0
+D0  c6_chain6b     CL6|certify2|U3-T1                 n     1 distinct    1 | maxV     52 maxD0       25 | D0/bound max    0.2404 viol     0 | D0/V max    0.4808 | D0|D     0 | first-hit     0
+D0  c6_chain6b     CL6|certify2|U3-T2                 n     4 distinct    4 | maxV     61 maxD0       25 | D0/bound max    1.2500 viol     2 | D0/V max    2.5000 | D0|D     0 | first-hit     0
+D0  c6_chain6b     CL6|certify2|m0                    n     8 distinct    8 | maxV    107 maxD0        5 | D0/bound max    0.2273 viol     0 | D0/V max    0.4545 | D0|D     5 | first-hit     5
+D0  c6_chain6b     CL6|certify2|m2                    n     8 distinct    8 | maxV     75 maxD0      130 | D0/bound max    0.9091 viol     0 | D0/V max    1.8182 | D0|D     2 | first-hit     1
+D0  c6_chain6b     CL6|umn_r3|F3                      n    10 distinct   10 | maxV     15 maxD0       25 | D0/bound max    2.5000 viol     2 | D0/V max    5.0000 | D0|D     4 | first-hit     4
+D0  c6_chain6b     CL6|umn_r3|U3-2+1                  n     4 distinct    4 | maxV     12 maxD0       25 | D0/bound max    1.2500 viol     4 | D0/V max    2.5000 | D0|D     0 | first-hit     0
+D0  c6_chain6b     CL6|umn_r3|U3-T2                   n     1 distinct    1 | maxV     44 maxD0       25 | D0/bound max    0.2841 viol     0 | D0/V max    0.5682 | D0|D     0 | first-hit     0
+D0  c6_chain6b     CL6|umn_r3|m0                      n     4 distinct    4 | maxV     22 maxD0        5 | D0/bound max    0.4167 viol     0 | D0/V max    0.8333 | D0|D     2 | first-hit     2
+D0  c6_chain6b     CL6|umn_r4|F3                      n    12 distinct    4 | maxV      4 maxD0        5 | D0/bound max    0.7500 viol     0 | D0/V max    1.5000 | D0|D     6 | first-hit     6
+C45 c6_chain6s     rc 0 | C45 starts {'load': 54} | load-phase code objects 18 | run-phase C45 defs 0 | pairs {('load', '<module>'): 1} | int_kernel load 0 run 0 | pairs body caller ['pairs.py:<module>:L0']
+D0  c6_chain6s     CL6|certify2|F3                    n     6 distinct    6 | maxV     16 maxD0       25 | D0/bound max    2.5000 viol     1 | D0/V max    5.0000 | D0|D     4 | first-hit     4
+D0  c6_chain6s     CL6|certify2|U3-2+1                n    13 distinct   13 | maxV    465 maxD0      125 | D0/bound max    2.5000 viol     3 | D0/V max    5.0000 | D0|D     0 | first-hit     0
+D0  c6_chain6s     CL6|certify2|U3-T2                 n     5 distinct    5 | maxV    796 maxD0       25 | D0/bound max    1.0417 viol     1 | D0/V max    2.0833 | D0|D     0 | first-hit     0
+D0  c6_chain6s     CL6|certify2|m0                    n    18 distinct   18 | maxV   1251 maxD0        5 | D0/bound max    0.4167 viol     0 | D0/V max    0.8333 | D0|D    16 | first-hit    16
+D0  c6_chain6s     CL6|certify2|m2                    n     6 distinct    6 | maxV    942 maxD0     1045 | D0/bound max    0.7421 viol     0 | D0/V max    1.4841 | D0|D     0 | first-hit     0
+D0  c6_chain6s     CL6|umn_r3|F3                      n    11 distinct   11 | maxV     14 maxD0       25 | D0/bound max    2.5000 viol     2 | D0/V max    5.0000 | D0|D     2 | first-hit     2
+D0  c6_chain6s     CL6|umn_r3|U3-2+1                  n     4 distinct    4 | maxV     14 maxD0       25 | D0/bound max    2.5000 viol     3 | D0/V max    5.0000 | D0|D     0 | first-hit     0
+D0  c6_chain6s     CL6|umn_r3|U3-T2                   n     3 distinct    3 | maxV     18 maxD0       25 | D0/bound max    1.2500 viol     1 | D0/V max    2.5000 | D0|D     0 | first-hit     0
+D0  c6_chain6s     CL6|umn_r3|m0                      n     6 distinct    6 | maxV     34 maxD0        5 | D0/bound max    0.6250 viol     0 | D0/V max    1.2500 | D0|D     3 | first-hit     3
+D0  c6_chain6s     CL6|umn_r4|F3                      n     9 distinct    4 | maxV      4 maxD0        5 | D0/bound max    0.7500 viol     0 | D0/V max    1.5000 | D0|D     7 | first-hit     7
+D0  c6_chain6s     CL6|umn_r4|m0                      n     3 distinct    1 | maxV      4 maxD0        5 | D0/bound max    0.6250 viol     0 | D0/V max    1.2500 | D0|D     3 | first-hit     3
+C45 c6_e0          rc 0 | C45 starts {'load': 54} | load-phase code objects 18 | run-phase C45 defs 0 | pairs {('load', '<module>'): 1} | int_kernel load 0 run 0 | pairs body caller ['pairs.py:<module>:L0']
+C45 c6_edge        rc 0 | C45 starts {'load': 54} | load-phase code objects 18 | run-phase C45 defs 0 | pairs {('load', '<module>'): 1} | int_kernel load 0 run 0 | pairs body caller ['pairs.py:<module>:L0']
+D0  c6_edge        CL6|certify2|U3-2+1                n   210 distinct    9 | maxV     10 maxD0       50 | D0/bound max    2.5000 viol   210 | D0/V max    5.0000 | D0|D     0 | first-hit     0
+D0  c6_edge        CL6|certify2|m0                    n   103 distinct    6 | maxV     14 maxD0        5 | D0/bound max    0.1786 viol     0 | D0/V max    0.3571 | D0|D   103 | first-hit   103
+C45 c6_zr7         rc 0 | C45 starts {'load': 54} | load-phase code objects 18 | run-phase C45 defs 0 | pairs {('load', '<module>'): 1} | int_kernel load 0 run 0 | pairs body caller ['pairs.py:<module>:L0']
+D0  c6_zr7         CL6|umn_r3|F3                      n   254 distinct  253 | maxV     26 maxD0       50 | D0/bound max    2.5000 viol    59 | D0/V max    5.0000 | D0|D    70 | first-hit    69
+D0  c6_zr7         CL6|umn_r3|U3-2+1                  n    87 distinct   87 | maxV     29 maxD0       75 | D0/bound max    2.5000 viol    60 | D0/V max    5.0000 | D0|D     0 | first-hit     0
+D0  c6_zr7         CL6|umn_r3|U3-T1                   n     3 distinct    3 | maxV     22 maxD0       25 | D0/bound max    0.7812 viol     0 | D0/V max    1.5625 | D0|D     0 | first-hit     0
+D0  c6_zr7         CL6|umn_r3|U3-T2                   n    17 distinct   17 | maxV     22 maxD0       25 | D0/bound max    2.0833 viol     8 | D0/V max    4.1667 | D0|D     0 | first-hit     0
+D0  c6_zr7         CL6|umn_r3|m0                      n   110 distinct  110 | maxV     27 maxD0       10 | D0/bound max    0.6250 viol     0 | D0/V max    1.2500 | D0|D    72 | first-hit    72
+D0  c6_zr7         CL6|umn_r3|m2                      n    17 distinct   17 | maxV     25 maxD0       25 | D0/bound max    0.8333 viol     0 | D0/V max    1.6667 | D0|D     0 | first-hit     0
+D0  c6_zr7         CL6|umn_r3|m3                      n     1 distinct    1 | maxV     15 maxD0       25 | D0/bound max    0.8333 viol     0 | D0/V max    1.6667 | D0|D     0 | first-hit     0
+D0  c6_zr7         CL6|umn_r4|F3                      n   223 distinct  221 | maxV     32 maxD0       25 | D0/bound max    2.5000 viol    47 | D0/V max    5.0000 | D0|D    64 | first-hit    64
+D0  c6_zr7         CL6|umn_r4|U3-2+1                  n    77 distinct   77 | maxV     62 maxD0      125 | D0/bound max    2.5000 viol    51 | D0/V max    5.0000 | D0|D     0 | first-hit     0
+D0  c6_zr7         CL6|umn_r4|U3-T1                   n     3 distinct    3 | maxV     28 maxD0       25 | D0/bound max    0.7353 viol     0 | D0/V max    1.4706 | D0|D     0 | first-hit     0
+D0  c6_zr7         CL6|umn_r4|U3-T2                   n    20 distinct   20 | maxV     25 maxD0      125 | D0/bound max    2.5000 viol    10 | D0/V max    5.0000 | D0|D     0 | first-hit     0
+D0  c6_zr7         CL6|umn_r4|m0                      n    91 distinct   91 | maxV     52 maxD0       15 | D0/bound max    0.6250 viol     0 | D0/V max    1.2500 | D0|D    50 | first-hit    50
+D0  c6_zr7         CL6|umn_r4|m2                      n    20 distinct   20 | maxV     28 maxD0       35 | D0/bound max    0.8750 viol     0 | D0/V max    1.7500 | D0|D     3 | first-hit     1
+D0  c6_zr7         CL6|zr_stress2|F3                  n   333 distinct  333 | maxV     27 maxD0       30 | D0/bound max    2.5000 viol    63 | D0/V max    5.0000 | D0|D    85 | first-hit    85
+D0  c6_zr7         CL6|zr_stress2|U3-2+1              n   121 distinct  121 | maxV     23 maxD0       50 | D0/bound max    2.5000 viol    81 | D0/V max    5.0000 | D0|D     0 | first-hit     0
+D0  c6_zr7         CL6|zr_stress2|U3-T1               n     1 distinct    1 | maxV     22 maxD0       25 | D0/bound max    0.5682 viol     0 | D0/V max    1.1364 | D0|D     0 | first-hit     0
+D0  c6_zr7         CL6|zr_stress2|U3-T2               n    29 distinct   29 | maxV     27 maxD0       75 | D0/bound max    2.0833 viol    12 | D0/V max    4.1667 | D0|D     0 | first-hit     0
+D0  c6_zr7         CL6|zr_stress2|m0                  n   213 distinct  212 | maxV     33 maxD0       15 | D0/bound max    0.6250 viol     0 | D0/V max    1.2500 | D0|D   122 | first-hit   122
+D0  c6_zr7         CL6|zr_stress2|m2                  n    22 distinct   22 | maxV     21 maxD0       25 | D0/bound max    0.8333 viol     0 | D0/V max    1.6667 | D0|D     1 | first-hit     1
+D0  c6_zr7         CL6|zr_stress2|m3                  n     1 distinct    1 | maxV     15 maxD0       25 | D0/bound max    0.8333 viol     0 | D0/V max    1.6667 | D0|D     0 | first-hit     0
+C45 c6_zr8         rc 0 | C45 starts {'load': 54} | load-phase code objects 18 | run-phase C45 defs 0 | pairs {('load', '<module>'): 1} | int_kernel load 0 run 0 | pairs body caller ['pairs.py:<module>:L0']
+D0  c6_zr8         CL6|umn_r3|F3                      n  2028 distinct 1880 | maxV     38 maxD0       50 | D0/bound max    2.5000 viol   368 | D0/V max    5.0000 | D0|D   580 | first-hit   575
+D0  c6_zr8         CL6|umn_r3|U3-2+1                  n   626 distinct  622 | maxV     36 maxD0      125 | D0/bound max    2.5000 viol   410 | D0/V max    5.0000 | D0|D     0 | first-hit     0
+D0  c6_zr8         CL6|umn_r3|U3-T0                   n     1 distinct    1 | maxV     27 maxD0       25 | D0/bound max    0.4630 viol     0 | D0/V max    0.9259 | D0|D     0 | first-hit     0
+D0  c6_zr8         CL6|umn_r3|U3-T1                   n     4 distinct    4 | maxV     24 maxD0       25 | D0/bound max    0.7353 viol     0 | D0/V max    1.4706 | D0|D     0 | first-hit     0
+D0  c6_zr8         CL6|umn_r3|U3-T2                   n   132 distinct  132 | maxV     27 maxD0       75 | D0/bound max    2.0833 viol    66 | D0/V max    4.1667 | D0|D     0 | first-hit     0
+D0  c6_zr8         CL6|umn_r3|m0                      n   829 distinct  824 | maxV     46 maxD0       15 | D0/bound max    0.6250 viol     0 | D0/V max    1.2500 | D0|D   498 | first-hit   498
+D0  c6_zr8         CL6|umn_r3|m2                      n   113 distinct  113 | maxV     39 maxD0       35 | D0/bound max    0.8750 viol     0 | D0/V max    1.7500 | D0|D    17 | first-hit    10
+D0  c6_zr8         CL6|umn_r3|m3                      n     4 distinct    4 | maxV     15 maxD0       25 | D0/bound max    0.8333 viol     0 | D0/V max    1.6667 | D0|D     0 | first-hit     0
+D0  c6_zr8         CL6|umn_r4|F3                      n  1746 distinct 1646 | maxV     46 maxD0      125 | D0/bound max    2.5000 viol   354 | D0/V max    5.0000 | D0|D   430 | first-hit   427
+D0  c6_zr8         CL6|umn_r4|U3-2+1                  n   557 distinct  553 | maxV     84 maxD0      125 | D0/bound max    2.5000 viol   366 | D0/V max    5.0000 | D0|D     0 | first-hit     0
+D0  c6_zr8         CL6|umn_r4|U3-T1                   n     5 distinct    5 | maxV     32 maxD0       25 | D0/bound max    0.6579 viol     0 | D0/V max    1.3158 | D0|D     0 | first-hit     0
+D0  c6_zr8         CL6|umn_r4|U3-T2                   n   125 distinct  125 | maxV     48 maxD0       25 | D0/bound max    2.0833 viol    65 | D0/V max    4.1667 | D0|D     0 | first-hit     0
+D0  c6_zr8         CL6|umn_r4|m0                      n   736 distinct  734 | maxV    133 maxD0       15 | D0/bound max    0.6250 viol     0 | D0/V max    1.2500 | D0|D   447 | first-hit   447
+D0  c6_zr8         CL6|umn_r4|m2                      n   134 distinct  134 | maxV     55 maxD0       75 | D0/bound max    0.9286 viol     0 | D0/V max    1.8571 | D0|D    11 | first-hit     3
+D0  c6_zr8         CL6|umn_r4|m3                      n     9 distinct    9 | maxV     30 maxD0      125 | D0/bound max    2.5000 viol     2 | D0/V max    5.0000 | D0|D     0 | first-hit     0
+D0  c6_zr8         CL6|zr_stress2|F3                  n  2389 distinct 2376 | maxV     33 maxD0       75 | D0/bound max    2.5000 viol   481 | D0/V max    5.0000 | D0|D   560 | first-hit   558
+D0  c6_zr8         CL6|zr_stress2|U3-2+1              n   861 distinct  860 | maxV     33 maxD0       75 | D0/bound max    2.5000 viol   484 | D0/V max    5.0000 | D0|D     0 | first-hit     0
+D0  c6_zr8         CL6|zr_stress2|U3-T1               n    14 distinct   14 | maxV     33 maxD0       25 | D0/bound max    0.6579 viol     0 | D0/V max    1.3158 | D0|D     0 | first-hit     0
+D0  c6_zr8         CL6|zr_stress2|U3-T2               n   190 distinct  190 | maxV     33 maxD0       75 | D0/bound max    2.0833 viol    85 | D0/V max    4.1667 | D0|D     0 | first-hit     0
+D0  c6_zr8         CL6|zr_stress2|m0                  n  1379 distinct 1379 | maxV     33 maxD0       20 | D0/bound max    0.6250 viol     0 | D0/V max    1.2500 | D0|D   790 | first-hit   790
+D0  c6_zr8         CL6|zr_stress2|m2                  n   165 distinct  164 | maxV     27 maxD0       35 | D0/bound max    0.8750 viol     0 | D0/V max    1.7500 | D0|D    19 | first-hit    10
+D0  c6_zr8         CL6|zr_stress2|m3                  n     7 distinct    7 | maxV     15 maxD0       25 | D0/bound max    0.8333 viol     0 | D0/V max    1.6667 | D0|D     0 | first-hit     0
+C45 c7_chain45     rc 0 | C45 starts {'load': 54} | load-phase code objects 18 | run-phase C45 defs 0 | pairs {('load', '<module>'): 1} | int_kernel load 0 run 0 | pairs body caller ['pairs.py:<module>:L0']
+D0  c7_chain45     CL7|w6|finite                      n    46 distinct   45 | maxV    102 maxD0      420 | D0/bound max    0.6000 viol     0 | D0/V max    6.0000 | D0|D    10 | first-hit    10 | <=2max(V,5g) 31
+D0  c7_chain45     CL7|w6|rank1                       n     1 distinct    1 | maxV    149 maxD0   254401 | D0/bound max  170.7389 viol     1 | D0/V max 1707.3893 | D0|D     0 | first-hit     0 | <=2max(V,5g) 0
+D0  c7_chain45     CL7|w6|rank2                       n     1 distinct    1 | maxV    188 maxD0    35849 | D0/bound max   19.0686 viol     1 | D0/V max  190.6862 | D0|D     0 | first-hit     0 | <=2max(V,5g) 0
+D0  c7_chain45     CL7|w6_time:certify|finite         n     3 distinct    3 | maxV    106 maxD0      222 | D0/bound max    0.3313 viol     0 | D0/V max    3.3134 | D0|D     0 | first-hit     0 | <=2max(V,5g) 2
+D0  c7_chain45     CL7|w6_time:certify|middle-babai   n     2 distinct    2 | maxV   3404 maxD0 50060434 | D0/bound max 1470.6355 viol     2 | D0/V max 14706.3555 | D0|D     0 | first-hit     0 | <=2max(V,5g) 0
+D0  c7_chain45     CL7|w6_time:certify|rank1          n     3 distinct    3 | maxV    726 maxD0  1666458 | D0/bound max  229.5397 viol     3 | D0/V max 2295.3967 | D0|D     0 | first-hit     0 | <=2max(V,5g) 0
+D0  c7_chain45     CL7|w6_time:certify|rank2          n     7 distinct    7 | maxV   3301 maxD0 119596074 | D0/bound max 3623.0256 viol     6 | D0/V max 36230.2557 | D0|D     1 | first-hit     0 | <=2max(V,5g) 1
+D0  c7_chain45     CL7|w6_time:certify|rank3          n     7 distinct    7 | maxV  12116 maxD0 120283531 | D0/bound max  992.7660 viol     7 | D0/V max 9927.6602 | D0|D     0 | first-hit     0 | <=2max(V,5g) 0
+C45 c7_chain46     rc 0 | C45 starts {'load': 54} | load-phase code objects 18 | run-phase C45 defs 0 | pairs {('load', '<module>'): 1} | int_kernel load 0 run 0 | pairs body caller ['pairs.py:<module>:L0']
+D0  c7_chain46     CL7|w6|finite                      n    47 distinct   45 | maxV    109 maxD0      654 | D0/bound max    0.6000 viol     0 | D0/V max    6.0000 | D0|D    18 | first-hit    18 | <=2max(V,5g) 37
+D0  c7_chain46     CL7|w6|rank2                       n     1 distinct    1 | maxV    167 maxD0    89193 | D0/bound max   53.4090 viol     1 | D0/V max  534.0898 | D0|D     0 | first-hit     0 | <=2max(V,5g) 0
+D0  c7_chain46     CL7|w6_time:certify|finite         n     2 distinct    2 | maxV     57 maxD0      126 | D0/bound max    0.2211 viol     0 | D0/V max    2.2105 | D0|D     1 | first-hit     1 | <=2max(V,5g) 1
+D0  c7_chain46     CL7|w6_time:certify|middle-babai   n     2 distinct    2 | maxV    517 maxD0   871294 | D0/bound max  168.5288 viol     2 | D0/V max 1685.2882 | D0|D     0 | first-hit     0 | <=2max(V,5g) 0
+D0  c7_chain46     CL7|w6_time:certify|rank1          n     2 distinct    2 | maxV    559 maxD0   403151 | D0/bound max   72.1200 viol     2 | D0/V max  721.2004 | D0|D     0 | first-hit     0 | <=2max(V,5g) 0
+D0  c7_chain46     CL7|w6_time:certify|rank2          n     8 distinct    8 | maxV   3763 maxD0 66855536 | D0/bound max 4094.0316 viol     7 | D0/V max 40940.3160 | D0|D     1 | first-hit     0 | <=2max(V,5g) 1
+D0  c7_chain46     CL7|w6_time:certify|rank3          n     7 distinct    7 | maxV  11431 maxD0 244367097 | D0/bound max 3077.6712 viol     6 | D0/V max 30776.7125 | D0|D     1 | first-hit     0 | <=2max(V,5g) 1
+C45 c7_edge        rc 0 | C45 starts {'load': 54} | load-phase code objects 18 | run-phase C45 defs 0 | pairs {('load', '<module>'): 1} | int_kernel load 0 run 0 | pairs body caller ['pairs.py:<module>:L0']
+D0  c7_edge        CL7|w6_time:certify|finite         n  3173 distinct   96 | maxV     17 maxD0       66 | D0/bound max    0.6000 viol     0 | D0/V max    6.0000 | D0|D   308 | first-hit   308 | <=2max(V,5g) 1724
+--- totals (chain|source|site) ---
+CL6|F5-INT|certify2                {'n': 429, 'viol': 225, 'div': 145, 'firsthit': 144, 'max_D0_over_bound': 2.5, 'max_D0_over_V': '5'}
+CL6|F5-INT|umn_r3                  {'n': 4292, 'viol': 989, 'div': 1253, 'firsthit': 1240, 'max_D0_over_bound': 2.5, 'max_D0_over_V': '5'}
+CL6|F5-INT|umn_r4                  {'n': 3782, 'viol': 895, 'div': 1031, 'firsthit': 1018, 'max_D0_over_bound': 2.5, 'max_D0_over_V': '5'}
+CL6|F5-INT|zr_stress2              {'n': 5725, 'viol': 1206, 'div': 1577, 'firsthit': 1566, 'max_D0_over_bound': 2.5, 'max_D0_over_V': '5'}
+CL7|A49-T01|w6                     {'n': 96, 'viol': 3, 'div': 28, 'firsthit': 28, 'max_D0_over_bound': 170.7389, 'max_D0_over_V': '254401/149'}
+CL7|A49-T01|w6_time:certify        {'n': 3216, 'viol': 35, 'div': 312, 'firsthit': 309, 'max_D0_over_bound': 4094.0316, 'max_D0_over_V': '66855536/1633'}

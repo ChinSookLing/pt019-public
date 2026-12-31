@@ -1,0 +1,6 @@
+'GateB.nearest_lower' depends on axioms: [propext, Quot.sound]
+'GateB.signed_lower' depends on axioms: [propext, Quot.sound]
+'GateB.nearest_upper' depends on axioms: [propext, Quot.sound]
+'GateB.residue_lt' depends on axioms: [propext, Quot.sound]
+'GateB.read_nearest' depends on axioms: [propext, Quot.sound]
+'GateB.rnd_error' depends on axioms: [propext, Quot.sound]

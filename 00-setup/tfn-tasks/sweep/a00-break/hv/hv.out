@@ -1,0 +1,11 @@
+7.1 rows 11 odd 6 True
+19/40 3/40 10/19 1/19 11/21 1/21 13/28 3/28
+variant 17/36 1/12
+m 2 rows True gcd1 True min fold > 1/N True blocked small True
+m 3 rows True gcd1 True min fold > 1/N True blocked small True
+m 4 rows True gcd1 True min fold > 1/N True blocked small True
+m 5 rows True gcd1 True min fold > 1/N True blocked small True
+m 6 rows True gcd1 True min fold > 1/N True blocked small True
+m 7 rows True gcd1 True min fold > 1/N True blocked small True
+m 8 rows True gcd1 True min fold > 1/N True blocked small True
+random (10) tests 540 fails 0

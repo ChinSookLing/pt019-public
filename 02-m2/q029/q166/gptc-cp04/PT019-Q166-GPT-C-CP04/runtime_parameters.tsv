@@ -1,0 +1,9 @@
+location	scope	parameter	first missing binding
+selector:184-192	per select	C_norm_runtime(w)	actual set/hash/sort/type implementation; finite comparison envelope only
+selector:39-52;loader:363	once / per finite	C_pinned_load+C_json; C_cache+C_dict+C_list	CP02 load_cost.tsv; fixed bit scan abstract only
+lattice:82 or selector:52	per geometric/finite	C_fraction_actual(H)	CP03 abstract F cap not actual CPython implementation; Q160 BC/Phi submitted
+lattice:158	per SVP node	C_isqrt_actual(H)	binary-search arithmetic model, not CPython instruction bound
+selector:22-26,197; loader:373-377	per call	C_objects	selection, proxies, lists, counters and iteration overhead
+chain6_v8:143-144,250,542-549	per CL6 endpoint	C_log_counter(w,j)	history size j, optional log and decimal I/O not priced
+selector:106-112	plane handoff only	C_plane(p,q,U)	not part of nonplane; CP05 will avoid double-counting Q160 plane part
+chain6_v8:237-243	CL6 before A49	C_pre_certify2	UMN/F5/rho threshold outside A49 endpoint; CP05 scope reconciliation

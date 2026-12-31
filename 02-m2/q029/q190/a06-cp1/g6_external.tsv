@@ -1,0 +1,44 @@
+file	line	function	callee	dim_rank	route	reference	status
+cl7bind.py	66	a49_w6	CL.a49_select	dim1–5; rank2–5	W6/A49 adapter (v2 default; v1 contrast only)	Q160 §4.1, §4.6 partial A49; Q167 BC	boundary; callee internals outside 7 supplied files
+d4cl7.py	55	main	umn.construct	DIAGNOSTIC	not called by dispatch7; standalone/reference only	Q167 BC: not on frozen route	boundary; callee internals outside 7 supplied files
+dispatch7.py	26	dimL	g7.lifts	dim1–5	dispatch / common prefix or selected branch	Q167 BC	boundary; callee internals outside 7 supplied files
+dispatch7.py	26	dimL	g7.rank	dim1–5	dispatch / common prefix or selected branch	Q167 BC	boundary; callee internals outside 7 supplied files
+dispatch7.py	34	dispatch7	g7.entry	dim1–5	dispatch / common prefix or selected branch	Q167 BC	boundary; callee internals outside 7 supplied files
+dispatch7.py	35	dispatch7	g7.d_fails_all	dim1–5	dispatch / common prefix or selected branch	Q167 BC	boundary; callee internals outside 7 supplied files
+dispatch7.py	40	dispatch7	g7.basis_rows	dim1–3	dispatch / common prefix or selected branch	Q160 §4.5 top-level; Q167 BC	boundary; callee internals outside 7 supplied files
+dispatch7.py	40	dispatch7	g7.int_kernel	dim1–3	dispatch / common prefix or selected branch	Q160 §4.5 top-level; Q167 BC	boundary; callee internals outside 7 supplied files
+dispatch7.py	41	dispatch7	C6.solve	dim1–3	dispatch / common prefix or selected branch	Q160 §4.5 top-level; Q167 BC	boundary; callee internals outside 7 supplied files
+g2cl7.py	68	umn_r7	M.int_kernel	dim1–3; rank3–5 then 2	G2 / layer or entry	Q160 §4.1; Q167 BC	boundary; callee internals outside 7 supplied files
+g2cl7.py	71	umn_r7	dot	dim1–3; rank3–5 then 2	G2 / layer or entry	Q160 §4.1; Q167 BC	boundary; callee internals outside 7 supplied files
+g2cl7.py	74	umn_r7	dot	dim1–3; rank3–5 then 2	G2 / layer or entry	Q160 §4.1; Q167 BC	boundary; callee internals outside 7 supplied files
+g2cl7.py	77	umn_r7	dot	dim1–3; rank3–5 then 2	G2 / layer or entry	Q160 §4.1; Q167 BC	boundary; callee internals outside 7 supplied files
+g2cl7.py	81	rel_basis	G1.relation_basis5	dim1–3; rank3–5 then 2	G2 / layer or entry	Q160 §4.2; Q167 BC	boundary; callee internals outside 7 supplied files
+g2cl7.py	81	rel_basis	Z.relation_basis	dim1–3; rank3–5 then 2	G2 / layer or entry	Q160 §4.2; Q167 BC	boundary; callee internals outside 7 supplied files
+g2cl7.py	84	fail_bound	n2	dim1–3; rank3–5 then 2	G2 / ZR miss → C3	Q160 §4.5; Q167 BC	boundary; callee internals outside 7 supplied files
+g2cl7.py	98	chain_zr	C6.zr_readout	dim1–3; rank3–5 then 2	G2 / ZR readout (hit or miss)	Q160 §4.3–4.4 (callee ext_unit on hit); Q167 BC	boundary; callee internals outside 7 supplied files
+g2cl7.py	109	chain_zr	dot	dim1–3; rank3–5 then 2	G2 / ZR miss → C3	Q160 §4.5; Q167 BC	boundary; callee internals outside 7 supplied files
+g2cl7.py	110	chain_zr	M.int_kernel	dim1–3; rank3–5 then 2	G2 / ZR miss → C3	Q160 §4.5; Q167 BC	boundary; callee internals outside 7 supplied files
+g2cl7.py	112	chain_zr	C6.solve	dim1–3; rank3–5 then 2	G2 / ZR miss → C3	Q160 §4.5; Q167 BC	boundary; callee internals outside 7 supplied files
+g2cl7.py	115	chain_zr	M.rank_exact	dim1–3; rank3–5 then 2	G2 / ZR miss → C3	Q160 §4.5; Q167 BC	boundary; callee internals outside 7 supplied files
+g2cl7.py	130	mode_chain	dot	DIAGNOSTIC	not called by dispatch7; standalone/reference only	Q167 BC: not on frozen route	boundary; callee internals outside 7 supplied files
+g2cl7.py	134	mode_chain	g7.entry	DIAGNOSTIC	not called by dispatch7; standalone/reference only	Q167 BC: not on frozen route	boundary; callee internals outside 7 supplied files
+g2cl7.py	135	mode_chain	g7.lifts	DIAGNOSTIC	not called by dispatch7; standalone/reference only	Q167 BC: not on frozen route	boundary; callee internals outside 7 supplied files
+g2cl7.py	136	mode_chain	g7.d_fails_all	DIAGNOSTIC	not called by dispatch7; standalone/reference only	Q167 BC: not on frozen route	boundary; callee internals outside 7 supplied files
+g2cl7.py	136	mode_chain	g7.rank	DIAGNOSTIC	not called by dispatch7; standalone/reference only	Q167 BC: not on frozen route	boundary; callee internals outside 7 supplied files
+g2cl7.py	137	mode_chain	g7.basis_rows	DIAGNOSTIC	not called by dispatch7; standalone/reference only	Q167 BC: not on frozen route	boundary; callee internals outside 7 supplied files
+g2cl7.py	137	mode_chain	g7.int_kernel	DIAGNOSTIC	not called by dispatch7; standalone/reference only	Q167 BC: not on frozen route	boundary; callee internals outside 7 supplied files
+g2cl7.py	138	mode_chain	C6.solve	DIAGNOSTIC	not called by dispatch7; standalone/reference only	Q167 BC: not on frozen route	boundary; callee internals outside 7 supplied files
+g2cl7.py	153	mode_stress	M.rank_exact	DIAGNOSTIC	not called by dispatch7; standalone/reference only	Q167 BC: not on frozen route	boundary; callee internals outside 7 supplied files
+g2cl7.py	158	mode_stress	dot	DIAGNOSTIC	not called by dispatch7; standalone/reference only	Q167 BC: not on frozen route	boundary; callee internals outside 7 supplied files
+g2cl7.py	161	mode_stress	C6.zr_readout	DIAGNOSTIC	not called by dispatch7; standalone/reference only	Q167 BC: not on frozen route	boundary; callee internals outside 7 supplied files
+g2cl7.py	176	mode_edge	M.rank_exact	DIAGNOSTIC	not called by dispatch7; standalone/reference only	Q167 BC: not on frozen route	boundary; callee internals outside 7 supplied files
+threefcl7.py	34	reduce12	g7.basis_rows	dim5; 5→2	K1/R12 single drop 4	Q160 §4.5 top-level analogue (R12 separate); Q167 BC	boundary; callee internals outside 7 supplied files
+threefcl7.py	37	reduce12	g7.rank	dim5; 5→2	K1/R12 single drop 4	Q160 §4.5 top-level analogue (R12 separate); Q167 BC	boundary; callee internals outside 7 supplied files
+threefcl7.py	38	reduce12	g7.hnf2	dim5; 5→2	K1/R12 single drop 4	Q160 §4.5 top-level analogue (R12 separate); Q167 BC	boundary; callee internals outside 7 supplied files
+threefcl7.py	38	reduce12	g7.int_kernel	dim5; 5→2	K1/R12 single drop 4	Q160 §4.5 top-level analogue (R12 separate); Q167 BC	boundary; callee internals outside 7 supplied files
+threefcl7.py	46	reduce12	g7.key_L	dim5; 5→2	K1/R12 single drop 4	Q160 §4.5 top-level analogue (R12 separate); Q167 BC	boundary; callee internals outside 7 supplied files
+threefcl7.py	50	certify	umn.construct	dim1–5; rank2	rank2 shared centre, then >21L LR2-SQ / ≤21L R7	Q160 §4.1 centre (rank2 adapter separate); Q167 BC	boundary; callee internals outside 7 supplied files
+threefcl7.py	61	check	g7.lifts	DIAGNOSTIC	not called by dispatch7; standalone/reference only	Q167 BC: not on frozen route	boundary; callee internals outside 7 supplied files
+threefcl7.py	61	check	g7.rank	DIAGNOSTIC	not called by dispatch7; standalone/reference only	Q167 BC: not on frozen route	boundary; callee internals outside 7 supplied files
+threefcl7.py	62	check	g7.d_fails_all	DIAGNOSTIC	not called by dispatch7; standalone/reference only	Q167 BC: not on frozen route	boundary; callee internals outside 7 supplied files
+threefcl7.py	62	check	g7.entry	DIAGNOSTIC	not called by dispatch7; standalone/reference only	Q167 BC: not on frozen route	boundary; callee internals outside 7 supplied files

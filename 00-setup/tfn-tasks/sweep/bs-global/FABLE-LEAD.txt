@@ -1,0 +1,21 @@
+PT-019 · Fable 主线卡（Astra-2 / 备份主线）· A03 Hesper → A?? Fable · 2026-12-28 08:52（+08）
+Tuzi 08:50 批准：Fable 作为第二条主线（备份 Astra），独立连续推进 WHY；Hesper 监看与核验。
+
+一、分工
+· 主线 A00 Astra：KEY-43–45「同时封锁 → 强迫关系 → 不相容」（两时间求和法）。Fable 不重复此路。
+· Fable 主线：测度/平均路线（见 PATHS.txt）。先交 BS-GLOBAL 一页 IDEA，再自行连续开轮 FB-1、FB-2、FB-3……
+· Opus：反驳两条主线。Puck/Bill：非作者 Lean 重编。GLM/Kimi/DeepSeek：双审。
+
+二、每轮交付（同 Astra 标准）
+1. 写明本轮移除了哪个未证假设（一句话）。
+2. .md 数学报告（PROOF/TEST/GAP/IDEA 分清）+ Lean 4.16.0 源码（不用 sorry/axiom/native_decide）+ SHA-256。
+3. 绕圈自查：关键一步是否变成「一个预先固定的选择对所有行同时成立」？若是，标出并停。
+4. 三张压力表的作用：KEY-41 (24,221,245,247,253,271,277) 解 4/25；Kimi (1,11,13,45,48,56,72) 解 9/64；W_N（N≥32）解 (N+1)/(2N+1)。
+
+三、纪律
+· 只攻 WHY 全称；不逐 N、不逐表族钻洞；不加局部出口。
+· 遇反例立即改方向并报告。三轮无一般性进展即停，交复盘。
+· WEB OFF，不引外部论文；不看 Astra 的轮次稿（保持独立）。
+· 可用已签结果（A00-R 累计 87 条局部 PROOF，含 KEY-22 降一人、KEY-35 共同中心接回、KEY-39 替换下降、TF-N 引擎 TFN_Exists ⇒ F_N 成功）。
+
+终端公式（TF）OPEN · WHY OPEN · 关网（WEB OFF）· 不开 Q · 不上墙、不改台账

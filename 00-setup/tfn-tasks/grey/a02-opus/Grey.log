@@ -1,0 +1,68 @@
+/tmp/tmp.5smdqXl3Ua/Grey.lean:58:8: warning: 'exact (mul_le_mul_left hq).mp hk2' tactic does nothing
+note: this linter can be disabled with `set_option linter.unusedTactic false`
+/tmp/tmp.5smdqXl3Ua/Grey.lean:72:8: warning: 'exact hj.symm.dvd_of_dvd_mul_left (by rwa [mul_comm] at hd)' tactic does nothing
+note: this linter can be disabled with `set_option linter.unusedTactic false`
+/tmp/tmp.5smdqXl3Ua/Grey.lean:58:8: warning: this tactic is never executed
+note: this linter can be disabled with `set_option linter.unreachableTactic false`
+/tmp/tmp.5smdqXl3Ua/Grey.lean:72:8: warning: this tactic is never executed
+note: this linter can be disabled with `set_option linter.unreachableTactic false`
+/tmp/tmp.5smdqXl3Ua/Grey.lean:105:8: warning: 'exact (mul_le_mul_left hq).mp h2' tactic does nothing
+note: this linter can be disabled with `set_option linter.unusedTactic false`
+/tmp/tmp.5smdqXl3Ua/Grey.lean:105:8: warning: this tactic is never executed
+note: this linter can be disabled with `set_option linter.unreachableTactic false`
+/tmp/tmp.5smdqXl3Ua/Grey.lean:141:8: warning: 'exact Int.isCoprime_iff_gcd_eq_one.mpr (by simpa using (Nat.coprime_primes hp hp').mpr hne)' tactic does nothing
+note: this linter can be disabled with `set_option linter.unusedTactic false`
+/tmp/tmp.5smdqXl3Ua/Grey.lean:141:8: warning: this tactic is never executed
+note: this linter can be disabled with `set_option linter.unreachableTactic false`
+/tmp/tmp.5smdqXl3Ua/Grey.lean:162:8: warning: 'simp [Finset.filter_card_add_filter_neg_card_eq_card]' tactic does nothing
+note: this linter can be disabled with `set_option linter.unusedTactic false`
+/tmp/tmp.5smdqXl3Ua/Grey.lean:163:8: warning: '(have h :=
+    Finset.filter_card_add_filter_neg_card_eq_card (s := (Finset.univ : Finset (Fin n)))
+      (fun i => IsCoprime (w i) (q : ℤ));
+  simpa using h)' tactic does nothing
+note: this linter can be disabled with `set_option linter.unusedTactic false`
+/tmp/tmp.5smdqXl3Ua/Grey.lean:179:10: warning: 'exact Int.isCoprime_iff_gcd_eq_one.mpr (by simpa using Nat.Coprime.symm hu.2)' tactic does nothing
+note: this linter can be disabled with `set_option linter.unusedTactic false`
+/tmp/tmp.5smdqXl3Ua/Grey.lean:162:8: warning: this tactic is never executed
+note: this linter can be disabled with `set_option linter.unreachableTactic false`
+/tmp/tmp.5smdqXl3Ua/Grey.lean:163:8: warning: this tactic is never executed
+note: this linter can be disabled with `set_option linter.unreachableTactic false`
+/tmp/tmp.5smdqXl3Ua/Grey.lean:179:10: warning: this tactic is never executed
+note: this linter can be disabled with `set_option linter.unreachableTactic false`
+/tmp/tmp.5smdqXl3Ua/Grey.lean:379:41: warning: 'exact Int.gcd_dvd_left _ _' tactic does nothing
+note: this linter can be disabled with `set_option linter.unusedTactic false`
+/tmp/tmp.5smdqXl3Ua/Grey.lean:380:42: warning: 'exact Int.gcd_dvd_right _ _' tactic does nothing
+note: this linter can be disabled with `set_option linter.unusedTactic false`
+/tmp/tmp.5smdqXl3Ua/Grey.lean:381:41: warning: 'exact Int.gcd_dvd_left _ _' tactic does nothing
+note: this linter can be disabled with `set_option linter.unusedTactic false`
+/tmp/tmp.5smdqXl3Ua/Grey.lean:382:42: warning: 'exact Int.gcd_dvd_right _ _' tactic does nothing
+note: this linter can be disabled with `set_option linter.unusedTactic false`
+/tmp/tmp.5smdqXl3Ua/Grey.lean:379:41: warning: this tactic is never executed
+note: this linter can be disabled with `set_option linter.unreachableTactic false`
+/tmp/tmp.5smdqXl3Ua/Grey.lean:380:42: warning: this tactic is never executed
+note: this linter can be disabled with `set_option linter.unreachableTactic false`
+/tmp/tmp.5smdqXl3Ua/Grey.lean:381:41: warning: this tactic is never executed
+note: this linter can be disabled with `set_option linter.unreachableTactic false`
+/tmp/tmp.5smdqXl3Ua/Grey.lean:382:42: warning: this tactic is never executed
+note: this linter can be disabled with `set_option linter.unreachableTactic false`
+/tmp/tmp.5smdqXl3Ua/Grey.lean:392:41: warning: 'exact Int.gcd_dvd_left _ _' tactic does nothing
+note: this linter can be disabled with `set_option linter.unusedTactic false`
+/tmp/tmp.5smdqXl3Ua/Grey.lean:393:42: warning: 'exact Int.gcd_dvd_right _ _' tactic does nothing
+note: this linter can be disabled with `set_option linter.unusedTactic false`
+/tmp/tmp.5smdqXl3Ua/Grey.lean:394:41: warning: 'exact Int.gcd_dvd_left _ _' tactic does nothing
+note: this linter can be disabled with `set_option linter.unusedTactic false`
+/tmp/tmp.5smdqXl3Ua/Grey.lean:395:42: warning: 'exact Int.gcd_dvd_right _ _' tactic does nothing
+note: this linter can be disabled with `set_option linter.unusedTactic false`
+/tmp/tmp.5smdqXl3Ua/Grey.lean:392:41: warning: this tactic is never executed
+note: this linter can be disabled with `set_option linter.unreachableTactic false`
+/tmp/tmp.5smdqXl3Ua/Grey.lean:393:42: warning: this tactic is never executed
+note: this linter can be disabled with `set_option linter.unreachableTactic false`
+/tmp/tmp.5smdqXl3Ua/Grey.lean:394:41: warning: this tactic is never executed
+note: this linter can be disabled with `set_option linter.unreachableTactic false`
+/tmp/tmp.5smdqXl3Ua/Grey.lean:395:42: warning: this tactic is never executed
+note: this linter can be disabled with `set_option linter.unreachableTactic false`
+'PT019Grey.grey_L1' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PT019Grey.grey_L2_closed' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PT019Grey.grey_L2_open' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PT019Grey.grey_L2_closed_gcd' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PT019Grey.grey_L2_open_gcd' depends on axioms: [propext, Classical.choice, Quot.sound]

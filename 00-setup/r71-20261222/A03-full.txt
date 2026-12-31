@@ -1,0 +1,44 @@
+./PT019-R71-A00-E.md: OK
+./inputs/PT019-R71-card.txt: OK
+./obstruction.py: OK
+./out/obstruction.txt: OK
+./out/rational.txt: OK
+./out/scan.txt: OK
+./rational.py: OK
+./replay.sh: OK
+./scan.cpp: OK
+b 8 components 6 P False G True
+  0 7/30 11/42 5 7 1 2 6 1 3 True None
+  -36 13/36 11/30 6 5 2 2 1 2 1 False None
+  -12 19/42 17/36 7 6 3 3 5 3 2 True 19/42
+  -12 19/36 23/42 6 7 3 4 5 2 3 True 19/36
+  -36 19/30 23/36 5 6 3 4 1 1 2 False None
+  0 31/42 23/30 7 5 5 4 6 3 1 True None
+b 7 components 4 P True G True
+  0 13/48 11/36 8 6 2 2 10 3 1 True None
+  30 13/30 17/36 5 6 2 3 7 6 1 True 19/42
+  30 19/36 17/30 6 5 3 3 7 1 6 True 19/36
+  0 25/36 35/48 6 8 4 6 10 1 3 True None
+b 90 components 24 P True G False
+  800 1/32 1/32 1 31 0 1 0 27 25 False 1/32
+outside deletion-gcd domain: (18, 27, 32) (Fraction(1, 72), Fraction(3, 128))
+small pair [(Fraction(4, 33), Fraction(14, 99), [1]), (Fraction(1, 11), Fraction(4, 33), [0])]
+N30 31/1830 481/930
+shared component family 238 PASS
+(1, 4, 5, 11) 2 [(4, 5, 1, 11, 0, 3, [(Fraction(39, 220), Fraction(1, 5), [0]), (Fraction(37, 220), Fraction(1, 4), [0])]), (4, 5, 11, 1, 8, 1, [(Fraction(4, 55), Fraction(21, 220), [8]), (Fraction(1, 44), Fraction(23, 220), [8])])]
+P from b=11 55 3/10 9/25 4 5 1 2 6 5 1 True 3/10
+N=4 bound=110 215820 64901 64901 0
+N=5 bound=62 557845 339906 339906 0
+N=6 bound=42 850668 676662 676544 118
+N=7 bound=33 1107568 1014873 1014730 143
+N=8 bound=28 1184040 1136934 1136863 71
+N=9 bound=26 1562275 1538535 1538500 35
+N=10 bound=25 2042975 2036303 2036240 63
+total 7521191 6808114 6807684 430
+stress 500000 408315 408310 5
+R71 full PASS
+
+real	0m8.941s
+user	0m8.198s
+sys	0m0.574s
+rc=0

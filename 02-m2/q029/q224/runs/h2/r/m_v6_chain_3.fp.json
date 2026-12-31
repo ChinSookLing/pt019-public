@@ -1,0 +1,9 @@
+{
+ "calls": 2,
+ "gate_cmp": 7,
+ "gate_k1": 1,
+ "gate_k6": 1,
+ "gate_mod": 7,
+ "miss": 2,
+ "miss_gate": 2
+}

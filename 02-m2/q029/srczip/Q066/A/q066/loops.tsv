@@ -1,0 +1,20 @@
+id	component	loop (location)	object	count unit	upper bound	depends on	evidence	status	exit
+A49-H0	A49-T01 / HKZ	S-HKZ level loop (frozen code line: GAP)	rank-m lattice, m<=4	levels	<= m-1 <= 3	frozen	Q066 sec 1.1	PROOF candidate	HKZ basis returned
+A49-H1	A49-T01 / HKZ	LLL(3/4) inside each level	projected lattice basis	swaps	<= log_{4/3}(Phi0 * d_s(P)^(m-1)); Phi0 = prod_{i<m} d_i(start), d_s(P) = Gram det of the fixed prefix	input	Q066 sec 1.2 (LLL-T potential, integer after scaling by d_s(P)); hkz.out	PROOF candidate	level basis LLL-reduced
+A49-H2	A49-T01 / HKZ	LLL(3/4) k-loop	projected lattice basis	rounds	<= 2*swaps + (m-1)	input	Q066 sec 1.2; hkz_levels.tsv	PROOF candidate	k = m
+A49-H3	A49-T01 / HKZ	LLL(3/4) size reduction	basis rows	row operations	<= (m-1) * rounds	input	Q066 sec 1.2	PROOF candidate	|mu| <= 1/2
+A49-H4	A49-T01 / HKZ	shortest-vector subloop (Fincke-Pohst, fixed radius R = |b1|)	coefficient vectors	enumeration nodes	m=1: 3; m=2: 12; m=3: 65; m=4: 396	frozen	Q066 sec 1.3; hkz.out (max observed 3/10/23/48)	PROOF candidate	all vectors of norm <= R listed
+A49-H5	A49-T01 / HKZ	canonical choice among shortest vectors	listed leaves	comparisons	<= 9 / 45 / 270 (m = 2/3/4)	frozen	Q066 sec 1.3	PROOF candidate	canonical shortest vector
+A49-H6	A49-T01 / HKZ	unimodular completion of the coefficient vector	c with |c|_inf <= 5	Euclid row/column operations	<= 5(m-1) + 1 <= 16	frozen	Q066 sec 1.4	PROOF candidate	basis with first vector v
+A49-M1	A49-T01 / mask table	|U|^2 <= 21608 branch	9,789 candidates / 146 masks	candidates	first common position <= 8,852	frozen	G3 report Q063 R1 (preprint L107-118); not re-derived here	as G3	finite branch
+A49-P1	A49-T01 / plane readout	guard branches after HKZ	labels	labels	<= prod(|p_i|+|q_i|); D <= Dmax(Z) in {647,4630,246,728,289,521,332,540}	frozen	G3 report Q063 R1 (preprint L270, L280); not re-derived here	as G3	readout
+C45-L1	C45 / LLL delta=1	delta = 1 LLL (frozen code line: GAP)	integer lattice basis, rank n	swaps	<= sum_{i<n} (d_i(B0) - 1) <= sum_{i<n} (N2^i - 1), N2 = max_j |b_j|^2 of the input basis	input (frozen if input norms are capped by a frozen constant)	Q066 sec 2; lll1.out	PROOF candidate (conditional on C-conformance)	Lovasz(1) and size-reduced basis
+C45-L2	C45 / LLL delta=1	k-loop	basis	rounds	<= 2*swaps + (n-1)	input	Q066 sec 2.3; lll1_runs.tsv	PROOF candidate	k = n
+C45-L3	C45 / LLL delta=1	size reduction	basis rows	row operations	<= (n-1) * rounds	input	Q066 sec 2.3	PROOF candidate	|mu| <= 1/2
+C45-P1	C45 / pair denominators	15 pair denominators d = u_i + u_j, a in [1, d-1]	numerators	integer tests	<= 5*sum(u) - 15	input	G3 report Q063 R3 (from Q040 L118)	as G3	first accepted a/d
+C45-R2	C45 / route 2	q in {343,1183,1274,2197,4459}, k <= q/2	k	candidates	<= 4,726 (= sum floor(q/2))	frozen	G3 report Q063 R3 (t7.py L37-63); arithmetic here	as G3	fixed-denominator time
+C45-R3	C45 / route 3	label lines and frozen loops	lines / loops	lines; loops	<= 17,554 lines; <= 746,644 loops	frozen	preprint L437, L460 (self-marked TEST, L462)	TEST	route-3 time
+W6-T1	A49-T01 centre (CL7)	tau loop of Lemma W(7)	tau	values	<= 6(r-2)+1 <= 19	frozen	Q058 sec 2; Q062	PROOF (signed)	w with all l.w != 0
+F5-A1	F5-INT centre (CL6)	alpha steps	attempts	attempts	<= 5	frozen	Q065 sec 1 (f5int.py L24-28)	per ruling	closed 1/5 time
+OUT-6	CL6 subthreshold table	members of F_A	primitive x, |x|_1 <= 15L	calls of A49-T01	<= 2(15L)^2 + 30L + 1	family	G3 report Q063 R1	as G3	one call per member
+OUT-7	CL7 subthreshold table	members of F_A	primitive x, |x|_1 <= 21L	calls of C45	<= 2(21L)^2 + 42L + 1	family	G3 report Q063 R3	as G3	one call per member

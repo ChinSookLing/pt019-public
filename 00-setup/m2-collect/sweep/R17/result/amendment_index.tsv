@@ -1,0 +1,27 @@
+cell	round	member	code	original_row
+S007	R05	result/r04_addendum.tsv	X	S007 | X | X | Q090-A00 archival counterexample ruling and Q100 historical crash receipts | Old frozen v1 source and original raw cases absent
+S008	R05	result/r04_addendum.tsv	T	S008 | T | T | Q100 historical plan 136 tasks, 56526 rows, 0 failures recounted | Tasks tarball absent; no new K11 run
+S011	R05	result/r04_addendum.tsv	T	S011 | K | T | Q183-A00 original section 2 adopts exclusive_coeffmax; cross-pinned to R01 | Conditional accounted P7 only; original Q177 coefficient files absent
+S007	R06	result/r05_addendum.tsv	X	S007 | X | X | Hesper confirms original old poly45 source not archived | permanent historical raw evidence GAP
+S008	R06	result/r05_addendum.tsv	T	S008 | T | T | Hesper confirms Q100 tasks.tar.gz not archived | permanent historical per-case evidence GAP
+S014	R06	result/r05_addendum.tsv	T	S014 | T | T | Q182 4 and Q172 original rebuilt twice; 8 local tests | no whole-chain claim
+S015	R06	result/r05_addendum.tsv	T	S015 | T | T | Q172 original v9 swap seven rc=0; 30 digest receipt | original Q170 and swapped output files not included; no fresh chain replay
+S018	R06	result/r05_addendum.tsv	P	S018 | T | P | Q179 2.6 three-round symbolic trace; frozen 2996/2996; original X0 20000 | A00 review only for universal k=3-inclusive lower bound, not SRM upper
+S019	R06	result/r05_addendum.tsv	K	S019 | K | K | Q179 case C; K/M witnesses reproduced | SRM/TB upper invariant open
+S020	R06	result/r05_addendum.tsv	K	S020 | K | K | Q172 conditional S-UNR caps recomputed | SRM assumption and natural reachability open
+S022	R06	result/r05_addendum.tsv	T	S022 | T | T | Q180 A05/Hesper original; 111/111 evals 54/54 ceil and both UMN polynomials | DeepSeek 64% read; no 28/70 adopted
+S023	R07	result/r06_addendum.tsv	T	S023 | T* | T | Q185 and Q222 section 5; 42 model checks | actual pow/inverse/count/width/model binding
+S028	R07	result/r06_addendum.tsv	T	S028 | T* | T | Q186 original 14 rows; Q222 section 6 all mapped | 14 dispositions not 14 closures; six Q217/Q221 files absent
+S029	R07	result/r06_addendum.tsv	T	S029 | T* | T | Q185 16/16 pins, 9/9 entries; Q222 section 5 | GAP-0/3, actual implementation GAP-1; GAP-4 field clarified
+S030	R08	result/r07_addendum.tsv	T	S030 | T pending Q195 | T | Q195 section 1; original S3 replay
+S031	R08	result/r07_addendum.tsv	T	S031 | T pending Q195 | T | Q195 section 2; h=e+1 and q_accept=161
+S032	R08	result/r07_addendum.tsv	T	S032 | T pending D43 | T | D43 43 site set, 42 triggers; Q197 section 3; 473 ordinal OPEN
+S033	R08	result/r07_addendum.tsv	T	S033 | T raw pending | T | Q199 S1 65+4 set match and replay
+S034	R08	result/r07_addendum.tsv	T	S034 | T raw pending | T | Q195 section 2 and Q194 S3 replay; Q197 24T+25 cold / 3 hot
+S035	R09	result/r08_addendum.tsv	X	S035 | X | Historical Q200 matrix 53>47 | None for rejected conjecture
+S036	R09	result/r08_addendum.tsv	T	S036 | T | S2A prior R08 pass | No new obligation
+S037	R09	result/r08_addendum.tsv	T	S037 | T | 268 unique site ids, S2B/C/D originals 63 files x2; Q209 accepts TEST | Not proof closure
+S038	R09	result/r08_addendum.tsv	K	S038 | K | Original E(n) exact 295236 points | Real listsort control-flow binding
+S039	R09	result/r08_addendum.tsv	K	S039 | K | Q208/Q209 signed scope and exact event count | ZR internal widths and runtime
+S040	R10	result/r09_addendum.tsv	T	S040 | T | T | S4 original 24/24; 17 TSV x2 original replay; exact max coefficients matched; remove original-pack pending
+S041	R10	result/r09_addendum.tsv	T	S041 | T | T | T6 FINAL 124/124; actual 60 raw file SHA, 14713 integer closed certificates; remove original-pack pending; no whole T6 rerun

@@ -1,0 +1,23 @@
+✔ [2/9] Built TFN_Spec_v02
+ℹ [3/9] Built A00_Offer
+info: ./././Spec/A00_Offer.lean:73:0: 'PT019Spec.A00V02.noFuel' depends on axioms: [propext]
+info: ./././Spec/A00_Offer.lean:74:0: 'PT019Spec.A00V02.charge_positive' depends on axioms: [propext, Quot.sound]
+info: ./././Spec/A00_Offer.lean:75:0: 'PT019Spec.A00V02.final_of_named' depends on axioms: [propext]
+info: ./././Spec/A00_Offer.lean:76:0: 'PT019Spec.A00V02.named_correct' depends on axioms: [propext]
+ℹ [4/9] Built TFN_Final
+info: ./././Spec/TFN_Final.lean:27:0: 'PT019Spec.final_of_final_named' depends on axioms: [propext]
+info: ./././Spec/TFN_Final.lean:28:0: 'PT019Spec.exists_of_final_named' depends on axioms: [propext]
+✔ [5/9] Built Layout
+ℹ [6/9] Built Box
+info: ./././Form/Box.lean:1381:0: 'PT019Spec.T5R3Box.closeIf' depends on axioms: [propext]
+✔ [7/9] Built InitWrite
+ℹ [8/9] Built Prologue
+info: ./././R6/Prologue.lean:2440:0: 'PT019Spec.T5R6.P_tgtOk' does not depend on any axioms
+info: ./././R6/Prologue.lean:2441:0: 'PT019Spec.T5R6.step_pc_form' depends on axioms: [propext, Quot.sound]
+info: ./././R6/Prologue.lean:2442:0: 'PT019Spec.T5R6.prologue_step' depends on axioms: [propext, Quot.sound]
+✔ [9/9] Built AbsLoop
+Build completed successfully.
+
+real	1m52.946s
+user	0m18.175s
+sys	0m3.294s

@@ -1,0 +1,22 @@
+# PT019-Q107 python 3.12.16 Linux-6.12.110+-aarch64-with-glibc2.41; recursion limit 1000; poly45 v2 sha a9ce1a4c46adc9ac8a968fee28c8d4385eb313295dcc01eb093284d12a53e44e
+#DC seed=1071 (targeted) seed=1072 (in-situ planes, 41 replayed incl. Q087 first) N_targeted=30000 in-situ clip calls=87773 secs=18.4
+#sub	input	n	out_empty	out_point	out_segment	out_general	zero_endpoint	dedupe_fired
+DC-S	point	2135	1202	933	0	0	36	0
+DC-S	segment	48	26	0	22	0	0	2
+DC-S	general	85590	46290	176	2	39122	1158	646
+DC-T:edge	point	1731	0	1731	0	0	1731	547
+DC-T:edge	segment	1765	0	0	1765	0	1765	0
+DC-T:edge	general	1685	0	0	842	843	1685	842
+DC-T:rand	point	1695	853	842	0	0	21	243
+DC-T:rand	segment	1604	677	21	906	0	34	256
+DC-T:rand	general	1709	549	15	4	1141	74	54
+DC-T:thru1	point	3282	0	3282	0	0	3282	990
+DC-T:thru1	segment	3412	0	1504	1908	0	3412	1814
+DC-T:thru1	general	3203	0	724	183	2296	3203	2277
+DC-T:thru2	point	1679	0	1679	0	0	1679	497
+DC-T:thru2	segment	1653	0	0	1653	0	1653	0
+DC-T:thru2	general	1648	0	0	593	1055	1648	1039
+DC-T:touch	point	1663	0	1663	0	0	1663	498
+DC-T:touch	segment	1636	0	739	897	0	1636	903
+DC-T:touch	general	1635	0	367	120	1148	1635	1153
+DC total=117773 failures=0 VERDICT ALL-PASS (TEST)

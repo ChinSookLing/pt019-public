@@ -1,0 +1,6 @@
+R44-M ceil ineq violations 0
+3.3 d=18 moving 8 total votes 18
+3.3 strong k found [1, 2, 3]
+4.3 p 7 q 5 s in S_E True t all parent-safe True same winding True E at t True
+4.3 p 11 q 9 s in S_E True t all parent-safe True same winding True E at t True
+4.3 p 13 q 11 s in S_E True t all parent-safe True same winding True E at t True

@@ -1,0 +1,11 @@
+(1, 5, 11, 12) 7/24 (1, Fraction(1, 8), Fraction(1, 6))
+(1, 2, 3, 4) None None
+miss 1 1/8 ((Fraction(1, 20), Fraction(7, 40), Fraction(3, 10)), Fraction(3, 40))
+miss 2 9/16 ((Fraction(19, 80), Fraction(9, 80), Fraction(1, 20)), Fraction(3, 40))
+miss 3 1/3 ((Fraction(2, 15), Fraction(2, 15), Fraction(2, 15)), Fraction(1, 5))
+miss 4 1/4 ((Fraction(1, 20), Fraction(3, 10), Fraction(1, 20)), Fraction(1, 5))
+reselected 3/16 + 1/80 = 1/5
+(-2, 10, 22, -24) 2017/13200 (2, Fraction(1, 16), Fraction(1501, 1650))
+(1, 1, -5) 1/2 (1, Fraction(1, 2), Fraction(0, 1))
+(1,) 1/2 None
+(2, 3) 1/5 None

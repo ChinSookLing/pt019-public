@@ -1,0 +1,19 @@
+N	dim_L	rank	A_bits	x_bits	W_bits	V_bits	D_bits	status
+6	1	4	17	54*b^0 + 1*b^1	71	90	93	CP02 successful descent; Q157; conditional
+6	1	3	91	185*b^0 + 1*b^1	287	380	383	CP02 successful descent; Q157; conditional
+6	1	2	349	351*b^0 + 1*b^1	350	700	703	CP02 successful descent; Q157; conditional
+6	2	3	74	151*b^0 + 1*b^1	236	312	315	CP02 successful descent; Q157; conditional
+6	2	2	288	290*b^0 + 1*b^1	289	578	581	CP02 successful descent; Q157; conditional
+6	3	2	279	281*b^0 + 1*b^1	280	560	563	CP02 successful descent; Q157; conditional
+6	4	2	279	281*b^0 + 1*b^1	280	560	563	CP02 successful descent; Q157; conditional
+7	1	5	17	74*b^0 + 1*b^1	83	104	273	CP02 successful descent; Q157; conditional
+7	1	4	97	296*b^0 + 1*b^1	313	413	891	CP02 successful descent; Q157; conditional
+7	1	3	381	765*b^0 + 1*b^1	1159	1543	3151	CP02 successful descent; Q157; conditional
+7	1	2	1391	1393*b^0 + 1*b^1	1392	2783	5631	CP02 successful descent; Q157; conditional
+7	2	4	77	234*b^0 + 1*b^1	253	333	731	CP02 successful descent; Q157; conditional
+7	2	3	307	616*b^0 + 1*b^1	937	1247	2559	CP02 successful descent; Q157; conditional
+7	2	2	1123	1125*b^0 + 1*b^1	1124	2248	4561	CP02 successful descent; Q157; conditional
+7	3	3	289	582*b^0 + 1*b^1	883	1175	2415	CP02 successful descent; Q157; conditional
+7	3	2	1062	1064*b^0 + 1*b^1	1063	2125	4315	CP02 successful descent; Q157; conditional
+7	4	2	20	22*b^0 + 1*b^1	21	42	149	CP02 successful descent; Q157; conditional
+7	5	2	20	22*b^0 + 1*b^1	21	42	149	CP02 successful descent; Q157; conditional

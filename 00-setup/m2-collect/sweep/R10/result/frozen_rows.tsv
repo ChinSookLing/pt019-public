@@ -1,0 +1,10 @@
+id	row	item	original_status
+S043	M2 現在 12-11	n(n−1)/2 · 反例	COUNTEREXAMPLE
+S044	M2 現在 12-11	FP 起點 2^53 · 反例	COUNTEREXAMPLE
+S045	M2 現在 12-11	T3c 無並列錯序 · 反例	COUNTEREXAMPLE
+S046	M2 現在 12-11	CL6 P5-b · 凍結 TEST 基線	TEST·終點
+S047	M2 現在 12-11	g2cl7_v4・v5-test · G6 候選 TEST	TEST·終點
+S048	M2 現在 12-11	R7 建表規模 · GAP	OPEN/GAP
+S049	M2 現在 12-11	自然可達 Q213 · TEST・Q216 已裁	TEST·終點
+S050	M2 現在 12-11	LR7-IP Q214 · Q217 已審 TEST	TEST·終點
+S051	M2 現在 12-11	站 407 listsort · 源級 GAP	OPEN/GAP

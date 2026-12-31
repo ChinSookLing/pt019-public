@@ -1,0 +1,17 @@
+{
+ "args": [
+  "replay",
+  "replay45",
+  "/tmp/pt019a/02-m2/q029/q126/logs/chain45.out",
+  "all"
+ ],
+ "cfg": "v5",
+ "cpus": 2,
+ "python": "3.12.16",
+ "ru_maxrss_kib": 110376,
+ "ru_stime_s": 0.117,
+ "ru_utime_s": 33.67,
+ "script": "q132/run132.py",
+ "wall_s_script": 34.76,
+ "wall_s_total": 34.947
+}

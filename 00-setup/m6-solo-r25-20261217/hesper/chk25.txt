@@ -1,0 +1,5 @@
+§3 safe grid [21, 39, 40, 41, 42]
+§6 N=6 front group whole-window safe [True, True, True, True] all safe at t True last at t True
+§5.3 endpoints >1-1/(2k) k=3..199 True
+§5.2 True
+§6 middle row 1135297 whole-window safe True

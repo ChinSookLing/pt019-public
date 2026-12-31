@@ -1,0 +1,29 @@
+PT019-DENSE-A00-FABLE.md: OK
+lean/DenseCheck.lean: OK
+lean/DenseMiss.lean: OK
+lean/Exclude1.lean: OK
+lean/Exclude2.lean: OK
+lean/TFN_Spec_v02.lean: OK
+lean/Window.lean: OK
+scale.py: OK
+verify.py: OK
+expected.txt: OK
+build.sh: OK
+replay.sh: OK
+axioms.txt: OK
+Lean (version 4.16.0, aarch64-unknown-linux-gnu, commit 128a1e6b0a82, Release)
+Building TFN_Spec_v02
+Building Window
+Building DenseCheck
+Building DenseMiss
+Building Exclude1
+Building Exclude2
+'PT019Spec.DF.lowHoleStop' depends on axioms: [propext, Quot.sound]
+'PT019Spec.DF.readOne' depends on axioms: [propext, Quot.sound]
+'PT019Spec.DF.readTwo' depends on axioms: [propext, Quot.sound]
+'PT019Spec.DF.readA1' depends on axioms: [propext, Quot.sound]
+'PT019Spec.DF.readA2' depends on axioms: [propext, Quot.sound]
+'PT019Spec.DF.earlyA2' depends on axioms: [propext, Quot.sound]
+'PT019Spec.DF.missOne' depends on axioms: [propext, Quot.sound]
+'PT019Spec.DF.missTwo' depends on axioms: [propext, Quot.sound]
+DENSE A00 FABLE Lean PASS

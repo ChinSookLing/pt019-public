@@ -1,0 +1,6 @@
+iso N=16 rows 15 ==m True distinct True gcd 1
+ at 1/Q min 1/16 theta 1/16  at 3/Q min 3/16 beta 1/15
+ every q<=N divides a row True
+ 1/Q±eps safe? [False, False]
+pos Q=11 N 6 rows 5 ==m True gcd 1 at 1/Q [Fraction(2, 11)] theta,beta 1/6 1/5  at 2/Q min 4/11
+§3 u beta [True, True, True, True] x theta all [True, True, True, True, True] same turns [True, True, True, True]

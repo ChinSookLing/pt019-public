@@ -1,0 +1,39 @@
+N	scope	records	integer_check
+5	F5 certify2 F3	15	TEST
+5	F5 certify2 U3-2+1	239	TEST
+5	F5 certify2 U3-T1	1	TEST
+5	F5 certify2 U3-T2	12	TEST
+5	F5 certify2 m0	143	TEST
+5	F5 certify2 m2	19	TEST
+5	F5 umn_r3 F3	2314	TEST
+5	F5 umn_r3 U3-2+1	725	TEST
+5	F5 umn_r3 U3-T0	1	TEST
+5	F5 umn_r3 U3-T1	7	TEST
+5	F5 umn_r3 U3-T2	156	TEST
+5	F5 umn_r3 m0	954	TEST
+5	F5 umn_r3 m2	130	TEST
+5	F5 umn_r3 m3	5	TEST
+5	F5 umn_r4 F3	1999	TEST
+5	F5 umn_r4 U3-2+1	634	TEST
+5	F5 umn_r4 U3-T1	8	TEST
+5	F5 umn_r4 U3-T2	145	TEST
+5	F5 umn_r4 m0	833	TEST
+5	F5 umn_r4 m2	154	TEST
+5	F5 umn_r4 m3	9	TEST
+5	F5 zr_stress2 F3	2722	TEST
+5	F5 zr_stress2 U3-2+1	982	TEST
+5	F5 zr_stress2 U3-T1	15	TEST
+5	F5 zr_stress2 U3-T2	219	TEST
+5	F5 zr_stress2 m0	1592	TEST
+5	F5 zr_stress2 m2	187	TEST
+5	F5 zr_stress2 m3	8	TEST
+6	A49 finite	18	TEST
+6	A49 middle-babai	45	TEST
+6	A49 rank1	81	TEST
+6	A49 rank2	21	TEST
+6	A49 rank3	32	TEST
+6	R12 table	36	TEST
+6	chain LR2-SQ	63	TEST
+6	chain ZR	28	TEST
+6	chain table	17	TEST
+6	sample final	144	TEST

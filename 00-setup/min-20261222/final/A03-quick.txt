@@ -1,0 +1,22 @@
+./PT019-MIN-A00-FINAL.md: OK
+./audit.py: OK
+./expected.txt: OK
+./inputs/A03-note.txt: OK
+./inputs/A03-quick.txt: OK
+./inputs/A04-Kimi-N1-N4.md: OK
+./inputs/A10-Qwen-M1-M4.md: OK
+./inputs/PT019-BUDGET-FABLE.zip: OK
+./inputs/PT019-MIN-A00.zip: OK
+./inputs/PT019-R70-A00-FINAL.zip: OK
+./inputs/SHA256SUMS: OK
+./replay.sh: OK
+OK    fam
+OK    budget
+elapsed 3 s
+ALL OK
+interval ratios 61503
+tight at 1/n and no strict time 39 [30, 8, 1]
+lists 3450 n=2 separate 1708
+A00 budget PASS
+MIN FINAL quick PASS
+rc=0

@@ -1,0 +1,193 @@
+{
+"calls": {
+"f5:f5int.F5int": {
+"calls": 313,
+"file": "/workspace/work/pt019/q109/run/ext/f5int/PT008-TFN-F5-INT-v1.0/F5INT/f5int.py",
+"line": 82
+},
+"f5:f5int.Nof": {
+"calls": 630,
+"file": "/workspace/work/pt019/q109/run/ext/f5int/PT008-TFN-F5-INT-v1.0/F5INT/f5int.py",
+"line": 46
+},
+"f5:f5int.U3": {
+"calls": 210,
+"file": "/workspace/work/pt019/q109/run/ext/f5int/PT008-TFN-F5-INT-v1.0/F5INT/f5int.py",
+"line": 51
+},
+"f5:f5int.deg": {
+"calls": 210,
+"file": "/workspace/work/pt019/q109/run/ext/f5int/PT008-TFN-F5-INT-v1.0/F5INT/f5int.py",
+"line": 47
+},
+"f5:f5int.dist": {
+"calls": 2697,
+"file": "/workspace/work/pt019/q109/run/ext/f5int/PT008-TFN-F5-INT-v1.0/F5INT/f5int.py",
+"line": 13
+},
+"f5:f5int.ok": {
+"calls": 759,
+"file": "/workspace/work/pt019/q109/run/ext/f5int/PT008-TFN-F5-INT-v1.0/F5INT/f5int.py",
+"line": 18
+},
+"f5:f5int.v5": {
+"calls": 210,
+"file": "/workspace/work/pt019/q109/run/ext/f5int/PT008-TFN-F5-INT-v1.0/F5INT/f5int.py",
+"line": 14
+},
+"h:chain6_v6.A49Fail": {
+"calls": 1,
+"file": "/workspace/work/pt019/q109/run/chain6_v6.py",
+"line": 134
+},
+"h:chain6_v6.A_sorted": {
+"calls": 1,
+"file": "/workspace/work/pt019/q109/run/chain6_v6.py",
+"line": 648
+},
+"h:chain6_v6.F5Fail": {
+"calls": 1,
+"file": "/workspace/work/pt019/q109/run/chain6_v6.py",
+"line": 122
+},
+"h:chain6_v6.ZRBound": {
+"calls": 1,
+"file": "/workspace/work/pt019/q109/run/chain6_v6.py",
+"line": 125
+},
+"h:chain6_v6._sha": {
+"calls": 1,
+"file": "/workspace/work/pt019/q109/run/chain6_v6.py",
+"line": 71
+},
+"h:chain6_v6.a49_summary": {
+"calls": 1,
+"file": "/workspace/work/pt019/q109/run/chain6_v6.py",
+"line": 569
+},
+"h:chain6_v6.certify2": {
+"calls": 1,
+"file": "/workspace/work/pt019/q109/run/chain6_v6.py",
+"line": 217
+},
+"h:chain6_v6.check6": {
+"calls": 1,
+"file": "/workspace/work/pt019/q109/run/chain6_v6.py",
+"line": 128
+},
+"h:chain6_v6.collections_count": {
+"calls": 1,
+"file": "/workspace/work/pt019/q109/run/chain6_v6.py",
+"line": 601
+},
+"h:chain6_v6.edge": {
+"calls": 1,
+"file": "/workspace/work/pt019/q109/run/chain6_v6.py",
+"line": 618
+},
+"h:chain6_v6.f5_adapt": {
+"calls": 1,
+"file": "/workspace/work/pt019/q109/run/chain6_v6.py",
+"line": 204
+},
+"h:chain6_v6.f5_summary": {
+"calls": 1,
+"file": "/workspace/work/pt019/q109/run/chain6_v6.py",
+"line": 581
+},
+"h:chain6_v6.f5_time": {
+"calls": 1,
+"file": "/workspace/work/pt019/q109/run/chain6_v6.py",
+"line": 187
+},
+"h:chain6_v6.nrm": {
+"calls": 1,
+"file": "/workspace/work/pt019/q109/run/chain6_v6.py",
+"line": 143
+},
+"q052:m2_first.lr2sq_time": {
+"calls": 169,
+"file": "/workspace/work/pt019/q109/run/frozen/q052/m2_first.py",
+"line": 176
+},
+"q052:m2_first.ok_closed": {
+"calls": 313,
+"file": "/workspace/work/pt019/q109/run/frozen/q052/m2_first.py",
+"line": 197
+},
+"q052:m2_first.rank_exact": {
+"calls": 20,
+"file": "/workspace/work/pt019/q109/run/frozen/q052/m2_first.py",
+"line": 82
+},
+"q052:m2_first.sgn": {
+"calls": 338,
+"file": "/workspace/work/pt019/q109/run/frozen/q052/m2_first.py",
+"line": 172
+},
+"q052:tfn_sr.k_sharp": {
+"calls": 1,
+"file": "/workspace/work/pt019/q109/run/frozen/q052/src/tfn_sr.py",
+"line": 60
+},
+"q052:tfn_sr.r_bound": {
+"calls": 2,
+"file": "/workspace/work/pt019/q109/run/frozen/q052/src/tfn_sr.py",
+"line": 47
+},
+"q052:tfn_sr.s_bound": {
+"calls": 2,
+"file": "/workspace/work/pt019/q109/run/frozen/q052/src/tfn_sr.py",
+"line": 42
+},
+"q052:tfn_sr.sin_up": {
+"calls": 2,
+"file": "/workspace/work/pt019/q109/run/frozen/q052/src/tfn_sr.py",
+"line": 37
+},
+"q052:umn.construct": {
+"calls": 313,
+"file": "/workspace/work/pt019/q109/run/frozen/q052/umn.py",
+"line": 10
+},
+"q052:umn.det": {
+"calls": 2817,
+"file": "/workspace/work/pt019/q109/run/frozen/q052/umn.py",
+"line": 9
+}
+},
+"cov": {
+"f5:f5int.F5int": [
+83,
+84,
+86,
+87,
+88,
+89,
+90,
+94,
+95,
+96,
+97,
+98,
+99
+],
+"f5:f5int.v5": [
+15,
+16,
+17
+]
+},
+"chk": {
+"F5int.br.U3-2+1": 210,
+"F5int.br.m0": 103,
+"F5int.n": 313,
+"F5int.v5<=1": 313,
+"v5.n": 210,
+"v5.ok": 210
+},
+"max": {
+"F5int.v5calls": 1,
+"v5.k": 0
+}
+}

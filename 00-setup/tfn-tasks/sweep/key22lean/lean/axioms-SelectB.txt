@@ -1,0 +1,3 @@
+'GateB.find_direction' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GateB.make_step' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GateB.select' depends on axioms: [propext, Classical.choice, Quot.sound]

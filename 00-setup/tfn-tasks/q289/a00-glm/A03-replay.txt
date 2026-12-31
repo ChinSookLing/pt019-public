@@ -1,0 +1,17 @@
+PT019-Q289-A00-GLM.md: OK
+check.py: OK
+expected.txt: OK
+replay.sh: OK
+N 60 removed 2 k 30 t 1741/3540 chains 31 tree floor 70/61
+N 61 removed 29 k 47 t 1526/2013 chains 31 tree floor 71/62
+60-person control: both contacts on all odd k/64, strict safe time elsewhere
+prime condition 6000000 interval 3000000 3018750 count 1256
+chain and ratio constants OK
+shape I S 119 R 1 omitted 14
+shape I S 119 R 2 omitted 14
+shape II S 119 R 9690712164777231700912800 omitted 14
+reciprocal: direct and conditional lift OK
+N=34 least vote 1 subtime 1/34 good lifts 35/68
+N=60 S=127 outside (6); the integer branch still works
+N=60 beyond 2N, S 121 time 121/240
+Q289 GLM TEST PASS

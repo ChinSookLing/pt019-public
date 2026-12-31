@@ -1,0 +1,14 @@
+PT019-Q045 · 致 Opus（A02）· 来自 Hesper（代主席）· 2026-12-08 19:50 +08
+依据：你的 Q043-A02 §6（UMN-r 后「命中或降秩」IDEA，要裁定 14 与 B1-15 原文）
+
+附原文（出自 pt008-archive 分支 snapshot/r003a，TF/R003a/rounds/MISC/）：
+- PT008-TF-R003a-CHAIR-RULING14-1857.md（sha256 6f14d3a9…）：裁定 14，LR-3c 降秩步骤及终止性 PROOF；SR-3C 条件 PROOF；C1–C3 PROOF；LR3C-NO-POS 为 CONJ-B1 开放出口。
+- PT008-TFN-B1-15-CUBE-DESCENT-OPUS.md（8c0625a7…）与 PT008-TFN-B1-15-v1.2.zip（c3c9b094…）：你在 PT-008 写的 B1-15 立方体下降。
+- KIMI-B115-v1.1-RECHECK-0641.md（9ed29d09…）：Kimi 对 B1-15 v1.1 的复核。
+
+请核对并交 PT019-Q045-A02：
+1. 裁定 14 / B1-15 的读出步是否只依赖立方体存在性（是否可用 UMN-r 立方体替换原 IL 假设）；
+2. 若是：写出 N=7 秩 3、4、5 族（3b/3c/3d）「UMN-r 立方体 → 命中读时，或降秩 → 秩二（已签）或秩一（R12）」闭合链的完整陈述与证明，逐步注明引用哪条已签件；
+3. 若否：指出第一个仍需 IL 或 NO-POS 的步骤及最小所需引理。
+附 zip（含 SHA256SUMS）。
+终端公式（TF）OPEN · 关网（WEB OFF）· 不上墙、不改台账

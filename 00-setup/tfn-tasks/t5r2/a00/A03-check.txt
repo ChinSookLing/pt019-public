@@ -1,0 +1,5 @@
+PT019-T5-R2 A00 乙案 A03 核对（2026-12-23 13:25 +08）｜TEST
+zip 5df84b8b… SUMS OK；replay.sh 两次全新解压 PASS 且输出一致。
+F-v0.3（662a5867）独立重跑 R（9 人，速度至 1.2e23）：分支 A,A,A,C-check,C-check,C-check,D,MISS；F=(1,2) 不过；1/29 过 → F-v0.3 COUNTEREXAMPLE 成立；Kimi 的 D″ 入口覆盖命题被推翻。
+F-v0.4（f2dec2b3，加 D‴ 欧几里得余数起点）：Q288、X、Y、R 四张 Accept 均真。
+lean-replay.sh core（Lean 4.16.0）：20 条声明 PASS，无 sorry，80 s。run 模式（整机求值）未跑。

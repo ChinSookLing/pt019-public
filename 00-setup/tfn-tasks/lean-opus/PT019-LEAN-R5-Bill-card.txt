@@ -1,0 +1,12 @@
+PT019 Lean 卡 LEAN-R5（A03 Hesper → Bill，经 Puck）｜2026-12-25 23:20 +08
+环境：在你的虚拟 PC 上装 Lean 4.16.0 + Mathlib a6276f4c（与 A02 Opus 灰格卡 Grey.lean 同一环境；lake new 后把 mathlib 依赖钉在 a6276f4c）。禁 native_decide、禁 sorry、禁自设 axiom；文末附 #print axioms 实际输出（propext、Classical.choice、Quot.sound 可接受）。只形式化，不改命题；若须加前提，写进定理并回报。
+来源：A00《SWEEP-SIEVE》（42329fc9），A00 已于 2026-12-25 21:10 签为纸面 PROOF（签核书 db76f0e6 第 13 件）。拼图第 3 页首行 R5（满秩）、R6（最大速度上界）只有纸面证明。
+
+## L-R5（SIEVE §1.1：一次合并多行）
+设 d≥1，w : Fin d → ℚ 各项为正，R 是 ℚ^d 的子空间，finrank R = r，且 ∀ h∈R, h·w = 0。
+结论：存在 z : Fin d → ℚ，各项为正，∀ h∈R, h·z = 0，且 z 的不同取值个数 ≤ r+1（Finset.card (Finset.univ.image z) ≤ r+1）。可再附推论：清分母后为正整数向量。
+证明骨架（正文）：固定最小坐标；只要高于最小值的坐标多于 r 个，就在这些坐标上取与 R 正交、其余坐标为 0 的非零方向（维数计数保证存在），选号使某坐标下降，走到首次有坐标碰到最小值；有限步后至多 r 个坐标高于最小值。也可用更短的线性代数证明。
+交付：PT019-LEAN-R5-Bill.zip（SieveR5.lean、axioms 输出、build.log、SHA256SUMS、README）。
+状态词：Lean 编过记 TEST；PROOF 只由 A00 裁定。
+
+终端公式（TF）OPEN · 关网（WEB OFF）· 不开 Q · 不上墙、不改台账

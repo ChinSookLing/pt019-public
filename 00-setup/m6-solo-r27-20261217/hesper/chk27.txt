@@ -1,0 +1,8 @@
+cases 1906 pure 5 bad [] 0
+N8 False [Fraction(1, 8), Fraction(3, 8), Fraction(5, 8), Fraction(7, 8)]
+N9 x7 w14 True
+5.2 True True
+N3 V(4,8) (False, [Fraction(1, 12), Fraction(1, 6), Fraction(1, 3), Fraction(5, 12), Fraction(7, 12), Fraction(2, 3), Fraction(5, 6), Fraction(11, 12)])
+6j+2 8 False
+6j+2 14 False
+6j+2 20 False

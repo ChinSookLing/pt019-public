@@ -1,0 +1,9 @@
+PT019-T3-R2-Sol｜T3a：F-v0.2 程序一致性｜A03 Hesper → Sol｜2026-12-23
+来源：A00 T5 计划（zip fc8fb56a）；A00 Q288 乙案（zip 30bd59d1，A03 两次全新重放一致；F-v0.2 py 13ac17d2）。关网。结果记 TEST；PROOF 只由 A00 裁定。
+背景：你的 P_F01（1,193 条，包 e63eb68e）对 v0.1 已有 A03 原生 Lean run：五例 5/5、R70 50/50 一致（TEST）。v0.1 已有九人反例，候选升为 F-v0.2（只在 D 全失手且 n≥4 时加 D′）。A00 包内 after/ 已附 v0.2 机器 Program.lean、listing.txt、assemble.py（新区段 pc 239–303）。
+请：
+1. 非作者核对 after/Program.lean 是否逐分支实现 after/PT019_TFN_F_v02.py（新区段刻度、分支次序、前缀 s 传递、出口）；与你的 P_F01 对照，指出差异是否只在 D′。
+2. 若你选择沿用自己的 P_F01 另写 P_F02，请给同样格式的 K11 交接包（五例＋R70＋九人反例＋A00 回归样本）。
+3. 九人反例在 v0.2 机器上的预期：交出 156547/788991849（A03 已在 Lean 内核证 Accept）。
+交回：文本＋（如有）包与 SHA256SUMS。结论 PASS／GAP／不一致。
+终端公式（TF）OPEN · 关网（WEB OFF）· 不开 Q · 不上墙、不改台账

@@ -1,0 +1,14 @@
+31c31
+< u=514,3131,3807,4916,5430 dimL=2 | rank 3: UMN-r rho=1/330 (tau=1) k(C2)=454828; ZR failed (dist 0.00305); shortest reduced relation |b1|_inf=76, rho|b1|_1=0.409 ; rank 2: table witness 5/3645 (L=609 |x|_1=8509 15L=9135)
+---
+> u=514,3131,3807,4916,5430 dimL=2 | rank 3: UMN-r rho=1/330 (tau=1) k(C2)=454828; ZR failed (dist 0.00305); shortest reduced relation |b1|_inf=76, rho|b1|_1=0.409 ; rank 2: table witness 5783140/117318843 (L=609 |x|_1=8509 15L=9135)
+39c39
+< u=1951,3254,6253,6509,7557 dimL=1 | rank 4: UMN-r rho=1/120 (tau=2) k(C2)=51014; ZR failed (dist 0.0161); shortest reduced relation |b1|_inf=14, rho|b1|_1=0.267 ; rank 3: UMN-r rho=1/780 (tau=1) k(C2)=2816161; ZR failed (dist 0.0013); shortest reduced relation |b1|_inf=91, rho|b1|_1=0.215 ; rank 2: table witness 1/5205 (L=1166 |x|_1=10893 15L=17490)
+---
+> u=1951,3254,6253,6509,7557 dimL=1 | rank 4: UMN-r rho=1/120 (tau=2) k(C2)=51014; ZR failed (dist 0.0161); shortest reduced relation |b1|_inf=14, rho|b1|_1=0.267 ; rank 3: UMN-r rho=1/780 (tau=1) k(C2)=2816161; ZR failed (dist 0.0013); shortest reduced relation |b1|_inf=91, rho|b1|_1=0.215 ; rank 2: table witness 132068365/152970256 (L=1166 |x|_1=10893 15L=17490)
+42c42
+< u=1372,2480,2519,2595,3776 dimL=1 | rank 4: UMN-r rho=1/120 (tau=1) k(C2)=51014; ZR failed (dist 0.0267); shortest reduced relation |b1|_inf=13, rho|b1|_1=0.233 ; rank 3: UMN-r rho=1/780 (tau=1) k(C2)=2816161; ZR failed (dist 0.00266); shortest reduced relation |b1|_inf=56, rho|b1|_1=0.122 ; rank 2: table witness 10/3852 (L=877 |x|_1=4641 15L=13155)
+---
+> u=1372,2480,2519,2595,3776 dimL=1 | rank 4: UMN-r rho=1/120 (tau=1) k(C2)=51014; ZR failed (dist 0.0267); shortest reduced relation |b1|_inf=13, rho|b1|_1=0.233 ; rank 3: UMN-r rho=1/780 (tau=1) k(C2)=2816161; ZR failed (dist 0.00266); shortest reduced relation |b1|_inf=56, rho|b1|_1=0.122 ; rank 2: table witness 10422889/17685173 (L=877 |x|_1=4641 15L=13155)
+51a52
+> Q089 A49: sub-threshold calls 51 (distinct u 15), A49 branches {'rank2': 25, 'rank3': 26}, A49 fail/raise 0; CHECK6 pass 120 fail 0

@@ -1,0 +1,11 @@
+unit	high_max	rank2_max	basis
+six raw abs	6	6	one per original value
+six zero tests	0	6	rank2 only
+positivity/length/nonempty	3	1	one positivity and length/nonempty in high; one len>5 low
+padding loop condition	6	6	<=5 visits + failed guard
+padding membership integer equality	25	25	<=5 tests each comparing <=5 entries
+padding increment	5	5	c<=6
+post-padding checks and list comparison	0	6	rank2: len(S)<5 + at most five equality checks; repeated // in separate slot
+g>1 test	0	1	rank2 logging predicate
+two sort comparison allowance	25	25	conditional fixed pairwise comparison model; not pinned Timsort bound
+set equality allowance	15	15	conditional pairwise model for <=6 inputs; hash/runtime separate

@@ -1,0 +1,9 @@
+cl6 sample 49 12 logs/nat6_chain49 rc=0 wall=77s
+cl6 sample-signed 49 12 logs/nat6_chain49s rc=0 wall=76s
+cl6 edge 2 20 logs/nat6_edge rc=0 wall=3s
+cl6 zr 7 400 logs/nat6_zr7 rc=0 wall=12s
+cl7 chain 45 8 logs/nat7_chain45 rc=0 wall=313s
+cl7 stress 2 300 logs/nat7_stress rc=0 wall=22s
+cl7 edge 3 20 logs/nat7_edge rc=0 wall=2s
+direct 240 logs/dir124 rc=0 wall=241s
+DONE

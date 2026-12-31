@@ -1,0 +1,8 @@
+'Cross.between' depends on axioms: [propext, Quot.sound]
+'Cross.split' depends on axioms: [propext, Quot.sound]
+'Cross.pair_high' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cross.pair_win' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cross.seven' depends on axioms: [propext]
+'Cross.dense_case' depends on axioms: [propext, Quot.sound]
+'Cross.large_case' depends on axioms: [propext, Quot.sound]
+'Cross.sparse_case' depends on axioms: [propext, Quot.sound]

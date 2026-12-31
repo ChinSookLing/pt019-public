@@ -1,0 +1,37 @@
+./PEAK.md: OK
+./REVIEW.md: OK
+./RULING.md: OK
+./TWO.md: OK
+./check.out: OK
+./check.py: OK
+./make_small.py: OK
+./ref/PT019-M6-A00-SOLO-R27.md: OK
+./ref/PT019-R48S-A00-FABLE-RULING.zip: OK
+./ref/PT019-R48S-FABLE-SEATS.zip: OK
+./replay.sh: OK
+./small.jsonl: OK
+./two.py: OK
+./A03-lemmaC-check.out: OK
+./A03-lemmaC-check.py: OK
+./A04-Kimi-Q5-8.md: OK
+./A10-Qwen-Q1-4.md: OK
+./README.md: OK
+R48S combined TEST PASS
+fixed keys 50, two deletions per key, 100 exact certificates
+V (1, 3, 4) all components 2
+  5/12 7/16 edges [(3, 4)] centres [3, 4] height 2/7
+V (1, 2, 6) all components 4
+  1/4 7/24 edges [(1, 6)] centres [1, 6] height 2/7
+  3/8 3/8 edges [(2, 6)] centres [2, 6] height 1/4
+V (1, 2, 3, 24) all components 8
+  1/5 1/5 edges [(1, 24)] centres [1, 24] height 1/5
+  13/60 29/120 edges [(1, 24)] centres [1, 24] height 6/25
+  31/120 4/15 edges [(3, 24)] centres [3, 24] height 2/9
+  2/5 2/5 edges [(2, 3), (2, 24), (3, 24)] centres [] height 1/5
+V (1, 4, 5, 6, 7, 11, 26) all components 8
+  1/8 1/8 edges [(1, 7)] centres [1, 7] height 1/8
+  5/16 5/16 edges [(6, 26)] centres [6, 26] height 1/8
+  3/8 3/8 edges [(5, 11)] centres [5, 11] height 1/8
+  97/208 15/32 edges [(4, 11), (4, 26)] centres [4] height 2/15
+H3 independent modular checks 3..35 passed
+R48-S Fable review and TWO tests PASS

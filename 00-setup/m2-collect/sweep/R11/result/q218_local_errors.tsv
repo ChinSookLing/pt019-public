@@ -1,0 +1,10 @@
+test	observed	result
+nonprimitive	R7DomainError	PASS
+zero	R7DomainError	PASS
+mismatch	R7DomainError	PASS
+rank1	R7DomainError	PASS
+MAYBE	RuntimeError	PASS
+missing	RuntimeError	PASS
+non-dict	RuntimeError	PASS
+FORGED	RuntimeError	PASS
+NONE	None	PASS

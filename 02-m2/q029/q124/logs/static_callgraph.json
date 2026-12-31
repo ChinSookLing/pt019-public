@@ -1,0 +1,3529 @@
+{
+ "lanes": {
+  "cl6": {
+   "scope_modules": {
+    "f5:f5int": {
+     "path": "/workspace/work/pt019/q109/run/ext/f5int/PT008-TFN-F5-INT-v1.0/F5INT/f5int.py",
+     "sha": "8ac56bce72e1151779df728d997fd1f52f35d5ad4627ba0949db459ed1a2f186"
+    },
+    "q052:b14_rank2_boundary_v12": {
+     "path": "/workspace/work/pt019/q109/run/frozen/q052/src/b14_rank2_boundary_v12.py",
+     "sha": "45e0ceb37e8bb23f59df43090e6e98ce3e8262c9b1392a04da1ab719602f8f53"
+    },
+    "q052:chain6": {
+     "path": "/workspace/work/pt019/q109/run/frozen/q052/chain6.py",
+     "sha": "53a9bfe5f5f84002ddd18441003223fac82f84d6566487e05f00cbe675cf5c53"
+    },
+    "q052:m2_first": {
+     "path": "/workspace/work/pt019/q109/run/frozen/q052/m2_first.py",
+     "sha": "ef21a943889ebc74adc10bd2d175a31667ec7f69771dba95a7ac0a7beaccde39"
+    },
+    "q052:tfn_sr": {
+     "path": "/workspace/work/pt019/q109/run/frozen/q052/src/tfn_sr.py",
+     "sha": "548ef3334b0fe64b7155723203fa24c74f096ae9375a5e82f10b8471af2997e2"
+    },
+    "q052:umn": {
+     "path": "/workspace/work/pt019/q109/run/frozen/q052/umn.py",
+     "sha": "e1e0daeb2468f9c9a7883f45d655673ffde4a130138e48f330ef895d7c9e03c0"
+    },
+    "q052:zrd4": {
+     "path": "/workspace/work/pt019/q109/run/frozen/q052/zrd4.py",
+     "sha": "175ab6d45257922590160a70de06611383521a2e751257f644c62843d40b3011"
+    }
+   },
+   "entry": [
+    "f5:f5int.F5int",
+    "q052:m2_first.basis_rows",
+    "q052:m2_first.d_all_fail",
+    "q052:m2_first.entry",
+    "q052:m2_first.int_kernel",
+    "q052:m2_first.lifts",
+    "q052:m2_first.lr2sq_time",
+    "q052:m2_first.ok_closed",
+    "q052:m2_first.rank_exact",
+    "q052:tfn_sr.fold",
+    "q052:umn.construct",
+    "q052:zrd4.failure_ok",
+    "q052:zrd4.relation_basis"
+   ],
+   "functions": [
+    "f5:f5int.F3",
+    "f5:f5int.F5int",
+    "f5:f5int.Nof",
+    "f5:f5int.S3",
+    "f5:f5int.U3",
+    "f5:f5int.alpha_step",
+    "f5:f5int.deg",
+    "f5:f5int.dist",
+    "f5:f5int.in_arc",
+    "f5:f5int.line",
+    "f5:f5int.ok",
+    "f5:f5int.tally",
+    "f5:f5int.v5",
+    "q052:b14_rank2_boundary_v12.analyze_omega_2d",
+    "q052:b14_rank2_boundary_v12.analyze_omega_2d.dfs",
+    "q052:b14_rank2_boundary_v12.apply_shear_matrix",
+    "q052:b14_rank2_boundary_v12.b3_0d_bezout_readout",
+    "q052:b14_rank2_boundary_v12.b3_0d_congruence_check",
+    "q052:b14_rank2_boundary_v12.b3_1d_g2_classes",
+    "q052:b14_rank2_boundary_v12.b3_1d_readout",
+    "q052:b14_rank2_boundary_v12.b3_1d_shear_segment",
+    "q052:b14_rank2_boundary_v12.clip_poly_halfplane",
+    "q052:b14_rank2_boundary_v12.exact_lp_max_eta",
+    "q052:b14_rank2_boundary_v12.fold",
+    "q052:b14_rank2_boundary_v12.ok_int",
+    "q052:b14_rank2_boundary_v12.poly_dim",
+    "q052:b14_rank2_boundary_v12.poly_endpoints_1d",
+    "q052:b14_rank2_boundary_v12.selftest",
+    "q052:b14_rank2_boundary_v12.xgcd",
+    "q052:chain6.A_sorted",
+    "q052:chain6.certify2",
+    "q052:chain6.chain",
+    "q052:chain6.dot",
+    "q052:chain6.e0",
+    "q052:chain6.e0_lift",
+    "q052:chain6.edge",
+    "q052:chain6.ext_unit",
+    "q052:chain6.f5_time",
+    "q052:chain6.folded_relation",
+    "q052:chain6.handle",
+    "q052:chain6.k_C2",
+    "q052:chain6.nrm",
+    "q052:chain6.reduced_relations",
+    "q052:chain6.sample",
+    "q052:chain6.solve",
+    "q052:chain6.umn_r",
+    "q052:chain6.umn_r.coords",
+    "q052:chain6.zr_readout",
+    "q052:chain6.zr_stress",
+    "q052:m2_first.basis_rows",
+    "q052:m2_first.classify",
+    "q052:m2_first.d_all_fail",
+    "q052:m2_first.entry",
+    "q052:m2_first.int_kernel",
+    "q052:m2_first.lifts",
+    "q052:m2_first.lr2sq_time",
+    "q052:m2_first.minors_gcd",
+    "q052:m2_first.mu",
+    "q052:m2_first.ok_closed",
+    "q052:m2_first.piece",
+    "q052:m2_first.rank_exact",
+    "q052:m2_first.scan",
+    "q052:m2_first.sgn",
+    "q052:m2_first.strict_cnt",
+    "q052:m2_first.witness",
+    "q052:tfn_sr.B",
+    "q052:tfn_sr.fold",
+    "q052:tfn_sr.has_relation",
+    "q052:tfn_sr.has_relation.sums",
+    "q052:tfn_sr.ilp_readout",
+    "q052:tfn_sr.k_crude",
+    "q052:tfn_sr.k_sharp",
+    "q052:tfn_sr.load_solver",
+    "q052:tfn_sr.main",
+    "q052:tfn_sr.node_bound",
+    "q052:tfn_sr.pair_report",
+    "q052:tfn_sr.r_bound",
+    "q052:tfn_sr.s_bound",
+    "q052:tfn_sr.sin_up",
+    "q052:tfn_sr.strict_witness",
+    "q052:umn.construct",
+    "q052:umn.det",
+    "q052:umn.lrc_time",
+    "q052:umn.run",
+    "q052:zrd4.chain_noscan",
+    "q052:zrd4.failure_ok",
+    "q052:zrd4.gram_dets",
+    "q052:zrd4.gso",
+    "q052:zrd4.is_lll",
+    "q052:zrd4.lagrange",
+    "q052:zrd4.lll",
+    "q052:zrd4.mode_chain",
+    "q052:zrd4.mode_const",
+    "q052:zrd4.mode_lll",
+    "q052:zrd4.mode_stress",
+    "q052:zrd4.n2",
+    "q052:zrd4.relation_basis"
+   ],
+   "reach_read": [
+    "f5:f5int.F3",
+    "f5:f5int.F5int",
+    "f5:f5int.Nof",
+    "f5:f5int.S3",
+    "f5:f5int.U3",
+    "f5:f5int.alpha_step",
+    "f5:f5int.deg",
+    "f5:f5int.dist",
+    "f5:f5int.in_arc",
+    "f5:f5int.ok",
+    "f5:f5int.v5",
+    "q052:chain6.dot",
+    "q052:m2_first.basis_rows",
+    "q052:m2_first.d_all_fail",
+    "q052:m2_first.entry",
+    "q052:m2_first.int_kernel",
+    "q052:m2_first.lifts",
+    "q052:m2_first.lr2sq_time",
+    "q052:m2_first.mu",
+    "q052:m2_first.ok_closed",
+    "q052:m2_first.rank_exact",
+    "q052:m2_first.sgn",
+    "q052:tfn_sr.fold",
+    "q052:tfn_sr.has_relation",
+    "q052:tfn_sr.has_relation.sums",
+    "q052:umn.construct",
+    "q052:umn.det",
+    "q052:zrd4.failure_ok",
+    "q052:zrd4.gram_dets",
+    "q052:zrd4.gso",
+    "q052:zrd4.is_lll",
+    "q052:zrd4.lagrange",
+    "q052:zrd4.lll",
+    "q052:zrd4.n2",
+    "q052:zrd4.relation_basis"
+   ],
+   "reach_load": [
+    "q052:chain6.dot",
+    "q052:tfn_sr.k_sharp",
+    "q052:tfn_sr.r_bound",
+    "q052:tfn_sr.s_bound",
+    "q052:tfn_sr.sin_up"
+   ]
+  },
+  "cl7": {
+   "scope_modules": {
+    "f5:f5int": {
+     "path": "/workspace/work/pt019/q109/run/ext/f5int/PT008-TFN-F5-INT-v1.0/F5INT/f5int.py",
+     "sha": "8ac56bce72e1151779df728d997fd1f52f35d5ad4627ba0949db459ed1a2f186"
+    },
+    "q058:b14_rank2_boundary_v12": {
+     "path": "/workspace/work/pt019/q029/q099/frozen/q058/src/b14_rank2_boundary_v12.py",
+     "sha": "45e0ceb37e8bb23f59df43090e6e98ce3e8262c9b1392a04da1ab719602f8f53"
+    },
+    "q058:chain6": {
+     "path": "/workspace/work/pt019/q029/q099/frozen/q058/chain6.py",
+     "sha": "53a9bfe5f5f84002ddd18441003223fac82f84d6566487e05f00cbe675cf5c53"
+    },
+    "q058:chain7": {
+     "path": "/workspace/work/pt019/q029/q099/frozen/q058/chain7.py",
+     "sha": "2b0233ad7b89cf7e5f0341015caeab7dc753427ac4162ee23d4dee2e192c4d07"
+    },
+    "q058:d4": {
+     "path": "/workspace/work/pt019/q029/q099/frozen/q058/d4.py",
+     "sha": "38de71e04362583a5ea08d66bfdbeb979b8989af47e557d516c7f3262505023e"
+    },
+    "q058:g1": {
+     "path": "/workspace/work/pt019/q029/q099/frozen/q058/g1.py",
+     "sha": "e6ade9a2fe7009ccfb70054376abde31dbfc1444083295915b824ebe49340b17"
+    },
+    "q058:g7": {
+     "path": "/workspace/work/pt019/q029/q099/frozen/q058/g7.py",
+     "sha": "da32a0a335ac85c0a1edcb359d5aa8f790ea88025c9e4086da124216fd2730fa"
+    },
+    "q058:m2_first": {
+     "path": "/workspace/work/pt019/q029/q099/frozen/q058/m2_first.py",
+     "sha": "ef21a943889ebc74adc10bd2d175a31667ec7f69771dba95a7ac0a7beaccde39"
+    },
+    "q058:tfn_sr": {
+     "path": "/workspace/work/pt019/q029/q099/frozen/q058/src/tfn_sr.py",
+     "sha": "548ef3334b0fe64b7155723203fa24c74f096ae9375a5e82f10b8471af2997e2"
+    },
+    "q058:umn": {
+     "path": "/workspace/work/pt019/q029/q099/frozen/q058/umn.py",
+     "sha": "e1e0daeb2468f9c9a7883f45d655673ffde4a130138e48f330ef895d7c9e03c0"
+    },
+    "q058:zrd4": {
+     "path": "/workspace/work/pt019/q029/q099/frozen/q058/zrd4.py",
+     "sha": "175ab6d45257922590160a70de06611383521a2e751257f644c62843d40b3011"
+    }
+   },
+   "entry": [
+    "f5:f5int.F5int",
+    "q058:chain6.dot",
+    "q058:chain6.solve",
+    "q058:chain6.zr_readout",
+    "q058:g1.relation_basis5",
+    "q058:g7.basis_rows",
+    "q058:g7.d_fails_all",
+    "q058:g7.entry",
+    "q058:g7.hnf2",
+    "q058:g7.int_kernel",
+    "q058:g7.key_L",
+    "q058:g7.lifts",
+    "q058:g7.rank",
+    "q058:m2_first.int_kernel",
+    "q058:m2_first.rank_exact",
+    "q058:umn.construct",
+    "q058:umn.lrc_time",
+    "q058:zrd4.n2",
+    "q058:zrd4.relation_basis"
+   ],
+   "functions": [
+    "f5:f5int.F3",
+    "f5:f5int.F5int",
+    "f5:f5int.Nof",
+    "f5:f5int.S3",
+    "f5:f5int.U3",
+    "f5:f5int.alpha_step",
+    "f5:f5int.deg",
+    "f5:f5int.dist",
+    "f5:f5int.in_arc",
+    "f5:f5int.line",
+    "f5:f5int.ok",
+    "f5:f5int.tally",
+    "f5:f5int.v5",
+    "q058:b14_rank2_boundary_v12.analyze_omega_2d",
+    "q058:b14_rank2_boundary_v12.analyze_omega_2d.dfs",
+    "q058:b14_rank2_boundary_v12.apply_shear_matrix",
+    "q058:b14_rank2_boundary_v12.b3_0d_bezout_readout",
+    "q058:b14_rank2_boundary_v12.b3_0d_congruence_check",
+    "q058:b14_rank2_boundary_v12.b3_1d_g2_classes",
+    "q058:b14_rank2_boundary_v12.b3_1d_readout",
+    "q058:b14_rank2_boundary_v12.b3_1d_shear_segment",
+    "q058:b14_rank2_boundary_v12.clip_poly_halfplane",
+    "q058:b14_rank2_boundary_v12.exact_lp_max_eta",
+    "q058:b14_rank2_boundary_v12.fold",
+    "q058:b14_rank2_boundary_v12.ok_int",
+    "q058:b14_rank2_boundary_v12.poly_dim",
+    "q058:b14_rank2_boundary_v12.poly_endpoints_1d",
+    "q058:b14_rank2_boundary_v12.selftest",
+    "q058:b14_rank2_boundary_v12.xgcd",
+    "q058:chain6.A_sorted",
+    "q058:chain6.certify2",
+    "q058:chain6.chain",
+    "q058:chain6.dot",
+    "q058:chain6.e0",
+    "q058:chain6.e0_lift",
+    "q058:chain6.edge",
+    "q058:chain6.ext_unit",
+    "q058:chain6.f5_time",
+    "q058:chain6.folded_relation",
+    "q058:chain6.handle",
+    "q058:chain6.k_C2",
+    "q058:chain6.nrm",
+    "q058:chain6.reduced_relations",
+    "q058:chain6.sample",
+    "q058:chain6.solve",
+    "q058:chain6.umn_r",
+    "q058:chain6.umn_r.coords",
+    "q058:chain6.zr_readout",
+    "q058:chain6.zr_stress",
+    "q058:chain7.chain",
+    "q058:chain7.k_C2",
+    "q058:chain7.rank_rows",
+    "q058:chain7.sample",
+    "q058:chain7.short_rel",
+    "q058:chain7.solve",
+    "q058:chain7.umn_r",
+    "q058:chain7.umn_r.coords",
+    "q058:d4.lr2sq",
+    "q058:d4.main",
+    "q058:d4.nrm",
+    "q058:d4.ok",
+    "q058:d4.sgn",
+    "q058:d4.witness",
+    "q058:g1.U_of",
+    "q058:g1.inv_closed",
+    "q058:g1.matmul",
+    "q058:g1.mode_const",
+    "q058:g1.mode_inv",
+    "q058:g1.mode_lll",
+    "q058:g1.mode_stress",
+    "q058:g1.relation_basis5",
+    "q058:g7.V_perp",
+    "q058:g7.basis_rows",
+    "q058:g7.d_fails_all",
+    "q058:g7.det",
+    "q058:g7.dispatch",
+    "q058:g7.entry",
+    "q058:g7.hnf2",
+    "q058:g7.hodge_ok",
+    "q058:g7.in_V",
+    "q058:g7.int_kernel",
+    "q058:g7.key_L",
+    "q058:g7.key_Lambda",
+    "q058:g7.lifts",
+    "q058:g7.perm_sign",
+    "q058:g7.rank",
+    "q058:g7.sample",
+    "q058:g7.signnorm",
+    "q058:m2_first.basis_rows",
+    "q058:m2_first.classify",
+    "q058:m2_first.d_all_fail",
+    "q058:m2_first.entry",
+    "q058:m2_first.int_kernel",
+    "q058:m2_first.lifts",
+    "q058:m2_first.lr2sq_time",
+    "q058:m2_first.minors_gcd",
+    "q058:m2_first.mu",
+    "q058:m2_first.ok_closed",
+    "q058:m2_first.piece",
+    "q058:m2_first.rank_exact",
+    "q058:m2_first.scan",
+    "q058:m2_first.sgn",
+    "q058:m2_first.strict_cnt",
+    "q058:m2_first.witness",
+    "q058:tfn_sr.B",
+    "q058:tfn_sr.fold",
+    "q058:tfn_sr.has_relation",
+    "q058:tfn_sr.has_relation.sums",
+    "q058:tfn_sr.ilp_readout",
+    "q058:tfn_sr.k_crude",
+    "q058:tfn_sr.k_sharp",
+    "q058:tfn_sr.load_solver",
+    "q058:tfn_sr.main",
+    "q058:tfn_sr.node_bound",
+    "q058:tfn_sr.pair_report",
+    "q058:tfn_sr.r_bound",
+    "q058:tfn_sr.s_bound",
+    "q058:tfn_sr.sin_up",
+    "q058:tfn_sr.strict_witness",
+    "q058:umn.construct",
+    "q058:umn.det",
+    "q058:umn.lrc_time",
+    "q058:umn.run",
+    "q058:zrd4.chain_noscan",
+    "q058:zrd4.failure_ok",
+    "q058:zrd4.gram_dets",
+    "q058:zrd4.gso",
+    "q058:zrd4.is_lll",
+    "q058:zrd4.lagrange",
+    "q058:zrd4.lll",
+    "q058:zrd4.mode_chain",
+    "q058:zrd4.mode_const",
+    "q058:zrd4.mode_lll",
+    "q058:zrd4.mode_stress",
+    "q058:zrd4.n2",
+    "q058:zrd4.relation_basis"
+   ],
+   "reach_read": [
+    "f5:f5int.F3",
+    "f5:f5int.F5int",
+    "f5:f5int.Nof",
+    "f5:f5int.S3",
+    "f5:f5int.U3",
+    "f5:f5int.alpha_step",
+    "f5:f5int.deg",
+    "f5:f5int.dist",
+    "f5:f5int.in_arc",
+    "f5:f5int.ok",
+    "f5:f5int.v5",
+    "q058:chain6.dot",
+    "q058:chain6.ext_unit",
+    "q058:chain6.solve",
+    "q058:chain6.zr_readout",
+    "q058:g1.relation_basis5",
+    "q058:g7.basis_rows",
+    "q058:g7.d_fails_all",
+    "q058:g7.det",
+    "q058:g7.entry",
+    "q058:g7.hnf2",
+    "q058:g7.in_V",
+    "q058:g7.int_kernel",
+    "q058:g7.key_L",
+    "q058:g7.lifts",
+    "q058:g7.rank",
+    "q058:g7.signnorm",
+    "q058:m2_first.int_kernel",
+    "q058:m2_first.rank_exact",
+    "q058:tfn_sr.fold",
+    "q058:tfn_sr.has_relation",
+    "q058:tfn_sr.has_relation.sums",
+    "q058:umn.construct",
+    "q058:umn.det",
+    "q058:umn.lrc_time",
+    "q058:zrd4.gram_dets",
+    "q058:zrd4.gso",
+    "q058:zrd4.is_lll",
+    "q058:zrd4.lagrange",
+    "q058:zrd4.lll",
+    "q058:zrd4.n2",
+    "q058:zrd4.relation_basis"
+   ],
+   "reach_load": [
+    "q058:chain6.dot",
+    "q058:tfn_sr.k_sharp",
+    "q058:tfn_sr.r_bound",
+    "q058:tfn_sr.s_bound",
+    "q058:tfn_sr.sin_up",
+    "q058:zrd4.n2"
+   ]
+  }
+ },
+ "functions": {
+  "h:chain6_v6._sha": {
+   "module": "h:chain6_v6",
+   "name": "_sha",
+   "line": 71,
+   "kind": "FunctionDef",
+   "path": "/workspace/work/pt019/q109/chain6_v6.py"
+  },
+  "h:chain6_v6.F5Fail": {
+   "module": "h:chain6_v6",
+   "name": "F5Fail",
+   "line": 122,
+   "kind": "ClassDef",
+   "path": "/workspace/work/pt019/q109/chain6_v6.py"
+  },
+  "h:chain6_v6.ZRBound": {
+   "module": "h:chain6_v6",
+   "name": "ZRBound",
+   "line": 125,
+   "kind": "ClassDef",
+   "path": "/workspace/work/pt019/q109/chain6_v6.py"
+  },
+  "h:chain6_v6.check6": {
+   "module": "h:chain6_v6",
+   "name": "check6",
+   "line": 128,
+   "kind": "FunctionDef",
+   "path": "/workspace/work/pt019/q109/chain6_v6.py"
+  },
+  "h:chain6_v6.A49Fail": {
+   "module": "h:chain6_v6",
+   "name": "A49Fail",
+   "line": 134,
+   "kind": "ClassDef",
+   "path": "/workspace/work/pt019/q109/chain6_v6.py"
+  },
+  "h:chain6_v6.nrm": {
+   "module": "h:chain6_v6",
+   "name": "nrm",
+   "line": 143,
+   "kind": "FunctionDef",
+   "path": "/workspace/work/pt019/q109/chain6_v6.py"
+  },
+  "h:chain6_v6.dot": {
+   "module": "h:chain6_v6",
+   "name": "dot",
+   "line": 146,
+   "kind": "FunctionDef",
+   "path": "/workspace/work/pt019/q109/chain6_v6.py"
+  },
+  "h:chain6_v6.solve": {
+   "module": "h:chain6_v6",
+   "name": "solve",
+   "line": 148,
+   "kind": "FunctionDef",
+   "path": "/workspace/work/pt019/q109/chain6_v6.py"
+  },
+  "h:chain6_v6.folded_relation": {
+   "module": "h:chain6_v6",
+   "name": "folded_relation",
+   "line": 166,
+   "kind": "FunctionDef",
+   "path": "/workspace/work/pt019/q109/chain6_v6.py"
+  },
+  "h:chain6_v6.e0_lift": {
+   "module": "h:chain6_v6",
+   "name": "e0_lift",
+   "line": 173,
+   "kind": "FunctionDef",
+   "path": "/workspace/work/pt019/q109/chain6_v6.py"
+  },
+  "h:chain6_v6.f5_time": {
+   "module": "h:chain6_v6",
+   "name": "f5_time",
+   "line": 187,
+   "kind": "FunctionDef",
+   "path": "/workspace/work/pt019/q109/chain6_v6.py"
+  },
+  "h:chain6_v6.f5_adapt": {
+   "module": "h:chain6_v6",
+   "name": "f5_adapt",
+   "line": 204,
+   "kind": "FunctionDef",
+   "path": "/workspace/work/pt019/q109/chain6_v6.py"
+  },
+  "h:chain6_v6.certify2": {
+   "module": "h:chain6_v6",
+   "name": "certify2",
+   "line": 217,
+   "kind": "FunctionDef",
+   "path": "/workspace/work/pt019/q109/chain6_v6.py"
+  },
+  "h:chain6_v6.umn_r": {
+   "module": "h:chain6_v6",
+   "name": "umn_r",
+   "line": 236,
+   "kind": "FunctionDef",
+   "path": "/workspace/work/pt019/q109/chain6_v6.py"
+  },
+  "h:chain6_v6.umn_r.coords": {
+   "module": "h:chain6_v6",
+   "name": "umn_r.coords",
+   "line": 240,
+   "kind": "FunctionDef",
+   "path": "/workspace/work/pt019/q109/chain6_v6.py"
+  },
+  "h:chain6_v6.reduced_relations": {
+   "module": "h:chain6_v6",
+   "name": "reduced_relations",
+   "line": 266,
+   "kind": "FunctionDef",
+   "path": "/workspace/work/pt019/q109/chain6_v6.py"
+  },
+  "h:chain6_v6.relation_basis": {
+   "module": "h:chain6_v6",
+   "name": "relation_basis",
+   "line": 284,
+   "kind": "FunctionDef",
+   "path": "/workspace/work/pt019/q109/chain6_v6.py"
+  },
+  "h:chain6_v6.ext_unit": {
+   "module": "h:chain6_v6",
+   "name": "ext_unit",
+   "line": 297,
+   "kind": "FunctionDef",
+   "path": "/workspace/work/pt019/q109/chain6_v6.py"
+  },
+  "h:chain6_v6.zr_readout": {
+   "module": "h:chain6_v6",
+   "name": "zr_readout",
+   "line": 309,
+   "kind": "FunctionDef",
+   "path": "/workspace/work/pt019/q109/chain6_v6.py"
+  },
+  "h:chain6_v6.gso": {
+   "module": "h:chain6_v6",
+   "name": "gso",
+   "line": 344,
+   "kind": "FunctionDef",
+   "path": "/workspace/work/pt019/q109/chain6_v6.py"
+  },
+  "h:chain6_v6.signed_conditions": {
+   "module": "h:chain6_v6",
+   "name": "signed_conditions",
+   "line": 354,
+   "kind": "FunctionDef",
+   "path": "/workspace/work/pt019/q109/chain6_v6.py"
+  },
+  "h:chain6_v6.lll34": {
+   "module": "h:chain6_v6",
+   "name": "lll34",
+   "line": 364,
+   "kind": "FunctionDef",
+   "path": "/workspace/work/pt019/q109/chain6_v6.py"
+  },
+  "h:chain6_v6.rel_valid": {
+   "module": "h:chain6_v6",
+   "name": "rel_valid",
+   "line": 378,
+   "kind": "FunctionDef",
+   "path": "/workspace/work/pt019/q109/chain6_v6.py"
+  },
+  "h:chain6_v6.bound_ok": {
+   "module": "h:chain6_v6",
+   "name": "bound_ok",
+   "line": 386,
+   "kind": "FunctionDef",
+   "path": "/workspace/work/pt019/q109/chain6_v6.py"
+  },
+  "h:chain6_v6.fail_check": {
+   "module": "h:chain6_v6",
+   "name": "fail_check",
+   "line": 391,
+   "kind": "FunctionDef",
+   "path": "/workspace/work/pt019/q109/chain6_v6.py"
+  },
+  "h:chain6_v6.fchk_summary": {
+   "module": "h:chain6_v6",
+   "name": "fchk_summary",
+   "line": 411,
+   "kind": "FunctionDef",
+   "path": "/workspace/work/pt019/q109/chain6_v6.py"
+  },
+  "h:chain6_v6.chain": {
+   "module": "h:chain6_v6",
+   "name": "chain",
+   "line": 457,
+   "kind": "FunctionDef",
+   "path": "/workspace/work/pt019/q109/chain6_v6.py"
+  },
+  "h:chain6_v6._chain": {
+   "module": "h:chain6_v6",
+   "name": "_chain",
+   "line": 462,
+   "kind": "FunctionDef",
+   "path": "/workspace/work/pt019/q109/chain6_v6.py"
+  },
+  "h:chain6_v6.handle": {
+   "module": "h:chain6_v6",
+   "name": "handle",
+   "line": 507,
+   "kind": "FunctionDef",
+   "path": "/workspace/work/pt019/q109/chain6_v6.py"
+  },
+  "h:chain6_v6.sample": {
+   "module": "h:chain6_v6",
+   "name": "sample",
+   "line": 529,
+   "kind": "FunctionDef",
+   "path": "/workspace/work/pt019/q109/chain6_v6.py"
+  },
+  "h:chain6_v6.a49_summary": {
+   "module": "h:chain6_v6",
+   "name": "a49_summary",
+   "line": 569,
+   "kind": "FunctionDef",
+   "path": "/workspace/work/pt019/q109/chain6_v6.py"
+  },
+  "h:chain6_v6.f5_summary": {
+   "module": "h:chain6_v6",
+   "name": "f5_summary",
+   "line": 581,
+   "kind": "FunctionDef",
+   "path": "/workspace/work/pt019/q109/chain6_v6.py"
+  },
+  "h:chain6_v6.collections_count": {
+   "module": "h:chain6_v6",
+   "name": "collections_count",
+   "line": 601,
+   "kind": "FunctionDef",
+   "path": "/workspace/work/pt019/q109/chain6_v6.py"
+  },
+  "h:chain6_v6.e0": {
+   "module": "h:chain6_v6",
+   "name": "e0",
+   "line": 606,
+   "kind": "FunctionDef",
+   "path": "/workspace/work/pt019/q109/chain6_v6.py"
+  },
+  "h:chain6_v6.edge": {
+   "module": "h:chain6_v6",
+   "name": "edge",
+   "line": 618,
+   "kind": "FunctionDef",
+   "path": "/workspace/work/pt019/q109/chain6_v6.py"
+  },
+  "h:chain6_v6.A_sorted": {
+   "module": "h:chain6_v6",
+   "name": "A_sorted",
+   "line": 648,
+   "kind": "FunctionDef",
+   "path": "/workspace/work/pt019/q109/chain6_v6.py"
+  },
+  "h:chain6_v6.zr_stress": {
+   "module": "h:chain6_v6",
+   "name": "zr_stress",
+   "line": 651,
+   "kind": "FunctionDef",
+   "path": "/workspace/work/pt019/q109/chain6_v6.py"
+  },
+  "q052:m2_first.entry": {
+   "module": "q052:m2_first",
+   "name": "entry",
+   "line": 47,
+   "kind": "FunctionDef",
+   "path": "/workspace/work/pt019/q109/run/frozen/q052/m2_first.py"
+  },
+  "q052:m2_first.mu": {
+   "module": "q052:m2_first",
+   "name": "mu",
+   "line": 59,
+   "kind": "FunctionDef",
+   "path": "/workspace/work/pt019/q109/run/frozen/q052/m2_first.py"
+  },
+  "q052:m2_first.d_all_fail": {
+   "module": "q052:m2_first",
+   "name": "d_all_fail",
+   "line": 72,
+   "kind": "FunctionDef",
+   "path": "/workspace/work/pt019/q109/run/frozen/q052/m2_first.py"
+  },
+  "q052:m2_first.rank_exact": {
+   "module": "q052:m2_first",
+   "name": "rank_exact",
+   "line": 82,
+   "kind": "FunctionDef",
+   "path": "/workspace/work/pt019/q109/run/frozen/q052/m2_first.py"
+  },
+  "q052:m2_first.lifts": {
+   "module": "q052:m2_first",
+   "name": "lifts",
+   "line": 102,
+   "kind": "FunctionDef",
+   "path": "/workspace/work/pt019/q109/run/frozen/q052/m2_first.py"
+  },
+  "q052:m2_first.basis_rows": {
+   "module": "q052:m2_first",
+   "name": "basis_rows",
+   "line": 118,
+   "kind": "FunctionDef",
+   "path": "/workspace/work/pt019/q109/run/frozen/q052/m2_first.py"
+  },
+  "q052:m2_first.int_kernel": {
+   "module": "q052:m2_first",
+   "name": "int_kernel",
+   "line": 127,
+   "kind": "FunctionDef",
+   "path": "/workspace/work/pt019/q109/run/frozen/q052/m2_first.py"
+  },
+  "q052:m2_first.minors_gcd": {
+   "module": "q052:m2_first",
+   "name": "minors_gcd",
+   "line": 163,
+   "kind": "FunctionDef",
+   "path": "/workspace/work/pt019/q109/run/frozen/q052/m2_first.py"
+  },
+  "q052:m2_first.sgn": {
+   "module": "q052:m2_first",
+   "name": "sgn",
+   "line": 172,
+   "kind": "FunctionDef",
+   "path": "/workspace/work/pt019/q109/run/frozen/q052/m2_first.py"
+  },
+  "q052:m2_first.lr2sq_time": {
+   "module": "q052:m2_first",
+   "name": "lr2sq_time",
+   "line": 176,
+   "kind": "FunctionDef",
+   "path": "/workspace/work/pt019/q109/run/frozen/q052/m2_first.py"
+  },
+  "q052:m2_first.ok_closed": {
+   "module": "q052:m2_first",
+   "name": "ok_closed",
+   "line": 197,
+   "kind": "FunctionDef",
+   "path": "/workspace/work/pt019/q109/run/frozen/q052/m2_first.py"
+  },
+  "q052:m2_first.strict_cnt": {
+   "module": "q052:m2_first",
+   "name": "strict_cnt",
+   "line": 201,
+   "kind": "FunctionDef",
+   "path": "/workspace/work/pt019/q109/run/frozen/q052/m2_first.py"
+  },
+  "q052:m2_first.witness": {
+   "module": "q052:m2_first",
+   "name": "witness",
+   "line": 205,
+   "kind": "FunctionDef",
+   "path": "/workspace/work/pt019/q109/run/frozen/q052/m2_first.py"
+  },
+  "q052:m2_first.classify": {
+   "module": "q052:m2_first",
+   "name": "classify",
+   "line": 221,
+   "kind": "FunctionDef",
+   "path": "/workspace/work/pt019/q109/run/frozen/q052/m2_first.py"
+  },
+  "q052:m2_first.scan": {
+   "module": "q052:m2_first",
+   "name": "scan",
+   "line": 235,
+   "kind": "FunctionDef",
+   "path": "/workspace/work/pt019/q109/run/frozen/q052/m2_first.py"
+  },
+  "q052:m2_first.piece": {
+   "module": "q052:m2_first",
+   "name": "piece",
+   "line": 261,
+   "kind": "FunctionDef",
+   "path": "/workspace/work/pt019/q109/run/frozen/q052/m2_first.py"
+  },
+  "q052:tfn_sr.sin_up": {
+   "module": "q052:tfn_sr",
+   "name": "sin_up",
+   "line": 37,
+   "kind": "FunctionDef",
+   "path": "/workspace/work/pt019/q109/run/frozen/q052/src/tfn_sr.py"
+  },
+  "q052:tfn_sr.s_bound": {
+   "module": "q052:tfn_sr",
+   "name": "s_bound",
+   "line": 42,
+   "kind": "FunctionDef",
+   "path": "/workspace/work/pt019/q109/run/frozen/q052/src/tfn_sr.py"
+  },
+  "q052:tfn_sr.r_bound": {
+   "module": "q052:tfn_sr",
+   "name": "r_bound",
+   "line": 47,
+   "kind": "FunctionDef",
+   "path": "/workspace/work/pt019/q109/run/frozen/q052/src/tfn_sr.py"
+  },
+  "q052:tfn_sr.k_crude": {
+   "module": "q052:tfn_sr",
+   "name": "k_crude",
+   "line": 52,
+   "kind": "FunctionDef",
+   "path": "/workspace/work/pt019/q109/run/frozen/q052/src/tfn_sr.py"
+  },
+  "q052:tfn_sr.k_sharp": {
+   "module": "q052:tfn_sr",
+   "name": "k_sharp",
+   "line": 60,
+   "kind": "FunctionDef",
+   "path": "/workspace/work/pt019/q109/run/frozen/q052/src/tfn_sr.py"
+  },
+  "q052:tfn_sr.B": {
+   "module": "q052:tfn_sr",
+   "name": "B",
+   "line": 69,
+   "kind": "FunctionDef",
+   "path": "/workspace/work/pt019/q109/run/frozen/q052/src/tfn_sr.py"
+  },
+  "q052:tfn_sr.node_bound": {
+   "module": "q052:tfn_sr",
+   "name": "node_bound",
+   "line": 76,
+   "kind": "FunctionDef",
+   "path": "/workspace/work/pt019/q109/run/frozen/q052/src/tfn_sr.py"
+  },
+  "q052:tfn_sr.fold": {
+   "module": "q052:tfn_sr",
+   "name": "fold",
+   "line": 83,
+   "kind": "FunctionDef",
+   "path": "/workspace/work/pt019/q109/run/frozen/q052/src/tfn_sr.py"
+  },
+  "q052:tfn_sr.has_relation": {
+   "module": "q052:tfn_sr",
+   "name": "has_relation",
+   "line": 89,
+   "kind": "FunctionDef",
+   "path": "/workspace/work/pt019/q109/run/frozen/q052/src/tfn_sr.py"
+  },
+  "q052:tfn_sr.has_relation.sums": {
+   "module": "q052:tfn_sr",
+   "name": "has_relation.sums",
+   "line": 96,
+   "kind": "FunctionDef",
+   "path": "/workspace/work/pt019/q109/run/frozen/q052/src/tfn_sr.py"
+  },
+  "q052:tfn_sr.strict_witness": {
+   "module": "q052:tfn_sr",
+   "name": "strict_witness",
+   "line": 114,
+   "kind": "FunctionDef",
+   "path": "/workspace/work/pt019/q109/run/frozen/q052/src/tfn_sr.py"
+  },
+  "q052:tfn_sr.ilp_readout": {
+   "module": "q052:tfn_sr",
+   "name": "ilp_readout",
+   "line": 121,
+   "kind": "FunctionDef",
+   "path": "/workspace/work/pt019/q109/run/frozen/q052/src/tfn_sr.py"
+  },
+  "q052:tfn_sr.load_solver": {
+   "module": "q052:tfn_sr",
+   "name": "load_solver",
+   "line": 138,
+   "kind": "FunctionDef",
+   "path": "/workspace/work/pt019/q109/run/frozen/q052/src/tfn_sr.py"
+  },
+  "q052:tfn_sr.pair_report": {
+   "module": "q052:tfn_sr",
+   "name": "pair_report",
+   "line": 154,
+   "kind": "FunctionDef",
+   "path": "/workspace/work/pt019/q109/run/frozen/q052/src/tfn_sr.py"
+  },
+  "q052:tfn_sr.main": {
+   "module": "q052:tfn_sr",
+   "name": "main",
+   "line": 179,
+   "kind": "FunctionDef",
+   "path": "/workspace/work/pt019/q109/run/frozen/q052/src/tfn_sr.py"
+  },
+  "q052:b14_rank2_boundary_v12.xgcd": {
+   "module": "q052:b14_rank2_boundary_v12",
+   "name": "xgcd",
+   "line": 17,
+   "kind": "FunctionDef",
+   "path": "/workspace/work/pt019/q109/run/frozen/q052/src/b14_rank2_boundary_v12.py"
+  },
+  "q052:b14_rank2_boundary_v12.fold": {
+   "module": "q052:b14_rank2_boundary_v12",
+   "name": "fold",
+   "line": 25,
+   "kind": "FunctionDef",
+   "path": "/workspace/work/pt019/q109/run/frozen/q052/src/b14_rank2_boundary_v12.py"
+  },
+  "q052:b14_rank2_boundary_v12.ok_int": {
+   "module": "q052:b14_rank2_boundary_v12",
+   "name": "ok_int",
+   "line": 30,
+   "kind": "FunctionDef",
+   "path": "/workspace/work/pt019/q109/run/frozen/q052/src/b14_rank2_boundary_v12.py"
+  },
+  "q052:b14_rank2_boundary_v12.clip_poly_halfplane": {
+   "module": "q052:b14_rank2_boundary_v12",
+   "name": "clip_poly_halfplane",
+   "line": 35,
+   "kind": "FunctionDef",
+   "path": "/workspace/work/pt019/q109/run/frozen/q052/src/b14_rank2_boundary_v12.py"
+  },
+  "q052:b14_rank2_boundary_v12.poly_dim": {
+   "module": "q052:b14_rank2_boundary_v12",
+   "name": "poly_dim",
+   "line": 76,
+   "kind": "FunctionDef",
+   "path": "/workspace/work/pt019/q109/run/frozen/q052/src/b14_rank2_boundary_v12.py"
+  },
+  "q052:b14_rank2_boundary_v12.poly_endpoints_1d": {
+   "module": "q052:b14_rank2_boundary_v12",
+   "name": "poly_endpoints_1d",
+   "line": 91,
+   "kind": "FunctionDef",
+   "path": "/workspace/work/pt019/q109/run/frozen/q052/src/b14_rank2_boundary_v12.py"
+  },
+  "q052:b14_rank2_boundary_v12.exact_lp_max_eta": {
+   "module": "q052:b14_rank2_boundary_v12",
+   "name": "exact_lp_max_eta",
+   "line": 96,
+   "kind": "FunctionDef",
+   "path": "/workspace/work/pt019/q109/run/frozen/q052/src/b14_rank2_boundary_v12.py"
+  },
+  "q052:b14_rank2_boundary_v12.apply_shear_matrix": {
+   "module": "q052:b14_rank2_boundary_v12",
+   "name": "apply_shear_matrix",
+   "line": 132,
+   "kind": "FunctionDef",
+   "path": "/workspace/work/pt019/q109/run/frozen/q052/src/b14_rank2_boundary_v12.py"
+  },
+  "q052:b14_rank2_boundary_v12.b3_1d_shear_segment": {
+   "module": "q052:b14_rank2_boundary_v12",
+   "name": "b3_1d_shear_segment",
+   "line": 139,
+   "kind": "FunctionDef",
+   "path": "/workspace/work/pt019/q109/run/frozen/q052/src/b14_rank2_boundary_v12.py"
+  },
+  "q052:b14_rank2_boundary_v12.b3_1d_g2_classes": {
+   "module": "q052:b14_rank2_boundary_v12",
+   "name": "b3_1d_g2_classes",
+   "line": 186,
+   "kind": "FunctionDef",
+   "path": "/workspace/work/pt019/q109/run/frozen/q052/src/b14_rank2_boundary_v12.py"
+  },
+  "q052:b14_rank2_boundary_v12.b3_1d_readout": {
+   "module": "q052:b14_rank2_boundary_v12",
+   "name": "b3_1d_readout",
+   "line": 217,
+   "kind": "FunctionDef",
+   "path": "/workspace/work/pt019/q109/run/frozen/q052/src/b14_rank2_boundary_v12.py"
+  },
+  "q052:b14_rank2_boundary_v12.b3_0d_congruence_check": {
+   "module": "q052:b14_rank2_boundary_v12",
+   "name": "b3_0d_congruence_check",
+   "line": 292,
+   "kind": "FunctionDef",
+   "path": "/workspace/work/pt019/q109/run/frozen/q052/src/b14_rank2_boundary_v12.py"
+  },
+  "q052:b14_rank2_boundary_v12.b3_0d_bezout_readout": {
+   "module": "q052:b14_rank2_boundary_v12",
+   "name": "b3_0d_bezout_readout",
+   "line": 313,
+   "kind": "FunctionDef",
+   "path": "/workspace/work/pt019/q109/run/frozen/q052/src/b14_rank2_boundary_v12.py"
+  },
+  "q052:b14_rank2_boundary_v12.analyze_omega_2d": {
+   "module": "q052:b14_rank2_boundary_v12",
+   "name": "analyze_omega_2d",
+   "line": 329,
+   "kind": "FunctionDef",
+   "path": "/workspace/work/pt019/q109/run/frozen/q052/src/b14_rank2_boundary_v12.py"
+  },
+  "q052:b14_rank2_boundary_v12.analyze_omega_2d.dfs": {
+   "module": "q052:b14_rank2_boundary_v12",
+   "name": "analyze_omega_2d.dfs",
+   "line": 337,
+   "kind": "FunctionDef",
+   "path": "/workspace/work/pt019/q109/run/frozen/q052/src/b14_rank2_boundary_v12.py"
+  },
+  "q052:b14_rank2_boundary_v12.selftest": {
+   "module": "q052:b14_rank2_boundary_v12",
+   "name": "selftest",
+   "line": 390,
+   "kind": "FunctionDef",
+   "path": "/workspace/work/pt019/q109/run/frozen/q052/src/b14_rank2_boundary_v12.py"
+  },
+  "q052:umn.det": {
+   "module": "q052:umn",
+   "name": "det",
+   "line": 9,
+   "kind": "FunctionDef",
+   "path": "/workspace/work/pt019/q109/run/frozen/q052/umn.py"
+  },
+  "q052:umn.construct": {
+   "module": "q052:umn",
+   "name": "construct",
+   "line": 10,
+   "kind": "FunctionDef",
+   "path": "/workspace/work/pt019/q109/run/frozen/q052/umn.py"
+  },
+  "q052:umn.lrc_time": {
+   "module": "q052:umn",
+   "name": "lrc_time",
+   "line": 28,
+   "kind": "FunctionDef",
+   "path": "/workspace/work/pt019/q109/run/frozen/q052/umn.py"
+  },
+  "q052:umn.run": {
+   "module": "q052:umn",
+   "name": "run",
+   "line": 36,
+   "kind": "FunctionDef",
+   "path": "/workspace/work/pt019/q109/run/frozen/q052/umn.py"
+  },
+  "q052:zrd4.n2": {
+   "module": "q052:zrd4",
+   "name": "n2",
+   "line": 22,
+   "kind": "FunctionDef",
+   "path": "/workspace/work/pt019/q109/run/frozen/q052/zrd4.py"
+  },
+  "q052:zrd4.gso": {
+   "module": "q052:zrd4",
+   "name": "gso",
+   "line": 25,
+   "kind": "FunctionDef",
+   "path": "/workspace/work/pt019/q109/run/frozen/q052/zrd4.py"
+  },
+  "q052:zrd4.gram_dets": {
+   "module": "q052:zrd4",
+   "name": "gram_dets",
+   "line": 35,
+   "kind": "FunctionDef",
+   "path": "/workspace/work/pt019/q109/run/frozen/q052/zrd4.py"
+  },
+  "q052:zrd4.lll": {
+   "module": "q052:zrd4",
+   "name": "lll",
+   "line": 41,
+   "kind": "FunctionDef",
+   "path": "/workspace/work/pt019/q109/run/frozen/q052/zrd4.py"
+  },
+  "q052:zrd4.is_lll": {
+   "module": "q052:zrd4",
+   "name": "is_lll",
+   "line": 55,
+   "kind": "FunctionDef",
+   "path": "/workspace/work/pt019/q109/run/frozen/q052/zrd4.py"
+  },
+  "q052:zrd4.lagrange": {
+   "module": "q052:zrd4",
+   "name": "lagrange",
+   "line": 61,
+   "kind": "FunctionDef",
+   "path": "/workspace/work/pt019/q109/run/frozen/q052/zrd4.py"
+  },
+  "q052:zrd4.relation_basis": {
+   "module": "q052:zrd4",
+   "name": "relation_basis",
+   "line": 72,
+   "kind": "FunctionDef",
+   "path": "/workspace/work/pt019/q109/run/frozen/q052/zrd4.py"
+  },
+  "q052:zrd4.failure_ok": {
+   "module": "q052:zrd4",
+   "name": "failure_ok",
+   "line": 83,
+   "kind": "FunctionDef",
+   "path": "/workspace/work/pt019/q109/run/frozen/q052/zrd4.py"
+  },
+  "q052:zrd4.mode_lll": {
+   "module": "q052:zrd4",
+   "name": "mode_lll",
+   "line": 89,
+   "kind": "FunctionDef",
+   "path": "/workspace/work/pt019/q109/run/frozen/q052/zrd4.py"
+  },
+  "q052:zrd4.mode_stress": {
+   "module": "q052:zrd4",
+   "name": "mode_stress",
+   "line": 112,
+   "kind": "FunctionDef",
+   "path": "/workspace/work/pt019/q109/run/frozen/q052/zrd4.py"
+  },
+  "q052:zrd4.chain_noscan": {
+   "module": "q052:zrd4",
+   "name": "chain_noscan",
+   "line": 136,
+   "kind": "FunctionDef",
+   "path": "/workspace/work/pt019/q109/run/frozen/q052/zrd4.py"
+  },
+  "q052:zrd4.mode_chain": {
+   "module": "q052:zrd4",
+   "name": "mode_chain",
+   "line": 161,
+   "kind": "FunctionDef",
+   "path": "/workspace/work/pt019/q109/run/frozen/q052/zrd4.py"
+  },
+  "q052:zrd4.mode_const": {
+   "module": "q052:zrd4",
+   "name": "mode_const",
+   "line": 184,
+   "kind": "FunctionDef",
+   "path": "/workspace/work/pt019/q109/run/frozen/q052/zrd4.py"
+  },
+  "q052:chain6.nrm": {
+   "module": "q052:chain6",
+   "name": "nrm",
+   "line": 29,
+   "kind": "FunctionDef",
+   "path": "/workspace/work/pt019/q109/run/frozen/q052/chain6.py"
+  },
+  "q052:chain6.dot": {
+   "module": "q052:chain6",
+   "name": "dot",
+   "line": 32,
+   "kind": "FunctionDef",
+   "path": "/workspace/work/pt019/q109/run/frozen/q052/chain6.py"
+  },
+  "q052:chain6.solve": {
+   "module": "q052:chain6",
+   "name": "solve",
+   "line": 34,
+   "kind": "FunctionDef",
+   "path": "/workspace/work/pt019/q109/run/frozen/q052/chain6.py"
+  },
+  "q052:chain6.folded_relation": {
+   "module": "q052:chain6",
+   "name": "folded_relation",
+   "line": 52,
+   "kind": "FunctionDef",
+   "path": "/workspace/work/pt019/q109/run/frozen/q052/chain6.py"
+  },
+  "q052:chain6.e0_lift": {
+   "module": "q052:chain6",
+   "name": "e0_lift",
+   "line": 59,
+   "kind": "FunctionDef",
+   "path": "/workspace/work/pt019/q109/run/frozen/q052/chain6.py"
+  },
+  "q052:chain6.f5_time": {
+   "module": "q052:chain6",
+   "name": "f5_time",
+   "line": 73,
+   "kind": "FunctionDef",
+   "path": "/workspace/work/pt019/q109/run/frozen/q052/chain6.py"
+  },
+  "q052:chain6.certify2": {
+   "module": "q052:chain6",
+   "name": "certify2",
+   "line": 77,
+   "kind": "FunctionDef",
+   "path": "/workspace/work/pt019/q109/run/frozen/q052/chain6.py"
+  },
+  "q052:chain6.umn_r": {
+   "module": "q052:chain6",
+   "name": "umn_r",
+   "line": 91,
+   "kind": "FunctionDef",
+   "path": "/workspace/work/pt019/q109/run/frozen/q052/chain6.py"
+  },
+  "q052:chain6.umn_r.coords": {
+   "module": "q052:chain6",
+   "name": "umn_r.coords",
+   "line": 95,
+   "kind": "FunctionDef",
+   "path": "/workspace/work/pt019/q109/run/frozen/q052/chain6.py"
+  },
+  "q052:chain6.k_C2": {
+   "module": "q052:chain6",
+   "name": "k_C2",
+   "line": 121,
+   "kind": "FunctionDef",
+   "path": "/workspace/work/pt019/q109/run/frozen/q052/chain6.py"
+  },
+  "q052:chain6.reduced_relations": {
+   "module": "q052:chain6",
+   "name": "reduced_relations",
+   "line": 135,
+   "kind": "FunctionDef",
+   "path": "/workspace/work/pt019/q109/run/frozen/q052/chain6.py"
+  },
+  "q052:chain6.ext_unit": {
+   "module": "q052:chain6",
+   "name": "ext_unit",
+   "line": 150,
+   "kind": "FunctionDef",
+   "path": "/workspace/work/pt019/q109/run/frozen/q052/chain6.py"
+  },
+  "q052:chain6.zr_readout": {
+   "module": "q052:chain6",
+   "name": "zr_readout",
+   "line": 162,
+   "kind": "FunctionDef",
+   "path": "/workspace/work/pt019/q109/run/frozen/q052/chain6.py"
+  },
+  "q052:chain6.chain": {
+   "module": "q052:chain6",
+   "name": "chain",
+   "line": 196,
+   "kind": "FunctionDef",
+   "path": "/workspace/work/pt019/q109/run/frozen/q052/chain6.py"
+  },
+  "q052:chain6.handle": {
+   "module": "q052:chain6",
+   "name": "handle",
+   "line": 226,
+   "kind": "FunctionDef",
+   "path": "/workspace/work/pt019/q109/run/frozen/q052/chain6.py"
+  },
+  "q052:chain6.sample": {
+   "module": "q052:chain6",
+   "name": "sample",
+   "line": 248,
+   "kind": "FunctionDef",
+   "path": "/workspace/work/pt019/q109/run/frozen/q052/chain6.py"
+  },
+  "q052:chain6.e0": {
+   "module": "q052:chain6",
+   "name": "e0",
+   "line": 280,
+   "kind": "FunctionDef",
+   "path": "/workspace/work/pt019/q109/run/frozen/q052/chain6.py"
+  },
+  "q052:chain6.edge": {
+   "module": "q052:chain6",
+   "name": "edge",
+   "line": 292,
+   "kind": "FunctionDef",
+   "path": "/workspace/work/pt019/q109/run/frozen/q052/chain6.py"
+  },
+  "q052:chain6.A_sorted": {
+   "module": "q052:chain6",
+   "name": "A_sorted",
+   "line": 315,
+   "kind": "FunctionDef",
+   "path": "/workspace/work/pt019/q109/run/frozen/q052/chain6.py"
+  },
+  "q052:chain6.zr_stress": {
+   "module": "q052:chain6",
+   "name": "zr_stress",
+   "line": 318,
+   "kind": "FunctionDef",
+   "path": "/workspace/work/pt019/q109/run/frozen/q052/chain6.py"
+  },
+  "h:g2cl7.nrm": {
+   "module": "h:g2cl7",
+   "name": "nrm",
+   "line": 27,
+   "kind": "FunctionDef",
+   "path": "/tmp/pt019a/02-m2/q029/q111/cl7chain/g2cl7.py"
+  },
+  "h:g2cl7.w6": {
+   "module": "h:g2cl7",
+   "name": "w6",
+   "line": 30,
+   "kind": "FunctionDef",
+   "path": "/tmp/pt019a/02-m2/q029/q111/cl7chain/g2cl7.py"
+  },
+  "h:g2cl7.umn_r7": {
+   "module": "h:g2cl7",
+   "name": "umn_r7",
+   "line": 47,
+   "kind": "FunctionDef",
+   "path": "/tmp/pt019a/02-m2/q029/q111/cl7chain/g2cl7.py"
+  },
+  "h:g2cl7.umn_r7.coords": {
+   "module": "h:g2cl7",
+   "name": "umn_r7.coords",
+   "line": 51,
+   "kind": "FunctionDef",
+   "path": "/tmp/pt019a/02-m2/q029/q111/cl7chain/g2cl7.py"
+  },
+  "h:g2cl7.rel_basis": {
+   "module": "h:g2cl7",
+   "name": "rel_basis",
+   "line": 77,
+   "kind": "FunctionDef",
+   "path": "/tmp/pt019a/02-m2/q029/q111/cl7chain/g2cl7.py"
+  },
+  "h:g2cl7.fail_bound": {
+   "module": "h:g2cl7",
+   "name": "fail_bound",
+   "line": 80,
+   "kind": "FunctionDef",
+   "path": "/tmp/pt019a/02-m2/q029/q111/cl7chain/g2cl7.py"
+  },
+  "h:g2cl7.accept_strict": {
+   "module": "h:g2cl7",
+   "name": "accept_strict",
+   "line": 87,
+   "kind": "FunctionDef",
+   "path": "/tmp/pt019a/02-m2/q029/q111/cl7chain/g2cl7.py"
+  },
+  "h:g2cl7.chain_zr": {
+   "module": "h:g2cl7",
+   "name": "chain_zr",
+   "line": 90,
+   "kind": "FunctionDef",
+   "path": "/tmp/pt019a/02-m2/q029/q111/cl7chain/g2cl7.py"
+  },
+  "h:g2cl7.mode_chain": {
+   "module": "h:g2cl7",
+   "name": "mode_chain",
+   "line": 118,
+   "kind": "FunctionDef",
+   "path": "/tmp/pt019a/02-m2/q029/q111/cl7chain/g2cl7.py"
+  },
+  "h:g2cl7.mode_stress": {
+   "module": "h:g2cl7",
+   "name": "mode_stress",
+   "line": 143,
+   "kind": "FunctionDef",
+   "path": "/tmp/pt019a/02-m2/q029/q111/cl7chain/g2cl7.py"
+  },
+  "h:g2cl7.mode_edge": {
+   "module": "h:g2cl7",
+   "name": "mode_edge",
+   "line": 166,
+   "kind": "FunctionDef",
+   "path": "/tmp/pt019a/02-m2/q029/q111/cl7chain/g2cl7.py"
+  },
+  "h:g2cl7.mode_w6": {
+   "module": "h:g2cl7",
+   "name": "mode_w6",
+   "line": 190,
+   "kind": "FunctionDef",
+   "path": "/tmp/pt019a/02-m2/q029/q111/cl7chain/g2cl7.py"
+  },
+  "q058:g7.in_V": {
+   "module": "q058:g7",
+   "name": "in_V",
+   "line": 29,
+   "kind": "FunctionDef",
+   "path": "/workspace/work/pt019/q029/q099/frozen/q058/g7.py"
+  },
+  "q058:g7.entry": {
+   "module": "q058:g7",
+   "name": "entry",
+   "line": 33,
+   "kind": "FunctionDef",
+   "path": "/workspace/work/pt019/q029/q099/frozen/q058/g7.py"
+  },
+  "q058:g7.d_fails_all": {
+   "module": "q058:g7",
+   "name": "d_fails_all",
+   "line": 40,
+   "kind": "FunctionDef",
+   "path": "/workspace/work/pt019/q029/q099/frozen/q058/g7.py"
+  },
+  "q058:g7.lifts": {
+   "module": "q058:g7",
+   "name": "lifts",
+   "line": 53,
+   "kind": "FunctionDef",
+   "path": "/workspace/work/pt019/q029/q099/frozen/q058/g7.py"
+  },
+  "q058:g7.rank": {
+   "module": "q058:g7",
+   "name": "rank",
+   "line": 65,
+   "kind": "FunctionDef",
+   "path": "/workspace/work/pt019/q029/q099/frozen/q058/g7.py"
+  },
+  "q058:g7.basis_rows": {
+   "module": "q058:g7",
+   "name": "basis_rows",
+   "line": 77,
+   "kind": "FunctionDef",
+   "path": "/workspace/work/pt019/q029/q099/frozen/q058/g7.py"
+  },
+  "q058:g7.int_kernel": {
+   "module": "q058:g7",
+   "name": "int_kernel",
+   "line": 83,
+   "kind": "FunctionDef",
+   "path": "/workspace/work/pt019/q029/q099/frozen/q058/g7.py"
+  },
+  "q058:g7.hnf2": {
+   "module": "q058:g7",
+   "name": "hnf2",
+   "line": 107,
+   "kind": "FunctionDef",
+   "path": "/workspace/work/pt019/q029/q099/frozen/q058/g7.py"
+  },
+  "q058:g7.det": {
+   "module": "q058:g7",
+   "name": "det",
+   "line": 126,
+   "kind": "FunctionDef",
+   "path": "/workspace/work/pt019/q029/q099/frozen/q058/g7.py"
+  },
+  "q058:g7.signnorm": {
+   "module": "q058:g7",
+   "name": "signnorm",
+   "line": 137,
+   "kind": "FunctionDef",
+   "path": "/workspace/work/pt019/q029/q099/frozen/q058/g7.py"
+  },
+  "q058:g7.key_L": {
+   "module": "q058:g7",
+   "name": "key_L",
+   "line": 141,
+   "kind": "FunctionDef",
+   "path": "/workspace/work/pt019/q029/q099/frozen/q058/g7.py"
+  },
+  "q058:g7.key_Lambda": {
+   "module": "q058:g7",
+   "name": "key_Lambda",
+   "line": 147,
+   "kind": "FunctionDef",
+   "path": "/workspace/work/pt019/q029/q099/frozen/q058/g7.py"
+  },
+  "q058:g7.perm_sign": {
+   "module": "q058:g7",
+   "name": "perm_sign",
+   "line": 153,
+   "kind": "FunctionDef",
+   "path": "/workspace/work/pt019/q029/q099/frozen/q058/g7.py"
+  },
+  "q058:g7.hodge_ok": {
+   "module": "q058:g7",
+   "name": "hodge_ok",
+   "line": 160,
+   "kind": "FunctionDef",
+   "path": "/workspace/work/pt019/q029/q099/frozen/q058/g7.py"
+  },
+  "q058:g7.dispatch": {
+   "module": "q058:g7",
+   "name": "dispatch",
+   "line": 169,
+   "kind": "FunctionDef",
+   "path": "/workspace/work/pt019/q029/q099/frozen/q058/g7.py"
+  },
+  "q058:g7.V_perp": {
+   "module": "q058:g7",
+   "name": "V_perp",
+   "line": 187,
+   "kind": "FunctionDef",
+   "path": "/workspace/work/pt019/q029/q099/frozen/q058/g7.py"
+  },
+  "q058:g7.sample": {
+   "module": "q058:g7",
+   "name": "sample",
+   "line": 199,
+   "kind": "FunctionDef",
+   "path": "/workspace/work/pt019/q029/q099/frozen/q058/g7.py"
+  },
+  "q058:tfn_sr.sin_up": {
+   "module": "q058:tfn_sr",
+   "name": "sin_up",
+   "line": 37,
+   "kind": "FunctionDef",
+   "path": "/workspace/work/pt019/q029/q099/frozen/q058/src/tfn_sr.py"
+  },
+  "q058:tfn_sr.s_bound": {
+   "module": "q058:tfn_sr",
+   "name": "s_bound",
+   "line": 42,
+   "kind": "FunctionDef",
+   "path": "/workspace/work/pt019/q029/q099/frozen/q058/src/tfn_sr.py"
+  },
+  "q058:tfn_sr.r_bound": {
+   "module": "q058:tfn_sr",
+   "name": "r_bound",
+   "line": 47,
+   "kind": "FunctionDef",
+   "path": "/workspace/work/pt019/q029/q099/frozen/q058/src/tfn_sr.py"
+  },
+  "q058:tfn_sr.k_crude": {
+   "module": "q058:tfn_sr",
+   "name": "k_crude",
+   "line": 52,
+   "kind": "FunctionDef",
+   "path": "/workspace/work/pt019/q029/q099/frozen/q058/src/tfn_sr.py"
+  },
+  "q058:tfn_sr.k_sharp": {
+   "module": "q058:tfn_sr",
+   "name": "k_sharp",
+   "line": 60,
+   "kind": "FunctionDef",
+   "path": "/workspace/work/pt019/q029/q099/frozen/q058/src/tfn_sr.py"
+  },
+  "q058:tfn_sr.B": {
+   "module": "q058:tfn_sr",
+   "name": "B",
+   "line": 69,
+   "kind": "FunctionDef",
+   "path": "/workspace/work/pt019/q029/q099/frozen/q058/src/tfn_sr.py"
+  },
+  "q058:tfn_sr.node_bound": {
+   "module": "q058:tfn_sr",
+   "name": "node_bound",
+   "line": 76,
+   "kind": "FunctionDef",
+   "path": "/workspace/work/pt019/q029/q099/frozen/q058/src/tfn_sr.py"
+  },
+  "q058:tfn_sr.fold": {
+   "module": "q058:tfn_sr",
+   "name": "fold",
+   "line": 83,
+   "kind": "FunctionDef",
+   "path": "/workspace/work/pt019/q029/q099/frozen/q058/src/tfn_sr.py"
+  },
+  "q058:tfn_sr.has_relation": {
+   "module": "q058:tfn_sr",
+   "name": "has_relation",
+   "line": 89,
+   "kind": "FunctionDef",
+   "path": "/workspace/work/pt019/q029/q099/frozen/q058/src/tfn_sr.py"
+  },
+  "q058:tfn_sr.has_relation.sums": {
+   "module": "q058:tfn_sr",
+   "name": "has_relation.sums",
+   "line": 96,
+   "kind": "FunctionDef",
+   "path": "/workspace/work/pt019/q029/q099/frozen/q058/src/tfn_sr.py"
+  },
+  "q058:tfn_sr.strict_witness": {
+   "module": "q058:tfn_sr",
+   "name": "strict_witness",
+   "line": 114,
+   "kind": "FunctionDef",
+   "path": "/workspace/work/pt019/q029/q099/frozen/q058/src/tfn_sr.py"
+  },
+  "q058:tfn_sr.ilp_readout": {
+   "module": "q058:tfn_sr",
+   "name": "ilp_readout",
+   "line": 121,
+   "kind": "FunctionDef",
+   "path": "/workspace/work/pt019/q029/q099/frozen/q058/src/tfn_sr.py"
+  },
+  "q058:tfn_sr.load_solver": {
+   "module": "q058:tfn_sr",
+   "name": "load_solver",
+   "line": 138,
+   "kind": "FunctionDef",
+   "path": "/workspace/work/pt019/q029/q099/frozen/q058/src/tfn_sr.py"
+  },
+  "q058:tfn_sr.pair_report": {
+   "module": "q058:tfn_sr",
+   "name": "pair_report",
+   "line": 154,
+   "kind": "FunctionDef",
+   "path": "/workspace/work/pt019/q029/q099/frozen/q058/src/tfn_sr.py"
+  },
+  "q058:tfn_sr.main": {
+   "module": "q058:tfn_sr",
+   "name": "main",
+   "line": 179,
+   "kind": "FunctionDef",
+   "path": "/workspace/work/pt019/q029/q099/frozen/q058/src/tfn_sr.py"
+  },
+  "q058:umn.det": {
+   "module": "q058:umn",
+   "name": "det",
+   "line": 9,
+   "kind": "FunctionDef",
+   "path": "/workspace/work/pt019/q029/q099/frozen/q058/umn.py"
+  },
+  "q058:umn.construct": {
+   "module": "q058:umn",
+   "name": "construct",
+   "line": 10,
+   "kind": "FunctionDef",
+   "path": "/workspace/work/pt019/q029/q099/frozen/q058/umn.py"
+  },
+  "q058:umn.lrc_time": {
+   "module": "q058:umn",
+   "name": "lrc_time",
+   "line": 28,
+   "kind": "FunctionDef",
+   "path": "/workspace/work/pt019/q029/q099/frozen/q058/umn.py"
+  },
+  "q058:umn.run": {
+   "module": "q058:umn",
+   "name": "run",
+   "line": 36,
+   "kind": "FunctionDef",
+   "path": "/workspace/work/pt019/q029/q099/frozen/q058/umn.py"
+  },
+  "q058:chain6.nrm": {
+   "module": "q058:chain6",
+   "name": "nrm",
+   "line": 29,
+   "kind": "FunctionDef",
+   "path": "/workspace/work/pt019/q029/q099/frozen/q058/chain6.py"
+  },
+  "q058:chain6.dot": {
+   "module": "q058:chain6",
+   "name": "dot",
+   "line": 32,
+   "kind": "FunctionDef",
+   "path": "/workspace/work/pt019/q029/q099/frozen/q058/chain6.py"
+  },
+  "q058:chain6.solve": {
+   "module": "q058:chain6",
+   "name": "solve",
+   "line": 34,
+   "kind": "FunctionDef",
+   "path": "/workspace/work/pt019/q029/q099/frozen/q058/chain6.py"
+  },
+  "q058:chain6.folded_relation": {
+   "module": "q058:chain6",
+   "name": "folded_relation",
+   "line": 52,
+   "kind": "FunctionDef",
+   "path": "/workspace/work/pt019/q029/q099/frozen/q058/chain6.py"
+  },
+  "q058:chain6.e0_lift": {
+   "module": "q058:chain6",
+   "name": "e0_lift",
+   "line": 59,
+   "kind": "FunctionDef",
+   "path": "/workspace/work/pt019/q029/q099/frozen/q058/chain6.py"
+  },
+  "q058:chain6.f5_time": {
+   "module": "q058:chain6",
+   "name": "f5_time",
+   "line": 73,
+   "kind": "FunctionDef",
+   "path": "/workspace/work/pt019/q029/q099/frozen/q058/chain6.py"
+  },
+  "q058:chain6.certify2": {
+   "module": "q058:chain6",
+   "name": "certify2",
+   "line": 77,
+   "kind": "FunctionDef",
+   "path": "/workspace/work/pt019/q029/q099/frozen/q058/chain6.py"
+  },
+  "q058:chain6.umn_r": {
+   "module": "q058:chain6",
+   "name": "umn_r",
+   "line": 91,
+   "kind": "FunctionDef",
+   "path": "/workspace/work/pt019/q029/q099/frozen/q058/chain6.py"
+  },
+  "q058:chain6.umn_r.coords": {
+   "module": "q058:chain6",
+   "name": "umn_r.coords",
+   "line": 95,
+   "kind": "FunctionDef",
+   "path": "/workspace/work/pt019/q029/q099/frozen/q058/chain6.py"
+  },
+  "q058:chain6.k_C2": {
+   "module": "q058:chain6",
+   "name": "k_C2",
+   "line": 121,
+   "kind": "FunctionDef",
+   "path": "/workspace/work/pt019/q029/q099/frozen/q058/chain6.py"
+  },
+  "q058:chain6.reduced_relations": {
+   "module": "q058:chain6",
+   "name": "reduced_relations",
+   "line": 135,
+   "kind": "FunctionDef",
+   "path": "/workspace/work/pt019/q029/q099/frozen/q058/chain6.py"
+  },
+  "q058:chain6.ext_unit": {
+   "module": "q058:chain6",
+   "name": "ext_unit",
+   "line": 150,
+   "kind": "FunctionDef",
+   "path": "/workspace/work/pt019/q029/q099/frozen/q058/chain6.py"
+  },
+  "q058:chain6.zr_readout": {
+   "module": "q058:chain6",
+   "name": "zr_readout",
+   "line": 162,
+   "kind": "FunctionDef",
+   "path": "/workspace/work/pt019/q029/q099/frozen/q058/chain6.py"
+  },
+  "q058:chain6.chain": {
+   "module": "q058:chain6",
+   "name": "chain",
+   "line": 196,
+   "kind": "FunctionDef",
+   "path": "/workspace/work/pt019/q029/q099/frozen/q058/chain6.py"
+  },
+  "q058:chain6.handle": {
+   "module": "q058:chain6",
+   "name": "handle",
+   "line": 226,
+   "kind": "FunctionDef",
+   "path": "/workspace/work/pt019/q029/q099/frozen/q058/chain6.py"
+  },
+  "q058:chain6.sample": {
+   "module": "q058:chain6",
+   "name": "sample",
+   "line": 248,
+   "kind": "FunctionDef",
+   "path": "/workspace/work/pt019/q029/q099/frozen/q058/chain6.py"
+  },
+  "q058:chain6.e0": {
+   "module": "q058:chain6",
+   "name": "e0",
+   "line": 280,
+   "kind": "FunctionDef",
+   "path": "/workspace/work/pt019/q029/q099/frozen/q058/chain6.py"
+  },
+  "q058:chain6.edge": {
+   "module": "q058:chain6",
+   "name": "edge",
+   "line": 292,
+   "kind": "FunctionDef",
+   "path": "/workspace/work/pt019/q029/q099/frozen/q058/chain6.py"
+  },
+  "q058:chain6.A_sorted": {
+   "module": "q058:chain6",
+   "name": "A_sorted",
+   "line": 315,
+   "kind": "FunctionDef",
+   "path": "/workspace/work/pt019/q029/q099/frozen/q058/chain6.py"
+  },
+  "q058:chain6.zr_stress": {
+   "module": "q058:chain6",
+   "name": "zr_stress",
+   "line": 318,
+   "kind": "FunctionDef",
+   "path": "/workspace/work/pt019/q029/q099/frozen/q058/chain6.py"
+  },
+  "q058:m2_first.entry": {
+   "module": "q058:m2_first",
+   "name": "entry",
+   "line": 47,
+   "kind": "FunctionDef",
+   "path": "/workspace/work/pt019/q029/q099/frozen/q058/m2_first.py"
+  },
+  "q058:m2_first.mu": {
+   "module": "q058:m2_first",
+   "name": "mu",
+   "line": 59,
+   "kind": "FunctionDef",
+   "path": "/workspace/work/pt019/q029/q099/frozen/q058/m2_first.py"
+  },
+  "q058:m2_first.d_all_fail": {
+   "module": "q058:m2_first",
+   "name": "d_all_fail",
+   "line": 72,
+   "kind": "FunctionDef",
+   "path": "/workspace/work/pt019/q029/q099/frozen/q058/m2_first.py"
+  },
+  "q058:m2_first.rank_exact": {
+   "module": "q058:m2_first",
+   "name": "rank_exact",
+   "line": 82,
+   "kind": "FunctionDef",
+   "path": "/workspace/work/pt019/q029/q099/frozen/q058/m2_first.py"
+  },
+  "q058:m2_first.lifts": {
+   "module": "q058:m2_first",
+   "name": "lifts",
+   "line": 102,
+   "kind": "FunctionDef",
+   "path": "/workspace/work/pt019/q029/q099/frozen/q058/m2_first.py"
+  },
+  "q058:m2_first.basis_rows": {
+   "module": "q058:m2_first",
+   "name": "basis_rows",
+   "line": 118,
+   "kind": "FunctionDef",
+   "path": "/workspace/work/pt019/q029/q099/frozen/q058/m2_first.py"
+  },
+  "q058:m2_first.int_kernel": {
+   "module": "q058:m2_first",
+   "name": "int_kernel",
+   "line": 127,
+   "kind": "FunctionDef",
+   "path": "/workspace/work/pt019/q029/q099/frozen/q058/m2_first.py"
+  },
+  "q058:m2_first.minors_gcd": {
+   "module": "q058:m2_first",
+   "name": "minors_gcd",
+   "line": 163,
+   "kind": "FunctionDef",
+   "path": "/workspace/work/pt019/q029/q099/frozen/q058/m2_first.py"
+  },
+  "q058:m2_first.sgn": {
+   "module": "q058:m2_first",
+   "name": "sgn",
+   "line": 172,
+   "kind": "FunctionDef",
+   "path": "/workspace/work/pt019/q029/q099/frozen/q058/m2_first.py"
+  },
+  "q058:m2_first.lr2sq_time": {
+   "module": "q058:m2_first",
+   "name": "lr2sq_time",
+   "line": 176,
+   "kind": "FunctionDef",
+   "path": "/workspace/work/pt019/q029/q099/frozen/q058/m2_first.py"
+  },
+  "q058:m2_first.ok_closed": {
+   "module": "q058:m2_first",
+   "name": "ok_closed",
+   "line": 197,
+   "kind": "FunctionDef",
+   "path": "/workspace/work/pt019/q029/q099/frozen/q058/m2_first.py"
+  },
+  "q058:m2_first.strict_cnt": {
+   "module": "q058:m2_first",
+   "name": "strict_cnt",
+   "line": 201,
+   "kind": "FunctionDef",
+   "path": "/workspace/work/pt019/q029/q099/frozen/q058/m2_first.py"
+  },
+  "q058:m2_first.witness": {
+   "module": "q058:m2_first",
+   "name": "witness",
+   "line": 205,
+   "kind": "FunctionDef",
+   "path": "/workspace/work/pt019/q029/q099/frozen/q058/m2_first.py"
+  },
+  "q058:m2_first.classify": {
+   "module": "q058:m2_first",
+   "name": "classify",
+   "line": 221,
+   "kind": "FunctionDef",
+   "path": "/workspace/work/pt019/q029/q099/frozen/q058/m2_first.py"
+  },
+  "q058:m2_first.scan": {
+   "module": "q058:m2_first",
+   "name": "scan",
+   "line": 235,
+   "kind": "FunctionDef",
+   "path": "/workspace/work/pt019/q029/q099/frozen/q058/m2_first.py"
+  },
+  "q058:m2_first.piece": {
+   "module": "q058:m2_first",
+   "name": "piece",
+   "line": 261,
+   "kind": "FunctionDef",
+   "path": "/workspace/work/pt019/q029/q099/frozen/q058/m2_first.py"
+  },
+  "q058:b14_rank2_boundary_v12.xgcd": {
+   "module": "q058:b14_rank2_boundary_v12",
+   "name": "xgcd",
+   "line": 17,
+   "kind": "FunctionDef",
+   "path": "/workspace/work/pt019/q029/q099/frozen/q058/src/b14_rank2_boundary_v12.py"
+  },
+  "q058:b14_rank2_boundary_v12.fold": {
+   "module": "q058:b14_rank2_boundary_v12",
+   "name": "fold",
+   "line": 25,
+   "kind": "FunctionDef",
+   "path": "/workspace/work/pt019/q029/q099/frozen/q058/src/b14_rank2_boundary_v12.py"
+  },
+  "q058:b14_rank2_boundary_v12.ok_int": {
+   "module": "q058:b14_rank2_boundary_v12",
+   "name": "ok_int",
+   "line": 30,
+   "kind": "FunctionDef",
+   "path": "/workspace/work/pt019/q029/q099/frozen/q058/src/b14_rank2_boundary_v12.py"
+  },
+  "q058:b14_rank2_boundary_v12.clip_poly_halfplane": {
+   "module": "q058:b14_rank2_boundary_v12",
+   "name": "clip_poly_halfplane",
+   "line": 35,
+   "kind": "FunctionDef",
+   "path": "/workspace/work/pt019/q029/q099/frozen/q058/src/b14_rank2_boundary_v12.py"
+  },
+  "q058:b14_rank2_boundary_v12.poly_dim": {
+   "module": "q058:b14_rank2_boundary_v12",
+   "name": "poly_dim",
+   "line": 76,
+   "kind": "FunctionDef",
+   "path": "/workspace/work/pt019/q029/q099/frozen/q058/src/b14_rank2_boundary_v12.py"
+  },
+  "q058:b14_rank2_boundary_v12.poly_endpoints_1d": {
+   "module": "q058:b14_rank2_boundary_v12",
+   "name": "poly_endpoints_1d",
+   "line": 91,
+   "kind": "FunctionDef",
+   "path": "/workspace/work/pt019/q029/q099/frozen/q058/src/b14_rank2_boundary_v12.py"
+  },
+  "q058:b14_rank2_boundary_v12.exact_lp_max_eta": {
+   "module": "q058:b14_rank2_boundary_v12",
+   "name": "exact_lp_max_eta",
+   "line": 96,
+   "kind": "FunctionDef",
+   "path": "/workspace/work/pt019/q029/q099/frozen/q058/src/b14_rank2_boundary_v12.py"
+  },
+  "q058:b14_rank2_boundary_v12.apply_shear_matrix": {
+   "module": "q058:b14_rank2_boundary_v12",
+   "name": "apply_shear_matrix",
+   "line": 132,
+   "kind": "FunctionDef",
+   "path": "/workspace/work/pt019/q029/q099/frozen/q058/src/b14_rank2_boundary_v12.py"
+  },
+  "q058:b14_rank2_boundary_v12.b3_1d_shear_segment": {
+   "module": "q058:b14_rank2_boundary_v12",
+   "name": "b3_1d_shear_segment",
+   "line": 139,
+   "kind": "FunctionDef",
+   "path": "/workspace/work/pt019/q029/q099/frozen/q058/src/b14_rank2_boundary_v12.py"
+  },
+  "q058:b14_rank2_boundary_v12.b3_1d_g2_classes": {
+   "module": "q058:b14_rank2_boundary_v12",
+   "name": "b3_1d_g2_classes",
+   "line": 186,
+   "kind": "FunctionDef",
+   "path": "/workspace/work/pt019/q029/q099/frozen/q058/src/b14_rank2_boundary_v12.py"
+  },
+  "q058:b14_rank2_boundary_v12.b3_1d_readout": {
+   "module": "q058:b14_rank2_boundary_v12",
+   "name": "b3_1d_readout",
+   "line": 217,
+   "kind": "FunctionDef",
+   "path": "/workspace/work/pt019/q029/q099/frozen/q058/src/b14_rank2_boundary_v12.py"
+  },
+  "q058:b14_rank2_boundary_v12.b3_0d_congruence_check": {
+   "module": "q058:b14_rank2_boundary_v12",
+   "name": "b3_0d_congruence_check",
+   "line": 292,
+   "kind": "FunctionDef",
+   "path": "/workspace/work/pt019/q029/q099/frozen/q058/src/b14_rank2_boundary_v12.py"
+  },
+  "q058:b14_rank2_boundary_v12.b3_0d_bezout_readout": {
+   "module": "q058:b14_rank2_boundary_v12",
+   "name": "b3_0d_bezout_readout",
+   "line": 313,
+   "kind": "FunctionDef",
+   "path": "/workspace/work/pt019/q029/q099/frozen/q058/src/b14_rank2_boundary_v12.py"
+  },
+  "q058:b14_rank2_boundary_v12.analyze_omega_2d": {
+   "module": "q058:b14_rank2_boundary_v12",
+   "name": "analyze_omega_2d",
+   "line": 329,
+   "kind": "FunctionDef",
+   "path": "/workspace/work/pt019/q029/q099/frozen/q058/src/b14_rank2_boundary_v12.py"
+  },
+  "q058:b14_rank2_boundary_v12.analyze_omega_2d.dfs": {
+   "module": "q058:b14_rank2_boundary_v12",
+   "name": "analyze_omega_2d.dfs",
+   "line": 337,
+   "kind": "FunctionDef",
+   "path": "/workspace/work/pt019/q029/q099/frozen/q058/src/b14_rank2_boundary_v12.py"
+  },
+  "q058:b14_rank2_boundary_v12.selftest": {
+   "module": "q058:b14_rank2_boundary_v12",
+   "name": "selftest",
+   "line": 390,
+   "kind": "FunctionDef",
+   "path": "/workspace/work/pt019/q029/q099/frozen/q058/src/b14_rank2_boundary_v12.py"
+  },
+  "q058:zrd4.n2": {
+   "module": "q058:zrd4",
+   "name": "n2",
+   "line": 22,
+   "kind": "FunctionDef",
+   "path": "/workspace/work/pt019/q029/q099/frozen/q058/zrd4.py"
+  },
+  "q058:zrd4.gso": {
+   "module": "q058:zrd4",
+   "name": "gso",
+   "line": 25,
+   "kind": "FunctionDef",
+   "path": "/workspace/work/pt019/q029/q099/frozen/q058/zrd4.py"
+  },
+  "q058:zrd4.gram_dets": {
+   "module": "q058:zrd4",
+   "name": "gram_dets",
+   "line": 35,
+   "kind": "FunctionDef",
+   "path": "/workspace/work/pt019/q029/q099/frozen/q058/zrd4.py"
+  },
+  "q058:zrd4.lll": {
+   "module": "q058:zrd4",
+   "name": "lll",
+   "line": 41,
+   "kind": "FunctionDef",
+   "path": "/workspace/work/pt019/q029/q099/frozen/q058/zrd4.py"
+  },
+  "q058:zrd4.is_lll": {
+   "module": "q058:zrd4",
+   "name": "is_lll",
+   "line": 55,
+   "kind": "FunctionDef",
+   "path": "/workspace/work/pt019/q029/q099/frozen/q058/zrd4.py"
+  },
+  "q058:zrd4.lagrange": {
+   "module": "q058:zrd4",
+   "name": "lagrange",
+   "line": 61,
+   "kind": "FunctionDef",
+   "path": "/workspace/work/pt019/q029/q099/frozen/q058/zrd4.py"
+  },
+  "q058:zrd4.relation_basis": {
+   "module": "q058:zrd4",
+   "name": "relation_basis",
+   "line": 72,
+   "kind": "FunctionDef",
+   "path": "/workspace/work/pt019/q029/q099/frozen/q058/zrd4.py"
+  },
+  "q058:zrd4.failure_ok": {
+   "module": "q058:zrd4",
+   "name": "failure_ok",
+   "line": 83,
+   "kind": "FunctionDef",
+   "path": "/workspace/work/pt019/q029/q099/frozen/q058/zrd4.py"
+  },
+  "q058:zrd4.mode_lll": {
+   "module": "q058:zrd4",
+   "name": "mode_lll",
+   "line": 89,
+   "kind": "FunctionDef",
+   "path": "/workspace/work/pt019/q029/q099/frozen/q058/zrd4.py"
+  },
+  "q058:zrd4.mode_stress": {
+   "module": "q058:zrd4",
+   "name": "mode_stress",
+   "line": 112,
+   "kind": "FunctionDef",
+   "path": "/workspace/work/pt019/q029/q099/frozen/q058/zrd4.py"
+  },
+  "q058:zrd4.chain_noscan": {
+   "module": "q058:zrd4",
+   "name": "chain_noscan",
+   "line": 136,
+   "kind": "FunctionDef",
+   "path": "/workspace/work/pt019/q029/q099/frozen/q058/zrd4.py"
+  },
+  "q058:zrd4.mode_chain": {
+   "module": "q058:zrd4",
+   "name": "mode_chain",
+   "line": 161,
+   "kind": "FunctionDef",
+   "path": "/workspace/work/pt019/q029/q099/frozen/q058/zrd4.py"
+  },
+  "q058:zrd4.mode_const": {
+   "module": "q058:zrd4",
+   "name": "mode_const",
+   "line": 184,
+   "kind": "FunctionDef",
+   "path": "/workspace/work/pt019/q029/q099/frozen/q058/zrd4.py"
+  },
+  "q058:g1.relation_basis5": {
+   "module": "q058:g1",
+   "name": "relation_basis5",
+   "line": 26,
+   "kind": "FunctionDef",
+   "path": "/workspace/work/pt019/q029/q099/frozen/q058/g1.py"
+  },
+  "q058:g1.mode_lll": {
+   "module": "q058:g1",
+   "name": "mode_lll",
+   "line": 34,
+   "kind": "FunctionDef",
+   "path": "/workspace/work/pt019/q029/q099/frozen/q058/g1.py"
+  },
+  "q058:g1.U_of": {
+   "module": "q058:g1",
+   "name": "U_of",
+   "line": 61,
+   "kind": "FunctionDef",
+   "path": "/workspace/work/pt019/q029/q099/frozen/q058/g1.py"
+  },
+  "q058:g1.inv_closed": {
+   "module": "q058:g1",
+   "name": "inv_closed",
+   "line": 65,
+   "kind": "FunctionDef",
+   "path": "/workspace/work/pt019/q029/q099/frozen/q058/g1.py"
+  },
+  "q058:g1.matmul": {
+   "module": "q058:g1",
+   "name": "matmul",
+   "line": 71,
+   "kind": "FunctionDef",
+   "path": "/workspace/work/pt019/q029/q099/frozen/q058/g1.py"
+  },
+  "q058:g1.mode_inv": {
+   "module": "q058:g1",
+   "name": "mode_inv",
+   "line": 73,
+   "kind": "FunctionDef",
+   "path": "/workspace/work/pt019/q029/q099/frozen/q058/g1.py"
+  },
+  "q058:g1.mode_const": {
+   "module": "q058:g1",
+   "name": "mode_const",
+   "line": 90,
+   "kind": "FunctionDef",
+   "path": "/workspace/work/pt019/q029/q099/frozen/q058/g1.py"
+  },
+  "q058:g1.mode_stress": {
+   "module": "q058:g1",
+   "name": "mode_stress",
+   "line": 103,
+   "kind": "FunctionDef",
+   "path": "/workspace/work/pt019/q029/q099/frozen/q058/g1.py"
+  },
+  "q058:chain7.solve": {
+   "module": "q058:chain7",
+   "name": "solve",
+   "line": 17,
+   "kind": "FunctionDef",
+   "path": "/workspace/work/pt019/q029/q099/frozen/q058/chain7.py"
+  },
+  "q058:chain7.rank_rows": {
+   "module": "q058:chain7",
+   "name": "rank_rows",
+   "line": 33,
+   "kind": "FunctionDef",
+   "path": "/workspace/work/pt019/q029/q099/frozen/q058/chain7.py"
+  },
+  "q058:chain7.umn_r": {
+   "module": "q058:chain7",
+   "name": "umn_r",
+   "line": 35,
+   "kind": "FunctionDef",
+   "path": "/workspace/work/pt019/q029/q099/frozen/q058/chain7.py"
+  },
+  "q058:chain7.umn_r.coords": {
+   "module": "q058:chain7",
+   "name": "umn_r.coords",
+   "line": 40,
+   "kind": "FunctionDef",
+   "path": "/workspace/work/pt019/q029/q099/frozen/q058/chain7.py"
+  },
+  "q058:chain7.k_C2": {
+   "module": "q058:chain7",
+   "name": "k_C2",
+   "line": 67,
+   "kind": "FunctionDef",
+   "path": "/workspace/work/pt019/q029/q099/frozen/q058/chain7.py"
+  },
+  "q058:chain7.short_rel": {
+   "module": "q058:chain7",
+   "name": "short_rel",
+   "line": 73,
+   "kind": "FunctionDef",
+   "path": "/workspace/work/pt019/q029/q099/frozen/q058/chain7.py"
+  },
+  "q058:chain7.chain": {
+   "module": "q058:chain7",
+   "name": "chain",
+   "line": 92,
+   "kind": "FunctionDef",
+   "path": "/workspace/work/pt019/q029/q099/frozen/q058/chain7.py"
+  },
+  "q058:chain7.sample": {
+   "module": "q058:chain7",
+   "name": "sample",
+   "line": 113,
+   "kind": "FunctionDef",
+   "path": "/workspace/work/pt019/q029/q099/frozen/q058/chain7.py"
+  },
+  "q058:d4.nrm": {
+   "module": "q058:d4",
+   "name": "nrm",
+   "line": 13,
+   "kind": "FunctionDef",
+   "path": "/workspace/work/pt019/q029/q099/frozen/q058/d4.py"
+  },
+  "q058:d4.ok": {
+   "module": "q058:d4",
+   "name": "ok",
+   "line": 15,
+   "kind": "FunctionDef",
+   "path": "/workspace/work/pt019/q029/q099/frozen/q058/d4.py"
+  },
+  "q058:d4.witness": {
+   "module": "q058:d4",
+   "name": "witness",
+   "line": 16,
+   "kind": "FunctionDef",
+   "path": "/workspace/work/pt019/q029/q099/frozen/q058/d4.py"
+  },
+  "q058:d4.sgn": {
+   "module": "q058:d4",
+   "name": "sgn",
+   "line": 27,
+   "kind": "FunctionDef",
+   "path": "/workspace/work/pt019/q029/q099/frozen/q058/d4.py"
+  },
+  "q058:d4.lr2sq": {
+   "module": "q058:d4",
+   "name": "lr2sq",
+   "line": 28,
+   "kind": "FunctionDef",
+   "path": "/workspace/work/pt019/q029/q099/frozen/q058/d4.py"
+  },
+  "q058:d4.main": {
+   "module": "q058:d4",
+   "name": "main",
+   "line": 36,
+   "kind": "FunctionDef",
+   "path": "/workspace/work/pt019/q029/q099/frozen/q058/d4.py"
+  },
+  "h:threefcl7.reduce12": {
+   "module": "h:threefcl7",
+   "name": "reduce12",
+   "line": 18,
+   "kind": "FunctionDef",
+   "path": "/tmp/pt019a/02-m2/q029/q111/cl7chain/threefcl7.py"
+  },
+  "h:threefcl7.certify": {
+   "module": "h:threefcl7",
+   "name": "certify",
+   "line": 31,
+   "kind": "FunctionDef",
+   "path": "/tmp/pt019a/02-m2/q029/q111/cl7chain/threefcl7.py"
+  },
+  "h:threefcl7.check": {
+   "module": "h:threefcl7",
+   "name": "check",
+   "line": 42,
+   "kind": "FunctionDef",
+   "path": "/tmp/pt019a/02-m2/q029/q111/cl7chain/threefcl7.py"
+  },
+  "h:d4cl7.nrm": {
+   "module": "h:d4cl7",
+   "name": "nrm",
+   "line": 16,
+   "kind": "FunctionDef",
+   "path": "/tmp/pt019a/02-m2/q029/q111/cl7chain/d4cl7.py"
+  },
+  "h:d4cl7.ok": {
+   "module": "h:d4cl7",
+   "name": "ok",
+   "line": 18,
+   "kind": "FunctionDef",
+   "path": "/tmp/pt019a/02-m2/q029/q111/cl7chain/d4cl7.py"
+  },
+  "h:d4cl7.witness": {
+   "module": "h:d4cl7",
+   "name": "witness",
+   "line": 19,
+   "kind": "FunctionDef",
+   "path": "/tmp/pt019a/02-m2/q029/q111/cl7chain/d4cl7.py"
+  },
+  "h:d4cl7.sgn": {
+   "module": "h:d4cl7",
+   "name": "sgn",
+   "line": 26,
+   "kind": "FunctionDef",
+   "path": "/tmp/pt019a/02-m2/q029/q111/cl7chain/d4cl7.py"
+  },
+  "h:d4cl7.lr2sq": {
+   "module": "h:d4cl7",
+   "name": "lr2sq",
+   "line": 27,
+   "kind": "FunctionDef",
+   "path": "/tmp/pt019a/02-m2/q029/q111/cl7chain/d4cl7.py"
+  },
+  "h:d4cl7.main": {
+   "module": "h:d4cl7",
+   "name": "main",
+   "line": 35,
+   "kind": "FunctionDef",
+   "path": "/tmp/pt019a/02-m2/q029/q111/cl7chain/d4cl7.py"
+  },
+  "h:cl7bind.A49Domain": {
+   "module": "h:cl7bind",
+   "name": "A49Domain",
+   "line": 54,
+   "kind": "ClassDef",
+   "path": "/tmp/pt019a/02-m2/q029/q111/cl7chain/cl7bind.py"
+  },
+  "h:cl7bind.nrm": {
+   "module": "h:cl7bind",
+   "name": "nrm",
+   "line": 58,
+   "kind": "FunctionDef",
+   "path": "/tmp/pt019a/02-m2/q029/q111/cl7chain/cl7bind.py"
+  },
+  "h:cl7bind.a49_w6": {
+   "module": "h:cl7bind",
+   "name": "a49_w6",
+   "line": 61,
+   "kind": "FunctionDef",
+   "path": "/tmp/pt019a/02-m2/q029/q111/cl7chain/cl7bind.py"
+  },
+  "h:cl7bind.w6_time": {
+   "module": "h:cl7bind",
+   "name": "w6_time",
+   "line": 72,
+   "kind": "FunctionDef",
+   "path": "/tmp/pt019a/02-m2/q029/q111/cl7chain/cl7bind.py"
+  },
+  "h:cl7bind.c45_fallback": {
+   "module": "h:cl7bind",
+   "name": "c45_fallback",
+   "line": 95,
+   "kind": "FunctionDef",
+   "path": "/tmp/pt019a/02-m2/q029/q111/cl7chain/cl7bind.py"
+  },
+  "f5:f5int.dist": {
+   "module": "f5:f5int",
+   "name": "dist",
+   "line": 13,
+   "kind": "FunctionDef",
+   "path": "/workspace/work/pt019/q109/run/ext/f5int/PT008-TFN-F5-INT-v1.0/F5INT/f5int.py"
+  },
+  "f5:f5int.v5": {
+   "module": "f5:f5int",
+   "name": "v5",
+   "line": 14,
+   "kind": "FunctionDef",
+   "path": "/workspace/work/pt019/q109/run/ext/f5int/PT008-TFN-F5-INT-v1.0/F5INT/f5int.py"
+  },
+  "f5:f5int.ok": {
+   "module": "f5:f5int",
+   "name": "ok",
+   "line": 18,
+   "kind": "FunctionDef",
+   "path": "/workspace/work/pt019/q109/run/ext/f5int/PT008-TFN-F5-INT-v1.0/F5INT/f5int.py"
+  },
+  "f5:f5int.S3": {
+   "module": "f5:f5int",
+   "name": "S3",
+   "line": 19,
+   "kind": "FunctionDef",
+   "path": "/workspace/work/pt019/q109/run/ext/f5int/PT008-TFN-F5-INT-v1.0/F5INT/f5int.py"
+  },
+  "f5:f5int.alpha_step": {
+   "module": "f5:f5int",
+   "name": "alpha_step",
+   "line": 24,
+   "kind": "FunctionDef",
+   "path": "/workspace/work/pt019/q109/run/ext/f5int/PT008-TFN-F5-INT-v1.0/F5INT/f5int.py"
+  },
+  "f5:f5int.F3": {
+   "module": "f5:f5int",
+   "name": "F3",
+   "line": 29,
+   "kind": "FunctionDef",
+   "path": "/workspace/work/pt019/q109/run/ext/f5int/PT008-TFN-F5-INT-v1.0/F5INT/f5int.py"
+  },
+  "f5:f5int.Nof": {
+   "module": "f5:f5int",
+   "name": "Nof",
+   "line": 46,
+   "kind": "FunctionDef",
+   "path": "/workspace/work/pt019/q109/run/ext/f5int/PT008-TFN-F5-INT-v1.0/F5INT/f5int.py"
+  },
+  "f5:f5int.deg": {
+   "module": "f5:f5int",
+   "name": "deg",
+   "line": 47,
+   "kind": "FunctionDef",
+   "path": "/workspace/work/pt019/q109/run/ext/f5int/PT008-TFN-F5-INT-v1.0/F5INT/f5int.py"
+  },
+  "f5:f5int.in_arc": {
+   "module": "f5:f5int",
+   "name": "in_arc",
+   "line": 48,
+   "kind": "FunctionDef",
+   "path": "/workspace/work/pt019/q109/run/ext/f5int/PT008-TFN-F5-INT-v1.0/F5INT/f5int.py"
+  },
+  "f5:f5int.U3": {
+   "module": "f5:f5int",
+   "name": "U3",
+   "line": 51,
+   "kind": "FunctionDef",
+   "path": "/workspace/work/pt019/q109/run/ext/f5int/PT008-TFN-F5-INT-v1.0/F5INT/f5int.py"
+  },
+  "f5:f5int.F5int": {
+   "module": "f5:f5int",
+   "name": "F5int",
+   "line": 82,
+   "kind": "FunctionDef",
+   "path": "/workspace/work/pt019/q109/run/ext/f5int/PT008-TFN-F5-INT-v1.0/F5INT/f5int.py"
+  },
+  "f5:f5int.line": {
+   "module": "f5:f5int",
+   "name": "line",
+   "line": 100,
+   "kind": "FunctionDef",
+   "path": "/workspace/work/pt019/q109/run/ext/f5int/PT008-TFN-F5-INT-v1.0/F5INT/f5int.py"
+  },
+  "f5:f5int.tally": {
+   "module": "f5:f5int",
+   "name": "tally",
+   "line": 105,
+   "kind": "FunctionDef",
+   "path": "/workspace/work/pt019/q109/run/ext/f5int/PT008-TFN-F5-INT-v1.0/F5INT/f5int.py"
+  }
+ },
+ "edges": {
+  "h:chain6_v6._sha": [],
+  "h:chain6_v6.F5Fail": [],
+  "h:chain6_v6.ZRBound": [],
+  "h:chain6_v6.check6": [],
+  "h:chain6_v6.A49Fail": [],
+  "h:chain6_v6.nrm": [],
+  "h:chain6_v6.dot": [],
+  "h:chain6_v6.solve": [
+   "h:chain6_v6.dot"
+  ],
+  "h:chain6_v6.folded_relation": [
+   "h:chain6_v6.dot",
+   "q052:tfn_sr.fold"
+  ],
+  "h:chain6_v6.e0_lift": [
+   "h:chain6_v6.dot",
+   "h:chain6_v6.folded_relation"
+  ],
+  "h:chain6_v6.f5_time": [
+   "h:chain6_v6.F5Fail",
+   "h:chain6_v6.f5_adapt"
+  ],
+  "h:chain6_v6.f5_adapt": [],
+  "h:chain6_v6.certify2": [
+   "h:chain6_v6.A49Fail",
+   "h:chain6_v6.check6",
+   "h:chain6_v6.f5_time",
+   "h:chain6_v6.nrm",
+   "q052:m2_first.lr2sq_time",
+   "q052:m2_first.ok_closed",
+   "q052:umn.construct"
+  ],
+  "h:chain6_v6.umn_r": [
+   "h:chain6_v6.dot",
+   "h:chain6_v6.f5_time",
+   "h:chain6_v6.nrm",
+   "h:chain6_v6.umn_r.coords",
+   "q052:m2_first.int_kernel",
+   "q052:m2_first.rank_exact"
+  ],
+  "h:chain6_v6.umn_r.coords": [],
+  "h:chain6_v6.reduced_relations": [
+   "h:chain6_v6.dot",
+   "q052:m2_first.int_kernel"
+  ],
+  "h:chain6_v6.relation_basis": [
+   "h:chain6_v6.reduced_relations",
+   "q052:m2_first.int_kernel",
+   "q052:zrd4.relation_basis"
+  ],
+  "h:chain6_v6.ext_unit": [
+   "h:chain6_v6.dot"
+  ],
+  "h:chain6_v6.zr_readout": [
+   "h:chain6_v6.dot",
+   "h:chain6_v6.ext_unit",
+   "q052:m2_first.rank_exact"
+  ],
+  "h:chain6_v6.gso": [
+   "h:chain6_v6.dot"
+  ],
+  "h:chain6_v6.signed_conditions": [
+   "h:chain6_v6.gso"
+  ],
+  "h:chain6_v6.lll34": [
+   "h:chain6_v6.gso",
+   "q052:m2_first.int_kernel"
+  ],
+  "h:chain6_v6.rel_valid": [
+   "h:chain6_v6.dot",
+   "h:chain6_v6.gso",
+   "q052:m2_first.rank_exact"
+  ],
+  "h:chain6_v6.bound_ok": [],
+  "h:chain6_v6.fail_check": [
+   "h:chain6_v6.bound_ok",
+   "h:chain6_v6.lll34",
+   "h:chain6_v6.rel_valid",
+   "h:chain6_v6.signed_conditions",
+   "h:chain6_v6.zr_readout",
+   "q052:m2_first.ok_closed",
+   "q052:zrd4.failure_ok"
+  ],
+  "h:chain6_v6.fchk_summary": [],
+  "h:chain6_v6.chain": [
+   "h:chain6_v6._chain"
+  ],
+  "h:chain6_v6._chain": [
+   "h:chain6_v6.ZRBound",
+   "h:chain6_v6.certify2",
+   "h:chain6_v6.check6",
+   "h:chain6_v6.dot",
+   "h:chain6_v6.fail_check",
+   "h:chain6_v6.lll34",
+   "h:chain6_v6.relation_basis",
+   "h:chain6_v6.solve",
+   "h:chain6_v6.umn_r",
+   "h:chain6_v6.zr_readout",
+   "q052:m2_first.int_kernel",
+   "q052:m2_first.ok_closed",
+   "q052:m2_first.rank_exact"
+  ],
+  "h:chain6_v6.handle": [
+   "h:chain6_v6.certify2",
+   "h:chain6_v6.chain",
+   "h:chain6_v6.check6",
+   "h:chain6_v6.solve",
+   "q052:m2_first.basis_rows",
+   "q052:m2_first.int_kernel",
+   "q052:m2_first.ok_closed"
+  ],
+  "h:chain6_v6.sample": [
+   "h:chain6_v6.A49Fail",
+   "h:chain6_v6.F5Fail",
+   "h:chain6_v6.ZRBound",
+   "h:chain6_v6.a49_summary",
+   "h:chain6_v6.dot",
+   "h:chain6_v6.e0_lift",
+   "h:chain6_v6.fchk_summary",
+   "h:chain6_v6.handle",
+   "q052:m2_first.d_all_fail",
+   "q052:m2_first.entry",
+   "q052:m2_first.lifts",
+   "q052:m2_first.rank_exact"
+  ],
+  "h:chain6_v6.a49_summary": [
+   "h:chain6_v6.f5_summary"
+  ],
+  "h:chain6_v6.f5_summary": [
+   "h:chain6_v6.collections_count"
+  ],
+  "h:chain6_v6.collections_count": [],
+  "h:chain6_v6.e0": [
+   "h:chain6_v6.e0_lift",
+   "q052:m2_first.entry",
+   "q052:m2_first.lifts"
+  ],
+  "h:chain6_v6.edge": [
+   "h:chain6_v6.A49Fail",
+   "h:chain6_v6.A_sorted",
+   "h:chain6_v6.F5Fail",
+   "h:chain6_v6.a49_summary",
+   "h:chain6_v6.certify2",
+   "q052:m2_first.rank_exact"
+  ],
+  "h:chain6_v6.A_sorted": [],
+  "h:chain6_v6.zr_stress": [
+   "h:chain6_v6.F5Fail",
+   "h:chain6_v6.dot",
+   "h:chain6_v6.f5_summary",
+   "h:chain6_v6.f5_time",
+   "h:chain6_v6.fail_check",
+   "h:chain6_v6.fchk_summary",
+   "h:chain6_v6.relation_basis",
+   "h:chain6_v6.umn_r",
+   "h:chain6_v6.zr_readout",
+   "q052:m2_first.ok_closed",
+   "q052:m2_first.rank_exact",
+   "q052:umn.construct"
+  ],
+  "h:chain6_v6.<module>": [
+   "h:chain6_v6._sha",
+   "h:chain6_v6.e0",
+   "h:chain6_v6.edge",
+   "h:chain6_v6.sample",
+   "h:chain6_v6.zr_stress"
+  ],
+  "q052:m2_first.entry": [
+   "q052:tfn_sr.fold",
+   "q052:tfn_sr.has_relation"
+  ],
+  "q052:m2_first.mu": [],
+  "q052:m2_first.d_all_fail": [
+   "q052:m2_first.mu"
+  ],
+  "q052:m2_first.rank_exact": [],
+  "q052:m2_first.lifts": [],
+  "q052:m2_first.basis_rows": [
+   "q052:m2_first.rank_exact"
+  ],
+  "q052:m2_first.int_kernel": [],
+  "q052:m2_first.minors_gcd": [],
+  "q052:m2_first.sgn": [],
+  "q052:m2_first.lr2sq_time": [
+   "q052:m2_first.sgn"
+  ],
+  "q052:m2_first.ok_closed": [],
+  "q052:m2_first.strict_cnt": [],
+  "q052:m2_first.witness": [
+   "q052:m2_first.ok_closed"
+  ],
+  "q052:m2_first.classify": [
+   "q052:m2_first.d_all_fail",
+   "q052:m2_first.entry",
+   "q052:m2_first.lifts",
+   "q052:m2_first.rank_exact"
+  ],
+  "q052:m2_first.scan": [
+   "q052:m2_first.classify"
+  ],
+  "q052:m2_first.piece": [
+   "q052:b14_rank2_boundary_v12.analyze_omega_2d",
+   "q052:m2_first.basis_rows",
+   "q052:m2_first.classify",
+   "q052:m2_first.int_kernel",
+   "q052:m2_first.lr2sq_time",
+   "q052:m2_first.minors_gcd",
+   "q052:m2_first.ok_closed",
+   "q052:m2_first.strict_cnt",
+   "q052:m2_first.witness"
+  ],
+  "q052:m2_first.<module>": [
+   "q052:tfn_sr.k_sharp",
+   "q052:tfn_sr.r_bound"
+  ],
+  "q052:tfn_sr.sin_up": [],
+  "q052:tfn_sr.s_bound": [
+   "q052:tfn_sr.sin_up"
+  ],
+  "q052:tfn_sr.r_bound": [
+   "q052:tfn_sr.s_bound"
+  ],
+  "q052:tfn_sr.k_crude": [],
+  "q052:tfn_sr.k_sharp": [
+   "q052:tfn_sr.r_bound"
+  ],
+  "q052:tfn_sr.B": [],
+  "q052:tfn_sr.node_bound": [
+   "q052:tfn_sr.B"
+  ],
+  "q052:tfn_sr.fold": [],
+  "q052:tfn_sr.has_relation": [
+   "q052:tfn_sr.has_relation.sums"
+  ],
+  "q052:tfn_sr.has_relation.sums": [],
+  "q052:tfn_sr.strict_witness": [],
+  "q052:tfn_sr.ilp_readout": [],
+  "q052:tfn_sr.load_solver": [],
+  "q052:tfn_sr.pair_report": [
+   "q052:tfn_sr.fold",
+   "q052:tfn_sr.has_relation",
+   "q052:tfn_sr.ilp_readout",
+   "q052:tfn_sr.strict_witness"
+  ],
+  "q052:tfn_sr.main": [
+   "q052:tfn_sr.fold",
+   "q052:tfn_sr.has_relation",
+   "q052:tfn_sr.ilp_readout",
+   "q052:tfn_sr.k_crude",
+   "q052:tfn_sr.k_sharp",
+   "q052:tfn_sr.load_solver",
+   "q052:tfn_sr.node_bound",
+   "q052:tfn_sr.pair_report",
+   "q052:tfn_sr.r_bound",
+   "q052:tfn_sr.strict_witness"
+  ],
+  "q052:tfn_sr.<module>": [],
+  "q052:b14_rank2_boundary_v12.xgcd": [],
+  "q052:b14_rank2_boundary_v12.fold": [],
+  "q052:b14_rank2_boundary_v12.ok_int": [
+   "q052:b14_rank2_boundary_v12.fold"
+  ],
+  "q052:b14_rank2_boundary_v12.clip_poly_halfplane": [],
+  "q052:b14_rank2_boundary_v12.poly_dim": [],
+  "q052:b14_rank2_boundary_v12.poly_endpoints_1d": [],
+  "q052:b14_rank2_boundary_v12.exact_lp_max_eta": [],
+  "q052:b14_rank2_boundary_v12.apply_shear_matrix": [],
+  "q052:b14_rank2_boundary_v12.b3_1d_shear_segment": [
+   "q052:b14_rank2_boundary_v12.apply_shear_matrix",
+   "q052:b14_rank2_boundary_v12.xgcd"
+  ],
+  "q052:b14_rank2_boundary_v12.b3_1d_g2_classes": [],
+  "q052:b14_rank2_boundary_v12.b3_1d_readout": [],
+  "q052:b14_rank2_boundary_v12.b3_0d_congruence_check": [],
+  "q052:b14_rank2_boundary_v12.b3_0d_bezout_readout": [
+   "q052:b14_rank2_boundary_v12.xgcd"
+  ],
+  "q052:b14_rank2_boundary_v12.analyze_omega_2d": [
+   "q052:b14_rank2_boundary_v12.analyze_omega_2d.dfs",
+   "q052:b14_rank2_boundary_v12.b3_0d_congruence_check",
+   "q052:b14_rank2_boundary_v12.b3_1d_shear_segment",
+   "q052:b14_rank2_boundary_v12.clip_poly_halfplane",
+   "q052:b14_rank2_boundary_v12.exact_lp_max_eta",
+   "q052:b14_rank2_boundary_v12.poly_dim",
+   "q052:b14_rank2_boundary_v12.poly_endpoints_1d"
+  ],
+  "q052:b14_rank2_boundary_v12.analyze_omega_2d.dfs": [
+   "q052:b14_rank2_boundary_v12.clip_poly_halfplane"
+  ],
+  "q052:b14_rank2_boundary_v12.selftest": [
+   "q052:b14_rank2_boundary_v12.analyze_omega_2d",
+   "q052:b14_rank2_boundary_v12.b3_0d_bezout_readout",
+   "q052:b14_rank2_boundary_v12.b3_0d_congruence_check",
+   "q052:b14_rank2_boundary_v12.b3_1d_g2_classes",
+   "q052:b14_rank2_boundary_v12.b3_1d_readout",
+   "q052:b14_rank2_boundary_v12.b3_1d_shear_segment",
+   "q052:b14_rank2_boundary_v12.ok_int"
+  ],
+  "q052:b14_rank2_boundary_v12.<module>": [],
+  "q052:umn.det": [],
+  "q052:umn.construct": [
+   "q052:umn.det"
+  ],
+  "q052:umn.lrc_time": [],
+  "q052:umn.run": [
+   "q052:umn.construct",
+   "q052:umn.det",
+   "q052:umn.lrc_time"
+  ],
+  "q052:umn.<module>": [],
+  "q052:zrd4.n2": [],
+  "q052:zrd4.gso": [
+   "q052:chain6.dot"
+  ],
+  "q052:zrd4.gram_dets": [
+   "q052:zrd4.gso"
+  ],
+  "q052:zrd4.lll": [
+   "q052:zrd4.gram_dets",
+   "q052:zrd4.gso"
+  ],
+  "q052:zrd4.is_lll": [
+   "q052:zrd4.gso"
+  ],
+  "q052:zrd4.lagrange": [
+   "q052:chain6.dot",
+   "q052:zrd4.n2"
+  ],
+  "q052:zrd4.relation_basis": [
+   "q052:chain6.dot",
+   "q052:m2_first.int_kernel",
+   "q052:m2_first.rank_exact",
+   "q052:zrd4.is_lll",
+   "q052:zrd4.lagrange",
+   "q052:zrd4.lll"
+  ],
+  "q052:zrd4.failure_ok": [
+   "q052:zrd4.n2"
+  ],
+  "q052:zrd4.mode_lll": [
+   "q052:m2_first.int_kernel",
+   "q052:zrd4.gram_dets",
+   "q052:zrd4.is_lll",
+   "q052:zrd4.lll",
+   "q052:zrd4.n2"
+  ],
+  "q052:zrd4.mode_stress": [
+   "q052:chain6.dot",
+   "q052:chain6.umn_r",
+   "q052:chain6.zr_readout",
+   "q052:m2_first.ok_closed",
+   "q052:m2_first.rank_exact",
+   "q052:zrd4.failure_ok",
+   "q052:zrd4.relation_basis"
+  ],
+  "q052:zrd4.chain_noscan": [
+   "q052:chain6.certify2",
+   "q052:chain6.solve",
+   "q052:chain6.umn_r",
+   "q052:chain6.zr_readout",
+   "q052:m2_first.int_kernel",
+   "q052:m2_first.ok_closed",
+   "q052:m2_first.rank_exact",
+   "q052:zrd4.failure_ok",
+   "q052:zrd4.relation_basis"
+  ],
+  "q052:zrd4.mode_chain": [
+   "q052:chain6.dot",
+   "q052:chain6.handle",
+   "q052:m2_first.d_all_fail",
+   "q052:m2_first.entry",
+   "q052:m2_first.lifts",
+   "q052:m2_first.rank_exact",
+   "q052:zrd4.chain_noscan"
+  ],
+  "q052:zrd4.mode_const": [],
+  "q052:zrd4.<module>": [
+   "q052:chain6.dot"
+  ],
+  "q052:chain6.nrm": [],
+  "q052:chain6.dot": [],
+  "q052:chain6.solve": [
+   "q052:chain6.dot"
+  ],
+  "q052:chain6.folded_relation": [
+   "q052:chain6.dot",
+   "q052:tfn_sr.fold"
+  ],
+  "q052:chain6.e0_lift": [
+   "q052:chain6.dot",
+   "q052:chain6.folded_relation"
+  ],
+  "q052:chain6.f5_time": [
+   "q052:umn.lrc_time"
+  ],
+  "q052:chain6.certify2": [
+   "q052:chain6.f5_time",
+   "q052:chain6.nrm",
+   "q052:m2_first.lr2sq_time",
+   "q052:m2_first.ok_closed",
+   "q052:m2_first.witness",
+   "q052:umn.construct"
+  ],
+  "q052:chain6.umn_r": [
+   "q052:chain6.dot",
+   "q052:chain6.f5_time",
+   "q052:chain6.nrm",
+   "q052:chain6.umn_r.coords",
+   "q052:m2_first.int_kernel",
+   "q052:m2_first.rank_exact"
+  ],
+  "q052:chain6.umn_r.coords": [],
+  "q052:chain6.k_C2": [],
+  "q052:chain6.reduced_relations": [
+   "q052:chain6.dot",
+   "q052:m2_first.int_kernel"
+  ],
+  "q052:chain6.ext_unit": [
+   "q052:chain6.dot"
+  ],
+  "q052:chain6.zr_readout": [
+   "q052:chain6.dot",
+   "q052:chain6.ext_unit",
+   "q052:m2_first.rank_exact"
+  ],
+  "q052:chain6.chain": [
+   "q052:chain6.certify2",
+   "q052:chain6.k_C2",
+   "q052:chain6.reduced_relations",
+   "q052:chain6.solve",
+   "q052:chain6.umn_r",
+   "q052:chain6.zr_readout",
+   "q052:m2_first.int_kernel",
+   "q052:m2_first.ok_closed",
+   "q052:m2_first.rank_exact"
+  ],
+  "q052:chain6.handle": [
+   "q052:chain6.certify2",
+   "q052:chain6.chain",
+   "q052:chain6.solve",
+   "q052:m2_first.basis_rows",
+   "q052:m2_first.int_kernel",
+   "q052:m2_first.ok_closed"
+  ],
+  "q052:chain6.sample": [
+   "q052:chain6.dot",
+   "q052:chain6.e0_lift",
+   "q052:chain6.handle",
+   "q052:m2_first.d_all_fail",
+   "q052:m2_first.entry",
+   "q052:m2_first.lifts",
+   "q052:m2_first.rank_exact"
+  ],
+  "q052:chain6.e0": [
+   "q052:chain6.e0_lift",
+   "q052:m2_first.entry",
+   "q052:m2_first.lifts"
+  ],
+  "q052:chain6.edge": [
+   "q052:chain6.A_sorted",
+   "q052:chain6.certify2",
+   "q052:m2_first.rank_exact"
+  ],
+  "q052:chain6.A_sorted": [],
+  "q052:chain6.zr_stress": [
+   "q052:chain6.dot",
+   "q052:chain6.f5_time",
+   "q052:chain6.reduced_relations",
+   "q052:chain6.umn_r",
+   "q052:chain6.zr_readout",
+   "q052:m2_first.ok_closed",
+   "q052:m2_first.rank_exact",
+   "q052:umn.construct"
+  ],
+  "q052:chain6.<module>": [],
+  "h:g2cl7.nrm": [],
+  "h:g2cl7.w6": [
+   "h:g2cl7.nrm"
+  ],
+  "h:g2cl7.umn_r7": [
+   "h:g2cl7.nrm",
+   "h:g2cl7.umn_r7.coords",
+   "h:g2cl7.w6",
+   "q058:chain6.dot",
+   "q058:m2_first.int_kernel",
+   "q058:m2_first.rank_exact"
+  ],
+  "h:g2cl7.umn_r7.coords": [],
+  "h:g2cl7.rel_basis": [
+   "q058:g1.relation_basis5",
+   "q058:zrd4.relation_basis"
+  ],
+  "h:g2cl7.fail_bound": [
+   "q058:zrd4.n2"
+  ],
+  "h:g2cl7.accept_strict": [],
+  "h:g2cl7.chain_zr": [
+   "h:g2cl7.accept_strict",
+   "h:g2cl7.fail_bound",
+   "h:g2cl7.rel_basis",
+   "h:g2cl7.umn_r7",
+   "q058:chain6.dot",
+   "q058:chain6.solve",
+   "q058:chain6.zr_readout",
+   "q058:m2_first.int_kernel",
+   "q058:m2_first.rank_exact"
+  ],
+  "h:g2cl7.mode_chain": [
+   "h:g2cl7.chain_zr",
+   "q058:chain6.dot",
+   "q058:chain6.solve",
+   "q058:g7.basis_rows",
+   "q058:g7.d_fails_all",
+   "q058:g7.entry",
+   "q058:g7.int_kernel",
+   "q058:g7.lifts",
+   "q058:g7.rank"
+  ],
+  "h:g2cl7.mode_stress": [
+   "h:g2cl7.accept_strict",
+   "h:g2cl7.fail_bound",
+   "h:g2cl7.rel_basis",
+   "h:g2cl7.umn_r7",
+   "q058:chain6.dot",
+   "q058:chain6.zr_readout",
+   "q058:m2_first.rank_exact"
+  ],
+  "h:g2cl7.mode_edge": [
+   "q058:m2_first.rank_exact"
+  ],
+  "h:g2cl7.mode_w6": [
+   "h:g2cl7.w6"
+  ],
+  "h:g2cl7.<module>": [
+   "h:g2cl7.mode_chain",
+   "h:g2cl7.mode_edge",
+   "h:g2cl7.mode_stress",
+   "h:g2cl7.mode_w6",
+   "q058:chain6.dot",
+   "q058:zrd4.n2"
+  ],
+  "q058:g7.in_V": [],
+  "q058:g7.entry": [
+   "q058:tfn_sr.fold",
+   "q058:tfn_sr.has_relation"
+  ],
+  "q058:g7.d_fails_all": [],
+  "q058:g7.lifts": [
+   "q058:g7.in_V"
+  ],
+  "q058:g7.rank": [],
+  "q058:g7.basis_rows": [
+   "q058:g7.rank"
+  ],
+  "q058:g7.int_kernel": [],
+  "q058:g7.hnf2": [],
+  "q058:g7.det": [],
+  "q058:g7.signnorm": [],
+  "q058:g7.key_L": [
+   "q058:g7.det",
+   "q058:g7.signnorm"
+  ],
+  "q058:g7.key_Lambda": [
+   "q058:g7.signnorm"
+  ],
+  "q058:g7.perm_sign": [],
+  "q058:g7.hodge_ok": [
+   "q058:g7.perm_sign"
+  ],
+  "q058:g7.dispatch": [
+   "q058:g7.basis_rows",
+   "q058:g7.hnf2",
+   "q058:g7.int_kernel",
+   "q058:g7.key_L",
+   "q058:g7.key_Lambda",
+   "q058:g7.lifts",
+   "q058:g7.rank"
+  ],
+  "q058:g7.V_perp": [],
+  "q058:g7.sample": [
+   "q058:g7.basis_rows",
+   "q058:g7.d_fails_all",
+   "q058:g7.dispatch",
+   "q058:g7.entry",
+   "q058:g7.hnf2",
+   "q058:g7.hodge_ok",
+   "q058:g7.int_kernel",
+   "q058:g7.key_L",
+   "q058:g7.lifts",
+   "q058:g7.rank"
+  ],
+  "q058:g7.<module>": [
+   "q058:tfn_sr.k_sharp",
+   "q058:tfn_sr.r_bound"
+  ],
+  "q058:tfn_sr.sin_up": [],
+  "q058:tfn_sr.s_bound": [
+   "q058:tfn_sr.sin_up"
+  ],
+  "q058:tfn_sr.r_bound": [
+   "q058:tfn_sr.s_bound"
+  ],
+  "q058:tfn_sr.k_crude": [],
+  "q058:tfn_sr.k_sharp": [
+   "q058:tfn_sr.r_bound"
+  ],
+  "q058:tfn_sr.B": [],
+  "q058:tfn_sr.node_bound": [
+   "q058:tfn_sr.B"
+  ],
+  "q058:tfn_sr.fold": [],
+  "q058:tfn_sr.has_relation": [
+   "q058:tfn_sr.has_relation.sums"
+  ],
+  "q058:tfn_sr.has_relation.sums": [],
+  "q058:tfn_sr.strict_witness": [],
+  "q058:tfn_sr.ilp_readout": [],
+  "q058:tfn_sr.load_solver": [],
+  "q058:tfn_sr.pair_report": [
+   "q058:tfn_sr.fold",
+   "q058:tfn_sr.has_relation",
+   "q058:tfn_sr.ilp_readout",
+   "q058:tfn_sr.strict_witness"
+  ],
+  "q058:tfn_sr.main": [
+   "q058:tfn_sr.fold",
+   "q058:tfn_sr.has_relation",
+   "q058:tfn_sr.ilp_readout",
+   "q058:tfn_sr.k_crude",
+   "q058:tfn_sr.k_sharp",
+   "q058:tfn_sr.load_solver",
+   "q058:tfn_sr.node_bound",
+   "q058:tfn_sr.pair_report",
+   "q058:tfn_sr.r_bound",
+   "q058:tfn_sr.strict_witness"
+  ],
+  "q058:tfn_sr.<module>": [],
+  "q058:umn.det": [],
+  "q058:umn.construct": [
+   "q058:umn.det"
+  ],
+  "q058:umn.lrc_time": [],
+  "q058:umn.run": [
+   "q058:umn.construct",
+   "q058:umn.det",
+   "q058:umn.lrc_time"
+  ],
+  "q058:umn.<module>": [],
+  "q058:chain6.nrm": [],
+  "q058:chain6.dot": [],
+  "q058:chain6.solve": [
+   "q058:chain6.dot"
+  ],
+  "q058:chain6.folded_relation": [
+   "q058:chain6.dot",
+   "q058:tfn_sr.fold"
+  ],
+  "q058:chain6.e0_lift": [
+   "q058:chain6.dot",
+   "q058:chain6.folded_relation"
+  ],
+  "q058:chain6.f5_time": [
+   "q058:umn.lrc_time"
+  ],
+  "q058:chain6.certify2": [
+   "q058:chain6.f5_time",
+   "q058:chain6.nrm",
+   "q058:m2_first.lr2sq_time",
+   "q058:m2_first.ok_closed",
+   "q058:m2_first.witness",
+   "q058:umn.construct"
+  ],
+  "q058:chain6.umn_r": [
+   "q058:chain6.dot",
+   "q058:chain6.f5_time",
+   "q058:chain6.nrm",
+   "q058:chain6.umn_r.coords",
+   "q058:m2_first.int_kernel",
+   "q058:m2_first.rank_exact"
+  ],
+  "q058:chain6.umn_r.coords": [],
+  "q058:chain6.k_C2": [],
+  "q058:chain6.reduced_relations": [
+   "q058:chain6.dot",
+   "q058:m2_first.int_kernel"
+  ],
+  "q058:chain6.ext_unit": [
+   "q058:chain6.dot"
+  ],
+  "q058:chain6.zr_readout": [
+   "q058:chain6.dot",
+   "q058:chain6.ext_unit",
+   "q058:m2_first.rank_exact"
+  ],
+  "q058:chain6.chain": [
+   "q058:chain6.certify2",
+   "q058:chain6.k_C2",
+   "q058:chain6.reduced_relations",
+   "q058:chain6.solve",
+   "q058:chain6.umn_r",
+   "q058:chain6.zr_readout",
+   "q058:m2_first.int_kernel",
+   "q058:m2_first.ok_closed",
+   "q058:m2_first.rank_exact"
+  ],
+  "q058:chain6.handle": [
+   "q058:chain6.certify2",
+   "q058:chain6.chain",
+   "q058:chain6.solve",
+   "q058:m2_first.basis_rows",
+   "q058:m2_first.int_kernel",
+   "q058:m2_first.ok_closed"
+  ],
+  "q058:chain6.sample": [
+   "q058:chain6.dot",
+   "q058:chain6.e0_lift",
+   "q058:chain6.handle",
+   "q058:m2_first.d_all_fail",
+   "q058:m2_first.entry",
+   "q058:m2_first.lifts",
+   "q058:m2_first.rank_exact"
+  ],
+  "q058:chain6.e0": [
+   "q058:chain6.e0_lift",
+   "q058:m2_first.entry",
+   "q058:m2_first.lifts"
+  ],
+  "q058:chain6.edge": [
+   "q058:chain6.A_sorted",
+   "q058:chain6.certify2",
+   "q058:m2_first.rank_exact"
+  ],
+  "q058:chain6.A_sorted": [],
+  "q058:chain6.zr_stress": [
+   "q058:chain6.dot",
+   "q058:chain6.f5_time",
+   "q058:chain6.reduced_relations",
+   "q058:chain6.umn_r",
+   "q058:chain6.zr_readout",
+   "q058:m2_first.ok_closed",
+   "q058:m2_first.rank_exact",
+   "q058:umn.construct"
+  ],
+  "q058:chain6.<module>": [],
+  "q058:m2_first.entry": [
+   "q058:tfn_sr.fold",
+   "q058:tfn_sr.has_relation"
+  ],
+  "q058:m2_first.mu": [],
+  "q058:m2_first.d_all_fail": [
+   "q058:m2_first.mu"
+  ],
+  "q058:m2_first.rank_exact": [],
+  "q058:m2_first.lifts": [],
+  "q058:m2_first.basis_rows": [
+   "q058:m2_first.rank_exact"
+  ],
+  "q058:m2_first.int_kernel": [],
+  "q058:m2_first.minors_gcd": [],
+  "q058:m2_first.sgn": [],
+  "q058:m2_first.lr2sq_time": [
+   "q058:m2_first.sgn"
+  ],
+  "q058:m2_first.ok_closed": [],
+  "q058:m2_first.strict_cnt": [],
+  "q058:m2_first.witness": [
+   "q058:m2_first.ok_closed"
+  ],
+  "q058:m2_first.classify": [
+   "q058:m2_first.d_all_fail",
+   "q058:m2_first.entry",
+   "q058:m2_first.lifts",
+   "q058:m2_first.rank_exact"
+  ],
+  "q058:m2_first.scan": [
+   "q058:m2_first.classify"
+  ],
+  "q058:m2_first.piece": [
+   "q058:b14_rank2_boundary_v12.analyze_omega_2d",
+   "q058:m2_first.basis_rows",
+   "q058:m2_first.classify",
+   "q058:m2_first.int_kernel",
+   "q058:m2_first.lr2sq_time",
+   "q058:m2_first.minors_gcd",
+   "q058:m2_first.ok_closed",
+   "q058:m2_first.strict_cnt",
+   "q058:m2_first.witness"
+  ],
+  "q058:m2_first.<module>": [
+   "q058:tfn_sr.k_sharp",
+   "q058:tfn_sr.r_bound"
+  ],
+  "q058:b14_rank2_boundary_v12.xgcd": [],
+  "q058:b14_rank2_boundary_v12.fold": [],
+  "q058:b14_rank2_boundary_v12.ok_int": [
+   "q058:b14_rank2_boundary_v12.fold"
+  ],
+  "q058:b14_rank2_boundary_v12.clip_poly_halfplane": [],
+  "q058:b14_rank2_boundary_v12.poly_dim": [],
+  "q058:b14_rank2_boundary_v12.poly_endpoints_1d": [],
+  "q058:b14_rank2_boundary_v12.exact_lp_max_eta": [],
+  "q058:b14_rank2_boundary_v12.apply_shear_matrix": [],
+  "q058:b14_rank2_boundary_v12.b3_1d_shear_segment": [
+   "q058:b14_rank2_boundary_v12.apply_shear_matrix",
+   "q058:b14_rank2_boundary_v12.xgcd"
+  ],
+  "q058:b14_rank2_boundary_v12.b3_1d_g2_classes": [],
+  "q058:b14_rank2_boundary_v12.b3_1d_readout": [],
+  "q058:b14_rank2_boundary_v12.b3_0d_congruence_check": [],
+  "q058:b14_rank2_boundary_v12.b3_0d_bezout_readout": [
+   "q058:b14_rank2_boundary_v12.xgcd"
+  ],
+  "q058:b14_rank2_boundary_v12.analyze_omega_2d": [
+   "q058:b14_rank2_boundary_v12.analyze_omega_2d.dfs",
+   "q058:b14_rank2_boundary_v12.b3_0d_congruence_check",
+   "q058:b14_rank2_boundary_v12.b3_1d_shear_segment",
+   "q058:b14_rank2_boundary_v12.clip_poly_halfplane",
+   "q058:b14_rank2_boundary_v12.exact_lp_max_eta",
+   "q058:b14_rank2_boundary_v12.poly_dim",
+   "q058:b14_rank2_boundary_v12.poly_endpoints_1d"
+  ],
+  "q058:b14_rank2_boundary_v12.analyze_omega_2d.dfs": [
+   "q058:b14_rank2_boundary_v12.clip_poly_halfplane"
+  ],
+  "q058:b14_rank2_boundary_v12.selftest": [
+   "q058:b14_rank2_boundary_v12.analyze_omega_2d",
+   "q058:b14_rank2_boundary_v12.b3_0d_bezout_readout",
+   "q058:b14_rank2_boundary_v12.b3_0d_congruence_check",
+   "q058:b14_rank2_boundary_v12.b3_1d_g2_classes",
+   "q058:b14_rank2_boundary_v12.b3_1d_readout",
+   "q058:b14_rank2_boundary_v12.b3_1d_shear_segment",
+   "q058:b14_rank2_boundary_v12.ok_int"
+  ],
+  "q058:b14_rank2_boundary_v12.<module>": [],
+  "q058:zrd4.n2": [],
+  "q058:zrd4.gso": [
+   "q058:chain6.dot"
+  ],
+  "q058:zrd4.gram_dets": [
+   "q058:zrd4.gso"
+  ],
+  "q058:zrd4.lll": [
+   "q058:zrd4.gram_dets",
+   "q058:zrd4.gso"
+  ],
+  "q058:zrd4.is_lll": [
+   "q058:zrd4.gso"
+  ],
+  "q058:zrd4.lagrange": [
+   "q058:chain6.dot",
+   "q058:zrd4.n2"
+  ],
+  "q058:zrd4.relation_basis": [
+   "q058:chain6.dot",
+   "q058:m2_first.int_kernel",
+   "q058:m2_first.rank_exact",
+   "q058:zrd4.is_lll",
+   "q058:zrd4.lagrange",
+   "q058:zrd4.lll"
+  ],
+  "q058:zrd4.failure_ok": [
+   "q058:zrd4.n2"
+  ],
+  "q058:zrd4.mode_lll": [
+   "q058:m2_first.int_kernel",
+   "q058:zrd4.gram_dets",
+   "q058:zrd4.is_lll",
+   "q058:zrd4.lll",
+   "q058:zrd4.n2"
+  ],
+  "q058:zrd4.mode_stress": [
+   "q058:chain6.dot",
+   "q058:chain6.umn_r",
+   "q058:chain6.zr_readout",
+   "q058:m2_first.ok_closed",
+   "q058:m2_first.rank_exact",
+   "q058:zrd4.failure_ok",
+   "q058:zrd4.relation_basis"
+  ],
+  "q058:zrd4.chain_noscan": [
+   "q058:chain6.certify2",
+   "q058:chain6.solve",
+   "q058:chain6.umn_r",
+   "q058:chain6.zr_readout",
+   "q058:m2_first.int_kernel",
+   "q058:m2_first.ok_closed",
+   "q058:m2_first.rank_exact",
+   "q058:zrd4.failure_ok",
+   "q058:zrd4.relation_basis"
+  ],
+  "q058:zrd4.mode_chain": [
+   "q058:chain6.dot",
+   "q058:chain6.handle",
+   "q058:m2_first.d_all_fail",
+   "q058:m2_first.entry",
+   "q058:m2_first.lifts",
+   "q058:m2_first.rank_exact",
+   "q058:zrd4.chain_noscan"
+  ],
+  "q058:zrd4.mode_const": [],
+  "q058:zrd4.<module>": [
+   "q058:chain6.dot"
+  ],
+  "q058:g1.relation_basis5": [
+   "q058:chain6.dot",
+   "q058:m2_first.int_kernel",
+   "q058:m2_first.rank_exact",
+   "q058:zrd4.gram_dets",
+   "q058:zrd4.is_lll",
+   "q058:zrd4.lll",
+   "q058:zrd4.n2"
+  ],
+  "q058:g1.mode_lll": [
+   "q058:g1.relation_basis5",
+   "q058:zrd4.n2"
+  ],
+  "q058:g1.U_of": [],
+  "q058:g1.inv_closed": [],
+  "q058:g1.matmul": [],
+  "q058:g1.mode_inv": [
+   "q058:g1.U_of",
+   "q058:g1.inv_closed",
+   "q058:g1.matmul"
+  ],
+  "q058:g1.mode_const": [
+   "q058:g1.U_of"
+  ],
+  "q058:g1.mode_stress": [
+   "q058:chain6.dot",
+   "q058:chain6.zr_readout",
+   "q058:chain7.umn_r",
+   "q058:d4.nrm",
+   "q058:d4.ok",
+   "q058:g1.relation_basis5",
+   "q058:m2_first.rank_exact",
+   "q058:zrd4.n2"
+  ],
+  "q058:g1.<module>": [
+   "q058:chain6.dot",
+   "q058:zrd4.n2"
+  ],
+  "q058:chain7.solve": [],
+  "q058:chain7.rank_rows": [
+   "q058:g7.rank"
+  ],
+  "q058:chain7.umn_r": [
+   "q058:chain7.rank_rows",
+   "q058:chain7.umn_r.coords",
+   "q058:d4.nrm",
+   "q058:g7.int_kernel",
+   "q058:umn.lrc_time"
+  ],
+  "q058:chain7.umn_r.coords": [],
+  "q058:chain7.k_C2": [],
+  "q058:chain7.short_rel": [
+   "q058:g7.int_kernel"
+  ],
+  "q058:chain7.chain": [
+   "q058:chain7.k_C2",
+   "q058:chain7.short_rel",
+   "q058:chain7.solve",
+   "q058:chain7.umn_r",
+   "q058:g7.int_kernel"
+  ],
+  "q058:chain7.sample": [
+   "q058:chain7.chain",
+   "q058:chain7.solve",
+   "q058:d4.ok",
+   "q058:g7.basis_rows",
+   "q058:g7.d_fails_all",
+   "q058:g7.entry",
+   "q058:g7.int_kernel",
+   "q058:g7.lifts",
+   "q058:g7.rank"
+  ],
+  "q058:chain7.<module>": [],
+  "q058:d4.nrm": [],
+  "q058:d4.ok": [],
+  "q058:d4.witness": [
+   "q058:d4.ok"
+  ],
+  "q058:d4.sgn": [],
+  "q058:d4.lr2sq": [
+   "q058:d4.sgn"
+  ],
+  "q058:d4.main": [
+   "q058:d4.lr2sq",
+   "q058:d4.nrm",
+   "q058:d4.ok",
+   "q058:d4.witness",
+   "q058:umn.construct",
+   "q058:umn.lrc_time"
+  ],
+  "q058:d4.<module>": [],
+  "h:threefcl7.reduce12": [
+   "q058:g7.basis_rows",
+   "q058:g7.hnf2",
+   "q058:g7.int_kernel",
+   "q058:g7.key_L",
+   "q058:g7.rank"
+  ],
+  "h:threefcl7.certify": [
+   "q058:umn.construct"
+  ],
+  "h:threefcl7.check": [
+   "h:threefcl7.certify",
+   "h:threefcl7.reduce12",
+   "q058:g7.d_fails_all",
+   "q058:g7.entry",
+   "q058:g7.lifts",
+   "q058:g7.rank"
+  ],
+  "h:threefcl7.<module>": [
+   "h:threefcl7.check"
+  ],
+  "h:d4cl7.nrm": [],
+  "h:d4cl7.ok": [],
+  "h:d4cl7.witness": [
+   "h:d4cl7.ok"
+  ],
+  "h:d4cl7.sgn": [],
+  "h:d4cl7.lr2sq": [
+   "h:d4cl7.sgn"
+  ],
+  "h:d4cl7.main": [
+   "h:d4cl7.lr2sq",
+   "h:d4cl7.nrm",
+   "h:d4cl7.ok",
+   "h:d4cl7.witness",
+   "q058:umn.construct",
+   "q058:umn.lrc_time"
+  ],
+  "h:d4cl7.<module>": [
+   "h:d4cl7.main"
+  ],
+  "h:cl7bind.A49Domain": [],
+  "h:cl7bind.nrm": [],
+  "h:cl7bind.a49_w6": [
+   "h:cl7bind.A49Domain"
+  ],
+  "h:cl7bind.w6_time": [
+   "h:cl7bind.A49Domain",
+   "h:cl7bind.a49_w6",
+   "h:cl7bind.nrm"
+  ],
+  "h:cl7bind.c45_fallback": [],
+  "h:cl7bind.<module>": [],
+  "f5:f5int.dist": [],
+  "f5:f5int.v5": [],
+  "f5:f5int.ok": [
+   "f5:f5int.dist"
+  ],
+  "f5:f5int.S3": [
+   "f5:f5int.dist"
+  ],
+  "f5:f5int.alpha_step": [
+   "f5:f5int.ok"
+  ],
+  "f5:f5int.F3": [
+   "f5:f5int.S3",
+   "f5:f5int.alpha_step",
+   "f5:f5int.dist",
+   "f5:f5int.ok",
+   "f5:f5int.v5"
+  ],
+  "f5:f5int.Nof": [],
+  "f5:f5int.deg": [
+   "f5:f5int.Nof"
+  ],
+  "f5:f5int.in_arc": [],
+  "f5:f5int.U3": [
+   "f5:f5int.Nof",
+   "f5:f5int.deg",
+   "f5:f5int.dist",
+   "f5:f5int.in_arc",
+   "f5:f5int.ok",
+   "f5:f5int.v5"
+  ],
+  "f5:f5int.F5int": [
+   "f5:f5int.F3",
+   "f5:f5int.S3",
+   "f5:f5int.U3",
+   "f5:f5int.alpha_step"
+  ],
+  "f5:f5int.line": [
+   "f5:f5int.F5int"
+  ],
+  "f5:f5int.tally": [
+   "f5:f5int.F5int"
+  ],
+  "f5:f5int.<module>": []
+ }
+}

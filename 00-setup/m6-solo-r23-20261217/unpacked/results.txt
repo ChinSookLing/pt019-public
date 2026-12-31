@@ -1,0 +1,4 @@
+Counter({'first': 191, 'bridge': 7, 'OPEN': 2})
+first success 7
+first OPEN (119, (1, 840, 5149717000, 78797880000, 67815590000000, 210473200000000, 389573100000000))
+short windows 700 PASS

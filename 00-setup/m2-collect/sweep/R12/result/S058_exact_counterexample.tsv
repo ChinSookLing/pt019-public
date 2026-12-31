@@ -1,0 +1,8 @@
+quantity	matrix	integral
+E	((Fraction(1, 2), Fraction(0, 1)), (Fraction(0, 1), Fraction(1, 2)))	False
+G	((Fraction(4, 1), Fraction(0, 1)), (Fraction(0, 1), Fraction(4, 1)))	True
+old_detE2G	((Fraction(1, 4), Fraction(0, 1)), (Fraction(0, 1), Fraction(1, 4)))	False
+old_adjTadj	((Fraction(1, 4), Fraction(0, 1)), (Fraction(0, 1), Fraction(1, 4)))	False
+M	((Fraction(1, 1), Fraction(0, 1)), (Fraction(0, 1), Fraction(1, 1)))	True
+correct_detM2G	((Fraction(4, 1), Fraction(0, 1)), (Fraction(0, 1), Fraction(4, 1)))	True
+correct_t2adjTadj	((Fraction(4, 1), Fraction(0, 1)), (Fraction(0, 1), Fraction(4, 1)))	True

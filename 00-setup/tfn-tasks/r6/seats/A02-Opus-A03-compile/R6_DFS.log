@@ -1,0 +1,4 @@
+'PT019Spec.R6DFS.step_dec' depends on axioms: [propext, Quot.sound]
+'PT019Spec.R6DFS.drun_bound' depends on axioms: [propext, Quot.sound]
+'PT019Spec.R6DFS.phi_pow' depends on axioms: [propext, Quot.sound]
+'PT019Spec.R6DFS.dfs_steps_lt' depends on axioms: [propext, Quot.sound]

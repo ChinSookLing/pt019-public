@@ -1,0 +1,11 @@
+N=6: n=5 speeds, H=4, |q|<=HN=15, height<=HI=19 (bitlen 5), row l1 alpha<=46
+  R=1: mu_R < 2^17 (integer recurrence); closed form log2 mu_R <= 18.09 (c=717/200, d=18.0950); (Bl.U) entries < 2^22
+  R=2: mu_R < 2^74 (integer recurrence); closed form log2 mu_R <= 82.97 (c=717/200, d=18.0950); (Bl.U) entries < 2^79
+  R=3: mu_R < 2^279 (integer recurrence); closed form log2 mu_R <= 315.53 (c=717/200, d=18.0950); (Bl.U) entries < 2^285
+  R=4: mu_R < 2^1016 (integer recurrence); closed form log2 mu_R <= 1149.26 (c=717/200, d=18.0950); (Bl.U) entries < 2^1022
+N=7: n=6 speeds, H=4, |q|<=HN=19, height<=HI=23 (bitlen 5), row l1 alpha<=58
+  R=1: mu_R < 2^17 (integer recurrence); closed form log2 mu_R <= 18.09 (c=717/200, d=18.0950); (Bl.U) entries < 2^23
+  R=2: mu_R < 2^77 (integer recurrence); closed form log2 mu_R <= 82.97 (c=717/200, d=18.0950); (Bl.U) entries < 2^82
+  R=3: mu_R < 2^289 (integer recurrence); closed form log2 mu_R <= 315.53 (c=717/200, d=18.0950); (Bl.U) entries < 2^295
+  R=4: mu_R < 2^1053 (integer recurrence); closed form log2 mu_R <= 1149.26 (c=717/200, d=18.0950); (Bl.U) entries < 2^1059
+  R=5: mu_R < 2^3790 (integer recurrence); closed form log2 mu_R <= 4138.18 (c=717/200, d=18.0950); (Bl.U) entries < 2^3796

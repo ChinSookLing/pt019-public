@@ -1,0 +1,5 @@
+# M2 SWEEP R10 · STOP
+v2 SHA 99844875a0b46c231b28a26701472028070ad560f41d3ffc58b6c9ac033e4ba9.
+R09 supply 7bb4e657… outer234/234; 649 manifest records PASS; S040 S4 original 17 TSV x2 match; S041 actual T6 bytes60/60 and14713 closed cert recheck, no complete T6 process rerun. Both T retained, original-pack pending removed.
+S043 X (sort counterexample5>3 on3.13.5, prior4>3 on3.12.16); S044 X (local high/low rank e53 boundary); S045 X (original T3c order difference reproduced, local triple tie rather than historical no-tie; separate new no-tie exact witness seed210045 trial9); S046 T P5-b frozen TEST; S047 T Q210 patch rebuilt x2, Q211 original report/Q212 candidate only; S048 K practical table bound/resource OPEN despite fixed-N finite bound signed; S049 T Q213 42 receipts x2 and 6 actual lift/HNF cases, Q216 scope; S050 T Q214 seven original output pairs+6 local LR7IP adapter checks, Q217 independent algorithm signed, CL7 integration and K still separate; S051 K 407 source binding OPEN.
+51/88 reviewed; 37 remain. P1 T34 K10 X6 M0. S018 P waits final A00 batch. M3 Q256 separate. Next R11 S052–S055, only after Tuzi Next. WEB OFF · TF OPEN · STOP.

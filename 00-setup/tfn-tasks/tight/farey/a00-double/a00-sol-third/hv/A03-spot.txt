@@ -1,0 +1,6 @@
+x=3/19 Bx= 18  min retained 3/19 >1/7 True
+S4 k 3 25/304 <=1/7 True
+S4 k 41 25/304 <=1/7 True
+S4 k 79 25/304 <=1/7 True
+S1 bound identity ok N=5..29
+S4 family numerators in (0,P) r=7..39 ok

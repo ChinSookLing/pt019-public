@@ -1,0 +1,8 @@
+tmpe/TFN_Engine.lean:93:42: warning: unused variable `hD`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+some (1, 88)
+'PT019Spec.Engine.F_sound' depends on axioms: [propext, Quot.sound]
+'PT019Spec.Engine.F_total' depends on axioms: [propext, Quot.sound]
+'PT019Spec.Engine.rowCands_length' depends on axioms: [propext, Quot.sound]
+'PT019Spec.Engine.endpoint' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PT019Spec.Engine.F_total_of_WHY' depends on axioms: [propext, Classical.choice, Quot.sound]

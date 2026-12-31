@@ -1,0 +1,4 @@
+id	original_color	recommendation	scope	remaining
+S040	TEST·待升	T	Historical Q173/Q194 exact coefficients, 17 rows; Q208/Q209 conditions	S4 final original missing; total cost/runtime OPEN
+S041	TEST·終點	T	R01 archive T6 receipt 30/30 x2	Original T6 not reacquired this round; no new full replay
+S042	COUNTEREXAMPLE	X	Q209 confirmed three local failures reproduced; each speed lift rank4	General natural high-rank reachability and repair OPEN

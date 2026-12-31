@@ -1,0 +1,5 @@
+N=4: child_valid 11536272, dups 891, eq_child 36170, eq_parent 47, fail 0, lifts 281642, maxlabels 37, nochild 0, tables 7000
+N=5: child_valid 10185774, dups 519, eq_child 183536, eq_parent 35, fail 0, lifts 418424, maxlabels 831, nochild 0, tables 6000
+N=6: child_valid 8595187, dups 502, eq_child 159871, eq_parent 0, fail 0, lifts 354842, maxlabels 24055, nochild 0, tables 5000
+N=7: child_valid 6342101, dups 362, eq_child 77241, eq_parent 0, fail 0, lifts 224234, maxlabels 1351660, nochild 0, tables 3721
+TOTAL: child_valid 36659334, dups 2274, eq_child 456818, eq_parent 82, fail 0, lifts 1279142, nochild 0, tables 21721

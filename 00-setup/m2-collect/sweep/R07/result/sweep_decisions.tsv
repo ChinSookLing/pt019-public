@@ -1,0 +1,6 @@
+id	code	verification	remaining
+S030	T	aggregate Q190/Q194, Q201 later receipt	Q195 original coverage v1 and per-site receipt
+S031	T	five family exact parameters per Q193/Q194	Q195 adoption original, domain binding
+S032	T	v2 historical register only	D43 42-station raw receipt and 473 OPEN ledger delta
+S033	T	Q201 section 1 accepted 65; 65+4=69	S1/Q197 raw archive absent; retain implementation residual
+S034	T	five family C_R7 and P7 exact R04 comparison	Q194 raw ZIP/Q195; G6 and runtime; new LR7 remains OPEN

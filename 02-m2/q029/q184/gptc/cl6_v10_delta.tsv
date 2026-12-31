@@ -1,0 +1,6 @@
+dimL	possible_ranks	max_high_rank_visits	old_Dred_ranks	v8_v9_or_on_residual	v10_default_Dred	new_gate_max	change_to_old_accounted_coefficients_c0_to_c4	scope
+1	4/3/2	2	4,3	Dred_1_4+Dred_1_3	0	2	0,0,0,0,0	retain P173_acc coefficients; add missing gate/log/runtime/V1/G6 only as residual; Dred old residual removed, not coefficient subtraction
+2	3/2	1	3	Dred_2_3	0	1	0,0,0,0,0	retain P173_acc coefficients; add missing gate/log/runtime/V1/G6 only as residual; Dred old residual removed, not coefficient subtraction
+3	2	0	-	0	0	0	0,0,0,0,0	retain P173_acc coefficients; add missing gate/log/runtime/V1/G6 only as residual; Dred old residual removed, not coefficient subtraction
+4	2	0	-	0	0	0	0,0,0,0,0	retain P173_acc coefficients; add missing gate/log/runtime/V1/G6 only as residual; Dred old residual removed, not coefficient subtraction
+5	N/A invalid domain	0	N/A	N/A	N/A	N/A	N/A	no valid dim5 for nonzero u in R^5; not cost zero for invalid inputs

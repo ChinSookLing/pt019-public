@@ -1,0 +1,2 @@
+'Rise.low_hit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rise.small_mult' depends on axioms: [propext, Classical.choice, Quot.sound]

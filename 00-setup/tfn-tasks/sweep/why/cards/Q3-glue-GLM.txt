@@ -1,0 +1,7 @@
+【Q3 · WHY-FINAL 接回与 N<44 · A09 GLM】
+上一轮你三份第一审（RISEZ/FREEZ/LASTZ）全 TEST，并指出 LASTZ 六人表 1/6 本身就是全表之解。
+任务：
+1. 接回：根据 A00 说明，ZBridge.endpoint_iff、why_iff_Z、signed_iff_Z 给出双向等价。写出精确的 WHY-FINAL 陈述：「∀N≥2、∀ N−1 条非零整数速度，∃ D3 见证」⟹ 无条件归零；列出现有 word_zero（Rise/Free/Last 三版）各自多出的前提（Fits、Plan、cut 等），说明在新陈述下哪些前提自动消失、哪些仍需证。
+2. N<44：A00 指出"人数有限不代表速度有限"。请分清：N<44 时 WHY-1（有界）与 WHY-2（无上限）各自需要什么；已有哪些定理（RISEZ 需 N≥44、FREEZ/LASTZ 对一般 N）可直接覆盖哪些部分；剩下什么。
+3. 绕圈检查：上述接回链中是否有一步把 D3 存在性本身当前提。
+格式：逐项 TEST/GAP，≤3000 字。回件 WHY-Q3-GLM.md。

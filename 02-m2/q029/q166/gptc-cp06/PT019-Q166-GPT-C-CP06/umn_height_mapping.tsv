@@ -1,0 +1,10 @@
+N	dim_L	rows	variable	matrix_width_upper	raw_v_width_upper	normalized	multiplicity	status
+6	1	5	x	4825845711797/800000000+82134969521/800000000*x	4826245711797/400000000+82134969521/400000000*x	<=max(w2,3) after gcd/pad; finite <=8	one successful construct only	Q160 LH/BC submitted
+6	2	5	x	44035189/40000+267289/40000*x	44055189/20000+267289/20000*x	<=max(w2,3) after gcd/pad; finite <=8	one successful construct only	Q160 LH/BC submitted
+6	3	5	a	1*a	2+2*a	<=max(w2,3) after gcd/pad; finite <=8	one successful construct only	local actual A height parameter; upstream not priced
+6	4	5	a	1*a	2+2*a	<=max(w2,3) after gcd/pad; finite <=8	one successful construct only	local actual A height parameter; upstream not priced
+7	1	6	x	1348983740641442633/8000000000000+69360551585735707/32000000000000*x	1348987740641442633/4000000000000+69360551585735707/16000000000000*x	<=max(w2,3) after gcd/pad; finite <=8	one successful construct only	Q160 LH/BC submitted
+7	2	6	x	19658140225577/800000000+82134969521/800000000*x	19658540225577/400000000+82134969521/400000000*x	<=max(w2,3) after gcd/pad; finite <=8	one successful construct only	Q160 LH/BC submitted
+7	3	6	x	167569459/40000+267289/40000*x	167589459/20000+267289/20000*x	<=max(w2,3) after gcd/pad; finite <=8	one successful construct only	Q160 LH/BC submitted
+7	4	6	a	1*a	2+2*a	<=max(w2,3) after gcd/pad; finite <=8	one successful construct only	local actual A height parameter; upstream not priced
+7	5	6	a	1*a	2+2*a	<=max(w2,3) after gcd/pad; finite <=8	one successful construct only	local actual A height parameter; upstream not priced

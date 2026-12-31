@@ -1,0 +1,13 @@
+SHA256SUMS OK
+check.js x2 OK
+Lean (version 4.16.0, aarch64-unknown-linux-gnu, commit 128a1e6b0a82, Release)
+
+1 TFN_Spec_v02
+1 TFN_Engine
+1 A00K52
+1 A00K53
+2 TFN_Spec_v02
+2 TFN_Engine
+2 A00K52
+2 A00K53
+Lean x2 OK, matching logs and .olean bytes

@@ -1,0 +1,25 @@
+dim	rank	event	source	calls	certificate_width	coeff	status
+1	5	E04z_closed	g2cl7_v4:96-97,107	1	348*b^0 + 1*b^1	1489574,18926,42,0,0	actual early ZR tail; no C01/C02
+1	5	E04z_strict	g2cl7_v4:97	1	348*b^0 + 1*b^1	1488870,18924,42,0,0	actual early ZR tail; no C01/C02
+1	5	C04	dispatch7:55	1	348*b^0 + 1*b^1	1489574,18926,42,0,0	actual early ZR tail; no C01/C02
+1	5	C05	dispatch7:28,56-57	1	348*b^0 + 1*b^1	1486045,16822,36,0,0	actual early ZR tail; no C01/C02
+1	4	E04z_closed	g2cl7_v4:96-97,107	1	1188*b^0 + 1*b^1	17059814,64286,42,0,0	actual early ZR tail; no C01/C02
+1	4	E04z_strict	g2cl7_v4:97	1	1188*b^0 + 1*b^1	17057430,64284,42,0,0	actual early ZR tail; no C01/C02
+1	4	C04	dispatch7:55	1	1188*b^0 + 1*b^1	17059814,64286,42,0,0	actual early ZR tail; no C01/C02
+1	4	C05	dispatch7:28,56-57	1	1188*b^0 + 1*b^1	17047885,57142,36,0,0	actual early ZR tail; no C01/C02
+1	3	E04z_closed	g2cl7_v4:96-97,107	1	3917*b^0 + 1*b^1	184522170,211652,42,0,0	actual early ZR tail; no C01/C02
+1	3	E04z_strict	g2cl7_v4:97	1	3917*b^0 + 1*b^1	184514328,211650,42,0,0	actual early ZR tail; no C01/C02
+1	3	C04	dispatch7:55	1	3917*b^0 + 1*b^1	184522170,211652,42,0,0	actual early ZR tail; no C01/C02
+1	3	C05	dispatch7:28,56-57	1	3917*b^0 + 1*b^1	184482951,188134,36,0,0	actual early ZR tail; no C01/C02
+2	4	E04z_closed	g2cl7_v4:96-97,107	1	966*b^0 + 1*b^1	11298470,52298,42,0,0	actual early ZR tail; no C01/C02
+2	4	E04z_strict	g2cl7_v4:97	1	966*b^0 + 1*b^1	11296530,52296,42,0,0	actual early ZR tail; no C01/C02
+2	4	C04	dispatch7:55	1	966*b^0 + 1*b^1	11298470,52298,42,0,0	actual early ZR tail; no C01/C02
+2	4	C05	dispatch7:28,56-57	1	966*b^0 + 1*b^1	11288761,46486,36,0,0	actual early ZR tail; no C01/C02
+2	3	E04z_closed	g2cl7_v4:96-97,107	1	3176*b^0 + 1*b^1	121374150,171638,42,0,0	actual early ZR tail; no C01/C02
+2	3	E04z_strict	g2cl7_v4:97	1	3176*b^0 + 1*b^1	121367790,171636,42,0,0	actual early ZR tail; no C01/C02
+2	3	C04	dispatch7:55	1	3176*b^0 + 1*b^1	121374150,171638,42,0,0	actual early ZR tail; no C01/C02
+2	3	C05	dispatch7:28,56-57	1	3176*b^0 + 1*b^1	121342341,152566,36,0,0	actual early ZR tail; no C01/C02
+3	3	E04z_closed	g2cl7_v4:96-97,107	1	2998*b^0 + 1*b^1	108167974,162026,42,0,0	actual early ZR tail; no C01/C02
+3	3	E04z_strict	g2cl7_v4:97	1	2998*b^0 + 1*b^1	108161970,162024,42,0,0	actual early ZR tail; no C01/C02
+3	3	C04	dispatch7:55	1	2998*b^0 + 1*b^1	108167974,162026,42,0,0	actual early ZR tail; no C01/C02
+3	3	C05	dispatch7:28,56-57	1	2998*b^0 + 1*b^1	108137945,144022,36,0,0	actual early ZR tail; no C01/C02

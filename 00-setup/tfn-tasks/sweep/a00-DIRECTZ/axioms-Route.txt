@@ -1,0 +1,4 @@
+'Direct.on_path' depends on axioms: [propext, Quot.sound]
+'Direct.actual' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Direct.from_windows' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Direct.force_labels' depends on axioms: [propext, Classical.choice, Quot.sound]

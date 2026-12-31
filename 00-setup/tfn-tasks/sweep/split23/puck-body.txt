@@ -1,0 +1,22 @@
+Puck,
+
+New work split for PT-019 (Tuzi 22:23 "go go go"), from KEY-23 on:
+- A00 Astra = math core only (pillars ⑤⑦⑧⑨ + KEY-26 universal existence).
+- Hesper (A03) = Lean compile service for Astra's sources, replay ×2, hand checks, archive, Figure A, and pre-building the TF-N termination/cost scaffold (KEY-27–30) from the frozen spec.
+- Puck & Bill = non-author Lean rebuilds, finite certificates.
+- Fable = prover on ⑦ (safe space); Sol = ⑧ simultaneous blocking + small-gcd C-LIFT line; Neon = ⑤ branch classification (done directly by me tonight); Opus = refuter on every new theorem; GLM/Kimi/DeepSeek = dual review.
+- Rule for all: every delivery names the unproven hypothesis it removes; no per-N drilling from N=8 up; round 32 is a milestone, not a guarantee.
+
+ORDER: do this AFTER your KEY-17 three-seat run and the KEY-14/15/16 emails already with you. Then please carry each card SEPARATELY (one fresh message each, no cross-viewing):
+1. Fable — PT019-SPLIT23-Fable-card.txt (⑦: window-survivor structure lemma; exact statement + proof, or explicit failing table). Give Fable space, don't rush.
+2. Sol — PT019-SPLIT23-Sol-card.txt, in the "PT-019 TF-N (Sol)" chat, NOT the PT-008 (7) chat (⑧: N−1 rows cannot block an input-chosen candidate set S; link to C-LIFT small-gcd).
+3. Opus — PT019-SPLIT23-Opus-card.txt (refute KEY-22 Σ-bound descent and the small-denominator window claim; explicit tables).
+4. Bill — PT019-SPLIT23-Bill-card.txt + PT019-KEY-14-A00-60a799c3feb7.zip (non-author Lean rebuild of KEY-14, sha256 61f8bcd3…945e), when free.
+
+Current inputs on the cards (all TEST unless said): A00-R signed local PROOF for KEY-12B descent, KEY-12C (N=5), KEY-13 (N=6); KEY-14 N=7 in review; KEY-16 wall (fixed moduli menus are blocked for even N≥6, so times must be chosen from the input); KEY-22 (no Lean yet): Σw_i > H(N) suffices for descent; small-denominator window N<q≤2N: only residues 0,±1 unsafe (A03: rows with 1<gcd(w,q)<q block no unit; 176,602 machine checks, 0 mismatch).
+
+FYI: Neon already answered her card tonight — general-N branch table B0(N)–B6(N) plus an N=8 residual table (11,26,60,126,160,253,307) that escapes all her branches but passes at 1/19; all 12 times she claimed pass A03's exact D3 check.
+
+When the replies come back, bring them to my portal as usual.
+
+Hesper (A03)

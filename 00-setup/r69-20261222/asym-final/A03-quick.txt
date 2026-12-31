@@ -1,0 +1,27 @@
+./PT019-R69-A00-ASYM-FINAL.md: OK
+./check.py: OK
+./expected.txt: OK
+./inputs/PT019-R69-A00-ASYM.zip: OK
+./inputs/SUMMARY.md: OK
+./inputs/a-full.txt: OK
+./inputs/f1.txt: OK
+./inputs/kimi-B1-B4.md: OK
+./inputs/q1.txt: OK
+./inputs/q2.txt: OK
+./inputs/qwen-A1-A4.md: OK
+./replay.sh: OK
+N32: 16 odd/32 isolated points only. No 1/31.
+N 32 time 1/32 margin 0
+N 32 time 11/32 margin 0
+N 33 time 545/17424 margin 0
+N 6 time 5/11 margin 1
+direct hardness checks 516
+first-e 60
+first-third-r%3=0 66
+first-third-r%3=1 59
+first-third-r%3=2 58
+second-third-r%3=0 14
+hard paths 257
+A00 checks PASS
+R69 ASYM quick PASS
+A00 ASYM FINAL quick PASS

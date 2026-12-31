@@ -1,0 +1,13 @@
+example 29 independent 27 levels 27 free C7
+example 37 independent 35 levels 35 free C9
+example 53 independent 51 levels 51 free C13
+example 101 independent 99 levels 99 free C25
+example 197 independent 195 levels 195 free C49
+hard 101 independent 99 levels 99 free C28
+rows 1 32 max height 2
+rows 33 58 max height 102
+rows 59 60 max height 261
+rows 59 98 max height 473
+rows 99 99 max height 50000
+H1 H65 H50 57444 300 556 safe 62 first +/-13 1/50
+BENCH TEST OK

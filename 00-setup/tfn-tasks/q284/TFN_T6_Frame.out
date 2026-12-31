@@ -1,0 +1,3 @@
+'PT019Spec.T6.final_named_of_lines' depends on axioms: [propext]
+'PT019Spec.T6.lines_of_namedCost' depends on axioms: [propext]
+'PT019Spec.T6.formula_correct' depends on axioms: [propext]

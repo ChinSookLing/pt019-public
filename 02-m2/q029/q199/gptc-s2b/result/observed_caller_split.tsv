@@ -1,0 +1,9 @@
+category	seed	high_W6_calls	rank2_W6_calls	high_original_nrm	rank2_original_nrm	expected_high_all_nrm	actual_high_all_nrm	status
+directed-dim4	130	0	3	0	18	0	0	PASS; observed helper calls split W6 versus post-centre; not global proof
+directed-dim5	130	0	2	0	12	0	0	PASS; observed helper calls split W6 versus post-centre; not global proof
+natural-dim1	45	6	2	36	12	72	72	PASS; observed helper calls split W6 versus post-centre; not global proof
+natural-dim1	46	6	2	36	12	72	72	PASS; observed helper calls split W6 versus post-centre; not global proof
+natural-dim2	45	6	2	36	12	72	72	PASS; observed helper calls split W6 versus post-centre; not global proof
+natural-dim2	46	6	3	36	18	72	72	PASS; observed helper calls split W6 versus post-centre; not global proof
+natural-dim3	45	4	3	24	18	48	48	PASS; observed helper calls split W6 versus post-centre; not global proof
+natural-dim3	46	3	2	18	12	36	36	PASS; observed helper calls split W6 versus post-centre; not global proof

@@ -1,0 +1,12 @@
+config cl7chain_v6-lr7 | python 3.12.16 | flags isolated=1 optimize=0 asserts=True | d4cl7 943f1f9743b009bf | lr7bind6 cbc9312b40e7f5f0 | lr7ip 752caa21e9bc224b | plane7 6f9d792d68e634c9
+== ILL four illegal entries + status handling
+x non-primitive          new: R7DomainError (x must be a primitive integer pair) | new family_prep calls 0 _CACHE 0 | old: R7DomainError (x must be a primitive integer pair) | PASS
+zero component of A x    new: R7DomainError (u = A x has a zero component) | new family_prep calls 0 _CACHE 0 | old: R7DomainError (u = A x has a zero component) | PASS
+u != A x                 new: R7DomainError (u != A x (binding mismatch)) | new family_prep calls 0 _CACHE 0 | old: R7DomainError (u != A x (binding mismatch)) | PASS
+rank A < 2               new: R7DomainError (rank A < 2) | new family_prep calls 0 _CACHE 0 | old: R7DomainError (rank A < 2) | PASS
+stubbed lr7ip.solve -> status MAYBE     adapter: RuntimeError (LR7: unexpected solver status 'MAYBE') PASS | witness RuntimeError
+stubbed lr7ip.solve -> status missing   adapter: RuntimeError (LR7: unexpected solver status None) PASS | witness RuntimeError
+stubbed lr7ip.solve -> non-dict         adapter: RuntimeError (LR7: unexpected solver status None) PASS | witness RuntimeError
+stubbed lr7ip.solve -> NONE             adapter: returned None | witness R7NoClosedTime
+FORGED-STATUS test (status FORGED with a valid-looking a=1, D=7): RuntimeError raised -> PASS
+real solve restored: (2, 7) | _CACHE 0

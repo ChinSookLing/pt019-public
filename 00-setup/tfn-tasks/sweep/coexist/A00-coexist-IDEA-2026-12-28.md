@@ -1,0 +1,2 @@
+(Astra A00 discussion draft "PT-019 哪些必要條件能共存？" 2026-12-28 07:06, pasted by Tuzi in chat; IDEA + TEST examples; not Lean, not reviewed. Full text in project journal 2026-12-27/28.)
+Summary: §1 static conditions C1–C5, C7, C8(c), C9, K>=L all coexist (KEY-34 §1 family, independent set argument). §2 lemma draft: on a nondegenerate safe interval I, if C(u)<=q throughout and slow-row capacity sum_{Nwδ<2q} gcd(w,q) < q, some label survives (fixed-centre forcing by connectedness). §3 Kimi table check q=4, u=1/90: labels 1,2,3 pass. §4 open: forced cross-centre overlap when K>q.

@@ -1,0 +1,4 @@
+case	dim	exit	B	certificate_bits	D	actual_q0	actual_k	scope
+Q132-replay45-6	3	ZR3	14	13	5116	NOT RECORDED	NOT RECORDED	strict and outer closed/minsafe pass; no fabricated q0/x; new ZD budget uses corresponding layer bound
+Q132-replay45-14	2	ZR3	14	19	459240	NOT RECORDED	NOT RECORDED	strict and outer closed/minsafe pass; no fabricated q0/x; new ZD budget uses corresponding layer bound
+Q132-replay46-1	3	ZR3	14	14	11173	NOT RECORDED	NOT RECORDED	strict and outer closed/minsafe pass; no fabricated q0/x; new ZD budget uses corresponding layer bound

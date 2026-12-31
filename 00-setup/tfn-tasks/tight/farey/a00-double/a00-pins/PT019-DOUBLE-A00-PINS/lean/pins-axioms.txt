@@ -1,0 +1,7 @@
+'PT019.Pins.contact' depends on axioms: [propext, Quot.sound]
+'PT019.Pins.detBound' depends on axioms: [propext, Quot.sound]
+'PT019.Pins.edgeRead' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PT019.Pins.screenS' depends on axioms: [propext, Quot.sound]
+'PT019.Pins.edgeSelf' depends on axioms: [propext, Quot.sound]
+'PT019.Pins.edgeAll' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PT019.Pins.screen' depends on axioms: [propext, Quot.sound]

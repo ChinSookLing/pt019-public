@@ -1,0 +1,24 @@
+step	tag	from_lines	to_lines	from_count	to_count
+v8->v9	replace	1-1	1-12	1	12
+v8->v9	insert	(after 82)	94-95	0	2
+v8->v9	insert	(after 165)	179-198	0	20
+v8->v9	replace	266-266	299-300	1	2
+v8->v9	replace	491-491	525-525	1	1
+v8->v9	replace	493-493	527-527	1	1
+v8->v9	replace	496-496	530-530	1	1
+v8->v9	replace	498-498	532-532	1	1
+v8->v9	replace	525-525	559-559	1	1
+v8->v9	insert	(after 529)	564-564	0	1
+v9->v10	replace	1-1	1-4	1	4
+v9->v10	replace	343-344	346-348	2	3
+v8->v10	replace	1-1	1-15	1	15
+v8->v10	insert	(after 82)	97-98	0	2
+v8->v10	insert	(after 165)	182-201	0	20
+v8->v10	replace	266-266	302-303	1	2
+v8->v10	replace	309-310	346-348	2	3
+v8->v10	replace	491-491	529-529	1	1
+v8->v10	replace	493-493	531-531	1	1
+v8->v10	replace	496-496	534-534	1	1
+v8->v10	replace	498-498	536-536	1	1
+v8->v10	replace	525-525	563-563	1	1
+v8->v10	insert	(after 529)	568-568	0	1

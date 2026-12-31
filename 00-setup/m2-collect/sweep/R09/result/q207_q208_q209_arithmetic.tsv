@@ -1,0 +1,12 @@
+item	value	scope
+E(n) exact original comparison count	295236	integer range 5..295240
+Emax	34934068	conditional model
+argmax	295240	conditional model
+407 conditional cost	2953947552	actual listsort full binding OPEN
+410 candidate beta50	945442084	conditional
+ZR mul	67	Q209 event
+ZR mod	48	Q209 event
+ZR sub	24	Q209 event
+ZR compare	52	Q209 event
+ZR M coefficient	115	width conditional
+ZR A coefficient	76	width conditional

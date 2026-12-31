@@ -1,0 +1,9 @@
+chain6: inputs 48, same input sequence; identical lines 22; final route changed 4
+   u=618,2199,3769,3884,5968 dimL=2  LR2-SQ -> ZR
+   u=3953,4287,5291,5821,7710 dimL=1  LR2-SQ -> ZR
+   u=2223,2815,3723,4128,7851 dimL=1  ZR -> table
+   u=1038,3570,4241,4608,5884 dimL=1  table -> ZR
+chain6b: inputs 48, same input sequence; identical lines 22; final route changed 2
+   u=1333,5433,6863,9241,9338 dimL=1  ZR -> LR2-SQ
+   u=2977,5592,7991,8468,11445 dimL=1  LR2-SQ -> ZR
+chain6s: inputs 48, same input sequence; identical lines 34; final route changed 0

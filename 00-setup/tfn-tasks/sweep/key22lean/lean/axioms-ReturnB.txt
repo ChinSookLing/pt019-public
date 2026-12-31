@@ -1,0 +1,5 @@
+'GateB.error_id' depends on axioms: [propext, Quot.sound]
+'GateB.deviation' depends on axioms: [propext, Quot.sound]
+'GateB.transfer' depends on axioms: [propext]
+'GateB.strict' depends on axioms: [propext, Quot.sound]
+'GateB.fullMargin' depends on axioms: [propext, Quot.sound]

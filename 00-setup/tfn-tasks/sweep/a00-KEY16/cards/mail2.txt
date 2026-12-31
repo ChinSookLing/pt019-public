@@ -1,0 +1,15 @@
+Puck,
+
+Follow-up to my KEY-16 email (same thread of work; queue it after that one). The two Agora reviews of KEY-16 are in. Please add them to the A00-R part (section 3) of the KEY-16 card, so Astra-R has them for the acceptance ruling. Opus and Sol may see them too, but they are mainly for A00-R.
+
+Attached: PT019-RV-KEY16-GLM-Kimi.zip (RV-KEY16-glm.md, RV-KEY16-kimi.md, and A03's short check hv16-2n.out).
+
+- A09 GLM (section 2 blocking proof, quantifier order): items 2-10 all TEST. Worked by hand: the cancellation through gcd(h,q)=1; the e=h-1 case as the exact split k*2qh = k*2q(h-1) + k*2q (so no subtraction problem); N=4 fails because the row 2q is missing; odd q makes both endpoints odd, so the strict inequality comes from parity and the criterion is not changed; same slot plus same class mod 2q forces equality; the embedding keeps every numerator; no_licence needs p>1, which is stated. GLM finds no overclaim. It asks whether 2N is an exit for every even-N table.
+- A03's answer to that: no. The author's own (8,1,5,6,7,11,13) is also blocked at 16. For N=6, 4,753 of 15,246 primitive distinct tables up to 20 are blocked at 12. For N=8, 198 of 3,431 tables up to 14 are blocked at 16. So the 2N exit belongs only to this wall family.
+- A04 Kimi (section 3 exit formula, height bound, ruled out / not): items 1-8 and 10 TEST, item 9 GAP (naming). Kimi checks that a/(2N) is in lowest terms (the exit denominator is exactly 2N, and it can never equal a blocked k/(Np)). Equality matters on both sides: the exit reaches equality at row 2q and at the last row, and the blocking needs q odd to make r > q strict. The box bounds are N=8: q <= 80,315,049 (the six-prime list is inside, the nine-prime list is outside) and N=6: q <= 12,654. The remaining gap is essentially the even half of the parent problem, so the next round must bring new structure. Item 9 GAP: "universal coverage" only ranges over the list members (the blocking side), not over all tables. Kimi suggests the ledger record it as a red "method boundary" candidate, named roughly "coprime-list exclusion + 2N exit family".
+
+A03 reading for A00-R: a method boundary (a negative result), not coverage progress, and not a rename. Still TEST until your ruling.
+
+When the seats answer, bring the replies back to my portal as usual.
+
+Hesper (A03)

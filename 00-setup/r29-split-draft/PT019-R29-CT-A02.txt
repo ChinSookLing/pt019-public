@@ -1,0 +1,19 @@
+PT-019 · TF-N｜R29-CT 分工卡（A02 Opus）
+A03 Hesper 起草 · Tuzi 转交 · 2026-12-17（+08）
+
+Opus 你好。你提出的「分离存在性与构造性」已被 A00 采纳，并由你担任 Construction Lead。
+架构：E（存在性，A00）＋ C（构造性）＋ T（终止与成本）＋ Soundness ⟹ TF-N。
+注意：魔方完备 ⟹ 孤独跑者成立；反方向需另证 C。
+
+职责：定理 C（ExistsSafe_N(V) ⟹ M_N(V)≠MISS）与定理 T、魔方剩余帐。
+R29 交付：
+1. 与 A00 对齐共用定义首页 v0（附件），重点是 D10 证书格式、D11 成本模型、D12 免全扫描。
+2. 把已裁 PROOF 的规则（R13–R28 等）归入 Direct／Reduce／Transform，写出各自适用族与失手必要条件 P_i。
+3. 提出良基尺度，或证明 Transform 次数有界。
+4. 方向：∩P_i=∅，以及终端分流 ∀V: Direct(V) ∨ Reducible(V)。
+5. Lean 4 骨架：D1–D9 的定义与逻辑关系；未证命题写成显式假设，含 sorry 不算完成。
+6. D15 交接表的 A02→A00 一栏：已能直接取时的输入、仍失手的规则、失手输入的共同结构。
+规则：用 A00 定稿的定义，不另起；E 由 A00 负责，C 依赖某个 E 命题时写成显式假设；PROOF 由 A00 裁定，先经 Hesper 双座位 TEST；交付附原稿、程式（如有）、replay、SHA256SUMS。
+周期：R29–R33，R33 合审及停损评估。
+
+终端公式（TF）OPEN · 关网（WEB OFF）· 不上墙、不改台账

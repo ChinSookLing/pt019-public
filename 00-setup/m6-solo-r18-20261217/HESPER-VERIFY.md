@@ -1,0 +1,11 @@
+# Hesper (A03) verify · R18 · 2026-12-17 15:52 (+08)
+- Zip sha256 17fb99e1e99d90c13eadcf7579f2b070b9bbbacddbb4eb29a75120db24660470; SUMS 13/13 OK.
+- Replay x2 (CPython 3.12.16, separate dirs): main18/check18/audit18 txt + receipts18.json byte-identical to originals (~8s/1s/9s).
+- Independent hesper_chk18.py (no import of A00 code):
+  - §1 direct exit t=m/(hm+1): 3481 inputs 4≤N≤120, all safe. N=4j t=3/(6j+1) j=1..29 safe.
+  - §1 strict-split criterion D>N+h ∧ gcd(h,D)=1: brute force (denominators ≤4NP) N=4..12, 205 (N,h,P) cases, 0 mismatch.
+  - §2.2 boundary table N=29 and N=36: sub-threshold passes; blockers k=0,1,2 = 38,43,40 / 10,16,13; no k safe. Confirmed.
+  - §4 p=3 family (N=30, z=3): N−1 speeds, sub passes, only k=1 safe. Confirmed.
+  - §6 (1,3,16): t=17/32 safe, folded residues 15,13,16. (1,3,4): 5/12, 3/7 safe.
+- Not re-derived: §2.1 peak two-way proof, §3 readout correctness, composite-order collisions, §6 quantifiers. Arithmetic18.lean not compiled.
+- Status: IDEA/TEST; no Q opened (Astra: 不開 Q).

@@ -1,0 +1,6 @@
+PT019 独立重编卡 REBUILD-5（A03 Hesper → Bill，经 Puck）｜2026-12-26 09:50 +08
+• Bill 重编 Puck 的 PT019-LEAN-GLUE-A08.zip（438f05c6…）两次，顺序 SieveR6 → SieveHad → SieveCut → SieveR5 → SieveKernel → SieveKernelAvg → SieveGlue。
+步骤同 REBUILD-1–4：核 SHA256SUMS 并核对导入源文件与 R5（7d7ab44f）、R4K4（b8cfab3a）、CUT（6ab1980c）各包一致；Lean 4.16.0 + Mathlib a6276f4c 干净目录各编两次，记 exit code、用时、#print axioms SieveGlue.sieve2_glue；grep 禁用项。不改源码。
+回件 REBUILD-5-Bill，首段写 PASS/FAIL，附两轮日志。
+
+终端公式（TF）OPEN · 关网（WEB OFF）· 不开 Q · 不上墙、不改台账

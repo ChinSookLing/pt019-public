@@ -1,0 +1,11 @@
+N 10 c- 323/3240 tail (#,max) 121 690 exceptions 2.. 10 K count 90 min 1 equality at 18
+N 10 pin min slack 56 K 15 votes 10 covered 6 survivors [2, 13] witness 2/15 margin min 2/15
+N 50 c- 76831/3841600 tail (#,max) 681 7140 exceptions 2.. 50 K count 4620 min 1 equality at 94
+N 50 pin min slack 466 K 64 votes 48 covered 26 survivors [1, 13, 21, 43, 51, 63] witness 1/64 margin min 7/64
+threshold 1/49 J 1100 L 2031701197403/19288609540200 lower 8710877084621/135020266781400 positive at least 30
+  independent counts positive 1490 isolated 56 length floor (ppm) 107643
+threshold 1/50 J 1118 L 1296090799802/12055380962625 lower 8391662298476377/137833189006012500 positive at least 1219
+  independent counts positive 3664 isolated 0 length floor (ppm) 106443
+scalar guards checked
+affine family guards N 82 T 12180 Z 961323552000 no expansion of lcm
+affine family guards N 122 T 39270 Z 22391769708000 no expansion of lcm

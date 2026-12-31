@@ -1,0 +1,35 @@
+== A  C14c (R24 sec. 2): t* = (ceil(7K/30 - 1/5) + 1/5)/K on V = (1, K-6, K-3, K), K >= 1000, 5 | K, N = 5
+  positive V=(1, 994, 997, 1000) -> t=1171/5000  accept=True  margins=(855, 130, 7435, 0)  | trials=1, bitlen(a)=11 bitlen(D)=13
+  positive V=(-997, 1, 1000, -994) -> t=1171/5000  accept=True  margins=(7435, 855, 0, 130)  | trials=1, bitlen(a)=11 bitlen(D)=13
+  positive V=(1, 999, 1002, 1005) -> t=392/1675  accept=True  margins=(285, 35, 2495, 0)  | trials=1, bitlen(a)=9 bitlen(D)=11
+  positive V=(1, 999994, 999997, 1000000) -> t=1166671/5000000  accept=True  margins=(833355, 130, 7499935, 0)  | trials=1, bitlen(a)=21 bitlen(D)=23
+  positive V=(1, 5e30-6, 5e30-3, 5e30) -> t=729166666666666666666666666667/3125000000000000000000000000000  accept=True  margins=all >= 0  | trials=1, bitlen(a)=100 bitlen(D)=102
+  off-entry V=(1, 989, 992, 995) -> MISS (formula outside entry would give 1161/4975: accept=True)
+  off-entry V=(1, 995, 998, 1001) -> MISS (formula outside entry would give 1171/5005: accept=True)
+  off-entry V=(1, 994, 996, 1000) -> MISS (formula outside entry would give 1171/5000: accept=True)
+  off-entry V=(2, 994, 997, 1000) -> MISS (formula outside entry would give 1171/5000: accept=True)
+  off-entry V=(1, 994, 997, 1000, 7) -> MISS 
+  cost: entry = sort + 4 comparisons + one mod-5 test; output = one ceil of 7K/30 - 1/5 (integer division) ; verification = 4 products a*v and 4 reductions mod D ; trials = 1 (D12b)
+== B  C23 candidate Reduce on N = 8 inputs in the entries (signed, primitive, distinct |v|)
+  example G3a: V=[10, -40, -130, 230, -1, 19, 186]
+    D10: d=10 fixed idx=[0, 1, 2, 3] units idx=[4, 5] evens idx=[6] sign_b=-1 H=4 child=[1, 4, 13, 23, 4] N_c=6 child cert 1/3 (source C01)
+    lift k=1  t=4/30  residues=(10, 20, 20, 20, 26, 16, 24)  margins=(50, 50, 50, 50, 2, 82, 18)  accept=True
+  example G3a: V=[160, 250, 100, 170, 79, -17, -108]
+    D10: d=10 fixed idx=[0, 1, 2, 3] units idx=[4, 5] evens idx=[6] sign_b=None H=None child=[16, 25, 10, 17] N_c=5 child cert 1/3 (source C01)
+    lift k=0  t=1/30  residues=(10, 10, 10, 20, 19, 13, 12)  margins=(50, 50, 50, 50, 58, 74, 66)  accept=True
+  example G3a: V=[80, 120, -130, -60, 123, 321, -36]
+    D10: d=10 fixed idx=[0, 1, 2, 3] units idx=[4, 5] evens idx=[6] sign_b=None H=None child=[8, 12, 13, 6] N_c=5 child cert 1/5 (source C01)
+    lift k=0  t=1/50  residues=(30, 20, 20, 40, 23, 21, 14)  margins=(110, 110, 110, 30, 134, 118, 62)  accept=True
+  G3a: entry 200 | child certificate obtained 144 (MISS for lack of child cert 56) | final accept 144 | lift failures 0 | parent C01 hits 125, C05 vote-bound hits 13 | C23 unique (no C01, no C05 bound, no C14b) 41
+  G3b: entry 200 | child certificate obtained 117 (MISS for lack of child cert 83) | final accept 117 | lift failures 0 | parent C01 hits 116, C05 vote-bound hits 13 | C23 unique (no C01, no C05 bound, no C14b) 38
+  G4: entry 200 | child certificate obtained 150 (MISS for lack of child cert 50) | final accept 150 | lift failures 0 | parent C01 hits 140, C05 vote-bound hits 8 | C23 unique (no C01, no C05 bound, no C14b) 38
+  C14b vs C23 on the same 600 inputs (C14b/C23): {'-/-': 189, '-/C23': 410, 'C14b/C23': 1}
+== B2  R30-E worked inputs through the same pipeline
+  V=[20, 30, 40, 50, 1, 49, 48] -> HIT branch=G3a H=10 child=[2, 3, 4, 5, 10] source=C01 k=2 t=13/60
+       C14b on parent: None ; C01: None ; C05 bound d: None
+  V=[10, 30, 40, 50, 1, 11, 6] -> HIT branch=G3a H=2 child=[1, 3, 4, 5, 2] source=C01 k=2 t=13/60
+       C14b on parent: None ; C01: (1, 7) ; C05 bound d: None
+  V=[12, 96, 138, 150, 35, 133, 139] -> MISS (no child certificate) branch=G4 H=30 child=[2, 16, 23, 25, 30] source=None k=None t=-
+       C14b on parent: None ; C01: None ; C05 bound d: None
+  V=[40, 110, 160, 300, 37, 73, 42] -> MISS (no child certificate) branch=G3a H=22 child=[4, 11, 16, 30, 22] source=None k=None t=-
+       C14b on parent: None ; C01: None ; C05 bound d: None

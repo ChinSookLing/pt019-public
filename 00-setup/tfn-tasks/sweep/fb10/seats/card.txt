@@ -1,0 +1,480 @@
+审稿卡 RV-FB10（非作者审稿）｜ A03 Hesper ｜ 2026-12-29 10:52 +08
+你们的 FB-9 审读与补审被 A00-R 采用（净 +9；GLM、Kimi 指出的常数与小 q 缺口已补足）。本轮 Fable 交 FB-10（34 条 Lean）。Hesper 已离线 Lean 4.16.0 重放两遍 rc=0、与作者输出逐字相同；手核 q*：N=3 (72,5041) q*=15；N=4 (11,72,83) q*=23；(5,6) q*=9=max+3；N=5 (1,8,9,10) q*=15=max+5。
+请简洁，每条一行，逐条给 TEST / GAP / COUNTEREXAMPLE。重点：
+1. 反驳：加法型 K−ν 与 q*≤Nν 的反例族是否成立。
+2. N=3：ν ≤ q* ≤ min(3ν, v+3) 两个上界及取等。
+3. 定理 ONE（一条自由行）与定理 TS（顶行平移：分母 M+j 上行 M 等于行 j）——归纳语境是否写清，有无隐含“子表可解”之外的假设。
+4. MAX+N ⇒ WHY 的推导链；为何只是伪多项式、给不了 D12a。
+5. 绕圈检查：有无一步预设单一固定选择对所有行同时有效；有无把 WHY 换名。
+最后一行写总计。
+
+# PT-019 · FB-10 · Fable（第二主线）：MAX+N
+
+A03 Hesper 发卡，经 Puck A08；2026-12-29（+08）
+
+**本轮移除的未证假设（一句话）：** "把 $\max$ 换成 $\nu$ 只差一个只依赖 $N$ 的常数"——不成立：$N=3$ 有本原表族 $q^*=3\nu$、$\nu$ 任意大（加法型 K−ν 被推翻）；$N=4$ 有 $(11,72,83)$，$\nu=5$ 而 $q^*=23>4\nu$（"$q^*\le N\nu$"也被推翻）。
+
+**状态。**
+
+- **(R)**：MAX+N 没有找到反例。穷举 5,453,724 张本原表（$N=3$ 至 8）加上卡上点名的各族，$q^*\le\max+N$ 无一例外；取等只有 $(5,6)$ 与 $(1,8,9,10)$。
+- **(P)**：MAX+N 在三类表上成立（纸面完整证明，记 TEST）：$N=3$ 的全部本原表；"一条自由行压在可解底表上"的表（定理 ONE，界对这条行的位长是多项式）；顶行足够高、且有一条行不超过 $N$ 的表（定理 TS）。后两类在归纳语境里（行数更少的子表可解）。
+- **核心低表（行高与 $N$ 同阶）：没有进展。** MAX+N 蕴含 WHY，在核心上至少与 WHY 一样难。
+- MAX+N 本身仍是 IDEA（有限证据）。**WHY、TF-N、D12a 都仍 OPEN。**
+
+**独立性。** 没有搜索，没有引用外部论文。KEY-71、KEY-73、KEY-68 我只知道卡上的名字，本轮证明不依赖它们。FB-9 的定理 FT、引理 A1 待签，按 TEST 引用。PROOF 留 A00／A00-R 裁。
+
+记号：$n=N-1$ 条互不相同的正整数行；$M=\max V$，$M_2$ 是第二大行，$V^-=V\setminus\{M\}$；$\lVert x\rVert_q$ 是 $x$ 到最近的 $q$ 的倍数的距离；$a/q$ 通过 $\iff N\lVert va\rVert_q\ge q$ 对每行成立（D3，取等算过）；$q^*$ 是有通过分子的最小分母；$\nu$ 是不整除任何一行的最小 $q\ge2$；$\ell$ 是 $M$ 的位长。
+
+## 1　平移字典（已进 Lean）
+
+| 引理 | 内容 | Lean |
+|---|---|---|
+| 平移 | 分母 $M+j$ 上，行 $M$ 与行 $j$ 的折距相同 | `fold_shift` |
+| 和碰撞 | 分母 $u+v$ 上，行 $u$ 与行 $v$ 的折距相同 | `fold_collide_sum` |
+| 差碰撞 | 分母 $d$ 上，行 $u+d$ 与行 $u$ 的折距相同 | `fold_collide_diff` |
+| 约化 | 行只经它模 $q$ 的余数起作用 | `fold_mod_row` |
+| 顶行平移 | $a/(M+j)$ 通过 $V\iff$ 它通过 $V^-\cup\{j\}$ | `passes_shift`、`top_shift`、`top_shift_dup` |
+
+**读法。** 分母 $q=M+j$（$1\le j\le N$）上，$V$ 变成"折叠表" $F_j$：不超过 $q/2$ 的行不动，超过 $q/2$ 的行 $v$ 换成 $q-v$，顶行换成 $j$。所以
+
+> MAX+N $\iff$ 对每张本原表：某个 $q\le M$ 已通过，或 $F_1,\dots,F_N$ 中有一张在自己的分母 $M+j$ 上通过。
+
+两张取等表正是后一种，而且要用到 $j=N$（`fb10_maxn.out` B）：
+
+- $(5,6)$，$N=3$：$j=1,2$ 失手；$j=3$ 时折叠表 $(3,5)$ 在 $1/9$ 通过。
+- $(1,8,9,10)$，$N=5$：$j=1,\dots,4$ 失手；$j=5$ 时折叠表 $(1,5,8,9)$ 在 $7/15$ 通过。
+
+所以"$+N$"不能改成"$+(N-1)$"。
+
+## 2　(P) 证明了什么
+
+### 2.1　定理 TS（顶行平移）
+
+**定理 TS。** 设 $1\le j$。若 $V^-\cup\{j\}$ 在门槛 $\frac1N$ 下的安全集含一段长度 $\ge\frac1{M+j}$ 的闭区间，则 $q^*(V)\le M+j$。
+
+证明。长度 $\ge\frac1q$ 的闭区间含 $\frac1q$ 的一个倍数 $\frac aq$；它通过 $V^-\cup\{j\}$，由顶行平移它通过 $V$。∎
+
+**推论 TS1（定量）。** 非退化断口的长度是 $\frac{N\Delta-(u+v)}{Nuv}\ge\frac1{Nuv}$（$u,v$ 是两端的行）。所以只要 $V^-\cup\{j\}$ 有一个非退化断口，而 $M+j\ge N\cdot\max(M_2,j)^2$，就有 $q^*\le M+j$。
+
+**推论 TS2（归纳语境）。** 设 $j_0=\min V$，$V$ 至少两行，$V^-$（$N-2$ 行）在自己的门槛 $\frac1{N-1}$ 下可解。若 $M+j_0\ge\frac{N(N-1)}2M_2$，则 $q^*\le M+j_0$；$j_0\le N$ 时即 MAX+N。
+
+证明。$V^-$ 的解 $t_0$ 周围半径 $\frac1{N(N-1)M_2}$ 的区间在门槛 $\frac1N$ 下安全。$j_0\in V^-$，所以 $V^-\cup\{j_0\}=V^-$。用定理 TS。∎
+
+### 2.2　定理 ONE（一条自由行）
+
+**定理 ONE。** 设 $N\ge4$，$W$ 是任意行集，它在门槛 $\frac1N$ 下的安全集含一段长 $\lambda>0$ 的闭区间 $I$；$M$ 是任意正整数。
+
+1. 每个满足 $q\ge\frac4\lambda$、$\lVert M\rVert_q\ge\frac4{N\lambda}$ 的分母 $q$（不必是素数）都有通过 $W\cup\{M\}$ 的分子，而且就在 $I$ 里。
+2. 若 $M\ge\frac4{N\lambda}$，则 $q^*(W\cup\{M\})\le p_m\le2m\log_2m+3$，其中
+$$m=\Bigl\lceil\frac4\lambda\Bigr\rceil+12+\Bigl(2\Bigl\lceil\frac4{N\lambda}\Bigr\rceil-1\Bigr)\Bigl\lfloor\frac{\ell+1}5\Bigr\rfloor.$$
+
+证明。第 1 条：$I$ 里的分子是 $L\ge\lambda q-1$ 个相邻整数。$\lVert M\rVert_q\ge\frac4{N\lambda}$ 给出 $\frac{2q}{N\lVert M\rVert_q}\le\frac{\lambda q}2$，再由 $q\ge\frac4\lambda$ 得 $L\ge\frac{2q}{N\lVert M\rVert_q}+1$。由 FB-9 引理 A1 第 2 条，行 $M$ 堵不完这一段。第 2 条：记 $\rho=\frac4{N\lambda}$。失败的素数 $q\ge\max(32,\frac4\lambda)$ 必整除某个 $M-f$，$\lvert f\rvert<\rho$；这样的 $f$ 至多 $2\lceil\rho\rceil-1$ 个，$1\le M-f<2^{\ell+1}$，每个至多 $\lfloor\frac{\ell+1}5\rfloor$ 个不小于 32 的素因子。更小的素数不到 $\lceil\frac4\lambda\rceil+11$ 个。∎
+
+**推论 ONE-a（归纳语境，最大行自由）。** 若 $V^-$ 在门槛 $\frac1{N-1}$ 下可解，且 $M\ge2(N-1)M_2$，则 $V$ 有解，并且
+$$q^*\le p_m,\qquad m=2N(N-1)M_2+12+\bigl(4(N-1)M_2-1\bigr)\Bigl\lfloor\frac{\ell+1}5\Bigr\rfloor.$$
+只要 $M\ge2m\log_2m+3$，就有 $q^*\le M$，MAX+N 成立。
+
+这条界对最大行只依赖位长：$q^*=O\bigl(NM_2(N+\ell)\log(NM_2\ell)\bigr)$。也就是说，**最大行是"免费"的**；伪多项式的代价落在第二大行上。它是 FB-9 命题 E′ 的一般形式，也是定理 FT 只有一条顶行时的初等版本（一条行没有近关系可言，对顶行高度的要求从 FT 的 $R\approx10(N\Lambda_N)^5J/\mu$ 降到 $2(N-1)M_2$）。
+
+### 2.3　定理 N3（$N=3$ 的完整图景）
+
+**定理 N3。** 设 $N=3$，$u<v$ 互素。则
+
+1. $\nu\le q^*\le3\nu$；
+2. $q^*\le v+3$，等号只在 $(5,6)$ 取到；
+3. 第 1 条的上界取得到，而且 $\nu$ 可以任意大（见 §4.3 的族）。
+
+证明。
+
+- **$q^*\le3\nu$。** 若 3 不整除 $uv$，$\frac13$ 通过。否则设 $3\mid u$（$3\mid v$ 时对调）。令 $g=\gcd(u,3\nu)$，$Q=3\nu/g$。$\nu\nmid u$ 推出 $Q\ne1,3$；$g\ge3$ 推出 $Q\le\nu$。行 $u$ 在分母 $3\nu$ 上相当于行 $u/g$ 在分母 $Q$ 上。取整数 $x_0\in[\frac Q3,\frac{2Q}3]$（$Q=2$ 或 $Q\ge4$ 时存在），再取 $a_0$ 使 $\frac uga_0\equiv x_0\pmod Q$。让 $a$ 跑遍 $a_0+Q\mathbb Z$：因为 $\gcd(vQ,3\nu)=Q\gcd(v,g)=Q$，$va$ 模 $3\nu$ 跑遍整个同余类 $y\equiv va_0\pmod Q$。区间 $[\nu,2\nu]$ 有 $\nu+1\ge Q$ 个相邻整数，含这样的 $y$。于是行 $u$：$3g\min(x_0,Q-x_0)\ge3\nu$；行 $v$：$3\min(y,3\nu-y)\ge3\nu$。
+- **$q^*\le v+3$。** 记 $d=v-u$。$d\ge2$：分母 $d$ 上两行同余（差碰撞），$u$ 模 $d$ 可逆，取 $a$ 使 $ua\equiv\lceil\frac d3\rceil$，得 $q^*\le d<v$。$d=1$、$u\ge9$：取 $k=\lfloor\frac{u+3}4\rfloor$、$q=u-k$，$\frac1q$ 通过（Lean `consec_pass`、`consec_big`），$q\le u$。$d=1$、$u\le8$：八张表的 $q^*$ 依次是 $3,5,6,3,9,9,3,6$（Lean `consec_small`、`eq3_below`），只有 $(5,6)$ 取等。∎
+
+核对（`fb10_maxn.out` D，精确）：$v\le2000$ 的全部 1,216,587 对互素行，$q^*>v+3$：0；$q^*>3\nu$：0；$q^*>v$ 的只有 $(1,2),(2,3),(3,4),(5,6),(6,7)$；$d\ge2$ 时 $q^*\le d$：1,214,588 对无例外；"$3\mid uv$ 时分母 $3\nu$ 本身通过"：54,806 对无例外。
+
+### 2.4　这些结果盖住的表，与没盖住的表
+
+- 盖住的：$N=3$ 全部；归纳语境下，顶行比第二行高出约 $N^2(1+\ell/N)\log$ 倍的表（ONE-a）；$\min V\le N$ 且 $M+\min V\ge\frac{N(N-1)}2M_2$ 的表（TS2）。
+- **没盖住的，就是 MAX+N 的全部难点：顶行与第二行同量级的表**，特别是行高 $\le cN$ 的低表。V8、九人表、六人表、十二人表都在这里。在这些表上 MAX+N 只有逐表计算。
+
+## 3　(R) 反驳尝试
+
+全部是精确整数运算；每一行都同时记录了 $q^*$ 与 $\nu$ 的关系（`fb10_maxn.out` D、F、G）。
+
+| 范围 | 本原表数 | $q^*>\max+N$ | 最小的 $\max+N-q^*$ |
+|---|---|---|---|
+| $N=3$，$v\le2000$，穷举 | 1,216,587 | 0 | 0：$(5,6)$ |
+| $N=4$，行 $\le250$，穷举 | 2,148,481 | 0 | 1 |
+| $N=5$，行 $\le64$，穷举 | 593,031 | 0 | 0：$(1,8,9,10)$ |
+| $N=6$，行 $\le36$，穷举 | 367,616 | 0 | 1 |
+| $N=7$，行 $\le29$，穷举 | 471,933 | 0 | 1 |
+| $N=8$，行 $\le26$，穷举 | 656,076 | 0 | 1 |
+| $F$ 变形 $(1,\dots,N-2,M)$，$N\le24$，全部 $M\le N(N-2)+N$ | 4,340 | 0 | 3 |
+| 块状表（小行加一段连续高行），$N\le24$ | 14,322 | 0 | 0（同上一张） |
+| 倍速对加一条奇数行（十二人表型） | 3,254 | 0 | 6 |
+| 九人表型 | 576 | 0 | 12 |
+| third″ 型（缩小版） | 925 | 0 | 374 |
+| 近非本原：$\operatorname{lcm}(1..X)\cdot(1,\dots,N-1)$ 挪动一行 | 770 | 0 | 1：$(3,4)$ |
+| 局部搜索（$N=4$ 至 14，朝 $\max+N-q^*$ 变小走） | 11,150 | 0 | 0（同上一张） |
+| 高表两族（一条光滑行加随机行；紧样式模若干素数） | 12,821 | 0 | 635 |
+
+**差 1 以内的表（穷举范围内的全部）：**
+
+- 差 0：$(5,6)$；$(1,8,9,10)$。
+- 差 1：$N=3$：$(2,3)$、$(3,4)$、$(6,7)$。$N=4$：$(1,3,4)$、$(3,4,7)$、$(3,5,8)$、$(5,7,12)$、$(6,7,8)$。$N=5$：$(1,3,4,5)$、$(8,9,10,13)$。$N=6$：$(1,9,10,11,12)$。$N=7$：$(1,3,5,7,12,13)$、$(1,5,7,11,12,13)$、$(1,11,12,13,14,15)$。$N=8$：$(1,2,12,\dots,16)$、$(2,10,12,\dots,16)$。
+
+它们的最大行都不超过 $3N$。高度极大的表离界很远：那里 $q^*$ 很小而 $\max$ 很大，MAX+N 几乎是空话。**所以 MAX+N 只在低表上是一个真正的约束，而低表正是没有证明的地方。**
+
+## 4　和 WHY、D12a 的关系
+
+### 4.1　MAX+N $\Rightarrow$ WHY 的推导链
+
+1. 任意一张输入（$N$ 个跑者，取一人为参照）给出 $N-1$ 条非零整数行；符号无关；设绝对值互不相同的有 $k$ 条，取 $N'=k+1\le N$。
+2. 除以公因子 $g$，得本原表 $V_0$。
+3. MAX+N（对 $N'$）给出 $q\le\max V_0+N'$ 与分子 $a$，使 $N'\lVert v_0a\rVert_q\ge q$ 对每行成立。
+4. $t=\frac a{gq}$ 满足 $\lVert vt\rVert=\lVert v_0\frac aq\rVert\ge\frac1{N'}\ge\frac1N$（`FB7.primitive_lift`）。
+
+反过来，WHY 只给出 $q^*\le2\max$：安全集的任一分量 $[\alpha,\beta]$ 两端是两条行 $v,u$ 的弧，中项 $\frac{l+m}{u+v}$ 落在 $[\alpha,\beta]$ 里（FB-8 定理 B、C）。所以
+
+> WHY $\iff q^*\le2\max$；　MAX+N $\iff$ WHY，并且没有本原表的 $q^*$ 落在 $(\max+N,\ 2\max]$。
+
+MAX+N 比 WHY 多出的，是把 $2\max$ 收紧到 $\max+N$。
+
+### 4.2　MAX+N 给不了 D12a
+
+D12a 要 $q^*$ 对位长是多项式。MAX+N 只给 $q^*\le2^\ell+N$，是伪多项式。
+
+### 4.3　能不能把 $\max$ 换成 $\nu$
+
+已知 $\nu\le q^*$（FB-6）与 $\nu\le L_{\rm tot}+2$（FB-7）。若有 $q^*\le c(N)\,\nu$，就有 $q^*\le c(N)(L_{\rm tot}+2)$，正是 D12a 要的形状。本轮查清了三件事。
+
+**(1) 加法型不成立（COUNTEREXAMPLE，$N=3$）。** 取素数 $p_0\ge5$，
+$$u=\prod_{p<p_0}p^{e_p}\ (p^{e_p}<3p_0\ \text{的最大幂}),\qquad v\equiv\frac u2\pmod{\textstyle\prod_{p_0\le p<3p_0}p},\quad\gcd(u,v)=1.$$
+则 $\nu=p_0$，$q^*=3p_0$。
+
+证明。$q<p_0$ 时 $q\mid u$，而 $p_0\nmid uv$，所以 $\nu=p_0$。设 $q<3p_0$：若 $q$ 的素因子都小于 $p_0$，则 $q\mid u$，行 $u$ 死。否则 $q=p$ 或 $2p$，$p$ 是 $[p_0,3p_0)$ 里的素数。$q=p$：$u\equiv2v$，两行的余数是 $2x$ 与 $x$；$x\in[\frac p3,\frac{2p}3]$ 时 $\lVert2x\rVert_p\le\frac p3$，取等要 $3\mid p$，失手。$q=2p$：$u=2u_1$，$u_1\equiv v$；行 $u$ 通过要 $x=u_1a\bmod p\in[\frac p3,\frac{2p}3]$，行 $v$ 的余数 $y\in\{x,x+p\}$ 要落在 $[\frac{2p}3,\frac{4p}3]$，只能 $x=\frac{2p}3$ 或 $\frac p3$，不是整数，失手。$q=3p_0$ 通过，由定理 N3。∎
+
+| $p_0$ | $(u,v)$ | $\nu$ | $q^*$（时刻，D3） |
+|---|---|---|---|
+| 5 | $(72,\ 5041)$ | 5 | 15（$7/15$：$18,21$ 对 15） |
+| 7 | $(720,\ 323683)$ | 7 | 21（$5/21$：$27,24$ 对 21） |
+| 11 | $(151200,\ 955125553)$ | 11 | 33（$8/33$：$45,39$ 对 33） |
+| 13 | $(1663200,\ 3213272351)$ | 13 | 39（$10/39$：$54,51$ 对 39） |
+| 17 | $(151351200,\ 20475925911647)$ | 17 | 51（$1/51$：$63,57$ 对 51） |
+
+前三行有 Lean 证书（`knu5_*`、`knu7_*`、`knu11_*`）。所以**不存在只依赖 $N$ 的 $K$ 使 $q^*\le\nu+K$**；层差也无界。FB-6、FB-7 里记作 IDEA 的强版 K−ν（$q^*$ 与 $\nu$ 只差 $K(N)$ 层）就此撤回。
+
+**(2) 乘法型在 $N=3$ 是定理：$q^*\le3\nu$，并且取得到**（定理 N3）。于是 $N=3$ 时 $q^*\le3(L_{\rm tot}+2)$，D12a 的形状在这个最小情形成立。
+
+**(3) "$q^*\le N\nu$"在 $N=4$ 不成立（COUNTEREXAMPLE）。**
+
+| 表（$N=4$） | $\nu$ | $q^*$（时刻，D3） | $4\nu$ |
+|---|---|---|---|
+| $(11,72,83)$ | 5 | 23（$11/23$：$24,40,28$ 对 23） | 20 |
+| $(67,72,139)$ | 5 | 27（$5/27$：$44,36,28$ 对 27） | 20 |
+| $(1747,3024,4771)$ | 5 | 34（$7/34$：$44,56,36$ 对 34） | 20 |
+
+三张都有 Lean 证书（`n4_*`、`n4b_*`、`n4c_*`）。穷举范围里见到的最大 $q^*/\nu$：$N=4$ 是 $\frac{27}5$（行 $\le250$）；$N=5$ 是 $\frac{11}3$；$N=6$ 是 $\frac{27}7$；$N=7$ 是 $\frac{25}8$；$N=8$ 是 $\frac{28}9$。
+
+超过 $4\nu$ 的表几乎都是"和表" $(a,b,a+b)$。对和表可以直接算出上界：$5\nmid b$、$8\mid b$ 时分母 40 通过（取 $m=8$：行 $b$ 塌到分母 5，行 $a$ 与 $a+b$ 模 8 同余，需要的余数区间 $[10,14]$ 含模 5 的全部剩余类；210,873 张表核对无例外，记 TEST）。所以这一族给不出 $q^*/\nu$ 无界。
+
+**缺口，写准确：** 对 $N\ge4$，是否存在只依赖 $N$ 的 $c(N)$ 使本原表都有 $q^*\le c(N)\nu$，**OPEN**。已知 $c(3)=3$，$c(4)\ge\frac{34}5$。本线目前没有任何工具能在 $N\ge4$ 给出 $q^*\le f(N,\nu)$ 形状的界；WHY 本身也只给 $2\max$。
+
+**(4) 一条行可以换。** 定理 ONE 把最大行的贡献从 $M$ 降到它的位长。它换不动第二大行。
+
+## 5　压力表
+
+| 表 | $N$ | $\nu$ | $q^*$ | $\max+N$ | $\max+N-q^*$ | $q^*/\nu$ |
+|---|---|---|---|---|---|---|
+| V8 | 8 | 11 | 11 | 28 | 17 | 1 |
+| 九人表 | 9 | 10 | 20 | 37 | 17 | 2 |
+| 六人表 $(6,24,36,53,60)$ | 6 | 7 | 7 | 66 | 59 | 1 |
+| 十二人表 | 12 | 13 | 14 | 132 | 118 | $\frac{14}{13}$ |
+| third″ | 12 | 41 | 41 | 约 $4.2\times10^{16}$ | 极大 | 1 |
+| $F(8,40)$ | 8 | 41 | 47 | 约 $5.3\times10^{15}$ | 极大 | $\frac{47}{41}$ |
+
+压力表都远在界内。它们考验的是 $q^*$ 与 $\nu$ 的关系，不是 MAX+N。
+
+## 6　绕圈自查、停线判定、现状
+
+**绕圈自查。**
+
+- 没有"一个预先固定的选择对所有行同时成立"：TS 的 $j$、ONE 的 $q$、N3 的分子都由输入决定。
+- G2：TS2、ONE-a 只在归纳语境里用"行数更少的子表可解"；没有把 $V$ 自己有解放进前提。TS、ONE 的一般形式以"底表有一段安全区间"为前提，这是关于子表的。
+- **这一步是否只是原题换名？** MAX+N 本身比 WHY 强，证明它不是换名，而是更难。本轮证明的三类表，都是 WHY 本来就够得着的地方（$N=3$、高顶行）。**在核心上没有前进。**
+- 没有按 $N$ 钻洞：$N=3$ 只作基例与护栏；$N=4$ 的表只作反例。
+
+**停线判定。** 按卡上字面：(P) 有明确大类的结果，(R) 对 MAX+N 无反例，不属于"都无实质进展"。但我的判断是：**不宜再以"证明 MAX+N"为目标续开本线**，因为剩下的全部在核心低表，等于攻 WHY 本身。是否续线请 Hesper 定。
+
+**MAX+N 的最准确现状。**
+
+1. 命题：本原表 $\Rightarrow q^*\le\max+N$。状态 IDEA。
+2. 逻辑位置：蕴含 WHY；等价于"WHY，且 $q^*\notin(\max+N,2\max]$"；不蕴含 D12a。
+3. 已证（TEST）：$N=3$ 全部；归纳语境下顶行足够高的表（§2.4）。
+4. 证据：§3 的穷举与各族，加上 FB-9 的 5,938,804 张低表。取等两张；"$+N$"不能再减。
+5. 未证：顶行与第二行同量级的全部表。
+6. 等价的工作形式：$N$ 张折叠表 $F_1,\dots,F_N$ 之一在分母 $M+j$ 上通过（§1）。
+
+**若本线停，建议的新机制与可证／可推翻的命题**（按 Tuzi 的常设指令）。
+
+1. **塌缩分母（攻 D12a 的形状）。** 机制：取 $q=c\nu$，与 $c$ 有公因子的行塌到小分母，其余行在同余类里自由；定理 N3 就是这样证的。命题 NU4：$N=4$ 的本原表都有 $q^*\le8\nu$。证据：见到的最大比值是 $\frac{34}5$；和表在 $\nu=5$、$8\mid b$ 时已有 $q^*\le40$。推翻方式：一张 $N=4$ 本原表 $q^*>8\nu$，或一族比值无界。
+2. **和表（攻 MAX+N 的最紧处）。** $N=4$ 差 1 的五张表里四张是和表。和表的安全区域在环面上是两个面积 $\frac1{32}$ 的三角形，问题变成"直线上的格点落进三角形"。命题 S4：$N=4$、$\gcd(a,b)=1$ 时 $q^*(a,b,a+b)\le a+b+4$。证据：行 $\le250$ 的穷举无例外。
+3. FB-9 的 LOW($c$) 仍然有效，未被本轮触动。
+
+## 7　文件、SHA-256 与重放
+
+| 文件 | SHA-256 |
+|---|---|
+| `FB10.lean` | `5ece5f76927658717735edc5074d06b0c223532811d4f6abdddea7e411e56f61` |
+| `FB10.lean.out` | `920dea5150b7c27799a50c90897cbbf33734c5f6247899e8360a3bda9859a55d` |
+| `fb10_maxn.py` | `950c8f6d91f120b6df22ee3480774ae02dac9f5456dc8c2b2dafef85ae000fbb` |
+| `fb10_maxn.out` | `bc6531f5f808037222347225791e2269670108ba9ed965ae6f8593a9eae063f3` |
+| `replay.sh` | `df3daef45a9392ebdc24b7763a02bd62a5f7d574f09efb7a162a25cb856814ff` |
+
+本文件与压缩包的 SHA-256 在回复正文与包内 `SHA256SUMS`。
+
+- **Lean**：4.16.0，只用核心库，无 import。rc=0，0 警告，无 `sorry`、无 `native_decide`、无自定义 `axiom`、无 `partial def`。34 条定理、4 个定义（`fold`、`passes`、`allFail`、`isNu`）。`#print axioms`：一般定理用 `propext`、`Quot.sound`（`fold_collide_diff`、`fold_mod_row` 只用 `propext`）；`decide` 证书都不依赖任何公理（`eq5_shift` 是一般引理的实例）。
+- **进了 Lean 的**：§1 的五条引理；$N=3$ 相邻行的一般引理与 $u\ge9$ 的统一见证、$u\le8$ 的八个见证；两张取等表（下方全失手与首个通过）；$q^*=3\nu$ 族的三张表（$\nu$、下方全失手、首个通过）；$N=4$ 的三张 $q^*>4\nu$ 表。
+- **没有进 Lean 的**：定理 TS 的区间部分、定理 ONE、定理 N3 的 $q^*\le3\nu$ 与 $d\ge2$ 情形（要用模逆与中国剩余定理）、族的一般证明、WHY $\Rightarrow q^*\le2\max$（中项部分已在 FB8.lean）。
+- **脚本**：Python 3.13.18，只用标准库，全部是精确整数或分数运算；随机数只来自脚本内写死种子的线性同余发生器。新进程重放一次，输出与 `.out` 逐字节相同（约十几秒）。
+- **重放**：`sh replay.sh`（需要 Lean 4.16.0，可用 `LEAN="lake env lean"` 指定）。
+
+WHY OPEN · TF-N OPEN · D12a OPEN · 终端公式（TF）OPEN · 关网（WEB OFF）· 不开 Q · 不上墙、不改台账
+
+
+===== FB10.lean =====
+/-
+PT-019 · FB-10 · Fable（第二主线：MAX+N）
+Lean 4.16.0，只用核心库（无 import，无 Mathlib）；不用 sorry / axiom / native_decide / partial def。
+
+内容
+  §1 定义：fold、passes
+  §2 平移与碰撞：分母 M+j 上，行 M 的作用与行 j 相同；分母 u+v、v−u 上两行作用相同；行只经余数起作用
+  §3 顶行平移：a/(M+j) 对 (j :: W) 通过，则对 (M :: W) 通过
+  §4 N = 3 的相邻行：一般引理与 u ≥ 9 的统一见证
+  §5 证书：MAX+N 的两张取等表；N = 3 的 q* = 3ν 族（p₀ = 5, 7, 11）；N = 4 上 q* > 4ν 的三张表
+纸面部分（定理 TS 的区间版本、定理 ONE、N = 3 的 q* ≤ 3ν 与族的一般证明）不在本文件内。
+-/
+namespace FB10
+
+/-! ## §1 定义 -/
+
+/-- 折距（单位 1/d）：r 到最近的 d 的倍数的距离。 -/
+def fold (d r : Nat) : Nat := min (r % d) (d - r % d)
+
+/-- 时刻 a/d 对整张表 V 安全（D3，取等算过）。 -/
+def passes (N d a : Nat) (V : List Nat) : Bool :=
+  V.all (fun v => decide (d ≤ N * fold d (v * a)))
+
+/-- 分母 q 以下（不含 q）全部失手。 -/
+def allFail (N q : Nat) (V : List Nat) : Bool :=
+  (List.range q).all (fun d => (List.range d).all (fun a => !(passes N d a V)))
+
+/-- 每个 2 ≤ d < ν 都整除某一行，而 ν 不整除任何一行。 -/
+def isNu (ν : Nat) (V : List Nat) : Bool :=
+  (List.range ν).all (fun d => decide (d < 2) || V.any (fun v => v % d == 0)) &&
+    V.all (fun v => v % ν != 0)
+
+/-! ## §2 平移与碰撞 -/
+
+/-- x + y 是 q 的倍数，则 x、y 的折距相同。 -/
+theorem fold_of_add_mod (q x y : Nat) (h : (x + y) % q = 0) : fold q x = fold q y := by
+  cases Nat.eq_zero_or_pos q with
+  | inl h0 =>
+    subst h0
+    simp only [Nat.mod_zero] at h
+    have hx : x = 0 := by omega
+    have hy : y = 0 := by omega
+    subst hx
+    subst hy
+    rfl
+  | inr hq =>
+    have hx : x % q < q := Nat.mod_lt x hq
+    have hy : y % q < q := Nat.mod_lt y hq
+    rw [Nat.add_mod] at h
+    unfold fold
+    by_cases hc : x % q + y % q < q
+    · rw [Nat.mod_eq_of_lt hc] at h
+      omega
+    · have hge : q ≤ x % q + y % q := Nat.le_of_not_lt hc
+      have e : (x % q + y % q) % q = x % q + y % q - q := by
+        rw [Nat.mod_eq_sub_mod hge]
+        exact Nat.mod_eq_of_lt (by omega)
+      rw [e] at h
+      omega
+
+/-- **平移。** 分母 M + j 上，行 M 的折距与行 j 的折距相同。 -/
+theorem fold_shift (M j a : Nat) : fold (M + j) (M * a) = fold (M + j) (j * a) := by
+  apply fold_of_add_mod
+  rw [← Nat.add_mul]
+  exact Nat.mul_mod_right (M + j) a
+
+/-- **和碰撞。** 分母 u + v 上，行 u 与行 v 的折距相同。 -/
+theorem fold_collide_sum (u v a : Nat) : fold (u + v) (u * a) = fold (u + v) (v * a) := by
+  apply fold_of_add_mod
+  rw [← Nat.add_mul]
+  exact Nat.mul_mod_right (u + v) a
+
+/-- **差碰撞。** 分母 d 上，行 u + d 与行 u 的折距相同。 -/
+theorem fold_collide_diff (u d a : Nat) : fold d ((u + d) * a) = fold d (u * a) := by
+  unfold fold
+  rw [Nat.add_mul, Nat.add_mul_mod_self_left]
+
+/-- **约化。** 行只经它模 q 的余数起作用。 -/
+theorem fold_mod_row (q v a : Nat) : fold q (v * a) = fold q (v % q * a) := by
+  have e : v * a % q = v % q * a % q := by
+    rw [Nat.mul_mod, Nat.mul_mod (v % q) a q, Nat.mod_mod]
+  unfold fold
+  rw [e]
+
+/-! ## §3 顶行平移 -/
+
+/-- 分母 M + j 上，把行 M 换成行 j，通过与否不变。 -/
+theorem passes_shift (N M j a : Nat) (W : List Nat) :
+    passes N (M + j) a (M :: W) = passes N (M + j) a (j :: W) := by
+  unfold passes
+  simp only [List.all_cons]
+  rw [fold_shift]
+
+/-- **顶行平移。** a/(M+j) 对 (j :: W) 通过，则它对 (M :: W) 通过。
+取 M 为最大行、1 ≤ j ≤ N，即得 q* ≤ M + j ≤ max + N。 -/
+theorem top_shift (N M j a : Nat) (W : List Nat)
+    (h : passes N (M + j) a (j :: W) = true) : passes N (M + j) a (M :: W) = true := by
+  rw [passes_shift]
+  exact h
+
+/-- j 已经是表里的一行时，分母 M + j 上只剩 W（少一行）的条件。 -/
+theorem top_shift_dup (N M j a : Nat) (W : List Nat)
+    (h : passes N (M + j) a (j :: W) = true) : passes N (M + j) a (M :: j :: W) = true := by
+  have h1 : passes N (M + j) a (M :: j :: W)
+      = (decide (M + j ≤ N * fold (M + j) (M * a)) && passes N (M + j) a (j :: W)) := rfl
+  have h2 : passes N (M + j) a (j :: W)
+      = (decide (M + j ≤ N * fold (M + j) (j * a)) && passes N (M + j) a W) := rfl
+  have h3 : decide (M + j ≤ N * fold (M + j) (j * a)) = true := by
+    rw [h2] at h
+    cases hd : decide (M + j ≤ N * fold (M + j) (j * a)) with
+    | true => rfl
+    | false =>
+      rw [hd, Bool.false_and] at h
+      exact Bool.noConfusion h
+  rw [h1, fold_shift, h3, h]
+  rfl
+
+/-! ## §4 N = 3 的相邻行 -/
+
+/-- 相邻两行 q + k、q + k + 1 在 1/q 通过，只要 q ≤ 3k 且 3k + 3 ≤ 2q。 -/
+theorem consec_pass (q k : Nat) (h1 : q ≤ 3 * k) (h2 : 3 * k + 3 ≤ 2 * q) :
+    passes 3 q 1 [q + k, q + k + 1] = true := by
+  have e1 : (q + k) % q = k := by
+    rw [Nat.add_mod_left]
+    exact Nat.mod_eq_of_lt (by omega)
+  have e2 : (q + k + 1) % q = k + 1 := by
+    rw [Nat.add_assoc, Nat.add_mod_left]
+    exact Nat.mod_eq_of_lt (by omega)
+  have f1 : q ≤ 3 * fold q (q + k) := by
+    unfold fold
+    rw [e1]
+    omega
+  have f2 : q ≤ 3 * fold q (q + k + 1) := by
+    unfold fold
+    rw [e2]
+    omega
+  unfold passes
+  simp only [List.all_cons, List.all_nil, Bool.and_true, Nat.mul_one]
+  rw [decide_eq_true f1, decide_eq_true f2]
+  rfl
+
+/-- u ≥ 9 时，相邻行 (u, u+1) 在分母 q = u − ⌊(u+3)/4⌋ ≤ u 上通过（分子 1）。 -/
+theorem consec_big (u : Nat) (h : 9 ≤ u) :
+    ∃ q, 2 ≤ q ∧ q ≤ u ∧ passes 3 q 1 [u, u + 1] = true := by
+  refine ⟨u - (u + 3) / 4, by omega, by omega, ?_⟩
+  have hk : u - (u + 3) / 4 + (u + 3) / 4 = u := by omega
+  have key := consec_pass (u - (u + 3) / 4) ((u + 3) / 4) (by omega) (by omega)
+  rw [hk] at key
+  exact key
+
+/-- u ≤ 8 的八张相邻行表各自的见证（q* 依次为 3, 5, 6, 3, 9, 9, 3, 6，都不超过 v + 3）。 -/
+theorem consec_small :
+    (passes 3 3 1 [1, 2] && passes 3 5 1 [2, 3] && passes 3 6 1 [3, 4] && passes 3 3 1 [4, 5] &&
+      passes 3 9 1 [5, 6] && passes 3 9 2 [6, 7] && passes 3 3 1 [7, 8] && passes 3 6 1 [8, 9]) = true := by
+  decide
+
+/-! ## §5 证书 -/
+
+/-- MAX+N 取等：N = 3，(5,6)，q* = 9 = 6 + 3。 -/
+theorem eq3_below : allFail 3 9 [5, 6] = true := by decide
+theorem eq3_first : passes 3 9 1 [5, 6] = true := by decide
+
+/-- MAX+N 取等：N = 5，(1,8,9,10)，q* = 15 = 10 + 5。 -/
+theorem eq5_below : allFail 5 15 [1, 8, 9, 10] = true := by decide
+theorem eq5_first : passes 5 15 7 [1, 8, 9, 10] = true := by decide
+
+/-- 取等表经平移看：分母 15 上 (1,8,9,10) 与 (5,1,8,9) 同通过。 -/
+theorem eq5_shift : passes 5 (10 + 5) 7 [10, 1, 8, 9] = passes 5 (10 + 5) 7 [5, 1, 8, 9] :=
+  passes_shift 5 10 5 7 [1, 8, 9]
+
+/-- N = 3，q* = 3ν 族，p₀ = 5：(72, 5041)，ν = 5，q* = 15。 -/
+theorem knu5_nu : isNu 5 [72, 5041] = true := by decide
+theorem knu5_below : allFail 3 15 [72, 5041] = true := by decide
+theorem knu5_first : passes 3 15 7 [72, 5041] = true := by decide
+
+/-- p₀ = 7：(720, 323683)，ν = 7，q* = 21。 -/
+theorem knu7_nu : isNu 7 [720, 323683] = true := by decide
+theorem knu7_below : allFail 3 21 [720, 323683] = true := by decide
+theorem knu7_first : passes 3 21 5 [720, 323683] = true := by decide
+
+/-- p₀ = 11：(151200, 955125553)，ν = 11，q* = 33。 -/
+theorem knu11_nu : isNu 11 [151200, 955125553] = true := by decide
+theorem knu11_below : allFail 3 33 [151200, 955125553] = true := by decide
+theorem knu11_first : passes 3 33 8 [151200, 955125553] = true := by decide
+
+/-- N = 4 上 q* > 4ν：(11, 72, 83)，ν = 5，q* = 23 > 20。 -/
+theorem n4_nu : isNu 5 [11, 72, 83] = true := by decide
+theorem n4_below : allFail 4 23 [11, 72, 83] = true := by decide
+theorem n4_first : passes 4 23 11 [11, 72, 83] = true := by decide
+
+/-- 同类更大的表：(67, 72, 139)，ν = 5，q* = 27；(1747, 3024, 4771)，ν = 5，q* = 34。 -/
+theorem n4b_nu : isNu 5 [67, 72, 139] = true := by decide
+theorem n4b_below : allFail 4 27 [67, 72, 139] = true := by decide
+theorem n4b_first : passes 4 27 5 [67, 72, 139] = true := by decide
+theorem n4c_nu : isNu 5 [1747, 3024, 4771] = true := by decide
+theorem n4c_below : allFail 4 34 [1747, 3024, 4771] = true := by decide
+theorem n4c_first : passes 4 34 7 [1747, 3024, 4771] = true := by decide
+
+end FB10
+
+#print axioms FB10.fold_of_add_mod
+#print axioms FB10.fold_shift
+#print axioms FB10.fold_collide_sum
+#print axioms FB10.fold_collide_diff
+#print axioms FB10.fold_mod_row
+#print axioms FB10.passes_shift
+#print axioms FB10.top_shift
+#print axioms FB10.top_shift_dup
+#print axioms FB10.consec_pass
+#print axioms FB10.consec_big
+#print axioms FB10.consec_small
+#print axioms FB10.eq3_below
+#print axioms FB10.eq3_first
+#print axioms FB10.eq5_below
+#print axioms FB10.eq5_first
+#print axioms FB10.eq5_shift
+#print axioms FB10.knu5_nu
+#print axioms FB10.knu5_below
+#print axioms FB10.knu5_first
+#print axioms FB10.knu7_nu
+#print axioms FB10.knu7_below
+#print axioms FB10.knu7_first
+#print axioms FB10.knu11_nu
+#print axioms FB10.knu11_below
+#print axioms FB10.knu11_first
+#print axioms FB10.n4_nu
+#print axioms FB10.n4_below
+#print axioms FB10.n4_first
+#print axioms FB10.n4b_nu
+#print axioms FB10.n4b_below
+#print axioms FB10.n4b_first
+#print axioms FB10.n4c_nu
+#print axioms FB10.n4c_below
+#print axioms FB10.n4c_first
+
+终端公式（TF）OPEN · 关网（WEB OFF）· 不上墙、不改台账

@@ -1,0 +1,28 @@
+./PT019-DOUBLE-A00-REVIEW.md: OK
+./diffs/D1-core.diff: OK
+./diffs/D2-core.diff: OK
+./lean/Arithmetic.lean: OK
+./lean/Count.lean: OK
+./lean/D1.lean: OK
+./lean/Double.lean: OK
+./lean/Labels.lean: OK
+./lean/LayerLift.lean: OK
+./lean/Odd.lean: OK
+./lean/Smaller.lean: OK
+./lean/TestOdd.lean: OK
+./logs/axioms.actual.txt: OK
+./logs/breakdown.out: OK
+./logs/check.out: OK
+./logs/lean-clean.log: OK
+./logs/opus-python.log: OK
+./replay.sh: OK
+./runlean.sh: OK
+./source/PT019-DOUBLE-A02.zip: OK
+./tests/breakdown.py: OK
+./tests/verify.py: OK
+Opus SHA and 8 entries checked. Double unchanged. D1,D1S headers identical.
+D2 outer header matches after normalizing notation. S=List, PrimeP by divisors.
+N=13 k=3, /48 numerators (1, 13, 25, 26, 38) vetoes [[1], [37], [25], [37], []] minima 1/48 1/48 1/48 1/24 1/6
+D2 N=6, reduced [1, 2, 4, 8] u = 1/3 safe 1/6 5/6
+31 odd k values 3..63. 31 repairs + 31 failures without r=k.
+A00 DOUBLE CHECKS OK

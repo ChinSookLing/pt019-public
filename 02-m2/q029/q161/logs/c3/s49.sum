@@ -1,0 +1,2 @@
+C3BIND sample 49 12: descents 22; frozen L149-155 same A,x,r 22; L146 failure_ok 22; c == b1 22; max L146 ratio 0.0259
+rc=0

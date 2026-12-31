@@ -1,0 +1,8 @@
+N cap guard-locked-nodes joint-locked-nodes guard-free-nodes 5 68 2 2 1
+N cap guard-locked-nodes joint-locked-nodes guard-free-nodes 6 118 3 3 1
+N cap guard-locked-nodes joint-locked-nodes guard-free-nodes 7 186 4 4 1
+N cap guard-locked-nodes joint-locked-nodes guard-free-nodes 8 274 5 5 1
+N cap guard-locked-nodes joint-locked-nodes guard-free-nodes 9 380 6 6 1
+N cap guard-locked-nodes joint-locked-nodes guard-free-nodes 10 508 7 7 1
+N=5..80 both explicit families checked. N=5..10 exact lattice comparison.
+all-guard cap H(N) [(5, 68), (6, 118), (7, 186), (8, 274), (10, 508), (12, 834), (16, 1794), (100, 196008), (100000000, 199999996000000009998)]

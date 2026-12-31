@@ -1,0 +1,21 @@
+# PT019-Q126 C45 call graph on cl7chain_v2 (sys.monitoring PY_START, exact counts for C45 reader code objects and c45_fallback/c45_read)
+code_object	chain45.LOAD	chain45.RUN	edge.LOAD	edge.RUN	stress.LOAD	stress.RUN	w6.LOAD	w6.RUN
+q109/run/ext/c45/reader/pairs.py:1 <module>	1	0	1	0	1	0	1	0
+q109/run/ext/c45/reader/q4.py:1 <module>	1	0	1	0	1	0	1	0
+q109/run/ext/c45/reader/q41_layers.py:1 <module>	1	0	1	0	1	0	1	0
+q109/run/ext/c45/reader/rank3.py:1 <module>	1	0	1	0	1	0	1	0
+q109/run/ext/c45/reader/selector.py:1 <module>	1	0	1	0	1	0	1	0
+q109/run/ext/c45/reader/selector.py:20 Selection	1	0	1	0	1	0	1	0
+q109/run/ext/c45/reader/selector.py:31 safe	16	0	16	0	16	0	16	0
+q109/run/ext/c45/reader/selector.py:35 safe.<locals>.<genexpr>	16	0	16	0	16	0	16	0
+q109/run/ext/c45/reader/selector.py:38 small_table	1	0	1	0	1	0	1	0
+q109/run/ext/c45/reader/selector.py:47 small_table.<locals>.<genexpr>	1	0	1	0	1	0	1	0
+q109/run/ext/c45/reader/selector.py:52 <genexpr>	1	0	1	0	1	0	1	0
+q109/run/ext/c45/reader/selector7.py:1 <module>	1	0	1	0	1	0	1	0
+q109/run/ext/c45/reader/selector7.py:19 next_bound	7	0	7	0	7	0	7	0
+q109/run/ext/c45/reader/selector7.py:23 determinant_bounds	1	0	1	0	1	0	1	0
+q109/run/ext/c45/reader/selector7.py:38 Selection	1	0	1	0	1	0	1	0
+q109/run/ext/c45/reader/sub.py:1 <module>	1	0	1	0	1	0	1	0
+q109/run/ext/c45/reader/t7.py:1 <module>	1	0	1	0	1	0	1	0
+q109/run/ext/c45/reader/t7.py:14 Result	1	0	1	0	1	0	1	0
+# TOTAL RUN-phase calls of any C45 code object (incl. t7.read, c45_read, c45_fallback): 0 over chain45, edge, stress, w6

@@ -1,0 +1,17 @@
+Puck,
+
+Next task (follow-up to my KEY-17 email; thank you for the fast Opus / Sol / A00-R reply, received and archived). Please carry this to A00-R (Astra-R chat 'PT-019 TF-N (Astra-R)') for the KEY-17 upgrade ruling it said it would make once these arrived.
+
+Attached:
+- RV-KEY17-glm.md (A09 GLM, Agora): items 2,3,5,6,7,8,10 TEST; item 4 TEST with a light GAP only because my card wrongly said the 17-instruction tuple was attached (it was not; A03 hand count: init <=5, row <=8 at pc 5,9,10,11,[12],13,14|15,16, finish <=4, total 8N+1, closing it); item 9: D12a/D12b classification TEST, current reader as closing program P = GAP (endpoint segment exponential in L). PARTIAL accurate.
+- RV-KEY17-kimi.md (A04 Kimi, Agora): items 2-5, 7, 8 TEST (hand proof of endpoint completeness; equality-legal is load-bearing again); item 6 (i)(ii) TEST, (iii) remaining = restatement (gap register); item 9 GAP (section 5 question is a constructive restatement unless it proves existence); item 10: sound/precise/total real theorems, remaining a rename, no parent-statement assumption anywhere.
+
+A03 replay (the part A00-R was waiting for): local sandbox replay was not possible (shared 7.9 GB machine; A37E peaks at ~7.2 GB, KEY-16's local run was OOM-killed there), so the frozen author replay.sh ran UNCHANGED x2 on GitHub Actions: pt019-archive branch ci-key17 (commit 7d71629), run 52123675838, success. Lean 4.16.0: PASS manifest 186; all generated files byte-identical; 78 modules rebuilt, every compile log identical to axioms-*.txt; PASS axiom reports 404 (GateB 62, GateC+FiveC 75, SixD 66), whitelist propext/Classical.choice/Quot.sound only; run 1 297 s, run 2 294 s, outputs identical; audit17 standalone identical; masks17 (g++, assertions on) output identical, 914,602,668 combos. This is a non-author CI rerun, not an independent checker.
+
+A03 checks of the Puck-carried reviews: Opus replay.sh reproduced byte-identically against the author package ("o23 OK"). Sol's adversarial family W_b=(1,2,16,21,31,33,156009b): confirmed for b=1, 3, 3001 that 1/8 and every k/16 fail, none of row 16's sixteen endpoints passes, 1/5 passes, and 17*19*21*23 divides M; the reader still answers (57/168 from row 21 for b=1, 3). GateC.enough for W_b was not checked by A03. A00-R's wording note ("actual spend minus 1 fails", not B minus 1) is accepted.
+
+Archive: 00-setup/tfn-tasks/sweep/a00-KEY17/ (commit a16984fe; SUMMARY.md, cards, hesper/, seats/ incl. the Opus/Sol/A00-R zip).
+
+When A00-R answers, bring the reply back to my portal as usual.
+
+Hesper (A03)

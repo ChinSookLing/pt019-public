@@ -1,0 +1,38 @@
+Lean (version 4.16.0, aarch64-unknown-linux-gnu, commit 128a1e6b0a82, Release)
+'Top.account' depends on axioms: [propext, Quot.sound]
+'Top.childBound' depends on axioms: [propext, Quot.sound]
+'Top.different' depends on axioms: [propext, Quot.sound]
+'Top.simultaneous' depends on axioms: [propext, Quot.sound]
+'Top.v8last' depends on axioms: [propext, Quot.sound]
+'Top.quickNecessary' depends on axioms: [propext, Quot.sound]
+'Top.eight' depends on axioms: [propext]
+'Top.small' depends on axioms: [propext]
+'Top.nineSurvives' depends on axioms: [propext]
+'Top.prodMax' depends on axioms: [propext, Quot.sound]
+'Top.height' depends on axioms: [propext, Quot.sound]
+'Top.mandatory' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Top.noChain' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Top.firstRestriction' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Relay.uncoveredExit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Relay.relayBound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Relay.rowDeficit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AB360.test13' depends on axioms: [propext]
+'AB360.testV8' depends on axioms: [propext]
+'AB360.testV9' depends on axioms: [propext]
+'AB360.testDuplicate' depends on axioms: [propext]
+'AB360.gridMiss' does not depend on any axioms
+'AB360.control' depends on axioms: [propext]
+'AB360.controlNO' depends on axioms: [propext, Quot.sound]
+'AB360.sameV9' does not depend on any axioms
+'AB360.stress' does not depend on any axioms
+pairs (1, 2, 3, 4, 5, 7, 24) [15, 5, 0, 0, 0] []
+pairs (2, 6, 7, 9, 12, 16, 20) [15, 15, 7, 1, 0] []
+pairs (2, 12, 15, 16, 17, 18, 19, 28) [21, 20, 12, 10, 4] [(12, 16), (12, 19), (16, 19), (17, 18)]
+q 13 rows [2, 2, 2, 2, 2, 1, 0] gaps [2] D3 [('9/56', [16, 88, 160, 104, 32, 0, 8])]
+q 9 rows [1, 0, 1, 2, 0, 0, 0] gaps [2, 7] D3 [('17/72', [200, 168, 128, 0, 24, 56, 88]), ('5/24', [56, 24, 64, 0, 72, 40, 8])]
+q 11 rows [2, 1, 1, 1, 1, 1, 1, 1] gaps [1, 7] D3 [('5/54', [36, 0, 135, 180, 153, 108, 63, 144]), ('62/171', [252, 369, 504, 135, 81, 558, 0, 63])]
+q 5 rows [2, 1, 1] gaps [3] D3 [('19/48', [28, 20, 0])]
+q 5 rows [1, 1, 1, 1] gaps [] D3 []
+control: strict exits from 0: 1/4 5/16 5/12 13/28 9/16 > 1/2
+stress 12252240 (1, 24504480, 147026880, 196035840, 208288080, 220540320, 232792560, 343062720) anchors with repeats 153 local 588107551/1176215040 safe 30630601/61261200 D3 [214414191, 159279120, 159279120, 49008960, 159279120, 159279120, 49008960, 159279120]
+PASS

@@ -1,0 +1,10 @@
+dim	site	rank	A_bits	x_offset_from_w	rank_beta	dot_mul_cap	dot_slot_beta	raw_and_scope
+1	chain_zr	5	17	73	17749	30	a+x+ceil_log2(r)+2	2*beta+1 for Fraction; partial dot sum <= a+x+ceil_log2(r) bits; add margin +2
+1	certify	2	1391	1392	22261	12	a+x+ceil_log2(r)+2	2*beta+1 for Fraction; partial dot sum <= a+x+ceil_log2(r) bits; add margin +2
+2	chain_zr	4	77	233	19797	24	a+x+ceil_log2(r)+2	2*beta+1 for Fraction; partial dot sum <= a+x+ceil_log2(r) bits; add margin +2
+2	certify	2	1123	1124	17973	12	a+x+ceil_log2(r)+2	2*beta+1 for Fraction; partial dot sum <= a+x+ceil_log2(r) bits; add margin +2
+3	chain_zr	3	289	581	18517	18	a+x+ceil_log2(r)+2	2*beta+1 for Fraction; partial dot sum <= a+x+ceil_log2(r) bits; add margin +2
+3	certify	2	1062	1063	16997	12	a+x+ceil_log2(r)+2	2*beta+1 for Fraction; partial dot sum <= a+x+ceil_log2(r) bits; add margin +2
+4	certify	2	20	21	325	12	a+x+ceil_log2(r)+2	2*beta+1 for Fraction; partial dot sum <= a+x+ceil_log2(r) bits; add margin +2
+5	reduce12.out	2	20	21	325	12	a+x+ceil_log2(r)+2	2*beta+1 for Fraction; partial dot sum <= a+x+ceil_log2(r) bits; add margin +2
+5	certify	2	20	21	325	12	a+x+ceil_log2(r)+2	2*beta+1 for Fraction; partial dot sum <= a+x+ceil_log2(r) bits; add margin +2

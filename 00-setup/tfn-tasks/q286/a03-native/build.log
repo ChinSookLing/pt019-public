@@ -1,0 +1,12 @@
+Lean (version 4.16.0, aarch64-unknown-linux-gnu, commit 128a1e6b0a82, Release)
+frozen_spec/PT019-TFN-F-v0.1.md: OK
+frozen_spec/PT019_TFN_F_v01.py: OK
+frozen_spec/TFN_Spec_v02.lean: OK
+README.txt: OK
+R70-hard50.tsv: OK
+pick.py: OK
+R70-hard-all-3550.txt: OK
+
+real	0m26.114s
+user	0m2.803s
+sys	0m0.374s

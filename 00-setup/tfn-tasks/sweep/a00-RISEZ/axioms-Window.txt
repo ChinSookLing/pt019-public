@@ -1,0 +1,5 @@
+'Cross.cross_mul' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cross.weak_divide' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cross.positive' depends on axioms: [propext, Quot.sound]
+'Cross.high' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cross.tick' depends on axioms: [propext, Classical.choice, Quot.sound]

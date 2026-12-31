@@ -1,0 +1,50 @@
+== §2 benchmark table (C ∪ {s,b}) ==
+table 1: N=6 rows=5 (N-1? True) t=1/6 D3=True min=1 listed=1 OK
+table 2: N=7 rows=6 (N-1? True) t=15/49 D3=True min=7 listed=7 OK
+table 3: N=8 rows=7 (N-1? True) t=1/8 D3=True min=1 listed=1 OK
+table 4: N=8 rows=7 (N-1? True) t=1/8 D3=True min=1 listed=1 OK
+table 5: N=8 rows=7 (N-1? True) t=22/47 D3=True min=6 listed=6 OK
+table 6: N=8 rows=7 (N-1? True) t=1/8 D3=True min=1 listed=1 OK
+table 7: N=8 rows=7 (N-1? True) t=1/16 D3=True min=2 listed=2 OK
+table 8: N=5 rows=4 (N-1? True) t=1/5 D3=True min=1 listed=1 OK
+table 9: N=7 rows=6 (N-1? True) t=5/19 D3=True min=3 listed=3 OK
+table 10: N=7 rows=6 (N-1? True) t=3/11 D3=True min=2 listed=2 OK
+table 11: N=6 rows=5 (N-1? True) t=5/29 D3=True min=5 listed=5 OK
+table 12: N=5 rows=4 (N-1? True) t=2/19 D3=True min=5 listed=5 OK
+table 13: N=30038 rows=30037 (N-1? True) t=1/30038 D3=True min=1 listed=1 OK
+table 11 residues (folded): [5, 9, 11, 12, 10]
+§2 mismatches: 0
+== §5 example ==
+t = 39/49 D3 True min 7 den 49 b-row equality: True
+== random test of KEY-6 main theorem (N=5..9, core g*c_i, c_i in [1,N-3], g in 1..12) ==
+tables tested 2000 modes {0: 500, 1: 500, 2: 500, 3: 500} failures 0 time 2.6s
+== §5 explicit (6.3) construction, exhaustive small cases ==
+§5 small-s construction: N=5..15, all s<3H, s<=b<2000: 437195 tables, (6.3) branch used 6214, failures 0
+§5 large-s (s>=3H): core safe at both ends of I for N=5..11; brute existence 84000 tables, failures 0
+== §6.2 table & Gate ==
+table 5: H=8max=144 p0=47 S=40608 (=40608) 2MS^2=451828647936 (=) L_Q=611072889809 (=) (6.4) True Gate all p: True [] g=1..8 invertible True
+table 9: H=8max=128 p0=19 S=14592 (=14592) 2MS^2=31087263744 (=) L_Q=482976605897 (=) (6.4) True Gate all p: True [] g=1..8 invertible True
+table 10: H=8max=2240 p0=11 S=147840 (=147840) 2MS^2=3191073177600 (=) L_Q=23797761951161 (=) (6.4) True Gate all p: True [] g=1..8 invertible True
+table 11: H=8max=443520 p0=29 S=77172480 (=77172480) 2MS^2=1060095317144371200 (=) L_Q=26026186543700620691 (=) (6.4) True Gate all p: True [] g=1..8 invertible True
+table 12: H=8max=128 p0=19 S=14592 (=14592) 2MS^2=45566263296 (=) L_Q=76289770463 (=) (6.4) True Gate all p: True [] g=1..8 invertible True
+== §6.3 ==
+lcm(p,q)= 226261643 12H= 720864 True
+lcm(p,q,r)= 6796447232434 576H^2= 2078579625984 True
+max C = 60072 = H? True  none of p,q,r divides a core row: True
+3p<=2N True 3q<=2N True r<=N True  p odd, 5<=p<=N True
+p prime True q prime True r= 30038 =2* 15019 rows= 30037 N-1= 30037
+info: 30030 % lists [14999, 14977, 30030] 30036 [15005, 14983, 30036]
+== §7 old/new components (delete fastest row) ==
+table 1: X=2 Y=4 old=2 new=2 t-cell={1/6} fresh=True | paper 2/2 {1/6} MATCH
+table 2: X=4 Y=6 old=4 new=2 t-cell=[15/49,13/42] fresh=True | paper 4/2 [15/49,13/42] MATCH
+table 3: X=2 Y=6 old=2 new=4 t-cell={1/8} fresh=True | paper 2/4 {1/8} MATCH
+table 4: X=2 Y=8 old=2 new=6 t-cell={1/8} fresh=True | paper 2/6 {1/8} MATCH
+table 5: X=2 Y=8 old=2 new=6 t-cell=[41/88,15/32] fresh=True | paper 2/6 [41/88,15/32] MATCH
+table 6: X=2 Y=8 old=2 new=6 t-cell={1/8} fresh=True | paper 2/6 {1/8} MATCH
+table 7: X=4 Y=12 old=4 new=8 t-cell=[1/16,7/104] fresh=True | paper 4/8 [1/16,7/104] MATCH
+DONE
+== §4.3 2*ceil(2g/u) < g ==
+u=5: holds for all 8<g<5000: True; fails at g=8 (base case needed): True
+u=6: holds for all 4<g<5000: True; fails at g=4 (base case needed): True
+u=8: holds for all 2<g<5000: True; fails at g=2 (base case needed): True
+DONE2

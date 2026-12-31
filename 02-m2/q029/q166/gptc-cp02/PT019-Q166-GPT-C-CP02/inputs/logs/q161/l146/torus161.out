@@ -1,0 +1,4 @@
+{"K": 2, "columns": 12, "multisets": 4368, "rank2_fail_DS11": 0, "of_which_DS13_finds": 0}
+{"K": 3, "columns": 24, "multisets": 98280, "rank2_fail_DS11": 0, "of_which_DS13_finds": 0}
+{"K": 4, "columns": 40, "multisets": 1086008, "rank2_fail_DS11": 0, "of_which_DS13_finds": 0}
+{"K": 5, "columns": 60, "multisets": 7624512, "rank2_fail_DS11": 0, "of_which_DS13_finds": 0}

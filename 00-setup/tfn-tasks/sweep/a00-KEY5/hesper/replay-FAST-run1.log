@@ -1,0 +1,29 @@
+PASS benchmark and example sources
+Lean (version 4.16.0, aarch64-unknown-linux-gnu, commit 128a1e6b0a82, Release)
+PASS Chain
+PASS Z
+PASS Force
+PASS Relation
+PASS Restore
+PASS Peak
+PASS Grow
+PASS Unit
+PASS Count
+PASS Door
+PASS Cell
+PASS Rooms
+PASS Packing
+PASS Ledger5
+PASS Exact5
+PASS Finite5
+PASS AllRows
+PASS Template
+PASS Projection
+PASS Prices
+PASS PrimeGrid
+PASS TernaryJ
+PASS Tail5
+PASS Sample5
+PASS Bench5
+FAST=1 skipped both C++ runs
+exit 0

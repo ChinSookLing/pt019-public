@@ -1,0 +1,28 @@
+route	N	dim_L	m	R	family_rank	source	raw_kernel_bits	hnf	family_A_bits	x_bits_offset_from_b	rank2_raw_w_bits	kernel_cost_constant	hnf_cost_constant	status
+6.1.LH	6	1	5	1	4	chain6_v8:552	17	0	17	53	-	95952	0	conditional Q160 LH; sorted positive
+6.2.LH	6	2	5	2	3	chain6_v8:552	74	0	74	150	-	2420806	0	conditional Q160 LH; sorted positive
+6.3.LH	6	3	5	3	2	chain6_v8:552	279	0	279	280	560	69115756	0	conditional Q160 LH; sorted positive
+6.4.LH	6	4	5	3	2	chain6_v8:538	279	0	279	280	560	69115756	0	conditional Q160 LH; sorted positive
+6.1.height24_TEST	6	1	5	1	4	chain6_v8:552	20	0	20	62	-	139808	0	TEST only; not a universal bound
+6.2.height24_TEST	6	2	5	2	3	chain6_v8:552	88	0	88	177	-	3865220	0	TEST only; not a universal bound
+6.3.height24_TEST	6	3	5	3	2	chain6_v8:552	333	0	333	334	668	116738048	0	TEST only; not a universal bound
+6.4.height24_TEST	6	4	5	3	2	chain6_v8:538	333	0	333	334	668	116738048	0	TEST only; not a universal bound
+6.1.B5_box	6	1	5	1	4	chain6_v8:552	21	0	21	68	-	189048	0	conditional B=5 box
+6.2.B5_box	6	2	5	2	3	chain6_v8:552	97	0	97	195	-	5140182	0	conditional B=5 box
+6.3.B5_box	6	3	5	3	2	chain6_v8:552	366	0	366	367	733	152304834	0	conditional B=5 box
+6.4.B5_box	6	4	5	3	2	chain6_v8:538	366	0	366	367	733	152304834	0	conditional B=5 box
+7.1.LH	7	1	6	1	5	dispatch7:40	17	0	17	73	-	135036	0	conditional Q160 LH; sorted positive
+7.2.LH	7	2	6	2	4	dispatch7:40	77	0	77	233	-	3931204	0	conditional Q160 LH; sorted positive
+7.3.LH	7	3	6	3	3	dispatch7:40	289	0	289	581	-	125414232	0	conditional Q160 LH; sorted positive
+7.4.LH	7	4	6	4	2	g7:172-173	1053	1	20	21	42	4053196944	849342958767	conditional Q160 LH; sorted positive
+7.5.LH	7	5	6	4	2	threefcl7:38	1053	1	20	21	42	4053196944	849342958767	conditional Q160 LH; sorted positive
+7.1.height24_TEST	7	1	6	1	5	dispatch7:40	21	0	21	91	-	258894	0	TEST only; not a universal bound
+7.2.height24_TEST	7	2	6	2	4	dispatch7:40	96	0	96	293	-	7521336	0	TEST only; not a universal bound
+7.3.height24_TEST	7	3	6	3	3	dispatch7:40	365	0	365	732	-	249373587	0	TEST only; not a universal bound
+7.4.height24_TEST	7	4	6	4	2	g7:172-173	1328	1	24	25	50	8070793096	1702880183637	TEST only; not a universal bound
+7.5.height24_TEST	7	5	6	4	2	threefcl7:38	1328	1	24	25	50	8070793096	1702880183637	TEST only; not a universal bound
+7.1.B5_box	7	1	6	1	5	dispatch7:40	22	0	22	92	-	259164	0	conditional B=5 box
+7.2.B5_box	7	2	6	2	4	dispatch7:40	97	0	97	296	-	7585952	0	conditional B=5 box
+7.3.B5_box	7	3	6	3	3	dispatch7:40	369	0	369	741	-	257194314	0	conditional B=5 box
+7.4.B5_box	7	4	6	4	2	g7:172-173	1344	1	25	26	52	8389773216	1765427712053	conditional B=5 box
+7.5.B5_box	7	5	6	4	2	threefcl7:38	1344	1	25	26	52	8389773216	1765427712053	conditional B=5 box

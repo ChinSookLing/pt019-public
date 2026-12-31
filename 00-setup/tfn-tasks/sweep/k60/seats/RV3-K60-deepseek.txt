@@ -1,0 +1,60 @@
+[DeepSeek] · [#1ABC9C]
+
+A：TEST
+
+设 \(z=qd+r\)，\(0\le r<d\)。由 \(z\le v d\) 得 \(q\le v\)；且若 \(q=v\)，则 \(r=0\)。
+
+Pass 展开：
+\[
+Pass(N,d,z)\iff d\le N\min(r,d-r)
+\iff N r\ge d\land N(d-r)\ge d.
+\]
+
+Near 展开：
+\[
+Near(N,d,z,k)=
+N z< N(kd)+d\ \land\ N(kd)<N z+d.
+\]
+
+- 若 \(N=0\)：\(Pass\) 为假，因为 \(d>0\) 而右侧为 \(0\)。对任意 \(k\)，\(Near\) 都是真，因为两边都是 \(0<d\)。所以 \(\forall k\le v,\neg Near\) 为假，双向等价成立。
+  - 自查 \((0,2,1,2)\)：Pass=false；对 \(k=0,1,2\)，Near 均 true；存在命中=true，全称无命中=false；false↔false=true。
+
+- 若 \(N>0\)：
+  - 若 Pass 真，则 \(N r\ge d\) 且 \(N(d-r)\ge d\)。  
+    对 \(k\le q-1\)，有 \(N z-N(kd)=N(q-k)d+N r\ge N d+N r\ge d\)，故 Near 第一支不成立。  
+    对 \(k=q\)，第一支化为 \(N r<d\)，不成立。  
+    对 \(k=q+1\)（若合法），第二支化为 \(N(d-r)<d\)，不成立。  
+    对 \(k\ge q+2\)，第二支也不成立。  
+    故对所有 \(k\le v\)，\(\neg Near\) 真。
+  - 反向：若 Pass 假，则 \(N r<d\) 或 \(N(d-r)<d\)。  
+    若 \(N r<d\)，取 \(k=q\le v\)，则 \(Near(q)\) 成立。  
+    若 \(N(d-r)<d\) 且 \(r>0\)，则 \(q<v\)，故 \(q+1\le v\)，取 \(k=q+1\)，得 \(Near(q+1)\) 成立。  
+    若 \(r=0\)，则 \(N r=0<d\)，已归入第一类；这正是 \(q=v\) 时不需要 \(q+1\) 的原因。
+
+自查 \((2,2,4,3)\)：\(r=0\)，Pass=false；Near 仅在 \(k=2\) 为 true（\(8<10\land 8<10\)），\(k=0,1,3\) 均 false；存在命中=true，全称无命中=false；false↔false=true。
+
+结论：A 成立，TEST。
+
+B：TEST（在 Lean classical 语义下）
+
+归纳证明 \(P\) 的非空有界集有最大值，且不需要把 `DecidablePred P` 加进定理参数。
+
+- \(b=0\)：由 \(hex:\exists n,P n\) 取得 \(n\)。\(hb\) 给出 \(P n\to n\le0\)，故 \(n=0\)，所以 \(P 0\)。取 \(m=0\)，最大值条件由 \(hb\) 直接给出。
+
+- 后继步：假设 \(b\) 时成立。给定
+  \[
+  hex:\exists n,P n,\qquad hb:\forall n,P n\to n\le b+1.
+  \]
+  用 classical case split 处理 \(P(b+1)\)：
+  - 若 \(P(b+1)\) 真，取 \(m=b+1\)。则 \(P m\) 真，且 \(hb\) 直接给 \(\forall n,P n\to n\le b+1\)。
+  - 若 \(\neg P(b+1)\)，则对任意 \(n\) 满足 \(P n\)，由 \(hb\) 得 \(n\le b+1\)。若 \(n=b+1\)，代换得 \(P(b+1)\)，矛盾；故 \(n\le b\)。于是得到下界版本：
+    \[
+    \forall n,P n\to n\le b.
+    \]
+    \(hex\) 仍保留非空性。应用归纳假设，得到最大值 \(m\)，且该 \(m\) 直接满足全局最大值条件。
+
+  若「下段已有见证且 \(P(b+1)\) 也成立」，第一分支直接选 \(b+1\)，不会漏掉 \(b+1\) 这个全局最大值；第二分支仅在 \(P(b+1)\) 不成立时使用，因此非空性由下段见证保留。这里只用了 classical case split，不要求 `DecidablePred P` 作为额外参数。
+
+结论：B 成立，TEST。
+
+终端公式（TF）OPEN · 关网（WEB OFF）· 不上墙、不改台账

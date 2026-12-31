@@ -1,0 +1,3 @@
+'Rise.found_win' does not depend on any axioms
+'Rise.blocked' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rise.den_bound' depends on axioms: [propext, Quot.sound]

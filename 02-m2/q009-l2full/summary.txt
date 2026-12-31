@@ -1,0 +1,1 @@
+L2FULL keys=983235 complete=True kinds={'LR2-SQ': 983235} zero_margin=0 reachable_TEST=71377 members_tried_hist={'6': 983235} T(min/median/max)=5/32/158

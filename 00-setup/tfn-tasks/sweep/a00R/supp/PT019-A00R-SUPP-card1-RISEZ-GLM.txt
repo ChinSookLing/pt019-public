@@ -1,0 +1,556 @@
+PT-019 · A00-R 补审（第二席）卡 1/2 · RISEZ（SIGN-002 §3.3 优先 1）· A03 Hesper → A09 GLM · 2026-12-27（+08）
+
+背景：A00-R《第二批局部签核 002》对 RISEZ（PT019-RISEZ-A00.zip，sha256 548d2e5c…）只把 §§1–4 两支（限 7B≤15N）及 §7.2 签入；下列 21 条 Lean 声明因只有一席非作者审读（Fable 3–7 或 A03 有限核算），保留 TEST。上次你的 RISEZ 卡审了 §1–4、§7、§8（第 5 项止于两段缺项表），没有分到 §5 种子与三倍迭代、§6、§7.1 的一般中项与 270 失手。本卡只补这一块，请当第二席非作者逐项审。
+A03 已核：SHA256SUMS 全 OK；Lean 4.16.0 core 重放 ×2 PASS（空目录重编、公理输出比对）；无 sorry / native_decide / Mathlib / 自设公理；公理至多 propext、Classical.choice、Quot.sound。
+本卡待审的 21 条：scale, seed, pos_pow, region（Orbit）；plus_four, triple（Triple）；grow, wide_win, gap_solution, prime_solution, D3（Wide）；transfer, lift, signed, word_zero（Lift）；mid_res, middle（Middle）；shift_blocked, table46, samples_miss（Limits）；prime_zero（Main）。
+
+记号：ok N w a D ⇔ D ≤ N·min(aw mod D, D−aw mod D)（取等通过）；Win = ∃ 0<a<D 全行 ok；S=N+1；B=max V。Arc 是严格否决（禁弧开区间）。
+
+===== A. 原文 §5、§6、§7.1（照录，转简体）=====
+## 5　把上界推至 $9N/4-30$
+
+以下用 $N\ge60$、$4B+120\le9N$。对某个缺项 $d$，写
+$$
+ 2d+z=S,\qquad 0<z,\quad 2d\le N.
+$$
+只要 $2d$ 也缺，下列两种情况都能迫使 $3d$ 在列。
+
+- 当 $15z\ge2N$，有 $4(N-d)=2(N-1+z)\ge B$。用 §4 的负移。
+- 当 $18z\le N$，有 $B+1<5d$。用正移 $(4N+1)/(4Nd)$。若 $|4N(dl-w)-w|<4d$，则 $dl-w$ 只能是 0 或 1。后者要求 $4N<w+4d$，但 $w+1=dl<5d$ 给 $w\le4d-1$，又 $2d\le N$，矛盾。故 $w=dl<4d$，也只剩 $3d$。
+
+一旦 $3d$ 在列，便能从差值条件排除 $d'=3d-S$，只要 $d'$ 在所需范围。由
+$$
+ 2d'+3z=S
+$$
+可知每次转换都令 $z$ 乘以 3。中间有一段 $N/18<z<2N/15$ 不能使用上述两条，必须给出确实不踏进去的选法。
+
+取 $t$ 为满足 $30t\le N$ 的最大 3 的幂，即 $t=3^j$，因此 $N<90t$。取不小于 $2N/(5t)$ 且与 $S$ 同奇偶的最小整数 $z_0$，则
+$$
+ 0<z_0\le38,\qquad 2N/5\le t z_0\le N/2.
+$$
+上界由 $tz_0<2N/5+2t$ 得到。起点 $d_0=(S-z_0)/2$ 位于 §3 缺项区间。每一步都有 $z=3^i z_0$。若仍有两步以上，$z\le N/18$。若只余一步，则 $2N/15\le z\le N/6$。因此每一个非终点都可用上面的转换，$2d$ 在缺项区间中，$d'$ 也落在可使用差值条件的范围。
+
+最后 $2N/5\le z\le N/2$，此时 $2d,3d$ 都在 §3 缺项区间。负移又强迫 $3d$ 在列，矛盾。三倍步数有限，没有跳过未证区间。见 `Rise.seed`、`Rise.region`、`Rise.triple`、`Rise.grow`、`Rise.wide_win`。两种高度合并于 `Rise.D3`。
+
+## 6　无上限速度的接回，以及序列归零
+
+**逐分母接回（transfer）。** 设 $W$ 是符合 §1 的辅助表，$V$ 为原正速度表，可有任意大速度。对每个候选分母 $D$，若能选同一整数 $c_D\ge0$，使每个 $v_i$ 都有某个 $w_j$ 满足
+$$
+ c_D v_i\equiv w_j\quad\text{或}\quad c_D v_i\equiv-w_j\pmod D,
+$$
+则在 $W$ 上得到 $A/D$ 后，取 $(Ac_D\bmod D)/D$。每一行的折距等于对应的辅助行，且原表非空保证分子不为零。不同分母可用不同 $c_D$，同一分母内不能分行选乘数。见 `Rise.transfer`、`Rise.lift`。一般的 $c_D$ 如何找仍需另外的结构。
+
+一个直接可算的充分条件是 $L=12N\operatorname{lcm}(1,2,\ldots,N)$，它被 §1 每个候选分母整除。把每行换成 $\min(v_i\bmod L,(-v_i)\bmod L)$，若所得表没有零且符合 §1，用 $c_D=1$ 即可。程序的 `--fold` 实现这一项。它可处理公因数为一、速度无统一上界的输入。这个条件并不涵盖所有大速度。
+
+**接回 ZBRIDGE。** 在原序列（Word）上，假设不存在到零的倒走路径（Back），`ZBridge.assemble` 会产生满足全部交接和末位上限、在可达行取最低高度的一张正整数速度表。若所有具有这些性质的表均满足 `Rise.Fits`，则 `Rise.word_zero` 已证出必有一路倒走到零。这是一条有前提的归零定理，没有把 `Fits` 当成每条序列的必然性质。
+
+## 7　两个真实边界
+
+### 7.1　四十六人，主候选全部失手，完整空段补回
+
+取 $N=46$，速度为以下 45 项。
+
+```text
+1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,17,24,25,26,27,28,30,31,
+32,34,35,36,37,38,39,40,41,42,46,47,66,79,83,86,87,88,89,90,91,94
+```
+
+最高速度 94，符合高度条件。速度 47 和 46 都在列，两个分支均不适用。全部 270 个主候选都被否决。定向余数候选只用速度 $S$ 就能全部挡住，因 $(Nj+1)S=N(Sj+1)+1$，对 $Nk$ 余 1。其余 225 个由 Lean 的 `decide` 验证。见 `Rise.shift_blocked`、`Rise.table46`、`Rise.samples_miss`。
+
+回到 CROSSZ 的完整空段。$3/29<2/19$ 是 46 阶相邻分数，中项为 $5/48$。两端的代表速度是 87 和 38，故完整段为
+$$
+ [3/29+1/(46\cdot87),\ 2/19-1/(46\cdot38)] .
+$$
+中项在其中。$5\cdot29=3\cdot48+1$，若有速度使 $5/48$ 失手，模 48 的速度余数只能是 $0,29,19$。实表没有这三类，故 $5/48$ 成功，最小折回余数为 2，验收余量 $46\cdot2-48=44$。见 `Rise.forty_six`。
+
+一般地，$N<Q\le2N$、$ad\equiv1\pmod Q$ 且 $0<d<Q$ 时，若速度表模 $Q$ 缺少 $0,d,Q-d$ 三类，便有解 $a/Q$。见 `Rise.middle`。程序在主候选用完后，逐个 $Q$ 按余数集合检查 $Q-N\le d\le Q/2$ 的互质配对，这会检查全部 $N$ 阶相邻分数的中项，镜射只查一侧。中项仍只是每个完整段内的一种候选，并非整段判定。
+
+===== B. 依赖的定义与已签引理（型别照录）=====
+```lean
+-- Z.lean (ZBridge)
+def ok (N w a d : Nat) : Prop :=
+  d ≤ N * min ((a*w)%d) (d-(a*w)%d)
+
+def Win (N : Nat) (v : I → Nat) : Prop :=
+  ∃ a d : Nat, 0 < a ∧ a < d ∧ ∀ i, ok N (v i) a d
+-- Window.lean (Cross)
+def Arc (N w k a D : Nat) : Prop :=
+  N*k*D < N*a*w+D ∧ N*a*w < N*k*D+D
+-- Chain.lean
+def Pos (w : ι → Nat) : Prop := ∀ i, 0 < w i
+def Edges (w : ι → Nat) : Prop := ∀ i j A B, E i j A B → A * w i < B * w j
+def Sol (w : ι → Nat) : Prop := Pos w ∧ Edges E w ∧ w f ≤ cap
+-- Cover.lean
+def Has (V : Fin m → Nat) (x : Nat) := ∃ i, V i=x
+-- Sample.lean
+inductive Sample (N : Nat) : Nat → Nat → Prop where
+  | shift (k j : Nat) : 2≤k → k≤N → j<k → k ∣ (N+1)*j+1 → Sample N (N*j+1) (N*k)
+  | unit (d : Nat) : 2≤d → d≤N → Sample N 1 d
+  | plus (r d : Nat) : (r=2 ∨ r=4) → 2≤d → d≤N → Sample N (r*N+1) (r*N*d)
+  | minus (r d : Nat) : (r=3 ∨ r=4) → 2≤d → d≤N → Sample N (r*N-1) (r*N*d)
+
+def Found (N : Nat) (V : Fin m → Nat) : Prop :=
+  ∃ a D, Sample N a D ∧ 0<a ∧ a<D ∧ ∀ i, ok N (V i) a D
+
+theorem found_win (f : Found N V) : Win N V := by
+  obtain ⟨a,D,_,h⟩ := f
+theorem blocked (bad : ¬Found N V) {a D} (q : Sample N a D) (pa : 0<a) (ad : a<D) :
+    ∃ i l, True ∧ Arc N (V i) l a D
+theorem den_bound {a D : Nat} (pn : 2≤N) (s : Sample N a D) : D≤4*N*N
+-- Small.lean / Steps.lean / Cover.lean（均已签 PROOF，只列型别）
+theorem small_mult (pn : 2≤N) (pd : 2≤d) (dn : d≤N) (ks : K=3 ∨ K=4)
+    (pv : Pos V) (size : ∀ i, V i+K*d≤K*N) (bad : ¬Found N V) :
+    ∃ b, 0<b ∧ b<K ∧ Has V (b*d) := by    ∃ b, 0<b ∧ b<K ∧ Has V (b*d)
+theorem forced (p : Prime (N+1)) (pv : Pos V)
+    (cap : ∀ i, V i+2≤3*N) (none : ∀ i, ¬(N+1)∣V i)
+    (bad : ¬Found N V) : Packed N V := byPacked N V   -- Packed: ∀ c, 1≤c → c<N → ∃ i, V i%(N+1)=c
+theorem top_missing (pn : 2≤N) (len : m<N) (pack : Packed N V) : ¬Has V N
+theorem paired (pn : 2≤N) (len : m<N) (pack : Packed N V) {x} (hi : Has V (N+1+x)) : ¬Has V x
+theorem interval_win (pn : 44≤N) (pv : Pos V) (cap : ∀ i, 7*V i≤15*N) (missing : ¬Has V N)
+    (sep : ∀ b, N/6≤b → b<N → Has V (N+1+b) → ¬Has V b) : Found N V
+theorem prime_win (pn : 44≤N) (len : m<N) (pv : Pos V) (cap : ∀ i, 7*V i≤15*N)
+    (p : Prime (N+1)) (none : ∀ i, ¬(N+1)∣V i) : Found N V
+-- Z.lean：Word / Back / assemble / sol_no_win（ZBRIDGE 已签 PROOF）
+inductive Word (N : Nat) : I → Nat → (I → Nat → Prop) → Graph I → Prop where
+  | start (i : I) : Word N i 0 (seenAt i 0) emptyG
+  | more {i k P E} (j : I) (l : Nat) :
+      Word N i k P E → i ≠ j → 0 < l → (∀ b, P j b → b < l) →
+      Word N j l (mark P j l) (ins E i j (N*l-1) (N*k+1))
+
+inductive Back (E : Graph I) (f : I) (cap : Nat) : I → Nat → Prop where
+  | root : Back E f cap f cap
+  | step {i j A B u} : E i j A B → Back E f cap j u → 0 < u →
+      Back E f cap i ((B*u-1)/A)
+theorem assemble {i : I} {k P E} (hn : 2 ≤ N) (p : Word N i k P E)
+    (live : ∀ x, ¬ Back E i (2*k) x 0) :
+    ∃ w, Sol E i (2*k) w ∧ ∀ j, (∃ b, Back E i (2*k) j b) →
+        Back E i (2*k) j (w j) ∧ ∀ b, Back E i (2*k) j b → w j ≤ b
+theorem sol_no_win {v : I → Nat} {i k P E} (p : Word N i k P E) (sol : Sol E i (2*k) v) : ¬ Win N v
+-- Triple.lean（top_band 已签 PROOF，只列型别）
+theorem top_band (pn : 44≤N) (pv : Pos V) (cap : ∀ i, 4*V i+120≤9*N)
+    (missing : ¬Has V N)
+    (sep : ∀ b, N≤2*b+40 → b<N → Has V (N+1+b) → ¬Has V b) (bad : ¬Found N V) (x : Nat)
+    (lo : N≤2*x+40) (hi : x≤N) : ¬Has V x := by
+  suffices h : ∀ t : Nat, ∀ b, N-b=t → N≤2*b+40 → b≤N → ¬Has V b from h _ x rfl lo hi ¬Has V x
+```
+
+===== C. 待审 Lean 源码（照录，略去 #print axioms 行）=====
+```lean
+-- ===== Orbit.lean（全文）=====
+import Main
+namespace Rise
+variable {N t z : Nat}
+
+inductive Pow3 : Nat → Prop where
+  | one : Pow3 1
+  | step {u} : Pow3 u → Pow3 (3*u)
+
+theorem scale (pn : 30≤N) : ∃ t, Pow3 t ∧ 30*t≤N ∧ N<90*t := by
+  suffices ∀ j u, N-30*u=j → Pow3 u → 0<u → 30*u≤N →
+      ∃ t, Pow3 t ∧ 30*t≤N ∧ N<90*t from this _ 1 rfl .one (by decide) (by omega)
+  intro j
+  induction j using Nat.strongRecOn with
+  | ind j ih =>
+    intro u eq h pu a
+    by_cases b : N<90*u
+    · exact ⟨u,h,a,b⟩
+    · exact ih (N-30*(3*u)) (by omega) (3*u) rfl (.step h) (by omega) (by omega)
+
+theorem seed (pn : 30≤N) :
+    ∃ t z, Pow3 t ∧ 0<z ∧ z≤38 ∧ z%2=(N+1)%2 ∧ 2*N≤5*(t*z) ∧ 2*(t*z)≤N := by
+  obtain ⟨u,p,lo,hi⟩ := scale pn
+  have pos : 0<5*u := by omega
+  let y := 2*N/(5*u)
+  have a : 5*u*y≤2*N := Nat.mul_div_le _ _
+  have b : 2*N<5*u*(y+1) := by
+    rw [Nat.mul_comm (5*u), ← Nat.div_lt_iff_lt_mul pos]
+    unfold y; omega
+  have yu : y<36 := by
+    by_cases v : 36≤y
+    · have := Nat.mul_le_mul_left (5*u) v
+      rw [Nat.mul_comm _ 36] at this; omega
+    · omega
+  let v := if (y+1)%2=(N+1)%2 then y+1 else y+2
+  have sides : y+1≤v ∧ v≤y+2 ∧ v%2=(N+1)%2 := by
+    unfold v; split <;> omega
+  have x := Nat.mul_le_mul_left (5*u) sides.1
+  have r := Nat.mul_le_mul_left (5*u) sides.2.1
+  rw [Nat.mul_add,Nat.mul_two] at r
+  rw [Nat.mul_assoc 5 u v] at x r
+  have ly := Nat.zero_le y
+  exact ⟨u,v,p,by omega,by omega,sides.2.2,by omega,by omega⟩
+
+theorem pos_pow (p : Pow3 t) : 0<t ∧ (t=1 ∨ 3≤t) := by
+  induction p with
+  | one => omega
+  | step _ ih => omega
+
+theorem region (p : Pow3 t) (a : 2*N≤5*(3*t*z)) (b : 2*(3*t*z)≤N) :
+    6*z≤N ∧ (18*z≤N ∨ 2*N≤15*z) := by
+  obtain ⟨_,h|h⟩ := pos_pow p
+  · rw [h] at a b; omega
+  · have v := Nat.mul_le_mul_right z (show 9≤3*t by omega)
+    omega
+end Rise
+
+-- ===== Triple.lean L34–end（plus_four, triple）=====
+theorem plus_four {w l d : Nat} (_pn : 44≤N) (dn : 2*d≤N) (pw : 0<w)
+    (small : 4*w≤9*N) (lim : w+1<5*d)
+    (hit : Arc N w l (4*N+1) (4*N*d)) :
+    w=d ∨ w=2*d ∨ w=3*d := by
+  have a : N*l*(4*N*d)=N*((4*N)*(d*l)) := by
+    simp only [Nat.mul_assoc,Nat.mul_comm,Nat.mul_left_comm]
+  have b : N*(4*N+1)*w=N*(4*N*w+w) := by
+    rw [Nat.mul_assoc,Nat.add_mul,Nat.one_mul]
+  have c : 4*N*d=N*(4*d) := by
+    simp only [Nat.mul_assoc,Nat.mul_comm,Nat.mul_left_comm]
+  unfold Arc at hit
+  rw [a,b,c,← Nat.mul_add,← Nat.mul_add] at hit
+  have f := Nat.lt_of_mul_lt_mul_left hit.1
+  have g := Nat.lt_of_mul_lt_mul_left hit.2
+  have le : w≤d*l := by
+    by_cases h : d*l<w
+    · have s := Nat.mul_le_mul_left (4*N) (show d*l+1≤w by omega)
+      rw [Nat.mul_add,Nat.mul_one] at s; omega
+    · omega
+  have low : d*l<5*d := by
+    by_cases h : w+2≤d*l
+    · have s := Nat.mul_le_mul_left (4*N) h
+      rw [Nat.mul_add,Nat.mul_two] at s; omega
+    · omega
+  have v : l<5 := Nat.lt_of_mul_lt_mul_left
+    (by rw [Nat.mul_comm d 5]; exact low : d*l<d*5)
+  have c4 : d*l≤4*d := by
+    rw [Nat.mul_comm 4 d]
+    exact Nat.mul_le_mul_left d (by omega)
+  have eq : w=d*l := by
+    by_cases h : w<d*l
+    · have s := Nat.mul_le_mul_left (4*N) (show w+1≤d*l by omega)
+      rw [Nat.mul_add,Nat.mul_one] at s; omega
+    · omega
+  rw [← eq] at g
+  have l4 : l<4 := Nat.lt_of_mul_lt_mul_left
+    (by rw [← eq,Nat.mul_comm d 4]; omega : d*l<d*4)
+  have z : l=0 ∨ l=1 ∨ l=2 ∨ l=3 := by omega
+  rcases z with rfl|rfl|rfl|rfl <;> rw [Nat.mul_comm d] at eq <;> omega
+
+theorem triple {d : Nat} (pn : 44≤N) (pv : Pos V) (cap : ∀ i, 4*V i+120≤9*N)
+    (pd : 2≤d) (dn : 2*d≤N) (band : 18*(N+1-2*d)≤N ∨ 2*N≤15*(N+1-2*d))
+    (bad : ¬Found N V) (a : ¬Has V d) (b : ¬Has V (2*d)) : Has V (3*d) := by
+  rcases band with hi|lo
+  · have u := Nat.mul_le_mul_left (4*N) pd
+    rw [Nat.mul_two] at u
+    obtain ⟨i,l,_,hit⟩ := blocked bad (.plus 4 d (Or.inr rfl) pd (by omega)) (by omega) (by omega)
+    have c := cap i
+    rcases plus_four pn dn (pv i) (by omega) (by omega) hit with h|h|h
+    · exact False.elim (a ⟨i,h⟩)
+    · exact False.elim (b ⟨i,h⟩)
+    · exact ⟨i,h⟩
+  · obtain ⟨r,pr,qr,z⟩ := small_mult (by omega : 2≤N) pd (by omega)
+      (Or.inr rfl : 4=3 ∨ 4=4) pv (fun i => by have := cap i; omega) bad
+    have w : r=1 ∨ r=2 ∨ r=3 := by omega
+    rcases w with rfl|rfl|rfl
+    · rw [Nat.one_mul] at z; exact False.elim (a z)
+    · exact False.elim (b z)
+    · exact z
+end Rise
+
+-- ===== Wide.lean（全文）=====
+import Triple
+namespace Rise
+open Chain Cross ZBridge
+variable {N m : Nat} {V : Fin m → Nat}
+
+theorem grow (pn : 44≤N) (pv : Pos V) (cap : ∀ i, 4*V i+120≤9*N)
+    (sep : ∀ b, N/6≤b → b<N → Has V (N+1+b) → ¬Has V b)
+    (clear : ∀ b, N≤2*b+40 → b≤N → ¬Has V b)
+    (bad : ¬Found N V) {t : Nat} (pt : Pow3 t)
+    (z d : Nat) (rel : 2*d+z=N+1) (pz : 0<z)
+    (lo : 2*N≤5*(t*z)) (hi : 2*(t*z)≤N) (a : ¬Has V d) : False := by
+  induction pt generalizing z d with
+  | one =>
+    rw [Nat.one_mul] at lo hi
+    have b := clear (2*d) (by omega) (by omega)
+    have c := clear (3*d) (by omega) (by omega)
+    exact c (triple pn pv cap (by omega) (by omega) (Or.inr (by omega)) bad a b)
+  | @step u pu ih =>
+    obtain ⟨size,rg⟩ := region pu lo hi
+    have b := clear (2*d) (by omega) (by omega)
+    have c := triple pn pv cap (by omega) (by omega) (by omega) bad a b
+    let y := 3*d-(N+1)
+    have e : N+1+y=3*d := by unfold y; omega
+    have miss : ¬Has V y := sep y (by omega) (by omega) (by rw [e]; exact c)
+    have eq : u*(3*z)=3*u*z := by rw [Nat.mul_comm 3 u,Nat.mul_assoc]
+    exact ih (3*z) y (by omega) (by omega) (by rw [eq]; exact lo) (by rw [eq]; exact hi) miss
+
+theorem wide_win (pn : 60≤N) (pv : Pos V) (cap : ∀ i, 4*V i+120≤9*N)
+    (missing : ¬Has V N)
+    (sep : ∀ b, N/6≤b → b<N → Has V (N+1+b) → ¬Has V b) : Found N V := by
+  apply Classical.byContradiction
+  intro bad
+  have clear := top_band (by omega : 44≤N) pv cap missing
+    (fun b lb bn => sep b (by omega) bn) bad
+  obtain ⟨t,z,pt,pz,zl,par,lo,hi⟩ := seed (by omega : 30≤N)
+  let d := (N+1-z)/2
+  have rel : 2*d+z=N+1 := by unfold d; omega
+  exact grow (by omega : 44≤N) pv cap sep clear bad pt z d rel pz lo hi (clear d (by omega) (by omega))
+
+def Limit (N : Nat) (V : Fin m → Nat) :=
+  (∀ i, 7*V i≤15*N) ∨ (∀ i, 4*V i+120≤9*N)
+
+theorem gap_solution (pn : 44≤N) (pv : Pos V) (cap : Limit N V)
+    (missing : ¬Has V N)
+    (sep : ∀ b, N/6≤b → b<N → Has V (N+1+b) → ¬Has V b) : Found N V := by
+  rcases cap with h|h
+  · exact interval_win pn pv h missing sep
+  · by_cases ok : 60≤N
+    · exact wide_win ok pv h missing sep
+    · exact interval_win pn pv (fun i => by have := h i; omega) missing sep
+
+theorem prime_solution (pn : 44≤N) (len : m<N) (pv : Pos V)
+    (cap : Limit N V) (p : Prime (N+1)) (none : ∀ i, ¬(N+1)∣V i) :
+    Found N V := by
+  apply Classical.byContradiction
+  intro bad
+  have pack := forced p pv (by
+    intro i
+    rcases cap with h|h <;> have := h i <;> omega) none bad
+  exact bad (gap_solution pn pv cap (top_missing (by omega) len pack)
+    (fun _ _ _ => paired (by omega) len pack))
+
+theorem D3 (pn : 44≤N) (pv : Pos V) (cap : Limit N V)
+    (cases : (m<N ∧ Prime (N+1) ∧ ∀ i, ¬(N+1)∣V i) ∨
+      (¬Has V N ∧ ∀ b, N/6≤b → b<N → Has V (N+1+b) → ¬Has V b)) :
+    ∃ a D, Sample N a D ∧ 0<a ∧ a<D ∧ D≤4*N*N ∧ ∀ i, ok N (V i) a D := by
+  have h : Found N V := by
+    rcases cases with ⟨l,p,none⟩ | ⟨miss,sep⟩
+    · exact prime_solution pn l pv cap p none
+    · exact gap_solution pn pv cap miss sep
+  obtain ⟨a,D,s,pa,ad,b⟩ := h
+  exact ⟨a,D,s,pa,ad,den_bound (by omega) s,b⟩
+end Rise
+
+-- ===== Lift.lean（全文）=====
+import Wide
+namespace Rise
+open Chain Cross ZBridge
+variable {N m r a D w u c : Nat} {V : Fin m → Nat} {W : Fin r → Nat}
+
+def Fits (N : Nat) (V : Fin m → Nat) : Prop :=
+  Pos V ∧ Limit N V ∧
+  ((m<N ∧ Prime (N+1) ∧ ∀ i, ¬(N+1)∣V i) ∨
+  (¬Has V N ∧ ∀ b, N/6≤b → b<N → Has V (N+1+b) → ¬Has V b))
+
+theorem transfer (ha : a<D) (good : ok N u a D)
+    (cong : (c*w)%D=u%D ∨ (c*w+u)%D=0) :
+    ok N w ((a*c)%D) D := by
+  have eq : (a*c%D*w)%D=(a*(c*w))%D := by
+    rw [← Nat.mul_assoc a c w,Nat.mod_mul_mod]
+  have byres : ∀ y, ok N u y D → (a*(c*w))%D=(y*u)%D → ok N w ((a*c)%D) D := by
+    intro y h e
+    unfold ok at h ⊢
+    rw [eq,e]
+    exact h
+  rcases cong with same|op
+  · apply byres a good
+    rw [Nat.mul_mod a (c*w),Nat.mul_mod a u,same]
+  · apply byres (D-a) (mirror (by omega) (by omega) good)
+    have de : a*(c*w)+(a*u)=a*(c*w+u) := by rw [Nat.mul_add]
+    have g : (a*(c*w)+a*u)%D=0 := by
+      rw [de,Nat.mul_mod,op,Nat.mul_zero,Nat.zero_mod]
+    have z : ((D-a)*u+a*u)%D=0 := by
+      rw [← Nat.add_mul,Nat.sub_add_cancel (by omega : a≤D),Nat.mul_mod_right]
+    have mm : (a*(c*w)+a*u+(D-a)*u)%D=((D-a)*u+a*u+a*(c*w))%D := by
+      congr 1; omega
+    rw [Nat.add_mod (a*(c*w)+a*u),g,Nat.zero_add,Nat.mod_mod,
+        Nat.add_mod ((D-a)*u+a*u),z,Nat.zero_add,Nat.mod_mod] at mm
+    exact mm.symm
+
+theorem lift (pn : 44≤N) (nm : 0<m) (base : Fits N W)
+    (matchD : ∀ a D, Sample N a D → ∃ c, ∀ i, ∃ j,
+      (c*V i)%D=W j%D ∨ (c*V i+W j)%D=0) :
+    ∃ b D, 0<b ∧ b<D ∧ D≤4*N*N ∧ ∀ i, ok N (V i) b D := by
+  obtain ⟨a,D,s,pa,ad,lim,g⟩ := D3 pn base.1 base.2.1 base.2.2
+  obtain ⟨c,all⟩ := matchD a D s
+  have okall (i) : ok N (V i) (a*c%D) D := by
+    obtain ⟨j,h⟩ := all i
+    exact transfer ad (g j) h
+  have nz : a*c%D ≠ 0 := by
+    intro z
+    have h := okall ⟨0,nm⟩
+    simp [ok,z] at h
+    omega
+  exact ⟨a*c%D,D,by omega,Nat.mod_lt _ (by omega),lim,okall⟩
+
+theorem signed (v : Fin m → Int) (pn : 44≤N)
+    (fits : Fits N (fun i => (v i).natAbs)) :
+    Win N (fun i => (v i).natAbs) := by
+  obtain ⟨a,D,_,p,l,_,good⟩ := D3 pn fits.1 fits.2.1 fits.2.2
+  exact ⟨a,D,p,l,good⟩
+
+theorem word_zero {i : Fin m} {k P G} (pn : 44≤N) (word : Word N i k P G)
+    (cut : ∀ v, Sol G i (2*k) v →
+      (∀ j, (∃ b, Back G i (2*k) j b) →
+        Back G i (2*k) j (v j) ∧ ∀ b, Back G i (2*k) j b → v j ≤ b) →
+      Fits N v) :
+    ∃ x, Back G i (2*k) x 0 := by
+  apply Classical.byContradiction
+  intro no
+  obtain ⟨v,sol,reach⟩ := assemble (by omega) word (fun x h => no ⟨x,h⟩)
+  have fit := cut v sol reach
+  obtain ⟨a,D,_,p,l,_,good⟩ := D3 pn fit.1 fit.2.1 fit.2.2
+  exact sol_no_win word sol ⟨a,D,p,l,good⟩
+end Rise
+
+-- ===== Middle.lean（全文）=====
+import Lift
+namespace Rise
+open Chain Cross ZBridge
+variable {a d S b N w m : Nat} {V : Fin m → Nat}
+
+theorem mid_res (ps : 0<S) (ds : d<S) (pd : 0<d)
+    (inv : a*d=S*b+1) (sn : S≤2*N) (bad : ¬ok N w a S) :
+    w%S=0 ∨ w%S=d ∨ w%S=S-d := by
+  let r := a*w%S
+  have rs : r<S := Nat.mod_lt _ ps
+  have z : w%S=r*d%S := by
+    unfold r
+    rw [Nat.mod_mul_mod,Nat.mul_right_comm a w d,inv,Nat.add_mul,Nat.one_mul,
+      Nat.mul_assoc,Nat.mul_add_mod_self_left]
+  have low : min r (S-r)<2 := by
+    by_cases h : 2≤min r (S-r)
+    · have g := Nat.mul_le_mul_left N h
+      rw [Nat.mul_two] at g
+      exact False.elim (bad (show S≤N*min r (S-r) by omega))
+    · omega
+  have cases : r=0 ∨ r=1 ∨ r=S-1 := by omega
+  rw [z]
+  rcases cases with h|h|h
+  · left; simp [h]
+  · right; left; rw [h,Nat.one_mul,Nat.mod_eq_of_lt ds]
+  · right; right
+    have eq : (S-1)*d=(S-d)+S*(d-1) := by
+      have := Nat.mul_le_mul_left S (show 1≤d by omega)
+      rw [Nat.mul_one] at this
+      rw [Nat.mul_sub_right_distrib,Nat.one_mul,Nat.mul_sub_left_distrib,Nat.mul_one]
+      omega
+    rw [h,eq,Nat.add_mul_mod_self_left,Nat.mod_eq_of_lt (by omega)]
+
+theorem middle (pa : 0<a) (as' : a<S) (ds : d<S) (pd : 0<d) (inv : a*d=S*b+1)
+    (sn : S≤2*N) (free : ∀ i, V i%S≠0 ∧ V i%S≠d ∧ V i%S≠S-d) :
+    Win N V := by
+  refine ⟨a,S,pa,as',?_⟩
+  intro i
+  apply Classical.byContradiction
+  intro bad
+  obtain ⟨l,x,y⟩ := free i
+  rcases mid_res (by omega) ds pd inv sn bad with g|g|g
+  · exact l g
+  · exact x g
+  · exact y g
+
+def ex46 (i : Fin 45) : Nat :=
+  [1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,17,24,25,26,27,28,30,31,32,34,35,36,37,38,39,40,41,42,46,47,66,79,83,86,87,88,89,90,91,94][i.val]'(by simp)
+
+theorem forty_six : Win 46 ex46 := by
+  apply middle (S:=48) (a:=5) (d:=29) (b:=3) (by decide) (by decide)
+    (by decide) (by decide) (by decide) (by decide)
+  decide
+end Rise
+
+-- ===== Limits.lean（全文）=====
+import Middle
+namespace Rise
+open Cross ZBridge
+variable {N k j : Nat}
+
+theorem shift_blocked (pn : 2≤N) (pk : 2≤k) (dv : k∣(N+1)*j+1) :
+    ¬ok N (N+1) (N*j+1) (N*k) := by
+  obtain ⟨r,h⟩ := dv
+  have m : (N*j+1)*(N+1)=1+N*k*r := by
+    have z := congrArg (fun u => N*u) h
+    dsimp at z
+    rw [Nat.mul_add,Nat.mul_one,Nat.mul_left_comm,← Nat.mul_assoc N k r] at z
+    rw [Nat.add_mul,Nat.one_mul,Nat.mul_comm (N*j)]
+    omega
+  have g := Nat.mul_le_mul_left N pk
+  rw [Nat.mul_two] at g
+  unfold ok
+  rw [m,Nat.add_mul_mod_self_left,Nat.mod_eq_of_lt (by omega)]
+  rw [Nat.min_eq_left (by omega),Nat.mul_one]
+  omega
+
+def fails46 (a D : Nat) : Prop :=
+  ¬∀ i, D≤46*min ((a*ex46 i)%D) (D-(a*ex46 i)%D)
+instance (a D : Nat) : Decidable (fails46 a D) := by unfold fails46; infer_instance
+
+set_option maxRecDepth 8000
+set_option maxHeartbeats 4000000
+theorem table46 : ∀ r : Fin 45, let d := r.val+2
+    fails46 1 d ∧ fails46 (2*46+1) (2*46*d) ∧ fails46 (4*46+1) (4*46*d) ∧
+    fails46 (3*46-1) (3*46*d) ∧ fails46 (4*46-1) (4*46*d) := by
+  decide
+
+theorem samples_miss : ¬Found 46 ex46 := by
+  have no (a D) (z : fails46 a D) (h : ∀ i, ok 46 (ex46 i) a D) : False := by
+    apply z
+    intro i
+    exact h i
+  have g (d : Nat) (pd : 2≤d) (hd : d≤46) :
+      fails46 1 d ∧ fails46 (2*46+1) (2*46*d) ∧ fails46 (4*46+1) (4*46*d) ∧
+      fails46 (3*46-1) (3*46*d) ∧ fails46 (4*46-1) (4*46*d) := by
+    have t := table46 ⟨d-2,by omega⟩
+    dsimp only at t
+    rw [Nat.sub_add_cancel pd] at t
+    exact t
+  rintro ⟨a,D,s,_,_,okall⟩
+  cases s with
+  | shift k j pk _ _ dv =>
+    have e : ex46 ⟨34,by decide⟩=46+1 := by decide
+    have v := okall ⟨34,by decide⟩
+    rw [e] at v
+    exact shift_blocked (by decide) pk dv v
+  | unit d pd hd => exact no _ _ (g _ pd hd).1 okall
+  | plus r d hr pd hd =>
+    rcases hr with rfl|rfl
+    · exact no _ _ (g d pd hd).2.1 okall
+    · exact no _ _ (g d pd hd).2.2.1 okall
+  | minus r d hr pd hd =>
+    rcases hr with rfl|rfl
+    · exact no _ _ (g d pd hd).2.2.2.1 okall
+    · exact no _ _ (g d pd hd).2.2.2.2 okall
+end Rise
+
+-- ===== Main.lean L57–end（prime_zero）=====
+theorem prime_zero {i : Fin m} {k P G} (pn : 44≤N) (len : m<N)
+    (p : Prime (N+1)) (word : Word N i k P G)
+    (cut : ∀ v, Sol G i (2*k) v →
+      (∀ j, (∃ b, Back G i (2*k) j b) →
+        Back G i (2*k) j (v j) ∧ ∀ b, Back G i (2*k) j b → v j ≤ b) →
+      (∀ b, 7*v b≤15*N) ∧ (∀ b, ¬(N+1)∣v b)) :
+    ∃ x, Back G i (2*k) x 0 := by
+  apply Classical.byContradiction
+  intro no
+  obtain ⟨v,sol,reach⟩ := assemble (by omega) word (fun x h => no ⟨x,h⟩)
+  obtain ⟨cap,none⟩ := cut v sol reach
+  exact sol_no_win word sol (found_win (prime_win pn len sol.1 cap p none))
+end Rise
+```
+
+===== D. 请逐项给 TEST / GAP / COUNTEREXAMPLE，并写理由 =====
+1. 重编由非作者席负责，本项不评。
+2. §5 种子（scale, seed, pos_pow, region）：t=3^j 满足 30t≤N<90t；z₀≤38、z₀≡S (mod 2)、2N≤5tz₀、2tz₀≤N；region 的结论 6z≤N ∧ (18z≤N ∨ 2N≤15z) 是否正好让每个非终点避开 N/18<z<2N/15。请手核 y<36 与 v∈{y+1,y+2} 两步。
+3. §5 两条转换（plus_four, triple）：正移 (4N+1)/(4Nd) 只余 w∈{d,2d,3d}（用 4w≤9N、w+1<5d、2d≤N）；负移支借 small_mult(K=4) 的前提 V i+4d≤4N 是否由 2N≤15(N+1−2d) 与 4V i+120≤9N 推出。注意 triple 的 band 写成 18(N+1−2d)≤N ∨ 2N≤15(N+1−2d)。
+4. §5 三倍迭代与终点（grow）：对 Pow3 归纳；终点 t=1 时 2d、3d 落在 top_band 缺项区间（N≤2b+40, b≤N）；非终点 y=3d−S 满足 N/6≤y<N、2y+3z=S，且 u·(3z)=3u·z 的改写使假设对齐。请核"每步 z 乘 3、不跳过中间区"。
+5. 合并（wide_win, gap_solution, prime_solution, D3）：Limit 两支；44≤N<60 时由 4B+120≤9N 回落到 7B≤15N 是否成立；prime_solution 调 forced 所需 V i+2≤3N 是否两种高度都成立；D3 的分母界与 Sample 成员。A00-R 只签了 7B≤15N 支，本项是较宽完整定理的第二票。
+6. §6 逐分母接回（transfer, lift）：transfer 的两种同余（c·w≡u 或 c·w≡−u mod D）及镜射；lift 每个 Sample 分母一个共用乘数 c，逐行可配不同 W j；非空表（0<m）保证分子 a·c mod D≠0 的论证；正文"L=12N·lcm(1..N) 被每个候选分母整除"是否对四类分母都成立（定向余数分母 Nk、k≤N）。
+7. signed：结论写在 natAbs 表上，Fits 的前提也是对 natAbs 表；是否与正文"每行单独取正不改变折距"一致，有无漏掉零速度行。
+8. word_zero 与 prime_zero：cut 前提是"对 assemble 能给出的每张表（Sol 且可达行取最低高度）都有 Fits（或 7v≤15N 与无 S 倍数）"。请核证明是否只用 assemble、D3/prime_win、sol_no_win 三步，没有暗用 Z 本身。
+9. §7.1 一般中项（mid_res, middle）：S≤2N、a·d=S·b+1、0<d<S 下，若 a/S 在速度 w 失手则 w mod S∈{0,d,S−d}；"min(r,S−r)<2 ⇒ r∈{0,1,S−1}" 用到 S≤2N；r=S−1 时 (S−1)d ≡ S−d 的改写。正文的 5/48、禁类 0,19,29、最小余量 44 请顺手手核（注意 Lean 用 d=29，正文写禁类 29、19）。
+10. §7.1 四十六人 270 主候选全失手（shift_blocked, table46, samples_miss）：定向余数类被速度 47（ex46 第 34 项）全挡的代数 (Nj+1)(N+1)=1+Nk·r；其余 5×45=225 个由 decide；请抽查至少 5 个（例：1/2、(93)/(92·3)、(137)/(138·46)、(183)/(184·10)、1/46）给出否决行，并核 270=45+225 的计数。
+11. 这一步是否只是原题换名？对 lift 的 matchD、word_zero / prime_zero 的 cut、D3 的 cases 三个前提，逐个判断：它是可在输入上检验的有限条件，还是把"每张表都有解 / 每字归零"换个名字塞进前提。若是后者，请写出一句可驳命题。
+12. （可选）IDEA：§5 种子或 §7.1 中项的推广，记 IDEA，不计分。
+
+纸面最高 TEST / GAP；PROOF 只由 A00 裁定。回件名：RV-A00R-SUPP-RISEZ-GLM.md。
+
+终端公式（TF）OPEN · 关网（WEB OFF）· 不上墙、不改台账

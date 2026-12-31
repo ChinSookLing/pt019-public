@@ -1,0 +1,64 @@
+SEATS v1 4/4, v2 6/6, original card and two main reviews unchanged PASS
+869 shift labels, 588 safe labels at zero, 50 exact bands, 50 witnesses, 350 D3 margins, 45/3/2 PASS
+Rows 19/3/11 disjoint, 19/28 t=41/88 with equality at 11, reversed weights fail PASS
+Row 28 four labels, switch 5/36, B integer maximum 2/17. Row 13 [3/2,31/16) PASS
+AP endpoints q=7, m=3,4,5,6,11 PASS
+./FINAL.md: OK
+./PT019_R65_time.py: OK
+./adjudicate.py: OK
+./check_final.py: OK
+./expected/a.out: OK
+./expected/a.rows: OK
+./expected/b.out: OK
+./expected/checks.out: OK
+./expected/combined.log: OK
+./expected/main-direct.log: OK
+./expected/scan161.out: OK
+./expected/scan80.out: OK
+./expected/seat-audit.out: OK
+./expected/seat-files.sha256: OK
+./expected/seat-v2-files.sha256: OK
+./grid8_a.cpp: OK
+./grid8_b.cpp: OK
+./inputs/PT019-R65-SEATS-v2.zip: OK
+./inputs/PT019-R65-SEATS.zip: OK
+./inputs/PT019-R65H-A00-ADD.zip: OK
+./replay-base.sh: OK
+./replay-final.sh: OK
+./scan161.cpp: OK
+./scan80.cpp: OK
+PT019-R65-card.txt: OK
+SUMMARY.md: OK
+kimi-Q4-6.md: OK
+qwen-Q1-3.md: OK
+A00 37/37, A03 19/19, R65H 14/14, seat files 4/4 PASS
+grid8_a.cpp:27:14: warning: unused parameter 'argc' [-Wunused-parameter]
+   27 | int main(int argc,char**argv){
+      |              ^
+1 warning generated.
+grid8_b.cpp:85:9: warning: variable 'num' set but not used [-Wunused-but-set-variable]
+   85 |     int num=0;
+      |         ^
+grid8_b.cpp:81:14: warning: unused parameter 'argc' [-Wunused-parameter]
+   81 | int main(int argc,char**argv){
+      |              ^
+2 warnings generated.
+P -> 8p two methods, scan to 80 PASS
+R65 FULL PASS
+R65H ADD --both PASS
+seed bounds 56126747867 239868713978954299 232218265089212416 PASS
+grid8 p, 2p, 4p, 8p 4452 539 317 0 direct lifts 1167065088 PASS
+scan80 # endpoints 3240 prefixes 277962685 tuples 3176716400 primitive 3157404993 hard_total 119 primitive_hard 37 PASS
+scan161 # endpoints 13041 range 81..161 tuples 484268129280 hard_total 146 primitive_hard 13 PASS
+combined tuples 487444845680 primitive 484111040610 primitive hard 50 PASS
+standalone selector: 165 templates, 50 inputs, small subsets and signs/gcd/repetitions PASS
+V 1 2 3 4 5 6 7 t 1/8 D3 0 8 16 24 16 8 0 route grid-8-131
+V 1 5 6 11 16 17 112 t 71/524 D3 44 828 260 1532 180 748 212 route grid-8-131
+V 1 4 5 6 7 11 16 t 319/1048 D3 1504 776 2960 408 48 1872 40 route grid-8-131
+V 1 8386 8387 8388 8389 16775 16786 t 1/8 D3 0 8 16 24 16 0 8 route grid-8-131
+V -5 10 10 -5 -15 t 1/20 D3 10 40 40 10 10 route grid-4-131
+all 86 seed routes, six fallback sizes, nontrivial near returns PASS
+A00 final cross-check PASS
+R65 A00 FINAL FULL PASS
+R65 A00 FINAL v2 FULL PASS
+rc=0

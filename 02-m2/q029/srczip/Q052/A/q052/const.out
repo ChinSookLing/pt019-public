@@ -1,0 +1,1 @@
+CONST (TEST, grid 41^3 over |mu| <= 1/2): min sigma_min(diag(1,2^-1/2,1/2) U) = 0.3397; max ||U^-1||_2 = 1.6975 (proof bound sqrt(65)/4 = 2.0156); max ||U^-1||_F = 2.0156; 1/(2 max||U^-1||_2) = 0.2945; 2/sqrt(65) = 0.2481

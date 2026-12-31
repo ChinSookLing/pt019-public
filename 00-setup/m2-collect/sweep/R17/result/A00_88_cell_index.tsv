@@ -1,0 +1,89 @@
+cell	frozen_row	frozen_label	original_status	first_round	initial_code	final_recommendation	decision_source	later_reference
+S001	M2 N=6 不靠掃描	K11 λ≤2 全量 · 缺鍵集驗證	TEST·待升	R01	K	K	result/sweep_decisions.tsv	R01 NOTES: target set difference never executed
+S002	M2 N=6 不靠掃描	chain6_v10 基線 · Q182 TEST	TEST·終點	R01	T	T	result/sweep_decisions.tsv	
+S003	M2 N=7 不靠掃描	cl7chain_v4 · Q132 TEST	TEST·終點	R02	T	T	result/sweep_decisions.tsv	
+S004	M2 今日簽核 12-09	LR2-SQ 9 見證 · Q147 TEST	TEST·待升	R03	T	T	result/sweep_decisions.tsv	R03: original nine per-case files absent
+S005	M2 今日簽核 12-09	int_kernel 綁定 · Q148 TEST	TEST·待升	R03	T	T	result/sweep_decisions.tsv	R03 NOTES: Q141 count errata confirmed
+S006	M2 今日簽核 12-09	GPT-C 位成本表 · v1 TEST	TEST·待升	R03	T	T	result/sweep_decisions.tsv	
+S007	M2 G3 工程・總量	poly45 遞迴 · Q090 反例	COUNTEREXAMPLE	R04	X	X	result/sweep_decisions.tsv	R05/result/r04_addendum.tsv; R06/result/r05_addendum.tsv; R06: old poly45 source not archived
+S008	M2 G3 工程・總量	poly45 v2 壓測 · Q100 TEST	TEST·終點	R04	T	T	result/sweep_decisions.tsv	R05/result/r04_addendum.tsv; R06/result/r05_addendum.tsv; R06: Q100 per-case files not archived
+S009	M2 G3 工程・總量	路徑表 v1.3 · 26 行阻塞	TEST·終點	R04	T	T	result/sweep_decisions.tsv	
+S010	M2 G3 工程・總量	A49 位成本 · Q171 TEST 基線	TEST·待升	R04	T	T	result/sweep_decisions.tsv	
+S011	M2 G3 工程・總量	P7 互斥包絡 · Q183 採用	OPEN·在做	R04	K	T	result/sweep_decisions.tsv	R05/result/r04_addendum.tsv
+S012	M2 G3 工程・總量	long plane-low · 自然覆蓋 GAP	OPEN/GAP	R04	K	K	result/sweep_decisions.tsv	
+S013	M2 G3 工程・總量	全鏈無掃描總簽	OPEN/GAP	R04	K	K	result/sweep_decisions.tsv	
+S014	M2 今日 12-10	umn_v2 採用 P5 · Q182 TEST	TEST·終點	R05	T	T	result/sweep_decisions.tsv	R06/result/r05_addendum.tsv
+S015	M2 今日 12-10	v9 替換回放 · 逐位元一致	TEST·終點	R05	T	T	result/sweep_decisions.tsv	R06/result/r05_addendum.tsv
+S016	M2 今日 12-10	chain6_v10 · CL6 TEST 基線	TEST·終點	R05	T	T	result/sweep_decisions.tsv	
+S017	M2 今日 12-10	Q173 GPT-C 終版 · T3 齊件 Q183	TEST·終點	R05	T	T	result/sweep_decisions.tsv	
+S018	M2 今日 12-10	κ≥2 下界 · Q179 TEST	TEST·待升	R05	T	P	result/sweep_decisions.tsv	R06/result/r05_addendum.tsv
+S019	M2 今日 12-10	SRM κ≤3 · Q179 卡情形 C	OPEN/GAP	R05	K	K	result/sweep_decisions.tsv	R06/result/r05_addendum.tsv
+S020	M2 今日 12-10	S 族可達性 · OPEN	OPEN/GAP	R05	K	K	result/sweep_decisions.tsv	R06/result/r05_addendum.tsv
+S021	M2 今日 12-10	GPT-C C_R7 Q177 · 4/4 Q183 收件	TEST·終點	R05	T	T	result/sweep_decisions.tsv	
+S022	M2 今日 12-10	DeepSeek 復算 · Q180 0 差 TEST	TEST·終點	R05	T	T	result/sweep_decisions.tsv	R06/result/r05_addendum.tsv
+S023	M2 Q182 簽核 12-10	C_F5 雙方複算 · TEST 條件 待裁	TEST·待升	R06	T	T	result/sweep_decisions.tsv	R07/result/r06_addendum.tsv; R07/R08: Q222 source and cross-file manifests complete
+S024	M2 Q182 簽核 12-10	Φ_split · IDEA	IDEA	R06	K	K	result/sweep_decisions.tsv	
+S025	M2 Q182 簽核 12-10	GAP① 關閉 · v10 預設路徑	TEST·終點	R06	T	T	result/sweep_decisions.tsv	
+S026	M2 Q182 簽核 12-10	GAP② 已計價 · Q183 TEST 待裁	TEST·待升	R06	T	T	result/sweep_decisions.tsv	
+S027	M2 Q182 簽核 12-10	T6 v10+umn_v2 · 實載 TEST	TEST·終點	R06	T	T	result/sweep_decisions.tsv	
+S028	M2 Q182 簽核 12-10	Qwen GAP-01..14 · Q222 已裁 TEST	TEST·終點	R06	T	T	result/sweep_decisions.tsv	R07/result/r06_addendum.tsv; R07/R08: Qwen 14 rows + Q222; Q217 14 paths repaired R09
+S029	M2 Q182 簽核 12-10	DeepSeek C_F5・HNF · 複算 PASS 已裁	TEST·終點	R06	T	T	result/sweep_decisions.tsv	R07/result/r06_addendum.tsv; R07: DeepSeek C_F5/HNF original
+S030	M2 今日 12-11	G6 覆蓋 v1 · Q195 TEST	TEST·終點	R07	T	T	result/sweep_decisions.tsv	R08/result/r07_addendum.tsv
+S031	M2 今日 12-11	h=e+1・q 161 · Q195 採用	TEST·終點	R07	T	T	result/sweep_decisions.tsv	R08/result/r07_addendum.tsv
+S032	M2 今日 12-11	D43 42 站 · TEST・473 OPEN	TEST·終點	R07	T	T	result/sweep_decisions.tsv	R08/result/r07_addendum.tsv
+S033	M2 今日 12-11	B 類 65 站 · Q199 S1 TEST	TEST·終點	R07	T	T	result/sweep_decisions.tsv	R08/result/r07_addendum.tsv
+S034	M2 今日 12-11	C_R7 合成 · TEST 條件	TEST·待升	R07	T	T	result/sweep_decisions.tsv	R08/result/r07_addendum.tsv
+S035	M2 早晨 12-11	5a+7 · 反例	COUNTEREXAMPLE	R08	X	X	result/sweep_decisions.tsv	R09/result/r08_addendum.tsv; R09: historical Q200 matrix reproduced
+S036	M2 早晨 12-11	S2A 40/268 · 非作者 TEST	TEST·終點	R08	T	T	result/sweep_decisions.tsv	R09/result/r08_addendum.tsv
+S037	M2 早晨 12-11	A268 268/268 · TEST 已交付	TEST·終點	R08	T	T	result/sweep_decisions.tsv	R09/result/r08_addendum.tsv; R09: S2B/C/D original reruns
+S038	M2 早晨 12-11	站 407 排序常數 · GAP	OPEN/GAP	R08	K	K	result/sweep_decisions.tsv	R09/result/r08_addendum.tsv; R09: E(n) original exact; runtime binding OPEN
+S039	M2 早晨 12-11	ZR 暫態位寬 · 容器成本 OPEN	OPEN/GAP	R08	K	K	result/sweep_decisions.tsv	R09/result/r08_addendum.tsv
+S040	M2 上午 12-11	P6／P7 合成 · TEST 條件	TEST·待升	R09	T	T	result/sweep_decisions.tsv	R10/result/r09_addendum.tsv
+S041	M2 上午 12-11	T6 差分回歸 · GPT-C 30/30	TEST·終點	R09	T	T	result/sweep_decisions.tsv	R10/result/r09_addendum.tsv
+S042	M2 上午 12-11	FP-ORDER-R7 · 三組反例	COUNTEREXAMPLE	R09	X	X	result/sweep_decisions.tsv	
+S043	M2 現在 12-11	n(n−1)/2 · 反例	COUNTEREXAMPLE	R10	X	X	result/sweep_decisions.tsv	
+S044	M2 現在 12-11	FP 起點 2^53 · 反例	COUNTEREXAMPLE	R10	X	X	result/sweep_decisions.tsv	
+S045	M2 現在 12-11	T3c 無並列錯序 · 反例	COUNTEREXAMPLE	R10	X	X	result/sweep_decisions.tsv	
+S046	M2 現在 12-11	CL6 P5-b · 凍結 TEST 基線	TEST·終點	R10	T	T	result/sweep_decisions.tsv	
+S047	M2 現在 12-11	g2cl7_v4・v5-test · G6 候選 TEST	TEST·終點	R10	T	T	result/sweep_decisions.tsv	R11: Q211 full original regression outputs; 22 PASS / 6 NOT FINISHED
+S048	M2 現在 12-11	R7 建表規模 · GAP	OPEN/GAP	R10	K	K	result/sweep_decisions.tsv	
+S049	M2 現在 12-11	自然可達 Q213 · TEST・Q216 已裁	TEST·終點	R10	T	T	result/sweep_decisions.tsv	
+S050	M2 現在 12-11	LR7-IP Q214 · Q217 已審 TEST	TEST·終點	R10	T	T	result/sweep_decisions.tsv	
+S051	M2 現在 12-11	站 407 listsort · 源級 GAP	OPEN/GAP	R10	K	K	result/sweep_decisions.tsv	
+S052	M2 下午 12-11	緊界・2^55 排除 · OPEN	OPEN/GAP	R11	K	K	sweep_decisions.tsv	
+S053	M2 下午 12-11	顯式 K≈2^61.1 · Q226 一致 待裁	TEST·待升	R11	T	T	sweep_decisions.tsv	R12: k225 original rebuild; K2/E2/Z/Phi_C2 remain
+S054	M2 下午 12-11	v6-lr7 聯合回歸 · Q218 TEST	TEST·待升	R11	T	T	sweep_decisions.tsv	
+S055	M2 下午 12-11	P7 acc・LR7 · OPEN 缺 L_d 基	OPEN/GAP	R11	K	K	sweep_decisions.tsv	
+S056	M2 傍晚 12-11	dim5 C_ok 30/30 · Q222 TEST	TEST·終點	R12	T	T	CHECKPOINT.md / section 2	
+S057	M2 傍晚 12-11	全 u 快取 · Q222 取消	TEST·終點	R12	T	T	CHECKPOINT.md / section 2	
+S058	M2 傍晚 12-11	Q219 K2 原式 · 反例 E=I_2/2	COUNTEREXAMPLE	R12	X	X	CHECKPOINT.md / section 2	
+S059	M2 夜晚 12-11	C3 層表 29 行 · Q227 TEST	TEST·終點	R13	T	T	sweep_decisions.tsv	R14: Q223 five raw files and 29-row table rebuilt
+S060	M2 夜晚 12-11	FP1 邊界 264→144s · Q224 TEST	TEST·終點	R13	T	T	sweep_decisions.tsv	
+S061	M2 夜晚 12-11	等號出口合法 · Q227 已裁	TEST·終點	R13	T	T	sweep_decisions.tsv	
+S062	M2 夜晚 12-11	MISS 樁測 11/11 · Q229 TEST	TEST·終點	R13	T	T	sweep_decisions.tsv	
+S063	M2 夜晚 12-11	GSO 鎖 r・m・s · Q230 0 違例	TEST·終點	R13	T	T	sweep_decisions.tsv	
+S064	M2 夜晚 12-11	K5・K6 數表 · Q234 TEST	TEST·終點	R13	T	T	sweep_decisions.tsv	
+S065	M2 夜晚 12-11	gso 構造計數 · Q247 已裁 TEST	TEST·終點	R13	T	T	sweep_decisions.tsv	
+S066	M2 深夜 12-11	×0.725 總價比 · Q234 TEST	TEST·終點	R14	T	T	sweep_decisions.tsv	
+S067	M2 深夜 12-11	c3=4 文字 · 反例・勘誤	COUNTEREXAMPLE	R14	X	X	sweep_decisions.tsv	
+S068	M2 深夜 12-11	R2/B5/B7 全域綁定 · GAP	OPEN/GAP	R14	K	K	sweep_decisions.tsv	
+S069	M2 深夜 12-11	Q236 S1–S3 · Q247 已裁 TEST	TEST·終點	R14	T	T	sweep_decisions.tsv	
+S070	M2 深夜 12-11	DeepSeek 複算 · Q238・Q239 TEST	TEST·終點	R14	T	T	sweep_decisions.tsv	
+S071	M2 深夜 12-11	[R1] L438 預檢 · GAP	OPEN/GAP	R14	K	K	sweep_decisions.tsv	
+S072	M2 晚間 12-11	C05 五族對帳 · Q247 TEST	TEST·終點	R15	T	T	sweep_decisions.tsv	
+S073	M2 晚間 12-11	m=3 入口 s=13 · Q250 TEST 條件	TEST·待升	R15	T	T	sweep_decisions.tsv	
+S074	M2 晚間 12-11	C2/V2 價表 · Q250 TEST 條件	TEST·待升	R15	T	T	sweep_decisions.tsv	
+S075	M2 晚間 12-11	Q215 G6 FINAL · Q250 TEST	TEST·終點	R15	T	T	sweep_decisions.tsv	R16: Q215 3.12.16 five files match; historical not new replay
+S076	M2 晚間 12-11	全域入口寬 s(b) · OPEN	OPEN/GAP	R15	K	K	sweep_decisions.tsv	
+S077	M2 晚間 12-11	B_d CP04 重價 · Q248 TEST 待裁	TEST·待升	R15	T	T	sweep_decisions.tsv	
+S078	M2 22 時 12-11	入口寬綁定 27 行 · Q251 TEST	TEST·終點	R16	T	T	sweep_decisions.tsv	
+S079	M2 22 時 12-11	CL6 s_E≤3b+559 · CL7 ≤3b+2299	TEST·終點	R16	T	T	sweep_decisions.tsv	
+S080	M2 22 時 12-11	重放 12,322 筆 · 0 違例	TEST·終點	R16	T	T	sweep_decisions.tsv	
+S081	M2 22 時 12-11	Q215 兩審計 · 3.12.16 補齊	TEST·終點	R16	T	T	sweep_decisions.tsv	
+S082	M2 22 時 12-11	LLL 秩4/5 暫態 · G1 GAP	OPEN/GAP	R16	K	K	sweep_decisions.tsv	
+S083	M2 22 時 12-11	秩3 分數槽 · G2 GAP	OPEN/GAP	R16	K	K	sweep_decisions.tsv	
+S084	M2 22 時 12-11	lll34 約化態 · G3 條件	OPEN/GAP	R16	K	K	sweep_decisions.tsv	Q254 card says G3 closed in its stage planning; R16 local exit invariant remains conditional; do not equate
+S085	M2 22 時 12-11	Q248 DeepSeek · Q252 1–4 TEST	TEST·終點	R16	T	T	sweep_decisions.tsv	
+S086	M2 22 時 12-11	鍵寬 2a+3 餘量 · Q252 OPEN	OPEN/GAP	R16	K	K	sweep_decisions.tsv	
+S087	M2 22:20 12-11	金色格清掃 · Q253 待 A00	OPEN·在做	R17	K	K	sweep_decisions.tsv	Q253 pending A00, not a new math GAP; Q253 16 entries; Q024 outside list
+S088	M2–ALL 驗收	位成本 · 條件 TEST	TEST·終點	R17	T	T	sweep_decisions.tsv	Q254/Q255 conditional cost, no full worst-case claim; Q255 K1 KEEP; K2/K3/K4 retained

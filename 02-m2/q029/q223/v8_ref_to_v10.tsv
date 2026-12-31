@@ -1,0 +1,77 @@
+v8_ref	v10_lines	map_status	n_files	cited_in	v10_first_line_text
+chain6_v8:89	105	exact	1	a10__PT019-Q181-A10.md	'umn.py': 'e1e0daeb2468f9c9a7883f45d655673ffde4a130138e48f330ef895d7c9e03c0',
+v8 L101	117	exact	2	q170__PT019-Q170-A02.md;q175__PT019-Q170-A02.md	assert Z.C is ZC and Z.M is M and ZC.M is M and ZC.umn is umn
+chain6_v8:141-145	157-161	exact	1	finite_primitives.tsv	def check6(u, a, D):
+v8 L141-145	157-161	exact	1	a02__PT019-Q189-A02.md	def check6(u, a, D):
+v8 L162	178	exact	2	a02__PT019-Q189-A02.md;a02__PT019-Q191-A02.md	def nrm(x):
+chain6_v8:162-163	178-179	exact	1	primitive_cost.tsv	def nrm(x):
+v8 L162-163	178-179	exact	1	a02__PT019-Q189-A02.md	def nrm(x):
+chain6_v8 L167-181	203-217	exact	1	PT019-Q173-GPT-C.md	def solve(A, u):
+v8 L181	217	exact	1	a02__PT019-Q189-A02.md	assert [dot(A[i], x) for i in range(len(A))] == list(u)
+chain6_v8:209-221	245-257	exact	1	open_items.tsv	v = list(v)
+chain6_v8:215	251	exact	1	open_items.tsv	br, d, a, strict, qs = CL.f5_centre(list(cv))     # wrapper: 5*min>=d on the adapted value
+chain6_v8:218	254	exact	2	f5_raw_parameters.tsv;primitive_cost.tsv	good = 0 < a < d and all(5 * min(a * abs(x) % d, d - a * abs(x) % d) >= d for x in v)
+chain6_v8:221	257	exact	2	f5_raw_parameters.tsv;primitive_cost.tsv	return F(a, d)
+chain6_v8:223-234	259-270	exact	2	f5_raw_parameters.tsv;primitive_cost.tsv	def f5_adapt(v):
+chain6_v8 L236-242	272-278	exact	1	PT019-Q173-GPT-C.md	def certify2(u, A, x):
+chain6_v8:236-242	272-278	exact	2	first_differences.tsv;scope_ledger.tsv	def certify2(u, A, x):
+chain6_v8:237-251	273-287	exact	1	a10__PT019-Q181-A10-r0.md	A = [tuple(r) for r in A]
+chain6_v8:238	274	exact	2	a10__PT019-Q186-A10.md;primitive_cost.tsv	w, v = umn.construct(A); assert len(set(map(abs, v))) <= 4
+chain6_v8:239	275	exact	2	a10__PT019-Q186-A10.md;q222__PT019-Q222.md	t = f5_time(v, 'certify2'); th = (t * w[0], t * w[1])
+v8 L239	275	exact	2	a00__PT019-Q222-A00.md;a02__PT019-Q189-A02.md	t = f5_time(v, 'certify2'); th = (t * w[0], t * w[1])
+chain6_v8:239-241	275-277	exact	1	primitive_cost.tsv	t = f5_time(v, 'certify2'); th = (t * w[0], t * w[1])
+chain6_v8:240	276	exact	2	a10__PT019-Q186-A10.md;primitive_cost.tsv	L = max(abs(a) + abs(b) for a, b in A); rho = F(1, 30 * L)
+v8 L240	276	exact	1	a02__PT019-Q189-A02.md	L = max(abs(a) + abs(b) for a, b in A); rho = F(1, 30 * L)
+chain6_v8:241	277	exact	1	primitive_cost.tsv	assert all(rho * (abs(a) + abs(b)) <= nrm(a * th[0] + b * th[1]) - F(1, 6) for a, b in A)
+v8 L241	277	exact	1	a02__PT019-Q189-A02.md	assert all(rho * (abs(a) + abs(b)) <= nrm(a * th[0] + b * th[1]) - F(1, 6) for a, b in A)
+chain6_v8:242	278	exact	2	a10__PT019-Q186-A10.md;primitive_cost.tsv	if abs(x[0]) + abs(x[1]) > 15 * L:
+v8 L242	278	exact	1	a02__PT019-Q189-A02.md	if abs(x[0]) + abs(x[1]) > 15 * L:
+v8 L242-243	278-279	exact	1	a02__PT019-Q189-A02.md	if abs(x[0]) + abs(x[1]) > 15 * L:
+chain6_v8:242-249	278-285	exact	1	a10__PT019-Q186-A10.md	if abs(x[0]) + abs(x[1]) > 15 * L:
+chain6_v8:243	279	exact	1	a10__PT019-Q186-A10.md	tt = M.lr2sq_time(th, rho, x[0], x[1]); a_, D_ = tt.numerator, tt.denominator; how = 'LR2-
+chain6:246	282	exact	1	route_components.tsv	r = CL.a49_select(tuple(u))                    # wrapper: return type pinned + 6*min>=D on
+chain6_v8:246	282	exact	2	a10__PT019-Q186-A10.md;scope_ledger.tsv	r = CL.a49_select(tuple(u))                    # wrapper: return type pinned + 6*min>=D on
+chain6_v8:250	286	exact	1	a10__PT019-Q186-A10.md	A49TAB.append((tuple(u), a_, D_, r.branch))
+chain6_v8:251	287	exact	2	finite_primitives.tsv;primitive_cost.tsv	assert M.ok_closed(u, a_, D_) and check6(u, a_, D_)
+v8 L251	287	exact	1	a02__PT019-Q189-A02.md	assert M.ok_closed(u, a_, D_) and check6(u, a_, D_)
+chain6_v8 L255-283	291-320	mapped_endpoints	1	PT019-Q173-GPT-C.md	def umn_r(A):
+chain6_v8:255-283	291-320	mapped_endpoints	1	scope_ledger.tsv	def umn_r(A):
+chain6_v8:257	293	exact	1	primitive_cost.tsv	i, j = next((i, j) for i, j in itertools.combinations(range(n), 2) if rk([A[i], A[j]]) == 
+chain6_v8:257-269	293-306	mapped_endpoints	1	first_differences.tsv	i, j = next((i, j) for i, j in itertools.combinations(range(n), 2) if rk([A[i], A[j]]) == 
+chain6_v8:258	294	exact	1	primitive_cost.tsv	inP = [k for k in range(n) if rk([A[i], A[j], A[k]]) == 2]
+chain6_v8:259-262	295-298	exact	1	primitive_cost.tsv	def coords(l):
+chain6_v8:262	298	exact	1	primitive_cost.tsv	if D: return (F(l[c1] * A[j][c2] - l[c2] * A[j][c1], D), F(A[i][c1] * l[c2] - A[i][c2] * l
+v8 L266	302-303	in_replaced_hunk(v8->v10 diff)	8	a02__PT019-Q198-A02.md;q165__PT019-Q165-A02.md;q169__PT019-Q165-A02.md;q169__PT019-Q169-A00.md;q170__PT019-Q169-A00.md;q170__PT019-Q170-A02.md;q171__PT019-Q171.md;q175__PT019-Q170-A02.md	key = (0, F(0)) if s * b == 0 else (1, -(s * a) / (s * b))   # Q170 (V1): exact order on [
+chain6_v8:266-267	302-304	in_replaced_hunk(v8->v10 diff)	2	open_items.tsv;residuals.tsv	key = (0, F(0)) if s * b == 0 else (1, -(s * a) / (s * b))   # Q170 (V1): exact order on [
+chain6_v8:269	306	exact	1	primitive_cost.tsv	if not lines or lines[-1][3][0] * ab[1] - lines[-1][3][1] * ab[0] != 0: lines.append((ang,
+chain6_v8:271	308	exact	1	primitive_cost.tsv	m = [s1 * A[k1][c] + s2 * A[k2][c] for c in range(r)]
+chain6_v8:272	309	exact	1	primitive_cost.tsv	assert all(rk([m, A[k]]) == 2 for k in range(n))
+v8 L272	309	exact	1	q169__PT019-Q169.md	assert all(rk([m, A[k]]) == 2 for k in range(n))
+chain6_v8:273	310	exact	3	kernel_entry_mapping.tsv;primitive_cost.tsv;q185__PT019-Q185-TABLES.md	E = M.int_kernel([m], r)
+chain6_v8:275-276	312-313	exact	1	primitive_cost.tsv	for tau in range(0, 5 * (r - 2) + 1):
+chain6_v8:277	314	exact	1	primitive_cost.tsv	if all(dot(A[k], w) != 0 for k in range(n)): break
+v8 L281	318	exact	1	PT019-Q173-GPT-C.md	L = max(sum(map(abs, A[k])) for k in range(n)); rho = F(1, 30 * L)
+chain6_v8 L285-298	322-335	exact	4	pack__PT019-Q178-A03.md;q175__PT019-Q175.md;q178__PT019-Q178-A03.md;q182__PT019-Q175.md	def reduced_relations(x):
+chain6_v8:285-298	322-335	exact	6	PT019-Q173-GPT-C.md;q175__PT019-Q173-GPT-C-REPORT.md;q182__PT019-Q173-GPT-C-REPORT.md;q185__PT019-Q173-GPT-C-REPORT.md;q186__PT019-Q173-GPT-C-REPORT.md;residuals.tsv	def reduced_relations(x):
+chain6_v8:286	323	exact	2	kernel_entry_mapping.tsv;q185__PT019-Q185-TABLES.md	E = [list(e) for e in M.int_kernel([list(x)], len(x))]
+v8 L328-360	366-398	exact	9	q165__PT019-Q165-A02.md;q168__PT019-Q168-A09.md;q168__PT019-Q168.md;q169__PT019-Q165-A02.md;q169__PT019-Q168-A09.md;q169__PT019-Q169.md;q170__PT019-Q170-A02.md;q170__PT019-Q170.md;q175__PT019-Q170-A02	def zr_readout(x, th0, rho, Mrel):
+chain6:409-434	447-472	exact	1	route_components.tsv	
+v8 L484-486	522-524	exact	2	q170__PT019-Q170-A02.md;q175__PT019-Q170-A02.md	th0, rho, L, tau = umn_r(A); Mrel = relation_basis(x)
+CL6:489-522	527-560	exact	1	route_components.tsv	STATS['zr_fire'] += 1
+chain6_v8:491	529	in_replaced_hunk(v8->v10 diff)	1	a10__PT019-Q186-A10.md	log.append('rank %d: ZR readout fired (dist %s < rho=1/%s), t=%s/%s' % (r, _ff(dist), _fi(
+chain6_v8:494-510	532-548	exact	1	a10__PT019-Q186-A10.md	if USE_ZR:
+v8 L503-507	541-545	exact	2	q170__PT019-Q170-A02.md;q175__PT019-Q170-A02.md	tz, _ = zr_readout(x, th0, rho, Mrel); Bs, _ = lll34(x); ts, _ = zr_readout(x, th0, rho, B
+v8 L508-510	546-548	exact	1	q161__PT019-Q161-A03.md	ok146, _r146 = Z.failure_ok(r, rho, b1)                    # Q161: frozen zrd4.chain_nosca
+chain6_v8:515	553	exact	2	kernel_entry_mapping.tsv;q185__PT019-Q185-TABLES.md	B = M.int_kernel([c], r); Bm = [[B[q][i] for q in range(r - 1)] for i in range(r)]
+v8 L518	556	exact	1	q161__PT019-Q161-A03.md	g = 0
+chain6_v8:529-552	567-591	mapped_endpoints	1	route_entry_ledger.tsv	def handle(u, cl):
+chain6:533-539	572-578	exact	1	route_components.tsv	g = 0
+v8 L536-538	575-577	exact	1	PT019-Q173-GPT-C.md	Bl = M.basis_rows(lv); assert len(Bl) == 4
+chain6_v8:538	577	exact	6	entry_cost.tsv;kernel_actual_entries.tsv;kernel_entry_mapping.tsv;q185__PT019-Q185-TABLES.md;route_components.tsv;top_heights.tsv	Kk = M.int_kernel(three, n); A = [[Kk[q][i] for q in range(2)] for i in range(n)]; x = sol
+v8 L538	577	exact	2	gptc-pack__INDEX.md;gptc-pack__PT019-Q166-GPTC-BRIEF.md	Kk = M.int_kernel(three, n); A = [[Kk[q][i] for q in range(2)] for i in range(n)]; x = sol
+chain6_v8:541	580	exact	1	finite_primitives.tsv	assert M.ok_closed(u, a_, D_)
+chain6_v8:542-549	581-588	exact	1	a10__PT019-Q186-A10.md	R12REC.append((tuple(u), [tuple(b) for b in Bl], R12DROP, tuple(Bl[R12DROP]), M.rank_exact
+chain6_v8:551-552	590-591	exact	1	a10__PT019-Q186-A10.md	Bl = M.basis_rows(lv); r = n - d
+chain6_v8:552	591	exact	5	entry_cost.tsv;kernel_actual_entries.tsv;q185__PT019-Q185-TABLES.md;route_components.tsv;top_heights.tsv	Kk = M.int_kernel(Bl, n); A = [[Kk[q][i] for q in range(r)] for i in range(n)]; x = solve(
+v8 L552	591	exact	4	PT019-Q173-GPT-C.md;gptc-pack__INDEX.md;gptc-pack__PT019-Q166-GPTC-BRIEF.md;gptc-t3__PT019-Q173-GPT-C-T3-FINAL.md	Kk = M.int_kernel(Bl, n); A = [[Kk[q][i] for q in range(r)] for i in range(n)]; x = solve(
+chain6_v8:554	593	exact	1	finite_primitives.tsv	assert M.ok_closed(u, a_, D_) and check6(u, a_, D_)

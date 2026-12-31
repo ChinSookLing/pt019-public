@@ -1,0 +1,7 @@
+N14 1/14 1/14 [Fraction(1, 14), Fraction(1, 14)]
+N14 exits 5/112 [13] 17/336 [11]
+N12 2/23 2/23 [1, 22, 24]
+N12 u=1/11 keep>=1/11 True left 23/264 1/12
+fam N 14 1/N 1/14 u=1/m left 1/14
+fam N 20 1/N 1/20 u=1/m left 1/20
+fam N 26 1/N 1/26 u=1/m left 1/26

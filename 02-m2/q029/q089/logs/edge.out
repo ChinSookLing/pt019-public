@@ -1,0 +1,2 @@
+EDGE seed=2 families=20: |x|_1 - 15L -> route counts {(-1, 'table'): 90, (0, 'table'): 54, (1, 'LR2-SQ'): 82, (2, 'LR2-SQ'): 87} (LR2-SQ only above, equality layer to table, all accepted)
+Q089 A49: sub-threshold calls 144 (distinct u 144), A49 branches {'finite': 18, 'middle-babai': 45, 'rank1': 81}, A49 fail/raise 0; CHECK6 pass 313 fail 0

@@ -1,0 +1,37 @@
+# var=v2 poly45=a9ce1a4c46adc9ac8a968fee28c8d4385eb313295dcc01eb093284d12a53e44e python=3.12.16 recursionlimit=1000 family=pl
+input	maxbits	E1	branch	Dbits	certV	certU	thash	time	sec	E2	E2route	E2cert	E2viaA49
+pl 1,29,40,80,120	7	OK	plane-low	8	1	1	1faedfcfdbcb113f	193/240	0.124	OK	table	1	1
+pl 1,35,48,96,144	8	OK	plane-low	9	1	1	a1acfb349857a9d7	217/288	0.107	OK	table	1	1
+pl 3,7,40,80,120	7	OK	plane-low	8	1	1	9e6910192ec93fab	97/240	0.083	OK	table	1	1
+pl 3,33,40,80,120	7	OK	plane-low	10	1	1	482847fc9ef8afd9	215/812	0.101	OK	table	1	1
+pl 5,28,44,88,132	8	OK	plane-low	5	1	1	ec8f9811f61a0cb4	11/24	0.106	OK	table	1	1
+pl 5,32,40,80,120	7	OK	plane-low	12	1	1	12bc1c1966e4d18e	1763/2334	0.091	OK	table	1	1
+pl 9,19,40,80,120	7	OK	plane-low	10	1	1	db828d81ba5877f8	263/864	0.085	OK	table	1	1
+pl 9,39,40,80,120	7	OK	plane-low	10	1	1	b803ec30bb14ca3b	723/836	0.097	OK	table	1	1
+pl 11,25,48,96,144	8	OK	plane-low	9	1	1	bad9111abeba8b51	193/288	0.105	OK	table	1	1
+pl 11,39,40,80,120	7	OK	plane-low	8	1	1	9e6910192ec93fab	97/240	0.098	OK	table	1	1
+pl 11,40,48,88,128	8	OK	plane-low	14	1	1	07a331fda392c418	6085/15954	0.096	OK	table	1	1
+pl 12,23,44,88,132	8	OK	plane-low	7	1	1	8d6471f5d34897b9	7/72	0.085	OK	table	1	1
+pl 13,20,44,88,132	8	OK	plane-low	9	1	1	1e5155ad57e4f39f	169/264	0.097	OK	table	1	1
+pl 13,37,40,80,120	7	OK	plane-low	8	1	1	1faedfcfdbcb113f	193/240	0.107	OK	table	1	1
+pl 14,45,72,81,90	7	OK	plane-low	12	1	1	ac2dd189a636a125	557/2412	0.082	OK	table	1	1
+pl 15,18,44,88,132	8	OK	plane-low	9	1	1	7bbee814f7c37772	217/264	0.097	OK	table	1	1
+pl 15,32,40,80,120	7	OK	plane-low	12	1	1	726e8942697d58c6	2111/2394	0.085	OK	table	1	1
+pl 18,28,49,98,147	8	OK	plane-low	13	1	1	5c3ab5682f55fb48	2107/7164	0.098	OK	table	1	1
+pl 20,25,46,71,117	7	OK	plane-low	10	1	1	caa976f0607fc342	163/702	0.083	OK	table	1	1
+pl 21,29,40,80,120	7	OK	plane-low	8	1	1	e9002ce8110de498	73/240	0.106	OK	table	1	1
+pl 24,33,44,77,110	7	OK	plane-low	11	1	1	c38f4682212c4ee8	1423/1728	0.075	OK	table	1	1
+pl 25,36,45,70,115	7	OK	plane-low	9	1	1	4b779c04a00a4d59	43/420	0.088	OK	table	1	1
+pl 28,41,49,69,110	7	OK	plane-low	6	1	1	b5a23b41a7ee6eb0	21/46	0.085	OK	table	1	1
+pl 28,41,49,98,147	8	OK	plane-low	13	1	1	d00119d03ac5cf7f	1105/7302	0.099	OK	table	1	1
+pl 28,43,49,77,105	7	OK	plane-low	12	1	1	a717d1660697e80a	1313/2274	0.092	OK	table	1	1
+pl 28,45,72,81,90	7	OK	plane-low	12	1	1	89bfc60e8f990cde	23/2664	0.083	OK	table	1	1
+pl 29,36,49,78,107	7	OK	plane-low	12	1	1	8dc643c6457a1ed8	3141/3928	0.087	OK	table	1	1
+pl 31,39,40,80,120	7	OK	plane-low	8	1	1	9e6910192ec93fab	97/240	0.107	OK	table	1	1
+pl 32,37,40,77,114	7	OK	plane-low	10	1	1	54fb94f9de8184ec	13/684	0.084	OK	table	1	1
+pl 32,39,40,80,120	7	OK	plane-low	12	1	1	682f25e36bd8cc13	17/2538	0.086	OK	table	1	1
+pl 32,41,42,83,124	7	OK	plane-low	8	1	1	13e9f1dde85659a4	143/166	0.085	OK	table	1	1
+pl 33,44,50,77,110	7	OK	plane-low	11	1	1	c8d2cb6cac57a927	181/1884	0.084	OK	table	1	1
+pl 36,37,45,82,119	7	OK	plane-low	10	1	1	b9de9aaa8ef3f8cf	13/714	0.084	OK	table	1	1
+pl 36,49,56,84,112	7	OK	plane-low	13	1	1	b5c5062887e2c9f7	53/7640	0.095	OK	table	1	1
+pl 37,47,48,96,144	8	OK	plane-low	9	1	1	bad9111abeba8b51	193/288	0.099	OK	table	1	1

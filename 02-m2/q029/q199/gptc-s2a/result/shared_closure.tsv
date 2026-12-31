@@ -1,0 +1,71 @@
+dim	source	primitive	count	operand1	operand2	q_accept	u_bits	unit	cost	status
+1	dispatch7.py:55	0<a<D	2	6730	6730	6730	2692	6731	13462	MATCH; shared only
+1	dispatch7.py:55	a*v	12	6730	2692	6730	2692	18126583	217518996	MATCH; shared only
+1	dispatch7.py:55	mod D	12	9422	6730	6730	2692	63426213	761114556	MATCH; shared only
+1	dispatch7.py:55	D-r	6	6730	6730	6730	2692	6731	40386	MATCH; shared only
+1	dispatch7.py:55	inner min	6	6730	6730	6730	2692	6731	40386	MATCH; shared only
+1	dispatch7.py:55	7*min	6	3	6730	6730	2692	26924	161544	MATCH; shared only
+1	dispatch7.py:55	>=D	6	6733	6730	6730	2692	6734	40404	MATCH; shared only
+1	dispatch7.py:28,56-57	a*v	12	6730	2692	6730	2692	18126583	217518996	MATCH; shared only
+1	dispatch7.py:28,56-57	mod D	12	9422	6730	6730	2692	63426213	761114556	MATCH; shared only
+1	dispatch7.py:28,56-57	D-r	6	6730	6730	6730	2692	6731	40386	MATCH; shared only
+1	dispatch7.py:28,56-57	inner min	6	6730	6730	6730	2692	6731	40386	MATCH; shared only
+1	dispatch7.py:28,56-57	outer min	5	6730	6730	6730	2692	6731	33655	MATCH; shared only
+1	dispatch7.py:28,56-57	7*m	1	3	6730	6730	2692	26924	26924	MATCH; shared only
+1	dispatch7.py:28,56-57	eq D	1	6733	6730	6730	2692	6734	6734	MATCH; shared only
+2	dispatch7.py:55	0<a<D	2	5580	5580	5580	2232	5581	11162	MATCH; shared only
+2	dispatch7.py:55	a*v	12	5580	2232	5580	2232	12462373	149548476	MATCH; shared only
+2	dispatch7.py:55	mod D	12	7812	5580	5580	2232	43604353	523252236	MATCH; shared only
+2	dispatch7.py:55	D-r	6	5580	5580	5580	2232	5581	33486	MATCH; shared only
+2	dispatch7.py:55	inner min	6	5580	5580	5580	2232	5581	33486	MATCH; shared only
+2	dispatch7.py:55	7*min	6	3	5580	5580	2232	22324	133944	MATCH; shared only
+2	dispatch7.py:55	>=D	6	5583	5580	5580	2232	5584	33504	MATCH; shared only
+2	dispatch7.py:28,56-57	a*v	12	5580	2232	5580	2232	12462373	149548476	MATCH; shared only
+2	dispatch7.py:28,56-57	mod D	12	7812	5580	5580	2232	43604353	523252236	MATCH; shared only
+2	dispatch7.py:28,56-57	D-r	6	5580	5580	5580	2232	5581	33486	MATCH; shared only
+2	dispatch7.py:28,56-57	inner min	6	5580	5580	5580	2232	5581	33486	MATCH; shared only
+2	dispatch7.py:28,56-57	outer min	5	5580	5580	5580	2232	5581	27905	MATCH; shared only
+2	dispatch7.py:28,56-57	7*m	1	3	5580	5580	2232	22324	22324	MATCH; shared only
+2	dispatch7.py:28,56-57	eq D	1	5583	5580	5580	2232	5584	5584	MATCH; shared only
+3	dispatch7.py:55	0<a<D	2	5315	5315	5315	2126	5316	10632	MATCH; shared only
+3	dispatch7.py:55	a*v	12	5315	2126	5315	2126	11307132	135685584	MATCH; shared only
+3	dispatch7.py:55	mod D	12	7441	5315	5315	2126	39561672	474740064	MATCH; shared only
+3	dispatch7.py:55	D-r	6	5315	5315	5315	2126	5316	31896	MATCH; shared only
+3	dispatch7.py:55	inner min	6	5315	5315	5315	2126	5316	31896	MATCH; shared only
+3	dispatch7.py:55	7*min	6	3	5315	5315	2126	21264	127584	MATCH; shared only
+3	dispatch7.py:55	>=D	6	5318	5315	5315	2126	5319	31914	MATCH; shared only
+3	dispatch7.py:28,56-57	a*v	12	5315	2126	5315	2126	11307132	135685584	MATCH; shared only
+3	dispatch7.py:28,56-57	mod D	12	7441	5315	5315	2126	39561672	474740064	MATCH; shared only
+3	dispatch7.py:28,56-57	D-r	6	5315	5315	5315	2126	5316	31896	MATCH; shared only
+3	dispatch7.py:28,56-57	inner min	6	5315	5315	5315	2126	5316	31896	MATCH; shared only
+3	dispatch7.py:28,56-57	outer min	5	5315	5315	5315	2126	5316	26580	MATCH; shared only
+3	dispatch7.py:28,56-57	7*m	1	3	5315	5315	2126	21264	21264	MATCH; shared only
+3	dispatch7.py:28,56-57	eq D	1	5318	5315	5315	2126	5319	5319	MATCH; shared only
+4	dispatch7.py:55	0<a<D	2	161	161	161	47	162	324	MATCH; shared only
+4	dispatch7.py:55	a*v	12	161	47	161	47	7776	93312	MATCH; shared only
+4	dispatch7.py:55	mod D	12	208	161	161	47	33858	406296	MATCH; shared only
+4	dispatch7.py:55	D-r	6	161	161	161	47	162	972	MATCH; shared only
+4	dispatch7.py:55	inner min	6	161	161	161	47	162	972	MATCH; shared only
+4	dispatch7.py:55	7*min	6	3	161	161	47	648	3888	MATCH; shared only
+4	dispatch7.py:55	>=D	6	164	161	161	47	165	990	MATCH; shared only
+4	dispatch7.py:28,56-57	a*v	12	161	47	161	47	7776	93312	MATCH; shared only
+4	dispatch7.py:28,56-57	mod D	12	208	161	161	47	33858	406296	MATCH; shared only
+4	dispatch7.py:28,56-57	D-r	6	161	161	161	47	162	972	MATCH; shared only
+4	dispatch7.py:28,56-57	inner min	6	161	161	161	47	162	972	MATCH; shared only
+4	dispatch7.py:28,56-57	outer min	5	161	161	161	47	162	810	MATCH; shared only
+4	dispatch7.py:28,56-57	7*m	1	3	161	161	47	648	648	MATCH; shared only
+4	dispatch7.py:28,56-57	eq D	1	164	161	161	47	165	165	MATCH; shared only
+5	dispatch7.py:55	0<a<D	2	161	161	161	47	162	324	MATCH; shared only
+5	dispatch7.py:55	a*v	12	161	47	161	47	7776	93312	MATCH; shared only
+5	dispatch7.py:55	mod D	12	208	161	161	47	33858	406296	MATCH; shared only
+5	dispatch7.py:55	D-r	6	161	161	161	47	162	972	MATCH; shared only
+5	dispatch7.py:55	inner min	6	161	161	161	47	162	972	MATCH; shared only
+5	dispatch7.py:55	7*min	6	3	161	161	47	648	3888	MATCH; shared only
+5	dispatch7.py:55	>=D	6	164	161	161	47	165	990	MATCH; shared only
+5	dispatch7.py:28,56-57	a*v	12	161	47	161	47	7776	93312	MATCH; shared only
+5	dispatch7.py:28,56-57	mod D	12	208	161	161	47	33858	406296	MATCH; shared only
+5	dispatch7.py:28,56-57	D-r	6	161	161	161	47	162	972	MATCH; shared only
+5	dispatch7.py:28,56-57	inner min	6	161	161	161	47	162	972	MATCH; shared only
+5	dispatch7.py:28,56-57	outer min	5	161	161	161	47	162	810	MATCH; shared only
+5	dispatch7.py:28,56-57	7*m	1	3	161	161	47	648	648	MATCH; shared only
+5	dispatch7.py:28,56-57	eq D	1	164	161	161	47	165	165	MATCH; shared only

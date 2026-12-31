@@ -1,0 +1,4 @@
+'Rise.transfer' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rise.lift' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rise.signed' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rise.word_zero' depends on axioms: [propext, Classical.choice, Quot.sound]

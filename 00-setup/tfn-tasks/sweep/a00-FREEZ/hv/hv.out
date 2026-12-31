@@ -1,0 +1,11 @@
+sec1 band rows 9991 (x3 incl congruent/anti), fail 0
+sec1 (1) dyadic: 3000 tables with h free odd rows, fail 0
+sec6 N=7 rows 6 t0 False t1 True
+sec6 N=8 rows 7 t0 False t1 True
+sec6 N=9 rows 8 t0 False t1 True
+sec6 N=10 rows 9 t0 False t1 True
+sec4 rows 45 gcd40 1 mult47 False ord2mod47 23 D3 True slack 0
+sec7 N=6 3/13 D3 True res [3, 6, 4, 4, 4]
+sec7 N=5 189001/378000 D3 True res [188999, 151200, 172804, 143635]
+sec7 fam: u safe core@1/(k+1)? True l=71/212 r=14627/43672 r-l=1/43672 71/212 all True mid of [l,r] all False
+sec3 prefix count vs brute 3000 cases, mismatch 0

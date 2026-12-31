@@ -1,0 +1,3 @@
+== BND dim 4 / dim 5 exits
+lift norm^2 <= 4*4^2 + 23^2 + 19^2 = 954; det(L_sat) <= det(<4 lifts>) <= 954^2 = 910116 (Hadamard) = det(Lambda) = |Pluecker|_2
+HNF (g7.hnf2, 0 <= row1[c2] < d2): every entry <= C, so L = max |a|+|b| <= 2C = 1820232; table route needs |x|_1 <= 21L, so max u <= L |x|_1 <= 21 L^2 <= 69578135210304 (2^45.98)

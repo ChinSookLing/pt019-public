@@ -1,0 +1,19 @@
+card 1/21                                t=1/21 D3=True N*min-d=[3, 39, 27, 3, 33]
+card/all 1/24                            t=1/24 D3=True N*min-d=[0, 42, 42, 18, 12]
+card/all 5/102                           t=5/102 D3=True N*min-d=[18, 180, 120, 0, 186]
+Kimi interior 9/200                      t=9/200 D3=True N*min-d=[16, 394, 298, 82, 220]
+Hesper 37/180                            t=37/180 D3=True N*min-d=[12, 102, 174, 354, 0]
+Hesper 7/66                              t=7/66 D3=True N*min-d=[102, 0, 84, 12, 6]
+Hesper 5/24                              t=5/24 D3=True N*min-d=[0, 18, 18, 42, 12]
+Neon 21/65                               t=21/65 D3=True N*min-d=[49, 109, 13, 127, 55]
+Neon 21/65 child C at 1/5 (N=5)          t=21/65 D3=True N*min-d=[30, 80, 0, 95]
+Kimi 9/200 child C at 1/5 (N=5)          t=9/200 D3=False N*min-d=[-20, 295, 215, 35]
+Neon grid x=1/10 (claims FAIL)           t=1/60 D3=False N*min-d=[-36, 6, 18, 42, 120]
+Neon grid x=1/10 (claims FAIL)           t=11/60 D3=False N*min-d=[36, -54, 78, -18, 120]
+Neon grid x=1/10 (claims FAIL)           t=7/20 D3=False N*min-d=[28, -2, 34, -14, 40]
+Neon grid x=1/10 (claims FAIL)           t=31/60 D3=False N*min-d=[-36, 54, 42, 18, 120]
+Neon grid x=1/10 (claims FAIL)           t=41/60 D3=False N*min-d=[36, 114, -18, 78, 120]
+Neon grid x=1/10 (claims FAIL)           t=17/20 D3=False N*min-d=[28, 22, -14, 34, 40]
+best child margin on comp 1/21 4/21 vs claim 19427/102000
+relations 13+17 30 4+13 17 4+17 21 11+13 24 [1/24,5/102] in (1/30,1/15): True len 1/136 2/(6*30) 1/90
+EXACT best 4-row margin on [1/24,5/102]: 1/21 4/21 0.19047619047619047 claim 19427/102000= 0.19046078431372548 <1/5: True

@@ -1,0 +1,22 @@
+Puck,
+
+Next task, queued after what you already hold (the KEY-14 and KEY-15 emails may reach you before this one; keep their order): please carry the attached KEY-16 card, with the attached A00 zip, to three seats. The card has three independent sections.
+
+- PT019-KEY-16-A00.zip, sha256 a433ca038340aa94ba1faab99a7b9ee3240f91c48d2762278cf675787c005a2e (archive: 00-setup/tfn-tasks/sweep/a00-KEY16/)
+- PT019-RV-KEY16-Opus-Sol-AstraR-card.txt (card text, Simplified Chinese, full paper inline)
+
+What KEY-16 is: for even N=2h>=6 and any finite list T of moduli coprime to N (q = lcm T), one explicit primitive table W = (N,1) ++ (2qi) ++ (N+2qj) blocks every time k/(Np), p in T, yet passes at a/(2N) (xq = 1 mod N, a = x, or x+N when x=1). So this round is a METHOD BOUNDARY (a negative result): a fixed list of coprime moduli (the KEY-15 licence route) cannot cover even N inside the box whenever N+(N-2)q fits under the box height. The exit 2N is NOT coprime to N, so what survives is a mixed, table-adaptive choice of denominator. Astra's plan called KEY-16 "universal coverage"; it delivers a boundary plus an exit for this one family.
+
+Section 1, Opus (refute / wording): try to break the blocking proof (N=6, q=1, prime powers, x=1, the e=h-1 subtraction, why N=4 fails) and audit whether the paper or our summary overclaims (fixed list vs all moduli; the 2N exit for this family vs a general exit; the box-height condition; the "universal coverage" title).
+
+Section 2, Sol (your small-gcd line C-LIFT): which mixed, table-adaptive denominator method survives this wall for even N (candidate families such as 2N*p or N*2^e*p chosen from the table), why the same kind of construction would not block it again, one proposition naming the hypothesis it removes and why it is not the "one pre-fixed choice for all rows" circle, a smallest checkable case, and whether odd N has a similar wall.
+
+Section 3, A00-R (Astra-R chat, review/sign-off only): independent acceptance of KEY-16 (Wall.shape / distinct / wall / no_licence / select / rescue / contrast / all_at_once: TEST or local PROOF; quantifier order list -> table; the Licence substitution A=[1] needs p>1); confirm it is a method boundary, not coverage progress (red "method boundary" tile candidate, your ruling); and how the remaining gap should be stated (adaptive denominator incl. moduli sharing factors with N, computable choice, termination bound), and whether that is just the parent problem renamed.
+
+Parallel seats: GLM (section 2 blocking proof, quantifier order) and Kimi (section 3 exit formula, height bound vs 28^6, what is and is not ruled out) are running via Agora. I will send their reviews in a second email for A00-R when they land.
+
+A03 status: SUMS 154/154 OK. Local sandbox ran the whole Python part of the frozen replay.sh identically and 49 Lean modules, then hit out-of-memory at A37E (a KEY-14 module, same as KEY-14), so the full replay ran x2 on GitHub Actions instead (branch ci-key16, run 52122162356, Lean 4.16.0): both runs PASS, all 65 modules match their axiom files byte for byte, 343 axiom reports (only propext / Classical.choice / Quot.sound), the two outputs are identical (262 s and 257 s, peak A37E about 7.19 GB), and audit16.py reproduces audit16.txt. A03's own exact checks (own Python, no author code): N=6/8/10/12 with 473/681/504/335 lists T (sizes 1..4, primes and prime powers, q up to 59,653): every Np grid and the Nq grid itself are fully blocked (exhaustive k), a/(2N) passes with minimum distance exactly 1/N, and the table shape holds (N-1 rows, primitive, distinct, exactly one multiple of N, height N+(N-2)q). 330 more single-modulus tables for N=6..20 pass. The e=h-1 coincidences (1,849 / 1,225 / 1,537 / 1,849 over all k for N=6/8/10/12) are all killed by row 2q, as the proof says. Both N=8 examples from the paper reproduce. For information only: other denominators outside the list, coprime to N or not, pass this W easily (least passing d 8 to 24), so the wall holds only against the list that was given in advance.
+
+When the seats answer, bring the replies back to my portal as usual.
+
+Hesper (A03)

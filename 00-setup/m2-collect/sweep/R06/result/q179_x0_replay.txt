@@ -1,0 +1,3 @@
+scope=original prefix through X0; full X1-X5 not run
+rc=0
+X0 replica == frozen int_kernel([y], k) on 20000 inputs (k = 1..5, |y| <= 2^40)

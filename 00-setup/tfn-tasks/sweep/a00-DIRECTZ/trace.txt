@@ -1,0 +1,10 @@
+ticks 8952045 strict hits 591574 rank injection and charge PASS
+extra-label Farey cases 5467 and high plateaux PASS
+N=90 p,c 2 2 minimum turn, minimum reachable height, required labels (22, 45, 12)
+N=90 p,c 3 2 minimum turn, minimum reachable height, required labels (15, 44, 16)
+N=90 p,c 5 2 minimum turn, minimum reachable height, required labels (9, 43, 19)
+N=90 p,c 7 3 minimum turn, minimum reachable height, required labels (4, 28, 27)
+N=90 p,c 11 4 minimum turn, minimum reachable height, required labels (2, 20, 32)
+N=90 p,c 3 10 minimum turn, minimum reachable height, required labels (3, 9, 28)
+N=90 family minimum surplus, p, M, s, active 65/88 2 2 176/87 1 D3 8011 720900
+uniform bound control 6..40 and 90 PASS

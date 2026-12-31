@@ -1,0 +1,15 @@
+{
+ "args": [
+  "replay",
+  "replay45",
+  "/tmp/pt019a/02-m2/q029/q126/logs/chain45.out",
+  "all"
+ ],
+ "cfg": "v5",
+ "counts": {
+  "plane7.family_prep": 19,
+  "plane7.r7_read": 19
+ },
+ "exit": null,
+ "script": "q132/run132.py"
+}

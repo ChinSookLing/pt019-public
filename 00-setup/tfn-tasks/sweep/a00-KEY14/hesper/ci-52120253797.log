@@ -1,0 +1,363 @@
+﻿2026-12-27T14:07:24.8972998Z Current runner version: '2.338.2'
+2026-12-27T14:07:24.9002256Z ##[group]Runner Image Provisioner
+2026-12-27T14:07:24.9003202Z Hosted Compute Agent
+2026-12-27T14:07:24.9003997Z Version: 20261207.648
+2026-12-27T14:07:24.9004755Z Commit: 28fb6ac5947595b6550f32bd231881ac121b6eb5
+2026-12-27T14:07:24.9005615Z Build Date: 2026-12-07T12:11:09Z
+2026-12-27T14:07:24.9006488Z Worker ID: {55df0a68-4e15-4cb4-a642-73d69bbecc16}
+2026-12-27T14:07:24.9007348Z Region: westus2
+2026-12-27T14:07:24.9008005Z Cloud: Azure
+2026-12-27T14:07:24.9008712Z ##[endgroup]
+2026-12-27T14:07:24.9010333Z ##[group]Operating System
+2026-12-27T14:07:24.9011477Z Ubuntu
+2026-12-27T14:07:24.9012101Z 26.04.1
+2026-12-27T14:07:24.9012773Z LTS
+2026-12-27T14:07:24.9013477Z ##[endgroup]
+2026-12-27T14:07:24.9014134Z ##[group]Runner Image
+2026-12-27T14:07:24.9014886Z Image: ubuntu-26.04
+2026-12-27T14:07:24.9015596Z Version: 20261214.36.1
+2026-12-27T14:07:24.9017232Z Included Software: https://github.com/actions/runner-images/blob/ubuntu26/20261214.36/images/ubuntu/Ubuntu2604-Readme.md
+2026-12-27T14:07:24.9019142Z Image Release: https://github.com/actions/runner-images/releases/tag/ubuntu26%2F20261214.36
+2026-12-27T14:07:24.9020553Z ##[endgroup]
+2026-12-27T14:07:24.9022079Z ##[group]GITHUB_TOKEN Permissions
+2026-12-27T14:07:24.9024186Z Contents: read
+2026-12-27T14:07:24.9024923Z Metadata: read
+2026-12-27T14:07:24.9025597Z Packages: read
+2026-12-27T14:07:24.9026424Z ##[endgroup]
+2026-12-27T14:07:24.9028823Z Secret source: Actions
+2026-12-27T14:07:24.9029951Z Cache mode: write
+2026-12-27T14:07:24.9031113Z Prepare workflow directory
+2026-12-27T14:07:24.9717316Z Prepare all required actions
+2026-12-27T14:07:24.9797229Z Getting action download info
+2026-12-27T14:07:25.4442613Z Download action repository 'actions/checkout@v4' (SHA:11d5960a326750d5838078e36cf38b85af677262)
+2026-12-27T14:07:25.8757125Z Complete job name: key14-replay
+2026-12-27T14:07:25.9724256Z ##[group]Run actions/checkout@v4
+2026-12-27T14:07:25.9724977Z with:
+2026-12-27T14:07:25.9725399Z   repository: ChinSookLing/pt019-archive
+2026-12-27T14:07:25.9728572Z   token: ***
+2026-12-27T14:07:25.9728982Z   ssh-strict: true
+2026-12-27T14:07:25.9729380Z   ssh-user: git
+2026-12-27T14:07:25.9730101Z   persist-credentials: true
+2026-12-27T14:07:25.9730749Z   clean: true
+2026-12-27T14:07:25.9731160Z   sparse-checkout-cone-mode: true
+2026-12-27T14:07:25.9731620Z   fetch-depth: 1
+2026-12-27T14:07:25.9732008Z   fetch-tags: false
+2026-12-27T14:07:25.9732413Z   show-progress: true
+2026-12-27T14:07:25.9732815Z   lfs: false
+2026-12-27T14:07:25.9733203Z   submodules: false
+2026-12-27T14:07:25.9733631Z   set-safe-directory: true
+2026-12-27T14:07:25.9734090Z   allow-unsafe-pr-checkout: false
+2026-12-27T14:07:25.9734779Z ##[endgroup]
+2026-12-27T14:07:26.0686693Z Syncing repository: ChinSookLing/pt019-archive
+2026-12-27T14:07:26.0689872Z ##[group]Getting Git version info
+2026-12-27T14:07:26.0691566Z Working directory is '/home/runner/work/pt019-archive/pt019-archive'
+2026-12-27T14:07:26.0693812Z [command]/usr/bin/git version
+2026-12-27T14:07:26.0712225Z git version 2.56.1
+2026-12-27T14:07:26.0731905Z ##[endgroup]
+2026-12-27T14:07:26.0742760Z Temporarily overriding HOME='/home/runner/work/_temp/24894733-79eb-4e9d-a946-a4a11d7465cd' before making global git config changes
+2026-12-27T14:07:26.0745055Z Adding repository directory to the temporary git global config as a safe directory
+2026-12-27T14:07:26.0748813Z [command]/usr/bin/git config --global --add safe.directory /home/runner/work/pt019-archive/pt019-archive
+2026-12-27T14:07:26.1112894Z Deleting the contents of '/home/runner/work/pt019-archive/pt019-archive'
+2026-12-27T14:07:26.1117164Z ##[group]Initializing the repository
+2026-12-27T14:07:26.1122377Z [command]/usr/bin/git init /home/runner/work/pt019-archive/pt019-archive
+2026-12-27T14:07:26.1318338Z hint: Using 'master' as the name for the initial branch. This default branch name
+2026-12-27T14:07:26.1320097Z hint: will change to "main" in Git 3.0. To configure the initial branch name
+2026-12-27T14:07:26.1321247Z hint: to use in all of your new repositories, which will suppress this warning,
+2026-12-27T14:07:26.1322411Z hint: call:
+2026-12-27T14:07:26.1323069Z hint:
+2026-12-27T14:07:26.1323640Z hint: 	git config --global init.defaultBranch <name>
+2026-12-27T14:07:26.1324279Z hint:
+2026-12-27T14:07:26.1325030Z hint: Names commonly chosen instead of 'master' are 'main', 'trunk' and
+2026-12-27T14:07:26.1325956Z hint: 'development'. The just-created branch can be renamed via this command:
+2026-12-27T14:07:26.1326698Z hint:
+2026-12-27T14:07:26.1327316Z hint: 	git branch -m <name>
+2026-12-27T14:07:26.1328139Z hint:
+2026-12-27T14:07:26.1329119Z hint: Disable this message with "git config set advice.defaultBranchName false"
+2026-12-27T14:07:26.1331723Z Initialized empty Git repository in /home/runner/work/pt019-archive/pt019-archive/.git/
+2026-12-27T14:07:26.1346922Z [command]/usr/bin/git remote add origin https://github.com/ChinSookLing/pt019-archive
+2026-12-27T14:07:26.1610353Z ##[endgroup]
+2026-12-27T14:07:26.1611744Z ##[group]Disabling automatic garbage collection
+2026-12-27T14:07:26.1613743Z [command]/usr/bin/git config --local gc.auto 0
+2026-12-27T14:07:26.1645493Z ##[endgroup]
+2026-12-27T14:07:26.1646751Z ##[group]Setting up auth
+2026-12-27T14:07:26.1651104Z [command]/usr/bin/git config --local --name-only --get-regexp core\.sshCommand
+2026-12-27T14:07:26.1681703Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'core\.sshCommand' && git config --local --unset-all 'core.sshCommand' || :"
+2026-12-27T14:07:26.2230038Z [command]/usr/bin/git config --local --name-only --get-regexp http\.https\:\/\/github\.com\/\.extraheader
+2026-12-27T14:07:26.2263782Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'http\.https\:\/\/github\.com\/\.extraheader' && git config --local --unset-all 'http.https://github.com/.extraheader' || :"
+2026-12-27T14:07:26.2506280Z [command]/usr/bin/git config --local --name-only --get-regexp ^includeIf\.gitdir:
+2026-12-27T14:07:26.2537483Z [command]/usr/bin/git submodule foreach --recursive git config --local --show-origin --name-only --get-regexp remote.origin.url
+2026-12-27T14:07:26.2782084Z [command]/usr/bin/git config --local http.https://github.com/.extraheader AUTHORIZATION: basic ***
+2026-12-27T14:07:26.3197113Z ##[endgroup]
+2026-12-27T14:07:26.3201928Z ##[group]Fetching the repository
+2026-12-27T14:07:26.3203703Z [command]/usr/bin/git -c protocol.version=2 fetch --no-tags --prune --no-recurse-submodules --depth=1 origin +e4112a76632d5f39d1767bcc844b5f2675164aa5:refs/remotes/origin/ci-key14
+2026-12-27T14:07:26.5991887Z From https://github.com/ChinSookLing/pt019-archive
+2026-12-27T14:07:26.5993973Z  * [new ref]         e4112a76632d5f39d1767bcc844b5f2675164aa5 -> origin/ci-key14
+2026-12-27T14:07:26.5999287Z ##[endgroup]
+2026-12-27T14:07:26.6000852Z ##[group]Determining the checkout info
+2026-12-27T14:07:26.6002046Z ##[endgroup]
+2026-12-27T14:07:26.6004434Z [command]/usr/bin/git sparse-checkout disable
+2026-12-27T14:07:26.8251804Z [command]/usr/bin/git config --local --unset-all extensions.worktreeConfig
+2026-12-27T14:07:26.8309301Z ##[group]Checking out the ref
+2026-12-27T14:07:26.8344798Z [command]/usr/bin/git checkout --progress --force -B ci-key14 refs/remotes/origin/ci-key14
+2026-12-27T14:07:27.1282089Z Switched to a new branch 'ci-key14'
+2026-12-27T14:07:27.1738748Z branch 'ci-key14' set up to track 'origin/ci-key14'.
+2026-12-27T14:07:27.1743962Z ##[endgroup]
+2026-12-27T14:07:27.1748454Z [command]/usr/bin/git log -1 --format=%H
+2026-12-27T14:07:27.1750904Z e4112a76632d5f39d1767bcc844b5f2675164aa5
+2026-12-27T14:07:27.2211207Z ##[group]Run free -m; nproc
+2026-12-27T14:07:27.2212288Z [36;1mfree -m; nproc[0m
+2026-12-27T14:07:27.2214072Z [36;1mcurl -sSfL https://raw.githubusercontent.com/leanprover/elan/master/elan-init.sh -o /tmp/elan-init.sh[0m
+2026-12-27T14:07:27.2216357Z [36;1msh /tmp/elan-init.sh -y --default-toolchain leanprover/lean4:v4.16.0[0m
+2026-12-27T14:07:27.2217840Z [36;1mexport PATH="$HOME/.elan/bin:$PATH"[0m
+2026-12-27T14:07:27.2219361Z [36;1melan toolchain install leanprover/lean4:v4.16.0[0m
+2026-12-27T14:07:27.2221373Z [36;1mLEANBIN="$(elan which --toolchain leanprover/lean4:v4.16.0 lean 2>/dev/null || elan which lean)"[0m
+2026-12-27T14:07:27.2223202Z [36;1m$LEANBIN --version; python3 --version[0m
+2026-12-27T14:07:27.2224365Z [36;1msha256sum pkg/PT019-KEY-14-A00.zip[0m
+2026-12-27T14:07:27.2225784Z [36;1mmkdir w && cd w && unzip -q ../pkg/PT019-KEY-14-A00.zip && cd PT019-KEY-14-A00[0m
+2026-12-27T14:07:27.2227306Z [36;1msha256sum -c --quiet SHA256SUMS[0m
+2026-12-27T14:07:27.2230107Z [36;1m( peak=0; while true; do r=$(ps -C lean -o rss=,args= 2>/dev/null | awk '{print $1, $NF}' | sort -n | tail -1); v=$(echo "$r" | awk '{print $1+0}'); if [ "$v" -gt "$peak" ]; then peak=$v; echo "$(date +%s) $r" >> /tmp/mem.txt; fi; sleep 1; done ) &[0m
+2026-12-27T14:07:27.2232882Z [36;1mset -o pipefail[0m
+2026-12-27T14:07:27.2233786Z [36;1mfor i in 1 2; do[0m
+2026-12-27T14:07:27.2234673Z [36;1m  s=$(date +%s)[0m
+2026-12-27T14:07:27.2236026Z [36;1m  LEAN=$LEANBIN /usr/bin/time -v sh replay.sh > /tmp/run$i.txt 2> /tmp/time$i.txt[0m
+2026-12-27T14:07:27.2237662Z [36;1m  echo "RUN $i ELAPSED $(( $(date +%s) - s )) s"[0m
+2026-12-27T14:07:27.2238860Z [36;1m  cat /tmp/run$i.txt[0m
+2026-12-27T14:07:27.2239997Z [36;1m  grep -E "Maximum resident|Elapsed" /tmp/time$i.txt[0m
+2026-12-27T14:07:27.2241730Z [36;1m  echo "--- lean peak RSS samples (kB, module)"; cat /tmp/mem.txt; : > /tmp/mem.txt[0m
+2026-12-27T14:07:27.2243164Z [36;1mdone[0m
+2026-12-27T14:07:27.2244203Z [36;1mdiff /tmp/run1.txt /tmp/run2.txt && echo "SAME OUTPUT x2"[0m
+2026-12-27T14:07:27.2246238Z [36;1mtail -1 /tmp/run1.txt | grep -x "PASS KEY-14 seven runners, signed speeds, seventh box. General existence OPEN."[0m
+2026-12-27T14:07:27.2286937Z shell: /usr/bin/bash -e {0}
+2026-12-27T14:07:27.2287876Z ##[endgroup]
+2026-12-27T14:07:27.3021658Z                total        used        free      shared  buff/cache   available
+2026-12-27T14:07:27.3025726Z Mem:            7931        1211        5383          42        1646        6720
+2026-12-27T14:07:27.3031910Z Swap:           3071           0        3071
+2026-12-27T14:07:27.4366577Z 2
+2026-12-27T14:07:27.4984984Z info: downloading installer
+2026-12-27T14:07:28.0536887Z info: default toolchain set to 'leanprover/lean4:v4.16.0'
+2026-12-27T14:07:28.4532552Z info: downloading https://releases.lean-lang.org/lean4/v4.16.0/lean-4.16.0-linux.tar.zst
+2026-12-27T14:07:32.8975318Z info: installing /home/runner/.elan/toolchains/leanprover--lean4---v4.16.0
+2026-12-27T14:07:38.6211649Z 
+2026-12-27T14:07:38.6478987Z leanprover/lean4:v4.16.0 installed - Lean (version 4.16.0, x86_64-unknown-linux-gnu, commit 128a1e6b0a82, Release)
+2026-12-27T14:07:38.6479846Z 
+2026-12-27T14:07:38.6785499Z Lean (version 4.16.0, x86_64-unknown-linux-gnu, commit 128a1e6b0a82, Release)
+2026-12-27T14:07:38.6815196Z Python 3.14.4
+2026-12-27T14:07:38.6851762Z 61f8bcd3d3eba6f733bc73861107beffd6c45b06c52c8444ac2f7bb6f9c8945e  pkg/PT019-KEY-14-A00.zip
+2026-12-27T14:11:31.8578605Z RUN 1 ELAPSED 233 s
+2026-12-27T14:11:31.8582226Z PASS manifest 132
+2026-12-27T14:11:31.8582773Z 2 1 {'nodes': 1, 'free': 1}
+2026-12-27T14:11:31.8583090Z 3 3 {'nodes': 1, 'pack': 1}
+2026-12-27T14:11:31.8583403Z 4 36 {'nodes': 201, 'pack': 100, 'free': 1}
+2026-12-27T14:11:31.8586904Z five 41425 [('align', 5230), ('core2', 6534), ('core3', 1400), ('draw1', 1680), ('draw2', 503), ('free', 17625), ('near', 7228), ('repeat', 1225)]
+2026-12-27T14:11:31.8589064Z rejected mixed-step rule: one singleton and two different steps cover all five
+2026-12-27T14:11:31.8594565Z quota [('composite', 2085), ('paid', 5010), ('shift_or_reduced_grid', 2473), ('total', 7004)]
+2026-12-27T14:11:31.8595208Z examples [('OPEN', 1), ('hit', 27)]
+2026-12-27T14:11:31.8595535Z base13, 30038, old D3 only
+2026-12-27T14:11:31.8601174Z guard6 ordered by max then lex, distinct primitive and max<5*penultimate 126256 (4, 11, 13, 17, 30)
+2026-12-27T14:11:31.8601806Z PASS scoped checks only. WHY OPEN.
+2026-12-27T14:11:31.8602454Z types 60 39 99 ordered 35283600 pair masks 1761 4815 min hits 1
+2026-12-27T14:11:31.8603025Z odd grid 172800 [('division', 12239), ('found', 160281), ('quarter', 280)]
+2026-12-27T14:11:31.8603988Z all positive distinct <=30 142506 [('direct', 54296), ('fastest', 1), ('half', 31983), ('multiple', 21146), ('near', 8), ('parity', 17560), ('thirty', 17512)]
+2026-12-27T14:11:31.8604941Z signed scaled large 3000 [('direct', 109), ('half', 738), ('multiple', 1144), ('parity', 765), ('thirty', 244)]
+2026-12-27T14:11:31.8605574Z guard6 | (4, 11, 13, 17, 30) | thirty | 61/180 | [384, 294, 438, 258, 180]
+2026-12-27T14:11:31.8605987Z PASS six-reader tests
+2026-12-27T14:11:31.8606257Z targeted 21
+2026-12-27T14:11:31.8606500Z exhaustive 1..25 177100
+2026-12-27T14:11:31.8606800Z stress 2400 total 179521
+2026-12-27T14:11:31.8617728Z [('direct', 75015), ('grid1-13', 79364), ('grid1-19', 39), ('grid1-25', 3), ('grid1-31', 1), ('grid1-37', 1), ('grid2-13', 61), ('grid2-17', 8), ('grid2-19', 2), ('grid2-29', 1), ('grid2-31', 1), ('grid2-37', 1), ('grid2-41', 1), ('grid2-43', 1), ('grid2-5', 22078), ('lower', 1), ('turn3', 2141), ('turn4', 201), ('turn5', 601)]
+2026-12-27T14:11:31.8622452Z PASS Lean Chain
+2026-12-27T14:11:31.8622722Z PASS Lean Z
+2026-12-27T14:11:31.8623010Z PASS Lean Capped11
+2026-12-27T14:11:31.8623278Z PASS Lean Tree11
+2026-12-27T14:11:31.8623533Z PASS Lean Table2
+2026-12-27T14:11:31.8623778Z PASS Lean Table3
+2026-12-27T14:11:31.8624022Z PASS Lean Table4
+2026-12-27T14:11:31.8624270Z PASS Lean Merge12
+2026-12-27T14:11:31.8624535Z PASS Lean DistanceB
+2026-12-27T14:11:31.8624808Z PASS Lean BoxesB
+2026-12-27T14:11:31.8625069Z PASS Lean SelectB
+2026-12-27T14:11:31.8625313Z PASS Lean ReturnB
+2026-12-27T14:11:31.8625556Z PASS Lean GateB
+2026-12-27T14:11:31.8625793Z PASS Lean InductB
+2026-12-27T14:11:31.8626028Z PASS Lean HeightB
+2026-12-27T14:11:31.8626255Z PASS Lean ReaderB
+2026-12-27T14:11:31.8626430Z PASS Lean FiniteB
+2026-12-27T14:11:31.8626598Z PASS Lean FinishB
+2026-12-27T14:11:31.8626770Z PASS Lean TiltC
+2026-12-27T14:11:31.8626949Z PASS Lean SlotsC
+2026-12-27T14:11:31.8627119Z PASS Lean QuotaC
+2026-12-27T14:11:31.8627294Z PASS Lean FifthC
+2026-12-27T14:11:31.8627585Z PASS Lean MasksC
+2026-12-27T14:11:31.8627824Z PASS Lean AlignC
+2026-12-27T14:11:31.8628066Z PASS Lean PairC
+2026-12-27T14:11:31.8628318Z PASS Lean FiveAllC
+2026-12-27T14:11:31.8628614Z PASS Lean BridgeC
+2026-12-27T14:11:31.8628964Z PASS Lean GuardC
+2026-12-27T14:11:31.8629286Z PASS Lean CoreD
+2026-12-27T14:11:31.8629530Z PASS Lean CubeD
+2026-12-27T14:11:31.8629762Z PASS Lean DialsD
+2026-12-27T14:11:31.8630005Z PASS Lean SingleD
+2026-12-27T14:11:31.8630245Z PASS Lean LiftD
+2026-12-27T14:11:31.8631595Z PASS Lean OrbitD
+2026-12-27T14:11:31.8631895Z PASS Lean QuarterD
+2026-12-27T14:11:31.8632159Z PASS Lean SpacingD
+2026-12-27T14:11:31.8632489Z PASS Lean DoubleD
+2026-12-27T14:11:31.8632726Z PASS Lean CycleD
+2026-12-27T14:11:31.8632974Z PASS Lean SixAllD
+2026-12-27T14:11:31.8633222Z PASS Lean DeckE
+2026-12-27T14:11:31.8633472Z PASS Lean PackE
+2026-12-27T14:11:31.8633733Z PASS Lean SpeedE
+2026-12-27T14:11:31.8633986Z PASS Lean FastE
+2026-12-27T14:11:31.8634266Z PASS Lean ScaleE
+2026-12-27T14:11:31.8637753Z PASS Lean PayE
+2026-12-27T14:11:31.8638017Z PASS Lean RotateE
+2026-12-27T14:11:31.8638275Z PASS Lean SmallE
+2026-12-27T14:11:31.8638526Z PASS Lean A25E
+2026-12-27T14:11:31.8638769Z PASS Lean A31E
+2026-12-27T14:11:31.8639019Z PASS Lean A37E
+2026-12-27T14:11:31.8639254Z PASS Lean B29E
+2026-12-27T14:11:31.8639498Z PASS Lean B31E
+2026-12-27T14:11:31.8639738Z PASS Lean B37E
+2026-12-27T14:11:31.8639972Z PASS Lean B41E
+2026-12-27T14:11:31.8640753Z PASS Lean B43E
+2026-12-27T14:11:31.8641013Z PASS Lean CheckE
+2026-12-27T14:11:31.8641270Z PASS Lean SevenAllE
+2026-12-27T14:11:31.8641647Z PASS axiom reports 304 old GateB 62 additional namespace checks 75
+2026-12-27T14:11:31.8642111Z PASS SixD axiom reports 66
+2026-12-27T14:11:31.8642564Z PASS KEY-14 seven runners, signed speeds, seventh box. General existence OPEN.
+2026-12-27T14:11:31.8643156Z 	Elapsed (wall clock) time (h:mm:ss or m:ss): 3:53.06
+2026-12-27T14:11:31.8643724Z 	Maximum resident set size (kbytes): 7221284
+2026-12-27T14:11:31.8644097Z --- lean peak RSS samples (kB, module)
+2026-12-27T14:11:31.8644477Z 1798380469 43732 --version
+2026-12-27T14:11:31.8644758Z 1798380470 253148 Chain.lean
+2026-12-27T14:11:31.8645054Z 1798380474 380300 Table4.lean
+2026-12-27T14:11:31.8645338Z 1798380475 526556 Table4.lean
+2026-12-27T14:11:31.8645618Z 1798380501 609472 CubeD.lean
+2026-12-27T14:11:31.8645906Z 1798380503 658860 DialsD.lean
+2026-12-27T14:11:31.8646186Z 1798380504 841376 DialsD.lean
+2026-12-27T14:11:31.8646465Z 1798380505 1035816 DialsD.lean
+2026-12-27T14:11:31.8646747Z 1798380507 1222500 DialsD.lean
+2026-12-27T14:11:31.8647053Z 1798380508 1384000 DialsD.lean
+2026-12-27T14:11:31.8647326Z 1798380509 1576864 DialsD.lean
+2026-12-27T14:11:31.8647605Z 1798380510 1756188 DialsD.lean
+2026-12-27T14:11:31.8647879Z 1798380511 1939660 DialsD.lean
+2026-12-27T14:11:31.8648171Z 1798380512 2121496 DialsD.lean
+2026-12-27T14:11:31.8648457Z 1798380513 2294608 DialsD.lean
+2026-12-27T14:11:31.8648740Z 1798380514 2423732 DialsD.lean
+2026-12-27T14:11:31.8649023Z 1798380515 2598536 DialsD.lean
+2026-12-27T14:11:31.8649306Z 1798380516 2783480 DialsD.lean
+2026-12-27T14:11:31.8649585Z 1798380517 2965200 DialsD.lean
+2026-12-27T14:11:31.8649859Z 1798380518 3068088 DialsD.lean
+2026-12-27T14:11:31.8650136Z 1798380567 3287000 A31E.lean
+2026-12-27T14:11:31.8650596Z 1798380577 3907516 A37E.lean
+2026-12-27T14:11:31.8650877Z 1798380578 4954940 A37E.lean
+2026-12-27T14:11:31.8651148Z 1798380579 6184028 A37E.lean
+2026-12-27T14:11:31.8652660Z 1798380581 6893724 A37E.lean
+2026-12-27T14:11:31.8652992Z 1798380582 7011344 A37E.lean
+2026-12-27T14:11:31.8653278Z 1798380583 7129980 A37E.lean
+2026-12-27T14:11:31.9170164Z 1798380585 7209104 A37E.lean
+2026-12-27T14:15:21.8413805Z RUN 2 ELAPSED 230 s
+2026-12-27T14:15:21.8425695Z PASS manifest 132
+2026-12-27T14:15:21.8431548Z 2 1 {'nodes': 1, 'free': 1}
+2026-12-27T14:15:21.8433952Z 3 3 {'nodes': 1, 'pack': 1}
+2026-12-27T14:15:21.8435989Z 4 36 {'nodes': 201, 'pack': 100, 'free': 1}
+2026-12-27T14:15:21.8438276Z five 41425 [('align', 5230), ('core2', 6534), ('core3', 1400), ('draw1', 1680), ('draw2', 503), ('free', 17625), ('near', 7228), ('repeat', 1225)]
+2026-12-27T14:15:21.8440251Z rejected mixed-step rule: one singleton and two different steps cover all five
+2026-12-27T14:15:21.8442478Z quota [('composite', 2085), ('paid', 5010), ('shift_or_reduced_grid', 2473), ('total', 7004)]
+2026-12-27T14:15:21.8444455Z examples [('OPEN', 1), ('hit', 27)]
+2026-12-27T14:15:21.8448085Z base13, 30038, old D3 only
+2026-12-27T14:15:21.8450351Z guard6 ordered by max then lex, distinct primitive and max<5*penultimate 126256 (4, 11, 13, 17, 30)
+2026-12-27T14:15:21.8460833Z PASS scoped checks only. WHY OPEN.
+2026-12-27T14:15:21.8462713Z types 60 39 99 ordered 35283600 pair masks 1761 4815 min hits 1
+2026-12-27T14:15:21.8464665Z odd grid 172800 [('division', 12239), ('found', 160281), ('quarter', 280)]
+2026-12-27T14:15:21.8468065Z all positive distinct <=30 142506 [('direct', 54296), ('fastest', 1), ('half', 31983), ('multiple', 21146), ('near', 8), ('parity', 17560), ('thirty', 17512)]
+2026-12-27T14:15:21.8470983Z signed scaled large 3000 [('direct', 109), ('half', 738), ('multiple', 1144), ('parity', 765), ('thirty', 244)]
+2026-12-27T14:15:21.8473391Z guard6 | (4, 11, 13, 17, 30) | thirty | 61/180 | [384, 294, 438, 258, 180]
+2026-12-27T14:15:21.8476783Z PASS six-reader tests
+2026-12-27T14:15:21.8478424Z targeted 21
+2026-12-27T14:15:21.8478618Z exhaustive 1..25 177100
+2026-12-27T14:15:21.8480674Z stress 2400 total 179521
+2026-12-27T14:15:21.8482632Z [('direct', 75015), ('grid1-13', 79364), ('grid1-19', 39), ('grid1-25', 3), ('grid1-31', 1), ('grid1-37', 1), ('grid2-13', 61), ('grid2-17', 8), ('grid2-19', 2), ('grid2-29', 1), ('grid2-31', 1), ('grid2-37', 1), ('grid2-41', 1), ('grid2-43', 1), ('grid2-5', 22078), ('lower', 1), ('turn3', 2141), ('turn4', 201), ('turn5', 601)]
+2026-12-27T14:15:21.8484987Z PASS Lean Chain
+2026-12-27T14:15:21.8486619Z PASS Lean Z
+2026-12-27T14:15:21.8486875Z PASS Lean Capped11
+2026-12-27T14:15:21.8494854Z PASS Lean Tree11
+2026-12-27T14:15:21.8496308Z PASS Lean Table2
+2026-12-27T14:15:21.8500712Z PASS Lean Table3
+2026-12-27T14:15:21.8523617Z PASS Lean Table4
+2026-12-27T14:15:21.8539489Z PASS Lean Merge12
+2026-12-27T14:15:21.8546011Z PASS Lean DistanceB
+2026-12-27T14:15:21.8552500Z PASS Lean BoxesB
+2026-12-27T14:15:21.8554604Z PASS Lean SelectB
+2026-12-27T14:15:21.8556396Z PASS Lean ReturnB
+2026-12-27T14:15:21.8558620Z PASS Lean GateB
+2026-12-27T14:15:21.8562231Z PASS Lean InductB
+2026-12-27T14:15:21.8563800Z PASS Lean HeightB
+2026-12-27T14:15:21.8564406Z PASS Lean ReaderB
+2026-12-27T14:15:21.8564586Z PASS Lean FiniteB
+2026-12-27T14:15:21.8564754Z PASS Lean FinishB
+2026-12-27T14:15:21.8564962Z PASS Lean TiltC
+2026-12-27T14:15:21.8565220Z PASS Lean SlotsC
+2026-12-27T14:15:21.8565465Z PASS Lean QuotaC
+2026-12-27T14:15:21.8565686Z PASS Lean FifthC
+2026-12-27T14:15:21.8565899Z PASS Lean MasksC
+2026-12-27T14:15:21.8566076Z PASS Lean AlignC
+2026-12-27T14:15:21.8566240Z PASS Lean PairC
+2026-12-27T14:15:21.8566402Z PASS Lean FiveAllC
+2026-12-27T14:15:21.8566570Z PASS Lean BridgeC
+2026-12-27T14:15:21.8566734Z PASS Lean GuardC
+2026-12-27T14:15:21.8566935Z PASS Lean CoreD
+2026-12-27T14:15:21.8567143Z PASS Lean CubeD
+2026-12-27T14:15:21.8567351Z PASS Lean DialsD
+2026-12-27T14:15:21.8567579Z PASS Lean SingleD
+2026-12-27T14:15:21.8567752Z PASS Lean LiftD
+2026-12-27T14:15:21.8567919Z PASS Lean OrbitD
+2026-12-27T14:15:21.8568086Z PASS Lean QuarterD
+2026-12-27T14:15:21.8568256Z PASS Lean SpacingD
+2026-12-27T14:15:21.8568431Z PASS Lean DoubleD
+2026-12-27T14:15:21.8568629Z PASS Lean CycleD
+2026-12-27T14:15:21.8568855Z PASS Lean SixAllD
+2026-12-27T14:15:21.8569087Z PASS Lean DeckE
+2026-12-27T14:15:21.8569347Z PASS Lean PackE
+2026-12-27T14:15:21.8570818Z PASS Lean SpeedE
+2026-12-27T14:15:21.8571178Z PASS Lean FastE
+2026-12-27T14:15:21.8571414Z PASS Lean ScaleE
+2026-12-27T14:15:21.8573356Z PASS Lean PayE
+2026-12-27T14:15:21.8574887Z PASS Lean RotateE
+2026-12-27T14:15:21.8575212Z PASS Lean SmallE
+2026-12-27T14:15:21.8576728Z PASS Lean A25E
+2026-12-27T14:15:21.8576964Z PASS Lean A31E
+2026-12-27T14:15:21.8579554Z PASS Lean A37E
+2026-12-27T14:15:21.8581142Z PASS Lean B29E
+2026-12-27T14:15:21.8581417Z PASS Lean B31E
+2026-12-27T14:15:21.8581654Z PASS Lean B37E
+2026-12-27T14:15:21.8581893Z PASS Lean B41E
+2026-12-27T14:15:21.8583470Z PASS Lean B43E
+2026-12-27T14:15:21.8583753Z PASS Lean CheckE
+2026-12-27T14:15:21.8583942Z PASS Lean SevenAllE
+2026-12-27T14:15:21.8587221Z PASS axiom reports 304 old GateB 62 additional namespace checks 75
+2026-12-27T14:15:21.8589015Z PASS SixD axiom reports 66
+2026-12-27T14:15:21.8589504Z PASS KEY-14 seven runners, signed speeds, seventh box. General existence OPEN.
+2026-12-27T14:15:21.8590005Z 	Elapsed (wall clock) time (h:mm:ss or m:ss): 3:49.94
+2026-12-27T14:15:21.8592327Z 	Maximum resident set size (kbytes): 7234440
+2026-12-27T14:15:21.8592865Z --- lean peak RSS samples (kB, module)
+2026-12-27T14:15:21.8593157Z SAME OUTPUT x2
+2026-12-27T14:15:21.8594927Z PASS KEY-14 seven runners, signed speeds, seventh box. General existence OPEN.
+2026-12-27T14:15:26.9594294Z Post job cleanup.
+2026-12-27T14:15:27.2424388Z [command]/usr/bin/git version
+2026-12-27T14:15:27.2581189Z git version 2.56.1
+2026-12-27T14:15:27.2604387Z Temporarily overriding HOME='/home/runner/work/_temp/771f6dca-95e8-4b36-aeaf-793deac83e7c' before making global git config changes
+2026-12-27T14:15:27.2611836Z Adding repository directory to the temporary git global config as a safe directory
+2026-12-27T14:15:27.2617153Z [command]/usr/bin/git config --global --add safe.directory /home/runner/work/pt019-archive/pt019-archive
+2026-12-27T14:15:27.2701144Z [command]/usr/bin/git config --local --name-only --get-regexp core\.sshCommand
+2026-12-27T14:15:27.2740759Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'core\.sshCommand' && git config --local --unset-all 'core.sshCommand' || :"
+2026-12-27T14:15:27.3252334Z [command]/usr/bin/git config --local --name-only --get-regexp http\.https\:\/\/github\.com\/\.extraheader
+2026-12-27T14:15:27.3262200Z http.https://github.com/.extraheader
+2026-12-27T14:15:27.3273557Z [command]/usr/bin/git config --local --unset-all http.https://github.com/.extraheader
+2026-12-27T14:15:27.3306463Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'http\.https\:\/\/github\.com\/\.extraheader' && git config --local --unset-all 'http.https://github.com/.extraheader' || :"
+2026-12-27T14:15:27.3552337Z [command]/usr/bin/git config --local --name-only --get-regexp ^includeIf\.gitdir:
+2026-12-27T14:15:27.3576470Z [command]/usr/bin/git submodule foreach --recursive git config --local --show-origin --name-only --get-regexp remote.origin.url
+2026-12-27T14:15:27.4024090Z Cleaning up orphan processes
+2026-12-27T14:15:27.4611435Z Terminate orphan process: pid (2520) (bash)
+2026-12-27T14:15:27.4666762Z Terminate orphan process: pid (8778) (sleep)
+2026-12-27T14:15:27.4861105Z ##[warning]Node.js 20 is deprecated. The following actions target Node.js 20 but are being forced to run on Node.js 24: actions/checkout@v4. For more information see: https://github.blog/changelog/2025-09-19-deprecation-of-node-20-on-github-actions-runners/

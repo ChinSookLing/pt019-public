@@ -1,0 +1,29 @@
+{
+ "mode": "edge",
+ "seed": 3,
+ "n": 20,
+ "wall_s": 0.4,
+ "python": "3.13.5",
+ "recursionlimit": 1000,
+ "bind": "Q111 CL7 BIND a49=v2 poly45 a9ce1a4c46adc9ac8a968fee28c8d4385eb313295dcc01eb093284d12a53e44e (zip a67b381d087f3cf3ea6fbede520390f6fdd0c45fff6e956de06cd4507ab7bff6) | c45 t7 da69f1048267c0ef599d2507e74465b9a84372d579a20ad78b9e2974dbc28f46 (zip 39e22f4e8f46d6a2186b6a61e9745329a42e88521cd8cbb783fc54d0dfa1bfdd) | cl7load 7272416bc0803fcafe5806f757817b9d84b4513d3858443b2739d9b4261ef4b0 | recursionlimit 1000",
+ "counters": {
+  "branch.finite": 3173,
+  "certify.branch.finite": 3173,
+  "certify.calls": 3173,
+  "certify.distinct.3": 197,
+  "certify.distinct.4": 414,
+  "certify.distinct.5": 2562,
+  "certify.padded": 611
+ },
+ "extra": {
+  "certify.route.LR2-SQ": 1321,
+  "certify.route.table": 1852,
+  "d4.witness.calls": 1852
+ },
+ "max_input": {
+  "certify": 17
+ },
+ "pair_phase_hits": 1852,
+ "chain_exceptions": 0,
+ "exc": []
+}

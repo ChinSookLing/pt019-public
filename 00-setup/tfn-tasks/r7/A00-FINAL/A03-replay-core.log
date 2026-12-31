@@ -1,0 +1,61 @@
+PT019-R6-A00.zip: OK
+PT019-R7-A00-FINAL.md: OK
+proof/A00-Math.md: OK
+proof/A08.md: OK
+proof/Critical.md: OK
+proof/Gate.lean: OK
+proof/OddRank.md: OK
+proof/Pair.md: OK
+proof/Short.md: OK
+tests/a08.json: OK
+tests/a08audit.py: OK
+tests/a08audit.txt: OK
+tests/check.py: OK
+tests/check.txt: OK
+tests/guards.py: OK
+tests/guards.txt: OK
+tests/pair.py: OK
+tests/pair.txt: OK
+tests/pivot.py: OK
+tests/pivot.txt: OK
+tests/puck.py: OK
+tests/puck.txt: OK
+tests/short.py: OK
+tests/short.txt: OK
+tests/width.py: OK
+tests/width.txt: OK
+cards/00-Astra.txt: OK
+cards/01-Neon.txt: OK
+cards/02-Opus.txt: OK
+cards/03-Hesper.txt: OK
+cards/04-Kimi.txt: OK
+cards/05-DeepSeek.txt: OK
+cards/06-Xiaoji.txt: OK
+cards/Bill.txt: OK
+cards/Fable.txt: OK
+cards/GLM.txt: OK
+cards/Grok.txt: OK
+cards/Puck.txt: OK
+cards/Qwen.txt: OK
+cards/Sol.txt: OK
+replay.sh: OK
+check TEST PASS
+guards TEST PASS
+pair TEST PASS
+pivot TEST PASS
+short TEST PASS
+width TEST PASS
+puck TEST PASS
+Lean (version 4.16.0, aarch64-unknown-linux-gnu, commit 128a1e6b0a82, Release)
+'PT019Spec.R7.puckHole' depends on axioms: [propext, Quot.sound]
+'PT019Spec.R7.puckTwelve' depends on axioms: [propext, Quot.sound]
+'PT019Spec.R7.coreNamed' depends on axioms: [propext, Quot.sound]
+'PT019Spec.R7.holeRead' depends on axioms: [propext, Quot.sound]
+'PT019Spec.R7.holeBox' depends on axioms: [propext, Quot.sound]
+'PT019Spec.R7.reduce' depends on axioms: [propext, Quot.sound]
+'PT019Spec.R7.strict' depends on axioms: [propext, Quot.sound]
+'PT019Spec.R7.demoByFormula' depends on axioms: [propext, Quot.sound]
+'PT019Spec.R7.afterIff' depends on axioms: [propext, Quot.sound]
+'PT019Spec.R7.afterClose' depends on axioms: [propext, Quot.sound]
+R7 Gate lean dependency checks 10/10 PASS
+rc=0

@@ -1,0 +1,9 @@
+run	d	nodes	inP@L218 max/node	C(6,d) 2^d	nodes over cap	inP@L218 total	inP@L285 max/node	inP@L285 total	inP PY_START != L218+L285 (nodes)	L193 leaf tests	L295 sorts	L295 key evals	L302 execs	max depth
+CL7v6+FP1:edge	1	15	0	0	0	0	0	0	0	0	0	0	0	6
+CL7v6+FP1:edge	2	56	60	60	0	2756	1	51	0	0	36	17	15	5
+CL7v6+FP1:edge	3	87	144	160	0	8680	1	87	0	0	42	70	56	4
+CL7v6+FP1:edge	4	202	224	240	0	24752	1	202	0	0	95	185	87	3
+CL7v6+FP1:edge	5	474	160	192	0	48992	1	474	0	0	205	438	202	2
+CL7v6+FP1:edge	6	1067	64	64	0	68288	1	1067	0	0	493	1073	474	1
+CL7v6+FP1:replay45	5	4	96	192	0	384	1	4	0	0	0	0	0	2
+CL7v6+FP1:replay45	6	14	64	64	0	896	1	14	0	0	4	8	4	1

@@ -1,0 +1,67 @@
+v10_line	v8_line	group	op_kind	condition	ran_chain6	ran_chain6b	ran_chain6s	ran_chain6diag	ran_chain6noenv	ran_edge	ran_zr7	ran_zr8	ran_e0	note	v10_text
+169	153	USE_ZR	container (module constant)	module load; L756 rebinds False for sample-signed	1	1	1	1	1	1	1	1	1	selects the L524 / L532 / L561 branches	USE_ZR = True
+275	239	rank2 F5 (Qwen 02)	arith (f5_time -> F5int core + adapter; 2 Fraction mul)	every certify2 call (dim1-3 rank-2 endpoint L562, dim4 L579, edge)	1	1	1	1	1	1	0	0	0	v8 L239; F5 rank2 core counted once per certify2	t = f5_time(v, 'certify2'); th = (t * w[0], t * w[1])
+287	251	common tail (Qwen 05)	arith (ok_closed + check6 closed acceptance)	every certify2 call	1	1	1	1	1	1	0	0	0	v8 L251; one family common term	assert M.ok_closed(u, a_, D_) and check6(u, a_, D_)
+317	280	high-rank F5	arith (f5_time per visited rank) + formatting (site tag umn_r%d)	every umn_r call: _chain L522 per visited rank r>=3; zr_stress L732	1	1	1	1	1	0	1	1	0	ZR early success at rank r skips lower ranks and rank 2	t = f5_time(v, 'umn_r%d' % r); th = [t * c for c in w]
+346	repl 309	D1 diag gate	container (os.environ read) + cmp	every relation_basis call r in (3,4)	1	1	1	1	1	0	1	1	0	v10 new; v8 L309-310 removed from default path	if os.environ.get('PT019_DIAG_PW') == '1':              # Q178 (D1): diagnostic only, off the priced
+347	repl 309	D1 diag	arith (reduced_relations: int_kernel + pairwise reduction while loop)	env PT019_DIAG_PW=1 only	0	0	0	1	0	0	0	0	0	off the priced path by default	P = reduced_relations(x)                           # diagnostic comparison only (Q095 basis)
+348	repl 309	D1 diag	container (BASIS counters) + cmp (list compare)	env PT019_DIAG_PW=1 only	0	0	0	1	0	0	0	0	0		BASIS['pw_same_b1'] += int(P[0] == R[0] or [-c for c in P[0]] == R[0]); BASIS['pw_same_basis'] += in
+524	486	USE_ZR default branch	arith (zr_readout) | container (tuple (None, F(-1)))	True: zr_readout; False: constant tuple, no readout	1	1	1	1	1	0	0	0	0		t, dist = zr_readout(x, th0, rho, Mrel) if USE_ZR else (None, F(-1))
+529	repl 491	log	formatting (_ff, _fi x3; bit_length arith inside helpers)	ZR fired (USE_ZR True only)	1	1	0	1	1	0	0	0	0	v8 L491 repriced by V2	log.append('rank %d: ZR readout fired (dist %s < rho=1/%s), t=%s/%s' % (r, _ff(dist), _fi(rho.denomi
+530	492	ZR exit	control (return)	ZR fired	1	1	0	1	1	0	0	0	0		return t.numerator, t.denominator, 'ZR'
+531	repl 493	log/diag	container (STATS counters, list append) + arith (rho*sum|b1|, _fl bit_length)	ZR not fired: every failed rank, BOTH configs (False: always)	1	1	1	1	1	0	0	0	0	v8 L493 repriced by V2; diagnostic arithmetic runs on both configs	STATS['zr_fail'] += 1; STATS['zr_fail_ratio'].append(_fl(rho * sum(map(abs, b1))))
+532	494	USE_ZR branch	control	ZR not fired	1	1	1	1	1	0	0	0	0		if USE_ZR:
+533	495	USE_ZR default branch	arith (fail_check: lll34 + zr_readout + rel_valid + bound_ok; FCHK container append)	USE_ZR True and ZR failed	1	1	0	1	1	0	0	0	0	CP04 row fail_check extra LLL/ZR + validation	fc = fail_check('chain', tuple(u), x, r, th0, rho, L, Mrel)
+534	repl 496	log	formatting (_fi, _ff) + arith (rho*sum|b1| again) + container (fc[] reads)	USE_ZR True and ZR failed	1	1	0	1	1	0	0	0	0	v8 L496 repriced	log.append('rank %d: UMN-r rho=1/%s (tau=%d); ZR failed (dist %s); shortest reduced relation |b1|_in
+535	497	log	formatting (string literal continuation)	same as L534	0	0	0	0	0	0	0	0	0	continuation line of the L534 statement: CPython 3.12 emits no own LINE event, ran_* = 0 is a tool artefact; executes with L534	'FAILCHK rel=%d basis(signed cond)=%d bound(%s)=%d'
+536	repl 498	log	formatting + arith (rho*sum|b1| recomputed)	same as L534	1	1	0	1	1	0	0	0	0	v8 L498 repriced	% (r, _fi(rho.denominator), tau, _ff(dist), _fi(h1), _ff(rho * sum(map(abs, b1))), fc['rel'], fc['ba
+537	499	log	formatting + container (fc reads)	same as L534	1	1	0	1	1	0	0	0	0		fc['bound_txt'], fc['bound']))
+538	500	USE_ZR default branch / guard	container read + cmp	USE_ZR True and ZR failed	1	1	0	1	1	0	0	0	0	fail_check bound (|b1|_inf < 130L r=4, <= 30L r=3)	if not fc['bound']:
+539	501	guard exit	control (raise ZRBound) + formatting	bound false: not reached on any replay	0	0	0	0	0	0	0	0	0	exclusive exit	raise ZRBound('rank %d ZR failure with |b1|_inf=%d outside %s' % (r, h1, fc['bound_txt']))
+540	502	USE_ZR False branch	control (else)	USE_ZR False and ZR not fired	0	0	0	0	0	0	0	0	0	`else:` has no LINE event in CPython 3.12; ran_* = 0 is a tool artefact; branch body L541-545 ran on chain6s	else:
+541	503	USE_ZR False branch	arith (2 x zr_readout + 1 x lll34), diagnostic only	USE_ZR False	0	0	1	0	0	0	0	0	0	Qwen 08: two reads + one lll34	tz, _ = zr_readout(x, th0, rho, Mrel); Bs, _ = lll34(x); ts, _ = zr_readout(x, th0, rho, Bs)   # dia
+542	504	USE_ZR False branch / log	container (NOZR dict append) + arith (1 mul + 1 cmp: 130*L or 30*L)	USE_ZR False	0	0	1	0	0	0	0	0	0		NOZR.append(dict(u=tuple(u), r=r, L=L, h=h1, bound=(h1 < 130 * L if r == 4 else h1 <= 30 * L),
+543	505	USE_ZR False branch	container (dict fields)	USE_ZR False	0	0	1	0	0	0	0	0	0		zr_close=int(tz is not None), s_close=int(ts is not None)))
+544	506	USE_ZR False branch / log	formatting (%d, %.3g) + arith (rho*sum|b1|, float())	USE_ZR False	0	0	1	0	0	0	0	0	0	not covered by V2: float(q) and %d stay unguarded here	log.append('rank %d: UMN-r rho=1/%d (tau=%d); ZR not run (sample-signed); shortest reduced relation 
+545	507	USE_ZR False branch / log	formatting (continuation)	USE_ZR False	0	0	1	0	0	0	0	0	0		% (r, rho.denominator, tau, h1, float(rho * sum(map(abs, b1)))))
+546	508	L146 guard	arith (zrd4.failure_ok L83: rho^2 |b1|_2^2 inequality)	every C3 descent, BOTH configs	1	1	1	1	1	0	0	0	0	v8 L508; frozen guard	ok146, _r146 = Z.failure_ok(r, rho, b1)                    # Q161: frozen zrd4.chain_noscan L146 gua
+547	509	L146 guard	cmp (assert); tuple build only on failure	every C3 descent, BOTH configs	1	1	1	1	1	0	0	0	0		assert ok146, ('frozen zrd4 L146 failure_ok violated before local C3', r, tuple(u), tuple(b1))
+548	510	L146 guard	container (L146CHK counter)	every C3 descent, BOTH configs	1	1	1	1	1	0	0	0	0		L146CHK[r] += 1
+549	511	C3 update	container (copies of x, A)	every C3 descent	1	1	1	1	1	0	0	0	0		x_old, A_old = list(x), [list(rw) for rw in A]
+550	512	C3 update	container + arith (gcd init)	every C3 descent	1	1	1	1	1	0	0	0	0		c = list(b1); g = 0
+551	513	C3 update	arith (r gcd)	every C3 descent	1	1	1	1	1	0	0	0	0		for z in c: g = gcd(g, z)
+552	514	C3 update	arith (r exact div)	every C3 descent	1	1	1	1	1	0	0	0	0		c = [z // g for z in c]
+553	515	C3 update	arith (int_kernel([c], r) saturated) + container (transpose)	every C3 descent	1	1	1	1	1	0	0	0	0	v8 L515	B = M.int_kernel([c], r); Bm = [[B[q][i] for q in range(r - 1)] for i in range(r)]
+554	516	C3 update	arith (A <- A*Bm: n(r-1)r mul, n(r-1)(r-1) add)	every C3 descent	1	1	1	1	1	0	0	0	0		A = [[sum(A[row][i] * Bm[i][q] for i in range(r)) for q in range(r - 1)] for row in range(n)]
+555	517	C3 update	arith (solve: Fraction Gauss-Jordan + integrality + n dots) + container (STATS)	every C3 descent	1	1	1	1	1	0	0	0	0		x = solve(A, u); r -= 1; STATS['descents'] += 1
+556	518	C3 check	arith (gcd init)	every C3 descent	1	1	1	1	1	0	0	0	0		g = 0
+557	519	C3 check	arith (r-1 gcd)	every C3 descent	1	1	1	1	1	0	0	0	0		for z in x: g = gcd(g, z)
+558	520	C3 check (Qwen 07)	arith (any rows, rank_exact(A)) + cmp (assert)	every C3 descent, BOTH configs	1	1	1	1	1	0	0	0	0	diagnostic arithmetic: rank check	assert g == 1 and all(any(rw) for rw in A) and M.rank_exact(A) == r
+559	521	C3 check (Qwen 07)	arith (rank_exact(A) again, n dots of width r-1, list compare)	every C3 descent, BOTH configs	1	1	1	1	1	0	0	0	0	drop flag computed even when USE_ZR False	drop = (g == 1 and all(any(rw) for rw in A) and M.rank_exact(A) == r and [dot(rw, x) for rw in A] ==
+560	522	C3 check (Qwen 07)	arith (gcd(*c), dot(c, x_old))	every C3 descent, BOTH configs	1	1	1	1	1	0	0	0	0		and gcd(*c) == 1 and dot(c, x_old) == 0)
+561	523	USE_ZR	container (FCHK[-1] write)	USE_ZR True only	1	1	1	1	1	0	0	0	0		if USE_ZR: FCHK[-1]['drop'] = int(drop)
+562	524	rank-2 endpoint	arith (certify2)	dim1-3 after descent to rank 2	1	1	1	1	1	0	0	0	0		how, a_, D_, L = certify2(u, A, x)
+563	repl 525	log	formatting (_fi x6) + arith (|x0|+|x1|, 15*L)	every dim1-3 chain reaching rank 2	1	1	1	1	1	0	0	0	0	v8 L525 repriced	log.append('rank 2: %s witness %s/%s (L=%s |x|_1=%s 15L=%s)' % (how, _fi(a_), _fi(D_), _fi(L), _fi(a
+571	532	dim4 entry (Qwen 06)	control (d == 4)	every handle call	1	1	1	1	1	0	0	0	0	v8 L532	if d == 4:
+572	533	dim4 entry	arith (gcd init)	dim 4	1	1	1	1	1	0	0	0	0		g = 0
+573	534	dim4 entry	arith (5 gcd)	dim 4	1	1	1	1	1	0	0	0	0		for v in u: g = gcd(g, v)
+574	535	dim4 entry / diag (Qwen 07)	arith (5 squares, sum, g*g, floordiv, 634^4) + cmp	dim 4	1	1	1	1	1	0	0	0	0	K1(6) check; v8 L535	assert sum(v * v for v in u) // (g * g) <= K1BOUND ** 4                   # K1(6): ||g||_2 <= 634^2
+575	536	dim4 entry	arith (basis_rows greedy rank) + cmp	dim 4	1	1	1	1	1	0	0	0	0		Bl = M.basis_rows(lv); assert len(Bl) == 4
+576	537	dim4 entry / diag	container (slice) + arith (rank_exact(three)) + cmp	dim 4	1	1	1	1	1	0	0	0	0	R12 fixed single deletion	three = Bl[:R12DROP]; assert len(three) == 3 and M.rank_exact(three) == 3          # Q137: delete Bl
+577	538	dim4 entry	arith (int_kernel(three, 5), solve) + container (transpose)	dim 4	1	1	1	1	1	0	0	0	0	v8 L538 (CP02 6.4 top kernel source)	Kk = M.int_kernel(three, n); A = [[Kk[q][i] for q in range(2)] for i in range(n)]; x = solve(A, u)
+578	539	dim4 entry / diag	arith (rank_exact(A), 5 dots) + cmp	dim 4	1	1	1	1	1	0	0	0	0		assert M.rank_exact(A) == 2 and [dot(rw, x) for rw in A] == list(u)
+579	540	dim4 entry	arith (certify2 -> L275 F5, L279/L282, L287)	dim 4	1	1	1	1	1	0	0	0	0		how, a_, D_, L = certify2(u, A, x)
+580	541	dim4 entry	arith (ok_closed again; duplicates L287)	dim 4	1	1	1	1	1	0	0	0	0	conservative double count	assert M.ok_closed(u, a_, D_)
+581	542	dim4 diag / log	container (R12REC append, tuples) + arith (rank_exact(A) third time)	dim 4	1	1	1	1	1	0	0	0	0	record only	R12REC.append((tuple(u), [tuple(b) for b in Bl], R12DROP, tuple(Bl[R12DROP]), M.rank_exact(A), how, 
+582	543	dim4 log	container (os.environ read)	dim 4	1	1	1	1	1	0	0	0	0		_t = os.environ.get('Q137_R12TSV')
+583	544	dim4 log	control	dim 4	1	1	1	1	1	0	0	0	0		if _t:
+584	545	dim4 log	write (open file append)	dim 4 and env Q137_R12TSV set (set by RUN178 / Q212 harness)	1	1	1	0	0	0	0	0	0		with open(_t, 'a') as f:
+585	546	dim4 log / diag	write + formatting (%s/%d joins) + arith (rank_exact(A) fourth time)	dim 4 and env Q137_R12TSV set	1	1	1	0	0	0	0	0	0		f.write('%s\t%s\t%d\t%s\t%d\t%s\t%d\t%d\n' % (','.join(map(str, u)), ';'.join(','.join(map(str, b)) 
+586	547	dim4 log	formatting (continuation)	dim 4 and env Q137_R12TSV set	1	1	1	0	0	0	0	0	0		R12DROP, ','.join(map(str, Bl[R12DROP])), M.rank_exact(A), how, a_, D_))
+587	548	dim4 log / diag	formatting (%d) + arith (sum v^2 // g^2 recomputed)	dim 4	1	1	1	1	1	0	0	0	0	not V2-guarded (%d on a_, D_)	log.append('dim 4: K1 ok (|g|^2=%d <= 634^4); R12 single drop (canonical order, drop=%d last): %s wi
+588	549	dim4 log	formatting (continuation)	dim 4	1	1	1	1	1	0	0	0	0		% (sum(v * v for v in u) // (g * g), R12DROP, how, a_, D_))
+589	550	dim4 exit	control (return)	dim 4	1	1	1	1	1	0	0	0	0		return log, how
+590	551	dim1-3 entry (Qwen 06)	arith (basis_rows) + arith (n - d)	dim 1, 2, 3	1	1	1	1	1	0	0	0	0	v8 L551	Bl = M.basis_rows(lv); r = n - d
+591	552	dim1-3 entry	arith (int_kernel(Bl, 5), solve) + container (transpose)	dim 1, 2, 3	1	1	1	1	1	0	0	0	0	v8 L552 (CP02 6.1-6.3 top kernel source)	Kk = M.int_kernel(Bl, n); A = [[Kk[q][i] for q in range(r)] for i in range(n)]; x = solve(A, u)
+592	553	dim1-3 entry	arith (chain -> _chain) + container (CHAINREC append L516)	dim 1, 2, 3	1	1	1	1	1	0	0	0	0		a_, D_, how = chain(u, A, x, log)
+593	554	dim1-3 exit	arith (ok_closed + check6; duplicates L287 or L528)	dim 1, 2, 3	1	1	1	1	1	0	0	0	0	conservative double count	assert M.ok_closed(u, a_, D_) and check6(u, a_, D_)

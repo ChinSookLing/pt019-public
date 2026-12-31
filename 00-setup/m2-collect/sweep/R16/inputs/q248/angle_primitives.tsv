@@ -1,0 +1,40 @@
+dim	rank	source	operation	count	operand_bits	raw_temp_bits	model	coeff_c0_c4	scope
+1	2	umn_v2:24	F(-a,b) or F(0)	6	1392*b^0	2785*b^0	Phi_V2	519217681920,0,0,0,0	one key construction per row; non-axis max; axis alternative not extra
+1	2	umn_v2:24	new zero test and numerator negation	12	1392*b^0	1392*b^0	A	16716,0,0,0,0	old L23 half-plane slot retained; separate L24 operations
+1	2	umn_v2:27	outer tuple comparisons	12	1391*b^0	2783*b^0	ls312 E(6) * tuplecmp	46671456,0,0,0,0	conditional; equality/tag/tie/ordering accounted; no actual sorting implementation proof
+1	3	g2cl7_v4:63,66-67	replace old 9F per row by 11F; net +2	12	765*b^0	1531*b^0	Phi_V2	172731688608,0,0,0,0	old 54 slots retained via replacement, not charged twice; shared determinant denominator
+1	3	g2cl7_v4:67	F(Fraction) copy or axis F(0)	6	765*b^0	765*b^0	CONS	4596,0,0,0,0	distinct from CL6 GSO D1; axis and non-axis exclusive
+1	3	g2cl7_v4:66-67	mixed int conversions and unary sign reserve	54	765*b^0	1531*b^0	A	41364,0,0,0,0	per row <=8 int conversions + one unary -s; conservative separate constructor/control price
+1	3	g2cl7_v4:68	outer tuple comparisons	12	763*b^0	1527*b^0	ls312 E(6) * tuplecmp	14100864,0,0,0,0	conditional; equality/tag/tie/ordering accounted; no actual sorting implementation proof
+1	4	g2cl7_v4:63,66-67	replace old 9F per row by 11F; net +2	12	197*b^0	395*b^0	Phi_V2	2990196000,0,0,0,0	old 54 slots retained via replacement, not charged twice; shared determinant denominator
+1	4	g2cl7_v4:67	F(Fraction) copy or axis F(0)	6	197*b^0	197*b^0	CONS	1188,0,0,0,0	distinct from CL6 GSO D1; axis and non-axis exclusive
+1	4	g2cl7_v4:66-67	mixed int conversions and unary sign reserve	54	197*b^0	395*b^0	A	10692,0,0,0,0	per row <=8 int conversions + one unary -s; conservative separate constructor/control price
+1	4	g2cl7_v4:68	outer tuple comparisons	12	195*b^0	391*b^0	ls312 E(6) * tuplecmp	945984,0,0,0,0	conditional; equality/tag/tie/ordering accounted; no actual sorting implementation proof
+1	5	g2cl7_v4:63,66-67	replace old 9F per row by 11F; net +2	12	37*b^0	75*b^0	Phi_V2	21422880,0,0,0,0	old 54 slots retained via replacement, not charged twice; shared determinant denominator
+1	5	g2cl7_v4:67	F(Fraction) copy or axis F(0)	6	37*b^0	37*b^0	CONS	228,0,0,0,0	distinct from CL6 GSO D1; axis and non-axis exclusive
+1	5	g2cl7_v4:66-67	mixed int conversions and unary sign reserve	54	37*b^0	75*b^0	A	2052,0,0,0,0	per row <=8 int conversions + one unary -s; conservative separate constructor/control price
+1	5	g2cl7_v4:68	outer tuple comparisons	12	35*b^0	71*b^0	ls312 E(6) * tuplecmp	35904,0,0,0,0	conditional; equality/tag/tie/ordering accounted; no actual sorting implementation proof
+2	2	umn_v2:24	F(-a,b) or F(0)	6	1124*b^0	2249*b^0	Phi_V2	273526956000,0,0,0,0	one key construction per row; non-axis max; axis alternative not extra
+2	2	umn_v2:24	new zero test and numerator negation	12	1124*b^0	1124*b^0	A	13500,0,0,0,0	old L23 half-plane slot retained; separate L24 operations
+2	2	umn_v2:27	outer tuple comparisons	12	1123*b^0	2247*b^0	ls312 E(6) * tuplecmp	30456384,0,0,0,0	conditional; equality/tag/tie/ordering accounted; no actual sorting implementation proof
+2	3	g2cl7_v4:63,66-67	replace old 9F per row by 11F; net +2	12	617*b^0	1235*b^0	Phi_V2	90726899040,0,0,0,0	old 54 slots retained via replacement, not charged twice; shared determinant denominator
+2	3	g2cl7_v4:67	F(Fraction) copy or axis F(0)	6	617*b^0	617*b^0	CONS	3708,0,0,0,0	distinct from CL6 GSO D1; axis and non-axis exclusive
+2	3	g2cl7_v4:66-67	mixed int conversions and unary sign reserve	54	617*b^0	1235*b^0	A	33372,0,0,0,0	per row <=8 int conversions + one unary -s; conservative separate constructor/control price
+2	3	g2cl7_v4:68	outer tuple comparisons	12	615*b^0	1231*b^0	ls312 E(6) * tuplecmp	9181344,0,0,0,0	conditional; equality/tag/tie/ordering accounted; no actual sorting implementation proof
+2	4	g2cl7_v4:63,66-67	replace old 9F per row by 11F; net +2	12	157*b^0	315*b^0	Phi_V2	1520629920,0,0,0,0	old 54 slots retained via replacement, not charged twice; shared determinant denominator
+2	4	g2cl7_v4:67	F(Fraction) copy or axis F(0)	6	157*b^0	157*b^0	CONS	948,0,0,0,0	distinct from CL6 GSO D1; axis and non-axis exclusive
+2	4	g2cl7_v4:66-67	mixed int conversions and unary sign reserve	54	157*b^0	315*b^0	A	8532,0,0,0,0	per row <=8 int conversions + one unary -s; conservative separate constructor/control price
+2	4	g2cl7_v4:68	outer tuple comparisons	12	155*b^0	311*b^0	ls312 E(6) * tuplecmp	603264,0,0,0,0	conditional; equality/tag/tie/ordering accounted; no actual sorting implementation proof
+3	2	umn_v2:24	F(-a,b) or F(0)	6	1063*b^0	2127*b^0	Phi_V2	231409555776,0,0,0,0	one key construction per row; non-axis max; axis alternative not extra
+3	2	umn_v2:24	new zero test and numerator negation	12	1063*b^0	1063*b^0	A	12768,0,0,0,0	old L23 half-plane slot retained; separate L24 operations
+3	2	umn_v2:27	outer tuple comparisons	12	1062*b^0	2125*b^0	ls312 E(6) * tuplecmp	27247296,0,0,0,0	conditional; equality/tag/tie/ordering accounted; no actual sorting implementation proof
+3	3	g2cl7_v4:63,66-67	replace old 9F per row by 11F; net +2	12	581*b^0	1163*b^0	Phi_V2	75782126880,0,0,0,0	old 54 slots retained via replacement, not charged twice; shared determinant denominator
+3	3	g2cl7_v4:67	F(Fraction) copy or axis F(0)	6	581*b^0	581*b^0	CONS	3492,0,0,0,0	distinct from CL6 GSO D1; axis and non-axis exclusive
+3	3	g2cl7_v4:66-67	mixed int conversions and unary sign reserve	54	581*b^0	1163*b^0	A	31428,0,0,0,0	per row <=8 int conversions + one unary -s; conservative separate constructor/control price
+3	3	g2cl7_v4:68	outer tuple comparisons	12	579*b^0	1159*b^0	ls312 E(6) * tuplecmp	8143680,0,0,0,0	conditional; equality/tag/tie/ordering accounted; no actual sorting implementation proof
+4	2	umn_v2:24	F(-a,b) or F(0)	6	21*b^0	43*b^0	Phi_V2	2104080,0,0,0,0	one key construction per row; non-axis max; axis alternative not extra
+4	2	umn_v2:24	new zero test and numerator negation	12	21*b^0	21*b^0	A	264,0,0,0,0	old L23 half-plane slot retained; separate L24 operations
+4	2	umn_v2:27	outer tuple comparisons	12	20*b^0	41*b^0	ls312 E(6) * tuplecmp	13584,0,0,0,0	conditional; equality/tag/tie/ordering accounted; no actual sorting implementation proof
+5	2	umn_v2:24	F(-a,b) or F(0)	6	21*b^0	43*b^0	Phi_V2	2104080,0,0,0,0	one key construction per row; non-axis max; axis alternative not extra
+5	2	umn_v2:24	new zero test and numerator negation	12	21*b^0	21*b^0	A	264,0,0,0,0	old L23 half-plane slot retained; separate L24 operations
+5	2	umn_v2:27	outer tuple comparisons	12	20*b^0	41*b^0	ls312 E(6) * tuplecmp	13584,0,0,0,0	conditional; equality/tag/tie/ordering accounted; no actual sorting implementation proof

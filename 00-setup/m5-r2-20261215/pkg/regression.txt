@@ -1,0 +1,5 @@
+old6434 6434 {'R1_sufficient': 6434}
+distinct16 26332 {'R1_sufficient': 26058, 'overlap': 274}
+fresh24 46942 {'R1_sufficient': 44656, 'overlap': 2286}
+holdout32 25334 {'R1_sufficient': 23240, 'overlap': 2094}
+Counter({'pair': 8939, 'polygon': 4797, 'nearest': 4579, 'lift': 346, 'max3': 2, 'max2': 2})

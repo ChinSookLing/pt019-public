@@ -1,0 +1,28 @@
+{
+ "kind": "nat",
+ "argv": [
+  "nat",
+  "stress",
+  "2",
+  "3000",
+  "stress"
+ ],
+ "wall_s": 118.9,
+ "result": {
+  "identical_to_q126": true
+ },
+ "status": {},
+ "closed": 0,
+ "eq": 0,
+ "by_dim_how": {},
+ "reduce12_per_input": {},
+ "calls": {},
+ "exc": {},
+ "dom_checks": {},
+ "R12CALLS_drop": {},
+ "plane7_sha": "6f9d792d68e634c9c48a4bc64dbd31316f45a1d3fef5342e4cbe4b6011034c1c",
+ "families": 0,
+ "prep_s_total": 0,
+ "prep_s_max": 0,
+ "r7_rows": 0
+}

@@ -1,0 +1,8 @@
+'MatrixCut.full_mono' depends on axioms: [propext, Quot.sound]
+'MatrixCut.word_hit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MatrixCut.win_iff_stop' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MatrixCut.keep_cut' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MatrixCut.lower_legal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MatrixCut.critical_floor' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MatrixCut.critical_change' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MatrixCut.critical_growth' depends on axioms: [propext, Quot.sound]

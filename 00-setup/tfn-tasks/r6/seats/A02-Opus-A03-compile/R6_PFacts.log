@@ -1,0 +1,4 @@
+'PT019Spec.R6PFacts.r13_only' depends on axioms: [propext, Quot.sound]
+'PT019Spec.R6PFacts.r55_only' depends on axioms: [propext, Quot.sound]
+'PT019Spec.R6PFacts.const_bits_le' depends on axioms: [propext, Quot.sound]
+'PT019Spec.R6PFacts.dim_sites' does not depend on any axioms

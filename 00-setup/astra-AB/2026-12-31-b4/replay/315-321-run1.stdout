@@ -1,0 +1,10 @@
+nine piece1 s0 0 q 0 base 0 extra 0 room 1/90 actual gap 1
+nine piece2 s0 0 q 0 base 0 extra 0 room 1/85 actual gap 0
+nine piece3 s0 0 q 0 base 0 extra 0 room 31/4590 actual gap 0
+nine uncut s0 2 q 1 base 1427/43605 extra 4/2907 room 4/135 actual gap 1
+V8 part1 s0 0 q 0 base 0 extra 0 room 0 actual gap 1
+V8 part2 s0 0 q 0 base 0 extra 0 room 0 actual gap 1
+V8 together s0 2 q 2 base 1/9 extra 0 room 1/16 actual gap 1
+PASS 17 table-prime cases 1126 consecutive component windows
+reject free/origin, actual gap: 23 68 1089
+No false rejection against the direct common-origin reference in these tests.

@@ -1,0 +1,2 @@
+A03 exact: (1,2,12) N=4: S_3 empty; G via s=1/3, t=5/16 (same winding, segment relaxed-safe) OK.
+(1,2,6,11) N=5: S_4 = {1/4,3/4} on grid 1/26400 (measure 0) — confirms CE to Neon main-lobe claim.

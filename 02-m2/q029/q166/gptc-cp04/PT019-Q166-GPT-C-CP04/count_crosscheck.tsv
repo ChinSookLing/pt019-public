@@ -1,0 +1,89 @@
+exit	unit	CP02	CP04	status
+rank4	hkz	4	4	MATCH
+rank4	lll	4	4	MATCH
+rank4	shortest_coeff	3	3	MATCH
+rank4	SVP visit nodes	476	476	MATCH
+rank4	image_basis	0	0	MATCH
+rank4	centre_grid	0	0	MATCH
+rank4	grid candidates	0	0	MATCH
+rank4	dual	1	1	MATCH
+rank4	time_at	1	1	MATCH
+rank4	nearest	1	1	MATCH
+rank4	plane_time HANDOFF	0	0	MATCH
+rank3-Z14	hkz	7	7	MATCH
+rank3-Z14	lll	7	7	MATCH
+rank3-Z14	shortest_coeff	5	5	MATCH
+rank3-Z14	SVP visit nodes	555	555	MATCH
+rank3-Z14	image_basis	1	1	MATCH
+rank3-Z14	centre_grid	0	0	MATCH
+rank3-Z14	grid candidates	0	0	MATCH
+rank3-Z14	dual	1	1	MATCH
+rank3-Z14	time_at	1	1	MATCH
+rank3-Z14	nearest	1	1	MATCH
+rank3-Z14	plane_time HANDOFF	0	0	MATCH
+middle-babai	hkz	4	4	MATCH
+middle-babai	lll	5	5	MATCH
+middle-babai	shortest_coeff	3	3	MATCH
+middle-babai	SVP visit nodes	476	476	MATCH
+middle-babai	image_basis	1	1	MATCH
+middle-babai	centre_grid	0	0	MATCH
+middle-babai	grid candidates	0	0	MATCH
+middle-babai	dual	1	1	MATCH
+middle-babai	time_at	1	1	MATCH
+middle-babai	nearest	1	1	MATCH
+middle-babai	plane_time HANDOFF	0	0	MATCH
+rank3	hkz	7	7	MATCH
+rank3	lll	7	7	MATCH
+rank3	shortest_coeff	5	5	MATCH
+rank3	SVP visit nodes	555	555	MATCH
+rank3	image_basis	1	1	MATCH
+rank3	centre_grid	0	0	MATCH
+rank3	grid candidates	0	0	MATCH
+rank3	dual	1	1	MATCH
+rank3	time_at	1	1	MATCH
+rank3	nearest	1	1	MATCH
+rank3	plane_time HANDOFF	0	0	MATCH
+rank2	hkz	9	9	MATCH
+rank2	lll	10	10	MATCH
+rank2	shortest_coeff	6	6	MATCH
+rank2	SVP visit nodes	568	568	MATCH
+rank2	image_basis	2	2	MATCH
+rank2	centre_grid	1	1	MATCH
+rank2	grid candidates	6083	6083	MATCH
+rank2	dual	1	1	MATCH
+rank2	time_at	1	1	MATCH
+rank2	nearest	1	1	MATCH
+rank2	plane_time HANDOFF	0	0	MATCH
+rank1	hkz	9	9	MATCH
+rank1	lll	11	11	MATCH
+rank1	shortest_coeff	6	6	MATCH
+rank1	SVP visit nodes	568	568	MATCH
+rank1	image_basis	3	3	MATCH
+rank1	centre_grid	3	3	MATCH
+rank1	grid candidates	10982	10982	MATCH
+rank1	dual	1	1	MATCH
+rank1	time_at	1	1	MATCH
+rank1	nearest	1	1	MATCH
+rank1	plane_time HANDOFF	0	0	MATCH
+plane-middle-prefix	hkz	4	4	MATCH
+plane-middle-prefix	lll	6	6	MATCH
+plane-middle-prefix	shortest_coeff	3	3	MATCH
+plane-middle-prefix	SVP visit nodes	476	476	MATCH
+plane-middle-prefix	image_basis	1	1	MATCH
+plane-middle-prefix	centre_grid	0	0	MATCH
+plane-middle-prefix	grid candidates	0	0	MATCH
+plane-middle-prefix	dual	1	1	MATCH
+plane-middle-prefix	time_at	0	0	MATCH
+plane-middle-prefix	nearest	0	0	MATCH
+plane-middle-prefix	plane_time HANDOFF	1	1	MATCH
+plane-low-prefix	hkz	9	9	MATCH
+plane-low-prefix	lll	11	11	MATCH
+plane-low-prefix	shortest_coeff	6	6	MATCH
+plane-low-prefix	SVP visit nodes	568	568	MATCH
+plane-low-prefix	image_basis	2	2	MATCH
+plane-low-prefix	centre_grid	3	3	MATCH
+plane-low-prefix	grid candidates	10982	10982	MATCH
+plane-low-prefix	dual	0	0	MATCH
+plane-low-prefix	time_at	0	0	MATCH
+plane-low-prefix	nearest	0	0	MATCH
+plane-low-prefix	plane_time HANDOFF	1	1	MATCH

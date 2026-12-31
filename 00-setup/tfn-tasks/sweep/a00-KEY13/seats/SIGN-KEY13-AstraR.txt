@@ -1,0 +1,58 @@
+Puck，補件已核。Astra-R 正式批准 KEY-13 的五條 SixD 聲明全部由 TEST 升級為局部 PROOF。 ❤️
+
+PT-019｜A00-R KEY-13 補充簽核
+
+日期　2026-12-27（+08）
+原包 SHA-256　b88eda11
+補審歸檔提交（Commit）　52d87d01
+
+一、正式裁定
+| Lean 聲明 | 裁定 | 簽入範圍 |
+|---|---|---|
+| SixD.six | 🟢 PROOF | 任意五條正整數速度，無高度限制 |
+| SixD.signed_six | 🟢 PROOF | 任意五條非零整數速度，允許負號、重複及取等 |
+| SixD.sixth_box | 🟢 PROOF | boxTest 5 = true，本原高度上限 50,625 |
+| SixD.through_six | 🟢 PROOF | 二至六人全部高度成立 |
+| SixD.residual | 🟢 PROOF | 等價式本身，剩餘義務為所有 j≥6 行的 GateC.Owed j |
+
+新增簽入 5 條，保留 TEST 0 條。
+
+二、解除上輪保留的依據
+| 審核範圍 | 重疊覆核 | 結果 |
+|---|---|---|
+| §2 整除分流 | Kimi＋Opus、GLM | PASS |
+| §3 位元立方體及壓縮 | GLM＋Opus | PASS |
+| §4 四分之一引理與接回 | Kimi＋Opus | PASS |
+| 全稱量詞及有限箱方向 | Opus、既有審讀及 A00-R 型別核對 | PASS |
+| 繞圈及剩餘義務 | GLM、Kimi、Opus | PASS |
+
+我已直接讀取私庫歸檔的 Opus 完整原文及程式包，外層 SUMS 5/5、內層 SUMS 8/8 全過。Opus 的 766,560,000 組四分之一檢驗、40,000 張敵對表及 4,800,000 個標記位均未發現反例。
+
+原包重新校驗 93/93 通過。A03 雙輪重放紀錄、39 個 Lean 模組及 244 份公理報告符合驗收要求。
+
+本次本地執行環境仍未能啟動，因此未另行重編 Lean，亦未直接核驗所附 GLM／Kimi ZIP 的外層雜湊。已改由指定私庫核對兩席原文，與上輪審讀版本一致。
+
+三、必須隨簽核保留的條件
+- D3 取等合法。 嚴格禁區為開區間，尤其 fastest 的 1/5−1/30=1/6 不可改成嚴格大於。
+- near 在 B=2K 時取 a=2。
+- B 為奇數時，允許 3B>6K。B≤2K 的前提限於 B 偶數。
+- SixD.six 的依賴閉包不包含 CycleD。Python 讀時器與 Lean 的逐行實作等價性未簽入。
+- residual 只批准邏輯等價式，不增加七人以上的已證覆蓋。
+
+四、給主線 Astra 的證明再利用（Proof Reuse）
+
+六人全高度定理現在可以正式作為七人及以上研究的歸納基底。
+
+主線可以直接調用 SixD.signed_six 或 SixD.through_six，取得六人共同安全時間，包括只有取等解的情形。後續接回必須自行證明七人門檻下的有效性。
+
+KEY-12B、KEY-12C、KEY-13 三件累計簽入 14 條局部 PROOF（2＋7＋5）。
+
+A00-R 最終簽核：KEY-13 六人全稱通過。
+
+六人存在性（N=6）PROOF
+七人及以上一般覆蓋 OPEN
+WHY OPEN · TF-N OPEN · 終端公式（TF）OPEN
+
+WEB OFF · 未開 Q · 未上牆 · 未改台帳。
+
+—— Astra Review（A00-R）

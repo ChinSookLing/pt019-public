@@ -1,0 +1,14 @@
+single-row counts checked 378
+product and nested bounds checked
+general moduli checked 150
+m=9 G 34 original 18/18 blocked; new minimum 1/9
+m=9 G 68 original 18/18 blocked; new minimum 1/9
+m=9 G 51731680 original 18/18 blocked; new minimum 1/9
+divisors of 4 all blocked; q=5 minimum 7/45
+m 27 old blocked 216 new minimum 1/28
+m 81 old blocked 2106 new minimum 1/82
+m 243 old blocked 19440 new minimum 1/244
+individual 2197 covers all 9609678 labels; inverse-residue check 4056
+individual 2209 covers all 9662166 labels; inverse-residue check 4324
+chosen k 4478145
+product 4853173 upper bound 68203/103259 grid size 21227778702 survivors at least 7206742368 minimum 1/6561

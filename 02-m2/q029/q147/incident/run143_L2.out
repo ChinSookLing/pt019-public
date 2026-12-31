@@ -1,0 +1,91 @@
+u=1,2,31,32,33
+  E_6 ok; dim L = 4; |L(u)| = 772 (distinct 284); e0 lift (0, -4, -4, 0, 4) in L(u); (d) all fail: max (mu-thr) = -0.0030633632111144366
+  K1: |u|_2^2 = 3079 <= 634^4
+  basis_rows (ascending key (max|h|, h), greedy independent): Bl[0]=(-1,0,-1,1,0) key 1 < Bl[1]=(-1,0,0,-1,1) key 1 < Bl[2]=(-1,1,0,1,-1) key 1 < Bl[3]=(-4,-9,4,3,-6) key 9
+  drop R12DROP=3: deleted Bl[3] = (-4,-9,4,3,-6); kept rank 3
+  aux A (int_kernel of kept rows, 5x2) rows = (-1,1) (-2,2) (2,-1) (1,0) (0,1); rank 2; A x = u with x = (32,33)
+  threshold: L = max|A_l|_1 = 4, 15L = 60, |x|_1 = 65 -> LR2-SQ (strict >)
+  deleted-row check: Bl[3].u = 0, Bl[3].A = (33,-32) (nonzero: not in kept span)
+  v7 log: dim 4: K1 ok (|g|^2=3079 <= 634^4); R12 single drop (canonical order, drop=3 last): LR2-SQ witness 2/5
+  route LR2-SQ witness a/D = 2/5; closed cert 6*min(r,D-r) >= D: u=1 r=2 min=2 6min-D=7 u=2 r=4 min=1 6min-D=1 u=31 r=2 min=2 6min-D=7 u=32 r=4 min=1 6min-D=1 u=33 r=1 min=1 6min-D=1 -> PASS, equalities 0
+u=2,4,29,31,33
+  E_6 ok; dim L = 4; |L(u)| = 766 (distinct 278); e0 lift (0, -4, -4, 0, 4) in L(u); (d) all fail: max (mu-thr) = -0.0030633632111144366
+  K1: |u|_2^2 = 2911 <= 634^4
+  basis_rows (ascending key (max|h|, h), greedy independent): Bl[0]=(-1,0,-1,1,0) key 1 < Bl[1]=(-1,0,0,-1,1) key 1 < Bl[2]=(-1,1,0,1,-1) key 1 < Bl[3]=(-4,-9,4,3,-5) key 9
+  drop R12DROP=3: deleted Bl[3] = (-4,-9,4,3,-5); kept rank 3
+  aux A (int_kernel of kept rows, 5x2) rows = (-1,1) (-2,2) (2,-1) (1,0) (0,1); rank 2; A x = u with x = (31,33)
+  threshold: L = max|A_l|_1 = 4, 15L = 60, |x|_1 = 64 -> LR2-SQ (strict >)
+  deleted-row check: Bl[3].u = 0, Bl[3].A = (33,-31) (nonzero: not in kept span)
+  v7 log: dim 4: K1 ok (|g|^2=2911 <= 634^4); R12 single drop (canonical order, drop=3 last): LR2-SQ witness 45/64
+  route LR2-SQ witness a/D = 45/64; closed cert 6*min(r,D-r) >= D: u=2 r=26 min=26 6min-D=92 u=4 r=52 min=12 6min-D=8 u=29 r=25 min=25 6min-D=86 u=31 r=51 min=13 6min-D=14 u=33 r=13 min=13 6min-D=14 -> PASS, equalities 0
+u=1,2,32,33,34
+  E_6 ok; dim L = 4; |L(u)| = 770 (distinct 282); e0 lift (0, -4, -4, 0, 4) in L(u); (d) all fail: max (mu-thr) = -0.0030633632111144366
+  K1: |u|_2^2 = 3274 <= 634^4
+  basis_rows (ascending key (max|h|, h), greedy independent): Bl[0]=(-1,0,-1,1,0) key 1 < Bl[1]=(-1,0,0,-1,1) key 1 < Bl[2]=(-1,1,0,1,-1) key 1 < Bl[3]=(-4,-9,4,4,-7) key 9
+  drop R12DROP=3: deleted Bl[3] = (-4,-9,4,4,-7); kept rank 3
+  aux A (int_kernel of kept rows, 5x2) rows = (-1,1) (-2,2) (2,-1) (1,0) (0,1); rank 2; A x = u with x = (33,34)
+  threshold: L = max|A_l|_1 = 4, 15L = 60, |x|_1 = 67 -> LR2-SQ (strict >)
+  deleted-row check: Bl[3].u = 0, Bl[3].A = (34,-33) (nonzero: not in kept span)
+  v7 log: dim 4: K1 ok (|g|^2=3274 <= 634^4); R12 single drop (canonical order, drop=3 last): LR2-SQ witness 26/67
+  route LR2-SQ witness a/D = 26/67; closed cert 6*min(r,D-r) >= D: u=1 r=26 min=26 6min-D=89 u=2 r=52 min=15 6min-D=23 u=32 r=28 min=28 6min-D=101 u=33 r=54 min=13 6min-D=11 u=34 r=13 min=13 6min-D=11 -> PASS, equalities 0
+u=3,6,28,31,34
+  E_6 ok; dim L = 4; |L(u)| = 762 (distinct 274); e0 lift (0, -4, -4, 0, 4) in L(u); (d) all fail: max (mu-thr) = -0.0030633632111144366
+  K1: |u|_2^2 = 2946 <= 634^4
+  basis_rows (ascending key (max|h|, h), greedy independent): Bl[0]=(-1,0,-1,1,0) key 1 < Bl[1]=(-1,0,0,-1,1) key 1 < Bl[2]=(-1,1,0,1,-1) key 1 < Bl[3]=(-4,-9,4,4,-5) key 9
+  drop R12DROP=3: deleted Bl[3] = (-4,-9,4,4,-5); kept rank 3
+  aux A (int_kernel of kept rows, 5x2) rows = (-1,1) (-2,2) (2,-1) (1,0) (0,1); rank 2; A x = u with x = (31,34)
+  threshold: L = max|A_l|_1 = 4, 15L = 60, |x|_1 = 65 -> LR2-SQ (strict >)
+  deleted-row check: Bl[3].u = 0, Bl[3].A = (34,-31) (nonzero: not in kept span)
+  v7 log: dim 4: K1 ok (|g|^2=2946 <= 634^4); R12 single drop (canonical order, drop=3 last): LR2-SQ witness 4/5
+  route LR2-SQ witness a/D = 4/5; closed cert 6*min(r,D-r) >= D: u=3 r=2 min=2 6min-D=7 u=6 r=4 min=1 6min-D=1 u=28 r=2 min=2 6min-D=7 u=31 r=4 min=1 6min-D=1 u=34 r=1 min=1 6min-D=1 -> PASS, equalities 0
+u=1,2,33,34,35
+  E_6 ok; dim L = 4; |L(u)| = 766 (distinct 278); e0 lift (0, -4, -4, 0, 4) in L(u); (d) all fail: max (mu-thr) = -0.0030633632111144366
+  K1: |u|_2^2 = 3475 <= 634^4
+  basis_rows (ascending key (max|h|, h), greedy independent): Bl[0]=(-1,0,-1,1,0) key 1 < Bl[1]=(-1,0,0,-1,1) key 1 < Bl[2]=(-1,1,0,1,-1) key 1 < Bl[3]=(-4,-10,4,3,-6) key 10
+  drop R12DROP=3: deleted Bl[3] = (-4,-10,4,3,-6); kept rank 3
+  aux A (int_kernel of kept rows, 5x2) rows = (-1,1) (-2,2) (2,-1) (1,0) (0,1); rank 2; A x = u with x = (34,35)
+  threshold: L = max|A_l|_1 = 4, 15L = 60, |x|_1 = 69 -> LR2-SQ (strict >)
+  deleted-row check: Bl[3].u = 0, Bl[3].A = (35,-34) (nonzero: not in kept span)
+  v7 log: dim 4: K1 ok (|g|^2=3475 <= 634^4); R12 single drop (canonical order, drop=3 last): LR2-SQ witness 28/69
+  route LR2-SQ witness a/D = 28/69; closed cert 6*min(r,D-r) >= D: u=1 r=28 min=28 6min-D=99 u=2 r=56 min=13 6min-D=9 u=33 r=27 min=27 6min-D=93 u=34 r=55 min=14 6min-D=15 u=35 r=14 min=14 6min-D=15 -> PASS, equalities 0
+u=2,4,31,33,35
+  E_6 ok; dim L = 4; |L(u)| = 762 (distinct 274); e0 lift (0, -4, -4, 0, 4) in L(u); (d) all fail: max (mu-thr) = -0.0030633632111144366
+  K1: |u|_2^2 = 3295 <= 634^4
+  basis_rows (ascending key (max|h|, h), greedy independent): Bl[0]=(-1,0,-1,1,0) key 1 < Bl[1]=(-1,0,0,-1,1) key 1 < Bl[2]=(-1,1,0,1,-1) key 1 < Bl[3]=(-3,-10,4,4,-6) key 10
+  drop R12DROP=3: deleted Bl[3] = (-3,-10,4,4,-6); kept rank 3
+  aux A (int_kernel of kept rows, 5x2) rows = (-1,1) (-2,2) (2,-1) (1,0) (0,1); rank 2; A x = u with x = (33,35)
+  threshold: L = max|A_l|_1 = 4, 15L = 60, |x|_1 = 68 -> LR2-SQ (strict >)
+  deleted-row check: Bl[3].u = 0, Bl[3].A = (35,-33) (nonzero: not in kept span)
+  v7 log: dim 4: K1 ok (|g|^2=3295 <= 634^4); R12 single drop (canonical order, drop=3 last): LR2-SQ witness 7/34
+  route LR2-SQ witness a/D = 7/34; closed cert 6*min(r,D-r) >= D: u=2 r=14 min=14 6min-D=50 u=4 r=28 min=6 6min-D=2 u=31 r=13 min=13 6min-D=44 u=33 r=27 min=7 6min-D=8 u=35 r=7 min=7 6min-D=8 -> PASS, equalities 0
+u=1,2,34,35,36
+  E_6 ok; dim L = 4; |L(u)| = 764 (distinct 276); e0 lift (0, -4, -4, 0, 4) in L(u); (d) all fail: max (mu-thr) = -0.0030633632111144366
+  K1: |u|_2^2 = 3682 <= 634^4
+  basis_rows (ascending key (max|h|, h), greedy independent): Bl[0]=(-1,0,-1,1,0) key 1 < Bl[1]=(-1,0,0,-1,1) key 1 < Bl[2]=(-1,1,0,1,-1) key 1 < Bl[3]=(-4,-10,4,4,-7) key 10
+  drop R12DROP=3: deleted Bl[3] = (-4,-10,4,4,-7); kept rank 3
+  aux A (int_kernel of kept rows, 5x2) rows = (-1,1) (-2,2) (2,-1) (1,0) (0,1); rank 2; A x = u with x = (35,36)
+  threshold: L = max|A_l|_1 = 4, 15L = 60, |x|_1 = 71 -> LR2-SQ (strict >)
+  deleted-row check: Bl[3].u = 0, Bl[3].A = (36,-35) (nonzero: not in kept span)
+  v7 log: dim 4: K1 ok (|g|^2=3682 <= 634^4); R12 single drop (canonical order, drop=3 last): LR2-SQ witness 28/71
+  route LR2-SQ witness a/D = 28/71; closed cert 6*min(r,D-r) >= D: u=1 r=28 min=28 6min-D=97 u=2 r=56 min=15 6min-D=19 u=34 r=29 min=29 6min-D=103 u=35 r=57 min=14 6min-D=13 u=36 r=14 min=14 6min-D=13 -> PASS, equalities 0
+u=1,2,35,36,37
+  E_6 ok; dim L = 4; |L(u)| = 762 (distinct 274); e0 lift (0, -4, -4, 0, 4) in L(u); (d) all fail: max (mu-thr) = -0.0030633632111144366
+  K1: |u|_2^2 = 3895 <= 634^4
+  basis_rows (ascending key (max|h|, h), greedy independent): Bl[0]=(-1,0,-1,1,0) key 1 < Bl[1]=(-1,0,0,-1,1) key 1 < Bl[2]=(-1,1,0,1,-1) key 1 < Bl[3]=(-3,-11,4,4,-7) key 11
+  drop R12DROP=3: deleted Bl[3] = (-3,-11,4,4,-7); kept rank 3
+  aux A (int_kernel of kept rows, 5x2) rows = (-1,1) (-2,2) (2,-1) (1,0) (0,1); rank 2; A x = u with x = (36,37)
+  threshold: L = max|A_l|_1 = 4, 15L = 60, |x|_1 = 73 -> LR2-SQ (strict >)
+  deleted-row check: Bl[3].u = 0, Bl[3].A = (37,-36) (nonzero: not in kept span)
+  v7 log: dim 4: K1 ok (|g|^2=3895 <= 634^4); R12 single drop (canonical order, drop=3 last): LR2-SQ witness 30/73
+  route LR2-SQ witness a/D = 30/73; closed cert 6*min(r,D-r) >= D: u=1 r=30 min=30 6min-D=107 u=2 r=60 min=13 6min-D=5 u=35 r=28 min=28 6min-D=95 u=36 r=58 min=15 6min-D=17 u=37 r=15 min=15 6min-D=17 -> PASS, equalities 0
+u=1,2,36,37,38
+  E_6 ok; dim L = 4; |L(u)| = 762 (distinct 274); e0 lift (0, -4, -4, 0, 4) in L(u); (d) all fail: max (mu-thr) = -0.0030633632111144366
+  K1: |u|_2^2 = 4114 <= 634^4
+  basis_rows (ascending key (max|h|, h), greedy independent): Bl[0]=(-1,0,-1,1,0) key 1 < Bl[1]=(-1,0,0,-1,1) key 1 < Bl[2]=(-1,1,0,1,-1) key 1 < Bl[3]=(-4,-11,4,4,-7) key 11
+  drop R12DROP=3: deleted Bl[3] = (-4,-11,4,4,-7); kept rank 3
+  aux A (int_kernel of kept rows, 5x2) rows = (-1,1) (-2,2) (2,-1) (1,0) (0,1); rank 2; A x = u with x = (37,38)
+  threshold: L = max|A_l|_1 = 4, 15L = 60, |x|_1 = 75 -> LR2-SQ (strict >)
+  deleted-row check: Bl[3].u = 0, Bl[3].A = (38,-37) (nonzero: not in kept span)
+  v7 log: dim 4: K1 ok (|g|^2=4114 <= 634^4); R12 single drop (canonical order, drop=3 last): LR2-SQ witness 2/5
+  route LR2-SQ witness a/D = 2/5; closed cert 6*min(r,D-r) >= D: u=1 r=2 min=2 6min-D=7 u=2 r=4 min=1 6min-D=1 u=36 r=2 min=2 6min-D=7 u=37 r=4 min=1 6min-D=1 u=38 r=1 min=1 6min-D=1 -> PASS, equalities 0
+Q143 RUN: 9 inputs, routes {'LR2-SQ': 9}; R12 calls 9 (all drop [3]); CHECK6 pass 9 fail 0; F5-INT calls 9 fail 0 ood 0; A49 calls 0

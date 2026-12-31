@@ -1,0 +1,7 @@
+== S natural sample kind=xs0 Q=2^16 seed=1 n=1
+module tmp/pt019a/02-m2/q029/q132/cl7chain_v4/dispatch7.py 8b43b6158c88bd0d599988394f62202f3aea2920b162acceb5be9c4be0b166d4
+module tmp/pt019a/02-m2/q029/q132/cl7chain_v4/plane7.py 6f9d792d68e634c9c48a4bc64dbd31316f45a1d3fef5342e4cbe4b6011034c1c
+module workspace/work/pt019/q029/q099/frozen/q058/g7.py da32a0a335ac85c0a1edcb359d5aa8f790ea88025c9e4086da124216fd2730fa
+module tmp/pt019a/02-m2/q029/q132/cl7chain_v4/g2cl7.py 9c0c4d1b6487846772f5df5936d14fdffd059c5df365e1183c36f42b7a0f58fe
+u=e4b10e4a3d49692c max u=2^17.59 dim 4 how LR2-SQ | tail L=14 |x|_1=196614 21L=294 | table polygons 0
+S-SUM kind=xs0 Q=2^16 inputs=1 tries=1 (dim,route) {(4, 'LR2-SQ'): 1} | max tail L 14 | max table polygons 0

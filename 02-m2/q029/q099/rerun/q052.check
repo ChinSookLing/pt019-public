@@ -1,0 +1,17 @@
+PT019-Q052-A02.md: OK
+zrd4.py: OK
+chain6.py: OK
+m2_first.py: OK
+umn.py: OK
+src/tfn_sr.py: OK
+src/b14_rank2_boundary_v12.py: OK
+lll.out: OK
+const.out: FAILED
+sha256sum: stress.out: No such file or directory
+stress.out: FAILED open or read
+sha256sum: chain_a.out: No such file or directory
+chain_a.out: FAILED open or read
+sha256sum: chain_b.out: No such file or directory
+chain_b.out: FAILED open or read
+sha256sum: WARNING: 3 listed files could not be read
+sha256sum: WARNING: 1 computed checksum did NOT match

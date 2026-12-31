@@ -1,0 +1,1 @@
+AFF1: domain 0 < |z|^2 <= 14 in Z^5 (4222 vectors): max egcd iterations of affine_integer([z]) = 15, first maximiser z = (-1, -2, -2, -2, -1); max kernel-basis entry = 3 at z = (-3, -2, -1, 0, 0)

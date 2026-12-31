@@ -1,0 +1,1 @@
+A03 check SEP (2026-12-26 15:00 +08): zip 6ded0371; SUMS 10/10; replay x2 OK; Lean 4.16.0 x2, 14 decls axioms identical; spot checks §4.1 x'=13/42, §4.2 17/64, §5 seven t safe. Status: paper IDEA, compute+Lean TEST pending dual review.

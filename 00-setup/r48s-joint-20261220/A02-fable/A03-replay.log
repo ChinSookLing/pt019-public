@@ -1,0 +1,3 @@
+SUMS OK
+r48s.py OK (2 runs, byte-identical to r48s.out)
+runscans.sh: 6: gcc: not found

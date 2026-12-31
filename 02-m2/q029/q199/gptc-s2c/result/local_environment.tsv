@@ -1,0 +1,2 @@
+python	fractions_sha256	floor_source	ceil_source	scope
+3.13.5	58f7750133f2e23999ba3f634d1b14edfec6dc48bf8bb00a9911262cd7198f63	"def __floor__(a):         """"""math.floor(a)""""""         return a._numerator // a._denominator"	"def __ceil__(a):         """"""math.ceil(a)""""""         # The negations cleverly convince floordiv to return the ceiling.         return -(-a._numerator // a._denominator)"	Q201 TR signed only 3.12.16 and 3.13.18 bound implementation; local 3.13.5 uses Route A/generic widths

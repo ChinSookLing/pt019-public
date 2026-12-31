@@ -1,0 +1,471 @@
+PT-019 · A00-R 补审（第二席）卡 2/2 · WHY-FINAL（GLM 部分）＋ ZBRIDGE §§6–7 八条 · A03 Hesper → A09 GLM · 2026-12-27（+08）
+
+背景：A00-R 两份签核各留了一块只差你这一席的范围。
+(甲) SIGN-002 §2.6/§3.3 优先 2：WHY-FINAL（PT019-WHY-FINAL-A00.zip，sha256 d46888bd…）§3 的 Astra 原族"反例比对成立，完整 ¬Cover 暂不签 PROOF"。你上一张卡第 5 项要求附 Dispatch.lean 第六支与 Step 的原句假设，现已照录如下。另 `Adjacent.lean` 的 `WhyFinal.grid_time` 两席都没有逐式审过独立证明。Sol §6.3–6.4 的新增族不在本卡（另取非作者席），001 已签的共同接回式也不再派。
+(乙) SIGN-001 §2.4：ZBRIDGE（PT019-SWEEP-ZBRIDGE-A00.zip，sha256 7ba96bb1…）§§6–7。你上次第 10 项只定位 §9 缺口，没有逐项审弱化与最小弱解；Fable 有专项 TEST。故 keep_cut, lower_legal, critical_floor, critical_change（Transfer.lean）与 weak_table, weak_contact, weak_no_smaller, no_compression（Weak.lean）八条记 TEST。§§1–5 不必重审。
+A03 已核：两包 SHA256SUMS OK；Lean 4.16.0 core 重放 ×2 PASS；无 sorry / native_decide / Mathlib / 自设公理。
+
+记号：ok N w a D ⇔ D ≤ N·min(aw mod D, D−aw mod D)（取等通过）；Win = ∃ 0<a<D 全行 ok。
+
+===== 甲·A. WHY-FINAL 原文 §3（照录，转简体）=====
+## 3　具体缺口（COUNTEREXAMPLE，纸面推导及 TEST）
+
+**这里的反例只针对本包 `Dispatch.lean` 定义的 `Cover`。** 它没有排除其他接回、折叠（folded）或精确扣票法，也没有推翻猜想。
+
+取任意 $6\mid N$、$N\ge6$。令 $H$ 为 $\operatorname{lcm}(1,\ldots,4N)$ 的任意正倍数，$P$ 为 $H$ 的奇数部分。若 $P\equiv1\pmod4$ 取 $r=2+P$，否则取 $r=2+3P$。于是 $0<r<H$，$r\equiv3\pmod4$，$r\equiv2\pmod3$，$\gcd(r,H)=1$，$\gcd(r-1,H)=2$。取恰好 $N-1$ 行
+$$
+ V=\{1,H,2H\}\cup\{(j+2)NH+1:1\le j\le N-5\}
+ \cup\{(N+1)NH+(N/2)H+r\}.
+$$
+
+**为何入口全失手。**
+
+- $2m>N$，最大值大于 $3N$。半数、WHY-1 的质数上界和 RISEZ 的高度上界都失败。$N$ 合成也排除第 2 节。LASTZ 的 `BoundedCost` 所允许的每个 $3\le q\le3N/2$ 都整除 $H$，过不了全行互质条件。
+- 直接 `Free.Band` 的尺度 $G$ 由偶数 $H$ 强制 $G\le H$，但最大奇数大于 $(3N-2)H/2$。对 `Grid`，$H,2H$ 模 $g\ge N$ 都必须在 $\{0,1\}$，故 $g\mid H$。最后一行迫使 $g\mid r$ 或 $g\mid(r-1)$，矛盾。
+- 任意 $g\ge2$ 至多整除两行。高行都是奇数且与 $H$ 互质。两条普通高行若有共同质因子，该因子整除差 $(j-i)NH$，从而整除 $H$，矛盾。最后一行因此至多与其中一条共用任何指定因子。
+- 所以至少 $N-3\ge N/2$ 行不被 $g$ 整除。代入 $g=N$ 排除 `unrestricted_half` 的散行数量条件。对 `Step`，这些互异速度必须各占一个散行位置。各行收费 $h\cdot cap\ge 2g/N$，其中 $h=\gcd(g,w)$。总额至少 $g$，与严格余额相反。
+
+**为何仍然有解。** $t=1/2+1/(NH)$ 在末行只离整数 $r/(NH)<1/N$。改取
+$$
+ \boxed{t=1/3+1/(NH)}.
+$$
+两个偶数行的相位是 $1/N,2/N$。行 1 与普通高行是 $1/3+1/(NH)$，末行是 $1/6+r/(NH)$，全部通过。例 $N=6$ 时
+$$
+ V=(1,5354228880,10708457760,96376119841,241274938907),\quad
+ t=10708457761/32125373280.
+$$
+
+**可推广的修补（纸面）。** 保留 $N\ge6$、$3\mid H$。试 $1/(NH)+s/3$，$s=1,2$。若除一行外，所有行均为 $H,2H$ 或模 $NH$ 余 1，而例外行与 3 互质，必有一次成功。前述常规行两次都安全。例外行的两个相位相隔 $1/3$，长度至多 $1/3$ 的开禁弧无法同时容纳两个相位。只须按输入各试一次 D3。这覆盖整个反例族，亦允许末行自由变化。仍须处理多个例外行同时否决不同候选的情形。
+
+（§2 末句：另有 `Adjacent.lean` 的 `grid_time`，处理可分为 $gu$ 或 $gu+1$ 并满足指定格点条件的行，允许合数 $N$。）
+
+===== 甲·B. 源码照录 =====
+```lean
+-- Dispatch.lean L9–19（Branch，第六支在 L15–17）
+def Branch (N : Nat) (V : Fin m → Nat) : Prop :=
+  (2*m≤N) ∨
+  (∃ q, Prime q ∧ 3*N<2*q ∧ q≤2*N ∧ ∀ i, V i<q) ∨
+  (44≤N ∧ Fits N V) ∨
+  Last.BoundedCost N V ∨
+  (∃ g, 4≤N ∧ 0<g ∧ ∀ i, Free.Band N g (V i)) ∨
+  (∃ (k r : Nat) (U : Fin k → Nat) (W : Fin r → Nat),
+    0<k ∧ 2*k≤N ∧ 2*r<N ∧ Pos U ∧ (∀ j, Nat.gcd N (W j)=1) ∧
+      ∀ i, (∃ j, V i=N*U j) ∨ (∃ j, V i=W j)) ∨
+  (∃ g A b, Grid N g A b V) ∨
+  (Prime N ∧ ∃ g d Q R, Rows N g d V Q R)
+-- Dispatch.lean L34–40（Step）与 L42–55（reduced）
+def Step (N : Nat) (V : Fin m → Nat) : Prop :=
+  ∃ (k r g : Nat) (U : Fin k → Nat) (W : Fin r → Nat) (cap : Fin r → Nat),
+    0<k ∧ k<m ∧ 1<g ∧ Pos U ∧
+    (∀ i, (∃ j, V i=g*U j) ∨ (∃ j, V i=W j)) ∧
+    (∀ i, 2*(g/Nat.gcd g (W i))≤N*cap i) ∧
+    ((List.finRange r).map fun i => Nat.gcd g (W i)*cap i).sum<g
+
+theorem reduced (pn : 2≤N) (s : Step N V)
+    (ih : ∀ k, k<m → 0<k → ∀ U : Fin k → Nat, Pos U → Win N U) : Win N V := by
+  obtain ⟨k,r,g,U,W,c,hk,hkm,hg,hu,z,b,f⟩ := s
+  obtain ⟨a,D,pa,ad,h⟩ := ih k hkm hk U hu
+  have bound (xs : List (Fin r)) :
+      (xs.map fun i => charge N D a g (W i)).sum ≤
+      (xs.map fun i => Nat.gcd g (W i)*c i).sum := by
+    induction xs with
+    | nil => simp
+    | cons i xs ihx =>
+      simp only [List.map_cons,List.sum_cons]
+      exact Nat.add_le_add (Nat.mul_le_mul_left _ (ceiling pn (by omega) (b i))) ihx
+  have cost' : cost N D a g W<g := Nat.lt_of_le_of_lt (bound _) f
+  obtain ⟨j,_,s⟩ := lift_time pn (by omega) pa ad h z cost'
+  exact ⟨D*j+a,D*g,s⟩
+-- Dispatch.lean L57–58（Cover）
+def Cover (N : Nat) := ∀ m, 0<m → m<N → ∀ V : Fin m → Nat,
+    Pos V → Branch N V ∨ Step N V
+-- HalfLift.lean L82–90（第六支所调用）
+theorem unrestricted_half {U : Fin k → Nat} {W : Fin m → Nat} {I : Type} {V : I → Nat}
+    (pn : 2≤N) (pk : 0<k) (kn : 2*k≤N) (mn : 2*m<N)
+    (pos : Pos U) (unit : ∀ i, Nat.gcd N (W i)=1)
+    (cover : ∀ i, (∃ j, V i=N*U j) ∨ (∃ j, V i=W j)) :
+    Win N V := by
+  obtain ⟨a,D,pa,ad,t⟩ := half_time pn pk kn pos
+  have fee := unit_cost (a:=a) pn (by omega : 0<D) W unit
+  obtain ⟨j,_,h⟩ := lift_time pn (by omega : 0<N) pa ad t cover (Nat.lt_of_le_of_lt fee mn)
+  exact ⟨D*j+a,D*N,h⟩
+-- LiftCount.lean（收费定义与所用型别）
+def charge (N D a g w : Nat) :=
+  let h := Nat.gcd g w
+  h*width N D a (g/h) (w/h)
+def cost (N D a g : Nat) (W : Fin m → Nat) :=
+  ((List.finRange m).map fun i => charge N D a g (W i)).sum
+theorem lift_time {I J : Type} {U : I → Nat} {W : Fin m → Nat} {V : J → Nat}
+    (pn : 2≤N) (pg : 0<g) (pa : 0<a) (ad : a<D) (base : ∀ i, ok N (U i) a D)
+    (cover : ∀ i, (∃ k, V i=g*U k) ∨ (∃ k, V i=W k))
+    (pay : cost N D a g W < g) :
+    ∃ j, j<g ∧ 0<D*j+a ∧ D*j+a<D*g ∧ ∀ i, ok N (V i) (D*j+a) (D*g) := by
+theorem ceiling (pn : 2≤N) (pd : 0<D) (cap : 2*p≤N*c) :
+    width N D a p u ≤ c := by
+-- ===== Adjacent.lean（全文）=====
+import HalfLift
+namespace WhyFinal
+open ZBridge Chain
+variable {N g a b A q e : Nat}
+
+theorem cell_ok (_pn : 2≤N) (ng : N≤g) (en : e<N)
+    (lo : 1≤q%N) (hi : q%N+2≤N) :
+    g ≤ min ((g*q+e)%(N*g)) (N*g-(g*q+e)%(N*g)) := by
+  have h := Nat.mul_le_mul_left g hi
+  rw [Nat.mul_add,Nat.mul_two] at h
+  have l := Nat.mul_le_mul_left g lo
+  rw [Nat.mul_one] at l
+  have f : (g*q+e)%(N*g)=g*(q%N)+e := by
+    rw [Nat.mul_comm N g,← Nat.mod_add_mod,Nat.mul_mod_mul_left,
+        Nat.mod_eq_of_lt (by omega)]
+  rw [f,Nat.mul_comm N g]
+  omega
+
+theorem near_one (pn : 2≤N) (ng : N≤g) (en : e<N) (offset : A=g*b+e)
+    (lo : 1≤(A*q+b)%N) (hi : (A*q+b)%N+2≤N) :
+    ok N (g*q+1) A (N*g) := by
+  have h := cell_ok pn ng en lo hi
+  have r : A*(g*q+1)=g*(A*q+b)+e := by
+    rw [Nat.mul_add A,Nat.mul_one,Nat.mul_left_comm A g,Nat.mul_add g,Nat.add_assoc,← offset]
+  unfold ok
+  rw [r]
+  exact Nat.mul_le_mul_left _ h
+
+def Grid (N g A b : Nat) {I : Type} (V : I → Nat) :=
+  N≤g ∧ b<N ∧ 0<A ∧ A<N*g ∧ g*b≤A ∧ A<g*b+N ∧
+  ∀ i, (∃ u, V i=g*u ∧ 0<A*u%N) ∨
+        (∃ u, V i=g*u+1 ∧ 1≤(A*u+b)%N ∧ (A*u+b)%N+2≤N)
+
+theorem grid_time {I : Type} {V : I → Nat} (pn : 2≤N) (h : Grid N g A b V) :
+    Win N V := by
+  obtain ⟨ng,_,pa,ad,le,lt,s⟩ := h
+  refine ⟨A,N*g,pa,ad,?_⟩
+  intro i
+  rcases s i with ⟨q,l,hq⟩|⟨q,l,lo,hi⟩
+  · rw [l,show N*g=N*(g*1) by simp,WhyTwo.scale (by omega : 0<g),Nat.mul_one]
+    unfold ok
+    have r := Nat.mod_lt (A*q) (by omega : 0<N)
+    have t := Nat.mul_le_mul_left N (show 1≤min (A*q%N) (N-A*q%N) by omega)
+    rw [Nat.mul_one] at t;exact t
+  · rw [l]
+    exact near_one pn ng (e:=A-g*b) (by omega) (by omega) lo hi
+end WhyFinal
+```
+
+===== 乙·A. ZBRIDGE 原文 §3 开头（比例表定义）与 §§6–7（照录，转简体）=====
+## 3　把重用集中到同一张比例表（IDEA，核心引理 TEST）
+
+以下以 $m\ge1$ 行正速度 $v$ 工作。每个有序对 $i\ne j$ 存一个非负有理数 $R_{ij}=p_{ij}/q_{ij}<v_j/v_i$，$q_{ij}>0$。从任一 $(i,0)$ 开始，若
+$$
+ \rho(k,\ell)=\frac{N\ell-1}{Nk+1}\le R_{ij},\qquad \ell\ge1,
+ \tag{2}
+$$
+就允许 $(i,k)\to(j,\ell)$。表项零停用该方向。到某一 $2k\ge v_i$ 的位置即称走到终点（Finish），表示遮满半圈。这里（2）容许等号，因为表项自身已严格小于速度比。
+
+同一对行反复交接只需保存出现过的最大 $\rho$。一条相容链给出能走到终点的表，任何这样的表都由 §2 的右端论证排除安全点。若要从表还原容许序列，取最短到终点的路。重回某行而圈号没有增加时，可删去这段回圈，前面的较大圈号仍容许后续交接，违反最短性。故每次重回同一行都增加圈号。
+
+## 6　把严格交接放宽到刚好相接（TEST）
+
+选表内一条到终点的路，末位 $(f,h)$。换成另一个正整数向量 $w$，只要求
+$$
+ \boxed{p_{ij}w_i\le q_{ij}w_j\quad(i\ne j),\qquad w_f\le2h.}
+ \tag{7}
+$$
+允许其他行比原速大。原来的同一条路仍然走到终点，但每步只保证下一弧的左端**不晚于**上一弧的右端。
+
+若 $0<t\le1/2$ 是 $w$ 的闭安全点，从首弧开始，$t$ 一定在首弧右端或更右。末弧右端却超过 $1/2$。沿这条路第一次遇到右端严格大于 $t$ 的弧，因为 $t$ 安全，这条弧的左端必大于等于 $t$。由弱交接，其左端小于等于前弧右端，而前弧右端小于等于 $t$。于是三者恰相等，
+$$
+ t=\frac{Nk+1}{Nw_i}=\frac{N\ell-1}{Nw_j},\qquad
+ \rho(k,\ell)=R_{ij}=w_j/w_i.
+ \tag{8}
+$$
+这个论证对每个安全点都成立，取一条固定有限路便知所有安全点都是孤立接点。镜射处理另一半圈。见 `weak_table`、`weak_contact`。Lean 的 `Touch` 记录可达的接点，指定路上的首个接点由上述纸面论证给出。
+
+**较少人数的矛盾。** 若 $M<N$，门槛 $1/M$ 比 $1/N$ 严格。满足（7）的 $w$ 不可能有门槛 $1/M$ 的安全点，见 `weak_no_smaller`。假设 $m=N-1$ 且更少人数都成立，任两行若在 $w$ 中相等，去重后只有 $r\le N-2$ 种正速度。用 $M=r+1<N$ 的归纳假设，矛盾。`no_compression` 收的是一张覆盖 $w$ 全部取值的 $r$ 行表和较小题定理，去重的组装属纸面。
+
+**这一步没有预选时间。** 只要找到一次可行的弱合并，就能推翻该表。仍未证明每张假想反例表都能如此合并。
+
+## 7　最小反例被迫作出的选择（IDEA，部分 TEST）
+
+假设全称失败，按 $N$ 最小、再按速度和最小取 $v$。它的所有行都在每条成功路上出现，否则较小子题会给出严格安全点。对任一张极小表，从全 1 向量反复作
+$$
+ w_j\leftarrow\max\left(w_j,\left\lceil R_{ij}w_i\right\rceil\right)
+$$
+直至不变，每轮扫过全部行对。原速 $v$ 是逐项上界，每次变动至少增加一，终会停止。由单调性，任何正整数弱解都是迭代上界，所以这就是最小弱解 $w^0\le v$。它满足（7）。由 §6，$w^0$ 所有行互异。
+
+### 情形一　$w^0=v$
+
+取任一非空行集 $S$，其中每行速度至少 2。将 $S$ 全部减一后，连弱条件也不能保持。令 $s_{ij}=q_{ij}v_j-p_{ij}v_i>0$，必有正表项满足
+$$
+ j\in S,\qquad s_{ij}+p_{ij}\mathbf1_{i\in S}<q_{ij}. \tag{9}
+$$
+这里是真正的严格小于。若只有等号，减速后该项仍是弱解。与 CHAIN §4 相比，这一支可以把所有恰好卡在等号的整批阻挡同时删去。
+
+### 情形二　$w^0\ne v$
+
+速度和变小，最小性给出 $w^0$ 的闭安全点。由（8）所有安全点都是孤立点，故 $M(w^0)=1/N$。进一步，对任一 $w\le v$、$w\ne v$ 的弱解，每个接点用到的行对都满足
+$$
+ \frac{v_i}{w_i}<\frac{v_j}{w_j}.
+$$
+因为 $w_j/w_i=R_{ij}<v_j/v_i$。所有接点共用同一套次序，接点所用的有向边不能形成有向环。这项限制只对前半圈、同一张弱解与同一张表成立。
+
+### 只放宽一个出口的额外限制
+
+对 $e=(a,b)$，若 $0<w\le v$ 仅在 $e$ 上放宽成弱不等式，其他方向保留严格，则
+$$
+ 2c^e_i<w_i\quad(\text{所有 }i).
+ \tag{10}
+$$
+因为降级 $e$ 后留下的每一步对 $w$ 仍严格。若某个 $2c^e_i\ge w_i$，降级表原来可达的这个位置就成了 $w$ 的终点。当 $w\ne v$ 这违反最小性，当 $w=v$ 这违反停止条件。另当 $w\ne v$，$e$ 必取等，否则原表仍严格遮满。见 `keep_cut`、`lower_legal`、`critical_floor`、`critical_change`。
+
+写 $R_e=P/Q$ 为最简分数，便有 $w_a=Qz,w_b=Pz$，且 $N\mid P+Q$。后者来自（4）的未约分分子分母之和为 $N$ 的倍数，公因数与 $N$ 互素。于是 $z$ 必是正整数，且
+$$
+ \max\left(\frac{2c^e_a}{Q},\frac{2c^e_b}{P}\right)<z\le
+ \min\left(\frac{v_a}{Q},\frac{v_b}{P}\right).
+$$
+这里只放宽一项。不能把（10）直接套到同时放宽所有项的 $w^0$。
+
+===== 乙·B. 源码照录 =====
+```lean
+-- Cuts.lean（定义，照录）
+-- i,j,r,s encode k=r and l=s+1. Nonnegative, always a positive new turn.
+abbrev Rule (I : Type) := I → I → Nat → Nat → Prop
+def Mono (R : Rule I) : Prop :=
+  ∀ i j r s r' s', R i j r s → r ≤ r' → s' ≤ s → R i j r' s'
+def Legal (N : Nat) (v : I → Nat) (R : Rule I) : Prop :=
+  ∀ i j k s, R i j k s → (N*(s+1)-1)*v i < (N*k+1)*v j
+
+inductive Hit (R : Rule I) : I → Nat → Prop where
+  | init (i : I) : Hit R i 0
+  | step {i j k s} : R i j k s → Hit R i k → Hit R j (s+1)
+
+def Finish (v : I → Nat) (R : Rule I) : Prop :=
+  ∃ i k, Hit R i k ∧ v i ≤ 2*k
+
+def Stop (v : I → Nat) (R : Rule I) (c : I → Nat) : Prop :=
+  (∀ i, 2*c i < v i) ∧ (∀ i j, ¬ R i j (c i) (c j))
+def Table (N : Nat) (p q : I → I → Nat) : Rule I :=
+  fun i j k s => i ≠ j ∧ (N*(s+1)-1)*q i j ≤ (N*k+1)*p i j
+def Lower (N : Nat) (p q : I → I → Nat) (a b : I) : Rule I := fun i j k s =>
+  Table N p q i j k s ∧
+    ((i=a ∧ j=b) → (N*(s+1)-1)*q i j < (N*k+1)*p i j)
+structure Critical (N : Nat) (v : I → Nat) (p q : I → I → Nat) (a b : I)
+    (c : I → Nat) : Prop where
+  stop : Stop v (Lower N p q a b) c
+  hits : ∀ i, Hit (Lower N p q a b) i (c i)
+  pin : Pin (Table N p q) c a b
+  edge : Table N p q a b (c a) (c b)
+  eq : (N*(c b+1)-1)*q a b = (N*c a+1)*p a b
+theorem finish_no_win {v : I → Nat} {R : Rule I}
+    (legal : Legal N v R) (f : Finish v R) : ¬ Win N v   -- 已签 PROOF（Cuts.lean L73）
+theorem table_legal (N : Nat) (v : I → Nat) (p q : I → I → Nat)
+    (fit : ∀ i j, i ≠ j → p i j * v i < q i j * v j) :
+    Legal N v (Table N p q)   -- 已签 PROOF（Cuts.lean L121）
+-- Z.lean：Outside、half、AllWin（已签）
+def Outside (N w a d : Nat) : Prop :=
+  ∀ k : Nat, (N*k+1)*d ≤ N*a*w ∨ N*a*w + d ≤ N*k*d
+theorem half {v : I → Nat} (h : Win N v) :
+    ∃ a d : Nat, 0 < a ∧ 2*a ≤ d ∧ ∀ i, Outside N (v i) a d   -- 已签
+def AllWin (N m : Nat) : Prop := ∀ v : Fin m → Nat, Pos v → Win N v
+-- ===== Transfer.lean L41–100（Minimal, keep_cut, lower_legal, critical_floor, critical_change）=====
+def Minimal (N : Nat) (v : I → Nat) : Prop :=
+  ¬ Win N v ∧ ∀ w : I → Nat, Pos w → (∀ i, w i ≤ v i) → w ≠ v → Win N w
+
+theorem keep_cut {v c w : I → Nat} {S : Rule I}
+    (min : Minimal N v) (stop : Stop v S c) (hits : ∀ i, Hit S i (c i))
+    (pw : Pos w) (le : ∀ i, w i ≤ v i) (legal : Legal N w S) :
+    ∀ i, 2*c i < w i := by
+  intro i
+  by_cases h : w = v
+  · subst w
+    exact stop.1 i
+  · apply Nat.lt_of_not_ge
+    intro bad
+    exact finish_no_win legal ⟨i,c i,hits i,bad⟩ (min.2 w pw le h)
+
+-- A strict ratio can be replaced by a weak comparison on one pair
+-- if that pair's equality transitions have been suppressed.
+theorem lower_legal (v : I → Nat) (p q : I → I → Nat) (a b : I) (pv : Pos v)
+    (fit : ∀ i j, i ≠ j → p i j * v i ≤ q i j * v j)
+    (other : ∀ i j, i ≠ j → ¬ (i=a ∧ j=b) → p i j * v i < q i j * v j) :
+    Legal N v (Lower N p q a b) := by
+  rintro i j k s ⟨⟨ne,e⟩,t⟩
+  have r : (N*(s+1)-1)*q i j*v i < (N*k+1)*q i j*v j := by
+    by_cases b0 : i=a ∧ j=b
+    · have u := Nat.mul_lt_mul_of_pos_right (t b0) (pv i)
+      have w := Nat.mul_le_mul_left (N*k+1) (fit i j ne)
+      rw [← Nat.mul_assoc, ← Nat.mul_assoc] at w
+      exact Nat.lt_of_lt_of_le u w
+    · have u := Nat.mul_le_mul_right (v i) e
+      have w := Nat.mul_lt_mul_of_pos_left (other i j ne b0) (Nat.succ_pos (N*k))
+      rw [← Nat.mul_assoc, ← Nat.mul_assoc] at w
+      exact Nat.lt_of_le_of_lt u w
+  rw [Nat.mul_right_comm (N*(s+1)-1), Nat.mul_right_comm (N*k+1) (q i j)] at r
+  exact Nat.lt_of_mul_lt_mul_right r
+
+theorem critical_floor {v c w : I → Nat} {p q : I → I → Nat} {a b : I}
+    (min : Minimal N v) (e : Critical N v p q a b c)
+    (pw : Pos w) (le : ∀ i, w i ≤ v i)
+    (fit : ∀ i j, i ≠ j → p i j * w i ≤ q i j * w j)
+    (other : ∀ i j, i ≠ j → ¬ (i=a ∧ j=b) → p i j * w i < q i j * w j) :
+    ∀ i, 2*c i < w i :=
+  keep_cut min e.stop e.hits pw le (lower_legal w p q a b pw fit other)
+
+theorem critical_change {v w : I → Nat} {p q : I → I → Nat} {a b : I}
+    (min : Minimal N v) (win : Finish v (Table N p q))
+    (pw : Pos w) (le : ∀ i, w i ≤ v i) (diff : w ≠ v)
+    (fit : ∀ i j, i ≠ j → p i j * w i ≤ q i j * w j)
+    (other : ∀ i j, i ≠ j → ¬ (i=a ∧ j=b) → p i j * w i < q i j * w j)
+    (ne : a ≠ b) : p a b * w a = q a b * w b := by
+  apply Nat.le_antisymm (fit a b ne)
+  apply Nat.le_of_not_gt
+  intro t
+  have f : ∀ i j, i ≠ j → p i j * w i < q i j * w j := by
+    intro i j ij
+    by_cases h : i=a ∧ j=b
+    · obtain ⟨rfl,rfl⟩ := h
+      exact t
+    · exact other i j ij h
+  obtain ⟨i,k,g,u⟩ := win
+  exact finish_no_win (table_legal N w p q f) ⟨i,k,g,Nat.le_trans (le i) u⟩ (min.2 w pw le diff)
+-- ===== Weak.lean（全文）=====
+import Transfer
+namespace MatrixCut
+open ZBridge Chain
+variable {I : Type} {N : Nat}
+def Weak (N : Nat) (v : I → Nat) (R : Rule I) : Prop :=
+  ∀ i j k s, R i j k s → (N*(s+1)-1)*v i ≤ (N*k+1)*v j
+
+private theorem cancelPos {a b c : Nat} (h : a*c ≤ b*c) (pos : 0 < c) : a ≤ b :=
+  Nat.le_of_not_gt (fun g => (Nat.not_le_of_gt (Nat.mul_lt_mul_of_pos_right g pos)) h)
+
+theorem weak_table (N : Nat) (v : I → Nat) (p q : I → I → Nat)
+    (den : ∀ i j, 0 < q i j)
+    (fit : ∀ i j, i ≠ j → p i j * v i ≤ q i j * v j) :
+    Weak N v (Table N p q) := by
+  rintro i j k s ⟨ne,e⟩
+  have u := Nat.mul_le_mul_right (v i) e
+  have l := Nat.mul_le_mul_left (N*k+1) (fit i j ne)
+  rw [← Nat.mul_assoc, ← Nat.mul_assoc] at l
+  have r := Nat.le_trans u l
+  rw [Nat.mul_right_comm (N*(s+1)-1),Nat.mul_right_comm (N*k+1) (q i j)] at r
+  exact cancelPos r (den i j)
+
+def Touch (N : Nat) (v : I → Nat) (R : Rule I) (a d : Nat) : Prop :=
+  ∃ i j k s, R i j k s ∧ Hit R i k ∧ (N*k+1)*d = N*a*v i ∧
+      (N*(s+1)-1)*d = N*a*v j
+
+theorem weak_contact {v : I → Nat} {R : Rule I} {a d : Nat}
+    (pv : Pos v) (weak : Weak N v R) (f : Finish v R)
+    (pa : 0 < a) (hd : 2*a ≤ d) (safe : ∀ i, Outside N (v i) a d) :
+    Touch N v R a d := by
+  apply Classical.byContradiction
+  intro bad
+  have pd : 0 < d := by omega
+  have e : ∀ i k, Hit R i k → (N*k+1)*d ≤ N*a*v i := by
+    intro i k p
+    induction p with
+    | init i =>
+      have z := safe i 0
+      simp at z
+      omega
+    | @step i j k l h g ih =>
+      rcases safe j (l+1) with z | z
+      · exact z
+      exfalso
+      have h' : N*a*v j ≤ (N*(l+1)-1)*d := by
+        rw [Nat.sub_one_mul]
+        exact Nat.le_sub_of_add_le z
+      have m := Nat.mul_le_mul_right (v i) h'
+      have t := Nat.mul_le_mul_right (v j) ih
+      have u := Nat.mul_le_mul_right d (weak _ _ _ _ h)
+      rw [Nat.mul_right_comm (N*(l+1)-1), Nat.mul_right_comm (N*k+1)] at u
+      rw [Nat.mul_right_comm (N*a) (v j)] at m
+      have le := cancelPos (Nat.le_trans m u) (pv j)
+      have le' : (N*(l+1)-1)*d ≤ N*a*v j := by
+        have y := Nat.le_trans u t
+        rw [Nat.mul_right_comm (N*a) (v i)] at y
+        exact cancelPos y (pv i)
+      exact bad ⟨_,_,_,_,h,g,Nat.le_antisymm ih le,Nat.le_antisymm le' h'⟩
+  obtain ⟨i,k,g,z⟩ := f
+  have t := e i k g
+  rw [Nat.add_mul,Nat.one_mul] at t
+  have b := Nat.mul_le_mul_left (N*a) z
+  have r := Nat.mul_le_mul_left (N*k) hd
+  have y : N*a*(2*k) = N*k*(2*a) := by
+    simp only [Nat.mul_assoc,Nat.mul_left_comm,Nat.mul_comm]
+  omega
+
+theorem weak_no_smaller {v : I → Nat} {R : Rule I} {M : Nat}
+    (pv : Pos v) (weak : Weak N v R) (f : Finish v R) (mn : M < N) : ¬ Win M v := by
+  intro w
+  obtain ⟨a,d,ha,hd,safe⟩ := half w
+  have pd : 0 < d := by omega
+  have strict (i : I) (k : Nat) :
+      (N*k+1)*d < N*a*v i ∨ N*a*v i + d < N*k*d := by
+    have pos := pv i
+    have e : N*a*v i = N*(a*v i) := Nat.mul_assoc _ _ _
+    have g : N*k*d = N*(k*d) := Nat.mul_assoc _ _ _
+    have h := safe i k
+    rw [Nat.add_mul, Nat.one_mul, Nat.mul_assoc M k, Nat.mul_assoc M a] at h
+    rw [Nat.add_mul, Nat.one_mul,e,g]
+    rcases h with h|h
+    · left
+      have l : k*d < a*v i := by
+        apply Nat.lt_of_not_ge
+        intro p
+        have := Nat.mul_le_mul_left M p
+        omega
+      have h1 := Nat.mul_lt_mul_of_pos_left l (show 0 < N-M by omega)
+      rw [show N = M + (N-M) by omega,Nat.add_mul,Nat.add_mul]
+      omega
+    · right
+      have l : a*v i < k*d := by
+        apply Nat.lt_of_not_ge
+        intro p
+        have := Nat.mul_le_mul_left M p
+        omega
+      have h1 := Nat.mul_lt_mul_of_pos_left l (show 0 < N-M by omega)
+      rw [show N = M + (N-M) by omega,Nat.add_mul,Nat.add_mul]
+      omega
+  have sw : ∀ i, Outside N (v i) a d := by
+    intro i k
+    rcases strict i k with h | h
+    · exact Or.inl (Nat.le_of_lt h)
+    · exact Or.inr (Nat.le_of_lt h)
+  obtain ⟨i,_,k,_,_,_,p,_⟩ := weak_contact pv weak f ha hd sw
+  have h := strict i k
+  rw [Nat.add_mul,Nat.one_mul] at p h
+  omega
+
+theorem no_compression {v : I → Nat} {R : Rule I} {M r : Nat}
+    (pv : Pos v) (weak : Weak N v R) (f : Finish v R) (mn : M < N)
+    (smaller : AllWin M r) (w : Fin r → Nat) (pw : Pos w)
+    (covers : ∀ i, ∃ j, v i = w j) : False := by
+  obtain ⟨a,d,ha,hd,s⟩ := smaller w pw
+  apply weak_no_smaller pv weak f mn
+  refine ⟨a,d,ha,hd,?_⟩
+  intro i
+  obtain ⟨j,h⟩ := covers i
+  rw [h]
+  exact s j
+
+end MatrixCut
+```
+
+===== 请逐项给 TEST / GAP / COUNTEREXAMPLE，并写理由 =====
+1. 重编由非作者席负责，本项不评。
+2. 【WHY-FINAL 第六支】对 §3 原族（6∣N, N≥6, H 为 lcm(1..4N) 正倍数, r 如文）：Branch 第六支要求 V i = N·U j 或 V i = W j，gcd(N, W j)=1，且 2r<N（r=W 的项数）。核"任一 g≥2 至多整除两行"在 g=N 时给出至少 N−3 个互异值必须进 W，于是 2r≥2(N−3)≥N，第六支失败。请单独检查：行 1、H、2H 中哪些能进 W（gcd(N,H)≠1），末行 X 能否同时被 N 整除。
+3. 【Step 散行下界】Step 要求 0<k<m、1<g、按值覆盖 V i = g·U j 或 V i = W j，逐项 2·(g/gcd(g,W i)) ≤ N·cap i，且 Σ gcd(g,W i)·cap i < g。核：(a) 每个散行位置 N·h_i·cap_i ≥ 2g（h_i=gcd(g,W_i)，Nat 除法在 h_i∣g 下精确）；(b) 对每个 g≥2 至多两行被 g 整除（分 g∣H、g∤H 但 g∣2H、g 不整除 2H 三种情形，以及两条普通高行互质、末行至多与一条共用因子）；(c) 互异速度不能共用一个 W 项；(d) 于是 N·Σ ≥ 2g(N−3) ≥ Ng，N=6 取等仍违反严格 <g。若 (b) 有漏网的 g（例如同时整除末行与一条普通高行的 g），请判断是否影响结论。
+4. 【Adjacent · grid_time 独立证明】cell_ok：N≤g, e<N, 1≤q mod N, q mod N+2≤N ⇒ g ≤ min((gq+e) mod Ng, Ng−(gq+e) mod Ng)；near_one：A=gb+e 时 A(gq+1)=g(Aq+b)+e；grid_time：Grid 的两类行（g·u 且 0<A·u mod N；g·u+1 且相位条件）对 t=A/(Ng) 都 ok。请逐式核，尤其 0<A·u mod N ⇒ N·min(..)≥N 的一步与 e=A−g·b<N 的来源。
+5. 【Adjacent · 原族排除 Grid】Grid 要 N≤g；H、2H 必须 ≡0 或 1 (mod g)，故 g∣H；末行 X ≡ r (mod g) 迫 g∣r 或 g∣(r−1)；但 gcd(r,H)=1、gcd(r−1,H)=2。核此推理与 r 的构造（P≡1 mod 4 取 r=2+P，否则 r=2+3P）。
+6. 【ZBRIDGE · weak_table, weak_contact】(7) 的弱比例 p·w_i ≤ q·w_j 推出 Weak；weak_contact：在弱规则、Finish、前半圈 2a≤d 的闭安全点下必有 Touch（两端同时取等）。核归纳中"第一条右端 >t 的弧左端 ≥t"一步，以及 Touch 只是"存在可达接点"，不是"指定路的首个接点"（后者是纸面）。
+7. 【ZBRIDGE · weak_no_smaller, no_compression】M<N 时门槛 1/M 的安全点在 N 下严格（strict 两支），与 weak_contact 的等号矛盾；no_compression 需要较小题全称 AllWin M r 及一张覆盖 v 全部取值的短表。核正文"去重后 r≤N−2、取 M=r+1<N"与 Lean 前提的对应：哪一步是纸面、Lean 收的是什么。
+8. 【ZBRIDGE · keep_cut, lower_legal】keep_cut：Minimal v（v 无解且每个更小正向量有解）、Stop v S c、各行可达 c、w≤v 且 Legal N w S ⇒ 2c_i<w_i。w=v 时取 stop.1；w≠v 时用 finish_no_win。lower_legal：只在 (a,b) 一项放宽为弱、其余严格时，Lower 规则对 w 仍 Legal。请核 (a,b) 一项用 Lower 的严格附加条件补回严格性的乘法链。
+9. 【ZBRIDGE · critical_floor, critical_change】critical_floor 即 keep_cut∘lower_legal 给 (10)：2c^e_i<w_i；critical_change：w≠v、只在 (a,b) 弱时必有 p_ab·w_a = q_ab·w_b（否则全严格 ⇒ table_legal ⇒ 原表到终点 ⇒ w 无解，违反 Minimal）。核 Finish v (Table) 经 w≤v 转成 w 的 Finish 的一步（Nat.le_trans (le i) u）。并核正文"不能把 (10) 套到同时放宽所有项的 w⁰"的界线。
+10. 这一步是否只是原题换名？分别判断：(a) Cover N 及 exists_of_cover；(b) reduced 的 ih（所有更少行表有解）；(c) no_compression 的 smaller : AllWin M r；(d) Minimal 的"每个更小向量都有解"。哪些是归纳/极小反例中合法的假设，哪些把存在性本身塞进前提。若是后者请写一句可驳命题。
+11. （可选）IDEA：Step 的更细收费或 §9 GAP（N−1 行下"严格到终点"与"所有弱合并失败"互斥）的进路，记 IDEA，不计分。
+
+纸面最高 TEST / GAP；PROOF 只由 A00 裁定。回件名：RV-A00R-SUPP-WFZB-GLM.md。
+
+终端公式（TF）OPEN · 关网（WEB OFF）· 不上墙、不改台账

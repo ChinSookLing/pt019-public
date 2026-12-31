@@ -1,0 +1,27 @@
+PT019-Q087 MANIFEST · 附件 ↔ 原文件 完整 SHA-256（Hesper A03，2026-12-09 +08）
+规则：除 PT019-Q087-RULINGS.md（合集）与 PT008-v1.0-S3.2-LemmaA45.md（逐字节行摘）外，附件均为原文件逐字节复制，附件 SHA == 原文件 SHA。
+
+## A. 冻结源码（PT-008 A49，pt008/close1413/a49/，a49/SHA256SUMS 所列）
+A49-poly45.py      <- a49/poly45.py     22fa89404ad921f103ef947bcfbf586f674f4f29315d3fa41eb7f74a73f946b0   附件 22fa89404ad921f103ef947bcfbf586f674f4f29315d3fa41eb7f74a73f946b0
+A49-selector.py    <- a49/selector.py   43310791ed25a12304fa9135481105dcfad1b810e4a62df74a607db32b5d27ad   附件 43310791ed25a12304fa9135481105dcfad1b810e4a62df74a607db32b5d27ad
+(未附) a49/lattice.py   da729a7152396157af07de01d620de55874c4d7908eb2939b2c4f328d45288bb
+(未附) a49/SHA256SUMS   7a77372a175f647b39cb51c40d46683ca51010e212421af91475c02f6ff7aacb
+同一 poly45.py（22fa8940…46b0）亦见 pt008/cards1207/opus-rc1/middle/poly45.py；Q071 zip 内的 poly45.py（9d3a35bc38a876704b662488e34d3d58ad8f45bee21f557d3186f87e110cc2f6）是记录桩，不是冻结件。
+参照（未附）：C45 reader t7.py（pt008/close1413/c45/reader/t7.py）da69f1048267c0ef599d2507e74465b9a84372d579a20ad78b9e2974dbc28f46 —— N=7 reader，不导入 poly45，本卡不用。
+
+## B. Lemma A45 原件
+原文件：PT-008 预印本 v1.0 封版 md = PT008-TF6-TF7-PREPRINT-v1.0.4.md   2cb1cf4a04ed5d2e371dca28033b6ac049b13be3c762fc0b9b33d7f3f4d61b77（V1.0-SEAL-RECORD-1019 所列）
+PT008-v1.0-S3.2-LemmaA45.md  <- 该文件第 235–282 行（sed -n 235,282p，逐字节）   附件 c37e430b80e8bcd70ac5509287ad63b956deac71f6308520c07d7afb0b770825
+  L235 §3.2 标题；L259 Rule A45；L264 Lemma A45；L270 Reading cost and polygon count；L272 状态行；L280 Plane certificates；L282 Reproduction evidence
+
+## C. 裁定合集 PT019-Q087-RULINGS.md   8e4f72dfd3b849cef8f5061aa66a3a522aa18e67f4cd295d2141cd4cddaec5e1
+  段 PT019-Q084-A00.md   043b556a6536b7963e3943f579c33350b6a889144dabcd53f62e3cd2fe47d78c
+  段 PT019-Q075-A00.md   1cf8f9294a4dca784be5c40162d9b3ced3bb0bf10df3f4fda31d352c665fb9ce
+
+## D. 复核与原稿
+PT019-Q074-A04.md     b30fb4d4af4d4cebac222c8ebe65fdbe879a2dbafb078575d367e2989e3ce107   (原 b30fb4d4af4d4cebac222c8ebe65fdbe879a2dbafb078575d367e2989e3ce107)
+PT019-Q071-A02-v2.md  6beb549c0482a6e42a8fccea407ef376329b332965749d7f54711b2ef544f022   (原 6beb549c0482a6e42a8fccea407ef376329b332965749d7f54711b2ef544f022)
+(未附) PT019-Q071-A02-v2.zip  e48c94d107d7031a0ddf01992cd9d7dd68a2df8c8c7df42e05aa8626ff0b61d5
+(未附) PT019-Q076-A02.zip     a66eebf4d3f90510fe9dede57034e61cf4e776a03d5a3521ede9be67fa7ea1c9
+
+卡本身（PT019-Q087.md）的 SHA-256 见归档 02-m2/q029/q087/SHA256SUMS 与 Hesper 送件回执（卡内引用本清单，故不互含）。

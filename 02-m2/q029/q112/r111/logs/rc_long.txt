@@ -1,0 +1,7 @@
+long v1 fib rc=0 wall=98s
+long v2 fib rc=0 wall=99s
+long v1 pad rc=0 wall=132s
+long v2 pad rc=0 wall=132s
+long v1 pl rc=0 wall=6s
+long v2 pl rc=0 wall=7s
+DONE

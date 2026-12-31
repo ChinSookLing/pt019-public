@@ -1,0 +1,35 @@
+{
+ "args": [
+  "replay",
+  "replay45",
+  "/tmp/pt019a/02-m2/q029/q126/logs/chain45.out",
+  "all"
+ ],
+ "cfg": "v6+fp1",
+ "counts": {
+  "lr7ip.solve": 14,
+  "lr7ip.solve status OK": 14,
+  "plane7._CACHE_at_exit": 0
+ },
+ "exit": null,
+ "fp1": {
+  "acc_calls": 5,
+  "acc_cmp": 70,
+  "acc_mod": 60,
+  "acc_mul": 90,
+  "acc_sub": 30,
+  "calls": 19,
+  "gate_cmp": 78,
+  "gate_k1": 3,
+  "gate_k2": 1,
+  "gate_k3": 4,
+  "gate_k4": 1,
+  "gate_k5": 3,
+  "gate_k6": 7,
+  "gate_mod": 78,
+  "hit": 5,
+  "miss": 14,
+  "miss_gate": 14
+ },
+ "script": "q132/run132.py"
+}

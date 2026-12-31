@@ -1,0 +1,162 @@
+== T1_slot_lock (24 rows)
+  run | slot | k(rank) m(ambient) | routine | calls | s_entry_max | s_during_max | s_out_max | swaps_max/call | swaps_total | gso_max/call | gso_total | gso_by_caller_line | method_actually_used | site (file:line)
+  CL7v6+FP1:replay45 | R2 | k=4 m=5 | g1.relation_basis5 | 8 | 12 | 12 | 5 | 13 | 79 | 63 | 421 | zrd4:gram_dets:L36 x2(max/call); zrd4:is_lll:L56 x1(max/call); zrd4:lll:L48 x37(max/call); zrd4:lll:L50 x23(max/call) | g1.py L26-32: zrd4.lll + zrd4.is_lll (gso L56) + zrd4.gram_dets (gso, L31) | g2cl7_v4 L86-87 rel_basis (= frozen v4 g2cl7 L80-81) -> r=5: g1.relation_basis5 L26-32; r=4,3: zrd4.relation_basis L72-81
+  CL7v6+FP1:replay45 | R2 | k=2 m=3 | zrd4.lagrange | 24 | 14 | 14 | 9 | 0 | 0 | 0 | 0 | - | Lagrange (zrd4.py L61-70): integer dot/n2 + one Fraction floor(F(dot,n2)+1/2) per step (L65); no GSO | g2cl7_v4 L86-87 rel_basis (= frozen v4 g2cl7 L80-81) -> r=5: g1.relation_basis5 L26-32; r=4,3: zrd4.relation_basis L72-81
+  CL7v6+FP1:replay45 | R2 | k=3 m=4 | zrd4.lll | 16 | 14 | 14 | 6 | 10 | 90 | 35 | 375 | zrd4:gram_dets:L36 x1(max/call); zrd4:lll:L48 x19(max/call); zrd4:lll:L50 x15(max/call) | LLL delta=3/4 (zrd4.py L41-53) with GSO recomputed from scratch (zrd4.gso L25-33) before every size-reduction step (L48) and every Lovasz test (L50); gram_dets(L35) on entry | g2cl7_v4 L86-87 rel_basis (= frozen v4 g2cl7 L80-81) -> r=5: g1.relation_basis5 L26-32; r=4,3: zrd4.relation_basis L72-81
+  CL7v6+FP1:replay45 | R2 | k=4 m=5 | zrd4.lll | 8 | 12 | 12 | 5 | 13 | 79 | 61 | 405 | zrd4:gram_dets:L36 x1(max/call); zrd4:lll:L48 x37(max/call); zrd4:lll:L50 x23(max/call) | LLL delta=3/4 (zrd4.py L41-53) with GSO recomputed from scratch (zrd4.gso L25-33) before every size-reduction step (L48) and every Lovasz test (L50); gram_dets(L35) on entry | g2cl7_v4 L86-87 rel_basis (= frozen v4 g2cl7 L80-81) -> r=5: g1.relation_basis5 L26-32; r=4,3: zrd4.relation_basis L72-81
+  CL7v6+FP1:replay45 | R2 | k=3 m=4 | zrd4.gso @zrd4:gram_dets:L36 | 16 | 14 | 14 | 14 | - | - | 1 | 16 | zrd4:gram_dets:L36 | single GSO evaluation (validation / Lovasz-size check), no update | g2cl7_v4 L86-87 rel_basis (= frozen v4 g2cl7 L80-81) -> r=5: g1.relation_basis5 L26-32; r=4,3: zrd4.relation_basis L72-81
+  CL7v6+FP1:replay45 | R2 | k=4 m=5 | zrd4.gso @zrd4:gram_dets:L36 | 16 | 12 | 12 | 12 | - | - | 1 | 16 | zrd4:gram_dets:L36 | single GSO evaluation (validation / Lovasz-size check), no update | g2cl7_v4 L86-87 rel_basis (= frozen v4 g2cl7 L80-81) -> r=5: g1.relation_basis5 L26-32; r=4,3: zrd4.relation_basis L72-81
+  CL7v6+FP1:replay45 | R2 | k=3 m=4 | zrd4.gso @zrd4:is_lll:L56 | 16 | 6 | 6 | 6 | - | - | 1 | 16 | zrd4:is_lll:L56 | single GSO evaluation (validation / Lovasz-size check), no update | g2cl7_v4 L86-87 rel_basis (= frozen v4 g2cl7 L80-81) -> r=5: g1.relation_basis5 L26-32; r=4,3: zrd4.relation_basis L72-81
+  CL7v6+FP1:replay45 | R2 | k=4 m=5 | zrd4.gso @zrd4:is_lll:L56 | 8 | 5 | 5 | 5 | - | - | 1 | 8 | zrd4:is_lll:L56 | single GSO evaluation (validation / Lovasz-size check), no update | g2cl7_v4 L86-87 rel_basis (= frozen v4 g2cl7 L80-81) -> r=5: g1.relation_basis5 L26-32; r=4,3: zrd4.relation_basis L72-81
+  CL6v10:chain6 | B5 | k=2 m=3 | chain6_v10.lll34 | 11 | 13 | 13 | 9 | 4 | 20 | 10 | 62 | chain6_v10:lll34:L428 x5(max/call); chain6_v10:lll34:L430 x5(max/call) | chain6_v10.py L421-433: LLL (delta 3/4, 3 vectors) / Lagrange-as-LLL (delta 1, 2 vectors), GSO recomputed (chain6_v10.gso L401-409) at L428 every j and L430 | chain6_v10 L533 fail_check L448-466: signed_conditions(Mrel) L450, rel_valid L452, lll34 L456, signed_conditions(Bs) L456, rel_valid(Bs) L459 -> gso L401
+  CL6v10:chain6 | B5 | k=3 m=4 | chain6_v10.lll34 | 11 | 12 | 12 | 6 | 6 | 51 | 24 | 220 | chain6_v10:lll34:L428 x14(max/call); chain6_v10:lll34:L430 x10(max/call) | chain6_v10.py L421-433: LLL (delta 3/4, 3 vectors) / Lagrange-as-LLL (delta 1, 2 vectors), GSO recomputed (chain6_v10.gso L401-409) at L428 every j and L430 | chain6_v10 L533 fail_check L448-466: signed_conditions(Mrel) L450, rel_valid L452, lll34 L456, signed_conditions(Bs) L456, rel_valid(Bs) L459 -> gso L401
+  CL6v10:chain6 | R2 | k=2 m=3 | zrd4.lagrange | 23 | 13 | 13 | 9 | 0 | 0 | 0 | 0 | - | Lagrange (zrd4.py L61-70): integer dot/n2 + one Fraction floor(F(dot,n2)+1/2) per step (L65); no GSO | chain6_v10 L522 relation_basis -> L340-345 -> zrd4.relation_basis L72-81 (r=4: lll L77 + is_lll; r=3: lagrange L75)
+  CL6v10:chain6 | R2 | k=3 m=4 | zrd4.lll | 12 | 12 | 12 | 6 | 6 | 52 | 25 | 242 | zrd4:gram_dets:L36 x1(max/call); zrd4:lll:L48 x14(max/call); zrd4:lll:L50 x10(max/call) | LLL delta=3/4 (zrd4.py L41-53) with GSO recomputed from scratch (zrd4.gso L25-33) before every size-reduction step (L48) and every Lovasz test (L50); gram_dets(L35) on entry | chain6_v10 L522 relation_basis -> L340-345 -> zrd4.relation_basis L72-81 (r=4: lll L77 + is_lll; r=3: lagrange L75)
+  CL6v10:chain6 | B5 | k=2 m=3 | chain6_v10.gso @chain6_v10:rel_valid:L439 | 22 | 9 | 9 | 9 | - | - | 1 | 22 | chain6_v10:rel_valid:L439 | single GSO evaluation (validation / Lovasz-size check), no update | chain6_v10 L533 fail_check L448-466: signed_conditions(Mrel) L450, rel_valid L452, lll34 L456, signed_conditions(Bs) L456, rel_valid(Bs) L459 -> gso L401
+  CL6v10:chain6 | B5 | k=3 m=4 | chain6_v10.gso @chain6_v10:rel_valid:L439 | 22 | 6 | 6 | 6 | - | - | 1 | 22 | chain6_v10:rel_valid:L439 | single GSO evaluation (validation / Lovasz-size check), no update | chain6_v10 L533 fail_check L448-466: signed_conditions(Mrel) L450, rel_valid L452, lll34 L456, signed_conditions(Bs) L456, rel_valid(Bs) L459 -> gso L401
+  CL6v10:chain6 | B5 | k=2 m=3 | chain6_v10.gso @chain6_v10:signed_conditions:L414 | 22 | 9 | 9 | 9 | - | - | 1 | 22 | chain6_v10:signed_conditions:L414 | single GSO evaluation (validation / Lovasz-size check), no update | chain6_v10 L533 fail_check L448-466: signed_conditions(Mrel) L450, rel_valid L452, lll34 L456, signed_conditions(Bs) L456, rel_valid(Bs) L459 -> gso L401
+  CL6v10:chain6 | B5 | k=3 m=4 | chain6_v10.gso @chain6_v10:signed_conditions:L414 | 22 | 6 | 6 | 6 | - | - | 1 | 22 | chain6_v10:signed_conditions:L414 | single GSO evaluation (validation / Lovasz-size check), no update | chain6_v10 L533 fail_check L448-466: signed_conditions(Mrel) L450, rel_valid L452, lll34 L456, signed_conditions(Bs) L456, rel_valid(Bs) L459 -> gso L401
+  CL6v10:chain6 | R2 | k=3 m=4 | zrd4.gso @zrd4:gram_dets:L36 | 12 | 12 | 12 | 12 | - | - | 1 | 12 | zrd4:gram_dets:L36 | single GSO evaluation (validation / Lovasz-size check), no update | chain6_v10 L522 relation_basis -> L340-345 -> zrd4.relation_basis L72-81 (r=4: lll L77 + is_lll; r=3: lagrange L75)
+  CL6v10:chain6 | R2 | k=3 m=4 | zrd4.gso @zrd4:is_lll:L56 | 12 | 6 | 6 | 6 | - | - | 1 | 12 | zrd4:is_lll:L56 | single GSO evaluation (validation / Lovasz-size check), no update | chain6_v10 L522 relation_basis -> L340-345 -> zrd4.relation_basis L72-81 (r=4: lll L77 + is_lll; r=3: lagrange L75)
+  CL6v10:chain6s | B7 | k=2 m=3 | chain6_v10.lll34 | 24 | 13 | 13 | 9 | 4 | 46 | 10 | 140 | chain6_v10:lll34:L428 x5(max/call); chain6_v10:lll34:L430 x5(max/call) | chain6_v10.py L421-433: LLL (delta 3/4, 3 vectors) / Lagrange-as-LLL (delta 1, 2 vectors), GSO recomputed (chain6_v10.gso L401-409) at L428 every j and L430 | chain6_v10 L541 (USE_ZR False): lll34(x) -> gso L401 (2 x zr_readout: no GSO)
+  CL6v10:chain6s | B7 | k=3 m=4 | chain6_v10.lll34 | 12 | 12 | 12 | 6 | 6 | 52 | 24 | 230 | chain6_v10:lll34:L428 x14(max/call); chain6_v10:lll34:L430 x10(max/call) | chain6_v10.py L421-433: LLL (delta 3/4, 3 vectors) / Lagrange-as-LLL (delta 1, 2 vectors), GSO recomputed (chain6_v10.gso L401-409) at L428 every j and L430 | chain6_v10 L541 (USE_ZR False): lll34(x) -> gso L401 (2 x zr_readout: no GSO)
+  CL6v10:chain6s | R2 | k=2 m=3 | zrd4.lagrange | 24 | 13 | 13 | 9 | 0 | 0 | 0 | 0 | - | Lagrange (zrd4.py L61-70): integer dot/n2 + one Fraction floor(F(dot,n2)+1/2) per step (L65); no GSO | chain6_v10 L522 relation_basis -> L340-345 -> zrd4.relation_basis L72-81 (r=4: lll L77 + is_lll; r=3: lagrange L75)
+  CL6v10:chain6s | R2 | k=3 m=4 | zrd4.lll | 12 | 12 | 12 | 6 | 6 | 52 | 25 | 242 | zrd4:gram_dets:L36 x1(max/call); zrd4:lll:L48 x14(max/call); zrd4:lll:L50 x10(max/call) | LLL delta=3/4 (zrd4.py L41-53) with GSO recomputed from scratch (zrd4.gso L25-33) before every size-reduction step (L48) and every Lovasz test (L50); gram_dets(L35) on entry | chain6_v10 L522 relation_basis -> L340-345 -> zrd4.relation_basis L72-81 (r=4: lll L77 + is_lll; r=3: lagrange L75)
+  CL6v10:chain6s | R2 | k=3 m=4 | zrd4.gso @zrd4:gram_dets:L36 | 12 | 12 | 12 | 12 | - | - | 1 | 12 | zrd4:gram_dets:L36 | single GSO evaluation (validation / Lovasz-size check), no update | chain6_v10 L522 relation_basis -> L340-345 -> zrd4.relation_basis L72-81 (r=4: lll L77 + is_lll; r=3: lagrange L75)
+  CL6v10:chain6s | R2 | k=3 m=4 | zrd4.gso @zrd4:is_lll:L56 | 12 | 6 | 6 | 6 | - | - | 1 | 12 | zrd4:is_lll:L56 | single GSO evaluation (validation / Lovasz-size check), no update | chain6_v10 L522 relation_basis -> L340-345 -> zrd4.relation_basis L72-81 (r=4: lll L77 + is_lll; r=3: lagrange L75)
+== T2_hadamard_envelope (8 rows)
+  run | slot | k m | gso_calls | s_max | ceil(j log2 m) j=1..k | env_j at s_max (2js+ceil(j log2 m)) | max bitlen d_j measured | violations (per-call s) | min slack (per-call) | measured<=envelope
+  CL7v6+FP1:replay45 | R2 | k=3 m=4 | 391 | 14 | 2,4,6 | 30,60,90 | 27,28,29 | 0 | 1 | TEST
+  CL7v6+FP1:replay45 | R2 | k=4 m=5 | 421 | 12 | 3,5,7,10 | 27,53,79,106 | 23,27,29,29 | 0 | 2 | TEST
+  CL6v10:chain6 | B5 | k=2 m=3 | 106 | 13 | 2,4 | 28,56 | 26,27 | 0 | 1 | TEST
+  CL6v10:chain6 | B5 | k=3 m=4 | 264 | 12 | 2,4,6 | 26,52,78 | 23,26,28 | 0 | 1 | TEST
+  CL6v10:chain6 | R2 | k=3 m=4 | 254 | 12 | 2,4,6 | 26,52,78 | 23,26,28 | 0 | 1 | TEST
+  CL6v10:chain6s | B7 | k=2 m=3 | 140 | 13 | 2,4 | 28,56 | 26,28 | 0 | 1 | TEST
+  CL6v10:chain6s | B7 | k=3 m=4 | 230 | 12 | 2,4,6 | 26,52,78 | 23,26,28 | 0 | 1 | TEST
+  CL6v10:chain6s | R2 | k=3 m=4 | 254 | 12 | 2,4,6 | 26,52,78 | 23,26,28 | 0 | 1 | TEST
+== T3_gso_outputs (28 rows)
+  run | slot | routine | caller | k m | calls | s_max | integrality_failures (d_j in Z, d_j*mu in Z) | per j: max bits d_j, D_j num/den, mu(col j) num/den
+  CL7v6+FP1:replay45 | R2 | zrd4.gso | zrd4:gram_dets:L36 | k=3 m=4 | 16 | 14 | 0 | j1 d=27 D=27/1 mu=27/27; j2 d=28 D=28/27 mu=28/28; j3 d=29 D=29/28 mu=-/-
+  CL7v6+FP1:replay45 | R2 | zrd4.gso | zrd4:gram_dets:L36 | k=4 m=5 | 16 | 12 | 0 | j1 d=23 D=23/1 mu=23/23; j2 d=27 D=27/22 mu=27/27; j3 d=29 D=28/27 mu=27/28; j4 d=29 D=29/28 mu=-/-
+  CL7v6+FP1:replay45 | R2 | zrd4.gso | zrd4:is_lll:L56 | k=3 m=4 | 16 | 6 | 0 | j1 d=10 D=10/1 mu=9/10; j2 d=20 D=19/10 mu=17/19; j3 d=29 D=29/20 mu=-/-
+  CL7v6+FP1:replay45 | R2 | zrd4.gso | zrd4:is_lll:L56 | k=4 m=5 | 8 | 5 | 0 | j1 d=7 D=7/1 mu=6/7; j2 d=15 D=15/7 mu=13/15; j3 d=22 D=22/15 mu=20/22; j4 d=29 D=29/22 mu=-/-
+  CL7v6+FP1:replay45 | R2 | zrd4.gso | zrd4:lll:L48 | k=3 m=4 | 204 | 14 | 0 | j1 d=27 D=27/1 mu=27/27; j2 d=28 D=28/27 mu=32/28; j3 d=29 D=29/28 mu=-/-
+  CL7v6+FP1:replay45 | R2 | zrd4.gso | zrd4:lll:L48 | k=4 m=5 | 249 | 12 | 0 | j1 d=23 D=23/1 mu=23/23; j2 d=27 D=27/22 mu=28/27; j3 d=29 D=29/27 mu=33/28; j4 d=29 D=29/28 mu=-/-
+  CL7v6+FP1:replay45 | R2 | zrd4.gso | zrd4:lll:L50 | k=3 m=4 | 155 | 13 | 0 | j1 d=27 D=27/1 mu=25/27; j2 d=28 D=28/27 mu=32/28; j3 d=29 D=29/28 mu=-/-
+  CL7v6+FP1:replay45 | R2 | zrd4.gso | zrd4:lll:L50 | k=4 m=5 | 148 | 12 | 0 | j1 d=23 D=23/1 mu=23/23; j2 d=27 D=27/22 mu=28/27; j3 d=29 D=29/27 mu=33/28; j4 d=29 D=29/28 mu=-/-
+  CL6v10:chain6 | B5 | chain6_v10.gso | chain6_v10:lll34:L428 | k=2 m=3 | 31 | 13 | 0 | j1 d=26 D=26/1 mu=24/26; j2 d=27 D=27/26 mu=-/-
+  CL6v10:chain6 | B5 | chain6_v10.gso | chain6_v10:lll34:L428 | k=3 m=4 | 126 | 12 | 0 | j1 d=23 D=23/1 mu=23/23; j2 d=26 D=26/23 mu=26/26; j3 d=28 D=28/26 mu=-/-
+  CL6v10:chain6 | B5 | chain6_v10.gso | chain6_v10:lll34:L430 | k=2 m=3 | 31 | 13 | 0 | j1 d=26 D=26/1 mu=22/26; j2 d=27 D=27/26 mu=-/-
+  CL6v10:chain6 | B5 | chain6_v10.gso | chain6_v10:lll34:L430 | k=3 m=4 | 94 | 11 | 0 | j1 d=23 D=23/1 mu=21/23; j2 d=26 D=26/23 mu=26/26; j3 d=28 D=28/26 mu=-/-
+  CL6v10:chain6 | B5 | chain6_v10.gso | chain6_v10:rel_valid:L439 | k=2 m=3 | 22 | 9 | 0 | j1 d=14 D=14/1 mu=12/14; j2 d=27 D=27/14 mu=-/-
+  CL6v10:chain6 | B5 | chain6_v10.gso | chain6_v10:rel_valid:L439 | k=3 m=4 | 22 | 6 | 0 | j1 d=9 D=9/1 mu=8/9; j2 d=18 D=18/9 mu=16/18; j3 d=28 D=28/18 mu=-/-
+  CL6v10:chain6 | B5 | chain6_v10.gso | chain6_v10:signed_conditions:L414 | k=2 m=3 | 22 | 9 | 0 | j1 d=14 D=14/1 mu=12/14; j2 d=27 D=27/14 mu=-/-
+  CL6v10:chain6 | B5 | chain6_v10.gso | chain6_v10:signed_conditions:L414 | k=3 m=4 | 22 | 6 | 0 | j1 d=9 D=9/1 mu=8/9; j2 d=18 D=18/9 mu=16/18; j3 d=28 D=28/18 mu=-/-
+  CL6v10:chain6 | R2 | zrd4.gso | zrd4:gram_dets:L36 | k=3 m=4 | 12 | 12 | 0 | j1 d=23 D=23/1 mu=23/23; j2 d=26 D=26/23 mu=24/26; j3 d=28 D=28/26 mu=-/-
+  CL6v10:chain6 | R2 | zrd4.gso | zrd4:is_lll:L56 | k=3 m=4 | 12 | 6 | 0 | j1 d=9 D=9/1 mu=8/9; j2 d=18 D=18/9 mu=16/18; j3 d=28 D=28/18 mu=-/-
+  CL6v10:chain6 | R2 | zrd4.gso | zrd4:lll:L48 | k=3 m=4 | 132 | 12 | 0 | j1 d=23 D=23/1 mu=23/23; j2 d=26 D=26/23 mu=26/26; j3 d=28 D=28/26 mu=-/-
+  CL6v10:chain6 | R2 | zrd4.gso | zrd4:lll:L50 | k=3 m=4 | 98 | 11 | 0 | j1 d=23 D=23/1 mu=21/23; j2 d=26 D=26/23 mu=26/26; j3 d=28 D=28/26 mu=-/-
+  CL6v10:chain6s | B7 | chain6_v10.gso | chain6_v10:lll34:L428 | k=2 m=3 | 70 | 13 | 0 | j1 d=26 D=26/1 mu=24/26; j2 d=28 D=28/26 mu=-/-
+  CL6v10:chain6s | B7 | chain6_v10.gso | chain6_v10:lll34:L428 | k=3 m=4 | 132 | 12 | 0 | j1 d=23 D=23/1 mu=23/23; j2 d=26 D=26/23 mu=26/26; j3 d=28 D=28/26 mu=-/-
+  CL6v10:chain6s | B7 | chain6_v10.gso | chain6_v10:lll34:L430 | k=2 m=3 | 70 | 13 | 0 | j1 d=26 D=26/1 mu=22/26; j2 d=28 D=28/26 mu=-/-
+  CL6v10:chain6s | B7 | chain6_v10.gso | chain6_v10:lll34:L430 | k=3 m=4 | 98 | 11 | 0 | j1 d=23 D=23/1 mu=21/23; j2 d=26 D=26/23 mu=26/26; j3 d=28 D=28/26 mu=-/-
+  CL6v10:chain6s | R2 | zrd4.gso | zrd4:gram_dets:L36 | k=3 m=4 | 12 | 12 | 0 | j1 d=23 D=23/1 mu=23/23; j2 d=26 D=26/23 mu=24/26; j3 d=28 D=28/26 mu=-/-
+  CL6v10:chain6s | R2 | zrd4.gso | zrd4:is_lll:L56 | k=3 m=4 | 12 | 6 | 0 | j1 d=9 D=9/1 mu=8/9; j2 d=18 D=18/9 mu=16/18; j3 d=28 D=28/18 mu=-/-
+  CL6v10:chain6s | R2 | zrd4.gso | zrd4:lll:L48 | k=3 m=4 | 132 | 12 | 0 | j1 d=23 D=23/1 mu=23/23; j2 d=26 D=26/23 mu=26/26; j3 d=28 D=28/26 mu=-/-
+  CL6v10:chain6s | R2 | zrd4.gso | zrd4:lll:L50 | k=3 m=4 | 98 | 11 | 0 | j1 d=23 D=23/1 mu=21/23; j2 d=26 D=26/23 mu=26/26; j3 d=28 D=28/26 mu=-/-
+== T4_fraction_transients (38 rows)
+  run | slot | scope | source line of the op | op | ops | max operand bits | max pre-reduction bits
+  CL7v6+FP1:replay45 | R2 | zrd4.gso | chain6:<genexpr>:L32 | _mul | 17322 | 27 | 36
+  CL7v6+FP1:replay45 | R2 | zrd4.gso | chain6:dot:L32 | _add | 17322 | 36 | 38
+  CL7v6+FP1:replay45 | R2 | zrd4.gso | zrd4:<genexpr>:L32 | _mul | 13112 | 28 | 56
+  CL7v6+FP1:replay45 | R2 | zrd4.gso | zrd4:gso:L30 | _div | 3699 | 33 | 34
+  CL7v6+FP1:replay45 | R2 | zrd4.gso | zrd4:gso:L31 | _mul | 17322 | 33 | 55
+  CL7v6+FP1:replay45 | R2 | zrd4.gso | zrd4:gso:L31 | _sub | 17322 | 54 | 55
+  CL7v6+FP1:replay45 | R2 | zrd4.gso | zrd4:gso:L32 | _add | 13112 | 57 | 58
+  CL7v6+FP1:replay45 | R2 | zrd4.lagrange | zrd4:lagrange:L65 | _add | 53 | 26 | 28
+  CL6v10:chain6 | B5 | chain6_v10.gso | chain6_v10:<genexpr>:L181 | _mul | 3486 | 24 | 32
+  CL6v10:chain6 | B5 | chain6_v10.gso | chain6_v10:<genexpr>:L408 | _mul | 3804 | 26 | 52
+  CL6v10:chain6 | B5 | chain6_v10.gso | chain6_v10:dot:L181 | _add | 3486 | 31 | 33
+  CL6v10:chain6 | B5 | chain6_v10.gso | chain6_v10:gso:L407 | _div | 898 | 26 | 27
+  CL6v10:chain6 | B5 | chain6_v10.gso | chain6_v10:gso:L407 | _mul | 3486 | 26 | 48
+  CL6v10:chain6 | B5 | chain6_v10.gso | chain6_v10:gso:L407 | _sub | 3486 | 48 | 49
+  CL6v10:chain6 | B5 | chain6_v10.gso | chain6_v10:gso:L408 | _add | 3804 | 53 | 54
+  CL6v10:chain6 | R2 | zrd4.gso | chain6:<genexpr>:L32 | _mul | 3048 | 24 | 32
+  CL6v10:chain6 | R2 | zrd4.gso | chain6:dot:L32 | _add | 3048 | 31 | 33
+  CL6v10:chain6 | R2 | zrd4.gso | zrd4:<genexpr>:L32 | _mul | 3048 | 26 | 52
+  CL6v10:chain6 | R2 | zrd4.gso | zrd4:gso:L30 | _div | 762 | 26 | 27
+  CL6v10:chain6 | R2 | zrd4.gso | zrd4:gso:L31 | _mul | 3048 | 26 | 48
+  CL6v10:chain6 | R2 | zrd4.gso | zrd4:gso:L31 | _sub | 3048 | 48 | 49
+  CL6v10:chain6 | R2 | zrd4.gso | zrd4:gso:L32 | _add | 3048 | 53 | 54
+  CL6v10:chain6 | R2 | zrd4.lagrange | zrd4:lagrange:L65 | _add | 55 | 24 | 26
+  CL6v10:chain6s | B7 | chain6_v10.gso | chain6_v10:<genexpr>:L181 | _mul | 3180 | 24 | 32
+  CL6v10:chain6s | B7 | chain6_v10.gso | chain6_v10:<genexpr>:L408 | _mul | 3600 | 26 | 52
+  CL6v10:chain6s | B7 | chain6_v10.gso | chain6_v10:dot:L181 | _add | 3180 | 31 | 33
+  CL6v10:chain6s | B7 | chain6_v10.gso | chain6_v10:gso:L407 | _div | 830 | 26 | 27
+  CL6v10:chain6s | B7 | chain6_v10.gso | chain6_v10:gso:L407 | _mul | 3180 | 26 | 48
+  CL6v10:chain6s | B7 | chain6_v10.gso | chain6_v10:gso:L407 | _sub | 3180 | 48 | 49
+  CL6v10:chain6s | B7 | chain6_v10.gso | chain6_v10:gso:L408 | _add | 3600 | 53 | 54
+  CL6v10:chain6s | R2 | zrd4.gso | chain6:<genexpr>:L32 | _mul | 3048 | 24 | 32
+  CL6v10:chain6s | R2 | zrd4.gso | chain6:dot:L32 | _add | 3048 | 31 | 33
+  CL6v10:chain6s | R2 | zrd4.gso | zrd4:<genexpr>:L32 | _mul | 3048 | 26 | 52
+  CL6v10:chain6s | R2 | zrd4.gso | zrd4:gso:L30 | _div | 762 | 26 | 27
+  CL6v10:chain6s | R2 | zrd4.gso | zrd4:gso:L31 | _mul | 3048 | 26 | 48
+  CL6v10:chain6s | R2 | zrd4.gso | zrd4:gso:L31 | _sub | 3048 | 48 | 49
+  CL6v10:chain6s | R2 | zrd4.gso | zrd4:gso:L32 | _add | 3048 | 53 | 54
+  CL6v10:chain6s | R2 | zrd4.lagrange | zrd4:lagrange:L65 | _add | 58 | 24 | 26
+== T5_lr7ip_lll (8 rows)
+  run | d | lll calls | swaps max | swaps total | iters max | iters total | gso max/call | gso total | gso L111 init | gso L116 after update | gso L119 after swap | round() L114 total | gso != L111+L116+L119 (calls) | iters > 2 swaps + d - 1 (calls) | gso > (2 swaps + d) d + 1 = k225 bound (calls) | max (gso-1)/iter
+  CL7v6+FP1:edge | 1 | 15 | 0 | 0 | 0 | 0 | 1 | 15 | 15 | 0 | 0 | 0 | 0 | 0 | 0 | 0.000
+  CL7v6+FP1:edge | 2 | 107 | 1 | 14 | 2 | 121 | 4 | 209 | 107 | 88 | 14 | 121 | 0 | 0 | 0 | 1.500
+  CL7v6+FP1:edge | 3 | 174 | 3 | 53 | 6 | 432 | 7 | 588 | 174 | 361 | 53 | 637 | 0 | 0 | 0 | 1.666
+  CL7v6+FP1:edge | 4 | 404 | 5 | 208 | 11 | 1602 | 11 | 2163 | 404 | 1551 | 208 | 3206 | 0 | 0 | 0 | 2.000
+  CL7v6+FP1:edge | 5 | 948 | 6 | 747 | 16 | 5207 | 21 | 7522 | 948 | 5827 | 747 | 13135 | 0 | 0 | 0 | 2.500
+  CL7v6+FP1:edge | 6 | 2134 | 29 | 13716 | 58 | 35678 | 67 | 45684 | 2134 | 29834 | 13716 | 99120 | 0 | 0 | 0 | 2.400
+  CL7v6+FP1:replay45 | 5 | 8 | 2 | 3 | 8 | 38 | 10 | 54 | 8 | 43 | 3 | 95 | 0 | 0 | 0 | 1.500
+  CL7v6+FP1:replay45 | 6 | 28 | 25 | 283 | 52 | 648 | 66 | 899 | 28 | 588 | 283 | 1645 | 0 | 0 | 0 | 2.200
+== T6a_lr7ip_nodes_inP (8 rows)
+  run | d | nodes | inP@L218 max/node | C(6,d) 2^d | nodes over cap | inP@L218 total | inP@L285 max/node | inP@L285 total | inP PY_START != L218+L285 (nodes) | L193 leaf tests | L295 sorts | L295 key evals | L302 execs | max depth
+  CL7v6+FP1:edge | 1 | 15 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 6
+  CL7v6+FP1:edge | 2 | 56 | 60 | 60 | 0 | 2756 | 1 | 51 | 0 | 0 | 36 | 17 | 15 | 5
+  CL7v6+FP1:edge | 3 | 87 | 144 | 160 | 0 | 8680 | 1 | 87 | 0 | 0 | 42 | 70 | 56 | 4
+  CL7v6+FP1:edge | 4 | 202 | 224 | 240 | 0 | 24752 | 1 | 202 | 0 | 0 | 95 | 185 | 87 | 3
+  CL7v6+FP1:edge | 5 | 474 | 160 | 192 | 0 | 48992 | 1 | 474 | 0 | 0 | 205 | 438 | 202 | 2
+  CL7v6+FP1:edge | 6 | 1067 | 64 | 64 | 0 | 68288 | 1 | 1067 | 0 | 0 | 493 | 1073 | 474 | 1
+  CL7v6+FP1:replay45 | 5 | 4 | 96 | 192 | 0 | 384 | 1 | 4 | 0 | 0 | 0 | 0 | 0 | 2
+  CL7v6+FP1:replay45 | 6 | 14 | 64 | 64 | 0 | 896 | 1 | 14 | 0 | 0 | 4 | 8 | 4 | 1
+== T6b_lr7ip_L295_sort (6 rows)
+  run | d | sorts | len(ts) max | len(ts) total | Br(d) | len>Br | cmp max | cmp total | ties max | ties total | k225 cap Br*lg(Br+1) | cmp>cap | t0 bits num/den max | |t-t0| bits num/den max | t bits max
+  CL7v6+FP1:edge | 2 | 36 | 3 | 17 | 25 | 0 | 4 | 8 | 0 | 0 | 125 | 0 | 8/9 | 8/9 | 1
+  CL7v6+FP1:edge | 3 | 42 | 3 | 70 | 85 | 0 | 4 | 41 | 1 | 7 | 595 | 0 | 6/8 | 7/8 | 2
+  CL7v6+FP1:edge | 4 | 95 | 4 | 185 | 228 | 0 | 6 | 160 | 1 | 4 | 1824 | 0 | 6/7 | 7/7 | 2
+  CL7v6+FP1:edge | 5 | 205 | 5 | 438 | 538 | 0 | 7 | 307 | 3 | 21 | 5380 | 0 | 6/6 | 7/6 | 2
+  CL7v6+FP1:edge | 6 | 493 | 4 | 1073 | 1165 | 0 | 6 | 817 | 1 | 44 | 12815 | 0 | 6/6 | 7/6 | 2
+  CL7v6+FP1:replay45 | 6 | 4 | 2 | 8 | 1165 | 0 | 1 | 4 | 0 | 0 | 12815 | 0 | 5/6 | 6/6 | 1
+== T6c_lr7ip_L302 (6 rows)
+  run | d | execs | int mul/exec | int add/exec | mod/exec | t bits | last bits | Jb bits | last*Jb bits | S bits | t*S bits | j0+t*S bits (pre-mod) | N bits
+  CL7v6+FP1:edge | 2 | 15 | 3 | 3 | 1 | 1 | 3 | 10 | 13 | 13 | 10 | 11 | 10
+  CL7v6+FP1:edge | 3 | 56 | 4 | 4 | 1 | 2 | 5 | 10 | 14 | 14 | 14 | 14 | 10
+  CL7v6+FP1:edge | 4 | 87 | 5 | 5 | 1 | 1 | 5 | 10 | 14 | 14 | 13 | 13 | 10
+  CL7v6+FP1:edge | 5 | 202 | 6 | 6 | 1 | 1 | 5 | 11 | 14 | 14 | 14 | 14 | 11
+  CL7v6+FP1:edge | 6 | 474 | 7 | 7 | 1 | 1 | 5 | 11 | 14 | 14 | 14 | 14 | 11
+  CL7v6+FP1:replay45 | 6 | 4 | 7 | 7 | 1 | 0 | 3 | 15 | 16 | 16 | 0 | 15 | 15
+== T7_lr7ip_gso_fraction_calls (2 rows)
+  run | d | gso calls traced | core ops (_add+_sub+_mul+_div) min | max | source count d(2d^2+2d)+(2d^2+4d+1)d(d-1)/2 | k225 lll_counts gso = d(2d^2+2d)+(2d^2+3d+1)d(d-1)/2 | measured - k225 | _sub per gso (min) | d^2(d-1)/2 | all fractions.py calls per gso, min..max
+  CL7v6+FP1:replay45 | 5 | 54 | 1010 | 1010 | 1010 | 960 | 50 | 50 | 50 | __new__=170..545 _add=450..450 _div=10..10 _from_coprime_ints=1010..1010 _mul=500..500 _sub=50..50 denominator=15..15 forward=495..870 numerator=15..15 reverse=140..515
+  CL7v6+FP1:replay45 | 6 | 899 | 1959 | 1959 | 1959 | 1869 | 90 | 90 | 90 | __new__=279..1035 _add=882..882 _div=15..15 _from_coprime_ints=1959..1959 _mul=972..972 _sub=90..90 denominator=21..21 forward=966..1722 numerator=21..21 reverse=237..993
+== T8_passthrough_vs_Q224h1 (14 rows)
+  file | vs q224/runs/h1/q (cmp211.norm) | sha16 / counts
+  edge.fam.tsv | SAME | f75b7f1c678a1ba7
+  edge.log | SAME | e3b0c44298fc1c14
+  edge.out | SAME | f58392c0a57bb5bb
+  edge.r7.tsv | SAME | 09cacc0642065743
+  edge.stats | SAME | 2fe04518bfbd619a
+  edge.tsv | SAME | 81e9ebca5b19a30d
+  replay45.fam.tsv | SAME | f75b7f1c678a1ba7
+  replay45.log | SAME | 304e9ad5235441d2
+  replay45.out | SAME | a493ebd0ef6dbe42
+  replay45.r7.tsv | SAME | 6dceaa27eaf77ce3
+  replay45.stats | SAME | df9dc713437e9c19
+  replay45.tsv | SAME | 691a8667cc3b9471
+  edge.cnt.json | FP1 counters SAME; lr7ip.solve counts SAME | lr7ip.solve=1014 lr7ip.solve status OK=1014
+  replay45.cnt.json | FP1 counters SAME; lr7ip.solve counts SAME | g2cl7_v4.rel_basis r=3=24 g2cl7_v4.rel_basis r=4=16 g2cl7_v4.rel_basis r=5=8 lr7ip.solve=14 lr7ip.solve status OK=14

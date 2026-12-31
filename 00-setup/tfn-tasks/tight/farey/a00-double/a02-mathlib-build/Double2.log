@@ -1,0 +1,52 @@
+Double2.lean:283:6: warning: 'rw [Nat.mul_sub, Nat.mul_one, Nat.mul_comm (p ^ b) p]' tactic does nothing
+note: this linter can be disabled with `set_option linter.unusedTactic false`
+Double2.lean:284:6: warning: '(rw [mul_tsub, mul_one, Nat.mul_comm (p ^ b) p])' tactic does nothing
+note: this linter can be disabled with `set_option linter.unusedTactic false`
+Double2.lean:283:6: warning: this tactic is never executed
+note: this linter can be disabled with `set_option linter.unreachableTactic false`
+Double2.lean:284:6: warning: this tactic is never executed
+note: this linter can be disabled with `set_option linter.unreachableTactic false`
+Double2.lean:331:8: warning: 'exact (Irreducible.coprime_iff_not_dvd hpr.irreducible).mpr hnd' tactic does nothing
+note: this linter can be disabled with `set_option linter.unusedTactic false`
+Double2.lean:332:8: warning: 'exact (Prime.coprime_iff_not_dvd hpr).mpr hnd' tactic does nothing
+note: this linter can be disabled with `set_option linter.unusedTactic false`
+Double2.lean:331:8: warning: this tactic is never executed
+note: this linter can be disabled with `set_option linter.unreachableTactic false`
+Double2.lean:332:8: warning: this tactic is never executed
+note: this linter can be disabled with `set_option linter.unreachableTactic false`
+Double2.lean:363:25: warning: 'nlinarith' tactic does nothing
+note: this linter can be disabled with `set_option linter.unusedTactic false`
+Double2.lean:368:25: warning: 'nlinarith' tactic does nothing
+note: this linter can be disabled with `set_option linter.unusedTactic false`
+Double2.lean:363:25: warning: this tactic is never executed
+note: this linter can be disabled with `set_option linter.unreachableTactic false`
+Double2.lean:368:25: warning: this tactic is never executed
+note: this linter can be disabled with `set_option linter.unreachableTactic false`
+Double2.lean:379:8: warning: 'exact Int.gcd_pos_iff.mpr (Or.inr hQ.ne')' tactic does nothing
+note: this linter can be disabled with `set_option linter.unusedTactic false`
+Double2.lean:382:37: warning: 'exact Int.gcd_dvd_left _ _' tactic does nothing
+note: this linter can be disabled with `set_option linter.unusedTactic false`
+Double2.lean:384:38: warning: 'exact Int.gcd_dvd_right _ _' tactic does nothing
+note: this linter can be disabled with `set_option linter.unusedTactic false`
+Double2.lean:379:8: warning: this tactic is never executed
+note: this linter can be disabled with `set_option linter.unreachableTactic false`
+Double2.lean:382:37: warning: this tactic is never executed
+note: this linter can be disabled with `set_option linter.unreachableTactic false`
+Double2.lean:384:38: warning: this tactic is never executed
+note: this linter can be disabled with `set_option linter.unreachableTactic false`
+Double2.lean:444:38: warning: 'exact Int.gcd_dvd_right _ _' tactic does nothing
+note: this linter can be disabled with `set_option linter.unusedTactic false`
+Double2.lean:473:10: warning: 'exact Int.ModEq.eq (Int.modEq_iff_dvd.mpr hd)' tactic does nothing
+note: this linter can be disabled with `set_option linter.unusedTactic false`
+Double2.lean:444:38: warning: this tactic is never executed
+note: this linter can be disabled with `set_option linter.unreachableTactic false`
+Double2.lean:473:10: warning: this tactic is never executed
+note: this linter can be disabled with `set_option linter.unreachableTactic false`
+'PT019.Double2.D1' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PT019.Double2.D1S' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PT019.Double2.same' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PT019.Double2.cross' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PT019.Double2.row_count' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PT019.Double2.card_S' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PT019.Double2.phi_pp' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PT019.Double2.D2' depends on axioms: [propext, Classical.choice, Quot.sound]

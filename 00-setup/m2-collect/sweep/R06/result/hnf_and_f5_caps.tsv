@@ -1,0 +1,5 @@
+item	value	status
+954^2	910116	arithmetic MATCH; HNF assumptions inherited
+HNF output bitlen	20	MATCH
+F5 fraction slots	476	476 <= 512
+C_F5 coefficients	13146745,8542364,1851824,133952,0	MATCH

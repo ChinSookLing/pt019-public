@@ -1,0 +1,55 @@
+PT019-Q096 MANIFEST · 附件 ↔ 原文件 完整 SHA-256（Hesper A03，2026-12-09 +08）
+规则：除合集 PT019-Q096-BUNDLE.txt 外，附件均为原文件逐字节改名（加 .txt），故附件 SHA == 原文件 SHA。
+
+## A. 源码（附件 3–7）
+A49-poly45-frozen.py.txt <- a49/poly45.py（冻结基线）     22fa89404ad921f103ef947bcfbf586f674f4f29315d3fa41eb7f74a73f946b0
+A49v2-poly45.py.txt      <- a49v2/poly45.py（v2，Opus 声明 a9ce1a4c…）  a9ce1a4c46adc9ac8a968fee28c8d4385eb313295dcc01eb093284d12a53e44e
+poly45-v2.diff.txt       <- w/poly45-v2.diff（Opus 声明 9ebd219e…）     9ebd219e6b20ad511dce369c853d8a0b78eaf822d7e0b8523c6f5e8dddedf610
+A49-lattice.py.txt       <- a49/lattice.py = a49v2/lattice.py            da729a7152396157af07de01d620de55874c4d7908eb2939b2c4f328d45288bb
+A49-selector.py.txt      <- a49/selector.py = a49v2/selector.py          43310791ed25a12304fa9135481105dcfad1b810e4a62df74a607db32b5d27ad
+(未附) finite.json ac9e2b951b205d02242fea7734553d05807c2f698b4ebf469a6a378f47ec9b72（450 KB；selector 仅在 dot(U,U) < 21609 的 finite 分支读取，该分支不调用 poly45；长 Fibonacci 输入不进入此分支）
+
+## B. 合集附件 8 各段（BEGIN 行所列 SHA = 段内原文件 SHA）
+PT019-Q096-BUNDLE.txt    a89c249850077a1b8140c49c42b4f3fbf75414609efe25934d42b276088b1267
+  PT019-Q093-A02.md                        5e3f2e82df65fd13adf5459a0c2a225bc3b55f4c622ab6c8a27fd2447d6c7ee7  14838 B
+  PT019-Q093-HESPER-CHECK.md               3fff24118fcaedfca380ebe44c3e71c331311139a24af13164d980332df5c06f  8706 B
+  hesper/hesper_q093_test.py               3f4765fb24d5611973fc7b1b953afc294c0072a4460e681bdd25ba23a36c8214  9394 B
+  hesper/RERUN_HESPER.sh                   4a833fb9b9507c08f4e5db216ef07b4116980b7ac83e201dab9af70d58f61506  859 B
+  hesper/logs/long_ns.txt                  df093f89c5488a4757855f05bac639e2d18ee49cc4bad56dbfd3a1de89c50296  254 B
+  hesper/logs/T0_diffscope.log             0d9a7f7cc9201dc93e7617af66488751e5187ed52be3c26acf2b830f9392cd75  301 B
+  hesper/logs/T0_regen.diff                9ebd219e6b20ad511dce369c853d8a0b78eaf822d7e0b8523c6f5e8dddedf610  607 B
+  hesper/logs/T1_eq.log                    8b7ed80bbf1d578eb0120a35b0f5d4bfcc83e63a66ebd851554e2a055cf8077f  181 B
+  hesper/logs/T2_eq2_seed1.log             acb3373e0f87d78a4e4d1adc344d234933ca08f27b03f91f84105eaffa22ea6f  399 B
+  hesper/logs/T2_eq2_seed2.log             07c4fc00f12662f492ac04a070e0e7c64fb9219c2a95ea9dc88521f2eda33f44  399 B
+  hesper/logs/T2_eq2_seed3.log             8b46aa2fc48776ea14274bf947317203110d6debf37cb6b4243805dc62a8e11e  399 B
+  hesper/logs/T3_rule_seed11.log           fcd496cc192057eaac3b3c02c1da3fac01b1ca82ece6b7edc132321053a7bc0e  260 B
+  hesper/logs/T3_rule_seed12.log           4ced1d2c6bf47230263878fd316e57507a44361452facc05d1e14b0f1d81ce48  260 B
+  hesper/logs/T3_rule_seed13.log           c8310dc32718d13ed49b1f7333a928661057dbaa0eb0e797062eae1456e0c5cc  260 B
+  hesper/logs/T3_rule_seed14.log           8534ad526b930db9bba2f758ebc5e4d520d64362779a2aa5ceaae18cb504bdff  260 B
+  hesper/logs/T3b_sel_seed21.log           516b96ccb4c7d388ab322ebe5756acf533ebc4ad85fe913f3019e11db8302e21  320 B
+  hesper/logs/T4_compare.log               9bd0191c8dac0520f15198d8c3ab027fdd4568343f7b420d1d1502c40a682178  296 B
+  hesper/logs/T4_long_frozen.log           68bdda85122c080ecca58d566eb386a67d8e8fea00aad11b23978a9005ba03e7  3940 B
+  hesper/logs/T4_long_v2.log               f5f126277c4ebe0325121b6a658942eca4839c6f1f314c84852592567d200fe7  8000 B
+  hesper/logs/T5_callgraph.log             9a34946ebd8a34bafda4c806a6175b64dbf071c965388c74114e97b309b87cfe  141 B
+  opus/q093/w/RERUN.sh                     09f690a769bf7dae2245260f4c5cd4b55bd99e2feafeb67c4aabbf698874810c  1470 B
+  opus/q093/w/callgraph.py                 172c1ef4aa773ccdc59bc368a135f6c288931c43d2b35802aca00e111ff0d981  1085 B
+  opus/q093/w/bytes.out                    8f6a2587955b34ef5de173087ae36066690219ba2c97f774d759708c2dda34a2  248 B
+  opus/q093/w/callgraph.out                20b9fb81848ac08fb87a16c268c9f2b1a8493a5854c95c07fe429e33efb84445  139 B
+  opus/q093/w/eq.out                       995cd08d5a48cee1438e2241a6f1e75bfa4a00a1eb514325502d17b3afbc0f9c  293 B
+  opus/q093/w/rule.out                     abe636f007d041e13a5adad341a81d4fa46669ce3b625cc75dc2ceb3a1235ade  158 B
+  opus/q093/w/long.out                     c0be56f6dbffaffc4d629c304d6f32033ba0b4fbf31556133f00ef3f4a1a0ba3  1570 B
+  opus/q093/w/select_a49.out               0da5a6331bae4ae08a99b51ee89bf8843f9e38278f457578b42ad033c08ec019  487 B
+  opus/q093/w/select_a49v2.out             e7f73730f2fe00aacbcce2d563adc2a2d102f1db1dcd1a83328379e794355571  1042 B
+  opus/q093/w/select_a49v2_25000.out       40cbd11a210def5238f6241a389bf6b04a289fe53f32095dec1c1131f60f3fb8  121 B
+  opus/q093/w/SHA256SUMS.src               bfbee2562a8d27db3ae86248127195acd276fd85a91d760e3392e84b7c2d32b4  732 B
+  opus/q093/SHA256SUMS                     f9ce97075e825771578d4e8c794064b3a96d935d178432834cbd93d918787731  1954 B
+
+## C. 字节核对状态（见合集内 PT019-Q093-HESPER-CHECK.md §1）
+字节一致：PT019-Q093-A02.md、a49v2/poly45.py、poly45-v2.diff、RERUN.sh、SHA256SUMS.src、q093/SHA256SUMS、callgraph.py、extract_src.py 与全部 .out。
+GAP（未按字节取得，不附）：Opus w/q093.py（42156120…7f3f）、PT019-Q087-A02-v2.md（1a720946…042d）、PT019-Q093-A02-SRC.md（9018d3e0…6972）、PT019-Q093-A02.zip（adecff10…e5f2）。
+
+## D. 依据
+PT019-Q090-A00.md  d87bb93c7d32e713c7a3033a9cc8ee9c0e016b638c5419ef1d8dcdc69f21c8a3
+PT019-Q093.md      92d57e1081538fd200922fd654b21d754e9020064429aff8c5c36a11033b8c88
+
+卡本身（PT019-Q096.md / .txt）的 SHA-256 见归档 02-m2/q029/q096/SHA256SUMS 与 Hesper 送件回执（卡内引用本清单，故不互含）。

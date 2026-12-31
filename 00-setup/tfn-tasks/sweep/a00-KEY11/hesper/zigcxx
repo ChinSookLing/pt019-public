@@ -1,0 +1,5 @@
+#!/bin/sh
+# A03: zig (clang 22) as g++ stand-in; drops -Werror only; -mcpu=baseline (native CPU detection emits illegal instructions on this host) (clang flags 2 unused-variable warnings gcc does not).
+args=""
+for a in "$@"; do [ "$a" = "-Werror" ] || args="$args $a"; done
+exec /tmp/zigpkg/ziglang/zig c++ -mcpu=baseline $args

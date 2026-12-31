@@ -1,0 +1,27 @@
+check	count
+Q248 outer	11
+Q166 CP04 delivery	142
+Q173 CP04 delivery	30
+Q173 nested/replay local input archives	3
+Q173 nested/replay CP01	15
+Q173 nested/replay CP02	24
+Q173 nested/replay CP03	27
+Q173 nested/replay Q173	6
+Q173 nested/replay Q166 CP06	143
+Q173 nested/replay Q162	25
+Q173 nested/replay F5 supplement	11
+Q173 nested/replay Q160 published coefficients	10
+Q173 nested/replay Q162 alpha recurrence	18
+Q173 nested/replay actual F5 direct/cert cases	27766
+Q173 nested/replay actual F5 caller local replay	18
+Q173 nested/replay family route candidates	9
+Q173 nested/replay selector branch substitutions	135
+Q173 nested/replay full chain replay	0
+Q235 input outer	8
+original table comparisons	32
+CL7 key width layers	11
+key probes	528
+C05 old source calls	5
+early ZR routes	6
+LR2 location errata	5
+CL6 D1/D2 new events	0

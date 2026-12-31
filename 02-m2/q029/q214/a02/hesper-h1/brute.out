@@ -1,0 +1,1 @@
+BRUTE: 900 random u (|u_i| <= 40 for n = 7, <= 12 for n = 5, 6; signs): lr7ip status == exhaustive left-endpoint search in all; (OK, NONE) per n: n=5 [291, 9], n=6 [300, 0], n=7 [300, 0]; all OK certificates accepted

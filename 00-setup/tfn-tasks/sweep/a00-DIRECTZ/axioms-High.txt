@@ -1,0 +1,5 @@
+'Direct.free_two' depends on axioms: [propext, Quot.sound]
+'Direct.free_three' depends on axioms: [propext, Quot.sound]
+'Direct.gcd_pos' depends on axioms: [propext, Quot.sound]
+'Direct.high_turn' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Direct.high_to_zero' depends on axioms: [propext, Classical.choice, Quot.sound]

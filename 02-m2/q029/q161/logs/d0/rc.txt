@@ -1,0 +1,8 @@
+c6_chain6 rc=0 wall=186s stdout_vs_q161run=SAME
+c6_edge rc=0 wall=2s stdout_vs_q161run=SAME
+c6_e0 rc=0 wall=8s stdout_vs_q161run=SAME
+c6_zr7 rc=0 wall=5s stdout_vs_q161run=SAME
+c6_chain6b rc=0 wall=210s stdout_vs_q161run=SAME
+c6_chain6s rc=0 wall=72s stdout_vs_q161run=SAME
+c6_zr8 rc=0 wall=35s stdout_vs_q161run=SAME
+DONE

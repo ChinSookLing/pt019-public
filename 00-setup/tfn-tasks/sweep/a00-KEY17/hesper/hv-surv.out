@@ -1,0 +1,8 @@
+N 8 primitive gcd 1 max 30 cap (N(N-1)/2)^(N-2)= 481890304
+57/128 residues (57, 16, 73, 59, 45, 31, 46) folds (57, 16, 55, 59, 45, 31, 46) min fold 16 D3 lhs 8*minfold= 128 >= 128 equality True
+1/8 ok? False (row 16: 16/8 integer)
+k/16 passing k: []
+least passing denominator 11 numerators [3, 5, 6, 8]
+region check row 16: 0 in [1,7]? False
+first endpoint hit (row,k,a,d): (16, 7, 57, 128)  reader: ('endpoint', 57, 128)
+all passing endpoint candidates: [(16, 7), (16, 8), (17, 6), (17, 10), (17, 13), (19, 6), (19, 12), (19, 16), (21, 3), (21, 7), (21, 14), (21, 15), (23, 5), (23, 11), (23, 15), (30, 8), (30, 12), (30, 16)]

@@ -1,0 +1,14 @@
+bounds TEST
+adjacent TEST
+mother TEST
+child TEST
+Lean (version 4.16.0, aarch64-unknown-linux-gnu, commit 128a1e6b0a82, Release)
+Lean 4.16.0 local 14 TEST
+== run 1 done
+bounds TEST
+adjacent TEST
+mother TEST
+child TEST
+Lean (version 4.16.0, aarch64-unknown-linux-gnu, commit 128a1e6b0a82, Release)
+Lean 4.16.0 local 14 TEST
+== run 2 done

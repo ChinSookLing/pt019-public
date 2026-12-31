@@ -1,0 +1,8 @@
+replay45 rc=0 wall=40s
+replay46 rc=0 wall=34s
+edge rc=0 wall=1s
+w6 rc=0 wall=10s
+chain46 rc=0 wall=515s
+chain45 rc=0 wall=320s
+stress rc=0 wall=120s
+DONE

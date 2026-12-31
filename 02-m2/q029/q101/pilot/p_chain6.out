@@ -1,0 +1,17 @@
+u=111,166,238,277,336 dimL=4 | dim 4: K1 ok (|g|^2=286146 <= 634^4); R12 four drops: table,table,table,table
+u=69,102,104,183,254 dimL=4 | dim 4: K1 ok (|g|^2=123986 <= 634^4); R12 four drops: table,table,table,table
+u=169,338,667,1005,1503 dimL=3 | rank 2: LR2-SQ witness 141/155 (L=6 |x|_1=2170 15L=90)
+u=1455,2459,2910,4365,7377 dimL=3 | rank 2: LR2-SQ witness 5419/9785 (L=3 |x|_1=3914 15L=45)
+u=536,2754,2864,3290,6279 dimL=2 | rank 3: ZR readout fired (dist 0.00286 < rho=1/180), t=19423/26915
+u=3241,3758,4017,6999,8490 dimL=2 | rank 3: ZR readout fired (dist 0.002 < rho=1/150), t=16268/46467
+u=1459,3469,5037,6660,6769 dimL=1 | rank 4: UMN-r rho=1/120 (tau=2); ZR failed (dist 0.0158); shortest reduced relation |b1|_inf=13, rho|b1|_1=0.267; FAILCHK rel=1 basis(signed cond)=1 bound(|b1|_inf<130L)=1 ; rank 3: ZR readout fired (dist 0.00188 < rho=1/330), t=33871/52605
+u=2994,4625,5866,6691,7619 dimL=1 | rank 4: ZR readout fired (dist 0.0128 < rho=1/60), t=2711/4293
+CHAIN6 seed=49: R6 inputs certified, by (dim L, final route): {(1, 'ZR'): 2, (2, 'ZR'): 2, (3, 'LR2-SQ'): 2, (4, 'table'): 2}
+E0(6) constructive lift checked on 216 E_6 inputs (pair (1,5)), all nonzero and in L(u)
+ZR (IDEA): tried 5, fired 4, failed 1; on failure rho*|b1|_1 max 0.2667; descents 1
+Q089 A49: sub-threshold calls 8 (distinct u 2), A49 branches {'rank2': 4, 'rank3': 4}, A49 fail/raise 0; CHECK6 pass 20 fail 0
+Q092 F5: F5-INT centre calls 15 (distinct v 14), by site {'certify2': 10, 'umn_r3': 3, 'umn_r4': 2}, branches {'F3': 5, 'U3-2+1': 1, 'U3-T2': 2, 'm0': 6, 'm2': 1}, #distinct|v| {2: 2, 3: 3, 4: 10}, strict 4, max d 25; out-of-domain 0, fail/raise 0; CHECK5 pass 15 fail 0
+Q095 F5-adapter: calls 15, dedupe removed rows 15, sign normalised 12, idempotent 15; passed lengths {2: 2, 3: 3, 4: 10}
+Q095 FAILCHK seed=49 chain rank 4: ZR failures 1; relation valid 1; used basis meets signed cond 1 (S 1, Lv 1); rank-drop ok 1/1; |b1|_inf bound 1; l2 bound 1; worst h/bound 0.0250 | sandbox signed-type basis: valid+cond 1, same b1 1, same basis 1, ZR closes 0, bound 1
+Q101 FROZEN-BASIS seed=49 chain rank 4: ZR failures 1; zrd4.failure_ok (L83) 1; worst L83 ratio 0.0011
+Q101 BASIS seed=49: zrd4.relation_basis calls rank4 2 rank3 3, rank-1 kernel (zr_stress rank 2) 0; diagnostic vs Q095 pairwise basis: same b1 3, same basis 0; chain calls 6

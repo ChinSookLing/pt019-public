@@ -1,0 +1,4 @@
+'A00K23.square_gap' depends on axioms: [propext, Quot.sound]
+'A00K23.split_bound' depends on axioms: [propext, Quot.sound]
+'A00K23.same_row' depends on axioms: [propext, Quot.sound]
+'A00K23.common_direction' depends on axioms: [propext, Classical.choice, Quot.sound]

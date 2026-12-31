@@ -1,0 +1,7 @@
+item	kind	location	arithmetic_scope	open
+norm	set/hash/sort/list/index/object	cl7bind:73-88 / g2cl7:36-43	150A(w+3) legacy abstract control envelope; 100A(w+3) candidate includes <=25 sort comparisons under conditional fixed comparison algorithm	concrete sort, hash, equality dispatch, memory and index cost OPEN
+domain	type/list/tuple/iterator	cl7bind:62-66	24A(s+1) legacy reserve; 16A(s+1) candidate numeric and fixed type checks	object/runtime OPEN
+history	CNT/MAXIN/REC	cl7bind:65,67-69,75,78-79,87-88	arithmetic CNT increments with historical width; MAXIN max compares current s and historical width	do not use current w alone; string conversion/logging/runtime OPEN
+core	CL.a49_select	cl7bind:66	CP04 selector/core+loader retained, two S2 certificates in core/loader plus one outer certificate	loader C binding and A49 path proof remain prior conditions
+shared	g2cl7:nrm at L77	g2cl7:75-77	24 helper slots in independent theta/rho safety	remaining dot/UMN rows to audit later
+scope	illegal input	w6_time/g2cl7.w6	only six nonzero values, <=5 distinct absolute, nonempty, asserted success	empty input not legal; do not claim total API fail-closed beyond specified guards

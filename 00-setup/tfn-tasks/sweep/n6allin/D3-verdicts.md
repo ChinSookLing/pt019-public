@@ -1,0 +1,37 @@
+# N6-ALLIN exact D3 verdicts (A03, Python exact ints)
+- Qwen (4, 11, 13, 17, 30) t=1/21: pass=True margins=[3, 39, 27, 3, 33] claimed=[3, 39, 27, 3, 33] MATCH
+- Qwen (1, 2, 3, 4, 5) t=1/6: pass=True margins=[0, 6, 12, 6, 0] claimed=[0, 6, 12, 6, 0] MATCH
+- Qwen (10, 13, 23, 33, 36) t=10/27: pass=True margins=[21, 3, 51, 9, 27] claimed=[21, 3, 51, 9, 27] MATCH
+- GLM (10, 13, 23, 33, 36) t=10/27: pass=True margins=[21, 3, 51, 9, 27] claimed=[21, 3, 51, 9, 27] MATCH
+- GLM (4, 11, 13, 17, 30) t=1/21: pass=True margins=[3, 39, 27, 3, 33] claimed=[3, 45, 27, 3, 33] MISMATCH
+- GLM (8, 11, 19, 27, 30) t=1/23: pass=True margins=[25, 43, 1, 1, 19] claimed=[25, 43, 1, 1, 19] MATCH
+- GLM (11, 17, 18, 29, 40) t=1/22: pass=True margins=[44, 8, 2, 20, 2] claimed=[44, 8, 2, 20, 2] MATCH
+- GLM (1, 3, 4, 5, 9) t=1/6: pass=True margins=[0, 12, 6, 0, 12] claimed=[0, 12, 6, 0, 12] MATCH
+- GLM (1, 2, 3, 4, 6) t=5/12: pass=True margins=[18, 0, 6, 12, 24] claimed=[18, 0, 6, 12, 24] MATCH
+- GLM (1, 6, 18, 24, 30) t=9/22: pass=True margins=[32, 38, 26, 2, 14] claimed=[32, 38, 26, 2, 14] MATCH
+- Kimi (4, 11, 13, 17, 30) t=1/21: pass=True margins=[3, 39, 27, 3, 33] claimed=[3, 39, 27, 3, 33] MATCH
+- Kimi (10, 13, 23, 33, 36) t=10/27: pass=True margins=[21, 3, 51, 9, 27] claimed=[21, 3, 51, 9, 27] MATCH
+- Kimi (1, 6, 18, 24, 30) t=9/22: pass=True margins=[32, 38, 26, 2, 14] claimed=[32, 38, 26, 2, 14] MATCH
+- Kimi (11, 13, 17, 24, 30) t=5/23: pass=True margins=[31, 1, 19, 7, 43] claimed=[31, 1, 19, 7, 43] MATCH
+- Kimi (8, 11, 19, 27, 30) t=1/23: pass=True margins=[25, 43, 1, 1, 19] claimed=[25, 43, 1, 1, 19] MATCH
+- Kimi (13, 34, 36, 38, 40) t=2/21: pass=True margins=[9, 9, 33, 27, 3] claimed=[9, 9, 33, 27, 3] MATCH
+- Kimi (17, 18, 22, 23, 40) t=4/21: pass=True margins=[9, 33, 3, 27, 27] claimed=[9, 33, 3, 27, 27] MATCH
+- Kimi (1, 2, 3, 4, 5) t=1/6: pass=True margins=[0, 6, 12, 6, 0] claimed=[0, 6, 12, 6, 0] MATCH
+- Kimi (1, 3, 4, 5, 9) t=1/6: pass=True margins=[0, 12, 6, 0, 12] claimed=[0, 12, 6, 0, 12] MATCH
+- DeepSeek (4, 11, 13, 17, 30) t=1/21: pass=True margins=[3, 39, 27, 3, 33] claimed=[3, 39, 27, 3, 33] MATCH
+- DeepSeek (1, 2, 3, 4, 5) t=1/6: pass=True margins=[0, 6, 12, 6, 0] claimed=[0, 6, 12, 6, 0] MATCH
+- DeepSeek (1, 3, 4, 5, 9) t=1/6: pass=True margins=[0, 12, 6, 0, 12] claimed=[0, 12, 6, 0, 12] MATCH
+- Neon (1, 2, 3, 4, 5) t=1/6: pass=True margins=[0, 6, 12, 6, 0] claimed=[0, 6, 12, 6, 0] MATCH
+- Neon (1, 3, 4, 5, 9) t=1/6: pass=True margins=[0, 12, 6, 0, 12] claimed=[0, 12, 6, 0, 12] MATCH
+- Neon (10, 13, 23, 33, 36) t=1/60: pass=True margins=[0, 18, 78, 102, 84] claimed=[0, 18, 78, 102, 84] MATCH
+- Neon (1, 6, 18, 24, 30) t=23/40: pass=True margins=[62, 68, 44, 8, 20] claimed=[62, 68, 44, 8, 20] MATCH
+- Neon (1, 9, 10, 11, 36) t=8/21: pass=True margins=[27, 33, 3, 3, 15] claimed=[27, 33, 3, 3, 15] MATCH
+- Neon (4, 11, 13, 17, 30) t=61/180: pass=True margins=[204, 114, 258, 78, 0] claimed=[204, 114, 258, 78, 0] MATCH
+- Neon (1, 11, 13, 24, 30) t=49/144: pass=True margins=[150, 78, 222, 0, 36] claimed=[150, 78, 222, 0, 36] MATCH
+- Neon (6, 11, 17, 23, 40) t=49/240: pass=True margins=[84, 114, 438, 198, 0] claimed=[84, 114, 438, 198, 0] MATCH
+- Neon (1, 5, 6, 7, 8) t=19/36: pass=True margins=[66, 42, 0, 30, 12] claimed=[66, 42, 0, 30, 12] MATCH
+- Neon (2, 5, 6, 8, 13) t=2/7: pass=True margins=[11, 11, 5, 5, 5] claimed=[11, 11, 5, 5, 5] MATCH
+- Neon fail table (2,5,6,8,13) branches fired (A03 impl): []
+- Neon 73 hard+isolated tables: closed 73/73 (A03 impl), miss=[]; branch hits (multi-count)={'B2': 21, 'B5': 9, 'B3': 17, 'B6': 41, 'B4': 51, 'B0': 61, 'B1': 2}
+- Kimi K-U (t=1/d, 19<=d<=27) closes 52/71 hard tables (claimed 20)
+  (with any d<=27 unit numerator: 52/71)

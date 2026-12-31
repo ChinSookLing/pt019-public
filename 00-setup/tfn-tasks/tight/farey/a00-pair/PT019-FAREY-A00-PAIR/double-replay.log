@@ -1,0 +1,17 @@
+PT019-FAREY-A00-DOUBLE.md: OK
+check.py: OK
+test.out: OK
+replay.sh: OK
+lean/Double.lean: OK
+lean/axioms.txt: OK
+AP n=7: ['17/28', '3/28', '5/7'] [[5], [1], []]
+AP odd from 7 to 401: 198
+GCD=1 family: 49 cases, 455 times
+Prime-power shift orders: 40 row and phase checks: 7492
+DOUBLE CHECKS OK
+Lean (version 4.16.0, x86_64-unknown-linux-gnu, commit 128a1e6b0a82, Release)
+'PT019.Double.read' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PT019.Double.single' depends on axioms: [propext, Quot.sound]
+'PT019.Double.doubleHit' depends on axioms: [propext, Quot.sound]
+'PT019.Double.escape' depends on axioms: [propext, Classical.choice, Quot.sound]
+DOUBLE REPLAY OK

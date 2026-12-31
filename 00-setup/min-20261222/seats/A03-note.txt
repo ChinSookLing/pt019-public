@@ -1,0 +1,5 @@
+A03 Hesper 2026-12-22 22:3x +08
+MIN zip 2d6e46b9e175b3ff, SUMS clean, quick x2 SAME PASS (56s).
+A03 exact: formula (3) M(L)=max{1/(d+2), m/(md+l)} vs brute peak for d=2..24, m=1..6: 0 mismatch.
+Seats: Qwen M1-M4 (MIN §2-3) PASS; Kimi N1-N4 (MIN §4 + R70 FINAL §3) PASS. All TEST.
+Kimi SHA remark: card gave zip SHAs (2d6e46b9, c3dd8e36); Kimi hashed the md files (6b1ced98, ec94af19). No discrepancy.

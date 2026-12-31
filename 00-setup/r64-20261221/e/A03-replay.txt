@@ -1,0 +1,59 @@
+./AUDIT.md: OK
+./PLAN.md: OK
+./R64-E.md: OK
+./README.md: OK
+./REVIEW.md: OK
+./audit64.out: OK
+./audit64.py: OK
+./bits64.csv: OK
+./kernel64.csv: OK
+./kernel64.out: OK
+./kernel64.py: OK
+./readout64.out: OK
+./readout64.py: OK
+./ref/PT019-R63-A00-FINAL.md: OK
+./ref/PT019-R64-A00-PRE-RULING.md: OK
+./ref/PT019-R64x-A00-REVIEW.md: OK
+./ref/R38-B5.md: OK
+./ref/R39-RANK.md: OK
+./ref/README-R64x-BRAINSTORM.md: OK
+./ref/nontrivial_q5to15.txt: OK
+./replay.sh: OK
+./rows64.csv: OK
+./run64.sh: OK
+./verify64.out: OK
+./verify64.py: OK
+r=0 rho=3/8 m=2 L=1 B=2 R in [16331,16332)/1000 all 5 coefficients OK
+r=1 rho=5/24 m=4 L=1 B=4 R in [14508,14509)/1000 all 9 coefficients OK
+r=2 rho=1/8 m=7 L=1 B=7 R in [9103,9104)/1000 all 15 coefficients OK
+r=3 rho=3/40 m=11 L=2 B=12 R in [7522,7523)/1000 all 25 coefficients OK
+r=4 rho=1/24 m=20 L=4 B=23 R in [8408,8409)/1000 all 47 coefficients OK
+r=5 rho=1/56 m=46 L=9 B=54 R in [7539,7540)/1000 all 109 coefficients OK
+R39 raw matrix box size 2414177649644623462740910356010875920773894205197889708921081953125 Hadamard speed bound 8423568000
+R64 raw matrix box size 36089175620933050258062455811408111490309238433837890625 Hadamard speed bound 180278784
+TEST two exact expansions agree. No speed vectors sampled.
+TEST R38-B5 old case. g=321/320, floor(1000 R)= 7377
+bits 17 terms 247320 t 18747/131072 raw 18747 131072
+residues 18747 37494 56241 56084 37337 18590 65225 margins 18904 168880 318856 317600 167624 17648 390728
+small [('base', 307), ('miss', 1), ('step', 313)]
+with_zero [('base', 307), ('step', 314)]
+P64 [('blocked', 5), ('pass', 616)]
+laps 110666
+won 16968
+singletons 1514
+closed_only 15
+blocked_ids 124,145,542,571,601
+positive-numerator miss 323 7 miss None step 1/49 168 24 0 7/43 2/43 0/1/6 pass 18 8 8 V 7 18 25 32 39 57
+row 593 593 10 step 21/80 step 21/80 48 6 0 4/37 10/37 0/1/9 pass 14 2 2
+P64 S [1/10,4/25] [6/25,9/25] [16/25,19/25] [21/25,9/10] H [4/15,1/3] [2/3,11/15] T [21/50,9/20] [11/20,29/50] lifted 0
+Hesper 5 step 11/20 step 11/20 14 2 0 2/7 3/7 0/1/4 blocked 4 2 0
+Fable 5 miss None miss None 42 8 0 11/31 5/31 0/1/3 pass 2 2 2
+Fable at 11/31 min 2/31
+TEST event sweep + denominator count + forced arc endpoints: 621 old rows and 2 named controls OK
+TEST Neon equal edges (4, 1, 2) margins/L [1, -1]
+TEST Neon equal edges (2, 1, 2) margins/L [0, 0]
+TEST Hesper B=2 original margins [6, 6] recomputed margins [-12, 9]
+TEST affine endpoint identities; general coprimality/count/overlap proof in R64-E.md
+TEST bit log and D3: strict, minimum margin 17648
+R64 TEST two replays identical to all seven frozen outputs
+rc=0

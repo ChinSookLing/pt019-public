@@ -1,0 +1,6 @@
+'PT019Spec.R7Consume.consume_spec' depends on axioms: [propext, Quot.sound]
+'PT019Spec.R7Consume.clamp_width' depends on axioms: [propext, Quot.sound]
+'PT019Spec.R7Consume.fresh_left_le' depends on axioms: [propext, Quot.sound]
+'PT019Spec.R7Consume.radLoop_eq' depends on axioms: [propext, Quot.sound]
+'PT019Spec.R7Consume.dfsL_steps_lt' depends on axioms: [propext, Quot.sound]
+'PT019Spec.R7Consume.bridge' depends on axioms: [propext, Quot.sound]
