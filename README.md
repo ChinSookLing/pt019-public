@@ -54,3 +54,8 @@ Code (py, lean, sh, cpp, and similar): **MIT** (`LICENSE-MIT`).
 
 PT-019（終端公式 TF-N）是一份工作紀錄：一位人類主席（Tuzi）帶領多位 AI 席位，嘗試為孤獨跑者猜想給出「起跑前就交出確切時刻並可逐人驗算」的構造。只有 A00／A00-R 裁定加上 Lean 通過，才算 PROOF；其餘結果一律標 TEST／GAP／反例／IDEA。目前已完成的是有限檢驗、限域引理，以及分流程序的 Lean 判定性與完備性。「不存在」一支仍未對全部合法輸入排除。全部證明工作都在關網（WEB OFF）下進行。R41–R46 輪卡上的口號「Hi, we solved the Lonely Runner Conjecture」只是內部目標，不是聲明。
 驗證方法：`sha256sum -c SHA256SUMS`；Lean 用 4.16.0 重編，不得有 sorry。本庫是私有檔案庫的去敏快照：電郵改為 [redacted]，私有協議與個人聲明不收錄，部分 zip 已重建，所以雜湊值與私有庫不同，對照表見 PUBLIC-REDACTIONS.md。授權：文件用 CC BY 4.0，程式碼用 MIT。
+
+
+## Preprint v1.0 (2027-01-01)
+
+`preprint/v1.0/` holds the released preprint 《你問我有沒有，我問哪一刻》 (PDF, Markdown source, replay package, change log, supplementary Figure B) with SHA256SUMS. Report counterexamples and errors via GitHub Issues on this repository.
