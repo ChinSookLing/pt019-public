@@ -41,7 +41,7 @@ was replaced with `<AGORA_ENDPOINT>`; and loose `__pycache__`/`*.pyc` files were
 and the affected SUMS files were regenerated. Every excluded path, every modified file and each old→new hash are listed in
 `PUBLIC-REDACTIONS.md`.
 
-Zenodo DOI: `<ZENODO_DOI_PLACEHOLDER>`
+Zenodo concept DOI (always the latest version): `10.5281/zenodo.25844557` · current v1.3: `10.5281/zenodo.25866892`
 
 ## Licence
 Documents, data and figures (md, txt, tsv, csv, json, png, and similar): **CC BY 4.0** (`LICENSE-CC-BY-4.0`).
@@ -59,3 +59,5 @@ PT-019（終端公式 TF-N）是一份工作紀錄：一位人類主席（Tuzi�
 ## Preprint v1.0 (2027-01-01)
 
 `preprint/v1.0/` holds the released preprint 《你問我有沒有，我問哪一刻》 (PDF, Markdown source, replay package, change log, supplementary Figure B) with SHA256SUMS. Report counterexamples and errors via GitHub Issues on this repository.
+
+Later versions: `preprint/v1.1/`, `preprint/v1.2/`, `preprint/v1.3/` (current), each with its change log and SHA256SUMS. Mathematics and the replay package are unchanged since v1.0.
